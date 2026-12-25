@@ -8,7 +8,18 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from credit import described, page_address
-from region import MEDIA, ROOT, TREES, Region, catalogue, items_of_places, load_region, read, write
+from region import (
+    MEDIA,
+    ROOT,
+    TREES,
+    Region,
+    catalogue,
+    items_of_places,
+    load_region,
+    name_of_place,
+    read,
+    write,
+)
 
 MOST_PER_FESTIVAL = 12
 SHOWN = ("event", "place")
@@ -37,9 +48,9 @@ def links_of(subjects: dict[str, dict], known: dict[str, list[dict]], items: dic
         links.events[name] = [event for event in subject["events"] if event in ids]
         links.towns[name] = subject["municipality"]
     for place in known["places"]:
-        if item := items.get(place["id"]):
-            links.places.setdefault(item, []).append(place["id"])
-            links.towns[item] = place["municipality"]
+        name = name_of_place(place["id"], items)
+        links.places.setdefault(name, []).append(place["id"])
+        links.towns[name] = place["municipality"]
     return links
 
 

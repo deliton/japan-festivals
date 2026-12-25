@@ -50,6 +50,10 @@ class ChoiceTest(unittest.TestCase):
         linked = {town: [row["linked"] for row in rows] for town, rows in towns.items()}
         self.assertEqual(linked, {"27127": [[271270001]], "27120": [[5]]})
 
+    def test_a_place_without_an_item_is_named_by_its_id(self):
+        towns = chosen([review("File:A.jpg", "place", "place:6"), review("File:B.jpg", "place", "place:5")], self.links)
+        self.assertEqual({town: [row["linked"] for row in rows] for town, rows in towns.items()}, {"1": [[6]]})
+
     def test_an_event_the_catalogue_lacks_is_left_out(self):
         self.assertEqual(self.links.events, {"tenjin": [271270001], "waiting": []})
 

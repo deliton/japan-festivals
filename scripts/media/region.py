@@ -53,6 +53,10 @@ def items_of_places(region: Region, places: list[dict], media: Path = MEDIA) -> 
     return {place: item for place, item in known.items() if item}
 
 
+def name_of_place(place: int, items: dict[int, str]) -> str:
+    return items.get(place) or f"place:{place}"
+
+
 def read(path: Path) -> object:
     return json.loads(path.read_text("utf-8"))
 

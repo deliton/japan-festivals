@@ -131,12 +131,15 @@ def says_something(text: str, year: int) -> bool:
     return of_year(text, year) and bool(mentioned([text]))
 
 
+def said_elsewhere(lines: list[Line], blocks: dict[int, list[tuple[int, int]]]) -> list[str]:
+    others = [line.text for at, line in enumerate(lines) if line.kind not in {"row", "item"} and at not in blocks]
+    in_list = all(lines[at].kind in ALONE for at in blocks)
+    return [text for text in others if not (in_list and names_another(text))]
+
+
 def notices(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> list[str]:
     ours = [lines[at].text for at in blocks]
-    others = [line.text for line in lines if line.kind not in {"row", "item"} and line.text not in ours]
-    in_list = all(lines[at].kind in ALONE for at in blocks)
-    heard = [text for text in others if not (in_list and names_another(text))]
-    return [text for text in [*ours, *heard] if says_something(text, year)]
+    return [text for text in [*ours, *said_elsewhere(lines, blocks)] if says_something(text, year)]
 
 
 def named(lines: list[Line], keys: list[str]) -> dict[int, list[tuple[int, int]]]:

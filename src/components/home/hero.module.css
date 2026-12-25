@@ -1,38 +1,15 @@
 .hero {
   position: relative;
-  isolation: isolate;
   overflow: hidden;
   background: #141b2e;
   color: var(--on-night);
 }
 
-.scene {
-  position: relative;
-  height: 13rem;
-}
-
-.sky,
-.sky img,
 .town {
-  position: absolute;
-  inset: 0;
   width: 100%;
-  height: 100%;
-}
-
-.sky img,
-.sky canvas,
-.town {
+  height: 13rem;
   object-fit: cover;
   object-position: 83% 100%;
-}
-
-.sky canvas {
-  mask-image: linear-gradient(transparent, #000 2.5rem);
-}
-
-.town {
-  pointer-events: none;
 }
 
 .inner {
@@ -114,7 +91,7 @@
 
 .hero {
   display: flex;
-  flex-direction: column;
+  flex-direction: column-reverse;
 }
 
 @media (min-width: 60rem) {
@@ -123,25 +100,15 @@
     height: 22.5rem;
   }
 
-  .scene {
+  .town {
     position: absolute;
     inset: 0;
     height: 100%;
-  }
-
-  .sky img,
-  .sky canvas,
-  .town {
     object-position: 100% 100%;
-  }
-
-  .sky canvas {
-    mask-image: none;
   }
 
   .inner {
     position: relative;
-    z-index: 1;
     padding-top: 3.5rem;
   }
 

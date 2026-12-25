@@ -30,7 +30,10 @@ describe("text", () => {
   });
 
   it("has a sentence for every rule in the database", () => {
-    expectRuleSentences(db);
+    expectRuleSentences(
+      db,
+      listEvents(db, {}, 100_000).items.map((event) => event.id),
+    );
   });
 });
 

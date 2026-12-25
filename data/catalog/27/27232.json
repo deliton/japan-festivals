@@ -1,0 +1,574 @@
+{
+ "places": [
+  {
+   "id": 272320003,
+   "registry": null,
+   "name_ja": "波太神社",
+   "name_reading": "はたじんじゃ",
+   "name_en": "Hata Shrine (Hannan)",
+   "kind": "shrine",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": "石田",
+   "town_en": "Ishida",
+   "lat": 34.344028,
+   "lon": 135.244917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q116505726"
+  },
+  {
+   "id": 272320006,
+   "registry": null,
+   "name_ja": "阪南市役所周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": "尾崎町",
+   "town_en": "Ozakicho",
+   "lat": 34.369506,
+   "lon": 135.249325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272320007,
+   "registry": null,
+   "name_ja": "加茂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": "箱作",
+   "town_en": "Hakotsukuri",
+   "lat": 34.323377,
+   "lon": 135.205202,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272320013,
+   "registry": null,
+   "name_ja": "わんぱく王国",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": "山中渓",
+   "town_en": "Yamanakadani",
+   "lat": 34.326009,
+   "lon": 135.27158,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272320014,
+   "registry": null,
+   "name_ja": "地福寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": "山中渓",
+   "town_en": "Yamanakadani",
+   "lat": 34.326009,
+   "lon": 135.27158,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272320015,
+   "registry": null,
+   "name_ja": "阪南市役所裏駐車場周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": "尾崎町",
+   "town_en": "Ozakicho",
+   "lat": 34.369506,
+   "lon": 135.249325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272320016,
+   "registry": null,
+   "name_ja": "サラダホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27232",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272320001,
+   "place": 272320003,
+   "name_ja": "阪南の秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2018,
+     "day": "2018-10-07",
+     "state": "held"
+    },
+    {
+     "year": 2019,
+     "day": "2019-10-13",
+     "state": "held"
+    },
+    {
+     "year": 2022,
+     "day": "2022-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-10-13",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-12",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/akimatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/year/index.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/year/r08/index.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/news.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/material/files/group/42/zenpage202610.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272320002,
+   "place": 272320006,
+   "name_ja": "やぐらパレード",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/9815.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-8:-8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2019,
+     "day": "2019-10-06",
+     "state": "held"
+    },
+    {
+     "year": 2022,
+     "day": "2022-10-02",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-01",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-10-06",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-05",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/9815.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/akimatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/year/index.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/news.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272320003,
+   "place": 272320007,
+   "name_ja": "下荘地区 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SD:0:0",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/yagura-introduce/02/yagura.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/year/r08/index.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/jinja/index/jinja.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272320009,
+   "place": 272320013,
+   "name_ja": "山中渓桜祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:3:-1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-29",
+     "end": "2026-03-29",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/yamanakadani/8906.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=68736",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272320010,
+   "place": 272320014,
+   "name_ja": "子安地蔵祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-06",
+     "end": "2026-04-06",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/yamanakadani/8906.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272320011,
+   "place": 272320015,
+   "name_ja": "おとしょくYOMATSURI",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/material/files/group/38/press20240712.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=68736",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272320012,
+   "place": 272320016,
+   "name_ja": "夕涼み会サラダフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hannan-city",
+     "url": "https://www.city.hannan.lg.jp/material/files/group/42/zenpage202607.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

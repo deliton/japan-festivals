@@ -73,11 +73,11 @@ def rivals(code: str) -> list[str]:
     return [f"{name}:{month}:{swapped}"] * bool(swapped) + [f"{pair}:{month}:{nth}"] * bool(pair)
 
 
-def other_reading(code: str, evidence: Evidence) -> tuple[date, date] | None:
-    days = rules.dates_of(rules.parse(code), NEXT_YEAR)
+def other_reading(code: str, evidence: Evidence, year: int) -> tuple[date, date] | None:
+    days = rules.dates_of(rules.parse(code), year)
     for rival in rivals(code):
         rule = rules.parse(rival)
-        other = rules.dates_of(rule, NEXT_YEAR)
+        other = rules.dates_of(rule, year)
         if other and other != days and not split(rule, evidence.dated)[1]:
             return other
     return None
@@ -87,10 +87,14 @@ def recent(years: set[int]) -> str:
     return "matched_recent_year" if years and max(years) >= RECENT else "unchecked"
 
 
+def still_held(evidence: Evidence) -> str:
+    return "expected" if (evidence.last_year or OLD) >= OLD else "uncertain"
+
+
 def agreed(code: str, days: tuple[date, date], evidence: Evidence, fits: set[int]) -> Forecast:
     if evidence.stated_by:
-        return Forecast(code, voice(evidence), recent(fits), "expected", days)
-    other = other_reading(code, evidence) if fits else None
+        return Forecast(code, voice(evidence), recent(fits), still_held(evidence), days)
+    other = other_reading(code, evidence, days[0].year) if fits else None
     if other:
         return Forecast(code, "past_dates", "unstable", "uncertain", days, other_days=other)
     if len(fits) >= 2:
@@ -102,9 +106,9 @@ def agreed(code: str, days: tuple[date, date], evidence: Evidence, fits: set[int
     return Forecast(code, "independent_list", "unchecked", "uncertain", days)
 
 
-def by_rule(code: str, rule: rules.Rule, evidence: Evidence) -> Forecast:
+def by_rule(code: str, rule: rules.Rule, evidence: Evidence, year: int) -> Forecast:
     fits, misses = split(rule, evidence.dated)
-    days = rules.dates_of(rule, NEXT_YEAR)
+    days = rules.dates_of(rule, year)
     if days is None:
         return without_rule(evidence, rule.month)
     if misses and max(misses) >= max(fits, default=0):
@@ -124,6 +128,17 @@ def announced(code: str | None, edition: Edition) -> Forecast:
     return Forecast(code, "independent_list", "unchecked", "expected", days)
 
 
+def interval(event: dict) -> int:
+    return int(event.get("every_years") or 1)
+
+
+def due_year(event: dict, evidence: Evidence) -> int:
+    last = max((edition.year for edition in evidence.dated), default=NEXT_YEAR)
+    while last < NEXT_YEAR:
+        last += interval(event)
+    return last
+
+
 def forecast(event: dict, evidence: Evidence, upcoming: Edition | None) -> Forecast:
     code = event.get("rule") or None
     if upcoming:
@@ -131,7 +146,7 @@ def forecast(event: dict, evidence: Evidence, upcoming: Edition | None) -> Forec
     rule = rules.parse(code or "")
     if rule is None or rule.kind == "month_only":
         return without_rule(evidence, rule.month if rule else None)
-    return by_rule(code, rule, evidence)
+    return by_rule(code, rule, evidence, due_year(event, evidence))
 
 
 def occurrence(start: date, end: date, state: str, checked_on: str) -> dict:
@@ -139,12 +154,12 @@ def occurrence(start: date, end: date, state: str, checked_on: str) -> dict:
     return row | NO_ALTERNATIVE | {"checked_on": checked_on}
 
 
-def next_occurrence(found: Forecast, checked_on: str) -> dict:
+def next_occurrence(found: Forecast, checked_on: str, year: int = NEXT_YEAR) -> dict:
     if found.days:
         row = occurrence(*found.days, found.state, checked_on)
         other = [day.isoformat() for day in found.other_days or ()]
         return row | dict(zip(NO_ALTERNATIVE, other, strict=False))
-    row = {"year": NEXT_YEAR, "start": None, "end": None, "month": found.month, "state": "month_only"}
+    row = {"year": year, "start": None, "end": None, "month": found.month, "state": "month_only"}
     return row | NO_ALTERNATIVE | {"checked_on": checked_on}
 
 
@@ -178,6 +193,6 @@ def reason_to_hold(event: dict, evidence: Evidence, found: Forecast, ended: set[
         ("its place is not known", event["place"]["name_ja"] == NOWHERE),
         ("no page that may be used", not evidence.urls),
         ("no date, rule or month", found.days is None and found.month is None and not evidence.dated),
-        ("last seen before 2024", 0 < last_year < OLD and not evidence.stated_by),
+        ("last seen before 2024", 0 < last_year <= OLD - interval(event) and not evidence.stated_by),
     )
     return next((reason for reason, holds in checks if holds), None)

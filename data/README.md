@@ -49,17 +49,21 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 2. `npm run collect:check -- <folder>/found` compares weekdays in the quotes with the calendar and the rule with every known year.
 3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here. An edition that the scheduled update looked at later than the collected file stays as the update left it.
 
+`npm run test:data` stops when a festival looks entered twice: the same place name in the same town, the same name of the rite at one place, or one fireworks display under two cities, when their first days agree within a day in every year known for both. Two shrines pass when the registry or Wikipedia has a page for each: 明石市林二丁目 really has three 恵比須神社, and the registry gives each its own street address.
+
 What the last step decides for the next year:
 
 | State | When |
 | --- | --- |
 | `confirmed` | An organiser or a city hall published that day |
 | `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
-| `uncertain` | Only an encyclopedia or a registry gives it, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
+| `uncertain` | Only an encyclopedia or a registry gives it, the rule is stated and nobody saw an edition since 2023, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
 | `month_only` | One year is known, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
 | `cancelled` | An organiser or a city hall called the edition off |
 
 A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
+
+A festival held every second or third year has `every_years` in the collected file, and its next edition is counted from the last one known.
 
 Kept private: festivals marked doubtful, those that happened once, those whose place is not known, those with no date, rule or month, those last seen before 2024 without a page that states the rule, and those known only from sites in `scripts/collect/hosts.json`, whose terms nobody has read or which refuse copies. For a site that asks for links to its front page only, the link is the front page.
 

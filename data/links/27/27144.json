@@ -1,6 +1,18 @@
 [
  {
   "id": "27144-001",
+  "url": "https://cho-hanabi.com/",
+  "source": "takaishi-fireworks",
+  "events": [
+   271440031
+  ],
+  "kind": "fireworks",
+  "dates": "year",
+  "newest_year": 2026,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27144-002",
   "url": "https://ja.wikipedia.org/wiki/大鳥大社",
   "source": "wikipedia",
   "events": [],
@@ -10,7 +22,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27144-002",
+  "id": "27144-003",
   "url": "https://ja.wikipedia.org/wiki/日部神社",
   "source": "wikipedia",
   "events": [
@@ -23,7 +35,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27144-003",
+  "id": "27144-004",
   "url": "https://ja.wikipedia.org/wiki/石津太神社",
   "source": "wikipedia",
   "events": [],
@@ -33,7 +45,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27144-004",
+  "id": "27144-005",
   "url": "https://ja.wikipedia.org/wiki/踞尾八幡神社",
   "source": "wikipedia",
   "events": [
@@ -43,21 +55,6 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
-  "checked_on": "2026-12-25"
- },
- {
-  "id": "27144-005",
-  "url": "https://sakailand.com/danjiri-schedule/",
-  "source": "other",
-  "events": [
-   271440001,
-   271440002,
-   271440003,
-   271440004
-  ],
-  "kind": "danjiri",
-  "dates": "both",
-  "newest_year": 2026,
   "checked_on": "2026-12-25"
  },
  {

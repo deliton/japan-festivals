@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "27111",
    "address_ja": null,
-   "town_ja": "敷津西二丁目",
-   "town_en": "Shikitsunishi 2",
+   "town_ja": "敷津西一丁目",
+   "town_en": "Shikitsunishi 1",
    "lat": 34.657222,
    "lon": 135.497306,
    "precision": "point",
@@ -348,7 +348,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "tennoji-gakuso",
      "url": "https://tennojigakuso.org/event.html",
      "checked_on": "2026-12-25"
     },

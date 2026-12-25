@@ -8,11 +8,17 @@ import { expectRuleSentences } from "./expectations";
 
 const db = openDatabase("db/yoibi.sqlite");
 const events = listEvents(db, {}, 100_000).items;
+const towns = [...new Set(events.map((event) => event.city_code))];
 
 describe("the data in this repository", () => {
-  it("gives every festival a page with a name and a date in both languages", () => {
+  it("has festivals", () => {
     expect(events.length).toBeGreaterThan(0);
-    for (const { id } of events) {
+  });
+
+  it.each(towns)("gives every festival of %s a page with a name, a date and a rule in both languages", (town) => {
+    const ids = events.filter((event) => event.city_code === town).map((event) => event.id);
+    expectRuleSentences(db, ids);
+    for (const id of ids) {
       const { event, rule, sources } = must(eventDetail(db, id, "2027-01-01"));
       expect(sources.length, event.name_ja).toBeGreaterThan(0);
       for (const lang of ["ja", "en"] as const) {
@@ -20,10 +26,6 @@ describe("the data in this repository", () => {
         expect(words, event.name_ja).not.toMatch(/undefined|null|NaN/);
       }
     }
-  });
-
-  it("has a sentence for every rule", () => {
-    expectRuleSentences(db);
   });
 
   it("puts every festival with a position on the map", () => {

@@ -38,7 +38,7 @@ final class AppModel {
     var filter = FilterState()
     var places: [SavedPlace] { didSet { preferences.places = places } }
     var chips: [FilterChip] { didSet { preferences.chips = chips } }
-    var sort: SortOrder { didSet { preferences.sort = sort } }
+    var sort: EventOrder { didSet { preferences.sort = sort } }
     var scope: CalendarScope { didSet { preferences.scope = scope } }
     var languageChoice: LanguageChoice { didSet { preferences.language = languageChoice } }
 

@@ -23,7 +23,7 @@ struct ListHeader: View {
             PlaceNames()
             StatusLine()
             ChipBar { path.append(.chips) }.padding(.vertical, 4)
-            Segments(options: SortOrder.allCases, selection: $model.sort) { $0.title(language) }
+            Segments(options: EventOrder.allCases, selection: $model.sort) { $0.title(language) }
         }
         .padding(.horizontal, 16)
         .padding(.top, 4)
@@ -98,7 +98,7 @@ struct ChipBar: View {
     }
 }
 
-extension SortOrder {
+extension EventOrder {
     func title(_ language: Language) -> String {
         switch self {
         case .best: language("おすすめ順", "Best match")

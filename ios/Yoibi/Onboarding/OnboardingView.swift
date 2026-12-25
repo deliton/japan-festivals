@@ -2,7 +2,7 @@ import SwiftUI
 import YoibiCore
 
 struct OnboardingView: View {
-    static let space = "onboarding"
+    nonisolated static let space = "onboarding"
 
     @Binding private var language: LanguageChoice
     @State private var model: OnboardingModel

@@ -53,9 +53,10 @@ struct SendPhotoSheet: View {
             Text(language("写真（\(PhotoDraft.limit)枚まで）", "Photos (up to \(PhotoDraft.limit))")).font(
                 .footnote.weight(.bold))
             if !drafts.isEmpty { DraftGrid(drafts: drafts, remove: remove) }
-            PhotosPicker(selection: $picked, maxSelectionCount: PhotoDraft.limit, matching: .images) {
-                Text(language("写真を選ぶ", "Choose photos"))
-            }
+            PhotosPicker(
+                language("写真を選ぶ", "Choose photos"), selection: $picked, maxSelectionCount: PhotoDraft.limit,
+                matching: .images
+            )
             .buttonStyle(SecondaryButtonStyle())
         }
         if let index = drafts.firstIndex(where: \.isTooLarge) { Notice(text: tooLarge(index)) }

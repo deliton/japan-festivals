@@ -18,13 +18,17 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         request.regionPriority = .required
         request.resultTypes = [.address, .pointOfInterest]
         request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.publicTransport])
-        do {
-            let answer = try await MKLocalSearch(request: request).start()
-            return answer.mapItems.compactMap { Self.result($0) }
-        } catch let error as MKError where error.code == .placemarkNotFound {
-            return []
-        } catch {
-            throw PlaceError.unavailable
+        let search = MKLocalSearch(request: request)
+        return try await withCheckedThrowingContinuation { waiting in
+            search.start { answer, error in
+                if let answer {
+                    waiting.resume(returning: answer.mapItems.compactMap(Self.result))
+                } else if (error as? MKError)?.code == .placemarkNotFound {
+                    waiting.resume(returning: [])
+                } else {
+                    waiting.resume(throwing: PlaceError.unavailable)
+                }
+            }
         }
     }
 
@@ -60,7 +64,7 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         throw PlaceError.unavailable
     }
 
-    private static func result(_ item: MKMapItem) -> PlaceResult? {
+    private nonisolated static func result(_ item: MKMapItem) -> PlaceResult? {
         let mark = item.placemark
         guard mark.isoCountryCode == nil || mark.isoCountryCode == "JP" else { return nil }
         guard let name = item.name ?? mark.locality else { return nil }

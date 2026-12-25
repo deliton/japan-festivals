@@ -53,8 +53,8 @@ public struct Delta: Decodable, Sendable {
     private enum CodingKeys: String, CodingKey {
         case format
         case schema = "schema_version"
-        case fromHash = "from_content_sha256"
-        case toHash = "to_content_sha256"
+        case fromHash = "from"
+        case toHash = "to"
         case updatedOn = "updated_on"
         case tables
     }
@@ -74,7 +74,8 @@ public struct Delta: Decodable, Sendable {
 
 public enum ContentHash {
     static let tables = [
-        "municipality", "source", "place", "event", "event_text", "rule", "occurrence", "past_date", "event_source",
+        "municipality", "source", "place", "event", "event_text", "event_fact", "rule", "occurrence", "past_date",
+        "event_source",
         "image", "event_image", "platinum_criterion",
     ]
 
@@ -85,7 +86,7 @@ public enum ContentHash {
     static func of(_ connection: SQLiteDatabase) throws -> String {
         var digest = Digest()
         for table in tables {
-            let columns = try columns(of: table, in: connection)
+            let columns = try hashedColumns(of: table, in: connection)
             digest.update("\(table)\n")
             let fields =
                 columns
@@ -102,6 +103,10 @@ public enum ContentHash {
     static func columns(of table: String, in connection: SQLiteDatabase) throws -> [String] {
         try connection.rows("PRAGMA table_info(\(table))") { $0.text(1) }
     }
+
+    private static func hashedColumns(of table: String, in connection: SQLiteDatabase) throws -> [String] {
+        try connection.rows("PRAGMA table_info(\(table))") { $0.text(2) == "BLOB" ? nil : $0.text(1) }.compactMap { $0 }
+    }
 }
 
 public enum DeltaApplier {
@@ -111,11 +116,11 @@ public enum DeltaApplier {
         try connection.execute("BEGIN IMMEDIATE; PRAGMA defer_foreign_keys = ON;")
         do {
             let old = try touched(by: delta, connection)
-            for id in old { try index(id, connection, adding: false) }
+            for id in old { try SearchIndex.remove(id, connection) }
             for table in ContentHash.tables {
                 if let change = delta.tables[table] { try write(change, to: table, connection) }
             }
-            for id in old.union(try touched(by: delta, connection)) { try index(id, connection, adding: true) }
+            for id in old.union(try touched(by: delta, connection)) { try SearchIndex.add(id, connection) }
             guard try ContentHash.of(connection) == delta.toHash else { throw DeltaError.mismatch }
             let save = "UPDATE meta SET value = ? WHERE key = ?"
             if let updatedOn = delta.updatedOn { try connection.run(save, [.text(updatedOn), .text("updated_on")]) }
@@ -129,7 +134,8 @@ public enum DeltaApplier {
 
     private static func check(_ delta: Delta, _ connection: SQLiteDatabase) throws {
         let meta = try DatabaseMeta.read(connection)
-        guard (1...2).contains(delta.format), meta["schema_version"] == String(delta.schema) else {
+        guard delta.format == 2, delta.schema == EventDatabase.schema, meta["schema_version"] == String(delta.schema)
+        else {
             throw DeltaError.otherSchema
         }
         guard meta["content_sha256"] == delta.fromHash else { throw DeltaError.otherVersion }
@@ -153,56 +159,6 @@ public enum DeltaApplier {
             found.formUnion(try connection.rows(sql, [key]) { $0.integer(0) })
         }
         return found
-    }
-
-    private struct IndexRow {
-        let name: String
-        let place: String
-        let coordinate: Coordinate?
-    }
-
-    private static func indexRow(_ id: Int, _ connection: SQLiteDatabase) throws -> IndexRow? {
-        try connection.first(
-            """
-            SELECT event.name_ja, event.name_en, title_ja, title_en, highlight_ja, place.name_ja, name_reading,
-              place.name_en, town_ja, town_en, municipality.name_ja, municipality.name_en, lat, lon
-            FROM event JOIN place ON place.id = place_id JOIN municipality ON code = municipality_code
-            WHERE event.id = ?
-            """,
-            [.init(id)]
-        ) { row in
-            var coordinate: Coordinate?
-            if let latitude = row.optionalReal(12), let longitude = row.optionalReal(13) {
-                coordinate = Coordinate(latitude: latitude, longitude: longitude)
-            }
-            return IndexRow(
-                name: SearchText.indexed((0..<5).map { row.optionalText($0) }),
-                place: SearchText.indexed((5..<12).map { row.optionalText($0) }),
-                coordinate: coordinate
-            )
-        }
-    }
-
-    private static func index(_ id: Int, _ connection: SQLiteDatabase, adding: Bool) throws {
-        guard let row = try indexRow(id, connection) else { return }
-        guard adding else {
-            try connection.run(
-                "INSERT INTO event_search (event_search, rowid, name, place, body) VALUES ('delete', ?, ?, ?, '')",
-                [.init(id), .text(row.name), .text(row.place)]
-            )
-            try connection.run("DELETE FROM event_position WHERE id = ?", [.init(id)])
-            return
-        }
-        try connection.run(
-            "INSERT INTO event_search (rowid, name, place, body) VALUES (?, ?, ?, '')",
-            [.init(id), .text(row.name), .text(row.place)]
-        )
-        guard let coordinate = row.coordinate else { return }
-        let latitude = SQLiteValue.real(coordinate.latitude)
-        let longitude = SQLiteValue.real(coordinate.longitude)
-        try connection.run(
-            "INSERT INTO event_position VALUES (?, ?, ?, ?, ?)", [.init(id), latitude, latitude, longitude, longitude]
-        )
     }
 
     private static func write(_ change: Delta.Change, to table: String, _ connection: SQLiteDatabase) throws {

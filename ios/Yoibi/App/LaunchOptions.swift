@@ -70,7 +70,7 @@ struct LaunchOptions {
 
 enum AppConfiguration {
     static var server: URL? {
-        text("YoibiServerURL").flatMap { URL(string: $0) }
+        text("YoibiServerHost").flatMap { URL(string: "https://\($0)") }
     }
 
     static var sharesPhotos: Bool { text("YoibiPhotoSharing") == "YES" }

@@ -5,16 +5,19 @@ struct EventPage: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
     @Environment(\.dismiss) private var dismiss
-    let event: Int
+    @Environment(\.accessibilityReduceMotion) private var reducesMotion
+    let occurrence: Int
+    @State private var page = UUID()
+    @State private var jumps = 0
     @State private var detail: EventDetail?
     @State private var isMissing = false
     @State private var sheet: EventSheet?
     @State private var picture = 0
 
     var body: some View {
-        ScreenScroll {
+        ScreenScroll(jumps: jumps) {
             if let detail {
-                EventContent(detail: detail, picture: $picture, sheet: $sheet)
+                EventContent(detail: detail, picture: $picture, sheet: $sheet, show: show)
             } else if isMissing {
                 Text(language("この行事は見つかりませんでした。", "This event could not be found."))
                     .foregroundStyle(Color.ink).padding(16).padding(.top, 140)
@@ -31,8 +34,8 @@ struct EventPage: View {
                 .padding(.leading, 16).padding(.top, 4)
         }
         .task(id: model.snapshot, load)
-        .onAppear { model.isNight = isNight }
-        .onDisappear { model.isNight = false }
+        .onAppear { model.setNight(isNight, page: page) }
+        .onDisappear { model.setNight(false, page: page) }
         .sheet(item: $sheet) { sheet in
             if let detail { EventSheetView(sheet: sheet, detail: detail) }
         }
@@ -40,10 +43,17 @@ struct EventPage: View {
 
     private var isNight: Bool { detail?.summary.type == .fireworks }
 
+    private func show(_ index: Int) {
+        withAnimation(reducesMotion ? nil : .snappy) { picture = index }
+        jumps += 1
+    }
+
     @Sendable private func load() async {
-        detail = try? await model.library.detail(of: event, on: model.today)
-        isMissing = detail == nil
-        model.isNight = isNight
+        let found = try? await model.library.detail(of: occurrence)
+        guard !Task.isCancelled else { return }
+        detail = found
+        isMissing = found == nil
+        model.setNight(isNight, page: page)
         guard sheet == nil, let screen = model.options.screen else { return }
         switch screen {
         case .basis: sheet = .basis
@@ -108,6 +118,7 @@ struct EventContent: View {
     let detail: EventDetail
     @Binding var picture: Int
     @Binding var sheet: EventSheet?
+    let show: (Int) -> Void
 
     private var event: EventSummary { detail.summary }
 
@@ -117,7 +128,7 @@ struct EventContent: View {
             VStack(alignment: .leading, spacing: 18) {
                 EventTitle(event: event, today: model.today) { sheet = .platinum }
                 EventDateBlock(detail: detail, today: model.today) { sheet = .basis }
-                if event.state != .cancelled { DirectionsButton(event: event) }
+                if event.state != .cancelled || event.officialURL != nil { EventActions(event: event) }
                 EventFacts(detail: detail, today: model.today)
                 EventStorySections(detail: detail)
                 if model.options.sharesPhotos { SendPhotoCard(type: event.type) { sheet = .send } }
@@ -125,7 +136,7 @@ struct EventContent: View {
                 UnknownFacts(detail: detail)
                 AdSlot(size: .page).padding(.vertical, 2)
                 EventSources(detail: detail, today: model.today)
-                EventPhotoCredits(detail: detail, picture: $picture, sheet: $sheet)
+                EventPhotoCredits(detail: detail, show: show, sheet: $sheet)
             }
             .padding(.horizontal, 16).padding(.top, 16).padding(.bottom, 40)
         }

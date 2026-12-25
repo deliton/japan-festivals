@@ -108,10 +108,22 @@ struct EventDateBlock: View {
                 Text(language("\(start.year)年", "\(String(start.year))")).font(.subheadline.weight(.bold))
             }
             switch event.state {
-            case .confirmed: Button(action: explain) { StatusPill(state: .confirmed) }.buttonStyle(PressableStyle())
+            case .confirmed:
+                Button(action: explain) {
+                    StatusPill(state: .confirmed).frame(minWidth: 44, minHeight: 44).contentShape(.rect)
+                }
+                .buttonStyle(PressableStyle())
             case .cancelled: box
             default: Button(action: explain) { box }.buttonStyle(PressableStyle())
             }
+        }
+    }
+
+    private var surface: Color {
+        switch event.state {
+        case .cancelled: .sunk
+        case .uncertain: .clear
+        default: .surface
         }
     }
 
@@ -136,7 +148,7 @@ struct EventDateBlock: View {
         .foregroundStyle(event.state.textColor)
         .padding(.horizontal, 14).padding(.vertical, 12)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(event.state == .cancelled ? Color.sunk : Color.surface, in: .rect(cornerRadius: 10))
+        .background(surface, in: .rect(cornerRadius: 10))
         .background { StatusFrame(state: event.state, shape: RoundedRectangle(cornerRadius: 10)) }
         .overlay {
             if event.state != .uncertain {
@@ -146,21 +158,38 @@ struct EventDateBlock: View {
     }
 }
 
-struct DirectionsButton: View {
+struct EventActions: View {
     @Environment(\.language) private var language
     @Environment(\.openURL) private var openURL
     let event: EventSummary
 
     var body: some View {
-        Button(action: open) { IconLabel(icon: .directions, text: language("経路", "Directions")) }
-            .buttonStyle(PrimaryButtonStyle())
-        if event.place.precision.isApproximate {
-            Text(language("地図の位置はおおよそです。", "The position on the map is approximate.")).font(.footnote)
-                .foregroundStyle(Color.inkSecondary)
+        VStack(alignment: .leading, spacing: 10) {
+            AdaptiveStack(spacing: 8) {
+                if event.state != .cancelled {
+                    Button(action: showDirections) {
+                        IconLabel(icon: .directions, text: language("経路", "Directions"))
+                    }
+                    .buttonStyle(PrimaryButtonStyle())
+                }
+                if let site = event.officialURL {
+                    Button {
+                        openURL(site)
+                    } label: {
+                        IconLabel(icon: .globe, text: language("公式サイト", "Official site"))
+                    }
+                    .buttonStyle(SecondaryButtonStyle())
+                    .accessibilityAddTraits(.isLink)
+                }
+            }
+            if event.state != .cancelled, event.place.coordinate != nil, event.place.precision.isApproximate {
+                Text(language("地図の位置はおおよそです。", "The position on the map is approximate.")).font(.footnote)
+                    .foregroundStyle(Color.inkSecondary)
+            }
         }
     }
 
-    private func open() {
+    private func showDirections() {
         var address = URLComponents(string: "https://maps.apple.com/")
         address?.queryItems = [URLQueryItem(name: "daddr", value: destination)]
         if let url = address?.url { openURL(url) }
@@ -171,6 +200,7 @@ struct DirectionsButton: View {
         if let coordinate = place.coordinate, !place.precision.isApproximate {
             return "\(coordinate.latitude),\(coordinate.longitude)"
         }
-        return "\(place.nameJa) \(place.prefectureJa)\(place.cityJa)\(place.addressJa ?? "")"
+        let address = place.addressJa.flatMap { $0 == place.nameJa ? nil : $0 } ?? place.townJa ?? ""
+        return "\(place.nameJa) \(place.prefectureJa)\(place.cityJa)\(address)"
     }
 }

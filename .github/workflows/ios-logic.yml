@@ -1,0 +1,31 @@
+name: iPhone app logic
+
+on:
+  pull_request:
+    paths:
+      - ios/YoibiCore/**
+      - ios/scripts/test_core.sh
+      - scripts/data/**
+      - data/search-cases.json
+      - .github/workflows/ios-logic.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-logic-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  core:
+    name: App logic tests
+    runs-on: ubuntu-24.04
+    container: swift:6.1-noble
+    timeout-minutes: 15
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: apt-get update && apt-get install --yes --no-install-recommends libsqlite3-dev python3 zlib1g-dev
+      - run: ios/scripts/test_core.sh

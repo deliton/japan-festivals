@@ -41,7 +41,8 @@ enum Fixture {
             titleEn: "Autumn Festival", highlightJa: nil, type: draft.type, hasFireworks: draft.type == .fireworks,
             category: "shrine", scale: draft.scale, motif: draft.motif, isPlatinum: draft.isPlatinum,
             place: place(coordinate), year: first?.year ?? draft.year, start: first,
-            end: draft.end.flatMap { Day($0) } ?? first, month: first?.month ?? draft.month, state: state, photo: nil
+            end: draft.end.flatMap { Day($0) } ?? first, month: first?.month ?? draft.month, state: state, photo: nil,
+            officialURL: nil
         )
     }
 
@@ -60,7 +61,8 @@ enum Fixture {
     private static func place(_ coordinate: Coordinate?) -> EventPlace {
         EventPlace(
             id: 1, nameJa: "見本神社", nameEn: "Mihon Shrine", reading: nil, kind: .shrine, addressJa: "見本町1丁目2-3",
-            townEn: "Mihoncho 1", cityJa: "明石市", cityEn: "Akashi", prefectureJa: "兵庫県", prefectureEn: "Hyogo",
+            townJa: "見本町一丁目", townEn: "Mihoncho 1", cityJa: "明石市", cityEn: "Akashi", prefectureJa: "兵庫県",
+            prefectureEn: "Hyogo",
             coordinate: coordinate, precision: coordinate == nil ? .unknown : .point
         )
     }

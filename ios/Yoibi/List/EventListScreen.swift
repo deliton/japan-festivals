@@ -60,7 +60,7 @@ struct EventListScreen: View {
 
     private var request: FeedRequest {
         FeedRequest(
-            snapshot: model.snapshot, filter: model.activeFilter, places: model.places, today: model.today,
+            snapshot: model.snapshot, filter: model.shownFilter, places: model.places, today: model.today,
             sort: model.sort
         )
     }

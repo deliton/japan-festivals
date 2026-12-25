@@ -26,8 +26,8 @@ actor EventLibrary {
         return EventSnapshot(revision: revision, events: try database.summaries(), version: try database.version())
     }
 
-    func detail(of event: Int, on today: Day) throws -> EventDetail? {
-        try open().detail(of: event, on: today)
+    func detail(of occurrence: Int) throws -> EventDetail? {
+        try open().detail(of: occurrence)
     }
 
     func photoCredits() throws -> [PhotoCredit] {

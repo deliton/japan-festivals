@@ -86,7 +86,7 @@ struct SourceLine: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
             if let url = source.url {
-                Link(destination: url) { Text(name).underline().multilineTextAlignment(.leading) }
+                CreditLink(title: name, url: url)
             } else {
                 Text(name)
             }
@@ -122,14 +122,21 @@ struct PrivacyPage: View {
                 "Your places, filter chips and language are saved only on this iPhone."
             ),
             language(
-                "現在地は、ボタンを押したときだけ確認します。"
-                    + "場所の名前を調べるために、位置や検索した言葉がAppleのマップに送られます。",
-                "Your location is read only when you press the button. To look up place names, your position or the "
-                    + "words you search for are sent to Apple Maps."
+                "現在地は、ボタンを押したときだけ確認し、近くの祭りを優先して表示するために使います。"
+                    + "場所の名前を調べるために、位置や検索した言葉がAppleのマップに送られます。よいびには何も送りません。",
+                "Your location is read only when you press the button, and is used to show festivals near you first. "
+                    + "To look up place names, your position or the words you search for are sent to Apple Maps. "
+                    + "Nothing is sent to Yoibi."
             ),
             language(
                 "写真は、公開元のサイトから直接読み込みます。読み込むときに、公開元に通信の記録が残ることがあります。",
                 "Photos load directly from the site that publishes them. That site may keep a record of the request."
+            ),
+            language(
+                "写真を送る機能は、まだ始まっていません。よいびが読めるのは、iOSの選択画面であなたが選んだ写真だけです。"
+                    + "今の版では、選んだ写真もこのiPhoneの外には送られません。",
+                "Sending photos is not open yet. Yoibi can read only the photos you choose in the iOS picker. In this "
+                    + "version, even those are not sent anywhere."
             ),
         ]
     }

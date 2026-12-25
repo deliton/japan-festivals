@@ -91,7 +91,7 @@ struct NextEventCard: View {
     private var text: EventText { EventText(language: language, today: today) }
 
     var body: some View {
-        NavigationLink(value: Route.event(ranked.event.eventID)) {
+        NavigationLink(value: Route.event(ranked.event.id)) {
             VStack(alignment: .leading, spacing: 8) {
                 PosterDate(event: ranked.event, size: 40, unitSize: 15)
                 Text(text.name(ranked.event)).font(.zenBlack(17))

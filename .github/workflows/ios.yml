@@ -16,19 +16,6 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  core:
-    name: App logic tests
-    runs-on: ubuntu-24.04
-    container: swift:6.1-noble
-    timeout-minutes: 15
-    steps:
-      - name: Checkout 7.0.1
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          persist-credentials: false
-      - run: apt-get update && apt-get install --yes --no-install-recommends libsqlite3-dev zlib1g-dev
-      - run: ios/scripts/test_core.sh
-
   build:
     name: Build and screens
     runs-on: macos-15
@@ -41,8 +28,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - run: python3 scripts/data/build.py
       - run: python3 ios/scripts/sample_db.py --source db/yoibi.sqlite --out ios/build/sample.sqlite
-      - run: ios/scripts/build_simulator.sh "$PWD/ios/build/sample.sqlite"
+      - run: ios/scripts/build_app.sh simulator ios/build/sample.sqlite
+      - run: ios/scripts/build_app.sh device db/yoibi.sqlite
       - if: env.SCREENS == 'true'
         run: ios/scripts/screens.sh ios/build/screens
       - if: env.SCREENS == 'true'

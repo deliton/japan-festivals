@@ -34,7 +34,7 @@ final class AppModel {
     var needsOnboarding: Bool
     var tab = Tab.list
     var calendarDay: Day?
-    var isNight = false
+    private var nightPage: UUID?
     var filter = FilterState()
     var places: [SavedPlace] { didSet { preferences.places = places } }
     var chips: [FilterChip] { didSet { preferences.chips = chips } }
@@ -62,9 +62,11 @@ final class AppModel {
 
     var language: Language { languageChoice.resolved(preferred: Locale.preferredLanguages) }
     var events: [EventSummary] { snapshot?.events ?? [] }
-    var activeFilter: EventFilter { filter.effective(chips) }
+    var activeFilter: EventFilter { filter.effective(chips).resolved(for: places) }
     var isFiltering: Bool { activeFilter != .plain }
+    var isNight: Bool { nightPage != nil }
     var showsAdverts: Bool { !store.isAdFree && options.showsAdFrames }
+    var offersAdFree: Bool { store.isAdFree || options.showsAdFrames }
 
     func start() async {
         await load()
@@ -83,15 +85,29 @@ final class AppModel {
         }
     }
 
+    func becomeActive() async {
+        if isLocationDenied, !options.isLocationDenied { isLocationDenied = finder.isDenied }
+        guard phase == .ready else { return }
+        await refresh()
+    }
+
     func refresh() async {
         today = options.today ?? Day(Date())
-        isChecking = options.isChecking
+        if options.isChecking { isChecking = true }
         guard let server = AppConfiguration.server, isOnline, !isChecking else { return }
         isChecking = true
         defer { isChecking = false }
         guard let result = try? await library.update(from: server) else { return }
         needsNewerApp = result == .needsNewerApp
         if result == .updated { await load() }
+    }
+
+    func setNight(_ isNight: Bool, page: UUID) {
+        if isNight {
+            nightPage = page
+        } else if nightPage == page {
+            nightPage = nil
+        }
     }
 
     func finishOnboarding(_ outcome: OnboardingOutcome) {

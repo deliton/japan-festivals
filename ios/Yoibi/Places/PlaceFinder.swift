@@ -11,6 +11,11 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
 
     nonisolated init() {}
 
+    var isDenied: Bool {
+        let status = CLLocationManager().authorizationStatus
+        return status == .denied || status == .restricted
+    }
+
     func places(matching query: String, language: Language) async throws -> [PlaceResult] {
         let request = MKLocalSearch.Request()
         request.naturalLanguageQuery = query
@@ -45,7 +50,7 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         )
     }
 
-    private func currentLocation() async throws -> CLLocation {
+    func currentLocation() async throws -> CLLocation {
         let session = CLServiceSession(authorization: .whenInUse)
         defer { session.invalidate() }
         do {

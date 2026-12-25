@@ -44,6 +44,26 @@ enum PhotoSharingError: Error {
     case notConnected
 }
 
+enum SharingStep {
+    case editing
+    case sending
+    case sent
+    case failed
+    case closed
+
+    @MainActor
+    static func after(_ send: @MainActor () async throws -> Void) async -> SharingStep {
+        do {
+            try await send()
+            return .sent
+        } catch PhotoSharingError.notConnected {
+            return .closed
+        } catch {
+            return .failed
+        }
+    }
+}
+
 protocol PhotoSharing: Sendable {
     func send(_ submission: PhotoSubmission) async throws
     func report(_ photo: Int, reason: PhotoReport) async throws

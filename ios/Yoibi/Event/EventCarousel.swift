@@ -4,6 +4,7 @@ import YoibiCore
 struct EventCarousel: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.accessibilityReduceMotion) private var reducesMotion
     let detail: EventDetail
     @Binding var selection: Int
     @Binding var sheet: EventSheet?
@@ -34,8 +35,9 @@ struct EventCarousel: View {
 
     @ViewBuilder private func page(_ index: Int) -> some View {
         if index < photos.count {
-            RemotePhoto(url: photos[index].url, fills: photos[index].isCropped) {
-                CoverView(art: CoverArt(detail.summary))
+            let photo = photos[index]
+            RemotePhoto(url: photo.url, focus: photo.focus, fills: photo.isCropped || photo.focus != nil) {
+                Color.sunk
             }
         } else {
             CoverView(art: CoverArt(detail.summary))
@@ -60,7 +62,7 @@ struct EventCarousel: View {
             HStack(spacing: 8) {
                 ForEach(0..<pages, id: \.self) { index in
                     Button {
-                        withAnimation(.snappy) { selection = index }
+                        withAnimation(reducesMotion ? nil : .snappy) { selection = index }
                     } label: {
                         page(index).frame(width: 82, height: 61.5).clipShape(.rect(cornerRadius: 8))
                             .padding(3)

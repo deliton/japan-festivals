@@ -19,7 +19,7 @@ struct RoutedStack<Content: View>: View {
         NavigationStack(path: $path) {
             content.navigationDestination(for: Route.self) { route in
                 switch route {
-                case .event(let id): EventPage(event: id)
+                case .event(let id): EventPage(occurrence: id)
                 case .settings: SettingsPage()
                 case .places: PlacesPage()
                 case .chips: ChipsPage()

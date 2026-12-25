@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if [ -n "${YOIBI_DATABASE:-}" ]; then
+    YOIBI_DATABASE="$(cd "$(dirname "$YOIBI_DATABASE")" && pwd)/$(basename "$YOIBI_DATABASE")"
+fi
 repository="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 cd "$repository/ios"
 mkdir -p build
@@ -14,13 +17,11 @@ command -v xcodebuild >/dev/null || stop "Xcode is not installed"
 xcrun devicectl list devices --json-output build/devices.json >/dev/null || stop "Xcode could not list the devices"
 phone="$(python3 scripts/pick_iphone.py build/devices.json)" || exit 1
 
-team="${YOIBI_TEAM:-}"
-if [ -z "$team" ]; then
+teams="${YOIBI_TEAM:-}"
+if [ -z "$teams" ]; then
     certificates="$(security find-certificate -a -c "Apple Development" -p 2>/dev/null || true)"
-    subject="$(openssl x509 -noout -subject -nameopt multiline <<<"$certificates" 2>/dev/null || true)"
-    team="$(sed -n 's/^ *organizationalUnitName *= *//p' <<<"$subject" | head -1)"
+    teams="$(python3 scripts/signing_teams.py <<<"$certificates")" || exit 1
 fi
-[ -n "$team" ] || stop "no Apple Development certificate found. Sign in to Xcode, or set YOIBI_TEAM to the team ID"
 
 if [ -z "${YOIBI_DATABASE:-}" ]; then
     YOIBI_DATABASE="$repository/db/yoibi.sqlite"
@@ -28,15 +29,24 @@ if [ -z "${YOIBI_DATABASE:-}" ]; then
 fi
 [ -f "$YOIBI_DATABASE" ] || stop "the event database is missing at $YOIBI_DATABASE"
 
-echo "Building Yoibi for the iPhone with team $team"
-xcodebuild build \
-    -project Yoibi.xcodeproj -scheme Yoibi -configuration Release \
-    -destination "id=$phone" -derivedDataPath build/iphone -allowProvisioningUpdates \
-    DEVELOPMENT_TEAM="$team" YOIBI_DATABASE="$YOIBI_DATABASE" ${YOIBI_BUNDLE_ID:+YOIBI_BUNDLE_ID="$YOIBI_BUNDLE_ID"} \
-    >build/iphone.log 2>&1 || {
-    grep -E "error: " build/iphone.log | sort -u | head -20 >&2
-    stop "the build failed, the whole log is in ios/build/iphone.log"
+build() {
+    echo "Building Yoibi for the iPhone with team $1"
+    xcodebuild build \
+        -project Yoibi.xcodeproj -scheme Yoibi -configuration Release \
+        -destination "id=$phone" -derivedDataPath build/iphone -allowProvisioningUpdates \
+        DEVELOPMENT_TEAM="$1" YOIBI_DATABASE="$YOIBI_DATABASE" \
+        ${YOIBI_BUNDLE_ID:+YOIBI_BUNDLE_ID="$YOIBI_BUNDLE_ID"} >build/iphone.log 2>&1
 }
+
+built=""
+for team in $teams; do
+    if build "$team"; then
+        built="$team"
+        break
+    fi
+    { grep -E "error: " build/iphone.log || true; } | sort -u | sed -n 1,20p >&2
+done
+[ -n "$built" ] || stop "the build failed, the whole log is in ios/build/iphone.log"
 
 app="build/iphone/Build/Products/Release-iphoneos/Yoibi.app"
 bundle="$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$app/Info.plist")"

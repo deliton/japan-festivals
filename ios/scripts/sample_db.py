@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import hashlib
 import json
 import shutil
 import sqlite3
@@ -11,6 +12,8 @@ COUNTS = [2, 5, 10, 0, 1, 1, 2, 6, 38, 12, 23, 2, 0, 2, 6, 11, 25, 4, 2, 0, 0, 1
 AKASHI = (34.6491, 134.9932)
 MOTIFS = ["mikoshi", "danjiri", "futon_daiko", "lion_dance", "sea_procession", "lantern", "kagura", "general"]
 TOWNS = [("見本東町", "Mihon Higashimachi"), ("見本西町", "Mihon Nishimachi"), ("見本浜", "Mihonhama")]
+CITY = "99001"
+FAR_CITIES = ("99002", "99003")
 KANJI = "一二三四五六七八九"
 
 STORY = {
@@ -44,9 +47,9 @@ class Sample:
             name_ja=name[0],
             name_en=name[1],
             kind=place.get("kind", "shrine"),
-            municipality_code=place.get("city", "28203"),
-            address_ja=place.get("town", TOWNS[number % 3])[0],
-            town_en=place.get("town", TOWNS[number % 3])[1],
+            municipality_code=place.get("city", CITY),
+            town_ja=TOWNS[number % 3][0],
+            town_en=TOWNS[number % 3][1],
             lat=place["lat"],
             lon=place["lon"],
             position_precision=place.get("precision", "point"),
@@ -68,9 +71,23 @@ class Sample:
 
     def story(self, event: int) -> None:
         for language, text in STORY.items():
+            content = json.dumps(text, ensure_ascii=False).encode()
             packer = zlib.compressobj(9, zlib.DEFLATED, -15)
-            packed = packer.compress(json.dumps(text, ensure_ascii=False).encode()) + packer.flush()
-            self.add("event_text", event_id=event, lang=language, content=packed, licence="CC0-1.0")
+            packed = packer.compress(content) + packer.flush()
+            self.add(
+                "event_text",
+                event_id=event,
+                lang=language,
+                history_subject="festival",
+                content=packed,
+                content_sha256=hashlib.sha256(content).hexdigest(),
+                origin="own",
+                licence="own",
+            )
+
+    def facts(self, event: int, facts: dict[str, tuple[str, str]]) -> None:
+        for key, value in facts.items():
+            self.add("event_fact", event_id=event, key=key, value_ja=value[0], value_en=value[1], source_id="sample")
 
     def rule(self, event: int, **values: object) -> None:
         self.add("rule", event_id=event, stability="matched_recent_year", **values)
@@ -106,7 +123,7 @@ def confirmed(sample: Sample) -> None:
     event = sample.event(
         ("見本港", "Mihon Harbour"),
         {"start_date": "2027-10-16", "end_date": "2027-10-16", "month": 10, "state": "confirmed"},
-        {"lat": 34.6817, "lon": 135.1883, "kind": "venue", "city": "28110", "precision": "venue"},
+        {"lat": 34.6817, "lon": 135.1883, "kind": "venue", "city": CITY, "precision": "venue"},
         name_ja="見本みなと花火大会",
         name_en="Mihon Harbour Fireworks",
         title_ja="花火大会",
@@ -116,8 +133,17 @@ def confirmed(sample: Sample) -> None:
         has_fireworks=1,
         scale="regional",
         motif="fireworks",
+        official_url="https://example.com/",
     )
     sample.story(event)
+    sample.facts(
+        event,
+        {
+            "launch_time": ("19:30から20:20（見本）", "7:30 to 8:20 pm (sample)"),
+            "shells": ("約5000発（見本）", "About 5,000 (sample)"),
+            "viewing_areas": ("見本港の芝生広場", "The lawn at Mihon Harbour"),
+        },
+    )
     sample.rule(event, kind="nth_weekday", month=10, nth=3, weekday=5, length=1, basis="announcement")
 
 
@@ -125,7 +151,7 @@ def platinum(sample: Sample) -> None:
     event = sample.event(
         ("見本八幡宮", "Mihon Hachimangu"),
         {"start_date": "2027-10-09", "end_date": "2027-10-10", "month": 10, "state": "expected"},
-        {"lat": 36.1461, "lon": 137.2522, "city": "21203", "precision": "town"},
+        {"lat": 36.1461, "lon": 137.2522, "city": FAR_CITIES[0], "precision": "town"},
         name_ja="見本の大祭",
         name_en="Great Festival of Mihon",
         scale="national",
@@ -151,7 +177,7 @@ def undated(sample: Sample) -> None:
     sample.event(
         ("見本川", "Mihon River"),
         {"start_date": None, "end_date": None, "month": 11, "state": "month_only"},
-        {"lat": 36.0836, "lon": 140.2042, "kind": "venue", "city": "08203", "precision": "town"},
+        {"lat": 36.0836, "lon": 140.2042, "kind": "venue", "city": FAR_CITIES[1], "precision": "town"},
         name_ja="見本全国花火競技大会",
         name_en="Mihon National Fireworks Competition",
         title_ja=None,
@@ -185,6 +211,10 @@ def detailed(sample: Sample) -> None:
         motif="futon_daiko",
     )
     sample.story(event)
+    sample.facts(event, {"stalls": ("屋台あり（見本）", "Food stalls (sample)")})
+    sample.db.execute(
+        "UPDATE occurrence SET alternative_start = '2027-10-16', alternative_end = '2027-10-17' WHERE id = ?", (event,)
+    )
     sample.rule(event, kind="weekend_of_nth_sunday", month=10, nth=2, length=2, basis="shrine")
     sample.past(event, ["2026-10-11", "2023-10-08", "2016-10-09", "2015-10-11"])
     spot = {"lat": 34.6606, "lon": 134.9832}
@@ -201,9 +231,11 @@ def main() -> None:
     chosen.out.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(chosen.source, chosen.out)
     sample = Sample(chosen.out)
+    sample.add("source", id="sample", name_ja="見本の出典", name_en="Sample source", terms="CC0")
     for code, prefecture, city in (
-        ("21203", ("岐阜県", "Gifu"), ("見本市", "Mihon")),
-        ("08203", ("茨城県", "Ibaraki"), ("見本市", "Mihon")),
+        (CITY, ("兵庫県", "Hyogo"), ("見本市", "Mihon")),
+        (FAR_CITIES[0], ("岐阜県", "Gifu"), ("見本山市", "Mihonyama")),
+        (FAR_CITIES[1], ("茨城県", "Ibaraki"), ("見本川市", "Mihongawa")),
     ):
         sample.add(
             "municipality",
@@ -215,7 +247,7 @@ def main() -> None:
         )
     for fill in (detailed, platinum, confirmed, undated, cancelled, neighbourhood):
         fill(sample)
-    sample.db.execute("UPDATE meta SET value = '2027100301' WHERE key = 'data_version'")
+    sample.db.execute("UPDATE meta SET value = ? WHERE key = 'updated_on'", (CHECKED,))
     sample.db.execute("UPDATE meta SET value = 'ios screens' WHERE key = 'synthetic'")
     sample.db.commit()
     print(sample.db.execute("SELECT count(*) FROM event").fetchone()[0], "events in", chosen.out)

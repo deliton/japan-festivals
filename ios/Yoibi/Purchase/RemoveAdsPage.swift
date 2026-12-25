@@ -6,11 +6,40 @@ struct RemoveAdsPage: View {
     @Environment(\.language) private var language
     @Environment(\.dismiss) private var dismiss
 
+    @State private var restoration: AdFreeStore.Restoration?
+    @State private var isRestoring = false
+
     private var store: AdFreeStore { model.store }
 
     var body: some View {
         PageScaffold(title: language("広告を非表示にする", "Remove ads")) {
-            if store.isAdFree { bought } else { offer }
+            if store.isAdFree {
+                bought
+            } else {
+                if model.offersAdFree { offer } else { noAds }
+                restoreButton
+            }
+        }
+    }
+
+    private var noAds: some View {
+        TextBlock(text: language("この版のよいびに広告はありません。", "This version of Yoibi has no ads."))
+    }
+
+    @ViewBuilder private var restoreButton: some View {
+        Button(language("購入を復元", "Restore purchase"), action: restore)
+            .buttonStyle(SecondaryButtonStyle()).disabled(isRestoring)
+        if let restoration {
+            Text(restoration.title(language)).font(.subheadline).lineSpacing(4)
+        }
+    }
+
+    private func restore() {
+        isRestoring = true
+        restoration = nil
+        Task {
+            restoration = await store.restore()
+            isRestoring = false
         }
     }
 
@@ -31,13 +60,11 @@ struct RemoveAdsPage: View {
         if let price = store.price {
             Button(language("広告を非表示にする（\(price)）", "Remove ads (\(price))")) { Task { await store.buy() } }
                 .buttonStyle(PrimaryButtonStyle())
-                .disabled(store.state == .buying || store.state == .pending)
+                .disabled(store.state == .buying)
         } else if store.state == .unavailable {
             Button(language("もう一度読み込む", "Try again")) { Task { await store.loadProduct() } }
                 .buttonStyle(PrimaryButtonStyle())
         }
-        Button(language("購入を復元", "Restore purchase")) { Task { await store.restore() } }
-            .buttonStyle(SecondaryButtonStyle())
     }
 
     private var bought: some View {
@@ -56,7 +83,10 @@ struct RemoveAdsPage: View {
         case .loading: language("価格を確認しています", "Checking the price")
         case .unavailable: language("今は購入できません。", "This purchase is not available right now.")
         case .buying: language("購入を処理しています", "Processing the purchase")
-        case .pending: language("承認を待っています。", "Waiting for approval.")
+        case .pending:
+            language(
+                "承認を待っています。承認されると、広告が消えます。", "Waiting for approval. The ads go away once it is approved."
+            )
         case .failed: language("購入できませんでした。", "The purchase did not go through.")
         }
     }

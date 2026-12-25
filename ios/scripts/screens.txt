@@ -18,13 +18,13 @@ event-platinum|light|large|4|-screen event -event 900004
 event-fireworks|light|large|4|-screen event -event 900005
 event-month-only|light|large|4|-screen event -event 900006
 event-cancelled|light|large|4|-screen event -event 900007
-event-photo|light|large|7|-screen event -event 1012 -today 2027-01-02
-event-photo-credits|light|large|7|-screen event -event 1012 -today 2027-01-02 -scroll 1400
+event-photo|light|large|7|-screen event -event 1205020270 -today 2027-01-02
+event-photo-credits|light|large|7|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
 event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en
 basis|light|large|5|-screen basis -event 900001
 platinum|light|large|5|-screen platinum -event 900004
 send|light|large|5|-screen send -event 900001 -photoSharing YES
-report|light|large|7|-screen report -event 1012 -today 2027-01-02 -photoSharing YES
+report|light|large|7|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
 calendar|light|large|5|-screen calendar
 calendar-dark|dark|large|5|-screen calendar
 calendar-day|light|large|5|-screen calendar -day 2027-10-10 -scroll 500

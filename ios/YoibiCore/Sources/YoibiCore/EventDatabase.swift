@@ -1,7 +1,7 @@
 import Foundation
 
 public final class EventDatabase {
-    public static let supportedSchemas: ClosedRange<Int> = 1...2
+    public static let schema = 2
     private let connection: SQLiteDatabase
 
     public init(url: URL) throws {
@@ -13,7 +13,7 @@ public final class EventDatabase {
         return DataVersion(
             schema: Int(values["schema_version"] ?? "") ?? 0,
             contentHash: values["content_sha256"] ?? "",
-            updatedOn: values["updated_on"].flatMap { Day($0) } ?? DatabaseMeta.day(of: values["data_version"])
+            updatedOn: values["updated_on"].flatMap { Day($0) }
         )
     }
 
@@ -22,14 +22,17 @@ public final class EventDatabase {
         return try connection.rows("\(Self.summary) ORDER BY occurrence.id") { Self.summary(from: $0, photos: photos) }
     }
 
-    public func detail(of event: Int, on today: Day) throws -> EventDetail? {
+    public func detail(of occurrence: Int) throws -> EventDetail? {
+        let event = try connection.first(
+            "SELECT event_id FROM occurrence WHERE id = ?", [.init(occurrence)]
+        ) { $0.integer(0) }
+        guard let event else { return nil }
         let photos = try cardPhotos(event: event)
-        let editions = try connection.rows(
-            "\(Self.summary) WHERE event.id = ? ORDER BY year, start_date", [.init(event)]
-        ) {
+        let current = try connection.first("\(Self.summary) WHERE occurrence.id = ?", [.init(occurrence)]) {
             Self.summary(from: $0, photos: photos)
         }
-        guard let current = editions.first(where: { !$0.isOver(on: today) }) ?? editions.last else { return nil }
+        guard let current else { return nil }
+        let dates = try dates(of: occurrence)
         return EventDetail(
             summary: current,
             rule: try rule(of: event),
@@ -38,7 +41,9 @@ public final class EventDatabase {
             stories: try stories(of: event),
             photos: try photosOf(event: event),
             platinum: try platinum(of: event),
-            checkedOn: try checkedOn(current.id)
+            facts: try facts(of: event),
+            alternative: dates.alternative,
+            checkedOn: dates.checkedOn
         )
     }
 
@@ -59,7 +64,7 @@ public final class EventDatabase {
             """
         ) { row in
             Self.photo(from: row).map {
-                PhotoCredit(photo: $0, eventNameJa: row.text(15), eventNameEn: row.optionalText(16))
+                PhotoCredit(photo: $0, eventNameJa: row.text(19), eventNameEn: row.optionalText(20))
             }
         }.compactMap { $0 }
     }
@@ -77,7 +82,7 @@ public final class EventDatabase {
         var found: [Int: CardPhoto] = [:]
         try connection.forEach(
             """
-            SELECT event_id, url, kind FROM event_image JOIN image ON image.id = image_id
+            SELECT event_id, url, kind, focus_x, focus_y FROM event_image JOIN image ON image.id = image_id
             WHERE kind <> 'illustration' \(event == nil ? "" : "AND event_id = ?")
             ORDER BY instr('event organiser visitor place', kind), image.id
             """,
@@ -86,7 +91,7 @@ public final class EventDatabase {
             let id = row.integer(0)
             guard found[id] == nil, let url = URL(string: row.text(1)), let kind = PhotoKind(rawValue: row.text(2))
             else { return }
-            found[id] = CardPhoto(url: url, kind: kind)
+            found[id] = CardPhoto(url: url, kind: kind, focus: Self.focus(from: row, at: 3))
         }
         return found
     }
@@ -137,13 +142,21 @@ public final class EventDatabase {
     private func stories(of event: Int) throws -> [Language: EventStory] {
         var stories: [Language: EventStory] = [:]
         try connection.forEach(
-            "SELECT lang, history_subject, content, licence FROM event_text WHERE event_id = ?", [.init(event)]
+            """
+            SELECT lang, history_subject, content, licence, origin, source_name, source_url, licence_url
+            FROM event_text WHERE event_id = ?
+            """,
+            [.init(event)]
         ) { row in
             guard let language = Language(rawValue: row.text(0)) else { return }
             let packed = try JSONDecoder().decode(PackedStory.self, from: Inflate.raw(row.blob(2)))
             stories[language] = EventStory(
                 about: packed.about, history: packed.history, isAboutPlace: row.optionalText(1) == "place",
-                licence: row.text(3)
+                credit: StoryCredit(
+                    origin: StoryCredit.Origin(rawValue: row.text(4)) ?? .copied, sourceName: row.optionalText(5),
+                    sourceURL: row.optionalText(6).flatMap { URL(string: $0) }, licence: row.text(3),
+                    licenceURL: row.optionalText(7).flatMap { URL(string: $0) }
+                )
             )
         }
         return stories
@@ -172,9 +185,34 @@ public final class EventDatabase {
             }
         }.compactMap { $0 }
     }
+}
 
-    private func checkedOn(_ occurrence: Int) throws -> Day? {
-        try connection.first("SELECT checked_on FROM occurrence WHERE id = ?", [.init(occurrence)]) { $0.text(0) }
-            .flatMap { Day($0) }
+extension EventDatabase {
+    private func facts(of event: Int) throws -> [EventFact] {
+        try connection.rows(
+            """
+            SELECT key, value_ja, value_en, name_ja, name_en FROM event_fact
+            JOIN source ON source.id = source_id WHERE event_id = ? ORDER BY event_fact.id
+            """,
+            [.init(event)]
+        ) { row in
+            EventFact.Key(rawValue: row.text(0)).map {
+                EventFact(
+                    key: $0, valueJa: row.text(1), valueEn: row.optionalText(2), sourceJa: row.text(3),
+                    sourceEn: row.text(4)
+                )
+            }
+        }.compactMap { $0 }
+    }
+
+    private func dates(of occurrence: Int) throws -> (alternative: ClosedRange<Day>?, checkedOn: Day?) {
+        try connection.first(
+            "SELECT alternative_start, alternative_end, checked_on FROM occurrence WHERE id = ?", [.init(occurrence)]
+        ) { row in
+            let start = row.optionalText(0).flatMap { Day($0) }
+            let end = row.optionalText(1).flatMap { Day($0) } ?? start
+            let range = start.flatMap { first in end.map { min(first, $0)...max(first, $0) } }
+            return (range, Day(row.text(2)))
+        } ?? (nil, nil)
     }
 }

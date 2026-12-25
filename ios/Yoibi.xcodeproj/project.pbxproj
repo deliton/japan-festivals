@@ -380,7 +380,7 @@
 				INFOPLIST_FILE = Yoibi/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "よいび";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Yoibi uses your location only on this iPhone, to fill in a place you choose and to centre the map.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to show festivals near you first. Apple Maps is asked for the name of the place. Nothing is sent to Yoibi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -410,7 +410,7 @@
 				INFOPLIST_FILE = Yoibi/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "よいび";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Yoibi uses your location only on this iPhone, to fill in a place you choose and to centre the map.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to show festivals near you first. Apple Maps is asked for the name of the place. Nothing is sent to Yoibi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

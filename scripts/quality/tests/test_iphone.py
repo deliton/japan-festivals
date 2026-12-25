@@ -16,7 +16,7 @@ STUBS = {
         echo "$*" >>"$STAGE/calls"
         case "$*" in
         list*) cp "$STAGE/phones/$(next list phones)" "$4" ;;
-        *install*) [ "$(next install)" -ge "${INSTALLS_AT:-1}" ] ;;
+        *install*) [ "$(next install)" -ge "${INSTALLS_AT:-1}" ] || { echo "${INSTALL_SAYS:-locked}"; exit 1; } ;;
         *launch*) [ "$(next launch)" -ge "${LAUNCHES_AT:-1}" ] ;;
         esac
     """,
@@ -27,6 +27,7 @@ STUBS = {
     "xcodebuild": """
         echo "$*" >>"$STAGE/calls"
         [ -z "${BUILD_FAILS:-}" ] || { echo "a.swift:1:1: error: no"; exit 65; }
+        [ "$(next build)" -ge "${BUILDS_AT:-1}" ] || { echo "error: $BUILD_SAYS"; exit 70; }
     """,
     "security": "exit 44",
     "open": 'echo "open $*" >>"$STAGE/calls"',
@@ -128,6 +129,25 @@ class IphoneTests(unittest.TestCase):
         self.assertEqual(code, 0, said)
         self.assertIn("Unlock the iPhone and keep it unlocked", said)
         self.assertIn("VPN & Device Management", said)
+
+    def test_a_build_that_waits_for_the_owner_starts_again(self):
+        mine = [team("MINE000001", "Individual")]
+        for words, asked in (
+            ("No Accounts: Add a new account in Accounts settings.", "Sign in with your Apple account"),
+            ("Yoibi iPhone is locked.", "The build starts again by itself"),
+        ):
+            (self.stage / "build.turn").unlink(missing_ok=True)
+            code, said, _ = self.run_script([[phone()]], mine, BUILDS_AT="3", BUILD_SAYS=words)
+            self.assertEqual(code, 0, said)
+            self.assertEqual(said.count(asked), 1)
+
+    def test_a_refused_app_stops_at_once(self):
+        mine = [team("MINE000001", "Individual")]
+        code, said, _ = self.run_script(
+            [[phone()]], mine, INSTALLS_AT="9", INSTALL_SAYS="ApplicationVerificationFailed"
+        )
+        self.assertEqual(code, 1)
+        self.assertIn("the iPhone refused the app", said)
 
     def test_a_failed_build_stops_with_the_reason(self):
         code, said, calls = self.run_script([[phone()]], [team("MINE000001", "Individual")], BUILD_FAILS="1")

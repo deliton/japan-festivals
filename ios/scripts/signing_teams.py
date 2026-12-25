@@ -15,7 +15,7 @@ Team = tuple[str, str, str]
 
 
 def kind_of(entry: dict) -> str:
-    if entry.get("isFreeProvisioningTeam"):
+    if str(entry.get("isFreeProvisioningTeam", "")).lower() in ("true", "1", "yes"):
         return "free"
     label = str(entry.get("teamType", "")).lower()
     if "individual" in label:
@@ -36,7 +36,7 @@ def from_certificates(text: str) -> list[Team]:
         fields = dict(FIELD.findall(answer.stdout))
         if answer.returncode == 0 and "organizationalUnitName" in fields:
             name = fields.get("organizationName", "")
-            kind = "individual" if name and name in fields.get("commonName", "") else "unknown"
+            kind = "individual" if name and f": {name} (" in fields.get("commonName", "") else "unknown"
             found.append((fields["organizationalUnitName"], kind, name))
     return found
 

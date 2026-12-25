@@ -12,13 +12,14 @@ def iphones(answer: dict) -> list[dict]:
         hardware = device.get("hardwareProperties", {})
         if hardware.get("deviceType") != "iPhone" or hardware.get("reality") == "simulated":
             continue
-        if device.get("connectionProperties", {}).get("tunnelState") != "unavailable":
+        connection = device.get("connectionProperties", {})
+        if connection.get("pairingState") != "paired" or connection.get("tunnelState") != "unavailable":
             found.append(device)
     return sorted(found, key=rank)
 
 
 def rank(device: dict) -> tuple[bool, bool]:
-    connection = device["connectionProperties"]
+    connection = device.get("connectionProperties", {})
     return connection.get("transportType") != "wired", connection.get("pairingState") != "paired"
 
 
@@ -26,7 +27,7 @@ def advice(phones: list[dict]) -> tuple[int, str, str]:
     if not phones:
         return WAIT, "", "Connect the iPhone by cable and unlock it."
     phone = phones[0]
-    if phone["connectionProperties"].get("pairingState") != "paired":
+    if phone.get("connectionProperties", {}).get("pairingState") != "paired":
         return PAIR, phone.get("identifier", ""), "Unlock the iPhone and tap Trust."
     if phone.get("deviceProperties", {}).get("developerModeStatus") == "disabled":
         return (

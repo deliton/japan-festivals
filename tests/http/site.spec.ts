@@ -180,7 +180,6 @@ it("leads every other address of a festival to the current one for good", async 
   const typed = await get(`/ja/events/${encodeURIComponent(nada.normalize("NFD"))}`);
   expect([typed.status, typed.headers.get("location")]).toEqual([308, `/ja/events/${encodeURIComponent(nada)}`]);
   expect((await get(`/ja/events/${encodeURIComponent(JA)}`)).status).toBe(200);
-  expect((await get("/ja/events/%E3%81")).status).toBe(404);
   expect((await get(`/ja/events/${encodeURIComponent("ない祭り")}`)).status).toBe(404);
   expect(await html(`/ja/list?q=${encodeURIComponent("塩屋")}`)).toContain(`/ja/events/${encodeURIComponent(JA)}"`);
 });

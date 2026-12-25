@@ -41,7 +41,11 @@ def third(catalog: dict) -> dict:
     renamed |= {"name_reading": "てすとよみ", "lat": 34.5, "lon": 134.9, "precision": "point"}
     changed["events"].remove(event_named(changed, "六甲ファミリーまつり"))
     added = copy.deepcopy(event_named(changed, "みなとHANABI"))
-    added |= {"id": 9001, "name_ja": "試験花火大会", "address": {"ja": "試験花火大会", "en": "test-fireworks", "old": []}}
+    added |= {
+        "id": 9001,
+        "name_ja": "試験花火大会",
+        "address": {"ja": "試験花火大会", "en": "test-fireworks", "old": []},
+    }
     changed["events"].append(added)
     return changed
 

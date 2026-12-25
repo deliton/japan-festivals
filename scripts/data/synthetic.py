@@ -66,7 +66,11 @@ class Writer:
         place |= {"id": number, "registry": None, "wikidata": None, "precision": "town", "position_source": "geolonia"}
         place |= self.position()
         event |= {"id": number, "place": number, "texts": []}
-        event["address"] = {"ja": f"{event['address']['ja']}-{number}", "en": f"{event['address']['en']}-{number}", "old": []}
+        event["address"] = {
+            "ja": f"{event['address']['ja']}-{number}",
+            "en": f"{event['address']['en']}-{number}",
+            "old": [],
+        }
         for lang in ("ja", "en") if bytes_each else ():
             event["texts"].append(
                 {

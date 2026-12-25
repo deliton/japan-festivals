@@ -52,7 +52,9 @@ class AddressTests(unittest.TestCase):
             self.one(name_ja="第32回 神戸ルミナリエ", name_en="32nd Kōbe's Luminarie"),
             ("神戸ルミナリエ-神戸市垂水区", "kobes-luminarie-tarumi-kobe"),
         )
-        self.assertEqual(self.one({"municipality": "27141"}, name_ja="堺まつり", name_en="Sakai Matsuri")[1][-6:], "-sakai")
+        self.assertEqual(
+            self.one({"municipality": "27141"}, name_ja="堺まつり", name_en="Sakai Matsuri")[1][-6:], "-sakai"
+        )
 
     def test_a_shared_name_gets_the_place_then_the_street_then_a_number(self):
         places = [place(number, name_ja=name) for number, name in enumerate(("甲神社", "乙神社", "乙神社"), start=1)]

@@ -93,6 +93,12 @@ def named_sources(catalog: dict) -> set[str]:
     return {item["source"] for event in catalog["events"] for item in [*event["sources"], *event.get("facts", [])]}
 
 
+def fill_children(connection: sqlite3.Connection, events: list[dict]) -> None:
+    children = [rows.child_rows(event) for event in events]
+    for table in children[0] if children else ():
+        insert(connection, table, [row for child in children for row in child[table]])
+
+
 def fill_tables(connection: sqlite3.Connection, catalog: dict, reference: dict) -> None:
     insert(connection, "municipality", rows.municipality_rows(reference["municipalities"]))
     named = named_sources(catalog)
@@ -100,9 +106,7 @@ def fill_tables(connection: sqlite3.Connection, catalog: dict, reference: dict) 
     insert(connection, "place", [rows.place_row(place) for place in catalog["places"]])
     insert(connection, "event", [rows.event_row(event) for event in catalog["events"]])
     insert(connection, "rule", [rows.rule_row(event) for event in catalog["events"]])
-    children = [rows.child_rows(event) for event in catalog["events"]]
-    for table in children[0] if children else ():
-        insert(connection, table, [row for child in children for row in child[table]])
+    fill_children(connection, catalog["events"])
     images, links = rows.image_rows(catalog)
     insert(connection, "image", images)
     insert(connection, "event_image", links)

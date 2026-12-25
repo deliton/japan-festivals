@@ -8,7 +8,7 @@ import { ROWS } from "@/components/map/points";
 import { TroubleArt } from "@/components/map/trouble-art";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, todayInJapan } from "@/lib/dates";
-import { alternates, openGraph } from "@/lib/site";
+import { alternates, pageGraph } from "@/lib/site";
 import { areaNamed } from "../../_data/calendar-scope";
 import { mapEventsFor, shortestPeriod } from "../../_data/map";
 
@@ -21,7 +21,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/[la
     title,
     description,
     alternates: alternates(lang, "/map"),
-    openGraph: openGraph(lang, { title, description }, `/${lang}/map`),
+    openGraph: pageGraph(lang, { title, description }, `/${lang}/map`),
     ...(filtered && { robots: { index: false, follow: true } }),
   };
 }

@@ -12,7 +12,7 @@ import { SureStop } from "@/components/app-page/sure-stop";
 import { daysOf } from "@/components/calendar/month-grid";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, todayInJapan } from "@/lib/dates";
-import { alternates, openGraph } from "@/lib/site";
+import { alternates, pageGraph } from "@/lib/site";
 import { kobeVenues, liveliestMonth, nearExamples, pickedInKobe, stateExamples } from "../../_data/app-page";
 import { dayCounts } from "../../_data/days";
 
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/app">): Pr
     title,
     description,
     alternates: alternates(lang, "/app"),
-    openGraph: openGraph(lang, { title, description }, `/${lang}/app`),
+    openGraph: pageGraph(lang, { title, description }, `/${lang}/app`),
   };
 }
 

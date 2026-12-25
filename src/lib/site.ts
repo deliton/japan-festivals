@@ -50,13 +50,23 @@ export function alternates(lang: Lang, path: string | Paths): Metadata["alternat
   return { canonical: paths[lang], languages: { ...paths, "x-default": paths.ja } };
 }
 
+interface PageText {
+  title: string;
+  description: string;
+}
+
 export function openGraph(
   lang: Lang,
-  text: { title: string; description: string },
+  text: PageText,
   url: string,
   type: "website" | "article" = "website",
 ): Metadata["openGraph"] {
   const { title, description } = text;
   const locale = lang === "ja" ? "ja_JP" : "en_US";
   return { title, description, url, type, locale, siteName: SITE[lang].fullName };
+}
+
+export function pageGraph(lang: Lang, text: PageText, url: string): Metadata["openGraph"] {
+  const image = { url: `/${lang}/opengraph-image/home`, alt: SITE[lang].title, width: 1200, height: 630 };
+  return { ...openGraph(lang, text, url), images: [image] };
 }

@@ -157,6 +157,28 @@ it("renders the list in both languages", async () => {
   expect((await get("/fr")).status).toBe(404);
 });
 
+it("names the site and gives a picture to every page that is shared", async () => {
+  const paths = [
+    "",
+    "/areas",
+    "/areas/hyogo",
+    "/areas/hyogo/this-weekend",
+    "/calendar",
+    "/map",
+    "/app",
+    "/about",
+    "/sources",
+  ];
+  const pages = await Promise.all(paths.map((path) => html(`/ja${path}`)));
+  for (const page of pages) {
+    expect(page).toContain('property="og:site_name" content="よいび 祭りと花火"');
+    expect(page).toContain('property="og:locale" content="ja_JP"');
+    expect(page).toMatch(/property="og:image" content="[^"]*\/ja\/opengraph-image\/home/);
+    expect(page).toContain('name="twitter:card" content="summary_large_image"');
+  }
+  expect((await get("/ja/opengraph-image/home")).headers.get("content-type")).toBe("image/png");
+});
+
 it("renders an event with its warning, links and metadata", async () => {
   const ja = await html(`/ja/events/${shioya}`);
   expect(ja).toContain(
@@ -225,5 +247,7 @@ it("marks announced dates for search engines and lists the pages for them", asyn
   expect(await html("/robots.txt")).toContain("Disallow: /api/");
   const guide = await get("/llms.txt");
   expect(guide.headers.get("content-type")).toBe("text/plain; charset=utf-8");
-  expect(await guide.text()).toMatch(/\/en\/areas\/hyogo\/this-weekend\)/);
+  const text = await guide.text();
+  expect(text).toMatch(/\/en\/areas\/hyogo\/this-weekend\)/);
+  expect(text).toContain("separate from other apps and products of the same name");
 });

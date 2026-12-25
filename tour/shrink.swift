@@ -17,7 +17,7 @@ writer.shouldOptimizeForNetworkUse = true
 let input = AVAssetWriterInput(
     mediaType: .video,
     outputSettings: [
-        AVVideoCodecKey: AVVideoCodecType.hevc, AVVideoWidthKey: width, AVVideoHeightKey: height,
+        AVVideoCodecKey: AVVideoCodecType.h264, AVVideoWidthKey: width, AVVideoHeightKey: height,
         AVVideoCompressionPropertiesKey: [AVVideoAverageBitRateKey: rate],
     ])
 input.expectsMediaDataInRealTime = false

@@ -5,8 +5,8 @@ mkdir -p "$store/build/out"
 rm -f "$store"/build/out/*
 find "$raw" -name '*.mp4' | while read -r video; do
     name="$(basename "$video")"
-    rate=1000000
-    [ "$name" = warm.mp4 ] && rate=3000000
+    rate=1500000
+    [ "$name" = warm.mp4 ] && rate=4000000
     ./shrink "$video" "$store/build/out/$name" "$rate" </dev/null
 done
 find "$raw" -name '*.txt' -size -200k -exec cp {} "$store/build/out/" \;

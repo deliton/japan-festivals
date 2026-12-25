@@ -10,10 +10,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: onboarding-recording-b
-  cancel-in-progress: false
-
 jobs:
   record:
     if: inputs.run == ''
@@ -36,7 +32,7 @@ jobs:
   save:
     needs: record
     if: always() && !cancelled() && needs.record.result != 'failure'
-    runs-on: macos-26
+    runs-on: macos-15-intel
     timeout-minutes: 20
     permissions:
       contents: write

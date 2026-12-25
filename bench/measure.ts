@@ -2,7 +2,10 @@ import { existsSync, statSync, writeFileSync } from "node:fs";
 import type { DatabaseSync } from "node:sqlite";
 import { it } from "vitest";
 import { openDatabase } from "@/lib/db";
-import { eventDetail, listEvents, mapEvents, metaValue, nearEvents } from "@/lib/queries";
+import { countDays } from "@/lib/days";
+import { mapEvents } from "@/lib/map";
+import { eventDetail, listEvents, metaValue } from "@/lib/queries";
+import { rankEvents } from "@/lib/ranked";
 
 const FILES = [
   "private/db/yoibi.sqlite",
@@ -16,8 +19,9 @@ const BUDGET_MS = 1200;
 
 const QUERIES: Record<string, (db: DatabaseSync) => unknown> = {
   "list, one month, 30 rows": (db) => listEvents(db, OCTOBER, 30),
-  "near Akashi, 20 km, best": (db) => nearEvents(db, { lat: 34.649, lon: 134.993, radiusKm: 20, today: "2027-10-05", from: "2027-10-05", sort: "best", limit: 50 }),
-  "near Tokyo, 20 km, best": (db) => nearEvents(db, { lat: 35.681, lon: 139.767, radiusKm: 20, today: "2027-10-05", from: "2027-10-05", sort: "best", limit: 50 }),
+  "best match near Akashi, 20 km": (db) => rankEvents(db, { from: "2027-10-05", near: { places: [{ lat: 34.65, lon: 134.99 }], radiusKm: 20 } }, { today: "2027-10-05", sort: "best", fold: true, limit: 24 }),
+  "best match, three places, all Japan": (db) => rankEvents(db, { from: "2027-10-05", near: { places: [{ lat: 34.65, lon: 134.99 }, { lat: 34.69, lon: 135.19 }, { lat: 35.01, lon: 135.77 }] } }, { today: "2027-10-05", sort: "best", fold: true, limit: 24 }),
+  "lanterns of one month, all Japan": (db) => countDays(db, OCTOBER),
   "map, all Japan, zoom 5": (db) => mapEvents(db, { west: 122, south: 24, east: 154, north: 46 }, 5, OCTOBER),
   "map, Kansai, zoom 9": (db) => mapEvents(db, { west: 134.2, south: 34, east: 136.3, north: 35.4 }, 9, OCTOBER),
   "map, streets, zoom 15": (db) => mapEvents(db, { west: 134.96, south: 34.64, east: 135, north: 34.68 }, 15, {}),

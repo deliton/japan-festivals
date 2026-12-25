@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const generateStaticParams = () => [];
 
 const load = cache((id: string): EventDetail | null =>
-  /^\d{1,9}$/.test(id) ? eventDetail(database(), Number(id), todayInJapan()) : null,
+  /^\d{1,12}$/.test(id) ? eventDetail(database(), Number(id), todayInJapan()) : null,
 );
 
 const WORDS = {

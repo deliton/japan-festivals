@@ -12,6 +12,10 @@ class Edition:
     database: Path
     files: Path
 
+    @property
+    def deltas(self) -> Path:
+        return self.data / "deltas"
+
 
 def edition(name: str, root: Path = ROOT) -> Edition:
     base = {"open": root, "full": root / "private"}[name]

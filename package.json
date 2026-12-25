@@ -7,18 +7,17 @@
     "node": ">=22.13"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "npm run data:build && next dev",
+    "build": "npm run data:build && next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run",
+    "test": "npm run data:build && vitest run",
     "test:data": "python3 -m unittest discover -s scripts/data/tests",
-    "data:compile": "python3 scripts/data/compile_study.py",
     "bench": "vitest run --config bench/vitest.config.ts",
-    "test:http": "next build && vitest run --config tests/http/vitest.config.ts",
+    "test:http": "npm run build && vitest run --config tests/http/vitest.config.ts",
     "data:release": "python3 scripts/data/release.py",
-    "data:open": "python3 scripts/data/open_edition.py",
-    "data:images": "python3 scripts/data/commons.py"
+    "data:build": "python3 scripts/data/build.py",
+    "bench:history": "python3 bench/history.py"
   },
   "dependencies": {
     "next": "^16.5.3",

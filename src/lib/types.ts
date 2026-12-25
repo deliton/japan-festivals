@@ -5,10 +5,12 @@ export type Precision = "point" | "venue" | "nearby" | "town" | "town_group" | "
 
 export const STATES: readonly State[] = ["confirmed", "expected", "uncertain", "month_only", "cancelled"];
 export const TYPES: readonly EventType[] = ["matsuri", "fireworks"];
+export const SCALES: readonly Scale[] = ["neighbourhood", "regional", "national"];
 
 export interface EventSummary {
   id: number;
   name_ja: string;
+  reading: string | null;
   name_en: string | null;
   title_ja: string | null;
   title_en: string | null;
@@ -19,6 +21,7 @@ export interface EventSummary {
   scale: Scale;
   motif: string;
   is_platinum: number;
+  official_url: string | null;
   place_id: number;
   place_ja: string;
   place_kind: string;
@@ -26,7 +29,9 @@ export interface EventSummary {
   place_en: string | null;
   address_ja: string | null;
   town_en: string | null;
+  prefecture_code: string;
   city_code: string;
+  city_parent: string | null;
   city_ja: string;
   city_en: string;
   prefecture_ja: string;
@@ -42,7 +47,16 @@ export interface EventSummary {
   state: State;
   basis: string;
   stability: string;
+  image_id: number | null;
+  image_url: string | null;
+  image_kind: ImageKind | null;
+  image_width: number | null;
+  image_height: number | null;
+  image_focus_x: number | null;
+  image_focus_y: number | null;
 }
+
+export type NearSummary = EventSummary & { distance_km: number | null; near_index: number | null };
 
 export interface Rule {
   kind: string;
@@ -77,7 +91,11 @@ export interface EventImage {
   width: number;
   height: number;
   taken_year: number | null;
+  taken_on: string | null;
   is_cropped: number;
+  changes: string | null;
+  focus_x: number | null;
+  focus_y: number | null;
   caption_ja: string | null;
   caption_en: string | null;
   author: string;
@@ -88,13 +106,27 @@ export interface EventImage {
   credit_line: string | null;
 }
 
+export interface TextOrigin {
+  lang: "ja" | "en";
+  history_subject: "festival" | "place" | null;
+  origin: "own" | "adapted" | "copied";
+  source_name: string | null;
+  source_url: string | null;
+  source_revision: string | null;
+  licence: string;
+  licence_url: string | null;
+}
+
+export type EventText = TextOrigin & { about: string | null; history: string | null };
+
 export interface EventDetail {
   event: EventSummary;
   occurrences: Occurrence[];
   rule: Rule | null;
   past: { year: number; main_day: string | null; state: "held" | "cancelled" | "not_held" }[];
   sources: { url: string; name_ja: string; name_en: string; terms: string; attribution: string | null; checked_on: string }[];
-  texts: { lang: "ja" | "en"; about: string | null; history: string | null; history_subject: string | null; licence: string }[];
+  texts: EventText[];
+  facts: { key: string; value_ja: string; value_en: string | null; source_ja: string; source_en: string }[];
   images: EventImage[];
   platinum: { criterion: string; statement_ja: string; statement_en: string; source_url: string; checked_on: string }[];
 }

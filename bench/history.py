@@ -1,0 +1,147 @@
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts" / "data"))
+
+import build_db
+import delta
+import synthetic
+import tree
+
+CHANGED = 500
+ADDED = 200
+TOWNS = 1741
+
+
+def git(folder: Path, *words: str) -> None:
+    subprocess.run(["git", "-C", str(folder), *words], check=True, capture_output=True)
+
+
+def repository(folder: Path) -> Path:
+    folder.mkdir()
+    git(folder, "init", "-q")
+    git(folder, "config", "user.name", "bench")
+    git(folder, "config", "user.email", "bench@example.com")
+    return folder
+
+
+def committed_bytes(folder: Path, message: str) -> int:
+    git(folder, "add", "-A")
+    git(folder, "commit", "-qm", message)
+    git(folder, "gc", "-q", "--prune=now")
+    return sum(path.stat().st_size for path in (folder / ".git").rglob("*") if path.is_file())
+
+
+def town_of(event: dict) -> str:
+    town = event["id"] % TOWNS
+    return f"{town % 47 + 1:02}{town // 47:03}"
+
+
+def write_sources(folder: Path, catalog: dict, towns: set[str]) -> None:
+    grouped = {code: {"places": [], "events": [], "texts": {}} for code in towns}
+    places = {place["id"]: place for place in catalog["places"]}
+    for event in catalog["events"]:
+        town = grouped.get(town_of(event))
+        if town:
+            town["places"].append(places[event["place"]])
+            town["events"].append({key: value for key, value in event.items() if key != "texts"})
+            town["texts"][str(event["id"])] = event["texts"]
+    for code, town in grouped.items():
+        texts = town.pop("texts")
+        tree.write_json(tree.town_file(folder, "catalog", code), town)
+        tree.write_json(tree.town_file(folder, "media/texts", code), texts)
+
+
+def change_dates(catalog: dict, writer: synthetic.Writer, release: int) -> set[str]:
+    picked = writer.random.sample(catalog["events"], CHANGED)
+    for event in picked:
+        item = event["occurrences"][0]
+        item["checked_on"] = f"2027-{release:02}-15"
+        if item["start"]:
+            item["state"] = "confirmed"
+            if writer.random.random() < 0.1:
+                item["start"] = item["end"] = f"2027-10-{writer.random.randint(1, 28):02}"
+    return {town_of(event) for event in picked}
+
+
+def add_events(catalog: dict, original: dict, writer: synthetic.Writer) -> set[str]:
+    places = {place["id"]: place for place in original["places"]}
+    towns = set()
+    for number in range(ADDED):
+        model = writer.random.choice(original["events"])
+        event, place = writer.event((model, places[model["place"]]), synthetic.FIRST_ID - 1 - number, 3000)
+        catalog["events"].insert(0, event)
+        catalog["places"].insert(0, place)
+        towns.add(town_of(event))
+    return towns
+
+
+def keep(path: Path, name: str) -> None:
+    folder = ROOT / "bench" / "out"
+    folder.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(path, folder / name)
+
+
+def measure(count: int, work: Path) -> dict:
+    original, reference = build_db.load("open")
+    writer = synthetic.Writer(20261225)
+    catalog = synthetic.multiply(original, count, 3000, writer)
+    binary, readable = repository(work / "binary"), repository(work / "readable")
+    steps, previous = [], None
+    for release, what in enumerate(("first", "dates", "dates", "dates", "new festivals")):
+        towns = {town_of(event) for event in catalog["events"]}
+        if what == "dates":
+            towns = change_dates(catalog, writer, release)
+        elif what == "new festivals":
+            towns = add_events(catalog, original, writer)
+        database = work / f"{release}.sqlite"
+        start = time.perf_counter()
+        build_db.build(catalog, reference, database, note=synthetic.NOTE)
+        seconds = time.perf_counter() - start
+        shutil.copyfile(database, binary / "yoibi.sqlite")
+        (binary / "yoibi.sqlite.gz").write_bytes(delta.pack(database.read_bytes()))
+        write_sources(readable, catalog, towns)
+        change = delta.write_delta(previous, database, readable / "deltas") if previous else None
+        steps.append({
+            "change": what,
+            "database_bytes": database.stat().st_size,
+            "download_bytes": (binary / "yoibi.sqlite.gz").stat().st_size,
+            "delta_bytes": change.stat().st_size if change else None,
+            "build_seconds": round(seconds, 1),
+            "git_with_database_bytes": committed_bytes(binary, what),
+            "git_with_readable_files_bytes": committed_bytes(readable, what),
+        })
+        if release <= 1:
+            keep(database if release == 0 else change, f"synthetic-{count}.sqlite" if release == 0 else f"delta-{count}.json.gz")
+        previous = database
+    files = [path for path in readable.rglob("*.json") if ".git" not in path.parts]
+    return {
+        "events": count, "changed_dates": CHANGED, "added_events": ADDED, "readable_files": len(files),
+        "largest_readable_file_bytes": max(path.stat().st_size for path in files), "steps": steps,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("counts", type=int, nargs="*", default=[8500, 28000])
+    options = parser.parse_args()
+    results = []
+    for count in options.counts:
+        with tempfile.TemporaryDirectory() as folder:
+            results.append(measure(count, Path(folder)))
+    content = {"sqlite": sqlite3.sqlite_version, "results": results}
+    (ROOT / "bench" / "history-results.json").write_text(json.dumps(content, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,88 +1,10 @@
-import type { DatabaseSync, SQLInputValue } from "node:sqlite";
+import type { DatabaseSync } from "node:sqlite";
 import { inflateRawSync } from "node:zlib";
+import { clauseOf, type Filters, SUMMARY } from "./clauses";
 import { all, first } from "./db";
-import { distanceKm, score } from "./ranking";
-import { matchExpression } from "./search";
-import type { EventDetail, EventImage, EventSummary, EventType, Occurrence, Rule, State } from "./types";
+import type { EventDetail, EventImage, EventSummary, EventText, Occurrence, Rule, TextOrigin } from "./types";
 
-const SUMMARY = `
-  SELECT event.id, event.name_ja, event.name_en, title_ja, title_en, highlight_ja, type, has_fireworks, category,
-    scale, motif, is_platinum, place_id, place.name_ja AS place_ja, place.kind AS place_kind, name_reading AS place_reading, place.name_en AS place_en,
-    address_ja, town_en, municipality_code AS city_code, municipality.name_ja AS city_ja, municipality.name_en AS city_en,
-    prefecture_ja, prefecture_en, lat, lon, position_precision, occurrence.id AS occurrence_id, year, start_date, end_date, occurrence.month, state,
-    basis, stability
-  FROM occurrence
-  JOIN event ON event.id = occurrence.event_id
-  JOIN place ON place.id = place_id
-  JOIN municipality ON code = municipality_code
-  JOIN rule ON rule.event_id = event.id`;
-
-export interface Filters {
-  from?: string;
-  to?: string;
-  type?: EventType;
-  states?: State[];
-  city?: string;
-  query?: string;
-  undated?: boolean;
-}
-
-interface Clause {
-  sql: string[];
-  values: SQLInputValue[];
-}
-
-function monthNumber(day: string): number {
-  return Number(day.slice(0, 4)) * 12 + Number(day.slice(5, 7));
-}
-
-function dateClause({ from, to, undated = true }: Filters, clause: Clause): void {
-  const dated: string[] = ["start_date IS NOT NULL"];
-  const open: string[] = ["start_date IS NULL"];
-  const datedValues: SQLInputValue[] = [];
-  const openValues: SQLInputValue[] = [];
-  if (from) {
-    dated.push("end_date >= ?");
-    datedValues.push(from);
-    open.push("year * 12 + occurrence.month >= ?");
-    openValues.push(monthNumber(from));
-  }
-  if (to) {
-    dated.push("start_date <= ?");
-    datedValues.push(to);
-    open.push("year * 12 + occurrence.month <= ?");
-    openValues.push(monthNumber(to));
-  }
-  if (undated) {
-    clause.sql.push(`((${dated.join(" AND ")}) OR (${open.join(" AND ")}))`);
-    clause.values.push(...datedValues, ...openValues);
-  } else {
-    clause.sql.push(dated.join(" AND "));
-    clause.values.push(...datedValues);
-  }
-}
-
-function clauseOf(filters: Filters): Clause {
-  const clause: Clause = { sql: [], values: [] };
-  dateClause(filters, clause);
-  if (filters.type) {
-    clause.sql.push(filters.type === "fireworks" ? "has_fireworks = 1" : "type = 'matsuri'");
-  }
-  if (filters.city) {
-    clause.sql.push("place_id IN (SELECT id FROM place WHERE municipality_code = ?)");
-    clause.values.push(filters.city);
-  }
-  if (filters.states?.length) {
-    clause.sql.push(`state IN (${filters.states.map(() => "?").join(", ")})`);
-    clause.values.push(...filters.states);
-  }
-  if (filters.query) {
-    const match = matchExpression(filters.query);
-    clause.sql.push(match ? "event.id IN (SELECT rowid FROM event_search WHERE event_search MATCH ?)" : "0");
-    if (match) clause.values.push(match);
-  }
-  return clause;
-}
+export type { Filters } from "./clauses";
 
 export interface Page {
   items: EventSummary[];
@@ -90,7 +12,7 @@ export interface Page {
 }
 
 export function listEvents(db: DatabaseSync, filters: Filters, limit = 50, offset = 0): Page {
-  const { sql, values } = clauseOf(filters);
+  const { sql, values } = clauseOf(db, filters);
   const rows = all<EventSummary>(
     db,
     `${SUMMARY} WHERE ${sql.join(" AND ")}
@@ -102,7 +24,7 @@ export function listEvents(db: DatabaseSync, filters: Filters, limit = 50, offse
 }
 
 export function countEvents(db: DatabaseSync, filters: Filters): number {
-  const { sql, values } = clauseOf(filters);
+  const { sql, values } = clauseOf(db, filters);
   const row = first<{ total: number }>(
     db,
     `SELECT count(*) AS total FROM occurrence JOIN event ON event.id = event_id WHERE ${sql.join(" AND ")}`,
@@ -111,100 +33,11 @@ export function countEvents(db: DatabaseSync, filters: Filters): number {
   return row?.total ?? 0;
 }
 
-export type NearItem = EventSummary & { distance_km: number };
+type PackedText = TextOrigin & { content: Uint8Array };
 
-export interface NearOptions extends Filters {
-  lat: number;
-  lon: number;
-  radiusKm: number;
-  today: string;
-  sort: "best" | "distance" | "date";
-  limit: number;
-}
-
-const sorters = {
-  distance: (a: NearItem, b: NearItem) => a.distance_km - b.distance_km,
-  date: (a: NearItem, b: NearItem) => (a.start_date ?? "9999").localeCompare(b.start_date ?? "9999"),
-};
-
-export function nearEvents(db: DatabaseSync, options: NearOptions): NearItem[] {
-  const { lat, lon, radiusKm, today, sort, limit } = options;
-  const { sql, values } = clauseOf(options);
-  const latSpan = radiusKm / 110.5;
-  const lonSpan = radiusKm / (111.3 * Math.cos((lat * Math.PI) / 180));
-  const rows = all<EventSummary>(
-    db,
-    `${SUMMARY} WHERE event.id IN (
-       SELECT id FROM event_position WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ?
-     ) AND ${sql.join(" AND ")}`,
-    [lat - latSpan, lat + latSpan, lon - lonSpan, lon + lonSpan, ...values],
-  );
-  const near = rows
-    .map((row) => ({ ...row, distance_km: Math.round(distanceKm(lat, lon, row.lat!, row.lon!) * 10) / 10 }))
-    .filter((row) => row.distance_km <= radiusKm);
-  if (sort === "best") {
-    const scored = near.map((row) => ({ row, value: score(row, today, row.distance_km) }));
-    return scored.sort((a, b) => b.value - a.value || a.row.id - b.row.id).slice(0, limit).map(({ row }) => row);
-  }
-  return near.sort((a, b) => sorters[sort](a, b) || a.id - b.id).slice(0, limit);
-}
-
-export interface Bounds {
-  west: number;
-  south: number;
-  east: number;
-  north: number;
-}
-
-export interface Cluster {
-  lat: number;
-  lon: number;
-  total: number;
-  matsuri: number;
-  fireworks: number;
-  unconfirmed: number;
-}
-
-export const PIN_ZOOM = 14;
-const CELLS_PER_TILE = 4;
-
-export function mapEvents(db: DatabaseSync, bounds: Bounds, zoom: number, filters: Filters) {
-  const { sql, values } = clauseOf(filters);
-  const box = "id IN (SELECT id FROM event_position WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ?)";
-  const area = [bounds.south, bounds.north, bounds.west, bounds.east];
-  const where = `event.${box} AND ${sql.join(" AND ")}`;
-  if (zoom >= PIN_ZOOM) {
-    const pins = all<EventSummary>(db, `${SUMMARY} WHERE ${where} ORDER BY event.id LIMIT 500`, [...area, ...values]);
-    return { clusters: [] as Cluster[], pins };
-  }
-  const cell = 360 / 2 ** zoom / CELLS_PER_TILE;
-  const clusters = all<Cluster>(
-    db,
-    `SELECT avg((min_lat + max_lat) / 2) AS lat, avg((min_lon + max_lon) / 2) AS lon, count(*) AS total,
-       sum(type = 'matsuri') AS matsuri, sum(type = 'fireworks') AS fireworks,
-       sum(state NOT IN ('confirmed', 'cancelled')) AS unconfirmed
-     FROM event_position AS position
-     JOIN event ON event.id = position.id
-     JOIN occurrence ON occurrence.event_id = event.id
-     WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ?
-       AND is_platinum = 0 AND ${sql.join(" AND ")}
-     GROUP BY CAST((min_lat + 90) / ? AS INTEGER), CAST((min_lon + 180) / ? AS INTEGER)
-     ORDER BY total DESC`,
-    [...area, ...values, cell * 0.8, cell],
-  );
-  const pins = all<EventSummary>(db, `${SUMMARY} WHERE is_platinum = 1 AND ${where}`, [...area, ...values]);
-  return { clusters, pins };
-}
-
-interface PackedText {
-  lang: "ja" | "en";
-  history_subject: string | null;
-  content: Uint8Array;
-  licence: string;
-}
-
-const IMAGE = `SELECT image.id, kind, url, width, height, taken_year, is_cropped, caption_ja, caption_en, author, source_name,
-  page_url, licence, licence_url, credit_line FROM image`;
+export const IMAGE_COLUMNS = `image.id, kind, url, width, height, taken_year, taken_on, is_cropped, changes, focus_x, focus_y,
+  caption_ja, caption_en, author, source_name, page_url, licence, licence_url, credit_line`;
+const IMAGE = `SELECT ${IMAGE_COLUMNS} FROM image`;
 
 function images(db: DatabaseSync, event: number, motif: string): EventImage[] {
   const own = all<EventImage>(
@@ -225,7 +58,12 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
     [id, today],
   );
   if (!event) return null;
-  const texts = all<PackedText>(db, "SELECT lang, history_subject, content, licence FROM event_text WHERE event_id = ?", [id]);
+  const texts = all<PackedText>(
+    db,
+    `SELECT lang, history_subject, content, origin, source_name, source_url, source_revision, licence, licence_url
+     FROM event_text WHERE event_id = ?`,
+    [id],
+  );
   return {
     event,
     occurrences: all<Occurrence>(
@@ -248,9 +86,15 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
     ),
     texts: texts.map(({ content, ...text }) => ({
       ...text,
-      ...(JSON.parse(inflateRawSync(content).toString("utf8")) as { about: string | null; history: string | null }),
+      ...(JSON.parse(inflateRawSync(content).toString("utf8")) as Pick<EventText, "about" | "history">),
     })),
     images: images(db, id, event.motif),
+    facts: all(
+      db,
+      `SELECT key, value_ja, value_en, name_ja AS source_ja, name_en AS source_en FROM event_fact
+       JOIN source ON source.id = source_id WHERE event_id = ? ORDER BY event_fact.id`,
+      [id],
+    ),
     platinum: all(
       db,
       "SELECT criterion, statement_ja, statement_en, source_url, checked_on FROM platinum_criterion WHERE event_id = ?",

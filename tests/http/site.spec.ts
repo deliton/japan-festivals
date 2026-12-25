@@ -24,16 +24,22 @@ afterAll(() => {
 });
 
 it("serves a date range", async () => {
-  const { items, next } = await json("/api/v1/events?from=2027-08-28&to=2027-08-28&undated=0&limit=2");
+  const { items, next, total } = await json("/api/v1/events?from=2027-08-28&to=2027-08-28&undated=0&limit=2");
   expect(items).toHaveLength(2);
-  expect(next).toBe(2);
+  expect([next, total]).toEqual([2, 3]);
   expect(items.every((item: any) => item.start_date <= "2027-08-28" && item.end_date >= "2027-08-28")).toBe(true);
 });
 
-it("serves what is near a point", async () => {
-  const { items } = await json("/api/v1/near?lat=34.633&lon=135.077&radius_km=3&from=2027-01-01&sort=distance");
+it("serves what is near up to three places", async () => {
+  const { items } = await json("/api/v1/events?near=34.63,135.08;34.66,135.15&radius_km=3&from=2027-01-01&sort=distance");
   expect(items.length).toBeGreaterThan(0);
-  expect(items.every((item: any) => item.distance_km <= 3)).toBe(true);
+  expect(items.every((item: any) => item.distance_km <= 3 && [0, 1].includes(item.near_index))).toBe(true);
+});
+
+it("serves the days of a month", async () => {
+  const { days, undated } = await json("/api/v1/days?from=2027-08-01&to=2027-08-31");
+  expect(days.find((day: any) => day.date === "2027-08-28")).toMatchObject({ total: 3, confirmed: 0 });
+  expect(undated).toEqual([{ month: "2027-08", total: 1 }]);
 });
 
 it("serves the map area", async () => {
@@ -46,26 +52,50 @@ it("serves the map area", async () => {
 
 it("serves one event and answers 404 for an unknown one", async () => {
   expect((await json(`/api/v1/events/${shioya}`)).event.name_ja).toBe("塩屋 盆踊り");
-  expect((await get("/api/v1/events/1")).status).toBe(404);
-  expect((await get("/api/v1/events/abc")).status).toBe(404);
+  for (const id of ["1", "abc"]) {
+    const missing = await get(`/api/v1/events/${id}`);
+    expect(missing.status).toBe(404);
+    expect(((await missing.json()) as any).error.code).toBe("not_found");
+  }
 });
 
-it("plans updates and serves the file it names", async () => {
-  const current = await json("/api/v1/updates?version=0&schema=1");
-  expect(current).toMatchObject({ action: "full", reason: "too_old" });
-  const file = Buffer.from(await (await get(`${current.base_path}${current.file.file}`)).arrayBuffer());
-  expect(file.length).toBe(current.file.bytes);
-  expect(createHash("sha256").update(file).digest("hex")).toBe(current.file.sha256);
-  expect(await json(`/api/v1/updates?version=${current.data_version}&schema=1`)).toMatchObject({ action: "none" });
+it("serves the search field, the areas, the sources and the credits", async () => {
+  const found = await json("/api/v1/search?q=長田");
+  expect(found.areas.map((area: any) => area.code)).toEqual(["28106"]);
+  expect((await json("/api/v1/areas")).prefectures).toHaveLength(47);
+  expect((await json("/api/v1/sources")).items[0].id).toBe("kobe-city");
+  expect((await json("/api/v1/credits?q=saigen")).total).toBe(1);
+});
+
+it("publishes a manifest and the file it names", async () => {
+  const manifest = await json("/data/manifest.json");
+  const answer = await get(`${manifest.base_url}${manifest.full.file}`);
+  const file = Buffer.from(await answer.arrayBuffer());
+  expect(answer.headers.get("cache-control")).toContain("immutable");
+  expect(file.length).toBe(manifest.full.bytes);
+  expect(createHash("sha256").update(file).digest("hex")).toBe(manifest.full.sha256);
+});
+
+it("lets the network keep an answer until midnight in Japan at most", async () => {
+  const cache = (await get("/api/v1/events")).headers.get("cache-control")!;
+  const seconds = Number(/s-maxage=(\d+)/.exec(cache)![1]);
+  expect(seconds).toBeGreaterThan(0);
+  expect(seconds).toBeLessThanOrEqual(86_400);
 });
 
 it.each([
-  "/api/v1/events?from=2027-13-01", "/api/v1/events?limit=0", "/api/v1/events?state=maybe", "/api/v1/events?from=2027-02-01&to=2027-01-01",
-  "/api/v1/near", "/api/v1/near?lat=0&lon=0", "/api/v1/map?bbox=1,2,3&zoom=5", "/api/v1/map?bbox=135,34,134,35&zoom=5", "/api/v1/updates",
-])("answers 400 to %s", async (path) => {
+  ["/api/v1/events?from=2027-13-01", "from"], ["/api/v1/events?limit=0", "limit"], ["/api/v1/events?limit=101", "limit"],
+  ["/api/v1/events?state=maybe", "state"], ["/api/v1/events?from=2027-02-01&to=2027-01-01", "from"], ["/api/v1/events?form=2027-01-01", "form"],
+  ["/api/v1/events?from=2027-01-01&from=2027-01-02", "from"], ["/api/v1/events?near=0,0", "near"], ["/api/v1/events?near=34,135;34,135;34,135;34,135", "near"],
+  ["/api/v1/events?radius_km=5", "radius_km"], ["/api/v1/events?city=1", "city"], ["/api/v1/days?from=2027-01-01", "to"],
+  ["/api/v1/days?from=2027-01-01&to=2029-01-01", "to"], ["/api/v1/map?bbox=1,2,3&zoom=5", "bbox"], ["/api/v1/map?bbox=135,34,134,35&zoom=5", "bbox"],
+  ["/api/v1/map?bbox=134,34,135,35", "zoom"], ["/api/v1/search", "q"], ["/api/v1/credits?ids=a", "ids"],
+])("answers 400 to %s", async (path, parameter) => {
   const answer = await get(path);
   expect(answer.status).toBe(400);
-  expect(((await answer.json()) as { error: string }).error).toBeTruthy();
+  const { error } = (await answer.json()) as any;
+  expect(error).toMatchObject({ code: "bad_parameter", parameter });
+  expect(error.message).toBeTruthy();
 });
 
 it("sends the visitor to a language", async () => {

@@ -5,10 +5,12 @@ CREATE TABLE meta (
 
 CREATE TABLE municipality (
   code TEXT PRIMARY KEY,
+  parent_code TEXT REFERENCES municipality (code),
   prefecture_ja TEXT NOT NULL,
   prefecture_en TEXT NOT NULL,
   name_ja TEXT NOT NULL,
-  name_en TEXT NOT NULL
+  name_en TEXT NOT NULL,
+  surveyed_on TEXT
 ) WITHOUT ROWID;
 
 CREATE TABLE source (
@@ -44,6 +46,7 @@ CREATE TABLE event (
   id INTEGER PRIMARY KEY,
   place_id INTEGER NOT NULL REFERENCES place (id),
   name_ja TEXT NOT NULL,
+  name_reading TEXT,
   name_en TEXT,
   title_ja TEXT,
   title_en TEXT,
@@ -55,7 +58,9 @@ CREATE TABLE event (
   motif TEXT NOT NULL CHECK (motif IN (
     'mikoshi', 'danjiri', 'futon_daiko', 'lion_dance', 'bon_dance', 'sea_procession', 'fire', 'lantern', 'tanabata',
     'summer_night', 'kagura', 'ebisu', 'setsubun', 'fireworks', 'general')),
-  is_platinum INTEGER NOT NULL DEFAULT 0 CHECK (is_platinum IN (0, 1))
+  is_platinum INTEGER NOT NULL DEFAULT 0 CHECK (is_platinum IN (0, 1)),
+  official_url TEXT,
+  wikidata_id TEXT
 );
 
 CREATE TABLE event_text (
@@ -64,8 +69,26 @@ CREATE TABLE event_text (
   lang TEXT NOT NULL CHECK (lang IN ('ja', 'en')),
   history_subject TEXT CHECK (history_subject IN ('festival', 'place')),
   content BLOB NOT NULL,
+  origin TEXT NOT NULL CHECK (origin IN ('own', 'adapted', 'copied')),
+  source_name TEXT,
+  source_url TEXT,
+  source_revision TEXT,
   licence TEXT NOT NULL,
-  UNIQUE (event_id, lang)
+  licence_url TEXT,
+  UNIQUE (event_id, lang),
+  CHECK (origin = 'own' OR (source_name IS NOT NULL AND source_url IS NOT NULL AND licence_url IS NOT NULL))
+);
+
+CREATE TABLE event_fact (
+  id INTEGER PRIMARY KEY,
+  event_id INTEGER NOT NULL REFERENCES event (id),
+  key TEXT NOT NULL CHECK (key IN (
+    'hours', 'main_moments', 'stalls', 'access', 'launch_time', 'launch_length', 'shells', 'launch_site',
+    'viewing_areas', 'paid_seats', 'rain_policy', 'attendance', 'organiser')),
+  value_ja TEXT NOT NULL,
+  value_en TEXT,
+  source_id TEXT NOT NULL REFERENCES source (id),
+  UNIQUE (event_id, key)
 );
 
 CREATE TABLE rule (
@@ -128,7 +151,11 @@ CREATE TABLE image (
   width INTEGER NOT NULL,
   height INTEGER NOT NULL,
   taken_year INTEGER,
+  taken_on TEXT,
   is_cropped INTEGER NOT NULL DEFAULT 0 CHECK (is_cropped IN (0, 1)),
+  changes TEXT,
+  focus_x REAL CHECK (focus_x BETWEEN 0 AND 1),
+  focus_y REAL CHECK (focus_y BETWEEN 0 AND 1),
   caption_ja TEXT,
   caption_en TEXT,
   author TEXT NOT NULL,
@@ -139,6 +166,8 @@ CREATE TABLE image (
   credit_line TEXT,
   clearance TEXT NOT NULL CHECK (clearance IN ('licence', 'site_terms', 'permission', 'sender', 'own_work')),
   cleared_on TEXT NOT NULL,
+  looked_on TEXT NOT NULL,
+  CHECK ((focus_x IS NULL) = (focus_y IS NULL)),
   CHECK ((kind = 'illustration') = (motif IS NOT NULL)),
   CHECK (clearance <> 'licence' OR (licence_url IS NOT NULL AND page_url IS NOT NULL))
 );
@@ -168,6 +197,8 @@ CREATE INDEX occurrence_month ON occurrence (year, month) WHERE start_date IS NU
 CREATE INDEX past_date_event ON past_date (event_id);
 CREATE INDEX event_source_event ON event_source (event_id);
 CREATE INDEX event_image_event ON event_image (event_id);
+CREATE INDEX event_fact_event ON event_fact (event_id);
+CREATE INDEX municipality_parent ON municipality (parent_code) WHERE parent_code IS NOT NULL;
 CREATE INDEX place_municipality ON place (municipality_code);
 
 CREATE VIRTUAL TABLE event_position USING rtree (id, min_lat, max_lat, min_lon, max_lon);

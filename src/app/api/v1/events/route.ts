@@ -1,12 +1,18 @@
 import { database } from "@/lib/db";
-import { todayInJapan } from "@/lib/dates";
-import { listEvents } from "@/lib/queries";
-import { filters, integer, respond } from "@/lib/request";
+import { rankEvents } from "@/lib/ranked";
+import { answer, choice, FILTER_NAMES, integer, rankingDay, upcoming } from "@/lib/request";
+
+const KNOWN = [...FILTER_NAMES, "sort", "fold", "limit", "offset"];
 
 export function GET(request: Request): Response {
-  return respond(request, (params) => {
-    const wanted = filters(params);
-    if (!wanted.from && !wanted.to) wanted.from = todayInJapan();
-    return listEvents(database(), wanted, integer(params, "limit", 1, 200, 50), integer(params, "offset", 0, 1_000_000, 0));
+  return answer(request, KNOWN, (params, today) => {
+    const wanted = upcoming(params, today);
+    return rankEvents(database(), wanted, {
+      today: rankingDay(wanted, today),
+      sort: choice(params, "sort", ["date", "best", "distance"]) ?? (wanted.near ? "best" : "date"),
+      fold: choice(params, "fold", ["0", "1"]) === "1",
+      limit: integer(params, "limit", 1, 100, 24),
+      offset: integer(params, "offset", 0, 10_000, 0),
+    });
   });
 }

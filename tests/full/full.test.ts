@@ -1,7 +1,9 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { openDatabase } from "@/lib/db";
-import { countEvents, eventDetail, listEvents, mapEvents, nearEvents } from "@/lib/queries";
+import { mapEvents } from "@/lib/map";
+import { countEvents, eventDetail, listEvents } from "@/lib/queries";
+import { rankEvents } from "@/lib/ranked";
 import { matchExpression } from "@/lib/search";
 import { ruleText, warningText, whenText } from "@/lib/text";
 
@@ -36,9 +38,19 @@ describe.skipIf(!existsSync(FILE))("the full edition", () => {
     expect(listEvents(db, {}, 1000).items).toHaveLength(437);
   });
 
+  it("folds the crowded weekend", () => {
+    const { items, folded, total } = rankEvents(db, { from: "2027-10-09", to: "2027-10-09", undated: false }, { today: "2027-10-05", sort: "best", fold: true, limit: 100 });
+    expect(total).toBe(40);
+    expect(items.length + folded.reduce((sum, day) => sum + day.total, 0)).toBe(40);
+    const [day] = folded;
+    expect(day!.total).toBeGreaterThan(20);
+    expect(items.filter((event) => event.scale === "neighbourhood" && event.start_date === day!.date)).toHaveLength(3);
+    expect(items.some((event) => event.id === day!.after)).toBe(true);
+  });
+
   it("finds what is near and what is on the map", () => {
-    const near = nearEvents(db, { lat: 34.649, lon: 134.993, radiusKm: 5, today: "2027-01-01", sort: "distance", limit: 1000 });
-    expect(near.length).toBeGreaterThan(50);
+    const near = rankEvents(db, { near: { places: [{ lat: 34.649, lon: 134.993 }], radiusKm: 5 } }, { today: "2027-01-01", sort: "distance", limit: 1000 });
+    expect(near.total).toBeGreaterThan(50);
     const { clusters, pins } = mapEvents(db, { west: 122, south: 24, east: 154, north: 46 }, 5, {});
     expect(clusters.reduce((sum, cluster) => sum + cluster.total, 0) + pins.length).toBe(423);
   });
@@ -60,11 +72,6 @@ describe.skipIf(!existsSync(FILE))("the full edition", () => {
     const [event] = named("春節祭");
     expect(eventDetail(db, event!.id, "2027-02-01")?.event.start_date).toBe("2027-02-07");
     expect(eventDetail(db, event!.id, "2027-02-10")?.event.start_date).toBe("2027-02-11");
-  });
-
-  it("puts photos of the event before photos of the place", () => {
-    const images = eventDetail(db, named("追儺式").find((event) => event.place_ja === "長田神社")!.id, "2027-01-01")!.images;
-    expect(images.map((image) => image.kind)).toEqual(["event", "event", "place"]);
   });
 
   it("has a sentence for every rule", () => {

@@ -1,10 +1,18 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { openDatabase } from "@/lib/db";
-import { countEvents, eventDetail, indexableEvents, isIndexable, listEvents, mapEvents, nearEvents } from "@/lib/queries";
-import { distanceKm, score } from "@/lib/ranking";
+import { areas } from "@/lib/areas";
+import { listCredits, listSources } from "@/lib/credits";
+import { countDays } from "@/lib/days";
+import { distanceKm } from "@/lib/geo";
+import { mapEvents, wholeCells } from "@/lib/map";
+import { countEvents, eventDetail, indexableEvents, isIndexable, listEvents } from "@/lib/queries";
+import { rankEvents } from "@/lib/ranked";
+import { score } from "@/lib/ranking";
 import { matchExpression, tokens } from "@/lib/search";
+import { suggest } from "@/lib/suggest";
 import type { EventSummary } from "@/lib/types";
+import { makeVersions } from "./versions";
 
 const db = openDatabase("db/yoibi.sqlite");
 const TARUMI = { lat: 34.63, lon: 135.054 };
@@ -68,23 +76,112 @@ describe("dates", () => {
   });
 });
 
-describe("near", () => {
-  it("matches a full scan", () => {
-    const near = nearEvents(db, { ...TARUMI, radiusKm: 5, today: "2027-01-01", sort: "distance", limit: 1000 });
-    const scan = listEvents(db, {}, 1000).items.filter((event) => event.lat !== null && Math.round(distanceKm(TARUMI.lat, TARUMI.lon, event.lat, event.lon!) * 10) / 10 <= 5);
-    expect(near.map((event) => event.occurrence_id).sort()).toEqual(scan.map((event) => event.occurrence_id).sort());
-    expect(near.length).toBeGreaterThan(5);
-    expect(near.every((event, index) => index === 0 || near[index - 1]!.distance_km <= event.distance_km)).toBe(true);
+describe("ranking", () => {
+  const today = "2027-01-01";
+  const all = { today, limit: 100 } as const;
+
+  it("matches a full scan of what is near", () => {
+    const near = { places: [TARUMI], radiusKm: 5 };
+    const { items, total } = rankEvents(db, { near }, { ...all, sort: "distance" });
+    const scan = listEvents(db, {}, 1000).items.filter((event) => event.lat !== null && distanceKm(TARUMI, { lat: event.lat, lon: event.lon! }) <= 5);
+    expect(items.map((event) => event.occurrence_id).sort()).toEqual(scan.map((event) => event.occurrence_id).sort());
+    expect(total).toBe(scan.length);
+    expect(total).toBeGreaterThan(5);
+    expect(items.every((event, index) => index === 0 || items[index - 1]!.distance_km! <= event.distance_km!)).toBe(true);
+  });
+
+  it("orders by date like the plain list", () => {
+    const { items } = rankEvents(db, {}, { ...all, sort: "date" });
+    expect(items.map((event) => event.start_date)).toEqual(listEvents(db, {}, 100).items.map((event) => event.start_date));
+  });
+
+  it("names the closest of several places and counts the others a little less than home", () => {
+    const nagata = { lat: 34.66, lon: 135.15 };
+    const { items } = rankEvents(db, { near: { places: [nagata, TARUMI] } }, { ...all, sort: "best" });
+    expect(items).toHaveLength(26);
+    expect(items.find((event) => event.name_ja === "塩屋 盆踊り")).toMatchObject({ near_index: 1 });
+    expect(items.find((event) => event.name_ja === "真陽盆おどり大会")).toMatchObject({ near_index: 0 });
+    const event = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027, start_date: today } as const;
+    expect(score(event, today, [0]) - score(event, today, [1000, 0])).toBeCloseTo(7);
+  });
+
+  it("folds a crowded day after its third neighbourhood event and loses nobody", () => {
+    const crowded = makeVersions().copy(1);
+    crowded.exec("UPDATE occurrence SET start_date = '2027-10-09', end_date = '2027-10-09', state = 'expected'");
+    const { items, folded, total } = rankEvents(crowded, {}, { ...all, sort: "best", fold: true });
+    const neighbours = items.filter((event) => event.scale === "neighbourhood");
+    expect(neighbours).toHaveLength(3);
+    expect(folded).toEqual([{ date: "2027-10-09", total: total - items.length, after: neighbours[2]!.id }]);
+    const first = rankEvents(crowded, {}, { today, sort: "best", fold: true, limit: 1 });
+    expect(first).toMatchObject({ total: 26, next: 1, folded: [] });
   });
 
   it("scores the worked example of the design brief", () => {
     const base = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027 } as EventSummary;
-    const at = (change: Partial<EventSummary>, km: number) => score({ ...base, ...change }, "2027-10-05", km);
+    const at = (change: Partial<EventSummary>, km: number) => score({ ...base, ...change }, "2027-10-05", [km]);
     expect(at({ start_date: "2027-10-10", scale: "regional" }, 6)).toBeCloseTo(76.5, 0);
     expect(at({ start_date: "2027-10-08" }, 1)).toBeCloseTo(75.8, 1);
     expect(at({ start_date: "2027-10-09", state: "uncertain" }, 2)).toBeCloseTo(68.1, 0);
-    expect(at({ start_date: "2027-10-09", is_platinum: 1 }, 187)).toBeCloseTo(74.5, 0);
     expect(at({ start_date: "2027-10-09", state: "cancelled" }, 0)).toBe(0);
+    expect(score({ ...base, start_date: "2027-10-09", is_platinum: 1 }, "2027-10-05", [999, 187])).toBeCloseTo(70.8, 0);
+  });
+});
+
+describe("days", () => {
+  it("counts an event on each of its days and leaves cancelled ones out", () => {
+    const { days, undated } = countDays(db, { from: "2027-08-14", to: "2027-08-15" });
+    const total = (date: string) => countEvents(db, { from: date, to: date, undated: false });
+    expect(days.map((day) => [day.date, day.total])).toEqual([["2027-08-14", total("2027-08-14")], ["2027-08-15", total("2027-08-15")]]);
+    expect(undated).toEqual([{ month: "2027-08", total: 1 }]);
+  });
+
+  it("stays inside the asked range", () => {
+    expect(countDays(db, { from: "2027-02-01", to: "2027-02-02" }).days.map((day) => day.date)).toEqual(["2027-02-01", "2027-02-02"]);
+  });
+});
+
+describe("areas", () => {
+  const { prefectures } = areas(db, 2027);
+  const hyogo = prefectures.find((prefecture) => prefecture.code === "28")!;
+  const city = (code: string) => hyogo.municipalities.find((item) => item.code === code)!;
+
+  it("lists every prefecture, also the empty ones", () => {
+    expect(prefectures).toHaveLength(47);
+    expect(prefectures.find((prefecture) => prefecture.code === "01")).toMatchObject({ events: 0, municipalities: [] });
+  });
+
+  it("counts the wards inside their city", () => {
+    const wards = hyogo.municipalities.filter((item) => item.parent === "28100");
+    expect(city("28100").events).toBe(26);
+    expect(wards.reduce((sum, ward) => sum + ward.events, 0)).toBe(26);
+    expect(hyogo.months.reduce((sum, count) => sum + count, 0)).toBe(26);
+    expect(listEvents(db, { city: "28100" }, 100).items).toHaveLength(26);
+    expect(listEvents(db, { city: "28106" }, 100).items).toHaveLength(city("28106").events);
+    expect(listEvents(db, { prefecture: "27" }).items).toEqual([]);
+  });
+});
+
+describe("search field", () => {
+  it("offers festivals and areas", () => {
+    expect(suggest(db, "長田", "2027-01-01").areas.map((area) => area.code)).toEqual(["28106"]);
+    expect(suggest(db, "kobe", "2027-01-01").areas[0]).toMatchObject({ code: "28100", events: 26 });
+    expect(suggest(db, "ルミナリエ", "2028-01-01").events.map((event) => event.name_ja)).toEqual(["第32回 神戸ルミナリエ"]);
+  });
+});
+
+describe("credits", () => {
+  it("lists the photos with the festival they belong to", () => {
+    const { items, total } = listCredits(db, {}, 10);
+    expect(total).toBe(1);
+    expect(items[0]).toMatchObject({ author: "Saigen Jiro", event_name_ja: "海神社 盆踊り" });
+    expect(listCredits(db, { query: "saigen" }, 10).total).toBe(1);
+    expect(listCredits(db, { query: "nobody" }, 10)).toEqual({ items: [], total: 0, next: null });
+    expect(listCredits(db, { ids: [items[0]!.id] }, 10).total).toBe(1);
+    expect(listCredits(db, { ids: [] }, 10).total).toBe(0);
+  });
+
+  it("lists the sources with their terms", () => {
+    expect(listSources(db)).toMatchObject([{ id: "kobe-city", events: 26, terms: "CC-BY-4.0" }]);
   });
 });
 
@@ -98,6 +195,17 @@ describe("map", () => {
     const placed = listEvents(db, summer, 1000).items.filter((event) => event.lat !== null).length;
     expect(total + pins.length).toBe(placed);
     expect(clusters.every((cluster) => cluster.matsuri + cluster.fireworks === cluster.total)).toBe(true);
+  });
+
+  it("gives the same clusters while the map moves inside a cell", () => {
+    const zoom = 11;
+    const whole = mapEvents(db, japan, zoom, summer).clusters;
+    const { west, south, east, north } = { west: 135.041, south: 34.611, east: 135.152, north: 34.673 };
+    const part = mapEvents(db, { west, south, east, north }, zoom, summer).clusters;
+    expect(part.length).toBeGreaterThan(0);
+    for (const cluster of part) expect(whole).toContainEqual(cluster);
+    const cells = wholeCells({ west, south, east, north }, zoom);
+    expect(cells.west <= west && cells.south <= south && cells.east >= east && cells.north >= north).toBe(true);
   });
 
   it("returns single events when zoomed in", () => {

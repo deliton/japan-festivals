@@ -1,35 +1,51 @@
 from __future__ import annotations
 
 import argparse
-import json
-import shutil
+import io
+import subprocess
+import sys
+import tarfile
 import tempfile
 from pathlib import Path
 
+import build
 import build_db
 import delta
 from editions import ROOT, edition
 
 
-def release(root: Path, name: str, version: int, first: bool) -> dict:
-    target = edition(name, root)
-    catalog, reference = build_db.load(root, name)
-    target.database.parent.mkdir(parents=True, exist_ok=True)
+def checked_out(reference: str, folder: Path) -> Path:
+    archive = subprocess.run(
+        ["git", "-C", str(ROOT), "archive", reference, "data"], check=True, capture_output=True,
+    ).stdout
+    with tarfile.open(fileobj=io.BytesIO(archive)) as packed:
+        packed.extractall(folder, filter="data")
+    return folder
+
+
+def release(base: Path, root: Path = ROOT) -> Path | None:
+    target = edition("open", root)
     with tempfile.TemporaryDirectory() as folder:
-        fresh = Path(folder) / "yoibi.sqlite"
-        build_db.build(catalog, reference, fresh, version)
-        manifest = delta.publish(fresh, target.files, None if first else target.database)
-        shutil.copyfile(fresh, target.database)
-    return manifest
+        old, new = Path(folder) / "old.sqlite", Path(folder) / "new.sqlite"
+        build_db.build(*build_db.load("open", base), old)
+        build_db.build(*build_db.load("open", root), new)
+        path = delta.write_delta(old, new, target.deltas)
+        with delta.open_read(new) as connection:
+            info = delta.meta(connection)
+    kept = {step["path"] for step in delta.chain(target.deltas, info["content_sha256"], int(info["schema_version"]))}
+    for stale in set(target.deltas.glob("delta-*.json.gz")) - kept:
+        stale.unlink()
+    return path
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("version", type=int)
-    parser.add_argument("--edition", choices=("open", "full"), default="open")
-    parser.add_argument("--first", action="store_true")
+    parser.add_argument("--base", default="origin/main")
     options = parser.parse_args()
-    print(json.dumps(release(ROOT, options.edition, options.version, options.first), indent=2))
+    with tempfile.TemporaryDirectory() as folder:
+        path = release(checked_out(options.base, Path(folder)))
+    build.build()
+    sys.stdout.write(f"{path.name}, {path.stat().st_size} bytes\n" if path else "nothing changed\n")
 
 
 if __name__ == "__main__":

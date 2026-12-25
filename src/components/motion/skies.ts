@@ -36,12 +36,12 @@ function scaled(unit: number, floor: number, spots: readonly (readonly [number, 
 export const SKIES: Record<SkyName, Sky> = {
   home: {
     size: [1600, 480],
-    unit: 1.75,
-    ground: 350 / 1.75,
-    stage: scaled(1.75, 372, [
-      [1130, 156, 134],
-      [1396, 144, 102],
-      [906, 214, 76],
+    unit: 3.5,
+    ground: 380 / 3.5,
+    stage: scaled(3.5, 400, [
+      [1080, 170, 165],
+      [1400, 160, 120],
+      [760, 205, 105],
     ]),
   },
   app: {

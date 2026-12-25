@@ -68,3 +68,55 @@ jobs:
           name: screens-${{ matrix.part }}
           path: ios/build/screens
           retention-days: 14
+
+  landing:
+    name: Landing page pictures
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    if: github.event_name == 'workflow_dispatch'
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ja, en]
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      NAMES: ^(warm-up|[a-z]+-${{ matrix.language }}-)
+      SCREENS_PATIENCE: "3"
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ios/scripts/landing_screens.sh ios/build/landing "$NAMES"
+      - if: always()
+        name: Upload artifact 7.0.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: landing-${{ matrix.language }}
+          path: ios/build/landing
+          retention-days: 14
+
+  prints:
+    name: All pictures in one download
+    runs-on: macos-15-intel
+    timeout-minutes: 15
+    needs: [screens, landing]
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' }}
+    permissions:
+      actions: read
+      contents: read
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ios/scripts/pack_prints.sh "$GITHUB_RUN_ID" ios/build/prints
+      - name: Upload artifact 7.0.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: yoibi-prints
+          path: ios/build/prints
+          retention-days: 14

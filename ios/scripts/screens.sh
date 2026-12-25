@@ -29,7 +29,7 @@ shoot() {
     xcrun simctl ui "$device" appearance "$look"
     xcrun simctl ui "$device" content_size "$size"
     xcrun simctl launch --terminate-running-process "$device" "$bundle" "${common[@]}" "$@" >/dev/null
-    sleep "$pause"
+    sleep "$((pause * ${SCREENS_PATIENCE:-1}))"
     xcrun simctl io "$device" screenshot --type=png "$out/$name.png" >/dev/null 2>&1
     running="$(xcrun simctl spawn "$device" launchctl list)"
     if [[ "$running" != *"$bundle"* ]]; then

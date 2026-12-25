@@ -19,7 +19,7 @@ export function MapStop({ lang, today, venues, picked }: Props) {
   const words = APP[lang].map;
   const visual = (
     <Frame screen="map" lang={lang}>
-      <div className={styles.night}>
+      <div className={styles.night} data-night="">
         <LightsMap venues={venues} picked={picked} lang={lang} />
       </div>
       {picked && (

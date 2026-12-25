@@ -8,7 +8,7 @@ const PLATINUM = 3;
 export function Rack({ lang }: { lang: Lang }) {
   const words = APP[lang];
   return (
-    <section className={styles.rack}>
+    <section className={styles.rack} data-night="">
       <div className={styles.inner}>
         <h2>{words.rack}</h2>
         <ul>

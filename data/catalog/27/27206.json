@@ -1,0 +1,804 @@
+{
+ "places": [
+  {
+   "id": 272060001,
+   "registry": null,
+   "name_ja": "泉穴師神社",
+   "name_reading": "いずみあなしじんじゃ",
+   "name_en": "Izumianashi Shrine",
+   "kind": "shrine",
+   "municipality": "27206",
+   "address_ja": null,
+   "town_ja": "豊中町一丁目",
+   "town_en": "Toyonakacho 1",
+   "lat": 34.496726,
+   "lon": 135.419834,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11554908"
+  },
+  {
+   "id": 272060002,
+   "registry": null,
+   "name_ja": "大津神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27206",
+   "address_ja": null,
+   "town_ja": "若宮町",
+   "town_en": "Wakamiyacho",
+   "lat": 34.505028,
+   "lon": 135.404944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q141688458"
+  },
+  {
+   "id": 272060006,
+   "registry": null,
+   "name_ja": "浜街道周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27206",
+   "address_ja": null,
+   "town_ja": "東港町",
+   "town_en": "Higashiminatocho",
+   "lat": 34.506734,
+   "lon": 135.400161,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272060007,
+   "registry": null,
+   "name_ja": "なぎさ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27206",
+   "address_ja": null,
+   "town_ja": "なぎさ町",
+   "town_en": "Nagisacho",
+   "lat": 34.50844,
+   "lon": 135.398515,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272060008,
+   "registry": null,
+   "name_ja": "シーパスパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272060010,
+   "registry": null,
+   "name_ja": "泉大津フェニックス",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272060001,
+   "place": 272060002,
+   "name_ja": "泉大津だんじりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/sportseisyonen/ibento/16163.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/sportseisyonen/ibento/16163.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/material/files/group/1/kouhouR0709p09-17_2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/material/files/group/1/kouhouR0609_p06-14.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泉大津だんじり祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060002,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 飯之山神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "飯之山神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/sportseisyonen/ibento/16163.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泉穴師神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060003,
+   "place": 272060006,
+   "name_ja": "浜街道まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.izumiotsu.lg.jp/kakuka/tosiseisakubu/matidukuriseisakuka02/tantougyoumu/keikaku/hamakaidou/1426052802743.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:5:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-24",
+     "end": "2026-05-24",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/kakuka/tosiseisakubu/matidukuriseisakuka02/tantougyoumu/keikaku/hamakaidou/1426052802743.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/material/files/group/1/kouhouR0707_all.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060004,
+   "place": 272060007,
+   "name_ja": "泉大津 海辺の夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.izumiotsu.lg.jp/kakuka/koushitsu/tiikikeizaika/kowanshinko/ibento/13369.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/kakuka/koushitsu/tiikikeizaika/kowanshinko/ibento/13369.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/material/files/group/1/kouhouR0709p09-17_2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou-tadaoka-2025-08.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060005,
+   "place": 272060008,
+   "name_ja": "シーパスパーク 盆ダンスフェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆ダンスフェス",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/material/files/group/1/kouhouR0809_p18-26.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060007,
+   "place": 272060010,
+   "name_ja": "泉大津フェニックス海上花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "海上花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumiotsu-city",
+     "url": "https://www.city.izumiotsu.lg.jp/material/files/group/1/kouhouR0609_p06-14.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060009,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 戎まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "戎まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:9:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060010,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 とんど焼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど焼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060011,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:4:5:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泉穴師神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060012,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 夏越大祓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越大祓",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060013,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 夏宮祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏宮祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泉穴師神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060014,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 栲幡祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "栲幡祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-01",
+     "end": "2027-11-01",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泉穴師神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060015,
+   "place": 272060001,
+   "name_ja": "泉穴師神社 冬宮祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "冬宮祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://izumi.anashi-jinja.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-15",
+     "end": "2027-12-15",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumi-anashi-shrine",
+     "url": "https://izumi.anashi-jinja.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泉穴師神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272060016,
+   "place": 272060002,
+   "name_ja": "大津神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大津神社_(泉大津市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

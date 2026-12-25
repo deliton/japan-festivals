@@ -1,0 +1,370 @@
+{
+ "places": [
+  {
+   "id": 271470001,
+   "registry": null,
+   "name_ja": "法雲寺",
+   "name_reading": null,
+   "name_en": "Hōun-ji Temple",
+   "kind": "temple",
+   "municipality": "27147",
+   "address_ja": null,
+   "town_ja": "今井",
+   "town_en": "Imai",
+   "lat": 34.55167,
+   "lon": 135.54833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11555394"
+  },
+  {
+   "id": 271470003,
+   "registry": null,
+   "name_ja": "菅生神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27147",
+   "address_ja": null,
+   "town_ja": "菅生",
+   "town_en": "Sugo",
+   "lat": 34.523539,
+   "lon": 135.56777,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271470004,
+   "registry": null,
+   "name_ja": "丹比神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27147",
+   "address_ja": null,
+   "town_ja": "多治井",
+   "town_en": "Tajii",
+   "lat": 34.544194,
+   "lon": 135.566871,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271470005,
+   "registry": null,
+   "name_ja": "廣國神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27147",
+   "address_ja": null,
+   "town_ja": "大保",
+   "town_en": "Daiho",
+   "lat": 34.551316,
+   "lon": 135.556274,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271470006,
+   "registry": null,
+   "name_ja": "堺市総合防災センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27147",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271470001,
+   "place": 271470003,
+   "name_ja": "菅生神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271470002,
+   "place": 271470004,
+   "name_ja": "丹比神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271470003,
+   "place": 271470005,
+   "name_ja": "廣國神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271470004,
+   "place": 271470001,
+   "name_ja": "法雲寺 万灯会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "万灯会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271470005,
+   "place": 271470006,
+   "name_ja": "みはら区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-02",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-11-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/r7_2gatu.files/R7.2_R8hureaimatsuri.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2025.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kosodate/hughug/wakamono_shien/shidoin/r7report.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

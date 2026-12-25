@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "27127",
    "address_ja": null,
-   "town_ja": "長柄中一丁目",
-   "town_en": "Nagaranaka 1",
+   "town_ja": "国分寺一丁目",
+   "town_en": "Kokubunji 1",
    "lat": 34.710333,
    "lon": 135.515306,
    "precision": "point",
@@ -60,8 +60,8 @@
    "kind": "shrine",
    "municipality": "27127",
    "address_ja": null,
-   "town_ja": "長柄西二丁目",
-   "town_en": "Nagaranishi 2",
+   "town_ja": "長柄中三丁目",
+   "town_en": "Nagaranaka 3",
    "lat": 34.716068,
    "lon": 135.514099,
    "precision": "point",
@@ -128,8 +128,8 @@
    "kind": "shrine",
    "municipality": "27127",
    "address_ja": null,
-   "town_ja": "中津三丁目",
-   "town_en": "Nakatsu 3",
+   "town_ja": "中津二丁目",
+   "town_en": "Nakatsu 2",
    "lat": 34.713417,
    "lon": 135.495417,
    "precision": "point",
@@ -162,8 +162,8 @@
    "kind": "shrine",
    "municipality": "27127",
    "address_ja": null,
-   "town_ja": "大淀南二丁目",
-   "town_en": "Oyodominami 2",
+   "town_ja": "大淀中三丁目",
+   "town_en": "Oyodonaka  3",
    "lat": 34.702694,
    "lon": 135.4845,
    "precision": "point",
@@ -485,12 +485,12 @@
    "kind": "shrine",
    "municipality": "27127",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "西天満五丁目",
+   "town_en": "Nishitemma 5",
+   "lat": 34.698791,
+   "lon": 135.507656,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -502,29 +502,12 @@
    "kind": "shrine",
    "municipality": "27127",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
-   "id": 271270112,
-   "registry": null,
-   "name_ja": "淀川河川敷",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "27127",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "松ケ枝町",
+   "town_en": "Matsugaecho",
+   "lat": 34.698973,
+   "lon": 135.516411,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -2912,58 +2895,6 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B9%83%E6%9C%A8%E7%A5%9E%E7%A4%BE",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 271270064,
-   "place": 271270112,
-   "name_ja": "なにわ淀川花火大会",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "fireworks",
-   "has_fireworks": true,
-   "category": "fireworks",
-   "scale": "national",
-   "motif": "fireworks",
-   "rule": "M:10",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 10,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-10-17",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "other",
-     "url": "https://yodogawawatch.osaka.jp/archives/1419",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%AB%E3%82%8F%E6%B7%80%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
      "checked_on": "2026-12-25"
     }
    ]

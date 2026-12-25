@@ -1,0 +1,916 @@
+{
+ "places": [
+  {
+   "id": 273660003,
+   "registry": null,
+   "name_ja": "国玉神社",
+   "name_reading": "くたまのじんじゃ",
+   "name_en": "Kutamano Shrine",
+   "kind": "shrine",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "深日",
+   "town_en": "Fuke",
+   "lat": 34.319391,
+   "lon": 135.1518,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135039194"
+  },
+  {
+   "id": 273660004,
+   "registry": null,
+   "name_ja": "船守神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "淡輪",
+   "town_en": "Tannowa",
+   "lat": 34.313826,
+   "lon": 135.182572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660005,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "多奈川小島",
+   "town_en": "Tanagawakoshima",
+   "lat": 34.314628,
+   "lon": 135.10557,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660006,
+   "registry": null,
+   "name_ja": "町民体育館西側",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "淡輪",
+   "town_en": "Tannowa",
+   "lat": 34.313826,
+   "lon": 135.182572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660007,
+   "registry": null,
+   "name_ja": "青少年グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "淡輪",
+   "town_en": "Tannowa",
+   "lat": 34.313826,
+   "lon": 135.182572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660008,
+   "registry": null,
+   "name_ja": "深日会館広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "深日",
+   "town_en": "Fuke",
+   "lat": 34.314704,
+   "lon": 135.156281,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660009,
+   "registry": null,
+   "name_ja": "東会館広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273660010,
+   "registry": null,
+   "name_ja": "港会館駐車場広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273660013,
+   "registry": null,
+   "name_ja": "旧孝子小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "孝子",
+   "town_en": "Kyoshi",
+   "lat": 34.29108,
+   "lon": 135.163782,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660014,
+   "registry": null,
+   "name_ja": "淡輪あたご山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "淡輪",
+   "town_en": "Tannowa",
+   "lat": 34.313826,
+   "lon": 135.182572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660015,
+   "registry": null,
+   "name_ja": "深日港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "深日",
+   "town_en": "Fuke",
+   "lat": 34.314704,
+   "lon": 135.156281,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660016,
+   "registry": null,
+   "name_ja": "深日漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": "深日",
+   "town_en": "Fuke",
+   "lat": 34.314704,
+   "lon": 135.156281,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273660017,
+   "registry": null,
+   "name_ja": "みさき公園駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273660001,
+   "place": 273660004,
+   "name_ja": "淡輪やぐら秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/jinja/funamori/jinja.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660002,
+   "place": 273660003,
+   "name_ja": "深日やぐら秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-12",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/jinja/kunitama/jinja.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660003,
+   "place": 273660005,
+   "name_ja": "小島やぐら秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-12",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hannan-yagura",
+     "url": "https://yagura.main.jp/jinja/index/jinja.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660004,
+   "place": 273660006,
+   "name_ja": "淡輪盆踊り 町民体育館西側",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660005,
+   "place": 273660007,
+   "name_ja": "泉州淡輪盆踊り 青少年グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660006,
+   "place": 273660008,
+   "name_ja": "深日盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660007,
+   "place": 273660009,
+   "name_ja": "多奈川東 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660008,
+   "place": 273660010,
+   "name_ja": "多奈川港 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660011,
+   "place": 273660013,
+   "name_ja": "孝子夕涼み会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5103.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660012,
+   "place": 273660014,
+   "name_ja": "つつじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-29",
+     "end": "2026-04-29",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-04-14",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-04-29",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-04-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5888.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5385.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/4950.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660013,
+   "place": 273660015,
+   "name_ja": "深日港フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "フェスティバル",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/fukekoufwsuteibaru/index.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:6:-1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-28",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "cancelled",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-06-29",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-06-28",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5385.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/fukekoufwsuteibaru/dai13kai_2/5931.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660014,
+   "place": 273660016,
+   "name_ja": "深日漁港ふれあいフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ふれあいフェスタ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://fuke-gyokou.com/festa.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5385.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/material/files/group/7/R808misakidayori.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://fuke-gyokou.com/festa.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273660015,
+   "place": 273660017,
+   "name_ja": "みさきの光宴",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-30",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "misaki-town",
+     "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5385.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

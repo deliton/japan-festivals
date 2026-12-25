@@ -68,17 +68,18 @@ def official_url(event: dict, hosts: Hosts) -> str | None:
 def judge(event: dict, ended: set[str], twice: set[str], setting: Setting) -> Verdict:
     evidence = evidence_of(event, setting.hosts)
     found = projection.forecast(event, evidence, announced_next(event, setting.hosts, projection.NEXT_YEAR))
-    years = [*projection.this_year(evidence, setting.checked_on), projection.next_occurrence(found, setting.checked_on)]
+    due = projection.due_year(event, evidence)
+    following = projection.next_occurrence(found, setting.checked_on, due)
     row = {
         **named(event, twice, setting),
         "official_url": official_url(event, setting.hosts),
         "wikidata": None,
         **kind_of(event),
         "rule": found.rule,
-        "every_years": 1,
+        "every_years": projection.interval(event),
         "basis": found.basis,
         "stability": found.stability,
-        "occurrences": years,
+        "occurrences": [*projection.this_year(evidence, setting.checked_on), following],
         "past": projection.past(evidence),
         "sources": sources_of(evidence, setting),
     }

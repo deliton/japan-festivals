@@ -8,6 +8,7 @@ struct SearchPanel: View {
     @Environment(\.language) private var language
     @State private var text = ""
     @State private var answer = OnboardingModel.Answer.none
+    @State private var answered = ""
     @FocusState private var isTyping: Bool
 
     var body: some View {
@@ -31,6 +32,12 @@ struct SearchPanel: View {
             let found = await model.matches(text, in: language)
             guard !Task.isCancelled else { return }
             answer = found
+            answered = text
+        }
+        .task(id: text) {
+            try? await Task.sleep(for: .seconds(1))
+            guard !Task.isCancelled, answered != text else { return }
+            answer = .searching
         }
     }
 

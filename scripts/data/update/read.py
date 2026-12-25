@@ -111,12 +111,16 @@ def dated_reading(fitting: list[Span], dated: set[Span]) -> Reading:
     return Reading("not_found", reason="other_year" if dated else "date")
 
 
+def all_dates(parts: list[list[str]], on_page: set[int], today: date) -> set[Span]:
+    return {span for part in parts for span in first_dates(part, on_page, today)}
+
+
 def read(lines: list[str], keys: list[str], year: int, today: date) -> Reading:
     on_page = years_on(lines)
     parts = [passage(lines, at, on_page, today) for at in named_lines(lines, keys)]
     if not parts:
         return Reading("not_found", reason="name")
-    dated = set().union(*(first_dates(part, on_page, today) for part in parts))
+    dated = all_dates(parts, on_page, today)
     fitting = sorted(span for span in dated if span.start.year == year)
     only = fitting[0] if len(fitting) == 1 else None
     speaks_of_year = fitting or (not dated and max(on_page, default=0) == year)

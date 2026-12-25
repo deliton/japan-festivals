@@ -128,6 +128,20 @@ class WholeUpdateTests(RefreshCase):
         self.look("2027-06-24")
         self.assertEqual((self.site.sent["/summer"], self.site.unchanged["/summer"]), (2, 1))
 
+    def test_the_closest_come_first_when_the_time_is_up(self):
+        self.listed("/summer", TAISHOSUJI, KOMAGABAYASHI)
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月31日（土）"))
+        minutes = iter(range(0, 6000, 20))
+        pages = Pages(self.root / "cache", schemes=("http",), pause=0, clock=lambda: next(minutes) * 60)
+        calendar = Calendar(self.data)
+        calendar.towns = {
+            path: town | {"events": [event for event in town["events"] if event["sources"]]}
+            for path, town in calendar.towns.items()
+        }
+        given = refresh.look(calendar, SOURCES, pages, date(2027, 7, 5))
+        self.assertEqual([item["event"] for item in given["observations"]], [KOMAGABAYASHI])
+        self.assertEqual(given["waiting"], [TAISHOSUJI])
+
     def test_a_change_waits_until_it_is_merged(self):
         self.listed("/summer", TAISHOSUJI)
         self.site.pages["/summer"] = page(("大正筋縁日", "7月31日（土）"))

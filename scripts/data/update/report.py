@@ -78,9 +78,11 @@ def person_lines(report: dict, names: dict[int, str]) -> list[str]:
 def open_lines(report: dict, names: dict[int, str]) -> list[str]:
     failed = [f"- Not read ({reason}): {url}" for url, reason in sorted(report["failed"].items())]
     late = [f"- Close, and not checked for over 30 days: {names[number]} ({number})" for number in report["overdue"]]
-    unknown = len(report["without_address"])
-    bare = [f"- Due, with no page that may be read here: {unknown} festivals"] if unknown else []
-    return [*failed, *late, *bare]
+    counts = {
+        "Due, with no page that may be read here": len(report["without_address"]),
+        "Due, left for the next run because the time was up": len(report["waiting"]),
+    }
+    return [*failed, *late, *(f"- {what}: {number} festivals" for what, number in counts.items() if number)]
 
 
 def pull_request(report: dict, names: dict[int, str]) -> str:

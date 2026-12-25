@@ -39,5 +39,7 @@ def checked(given: dict, known: dict[int, set[str]]) -> dict:
     if wrong:
         raise ValueError(f"{len(wrong)} observations do not fit the catalogue")
     looked = {key: day for key, day in given.get("looked", {}).items() if key.isdigit() and is_day(day)}
-    ids = [number for number in given.get("without_address", []) if number in known]
-    return {"today": given["today"], "looked": looked, "without_address": ids, "observations": given["observations"]}
+    lists = {
+        name: [number for number in given.get(name, []) if number in known] for name in ("without_address", "waiting")
+    }
+    return {"today": given["today"], "looked": looked, "observations": given["observations"]} | lists

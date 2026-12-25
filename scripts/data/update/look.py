@@ -2,20 +2,21 @@ from __future__ import annotations
 
 import json
 import re
-from collections.abc import Iterator
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 
 import tree
 from editions import ROOT
 
-from update.calendar import Calendar, next_edition
+from update.calendar import Calendar, first_day, next_edition
 from update.due import is_due
 from update.pages import PageError, Pages
 from update.read import keys_of, read
 from update.text import lines_of
 
 LOOKED = "looked.json"
+MOST_SECONDS = 1800
 
 
 def open_terms() -> re.Pattern:
@@ -61,21 +62,34 @@ def failure(event: dict, url: str, reason: str, today: date) -> dict:
     return {"event": event["id"], "url": url, "year": next_edition(event, today)["year"]} | empty
 
 
-def observe(calendar: Calendar, wanted: list[tuple[dict, list[str]]], pages: Pages, today: date) -> Iterator[dict]:
-    names = calendar.place_names
-    read_once: dict[str, list[str] | str] = {}
-    for event, urls in wanted:
-        for url in urls:
-            if url not in read_once:
-                try:
-                    read_once[url] = lines_of(pages.read(url))
-                except PageError as error:
-                    read_once[url] = str(error)
-            lines = read_once[url]
-            if isinstance(lines, str):
-                yield failure(event, url, lines, today)
-            else:
-                yield observation(event, names.get(event["place"], ""), url, lines, today)
+@dataclass
+class Reader:
+    pages: Pages
+    names: dict[int, str]
+    today: date
+    read_once: dict[str, list[str] | str] = field(default_factory=dict)
+
+    def lines(self, url: str) -> list[str] | str:
+        if url not in self.read_once:
+            try:
+                self.read_once[url] = lines_of(self.pages.read(url))
+            except PageError as error:
+                self.read_once[url] = str(error)
+        return self.read_once[url]
+
+    def observe(self, event: dict, urls: list[str]) -> list[dict]:
+        found = [(url, self.lines(url)) for url in urls]
+        place = self.names.get(event["place"], "")
+        return [
+            failure(event, url, lines, self.today)
+            if isinstance(lines, str)
+            else observation(event, place, url, lines, self.today)
+            for url, lines in found
+        ]
+
+
+def closeness(event: dict, today: date) -> date:
+    return first_day(next_edition(event, today))
 
 
 def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date, everything: bool = False) -> dict:
@@ -83,10 +97,21 @@ def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date
     readable = readable_sources(sources, everything)
     looked = tree.read_json(pages.cache / LOOKED, {})
     due = [event for event in calendar.events if is_due(event, looked, today)]
-    wanted = [(event, addresses(event, links, readable)) for event in due]
+    wanted = [
+        (event, addresses(event, links, readable)) for event in sorted(due, key=lambda row: closeness(row, today))
+    ]
+    reader = Reader(pages, calendar.place_names, today)
+    end = pages.clock() + MOST_SECONDS
+    seen, waiting = [], []
+    for event, urls in wanted:
+        if pages.clock() < end:
+            seen += reader.observe(event, urls)
+        else:
+            waiting.append(event["id"])
     return {
         "today": today.isoformat(),
         "looked": looked,
         "without_address": [event["id"] for event, urls in wanted if not urls],
-        "observations": list(observe(calendar, wanted, pages, today)),
+        "waiting": waiting,
+        "observations": seen,
     }

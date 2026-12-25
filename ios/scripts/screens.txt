@@ -52,6 +52,10 @@ settings-english|light|large|4|-screen settings -yoibiLanguage en
 places|light|large|4|-screen places
 places-denied|light|large|4|-screen places -locationDenied YES
 place-editor|light|large|5|-screen editPlace
+place-search|light|large|12|-screen editPlace -search 三ノ宮駅
+place-search-city|light|large|12|-screen editPlace -search 堺市
+place-search-postcode|light|large|12|-screen editPlace -search 650-0001
+place-search-english|light|large|12|-screen editPlace -search Sannomiya -yoibiLanguage en
 chips|light|large|4|-screen chips
 remove-ads|light|large|6|-screen removeAds
 bought|light|large|5|-screen removeAds -adFree YES

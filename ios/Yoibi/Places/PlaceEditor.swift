@@ -27,7 +27,10 @@ struct PlaceEditor: View {
             searchField
             outcome
         }
-        .onAppear { label = saved?.label ?? "" }
+        .onAppear {
+            label = saved?.label ?? ""
+            if let search = model.options.search { query = search }
+        }
         .task(id: query, search)
     }
 

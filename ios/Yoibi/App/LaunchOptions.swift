@@ -38,6 +38,7 @@ struct LaunchOptions {
     var chips: [FilterChip.Preset] = []
     var pick: Int?
     var showsJapan = false
+    var search: String?
 
     static func current(_ defaults: UserDefaults = .standard) -> LaunchOptions {
         var options = LaunchOptions()
@@ -62,6 +63,7 @@ struct LaunchOptions {
                 .compactMap { FilterChip.Preset(rawValue: String($0)) }
             options.pick = defaults.object(forKey: "pick").map { _ in defaults.integer(forKey: "pick") }
             options.showsJapan = defaults.bool(forKey: "japan")
+            options.search = defaults.string(forKey: "search")
             options.skipsOnboarding = options.screen != nil || options.places != nil
         #endif
         return options

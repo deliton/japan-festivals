@@ -17,7 +17,7 @@ struct RemotePhoto<Placeholder: View>: View {
     private var address: URL? { PhotoAddress.address(of: url, size: size, on: AppConfiguration.photos) }
 
     var body: some View {
-        content.task(id: address, load)
+        ZStack { content }.task(id: address, load)
     }
 
     @ViewBuilder private var content: some View {

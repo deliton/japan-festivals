@@ -17,7 +17,7 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
     }
 
     func places(matching query: String, language: Language) async throws -> [PlaceResult] {
-        try await Self.answer(within: .seconds(12)) { try await Self.search(query, language) }
+        try await Self.search(query, language)
     }
 
     func currentPlace(language: Language) async throws -> PlaceResult {
@@ -49,12 +49,12 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
     }
 
     private static func search(_ query: String, _ language: Language) async throws -> [PlaceResult] {
-        async let towns = found(query, .address, language)
-        async let stations = found(query, .pointOfInterest, language)
+        async let towns = answer(within: .seconds(10)) { try await found(query, .address, language) }
+        async let stations = answer(within: .seconds(10)) { try await found(query, .pointOfInterest, language) }
         let answers = await [try? towns, try? stations]
-        guard answers.contains(where: { $0 != nil }) else { throw PlaceError.unavailable }
         let wantsStation = query.hasSuffix("駅") || query.lowercased().hasSuffix("station")
         let ordered = (wantsStation ? answers.reversed() : answers).compactMap { $0 }.joined()
+        guard !ordered.isEmpty || !answers.contains(nil) else { throw PlaceError.unavailable }
         var seen: Set<String> = []
         return ordered.filter { seen.insert("\($0.name) \($0.area)").inserted }
     }

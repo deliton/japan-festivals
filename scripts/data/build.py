@@ -40,9 +40,11 @@ def build(name: str = "open", root: Path = ROOT, base_url: str = "/data/", site:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--edition", choices=("open", "full"), default="open")
+    parser.add_argument("--root", type=Path, default=ROOT)
     options = parser.parse_args()
     manifest = build(
         options.edition,
+        options.root,
         base_url=(os.environ.get("YOIBI_FILES_URL") or "/data").rstrip("/") + "/",
         site=os.environ.get("YOIBI_PUBLISHED_URL") or "",
     )

@@ -4,8 +4,9 @@ import { mapEvents, tooWide, wholeCells } from "@/lib/map";
 import { must } from "@/lib/must";
 import { listEvents } from "@/lib/queries";
 import { severalYears } from "./versions";
+import { SAMPLE } from "./expectations";
 
-const db = openDatabase("db/yoibi.sqlite");
+const db = openDatabase(SAMPLE);
 const japan = { west: 122, south: 24, east: 154, north: 46 };
 const summer = { from: "2027-07-01", to: "2027-08-31" };
 

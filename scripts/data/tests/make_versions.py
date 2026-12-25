@@ -8,6 +8,7 @@ from pathlib import Path
 
 import build_db
 import delta
+from editions import SAMPLE
 
 
 def event_named(catalog: dict, name: str) -> dict:
@@ -44,7 +45,7 @@ def third(catalog: dict) -> dict:
 
 
 def make(folder: Path) -> None:
-    catalog, reference = build_db.load("open")
+    catalog, reference = build_db.load("open", SAMPLE)
     databases = []
     for version, content in enumerate((catalog, second(catalog), third(catalog)), start=1):
         databases.append(folder / f"v{version}.sqlite")

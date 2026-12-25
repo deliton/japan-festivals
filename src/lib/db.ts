@@ -12,7 +12,7 @@ export function openDatabase(path: string): DatabaseSync {
 }
 
 export function database(): DatabaseSync {
-  shared ??= openDatabase(process.env.YOIBI_DATABASE ?? join(process.cwd(), "db", "yoibi.sqlite"));
+  shared ??= openDatabase(process.env.YOIBI_DATABASE || join(process.cwd(), "db", "yoibi.sqlite"));
   return shared;
 }
 

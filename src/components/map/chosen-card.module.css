@@ -1,0 +1,40 @@
+.card {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 2.5rem;
+  left: 0.75rem;
+  z-index: 1;
+  display: flex;
+  gap: 0.5rem;
+  max-height: 14rem;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  background: var(--surface);
+}
+
+.events {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.events h2 {
+  font-size: 0.9375rem;
+}
+
+.events a {
+  --thumb: 5.5rem;
+
+  flex: none;
+}
+
+@media (min-width: 60rem) {
+  .card {
+    right: auto;
+    left: 1rem;
+    width: 25rem;
+  }
+}

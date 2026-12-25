@@ -73,10 +73,14 @@ def stated_by(event: dict, hosts: Hosts) -> str | None:
     return None
 
 
+def gives_day(source: dict) -> bool:
+    return source.get("from") == "encyclopedia" and bool({"date", "rule"} & set(source.get("gives") or []))
+
+
 def is_listed(event: dict, editions: list[Edition], hosts: Hosts) -> bool:
     dated = {edition.url for edition in editions}
     written = bool(event.get("rule_text")) and event.get("rule_url") not in dated
-    known = [source["url"] for source in event.get("sources") or [] if source.get("from") == "encyclopedia"]
+    known = [source["url"] for source in event.get("sources") or [] if gives_day(source) and source["url"] not in dated]
     pages = [*known, *([event.get("rule_url")] if written else [])]
     return any(hosts.source_of(page) for page in pages)
 

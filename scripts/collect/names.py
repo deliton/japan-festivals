@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import re
 
+from hosts import Hosts
 from ledger import lasting_name, plain
 
 COMMON = re.compile(
@@ -21,15 +22,14 @@ def name_of(event: dict, twice: set[str]) -> tuple[str, str | None]:
         rest = name[len(place) :].strip() if name.startswith(place) else ""
         return name, rest or None
     if is_common(name) or name in twice:
-        return f"{place} {name}", name
+        return f"{place_name(place)} {name}", name
     return name, None
 
 
 def place_name(name: str) -> str:
-    first, *others = re.split(r"[、,]", name)
-    return f"{first.removesuffix('ほか').strip()}ほか" if others else name
+    first, *others = re.split(r"[、,](?![^（(]*[）)])", name)
+    return f"{first.removesuffix('ほか').strip()}ほか" if others else name.replace("、", "・")
 
 
-def readable(event: dict) -> str | None:
-    source = event.get("reading_source") or ""
-    return event.get("name_reading") if source.startswith("http") else None
+def readable(event: dict, hosts: Hosts) -> str | None:
+    return event.get("name_reading") if hosts.source_of(event.get("reading_source")) else None

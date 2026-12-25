@@ -1,0 +1,126 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: #141b2e;
+  color: var(--on-night);
+}
+
+.town {
+  width: 100%;
+  height: 13rem;
+  object-fit: cover;
+  object-position: 83% 100%;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: calc(var(--page) + 2 * var(--gutter));
+  margin: 0 auto;
+  padding: 1.25rem var(--gutter) 0.5rem;
+}
+
+.inner p {
+  color: #d3dae6;
+  font-size: 0.9375rem;
+}
+
+.search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.5rem;
+  color: var(--on-night);
+}
+
+.search label {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 3.5rem;
+  padding: 0 1rem;
+  border: 1.5px solid light-dark(transparent, var(--muted));
+  border-radius: 0.875rem;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.search label:focus-within {
+  outline: 2px solid var(--on-night);
+  outline-offset: 2px;
+}
+
+.search input {
+  width: 100%;
+  min-width: 0;
+  min-height: 3.5rem;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+
+.search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.here {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 7rem;
+  min-height: 3.5rem;
+  padding: 0 1rem;
+  border: 1.5px solid var(--on-night);
+  border-radius: 0.875rem;
+  background: rgb(20 27 46 / 80%);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.here:hover {
+  background: #2e3854;
+}
+
+.message {
+  grid-column: 1 / -1;
+  min-height: 1.5rem;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+@media (min-width: 60rem) {
+  .hero {
+    display: block;
+    height: 22.5rem;
+  }
+
+  .town {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-position: 100% 100%;
+  }
+
+  .inner {
+    position: relative;
+    padding-top: 3.5rem;
+  }
+
+  .inner h1 {
+    font-size: 2.25rem;
+  }
+
+  .inner p {
+    max-width: 30rem;
+  }
+
+  .search {
+    max-width: 36rem;
+  }
+}

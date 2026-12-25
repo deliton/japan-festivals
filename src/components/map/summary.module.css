@@ -1,0 +1,75 @@
+.summary {
+  --thumb: 4.5rem;
+
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-width: 0;
+  text-decoration: none;
+}
+
+.summary:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+.picture > * {
+  width: var(--thumb);
+  height: var(--thumb);
+}
+
+.text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.name {
+  display: flex;
+  gap: 0.375rem;
+  line-height: 1.5;
+}
+
+.name svg {
+  margin-top: 0.1875rem;
+}
+
+.name strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 900;
+  overflow-wrap: anywhere;
+}
+
+.name span[lang],
+.place {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.when {
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.facts {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  overflow: hidden;
+  max-width: 100%;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.place b {
+  display: block;
+  color: var(--warning-ink);
+}

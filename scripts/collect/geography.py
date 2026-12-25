@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from editions import ROOT
+from geocode import distance_m
 
 COLUMNS = {
     "city_code": "市区町村コード",
@@ -17,6 +18,7 @@ COLUMNS = {
     "lat": "緯度",
     "lon": "経度",
 }
+NEAR_M = 2000
 FIELDS = {"label": "l", "en": "en", "kana": "kana"}
 
 
@@ -26,11 +28,12 @@ def towns_of(national: Path, prefecture: str) -> list[dict]:
     return [{name: row[column] for name, column in COLUMNS.items()} for row in rows]
 
 
-def nearest(towns: list[dict], lat: float, lon: float) -> str:
+def nearest(towns: list[dict], lat: float, lon: float) -> str | None:
     def apart(town: dict) -> float:
         return (float(town["lat"]) - lat) ** 2 + ((float(town["lon"]) - lon) * 0.82) ** 2
 
-    return min(towns, key=apart)["city_code"]
+    town = min(towns, key=apart)
+    return town["city_code"] if distance_m(float(town["lat"]), float(town["lon"]), lat, lon) <= NEAR_M else None
 
 
 def item_of(row: dict, towns: list[dict]) -> dict:
@@ -46,7 +49,8 @@ def items_of(answers: list[Path], towns: list[dict]) -> list[dict]:
         for row in json.loads(answer.read_text("utf-8")):
             if "lat" in row:
                 item = item_of(row, towns)
-                found.setdefault(item["qid"], item)
+                if item["municipality"]:
+                    found.setdefault(item["qid"], item)
     return sorted(found.values(), key=lambda item: int(item["qid"][1:]))
 
 

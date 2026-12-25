@@ -59,6 +59,9 @@ def event_problems(event: dict) -> Iterator[str]:
         yield f"motif is {event.get('motif')}"
     if not (event.get("place") or {}).get("name_ja"):
         yield "no place"
+    upcoming = event.get("date_2027") or {}
+    if upcoming.get("start"):
+        yield from edition_problems({"year": 2027, "state": "announced"} | upcoming)
     for item in event.get("dates") or []:
         yield from edition_problems(item)
     yield from rule_problems(event)

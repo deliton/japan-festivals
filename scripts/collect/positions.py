@@ -57,10 +57,11 @@ class Positions:
                 return items[0]
         return None
 
+    def names_of(self, item: dict | None) -> dict:
+        return {"name_reading": item.get("kana"), "name_en": item.get("en")} if item else {}
+
     def from_item(self, item: dict, precision: str) -> dict:
-        return {
-            "name_reading": item.get("kana"),
-            "name_en": item.get("en"),
+        return self.names_of(item) | {
             "lat": round(item["lat"], 6),
             "lon": round(item["lon"], 6),
             "precision": precision,
@@ -95,6 +96,6 @@ class Positions:
         given = self.geocoder.items.get(place.get("qid") or "")
         item = given or (None if place.get("namesake") else self.venue(town, place))
         if item is None or (written and is_far(written, item)):
-            return written or {"precision": "unknown"}
+            return {"precision": "unknown"} | self.names_of(given) | (written or {})
         precision = "venue" if place["kind"] == "venue" and not given else "point"
         return self.town_of(written) | self.from_item(item, precision)

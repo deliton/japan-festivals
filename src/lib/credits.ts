@@ -1,9 +1,13 @@
 import type { DatabaseSync, SQLInputValue } from "node:sqlite";
 import { all, first } from "./db";
-import { IMAGE_COLUMNS } from "./queries";
+import { IMAGE_COLUMNS } from "./parts";
 import type { EventImage } from "./types";
 
-export type Credit = EventImage & { event_id: number | null; event_name_ja: string | null; event_name_en: string | null };
+export type Credit = EventImage & {
+  event_id: number | null;
+  event_name_ja: string | null;
+  event_name_en: string | null;
+};
 
 export interface Source {
   id: string;
@@ -19,17 +23,23 @@ const FROM = `FROM image
   LEFT JOIN event_image ON event_image.id = (SELECT id FROM event_image AS link WHERE link.image_id = image.id ORDER BY id LIMIT 1)
   LEFT JOIN event ON event.id = event_id`;
 
-export function listCredits(db: DatabaseSync, asked: { query?: string; ids?: number[] }, limit: number, offset = 0) {
+export function listCredits(
+  db: DatabaseSync,
+  asked: { query?: string | undefined; ids?: number[] | undefined },
+  limit: number,
+  offset = 0,
+) {
   const sql = ["1"];
   const values: SQLInputValue[] = [];
   if (asked.ids) {
     sql.push("image.id IN (SELECT value FROM json_each(?))");
     values.push(JSON.stringify(asked.ids));
   }
-  if (asked.query) {
+  const { query } = asked;
+  if (query) {
     const fields = ["author", "source_name", "event.name_ja", "event.name_en"];
     sql.push(`(${fields.map((field) => `instr(lower(${field}), lower(?)) > 0`).join(" OR ")})`);
-    values.push(...fields.map(() => asked.query!));
+    values.push(...fields.map(() => query));
   }
   const where = `${FROM} WHERE ${sql.join(" AND ")}`;
   const total = first<{ total: number }>(db, `SELECT count(*) AS total ${where}`, values)?.total ?? 0;

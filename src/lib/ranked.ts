@@ -2,10 +2,11 @@ import type { DatabaseSync } from "node:sqlite";
 import { clauseOf, type Filters, SUMMARY } from "./clauses";
 import { all } from "./db";
 import { distanceKm, type Point } from "./geo";
+import { must } from "./must";
 import { type Rankable, score } from "./ranking";
 import type { EventSummary, NearSummary } from "./types";
 
-export type Sort = "date" | "best" | "distance";
+type Sort = "date" | "best" | "distance";
 
 export interface RankOptions {
   sort: Sort;
@@ -15,7 +16,7 @@ export interface RankOptions {
   offset?: number;
 }
 
-export interface Folded {
+interface Folded {
   date: string;
   total: number;
   after: number;
@@ -44,7 +45,8 @@ interface Placed {
 
 const SHOWN_PER_DAY = 3;
 
-const dateKey = ({ start_date, year, month }: Candidate) => start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
+const dateKey = ({ start_date, year, month }: Candidate) =>
+  start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
 const byDate = (a: Placed, b: Placed) =>
   dateKey(a.row) < dateKey(b.row) ? -1 : dateKey(a.row) > dateKey(b.row) ? 1 : b.row.is_platinum - a.row.is_platinum;
 
@@ -58,7 +60,12 @@ function placed(row: Candidate, places: Point[], today: string, sort: Sort): Pla
   const { lat, lon } = row;
   const distances = lat === null || lon === null ? [] : places.map((place) => distanceKm(place, { lat, lon }));
   const km = distances.length > 0 ? Math.min(...distances) : null;
-  return { row, km, index: km === null ? null : distances.indexOf(km), value: sort === "best" ? score(row, today, distances) : 0 };
+  return {
+    row,
+    km,
+    index: km === null ? null : distances.indexOf(km),
+    value: sort === "best" ? score(row, today, distances) : 0,
+  };
 }
 
 function foldDays(rows: Placed[]): { kept: Placed[]; folded: Folded[] } {
@@ -75,7 +82,9 @@ function foldDays(rows: Placed[]): { kept: Placed[]; folded: Folded[] } {
     day.after = row.occurrence_id;
     return true;
   });
-  const folded = [...days].filter(([, day]) => day.total > 0).map(([date, { total, after }]) => ({ date, total, after }));
+  const folded = [...days]
+    .filter(([, day]) => day.total > 0)
+    .map(([date, { total, after }]) => ({ date, total, after }));
   return { kept, folded };
 }
 
@@ -84,13 +93,17 @@ function summaries(db: DatabaseSync, rows: Placed[]): NearSummary[] {
   const found = all<EventSummary>(db, `${SUMMARY} WHERE occurrence.id IN (SELECT value FROM json_each(?))`, [wanted]);
   const byId = new Map(found.map((event) => [event.occurrence_id, event]));
   return rows.map(({ row, km, index }) => ({
-    ...byId.get(row.occurrence_id)!,
+    ...must(byId.get(row.occurrence_id)),
     distance_km: km === null ? null : Math.round(km * 10) / 10,
     near_index: index,
   }));
 }
 
-export function rankEvents(db: DatabaseSync, filters: Filters, { sort, today, fold = false, limit, offset = 0 }: RankOptions): RankedPage {
+export function rankEvents(
+  db: DatabaseSync,
+  filters: Filters,
+  { sort, today, fold = false, limit, offset = 0 }: RankOptions,
+): RankedPage {
   const { sql, values } = clauseOf(db, filters);
   const candidates = all<Candidate>(
     db,
@@ -101,7 +114,7 @@ export function rankEvents(db: DatabaseSync, filters: Filters, { sort, today, fo
   const places = filters.near?.places ?? [];
   const rows = candidates
     .map((row) => placed(row, places, today, sort))
-    .sort((a, b) => ORDER[sort](a, b) || a.row.occurrence_id - b.row.occurrence_id);
+    .toSorted((a, b) => ORDER[sort](a, b) || a.row.occurrence_id - b.row.occurrence_id);
   const { kept, folded } = fold ? foldDays(rows) : { kept: rows, folded: [] };
   const page = kept.slice(offset, offset + limit);
   const shown = new Set(page.map(({ row }) => row.occurrence_id));

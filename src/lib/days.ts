@@ -4,7 +4,7 @@ import { addDays } from "./dates";
 import { all } from "./db";
 import type { State } from "./types";
 
-export interface Day {
+interface Day {
   date: string;
   total: number;
   fireworks: number;
@@ -38,33 +38,41 @@ function rowsOf(db: DatabaseSync, filters: Filters): Row[] {
   );
 }
 
-export function countDays(db: DatabaseSync, filters: Filters & { from: string; to: string }): Days {
+type Range = { from: string; to: string };
+
+function eachDay(days: Map<string, Day>, { from, to }: Range, row: Row, change: (day: Day) => void): void {
+  if (!row.start_date || !row.end_date) return;
+  const last = row.end_date < to ? row.end_date : to;
+  for (let date = row.start_date > from ? row.start_date : from; date <= last; date = addDays(date, 1)) {
+    const day = days.get(date) ?? { date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, platinum: 0 };
+    days.set(date, day);
+    change(day);
+  }
+}
+
+export function countDays(db: DatabaseSync, filters: Filters & Range): Days {
   const days = new Map<string, Day>();
   const undated = new Map<string, number>();
-  const each = (row: Row, change: (day: Day) => void) => {
-    if (!row.start_date || !row.end_date) return;
-    const last = row.end_date < filters.to ? row.end_date : filters.to;
-    for (let date = row.start_date > filters.from ? row.start_date : filters.from; date <= last; date = addDays(date, 1)) {
-      const day = days.get(date) ?? { date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, platinum: 0 };
-      days.set(date, day);
-      change(day);
-    }
-  };
   for (const row of rowsOf(db, filters)) {
     if (!row.start_date && row.month) {
       const month = `${row.year}-${String(row.month).padStart(2, "0")}`;
       undated.set(month, (undated.get(month) ?? 0) + 1);
     }
-    each(row, (day) => {
+    eachDay(days, filters, row, (day) => {
       day.total += 1;
       day.fireworks += row.has_fireworks;
       day.confirmed += Number(row.state === "confirmed");
       day.uncertain += Number(row.state === "uncertain");
     });
   }
-  for (const row of rowsOf(db, { ...filters, near: undefined, city: undefined, prefecture: undefined, scales: undefined, platinum: true })) each(row, (day) => (day.platinum += 1));
+  const { from, to, type, states, query, undated: open } = filters;
+  for (const row of rowsOf(db, { from, to, type, states, query, undated: open, platinum: true })) {
+    eachDay(days, filters, row, (day) => (day.platinum += 1));
+  }
   return {
-    days: [...days.values()].sort((a, b) => a.date.localeCompare(b.date)),
-    undated: [...undated].map(([month, total]) => ({ month, total })).sort((a, b) => a.month.localeCompare(b.month)),
+    days: [...days.values()].toSorted((a, b) => a.date.localeCompare(b.date)),
+    undated: [...undated]
+      .map(([month, total]) => ({ month, total }))
+      .toSorted((a, b) => a.month.localeCompare(b.month)),
   };
 }

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { applyDelta, contentHash, type Delta, readDelta } from "@/lib/delta";
+import { must } from "@/lib/must";
 import { eventDetail, listEvents, metaValue } from "@/lib/queries";
 import { type Manifest, planUpdate } from "@/lib/updates";
 import { makeVersions } from "./versions";
@@ -8,18 +9,31 @@ const versions = makeVersions();
 const { manifest } = versions;
 const roomy: Manifest = { ...manifest, max_chain_share: 1 };
 const load = (index: number): Delta => {
-  const info = manifest.deltas[index]!;
+  const info = must(manifest.deltas[index]);
   return readDelta(versions.file(info.file), info.sha256);
 };
-const hash = (version: number) => metaValue(versions.open(version), "content_sha256")!;
-const holding = (content_sha256: string, schema_version = manifest.schema_version) => ({ content_sha256, schema_version });
+const hash = (version: number) => must(metaValue(versions.open(version), "content_sha256"));
+const holding = (content_sha256: string, schema_version = manifest.schema_version) => ({
+  content_sha256,
+  schema_version,
+});
 const everything = (db: ReturnType<typeof versions.open>) => listEvents(db, {}, 5000).items;
-const found = (db: ReturnType<typeof versions.open>, query: string) => listEvents(db, { query }).items.map((row) => row.name_ja);
+const found = (db: ReturnType<typeof versions.open>, query: string) =>
+  listEvents(db, { query }).items.map((row) => row.name_ja);
 
 describe("update plan", () => {
   it("chains the deltas a phone has missed", () => {
-    expect(planUpdate(roomy, holding(hash(1)))).toMatchObject({ action: "delta", files: [{ from: hash(1), to: hash(2) }, { from: hash(2), to: hash(3) }] });
-    expect(planUpdate(roomy, holding(hash(2)))).toMatchObject({ action: "delta", files: [{ from: hash(2), to: hash(3) }] });
+    expect(planUpdate(roomy, holding(hash(1)))).toMatchObject({
+      action: "delta",
+      files: [
+        { from: hash(1), to: hash(2) },
+        { from: hash(2), to: hash(3) },
+      ],
+    });
+    expect(planUpdate(roomy, holding(hash(2)))).toMatchObject({
+      action: "delta",
+      files: [{ from: hash(2), to: hash(3) }],
+    });
     expect(planUpdate(roomy, holding(hash(3)))).toEqual({ action: "none" });
   });
 
@@ -29,19 +43,30 @@ describe("update plan", () => {
     expect(planUpdate(roomy, holding("unknown"))).toEqual(whole);
     expect(planUpdate({ ...roomy, max_chain_share: 0.000001 }, holding(hash(1)))).toEqual(whole);
   });
+});
 
+describe("update plan of an unusual app", () => {
   it("downloads nothing for an app that knows another schema", () => {
     expect(planUpdate(roomy, holding(hash(1), 1))).toEqual({ action: "app_update_needed" });
   });
 
   it("downloads the whole file after a delta that failed", () => {
-    expect(planUpdate(roomy, { ...holding(hash(1)), deltaFailed: true })).toEqual({ action: "full", file: manifest.full });
+    expect(planUpdate(roomy, { ...holding(hash(1)), deltaFailed: true })).toEqual({
+      action: "full",
+      file: manifest.full,
+    });
     expect(planUpdate(roomy, { ...holding(hash(3)), deltaFailed: true })).toEqual({ action: "none" });
   });
 
   it("does not run in circles on a broken chain", () => {
     const [step] = roomy.deltas;
-    const circle = { ...roomy, deltas: [{ ...step!, from: "a", to: "b" }, { ...step!, from: "b", to: "a" }] };
+    const circle = {
+      ...roomy,
+      deltas: [
+        { ...must(step), from: "a", to: "b" },
+        { ...must(step), from: "b", to: "a" },
+      ],
+    };
     expect(planUpdate(circle, holding("a")).action).toBe("full");
   });
 });
@@ -69,30 +94,36 @@ describe("delta", () => {
     }
     expect(found(db, "てすとよみ")).toEqual(["塩屋 盆踊り"]);
     expect(found(db, "六甲ファミリー")).toEqual([]);
-    expect(listEvents(db, { near: { places: [{ lat: 34.5, lon: 134.9 }], radiusKm: 1 } }).items.map((row) => row.name_ja)).toEqual(["塩屋 盆踊り"]);
+    expect(
+      listEvents(db, { near: { places: [{ lat: 34.5, lon: 134.9 }], radiusKm: 1 } }).items.map((row) => row.name_ja),
+    ).toEqual(["塩屋 盆踊り"]);
     db.exec("INSERT INTO event_search (event_search) VALUES ('integrity-check')");
     expect(db.prepare("PRAGMA integrity_check").get()).toEqual({ integrity_check: "ok" });
   });
+});
 
+describe("delta content", () => {
   it("brings the new state and the text", () => {
     const db = versions.copy(1);
     applyDelta(db, load(0));
     const [event] = listEvents(db, { query: "塩屋 盆踊り" }).items;
     expect(event?.state).toBe("confirmed");
-    expect(eventDetail(db, event!.id, "2027-01-01")?.texts[0]?.about).toBe("試験用の文章です。");
+    expect(eventDetail(db, must(event).id, "2027-01-01")?.texts[0]?.about).toBe("試験用の文章です。");
     expect(listEvents(db, { query: "真陽盆おどり大会" }).items.map((row) => row.state)).toEqual(["cancelled"]);
   });
 
   it("refuses damaged, skipped and wrong deltas and leaves the database as it was", () => {
-    const info = manifest.deltas[0]!;
+    const info = must(manifest.deltas[0]);
     const damaged = versions.file(info.file);
-    damaged[damaged.length - 1]! ^= 1;
+    damaged[damaged.length - 1] = must(damaged[damaged.length - 1]) ^ 1;
     expect(() => readDelta(damaged, info.sha256)).toThrow("damaged");
     const db = versions.copy(1);
     const before = contentHash(db);
     expect(() => applyDelta(db, load(1))).toThrow("another version");
     expect(() => applyDelta(db, { ...load(0), to: "0" })).toThrow("does not match");
-    expect(() => applyDelta(db, { ...load(0), tables: { sqlite_master: { columns: [], upsert: [], delete: [] } } })).toThrow("Unknown tables");
+    expect(() =>
+      applyDelta(db, { ...load(0), tables: { sqlite_master: { columns: [], upsert: [], delete: [] } } }),
+    ).toThrow("Unknown tables");
     expect(contentHash(db)).toBe(before);
     expect(metaValue(db, "content_sha256")).toBe(hash(1));
     applyDelta(db, load(0));

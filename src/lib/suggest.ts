@@ -28,20 +28,33 @@ function areaHits(db: DatabaseSync, query: string): AreaHit[] {
   for (const { code, parent, events } of counted) {
     for (const area of [code, parent, code.slice(0, 2)]) if (area) held.set(area, (held.get(area) ?? 0) + events);
   }
-  const towns = all<Omit<AreaHit, "events">>(db, "SELECT code, name_ja, name_en, prefecture_ja, prefecture_en FROM municipality ORDER BY code");
-  const whole = prefectures.map(({ code, name_ja, name_en }) => ({ code, name_ja, name_en, prefecture_ja: name_ja, prefecture_en: name_en }));
+  const towns = all<Omit<AreaHit, "events">>(
+    db,
+    "SELECT code, name_ja, name_en, prefecture_ja, prefecture_en FROM municipality ORDER BY code",
+  );
+  const whole = prefectures.map(({ code, name_ja, name_en }) => ({
+    code,
+    name_ja,
+    name_en,
+    prefecture_ja: name_ja,
+    prefecture_en: name_en,
+  }));
   const wanted = fold(query).trim();
   return [...whole, ...towns]
     .filter((area) => fold(area.name_ja).includes(wanted) || fold(area.name_en).includes(wanted))
     .map((area) => ({ ...area, events: held.get(area.code) ?? 0 }))
-    .sort((a, b) => b.events - a.events || a.code.length - b.code.length || a.code.localeCompare(b.code))
+    .toSorted((a, b) => b.events - a.events || a.code.length - b.code.length || a.code.localeCompare(b.code))
     .slice(0, MAX_AREAS);
 }
 
 export function suggest(db: DatabaseSync, query: string, today: string): { events: EventSummary[]; areas: AreaHit[] } {
   const once = new Map<number, EventSummary>();
-  for (const [from, order] of [[today, "ASC"], [undefined, "DESC"]] as const) {
-    for (const event of listEvents(db, { query, from }, READ_AHEAD, 0, order).items) if (!once.has(event.id)) once.set(event.id, event);
+  for (const [from, order] of [
+    [today, "ASC"],
+    [undefined, "DESC"],
+  ] as const) {
+    for (const event of listEvents(db, { query, from }, READ_AHEAD, 0, order).items)
+      if (!once.has(event.id)) once.set(event.id, event);
     if (once.size >= MAX_EVENTS) break;
   }
   return { events: [...once.values()].slice(0, MAX_EVENTS), areas: areaHits(db, query) };

@@ -21,17 +21,17 @@ export const SUMMARY = `
   LEFT JOIN image ON image.id = (SELECT image_id FROM event_image WHERE event_id = event.id ORDER BY id LIMIT 1)`;
 
 export interface Filters {
-  from?: string;
-  to?: string;
-  type?: EventType;
-  states?: State[];
-  city?: string;
-  prefecture?: string;
-  scales?: Scale[];
-  platinum?: boolean;
-  near?: { places: Point[]; radiusKm?: number };
-  query?: string;
-  undated?: boolean;
+  from?: string | undefined;
+  to?: string | undefined;
+  type?: EventType | undefined;
+  states?: State[] | undefined;
+  city?: string | undefined;
+  prefecture?: string | undefined;
+  scales?: Scale[] | undefined;
+  platinum?: boolean | undefined;
+  near?: { places: Point[]; radiusKm?: number | undefined } | undefined;
+  query?: string | undefined;
+  undated?: boolean | undefined;
 }
 
 export interface Clause {
@@ -69,40 +69,44 @@ function dateClause({ from, to, undated = true }: Filters, clause: Clause): void
   }
 }
 
-export function clauseOf(db: DatabaseSync, filters: Filters): Clause {
-  const clause: Clause = { sql: [], values: [] };
-  dateClause(filters, clause);
-  if (filters.type) {
-    clause.sql.push(filters.type === "fireworks" ? "has_fireworks = 1" : "type = 'matsuri'");
-  }
-  if (filters.city) {
+function placeClause(db: DatabaseSync, { city, prefecture, near }: Filters, clause: Clause): void {
+  if (city) {
     clause.sql.push(
       "place_id IN (SELECT id FROM place WHERE municipality_code IN (SELECT code FROM municipality WHERE ? IN (code, parent_code)))",
     );
-    clause.values.push(filters.city);
+    clause.values.push(city);
   }
-  if (filters.prefecture) {
+  if (prefecture) {
     clause.sql.push("place_id IN (SELECT id FROM place WHERE municipality_code BETWEEN ? AND ?)");
-    clause.values.push(`${filters.prefecture}000`, `${filters.prefecture}999`);
+    clause.values.push(`${prefecture}000`, `${prefecture}999`);
   }
-  if (filters.platinum) clause.sql.push("is_platinum = 1");
-  if (filters.scales?.length) {
-    clause.sql.push(`scale IN (${filters.scales.map(() => "?").join(", ")})`);
-    clause.values.push(...filters.scales);
-  }
-  if (filters.near?.radiusKm) {
+  if (near?.radiusKm) {
     clause.sql.push("event.id IN (SELECT value FROM json_each(?))");
-    clause.values.push(JSON.stringify(eventsWithin(db, filters.near.places, filters.near.radiusKm)));
+    clause.values.push(JSON.stringify(eventsWithin(db, near.places, near.radiusKm)));
   }
-  if (filters.states?.length) {
-    clause.sql.push(`state IN (${filters.states.map(() => "?").join(", ")})`);
-    clause.values.push(...filters.states);
-  }
-  if (filters.query) {
-    const match = matchExpression(filters.query);
-    clause.sql.push(match ? "event.id IN (SELECT rowid FROM event_search WHERE event_search MATCH ?)" : "0");
-    if (match) clause.values.push(match);
-  }
+}
+
+function oneOf(column: "scale" | "state", allowed: string[] | undefined, clause: Clause): void {
+  if (!allowed?.length) return;
+  clause.sql.push(`${column} IN (${allowed.map(() => "?").join(", ")})`);
+  clause.values.push(...allowed);
+}
+
+function wordClause(query: string, clause: Clause): void {
+  const match = matchExpression(query);
+  clause.sql.push(match ? "event.id IN (SELECT rowid FROM event_search WHERE event_search MATCH ?)" : "0");
+  if (match) clause.values.push(match);
+}
+
+export function clauseOf(db: DatabaseSync, filters: Filters): Clause {
+  const clause: Clause = { sql: [], values: [] };
+  dateClause(filters, clause);
+  if (filters.type) clause.sql.push(filters.type === "fireworks" ? "has_fireworks = 1" : "type = 'matsuri'");
+  if (filters.platinum) clause.sql.push("is_platinum = 1");
+  oneOf("scale", filters.scales, clause);
+  oneOf("state", filters.states, clause);
+  placeClause(db, filters, clause);
+  if (filters.query) wordClause(filters.query, clause);
   return clause;
 }
 

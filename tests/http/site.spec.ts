@@ -1,22 +1,41 @@
 import { type ChildProcess, spawn } from "node:child_process";
 import { createHash } from "node:crypto";
 import { afterAll, beforeAll, expect, it } from "vitest";
+import type { Areas } from "@/lib/areas";
+import type { listCredits, Source } from "@/lib/credits";
+import type { Days } from "@/lib/days";
+import type { MapView } from "@/lib/map";
+import type { RankedPage } from "@/lib/ranked";
+import type { suggest } from "@/lib/suggest";
+import type { EventDetail } from "@/lib/types";
+import type { Manifest } from "@/lib/updates";
+import { must } from "../../src/lib/must";
+
+interface Problem {
+  error: { code: string; parameter: string | null; message: string };
+}
 
 const PORT = 3917;
 const base = `http://127.0.0.1:${PORT}`;
 let server: ChildProcess;
 const get = (path: string, init?: RequestInit) => fetch(`${base}${path}`, { redirect: "manual", ...init });
-const json = async (path: string) => (await get(path)).json() as Promise<any>;
+const json = async <Answer>(path: string) => (await (await get(path)).json()) as Answer;
 const html = async (path: string) => (await get(path)).text();
 let shioya: number;
 
 beforeAll(async () => {
   server = spawn("node", ["node_modules/next/dist/bin/next", "start", "-p", String(PORT)], { stdio: "ignore" });
   for (let attempt = 0; attempt < 100; attempt += 1) {
-    if (await get("/robots.txt").then((answer) => answer.ok, () => false)) break;
+    if (
+      await get("/robots.txt").then(
+        (answer) => answer.ok,
+        () => false,
+      )
+    )
+      break;
     await new Promise((done) => setTimeout(done, 200));
   }
-  shioya = (await json("/api/v1/events?from=2027-01-01&q=塩屋+盆踊り")).items[0].id;
+  shioya = must((await json<RankedPage>("/api/v1/events?from=2027-01-01&q=塩屋+盆踊り")).items[0]).id;
 });
 
 afterAll(() => {
@@ -24,52 +43,58 @@ afterAll(() => {
 });
 
 it("serves a date range", async () => {
-  const { items, next, total } = await json("/api/v1/events?from=2027-08-28&to=2027-08-28&undated=0&limit=2");
+  const { items, next, total } = await json<RankedPage>(
+    "/api/v1/events?from=2027-08-28&to=2027-08-28&undated=0&limit=2",
+  );
   expect(items).toHaveLength(2);
   expect([next, total]).toEqual([2, 3]);
-  expect(items.every((item: any) => item.start_date <= "2027-08-28" && item.end_date >= "2027-08-28")).toBe(true);
+  expect(items.every((item) => must(item.start_date) <= "2027-08-28" && must(item.end_date) >= "2027-08-28")).toBe(
+    true,
+  );
 });
 
 it("serves what is near up to three places", async () => {
-  const { items } = await json("/api/v1/events?near=34.63,135.08;34.66,135.15&radius_km=3&from=2027-01-01&sort=distance");
+  const { items } = await json<RankedPage>(
+    "/api/v1/events?near=34.63,135.08;34.66,135.15&radius_km=3&from=2027-01-01&sort=distance",
+  );
   expect(items.length).toBeGreaterThan(0);
-  expect(items.every((item: any) => item.distance_km <= 3 && [0, 1].includes(item.near_index))).toBe(true);
+  expect(items.every((item) => must(item.distance_km) <= 3 && [0, 1].includes(must(item.near_index)))).toBe(true);
 });
 
 it("serves the days of a month", async () => {
-  const { days, undated } = await json("/api/v1/days?from=2027-08-01&to=2027-08-31");
-  expect(days.find((day: any) => day.date === "2027-08-28")).toMatchObject({ total: 3, confirmed: 0 });
+  const { days, undated } = await json<Days>("/api/v1/days?from=2027-08-01&to=2027-08-31");
+  expect(days.find((day) => day.date === "2027-08-28")).toMatchObject({ total: 3, confirmed: 0 });
   expect(undated).toEqual([{ month: "2027-08", total: 1 }]);
 });
 
 it("serves the map area", async () => {
-  const country = await json("/api/v1/map?bbox=122,24,154,46&zoom=5&from=2027-07-01&to=2027-08-31");
+  const country = await json<MapView>("/api/v1/map?bbox=122,24,154,46&zoom=5&from=2027-07-01&to=2027-08-31");
   expect(country.clusters.length).toBeLessThanOrEqual(60);
-  expect(country.clusters[0].total).toBeGreaterThan(5);
+  expect(country.clusters[0]?.total).toBeGreaterThan(5);
   expect((await get("/api/v1/map?bbox=122,24,154,46&zoom=14")).status).toBe(400);
-  const street = await json("/api/v1/map?bbox=135.05,34.61,135.1,34.65&zoom=15&from=2027-01-01");
+  const street = await json<MapView>("/api/v1/map?bbox=135.05,34.61,135.1,34.65&zoom=15&from=2027-01-01");
   expect(street.pins.length).toBeGreaterThan(0);
 });
 
 it("serves one event and answers 404 for an unknown one", async () => {
-  expect((await json(`/api/v1/events/${shioya}`)).event.name_ja).toBe("塩屋 盆踊り");
+  expect((await json<EventDetail>(`/api/v1/events/${shioya}`)).event.name_ja).toBe("塩屋 盆踊り");
   for (const id of ["1", "abc"]) {
     const missing = await get(`/api/v1/events/${id}`);
     expect(missing.status).toBe(404);
-    expect(((await missing.json()) as any).error.code).toBe("not_found");
+    expect(((await missing.json()) as Problem).error.code).toBe("not_found");
   }
 });
 
 it("serves the search field, the areas, the sources and the credits", async () => {
-  const found = await json("/api/v1/search?q=長田");
-  expect(found.areas.map((area: any) => area.code)).toEqual(["28106"]);
-  expect((await json("/api/v1/areas")).prefectures).toHaveLength(47);
-  expect((await json("/api/v1/sources")).items[0].id).toBe("kobe-city");
-  expect((await json("/api/v1/credits?q=saigen")).total).toBe(1);
+  const found = await json<ReturnType<typeof suggest>>("/api/v1/search?q=長田");
+  expect(found.areas.map((area) => area.code)).toEqual(["28106"]);
+  expect((await json<Areas>("/api/v1/areas")).prefectures).toHaveLength(47);
+  expect((await json<{ items: Source[] }>("/api/v1/sources")).items[0]?.id).toBe("kobe-city");
+  expect((await json<ReturnType<typeof listCredits>>("/api/v1/credits?q=saigen")).total).toBe(1);
 });
 
 it("publishes a manifest and the file it names", async () => {
-  const manifest = await json("/data/manifest.json");
+  const manifest = await json<Manifest>("/data/manifest.json");
   const answer = await get(`${manifest.base_url}${manifest.full.file}`);
   const file = Buffer.from(await answer.arrayBuffer());
   expect(answer.headers.get("cache-control")).toContain("immutable");
@@ -78,23 +103,35 @@ it("publishes a manifest and the file it names", async () => {
 });
 
 it("lets the network keep an answer until midnight in Japan at most", async () => {
-  const cache = (await get("/api/v1/events")).headers.get("cache-control")!;
-  const seconds = Number(/s-maxage=(\d+)/.exec(cache)![1]);
+  const cache = (await get("/api/v1/events")).headers.get("cache-control");
+  const seconds = Number(/s-maxage=(\d+)/.exec(cache ?? "")?.[1]);
   expect(seconds).toBeGreaterThan(0);
   expect(seconds).toBeLessThanOrEqual(86_400);
 });
 
 it.each([
-  ["/api/v1/events?from=2027-13-01", "from"], ["/api/v1/events?limit=0", "limit"], ["/api/v1/events?limit=101", "limit"],
-  ["/api/v1/events?state=maybe", "state"], ["/api/v1/events?from=2027-02-01&to=2027-01-01", "from"], ["/api/v1/events?form=2027-01-01", "form"],
-  ["/api/v1/events?from=2027-01-01&from=2027-01-02", "from"], ["/api/v1/events?near=0,0", "near"], ["/api/v1/events?near=34,135;34,135;34,135;34,135", "near"],
-  ["/api/v1/events?radius_km=5", "radius_km"], ["/api/v1/events?city=1", "city"], ["/api/v1/days?from=2027-01-01", "to"],
-  ["/api/v1/days?from=2027-01-01&to=2029-01-01", "to"], ["/api/v1/map?bbox=1,2,3&zoom=5", "bbox"], ["/api/v1/map?bbox=135,34,134,35&zoom=5", "bbox"],
-  ["/api/v1/map?bbox=134,34,135,35", "zoom"], ["/api/v1/search", "q"], ["/api/v1/credits?ids=a", "ids"],
+  ["/api/v1/events?from=2027-13-01", "from"],
+  ["/api/v1/events?limit=0", "limit"],
+  ["/api/v1/events?limit=101", "limit"],
+  ["/api/v1/events?state=maybe", "state"],
+  ["/api/v1/events?from=2027-02-01&to=2027-01-01", "from"],
+  ["/api/v1/events?form=2027-01-01", "form"],
+  ["/api/v1/events?from=2027-01-01&from=2027-01-02", "from"],
+  ["/api/v1/events?near=0,0", "near"],
+  ["/api/v1/events?near=34,135;34,135;34,135;34,135", "near"],
+  ["/api/v1/events?radius_km=5", "radius_km"],
+  ["/api/v1/events?city=1", "city"],
+  ["/api/v1/days?from=2027-01-01", "to"],
+  ["/api/v1/days?from=2027-01-01&to=2029-01-01", "to"],
+  ["/api/v1/map?bbox=1,2,3&zoom=5", "bbox"],
+  ["/api/v1/map?bbox=135,34,134,35&zoom=5", "bbox"],
+  ["/api/v1/map?bbox=134,34,135,35", "zoom"],
+  ["/api/v1/search", "q"],
+  ["/api/v1/credits?ids=a", "ids"],
 ])("answers 400 to %s", async (path, parameter) => {
   const answer = await get(path);
   expect(answer.status).toBe(400);
-  const { error } = (await answer.json()) as any;
+  const { error } = (await answer.json()) as Problem;
   expect(error).toMatchObject({ code: "bad_parameter", parameter });
   expect(error.message).toBeTruthy();
 });
@@ -131,20 +168,20 @@ it("renders an event with its warning, links and metadata", async () => {
 });
 
 it("shows the photo with its label and puts the credit at the end", async () => {
-  const [umi] = (await json("/api/v1/events?from=2027-01-01&q=海神社+盆踊り")).items;
-  const ja = await html(`/ja/events/${umi.id}`);
+  const [umi] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=海神社+盆踊り")).items;
+  const ja = await html(`/ja/events/${umi?.id}`);
   expect(ja).toContain("神社の写真");
   expect(ja.indexOf("写真クレジット")).toBeGreaterThan(ja.indexOf("出典"));
   expect(ja.indexOf("Saigen Jiro")).toBeGreaterThan(ja.indexOf("写真クレジット"));
-  const en = await html(`/en/events/${umi.id}`);
+  const en = await html(`/en/events/${umi?.id}`);
   expect(en).toContain("Photo of the shrine");
   expect(en).toContain("Photo credits");
   expect(await html(`/ja/events/${shioya}`)).not.toContain("写真クレジット");
 });
 
 it("marks announced dates for search engines and hides weak pages", async () => {
-  const [luminarie] = (await json("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
-  expect(await html(`/en/events/${luminarie.id}`)).toContain('"startDate":"2027-01-29"');
+  const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
+  expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
   const sitemap = await html("/sitemap/ja.xml");
   expect(sitemap).toContain(`/ja/events/${shioya}<`);
   expect(await html("/robots.txt")).toContain("Disallow: /api/");

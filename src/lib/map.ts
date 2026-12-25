@@ -4,7 +4,7 @@ import { all } from "./db";
 import type { Bounds } from "./geo";
 import type { EventSummary } from "./types";
 
-export interface Cluster extends Bounds {
+interface Cluster extends Bounds {
   lat: number;
   lon: number;
   total: number;
@@ -19,21 +19,24 @@ export interface MapView {
   truncated: boolean;
 }
 
-export const PIN_ZOOM = 14;
+const PIN_ZOOM = 14;
 const CELLS_PER_TILE = 4;
 const LAT_SHARE = 0.8;
 const MAX_PINS = 500;
 const MAX_CELLS = 128;
 const MAX_CLUSTERS = 3000;
 
+const down = (value: number, shift: number, cell: number) => Math.floor((value + shift) / cell) * cell - shift;
+const up = (value: number, shift: number, cell: number) => Math.ceil((value + shift) / cell) * cell - shift;
+
 export function wholeCells(bounds: Bounds, zoom: number): Bounds {
   const lonCell = 360 / 2 ** zoom / CELLS_PER_TILE;
   const latCell = lonCell * LAT_SHARE;
-  const down = (value: number, shift: number, cell: number) => Math.floor((value + shift) / cell) * cell - shift;
-  const up = (value: number, shift: number, cell: number) => Math.ceil((value + shift) / cell) * cell - shift;
   return {
-    west: down(bounds.west, 180, lonCell), south: down(bounds.south, 90, latCell),
-    east: up(bounds.east, 180, lonCell), north: up(bounds.north, 90, latCell),
+    west: down(bounds.west, 180, lonCell),
+    south: down(bounds.south, 90, latCell),
+    east: up(bounds.east, 180, lonCell),
+    north: up(bounds.north, 90, latCell),
   };
 }
 
@@ -56,7 +59,11 @@ export function mapEvents(db: DatabaseSync, asked: Bounds, zoom: number, filters
     GROUP BY event.id)`;
   const asking = [...sides, ...sides, ...values];
   if (zoom >= PIN_ZOOM) {
-    const pins = all<EventSummary>(db, `${SUMMARY} WHERE ${once} ORDER BY is_platinum DESC, event.id LIMIT ${MAX_PINS + 1}`, asking);
+    const pins = all<EventSummary>(
+      db,
+      `${SUMMARY} WHERE ${once} ORDER BY is_platinum DESC, event.id LIMIT ${MAX_PINS + 1}`,
+      asking,
+    );
     return { clusters: [], pins: pins.slice(0, MAX_PINS), truncated: pins.length > MAX_PINS };
   }
   const cell = 360 / 2 ** zoom / CELLS_PER_TILE;

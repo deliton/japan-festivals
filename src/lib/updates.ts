@@ -1,4 +1,4 @@
-export interface UpdateFile {
+interface UpdateFile {
   file: string;
   bytes: number;
   sha256: string;

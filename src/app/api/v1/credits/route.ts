@@ -15,6 +15,11 @@ function ids(params: Params): number[] | undefined {
 
 export function GET(request: Request): Response {
   return answer(request, ["q", "ids", "limit", "offset"], (params) =>
-    listCredits(database(), { query: text(params, "q"), ids: ids(params) }, integer(params, "limit", 1, 100, 24), integer(params, "offset", 0, 100_000, 0)),
+    listCredits(
+      database(),
+      { query: text(params, "q"), ids: ids(params) },
+      integer(params, "limit", 1, 100, 24),
+      integer(params, "offset", 0, 100_000, 0),
+    ),
   );
 }

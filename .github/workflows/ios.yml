@@ -7,6 +7,11 @@ on:
       - ios/**
       - .github/workflows/ios.yml
   workflow_dispatch:
+    inputs:
+      saved_run:
+        description: Number of a finished run whose pictures are saved again, or empty to take new ones
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -16,7 +21,7 @@ jobs:
     name: Build
     runs-on: macos-15-intel
     timeout-minutes: 30
-    if: github.event.action != 'labeled'
+    if: github.event.action != 'labeled' && !inputs.saved_run
     concurrency:
       group: ios-build-${{ github.event.pull_request.number || github.sha }}
       cancel-in-progress: true
@@ -35,7 +40,7 @@ jobs:
     name: Screens
     runs-on: macos-15-intel
     timeout-minutes: 45
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'ios:screens')
+    if: (github.event_name == 'workflow_dispatch' && !inputs.saved_run) || contains(github.event.pull_request.labels.*.name, 'ios:screens')
     strategy:
       fail-fast: false
       matrix:
@@ -52,6 +57,7 @@ jobs:
     env:
       DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
       NAMES: ${{ matrix.names }}
+      SCREENS_PATIENCE: "3"
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -59,6 +65,7 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/data/build.py
       - run: python3 ios/scripts/sample_db.py --source db/yoibi.sqlite --out ios/build/sample.sqlite
+      - run: python3 ios/scripts/own_photos.py ios/build/sample.sqlite
       - run: ios/scripts/build_app.sh simulator ios/build/sample.sqlite
       - run: ios/scripts/screens.sh ios/build/screens "$NAMES"
       - if: always()
@@ -73,7 +80,7 @@ jobs:
     name: Landing page pictures
     runs-on: macos-15-intel
     timeout-minutes: 60
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && !inputs.saved_run
     strategy:
       fail-fast: false
       matrix:
@@ -101,7 +108,7 @@ jobs:
     runs-on: macos-15-intel
     timeout-minutes: 15
     needs: [screens, landing]
-    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' }}
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && !inputs.saved_run }}
     permissions:
       actions: read
       contents: read
@@ -120,3 +127,26 @@ jobs:
           name: yoibi-prints
           path: ios/build/prints
           retention-days: 14
+
+  save:
+    name: Save the pictures in their branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    needs: [screens, landing, prints]
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.saved_run || join(needs.*.result) == 'success,success,success') }}
+    concurrency:
+      group: ios-save-prints
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+      RUN: ${{ inputs.saved_run || github.run_id }}
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ios/scripts/save_prints.sh "$RUN" feature/ios-screens

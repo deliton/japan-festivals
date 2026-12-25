@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "npm run data:build && next dev",
-    "build": "npm run data:build && next build",
+    "build": "python3 --version && npm run data:build && next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "npm run data:build && npm run data:sample && vitest run",

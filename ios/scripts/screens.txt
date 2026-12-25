@@ -1,0 +1,66 @@
+warm-up|light|large|12|-screen list
+list|light|large|4|-screen list
+list-below|light|large|4|-screen list -scroll 900
+list-dark|dark|large|4|-screen list
+list-english|light|large|4|-screen list -yoibiLanguage en
+list-large-text|light|accessibility-extra-large|4|-screen list
+list-offline|light|large|4|-screen list -offline YES
+list-checking|light|large|4|-screen list -checking YES
+list-no-places|light|large|4|-screen list -places none
+list-quiet|light|large|4|-screen list -today 2027-03-01
+list-no-result|light|large|4|-screen list -today 2027-10-05 -chips fireworks,weekend,nearby
+event|light|large|4|-screen event -event 900001 -database sample
+event-middle|light|large|4|-screen event -event 900001 -scroll 620 -database sample
+event-below|light|large|4|-screen event -event 900001 -scroll 1300 -database sample
+event-dark|dark|large|4|-screen event -event 900001 -database sample
+event-large-text|light|accessibility-extra-large|4|-screen event -event 900001 -database sample
+event-platinum|light|large|4|-screen event -event 900004 -database sample
+event-fireworks|light|large|4|-screen event -event 900005 -database sample
+event-month-only|light|large|4|-screen event -event 900006 -database sample
+event-cancelled|light|large|4|-screen event -event 900007 -database sample
+event-photo|light|large|12|-screen event -event 1205020270 -today 2027-01-02
+event-photo-credits|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
+event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en -database sample
+basis|light|large|5|-screen basis -event 900001 -database sample
+platinum|light|large|5|-screen platinum -event 900004 -database sample
+send|light|large|5|-screen send -event 900001 -photoSharing YES -database sample
+report|light|large|12|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
+calendar|light|large|5|-screen calendar
+calendar-dark|dark|large|5|-screen calendar
+calendar-day|light|large|5|-screen calendar -day 2027-10-10 -scroll 500
+calendar-empty-day|light|large|5|-screen calendar -day 2027-10-13 -scroll 300
+calendar-march|light|large|5|-screen calendar -day 2027-03-01
+calendar-english|light|large|5|-screen calendar -yoibiLanguage en
+calendar-year|light|large|5|-screen calendar -today 2027-01-05
+calendar-large-text|light|accessibility-extra-large|5|-screen calendar
+legend|light|large|5|-screen legend
+map|light|large|14|-screen map
+map-japan|light|large|14|-screen map -japan YES
+map-japan-dark|dark|large|14|-screen map -japan YES
+map-pin|light|large|14|-screen map -pick 1349020270
+map-same-spot|light|large|14|-screen map -pick 900002 -database sample
+map-empty|light|large|14|-screen map -today 2027-12-20 -mapPeriod weekend
+map-offline|light|large|14|-screen map -offline YES
+map-denied|light|large|14|-screen map -locationDenied YES
+filter|light|large|5|-screen filter
+filter-below|light|large|5|-screen filter -chips weekend,nearby
+filter-english|light|large|5|-screen filter -yoibiLanguage en
+save-chip|light|large|5|-screen save -chips weekend,nearby
+settings|light|large|4|-screen settings
+settings-dark|dark|large|4|-screen settings
+settings-english|light|large|4|-screen settings -yoibiLanguage en
+places|light|large|4|-screen places
+places-denied|light|large|4|-screen places -locationDenied YES
+place-editor|light|large|5|-screen editPlace
+place-search|light|large|12|-screen editPlace -search 三ノ宮駅
+place-search-city|light|large|12|-screen editPlace -search 堺市
+place-search-postcode|light|large|12|-screen editPlace -search 650-0001
+place-search-english|light|large|12|-screen editPlace -search Sannomiya -yoibiLanguage en
+chips|light|large|4|-screen chips
+remove-ads|light|large|6|-screen removeAds
+bought|light|large|5|-screen removeAds -adFree YES
+about|light|large|4|-screen about
+about-below|light|large|4|-screen about -scroll 700
+credits|light|large|4|-screen credits
+credits-no-contact|light|large|4|-screen credits -contact none
+privacy|light|large|4|-screen privacy

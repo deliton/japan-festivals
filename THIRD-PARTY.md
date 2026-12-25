@@ -27,6 +27,15 @@ A copy is called `<prefecture>/<id>-<width>.webp`. The row with that `id` in `da
 
 The photos of [フォトバンクきしわだ](https://www.city.kishiwada.lg.jp/site/photo-bank/) belong to the city of Kishiwada, which allows their use to promote the city, with the credit 写真提供：岸和田市. They may not be sold, passed on or made into photo books, postcards and the like, no person may be cut out of them, and an edit may not spoil what they looked like. This repository holds only their addresses, and the pages load them from the city's website.
 
+## Fonts
+
+Subsets inside the iPhone app, in `ios/Yoibi/Resources/Fonts`, each beside its licence.
+
+| Font | Copyright | License |
+| --- | --- | --- |
+| [Zen Kaku Gothic New Black](https://github.com/googlefonts/zen-kakugothic) | The Zen Kaku Gothic Project Authors | SIL Open Font License 1.1 |
+| [Big Shoulders ExtraBold](https://github.com/xotypeco/big_shoulders) | The Big Shoulders Project Authors | SIL Open Font License 1.1 |
+
 ## Packages
 
 | Package | License |

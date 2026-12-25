@@ -168,9 +168,13 @@ export function eventName(event: EventSummary, lang: Lang): string {
   return isNamedAfterPlace(event) ? `Festival at ${place}` : event.name_ja;
 }
 
+export const streetText = ({ address_ja, town_ja, town_en }: EventSummary, lang: Lang): string =>
+  (lang === "ja" ? (address_ja ?? town_ja) : town_en) ?? "";
+
 export function placeText(event: EventSummary, lang: Lang): string {
-  if (lang === "ja") return `${event.city_ja}${event.address_ja ?? event.town_ja ?? ""}`;
-  return [event.town_en, event.city_en].filter(Boolean).join(", ");
+  const street = streetText(event, lang);
+  if (lang === "ja") return `${event.city_ja}${street}`;
+  return [street, event.city_en].filter(Boolean).join(", ");
 }
 
 export const TYPE_LABEL = {

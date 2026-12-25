@@ -105,12 +105,15 @@ it("finds a festival by its number and by every address it ever had", () => {
   expect(eventAt(db, "塩屋")).toBeNull();
 });
 
-it("offers search engines every festival with a day or a month, and says the same on its page", () => {
-  const { items } = listEvents(db, {}, 1000);
-  const dated = items.filter(({ start_date, month }) => start_date !== null || month !== null);
-  const slugs = new Set(indexableEvents(db).map((event) => event.slug_ja));
-  expect(dated.filter(({ slug_ja }) => !slugs.has(slug_ja))).toEqual([]);
-  const onPage = items.filter(({ id }) => isIndexable(must(eventDetail(db, id, "2027-01-01"))));
-  expect(onPage.map(({ slug_ja }) => slug_ja).toSorted()).toEqual([...slugs].toSorted());
-  expect(isIndexable({ occurrences: [] })).toBe(false);
+it("offers search engines a festival known only from a registry, and none without a day or a month", () => {
+  const copy = severalYears();
+  const { items } = listEvents(copy, {}, 1000);
+  const [registry, undated] = [must(items[0]), must(items.at(-1))];
+  copy.exec(`UPDATE rule SET basis = 'registry', stability = 'unchecked' WHERE event_id = ${registry.id};
+    UPDATE occurrence SET start_date = NULL, end_date = NULL, month = NULL WHERE event_id = ${undated.id}`);
+  const offered = indexableEvents(copy).map(({ slug_ja }) => slug_ja);
+  expect(offered).toContain(registry.slug_ja);
+  expect(offered).not.toContain(undated.slug_ja);
+  const onPage = items.filter(({ id }) => isIndexable(must(eventDetail(copy, id, "2027-01-01"))));
+  expect([...new Set(onPage.map(({ slug_ja }) => slug_ja))].toSorted()).toEqual(offered.toSorted());
 });

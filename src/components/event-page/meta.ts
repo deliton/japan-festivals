@@ -24,9 +24,10 @@ const townOf = (event: EventSummary, lang: Lang): string =>
 export function pageTitle(event: EventSummary, lang: Lang): string {
   const name = eventName(event, lang);
   const state = STATE_LABEL[event.state][lang];
-  const when = whenText(event, lang);
-  if (lang === "ja") return `${name}（${townOf(event, lang)}）｜${state} ${when}`;
-  return `${name} (${townOf(event, lang)}) | ${state}: ${when}`;
+  const isDated = event.start_date !== null || event.month !== null;
+  const when = isDated ? whenText(event, lang) : "";
+  if (lang === "ja") return `${name}（${townOf(event, lang)}）｜${[state, when].filter(Boolean).join(" ")}`;
+  return `${name} (${townOf(event, lang)}) | ${[state, when].filter(Boolean).join(": ")}`;
 }
 
 export function pageDescription(event: EventSummary, lang: Lang, today: string): string {

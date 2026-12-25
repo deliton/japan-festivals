@@ -1,5 +1,5 @@
 import { type Lang, rangeText } from "@/lib/dates";
-import { placeText, ruleText } from "@/lib/text";
+import { placeText, ruleText, streetText } from "@/lib/text";
 import { EVENT_PAGE, FACT_LABEL, SCALE_LABEL, UNKNOWN } from "./copy";
 import { isOver } from "./dates";
 import type { EventDetail, EventSummary } from "@/lib/types";
@@ -22,7 +22,7 @@ export const isUnread = ({ place_kind, reading, place_reading, name_ja }: EventS
   NAMED_AFTER_PLACE.has(place_kind) && !reading && !place_reading && /\p{Script=Han}/u.test(name_ja);
 
 function addressBeside(event: EventSummary): string {
-  const address = event.address_ja ?? event.town_ja ?? "";
+  const address = streetText(event, "ja");
   return `${event.city_ja}${event.place_ja.includes(address) ? "" : address}`;
 }
 

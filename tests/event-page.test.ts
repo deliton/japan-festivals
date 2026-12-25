@@ -36,7 +36,9 @@ describe("the title and description", () => {
     );
     expect(pageTitle(detail(HANABI).event, "en")).toBe("Minato HANABI (Chuo-ku, Kobe) | Day not set: October 2027");
   });
+});
 
+describe("the title and description in unusual cases", () => {
   it("tell shrines of one name apart by their town", () => {
     const shrine = {
       name_ja: "恵比須神社",
@@ -50,6 +52,18 @@ describe("the title and description", () => {
     expect(pageTitle(event, "ja")).toContain("恵比須神社の祭り（神戸市垂水区林二丁目）｜");
     expect(pageTitle(event, "en")).toContain("Festival at 恵比須神社 (Hayashi 2, Tarumi-ku, Kobe) | ");
     expect(pageDescription(event, "ja", TODAY)).toContain("恵比須神社の祭り（神戸市垂水区林二丁目）。");
+  });
+
+  it("give only the state when nothing is known of the date", () => {
+    const event = {
+      ...detail(SHIOYA).event,
+      state: "uncertain" as const,
+      start_date: null,
+      end_date: null,
+      month: null,
+    };
+    expect(pageTitle(event, "ja")).toBe("塩屋 盆踊り（神戸市垂水区）｜日程未確認");
+    expect(pageTitle(event, "en")).toMatch(/ \| Date not confirmed$/);
   });
 
   it("never let an expected date pass for an announced one", () => {
@@ -86,6 +100,8 @@ describe("the facts", () => {
   it("say when the position is approximate and search instead of giving a pin", () => {
     const { event } = detail(SHIOYA);
     expect(factRows(detail(SHIOYA), "ja")[0]?.notes).toContain("位置はおおよそです。");
+    const inTown = { ...detail(SHIOYA), event: { ...event, address_ja: null, town_ja: "林二丁目" } };
+    expect(factRows(inTown, "ja")[0]?.value).toContain("（神戸市垂水区林二丁目）");
     expect(directionsUrl(event)).toMatch(/^https:\/\/www\.google\.com\/maps\/search\//);
     expect(directionsUrl(detail(WATATSUMI).event)).toBe(
       "https://www.google.com/maps/dir/?api=1&destination=34.628724,135.054257",

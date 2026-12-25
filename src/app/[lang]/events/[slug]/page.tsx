@@ -42,10 +42,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
 }
 
 function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
-  return structuredData(detail, lang, pageDescription(detail.event, lang, todayInJapan())).map((data) => {
-    const text = JSON.stringify(data).replace(/</g, "\\u003c");
-    return <script key={text} type="application/ld+json" dangerouslySetInnerHTML={{ __html: text }} />;
-  });
+  const data = structuredData(detail, lang, pageDescription(detail.event, lang, todayInJapan()));
+  if (!data) return null;
+  const text = JSON.stringify(data).replace(/</g, "\\u003c");
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: text }} />;
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/events/[slug]">) {

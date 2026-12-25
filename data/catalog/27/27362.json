@@ -1,0 +1,350 @@
+{
+ "places": [
+  {
+   "id": 273620001,
+   "registry": null,
+   "name_ja": "嘉祥神社",
+   "name_reading": "かしょうじんじゃ",
+   "name_en": "Kashō Shrine",
+   "kind": "shrine",
+   "municipality": "27362",
+   "address_ja": null,
+   "town_ja": "嘉祥寺",
+   "town_en": "Kashoji",
+   "lat": 34.397222,
+   "lon": 135.292778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11419437"
+  },
+  {
+   "id": 273620004,
+   "registry": null,
+   "name_ja": "田尻交流広場（芝生広場）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27362",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273620006,
+   "registry": null,
+   "name_ja": "田尻漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27362",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273620011,
+   "registry": null,
+   "name_ja": "国際交流基金関西国際センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27362",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273620002,
+   "place": 273620004,
+   "name_ja": "田尻交流広場（芝生広場） 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/kouhou202507.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tyouseiyouran.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/kouhou202508.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273620003,
+   "place": 273620001,
+   "name_ja": "嘉祥神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/嘉祥神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/4/1028.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273620004,
+   "place": 273620001,
+   "name_ja": "嘉祥神社 十日戎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十日戎",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/嘉祥神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/4/1028.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273620005,
+   "place": 273620001,
+   "name_ja": "嘉祥神社 祈念祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祈念祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/嘉祥神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273620007,
+   "place": 273620006,
+   "name_ja": "たじり日曜朝市 うまいもん祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/koho202510.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tajiri-10.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tajiri-town",
+     "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tyouseiyouran.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273620012,
+   "place": 273620011,
+   "name_ja": "ふれあい交流祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o140050/prs_49556.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -72,9 +72,14 @@ def widen(code: str, numbers: list[str], make_wide: Maker, root: Path = ROOT) ->
     return {number: listed[number]["wide"] for number in numbers}
 
 
+def wide_ones(root: Path, code: str) -> set[str]:
+    path = list_path(root, code)
+    return {number for number, copy in (read(path) if path.exists() else {}).items() if "wide" in copy}
+
+
 def copy_all(code: str, make: Maker, root: Path = ROOT, most: int | None = None) -> dict[str, object]:
     listed_at = list_path(root, code)
-    images = images_of(root, code)
+    images, wide = images_of(root, code), wide_ones(root, code)
     listed = still_right(root, code, images)
     removed = remove_others(root, code, set(listed))
     waiting = sorted((number for number in images if number not in listed), key=lambda number: images[number]["kind"])
@@ -90,4 +95,5 @@ def copy_all(code: str, make: Maker, root: Path = ROOT, most: int | None = None)
     write(listed_at, dict(sorted(listed.items(), key=lambda row: int(row[0]))))
     size = sum(path.stat().st_size for path in (root / FOLDER / code).glob("*.webp"))
     left = len(images) - len(listed)
-    return {"copied": len(listed), "left": left, "failed": failed, "removed files": removed, "bytes": size}
+    report = {"copied": len(listed), "left": left, "failed": failed, "removed files": removed, "bytes": size}
+    return report | {"no longer wide": sorted(wide - wide_ones(root, code))}

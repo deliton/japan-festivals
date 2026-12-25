@@ -170,6 +170,7 @@ class PhotoAndTextTests(unittest.TestCase):
             {"page_url": "https://shrine.jp/news/a.html"},
             {"url": "https://shrine.jp/news/1.jpg"},
             {"url": "https://shrine.jp/image/2.jpg"},
+            {"url": "https://shrine.jp/image/2.jpg?/1.jpg"},
             {"page_url": "https://shrine.jp/bank/../news/a.html#1"},
             {"page_url": "https://shrine.jp/bank/%2e%2e/news/a.html#1"},
             {"clearance": "licence"},

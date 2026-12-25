@@ -43,7 +43,7 @@ def follows_terms(image: dict, terms: dict | None) -> bool:
     return (
         in_folder(image.get("page_url"), terms["pages"])
         and in_folder(image.get("url"), terms["files"])
-        and PurePosixPath(image["url"]).stem == urlsplit(image["page_url"]).fragment
+        and PurePosixPath(urlsplit(image["url"]).path).stem == urlsplit(image["page_url"]).fragment
         and image.get("credit_line") == terms["credit"]
     )
 

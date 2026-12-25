@@ -112,6 +112,7 @@ def links_of(found: dict, numbers: dict[str, list[int]], hosts: Hosts) -> list[d
         row |= {
             "dates": one_of(link.get("dates"), GIVES, "none"),
             "newest_year": link.get("newest_year"),
+            "index": hosts.link_of(link["index"]) if hosts.source_of(link.get("index")) else None,
             "checked_on": found["checked_on"],
         }
     ordered = sorted(rows.values(), key=lambda row: row["url"])

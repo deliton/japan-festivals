@@ -9,6 +9,7 @@
   "kind": "shrine",
   "dates": "both",
   "newest_year": 2026,
+  "index": "http://hiraoka-jinja.org/special/owarai-shinji.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2024,
+  "index": "http://hiraoka-jinja.org/special/shugosai-nittei.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -38,10 +40,37 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://www.hiraoka-jinja.org/rituals/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27227-004",
+  "url": "https://ameblo.jp/bisho-e/entry-12918002829.html",
+  "source": "other",
+  "events": [
+   272270036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-005",
+  "url": "https://hiraoka-jinja.org/special/owarai-shinji.html",
+  "source": "hiraoka-shrine",
+  "events": [
+   272270032
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://hiraoka-jinja.org/special/owarai-shinji.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-006",
   "url": "https://ikoma-ondo.jp/",
   "source": "ikoma-ondo",
   "events": [
@@ -57,10 +86,11 @@
   "kind": "preservation",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ikoma-ondo.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-005",
+  "id": "27227-007",
   "url": "https://ishikiri.or.jp/gyouji/detail/55/",
   "source": "ishikiri-shrine",
   "events": [
@@ -74,10 +104,11 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.ishikiri.or.jp/schedule/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-006",
+  "id": "27227-008",
   "url": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E5%88%80%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -86,10 +117,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E5%88%80%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-007",
+  "id": "27227-009",
   "url": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E6%A6%AE%E7%A5%9E%E7%A4%BE%20%28%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "source": "wikipedia",
   "events": [
@@ -98,10 +130,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E6%A6%AE%E7%A5%9E%E7%A4%BE%20%28%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-008",
+  "id": "27227-010",
   "url": "https://ja.wikipedia.org/wiki/%E6%9E%9A%E5%B2%A1%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -114,10 +147,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9E%9A%E5%B2%A1%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-009",
+  "id": "27227-011",
   "url": "https://ja.wikipedia.org/wiki/%E7%93%A2%E7%AE%AA%E5%B1%B1%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -126,10 +160,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%93%A2%E7%AE%AA%E5%B1%B1%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-010",
+  "id": "27227-012",
   "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%88%87%E5%89%A3%E7%AE%AD%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -140,10 +175,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%88%87%E5%89%A3%E7%AE%AD%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-011",
+  "id": "27227-013",
   "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%B1%9F%E9%8F%A1%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -152,10 +188,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%B1%9F%E9%8F%A1%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-012",
+  "id": "27227-014",
   "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E7%95%99%E5%BD%8C%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -164,10 +201,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%83%BD%E7%95%99%E5%BD%8C%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-013",
+  "id": "27227-015",
   "url": "https://local-media.heteml.net/archives/49978",
   "source": "localog",
   "events": [
@@ -176,10 +214,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%b1%e5%a4%a7%e9%98%aa%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-014",
+  "id": "27227-016",
   "url": "https://local-media.heteml.net/archives/49979",
   "source": "localog",
   "events": [
@@ -204,20 +243,33 @@
   "kind": "listing",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%b1%e5%a4%a7%e9%98%aa%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-015",
+  "id": "27227-017",
+  "url": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%b1%e5%a4%a7%e9%98%aa%e5%b8%82",
+  "source": "localog",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%b1%e5%a4%a7%e9%98%aa%e5%b8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-018",
   "url": "https://odottar.com/about",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "none",
   "newest_year": null,
+  "index": "https://odottar.com/about",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-016",
+  "id": "27227-019",
   "url": "https://odottar.com/en/area/osaka",
   "source": "odottar",
   "events": [
@@ -232,10 +284,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-017",
+  "id": "27227-020",
   "url": "https://odottar.com/song/%E6%B1%9F%E5%B7%9E%E9%9F%B3%E9%A0%AD",
   "source": "odottar",
   "events": [
@@ -246,10 +299,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/song/%E6%B1%9F%E5%B7%9E%E9%9F%B3%E9%A0%AD",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-018",
+  "id": "27227-021",
   "url": "https://pikahiga.jp/news/2024-12-21/33469/",
   "source": "higashiosaka-tourism",
   "events": [
@@ -259,20 +313,61 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-019",
+  "id": "27227-022",
+  "url": "https://www.city.higashiosaka.lg.jp/0000014444.html",
+  "source": "higashiosaka-city",
+  "events": [
+   272270001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.higashiosaka.lg.jp/0000014444.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-023",
   "url": "https://www.city.higashiosaka.lg.jp/0000025741.html",
   "source": "higashiosaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-020",
+  "id": "27227-024",
+  "url": "https://www.city.higashiosaka.lg.jp/0000038120.html",
+  "source": "higashiosaka-city",
+  "events": [
+   272270001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-6-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-025",
+  "url": "https://www.city.higashiosaka.lg.jp/0000038323.html",
+  "source": "higashiosaka-city",
+  "events": [
+   272270006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-6-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-026",
   "url": "https://www.city.higashiosaka.lg.jp/0000039839.html",
   "source": "higashiosaka-city",
   "events": [
@@ -281,10 +376,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-6-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-021",
+  "id": "27227-027",
   "url": "https://www.city.higashiosaka.lg.jp/0000042365.html",
   "source": "higashiosaka-city",
   "events": [
@@ -293,10 +389,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-022",
+  "id": "27227-028",
   "url": "https://www.city.higashiosaka.lg.jp/0000044492.html",
   "source": "higashiosaka-city",
   "events": [
@@ -305,40 +402,66 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-6-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-023",
+  "id": "27227-029",
   "url": "https://www.city.higashiosaka.lg.jp/0000044902.html",
   "source": "higashiosaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-024",
+  "id": "27227-030",
   "url": "https://www.city.higashiosaka.lg.jp/0000044915.html",
   "source": "higashiosaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-025",
+  "id": "27227-031",
   "url": "https://www.city.higashiosaka.lg.jp/0000045068.html",
   "source": "higashiosaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-026",
+  "id": "27227-032",
+  "url": "https://www.city.higashiosaka.lg.jp/category/20-11-6-0-0-0-0-0-0-0.html",
+  "source": "higashiosaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-6-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-033",
+  "url": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
+  "source": "higashiosaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.higashiosaka.lg.jp/category/20-11-8-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-034",
   "url": "https://www.city.higashiosaka.lg.jp/pr/0000019107.html",
   "source": "higashiosaka-city",
   "events": [
@@ -359,20 +482,22 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2022,
+  "index": "https://www.city.higashiosaka.lg.jp/pr/0000019107.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-027",
+  "id": "27227-035",
   "url": "https://www.city.higashiosaka.lg.jp/site_policy/0000000006.html",
   "source": "higashiosaka-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.higashiosaka.lg.jp/site_policy/0000000006.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-028",
+  "id": "27227-036",
   "url": "https://www.ikoma-ondo.jp/post.php?id=106",
   "source": "ikoma-ondo",
   "events": [
@@ -381,20 +506,57 @@
   "kind": "preservation",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ikoma-ondo.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-029",
+  "id": "27227-037",
+  "url": "https://www.ishikiri.or.jp/news/",
+  "source": "ishikiri-shrine",
+  "events": [],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.ishikiri.or.jp/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-038",
+  "url": "https://www.ishikiri.or.jp/news/detail/?p=1783",
+  "source": "ishikiri-shrine",
+  "events": [
+   272270033
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.ishikiri.or.jp/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-039",
+  "url": "https://www.ishikiri.or.jp/schedule/",
+  "source": "ishikiri-shrine",
+  "events": [],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.ishikiri.or.jp/schedule/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27227-040",
   "url": "https://www.kaeru-studio.com/live-detail?n=54c640c3b4e46931cf8c950714ff27f9",
   "source": "other",
   "events": [],
   "kind": "other",
   "dates": "none",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27227-030",
+  "id": "27227-041",
   "url": "https://www.police.pref.osaka.lg.jp/material/files/group/95/fureaimatsuri.pdf",
   "source": "osaka-police",
   "events": [
@@ -403,6 +565,7 @@
   "kind": "other",
   "dates": "none",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

@@ -10,6 +10,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A4%BE%E7%A5%9E%E7%A4%BE_(%E5%A4%A7%E9%98%AA%E5%B8%82)",
   "checked_on": "2026-12-25"
  },
  {
@@ -22,6 +23,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E7%94%B0%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +36,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E5%B6%8B%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -48,6 +51,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%94%B0%E8%93%91%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -60,6 +64,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%87%8E%E9%87%8C%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -70,6 +75,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%BC%BB%E5%B7%9D%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -82,6 +88,7 @@
   "kind": "other",
   "dates": "both",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -94,10 +101,33 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/kensetsu/page/0000008598.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27113-009",
+  "url": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3249-0-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3249-0-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27113-010",
+  "url": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27113-011",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/cmsfiles/contents/0000294/294865/2610.txt",
   "source": "osaka-city",
   "events": [
@@ -107,10 +137,11 @@
   "kind": "open_data",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000294865.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-010",
+  "id": "27113-012",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/cmsfiles/contents/0000630/630110/202407_all.pdf",
   "source": "osaka-city",
   "events": [
@@ -138,20 +169,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-011",
+  "id": "27113-013",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/cmsfiles/contents/0000666/666162/web_2602_ALL.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-012",
+  "id": "27113-014",
+  "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000294865.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000294865.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27113-015",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000603295.html",
   "source": "osaka-city",
   "events": [
@@ -160,10 +204,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000603295.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-013",
+  "id": "27113-016",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000654441.html",
   "source": "osaka-city",
   "events": [
@@ -193,10 +238,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-014",
+  "id": "27113-017",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000655318.html",
   "source": "osaka-city",
   "events": [
@@ -208,20 +254,22 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-015",
+  "id": "27113-018",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000658669.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-016",
+  "id": "27113-019",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000663533.html",
   "source": "osaka-city",
   "events": [
@@ -230,10 +278,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3249-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-017",
+  "id": "27113-020",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000681411.html",
   "source": "osaka-city",
   "events": [
@@ -262,10 +311,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-018",
+  "id": "27113-021",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000685698.html",
   "source": "osaka-city",
   "events": [
@@ -274,10 +324,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-019",
+  "id": "27113-022",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000686664.html",
   "source": "osaka-city",
   "events": [
@@ -286,20 +337,22 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3249-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-020",
+  "id": "27113-023",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000687629.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3249-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-021",
+  "id": "27113-024",
   "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000687787.html",
   "source": "osaka-city",
   "events": [
@@ -308,10 +361,37 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishiyodogawa/category/3258-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-022",
+  "id": "27113-025",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R5kuminmaturi.pdf",
+  "source": "osaka-city",
+  "events": [
+   271130030
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27113-026",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+  "source": "osaka-city",
+  "events": [
+   271130030
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27113-027",
   "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "source": "osaka-city",
   "events": [
@@ -320,10 +400,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27113-023",
+  "id": "27113-028",
   "url": "https://www.oml.city.osaka.lg.jp/image_page/351_20260328_02.pdf",
   "source": "osaka-library",
   "events": [
@@ -333,6 +414,20 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27113-029",
+  "url": "https://www.osaka-jinjacho.jp/osaka_matsuri/osakashinai/06ichiyakanjosai.html",
+  "source": "osaka-jinjacho",
+  "events": [
+   271130022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.osaka-jinjacho.jp/osaka_matsuri/osakashinai/06ichiyakanjosai.html",
   "checked_on": "2026-12-25"
  }
 ]

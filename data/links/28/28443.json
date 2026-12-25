@@ -11,6 +11,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://fukusakikankou.jp/autumn/",
   "checked_on": "2026-12-25"
  },
  {
@@ -25,6 +26,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://fukusakikankou.jp/winter/",
   "checked_on": "2026-12-25"
  },
  {
@@ -38,6 +40,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%87%89%E8%81%96%E5%AF%BA",
   "checked_on": "2026-12-25"
  },
  {
@@ -54,6 +57,7 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.town.fukusaki.hyogo.jp/0000000065.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -66,10 +70,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2014,
+  "index": "https://www.town.fukusaki.hyogo.jp/0000001828.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28443-006",
+  "url": "https://www.town.fukusaki.hyogo.jp/0000001828.html",
+  "source": "fukusaki-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.fukusaki.hyogo.jp/0000001828.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28443-007",
   "url": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000006/6049/202511.pdf",
   "source": "fukusaki-town",
   "events": [
@@ -78,10 +94,11 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.town.fukusaki.hyogo.jp/0000001828.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28443-007",
+  "id": "28443-008",
   "url": "https://yamasakidaisuki.wordpress.com/%E4%BA%8C%E4%B9%8B%E5%AE%AE%E7%A5%9E%E7%A4%BE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%AD%E3%81%A8%E3%81%AF/",
   "source": "other",
   "events": [
@@ -90,6 +107,7 @@
   "kind": "preservation",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://yamasakidaisuki.wordpress.com/%E4%BA%8C%E4%B9%8B%E5%AE%AE%E7%A5%9E%E7%A4%BE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%AD%E3%81%A8%E3%81%AF/",
   "checked_on": "2026-12-25"
  }
 ]

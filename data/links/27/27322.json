@@ -7,6 +7,7 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "http://nose-sci.com/?page_id=510",
   "checked_on": "2026-12-25"
  },
  {
@@ -17,6 +18,7 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2022,
+  "index": "http://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/bunkazaishiseki/8459.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -36,6 +38,7 @@
   "kind": "listing",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://www5a.biglobe.ne.jp/~iwanee/osaka-settsu.htm",
   "checked_on": "2026-12-25"
  },
  {
@@ -48,6 +51,7 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -58,6 +62,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ameblo.jp/noma-shintoshrine/",
   "checked_on": "2026-12-25"
  },
  {
@@ -70,6 +75,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ameblo.jp/noma-shintoshrine/",
   "checked_on": "2026-12-25"
  },
  {
@@ -82,6 +88,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://ameblo.jp/noma-shintoshrine/",
   "checked_on": "2026-12-25"
  },
  {
@@ -94,6 +101,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ameblo.jp/noma-shintoshrine/",
   "checked_on": "2026-12-25"
  },
  {
@@ -106,6 +114,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ameblo.jp/noma-shintoshrine/",
   "checked_on": "2026-12-25"
  },
  {
@@ -119,6 +128,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://info1830827.wixsite.com/noma-jinja",
   "checked_on": "2026-12-25"
  },
  {
@@ -129,6 +139,7 @@
   "kind": "wikipedia",
   "dates": "none",
   "newest_year": 2007,
+  "index": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%8B%A2%E7%94%BA",
   "checked_on": "2026-12-25"
  },
  {
@@ -141,6 +152,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -153,6 +165,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -163,6 +176,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2012,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -173,6 +187,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2016,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -183,6 +198,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2017,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -193,6 +209,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2017,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -205,6 +222,7 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -217,6 +235,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -229,6 +248,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -241,6 +261,7 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://togo-village.com/nomajinjya/",
   "checked_on": "2026-12-25"
  },
  {
@@ -253,6 +274,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://togo-village.com/sisimai/",
   "checked_on": "2026-12-25"
  },
  {
@@ -263,6 +285,7 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://town-of-nose.jp/course/5",
   "checked_on": "2026-12-25"
  },
  {
@@ -276,10 +299,33 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2017,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "27322-025",
+  "url": "https://www.jyoruri.jp/event/",
+  "source": "nose-joruri",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.jyoruri.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27322-026",
+  "url": "https://www.jyoruri.jp/event/kako/",
+  "source": "nose-joruri",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.jyoruri.jp/event/kako/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27322-027",
   "url": "https://www.jyoruri.jp/event/kako2024/",
   "source": "nose-joruri",
   "events": [
@@ -288,20 +334,22 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.jyoruri.jp/event/kako/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-026",
+  "id": "27322-028",
   "url": "https://www.jyoruri.jp/event/kako2025/",
   "source": "nose-joruri",
   "events": [],
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.jyoruri.jp/event/kako/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-027",
+  "id": "27322-029",
   "url": "https://www.jyoruri.jp/rokkakuza2026/",
   "source": "nose-joruri",
   "events": [
@@ -310,10 +358,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.jyoruri.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-028",
+  "id": "27322-030",
   "url": "https://www.jyoruri.jp/su-joruri2026/",
   "source": "nose-joruri",
   "events": [
@@ -322,20 +371,22 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.jyoruri.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-029",
+  "id": "27322-031",
   "url": "https://www.kansai-u.ac.jp/renkei/partnership/case_list/asset/list/2020/case09.pdf",
   "source": "other",
   "events": [],
   "kind": "other",
   "dates": "none",
   "newest_year": 2020,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-030",
+  "id": "27322-032",
   "url": "https://www.maff.go.jp/j/nousin/tanada/attach/pdf/nintei-133.pdf",
   "source": "other",
   "events": [
@@ -344,10 +395,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-031",
+  "id": "27322-033",
   "url": "https://www.myoken.org/year_event/",
   "source": "nose-myoken",
   "events": [
@@ -357,20 +409,22 @@
   "kind": "temple",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.myoken.org/year_event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-032",
+  "id": "27322-034",
   "url": "https://www.myoken.org/year_event/172/",
   "source": "nose-myoken",
   "events": [],
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/172/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-033",
+  "id": "27322-035",
   "url": "https://www.myoken.org/year_event/203/",
   "source": "nose-myoken",
   "events": [
@@ -379,10 +433,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/203/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-034",
+  "id": "27322-036",
   "url": "https://www.myoken.org/year_event/205/",
   "source": "nose-myoken",
   "events": [
@@ -391,10 +446,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/205/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-035",
+  "id": "27322-037",
   "url": "https://www.myoken.org/year_event/206/",
   "source": "nose-myoken",
   "events": [
@@ -403,10 +459,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/206/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-036",
+  "id": "27322-038",
   "url": "https://www.myoken.org/year_event/209/",
   "source": "nose-myoken",
   "events": [
@@ -415,10 +472,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/209/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-037",
+  "id": "27322-039",
   "url": "https://www.myoken.org/year_event/2153/",
   "source": "nose-myoken",
   "events": [
@@ -427,10 +485,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/2153/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-038",
+  "id": "27322-040",
   "url": "https://www.myoken.org/year_event/216/",
   "source": "nose-myoken",
   "events": [
@@ -439,10 +498,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/216/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-039",
+  "id": "27322-041",
   "url": "https://www.myoken.org/year_event/217/",
   "source": "nose-myoken",
   "events": [
@@ -451,20 +511,22 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/217/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-040",
+  "id": "27322-042",
   "url": "https://www.myoken.org/year_event/219/",
   "source": "nose-myoken",
   "events": [],
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/219/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-041",
+  "id": "27322-043",
   "url": "https://www.myoken.org/year_event/220/",
   "source": "nose-myoken",
   "events": [
@@ -473,10 +535,24 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.myoken.org/year_event/220/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-042",
+  "id": "27322-044",
+  "url": "https://www.myoken.org/year_event/year_event_cat/event-february/",
+  "source": "nose-myoken",
+  "events": [
+   273220024
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.myoken.org/year_event/year_event_cat/event-february/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27322-045",
   "url": "https://www.osaka-jinjacho.jp/funai_jinja/dai1shibu/nose-cho/01010kinejinja.html",
   "source": "osaka-jinjacho",
   "events": [
@@ -485,10 +561,11 @@
   "kind": "listing",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.osaka-jinjacho.jp/funai_jinja/dai1shibu/nose-cho/01010kinejinja.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-043",
+  "id": "27322-046",
   "url": "https://www.osaka-jinjacho.jp/osaka_matsuri/settsu/03otaue.html",
   "source": "osaka-jinjacho",
   "events": [
@@ -497,10 +574,11 @@
   "kind": "listing",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.osaka-jinjacho.jp/osaka_matsuri/settsu/03otaue.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-044",
+  "id": "27322-047",
   "url": "https://www.pref.osaka.lg.jp/o120150/hokubunm/youkoso/nagataninotanada.html",
   "source": "osaka-prefecture",
   "events": [
@@ -509,10 +587,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.pref.osaka.lg.jp/o120150/hokubunm/youkoso/nagataninotanada.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-045",
+  "id": "27322-048",
   "url": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/kiroku.html",
   "source": "osaka-prefecture",
   "events": [
@@ -523,10 +602,11 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/kiroku.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-046",
+  "id": "27322-049",
   "url": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/mukei.html",
   "source": "osaka-prefecture",
   "events": [
@@ -535,30 +615,33 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/mukei.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-047",
+  "id": "27322-050",
   "url": "https://www.town.nose.osaka.jp/chosakuken.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.nose.osaka.jp/chosakuken.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-048",
+  "id": "27322-051",
   "url": "https://www.town.nose.osaka.jp/event_list.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.nose.osaka.jp/event_list.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-049",
+  "id": "27322-052",
   "url": "https://www.town.nose.osaka.jp/material/files/group/29/nose_kyouikutyou_dayori_vol8.pdf",
   "source": "nose-town",
   "events": [
@@ -567,20 +650,33 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/gakkoukyouikusoumuka/kyoikusoumu/10571.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-050",
+  "id": "27322-053",
+  "url": "https://www.town.nose.osaka.jp/soshiki/gakkoukyouikusoumuka/kyoikusoumu/10571.html",
+  "source": "nose-town",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.nose.osaka.jp/soshiki/gakkoukyouikusoumuka/kyoikusoumu/10571.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27322-054",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-051",
+  "id": "27322-055",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_11/10729.html",
   "source": "nose-town",
   "events": [
@@ -591,10 +687,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-052",
+  "id": "27322-056",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_12/10782.html",
   "source": "nose-town",
   "events": [
@@ -604,20 +701,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-053",
+  "id": "27322-057",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_18/11258.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-054",
+  "id": "27322-058",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_20/11451.html",
   "source": "nose-town",
   "events": [
@@ -627,20 +726,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-055",
+  "id": "27322-059",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_22/11545.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-056",
+  "id": "27322-060",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_24/11641.html",
   "source": "nose-town",
   "events": [
@@ -650,10 +751,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-057",
+  "id": "27322-061",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_7/10605.html",
   "source": "nose-town",
   "events": [
@@ -663,10 +765,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-058",
+  "id": "27322-062",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/katudounixtusi_9/10627.html",
   "source": "nose-town",
   "events": [
@@ -675,20 +778,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.nose.osaka.jp/soshiki/soumuka/hishojinji/chouchou/okadachouchoukatudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-059",
+  "id": "27322-063",
   "url": "https://www.town.nose.osaka.jp/soshiki/soumuka/seisakusuishin/chosei/11240.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-060",
+  "id": "27322-064",
   "url": "https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/895.html",
   "source": "nose-town",
   "events": [
@@ -699,16 +804,18 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/895.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27322-061",
+  "id": "27322-065",
   "url": "https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/bunkazaishiseki/index.html",
   "source": "nose-town",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/bunkazaishiseki/index.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -13,6 +13,7 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://awajidanjiri.jimdofree.com/",
   "checked_on": "2026-12-25"
  },
  {
@@ -58,20 +59,125 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://awajidanjiri.jimdofree.com/%E6%B7%A1%E8%B7%AF%E3%81%A0%E3%82%93%E3%81%98%E3%82%8A%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28226-003",
+  "url": "https://ja.wikipedia.org/wiki/伊勢久留麻神社",
+  "source": "wikipedia",
+  "events": [
+   282260023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊勢久留麻神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-004",
+  "url": "https://ja.wikipedia.org/wiki/伊弉諾神宮",
+  "source": "wikipedia",
+  "events": [
+   282260001,
+   282260003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊弉諾神宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-005",
+  "url": "https://ja.wikipedia.org/wiki/圓城寺_(淡路市)",
+  "source": "wikipedia",
+  "events": [
+   282260047
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/圓城寺_(淡路市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-006",
+  "url": "https://ja.wikipedia.org/wiki/山田八幡神社",
+  "source": "wikipedia",
+  "events": [
+   282260045
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/山田八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-007",
+  "url": "https://ja.wikipedia.org/wiki/松帆神社",
+  "source": "wikipedia",
+  "events": [
+   282260024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/松帆神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-008",
+  "url": "https://ja.wikipedia.org/wiki/草香八幡神社",
+  "source": "wikipedia",
+  "events": [
+   282260044
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/草香八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-009",
+  "url": "https://ja.wikipedia.org/wiki/草香八幡神社のつかいだんじり",
+  "source": "wikipedia",
+  "events": [
+   282260044
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/草香八幡神社のつかいだんじり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-010",
   "url": "https://kt-hub.com/65824/tomishimahachimanjinja-2026/",
   "source": "other",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-004",
+  "id": "28226-011",
+  "url": "https://web.pref.hyogo.lg.jp/ac02/dayori.html",
+  "source": "hyogo-prefecture-site",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/ac02/dayori.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-012",
   "url": "https://web.pref.hyogo.lg.jp/awk01/awaji/documents/000128238.pdf",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -87,20 +193,22 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2003,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-005",
+  "id": "28226-013",
   "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2604/documents/8-awaji.pdf",
   "source": "hyogo-prefecture-site",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://web.pref.hyogo.lg.jp/ac02/dayori.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-006",
+  "id": "28226-014",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2025_au/11/",
   "source": "awajishima-tourism",
   "events": [
@@ -110,10 +218,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-007",
+  "id": "28226-015",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2025_sp/10/",
   "source": "awajishima-tourism",
   "events": [
@@ -123,10 +232,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-008",
+  "id": "28226-016",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2025_su/11/",
   "source": "awajishima-tourism",
   "events": [
@@ -137,30 +247,33 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-009",
+  "id": "28226-017",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2026_sp/10/",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-010",
+  "id": "28226-018",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2026_wi/",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-011",
+  "id": "28226-019",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=359",
   "source": "awajishima-tourism",
   "events": [
@@ -171,10 +284,37 @@
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=359",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-012",
+  "id": "28226-020",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=389",
+  "source": "awajishima-tourism",
+  "events": [
+   282260047
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=389",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-021",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=397",
+  "source": "awajishima-tourism",
+  "events": [
+   282260037
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=397",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-022",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=400",
   "source": "awajishima-tourism",
   "events": [
@@ -183,10 +323,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=400",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-013",
+  "id": "28226-023",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=448",
   "source": "awajishima-tourism",
   "events": [
@@ -197,10 +338,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=448",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-014",
+  "id": "28226-024",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=450",
   "source": "awajishima-tourism",
   "events": [
@@ -210,10 +352,38 @@
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=450",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-015",
+  "id": "28226-025",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=455",
+  "source": "awajishima-tourism",
+  "events": [
+   282260024,
+   282260025
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=455",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-026",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=516",
+  "source": "awajishima-tourism",
+  "events": [
+   282260045
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=516",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-027",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=517",
   "source": "awajishima-tourism",
   "events": [
@@ -223,40 +393,122 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=517",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-016",
+  "id": "28226-028",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=518",
+  "source": "awajishima-tourism",
+  "events": [
+   282260017
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=518",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-029",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=519",
+  "source": "awajishima-tourism",
+  "events": [
+   282260044
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=519",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-030",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=524",
+  "source": "awajishima-tourism",
+  "events": [
+   282260011
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=524",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-031",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=662",
+  "source": "awajishima-tourism",
+  "events": [
+   282260026
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=662",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-032",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=663",
+  "source": "awajishima-tourism",
+  "events": [
+   282260032
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=663",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-033",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=748",
+  "source": "awajishima-tourism",
+  "events": [
+   282260036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=748",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28226-034",
   "url": "https://www.awajishima-kanko.jp/manual/index-history.html",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/index-history.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-017",
+  "id": "28226-035",
   "url": "https://www.awajishima-kanko.jp/news/",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-018",
+  "id": "28226-036",
   "url": "https://www.awajishima-kanko.jp/panflet.html",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-019",
+  "id": "28226-037",
   "url": "https://www.awajishima-namashirasu.com/natsumatsuri/",
   "source": "other",
   "events": [
@@ -265,10 +517,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.awajishima-namashirasu.com/natsumatsuri/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-020",
+  "id": "28226-038",
   "url": "https://www.city.awaji.lg.jp/site/kouhou/55138.html",
   "source": "awaji-city",
   "events": [
@@ -277,10 +530,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.awaji.lg.jp/site/kouhou/list115-1270.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-021",
+  "id": "28226-039",
   "url": "https://www.city.awaji.lg.jp/site/kouhou/56790.html",
   "source": "awaji-city",
   "events": [
@@ -289,26 +543,29 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.awaji.lg.jp/site/kouhou/list115-1270.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-022",
+  "id": "28226-040",
   "url": "https://www.city.awaji.lg.jp/site/kouhou/list115-1195.html",
   "source": "awaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.awaji.lg.jp/site/kouhou/list115-1270.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28226-023",
+  "id": "28226-041",
   "url": "https://www.city.awaji.lg.jp/site/kouhou/list115-1270.html",
   "source": "awaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.awaji.lg.jp/site/kouhou/list115-1270.html",
   "checked_on": "2026-12-25"
  }
 ]

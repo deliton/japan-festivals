@@ -1,6 +1,72 @@
 [
  {
   "id": "27216-001",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(河内長野市)",
+  "source": "wikipedia",
+  "events": [
+   272160014,
+   272160022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(河内長野市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-002",
+  "url": "https://ja.wikipedia.org/wiki/烏帽子形八幡神社",
+  "source": "wikipedia",
+  "events": [
+   272160002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/烏帽子形八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-003",
+  "url": "https://ja.wikipedia.org/wiki/蟹井神社",
+  "source": "wikipedia",
+  "events": [
+   272160023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/蟹井神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-004",
+  "url": "https://ja.wikipedia.org/wiki/西代神社",
+  "source": "wikipedia",
+  "events": [
+   272160004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/西代神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-005",
+  "url": "https://ja.wikipedia.org/wiki/高向神社_(河内長野市)",
+  "source": "wikipedia",
+  "events": [
+   272160018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高向神社_(河内長野市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-006",
   "url": "https://kankou-kawachinagano.jp/event",
   "source": "kawachinagano-tourism",
   "events": [
@@ -24,10 +90,28 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kankou-kawachinagano.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-002",
+  "id": "27216-007",
+  "url": "https://kankou-kawachinagano.jp/jpn/event/",
+  "source": "kawachinagano-tourism",
+  "events": [
+   272160001,
+   272160002,
+   272160003,
+   272160006,
+   272160008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kankou-kawachinagano.jp/jpn/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-008",
   "url": "https://kankou-kawachinagano.jp/wp-content/uploads/2024/11/oideyo_omote.pdf",
   "source": "kawachinagano-tourism",
   "events": [
@@ -39,10 +123,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-003",
+  "id": "27216-009",
   "url": "https://local-media.heteml.net/?p=65819",
   "source": "localog",
   "events": [
@@ -60,100 +145,154 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%b2%b3%e5%86%85%e9%95%b7%e9%87%8e%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-004",
+  "id": "27216-010",
   "url": "https://local-media.heteml.net/archives/65818",
   "source": "localog",
   "events": [],
   "kind": "local_news",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%b2%b3%e5%86%85%e9%95%b7%e9%87%8e%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-005",
+  "id": "27216-011",
+  "url": "https://local-media.heteml.net/archives/category/osaka/%e6%b2%b3%e5%86%85%e9%95%b7%e9%87%8e%e5%b8%82",
+  "source": "localog",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%b2%b3%e5%86%85%e9%95%b7%e9%87%8e%e5%b8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-012",
+  "url": "https://www.city.kawachinagano.lg.jp/life/4/21/112/",
+  "source": "kawachinagano-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kawachinagano.lg.jp/life/4/21/112/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-013",
   "url": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/125973.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/list48.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-006",
+  "id": "27216-014",
   "url": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/89384.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2023,
+  "index": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/list48.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-007",
+  "id": "27216-015",
+  "url": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/list48.html",
+  "source": "kawachinagano-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/list48.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-016",
   "url": "https://www.city.kawachinagano.lg.jp/site/kuromaro/126277.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-008",
+  "id": "27216-017",
   "url": "https://www.city.kawachinagano.lg.jp/site/mayor/112964.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1066.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-009",
+  "id": "27216-018",
   "url": "https://www.city.kawachinagano.lg.jp/site/mayor/113919.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1066.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-010",
+  "id": "27216-019",
   "url": "https://www.city.kawachinagano.lg.jp/site/mayor/126858.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1240.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-011",
+  "id": "27216-020",
   "url": "https://www.city.kawachinagano.lg.jp/site/mayor/128045.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1240.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-012",
+  "id": "27216-021",
   "url": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1066.html",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1066.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-013",
+  "id": "27216-022",
+  "url": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1240.html",
+  "source": "kawachinagano-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kawachinagano.lg.jp/site/mayor/list50-1240.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-023",
   "url": "https://www.city.kawachinagano.lg.jp/soshiki/6/74991.html",
   "source": "kawachinagano-city",
   "events": [
@@ -162,10 +301,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/soshiki/6/74991.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-014",
+  "id": "27216-024",
   "url": "https://www.city.kawachinagano.lg.jp/uploaded/attachment/34985.pdf",
   "source": "kawachinagano-city",
   "events": [
@@ -174,26 +314,42 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kawachinagano.lg.jp/site/kouhoushi/list48.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-015",
+  "id": "27216-025",
   "url": "https://www.city.kawachinagano.lg.jp/uploaded/attachment/45226.pdf",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/life/4/21/112/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27216-016",
+  "id": "27216-026",
   "url": "https://www.city.kawachinagano.lg.jp/uploaded/attachment/47639.pdf",
   "source": "kawachinagano-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawachinagano.lg.jp/life/4/21/112/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27216-027",
+  "url": "https://www.kanshinji.com/nennkann.html",
+  "source": "kanshinji",
+  "events": [
+   272160007
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.kanshinji.com/nennkann.html",
   "checked_on": "2026-12-25"
  }
 ]

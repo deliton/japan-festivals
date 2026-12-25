@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊取だんじり祭",
   "checked_on": "2026-12-25"
  },
  {
@@ -19,6 +20,7 @@
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.kumatori.lg.jp/gyosei_joho/gaiyo/homepage/copyright.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -33,6 +35,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -45,6 +48,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -55,6 +59,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -65,6 +70,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -75,10 +81,22 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27361-008",
+  "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/index.html",
+  "source": "kumatori-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27361-009",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/kosaihi/12836.html",
   "source": "kumatori-town",
   "events": [
@@ -87,10 +105,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-009",
+  "id": "27361-010",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/kosaihi/15259.html",
   "source": "kumatori-town",
   "events": [
@@ -99,20 +118,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-010",
+  "id": "27361-011",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/h29/2092.html",
   "source": "kumatori-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-011",
+  "id": "27361-012",
+  "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/index.html",
+  "source": "kumatori-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27361-013",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/r5/12016.html",
   "source": "kumatori-town",
   "events": [
@@ -121,10 +153,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-012",
+  "id": "27361-014",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/r7/14660.html",
   "source": "kumatori-town",
   "events": [
@@ -133,10 +166,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-013",
+  "id": "27361-015",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/schedule/11929.html",
   "source": "kumatori-town",
   "events": [
@@ -145,10 +179,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-014",
+  "id": "27361-016",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html",
   "source": "kumatori-town",
   "events": [
@@ -157,20 +192,33 @@
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-015",
+  "id": "27361-017",
   "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/14827.html",
   "source": "kumatori-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-016",
+  "id": "27361-018",
+  "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
+  "source": "kumatori-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/koho/koho_kumatori/pdf_ver/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27361-019",
   "url": "https://www.town.kumatori.lg.jp/soshiki/sangyo_shinko/gyomu/sangyo_shinko/event/10057.html",
   "source": "kumatori-town",
   "events": [
@@ -179,10 +227,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/sangyo_shinko/gyomu/sangyo_shinko/event/10057.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27361-017",
+  "id": "27361-020",
   "url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/rengakan/arekore/3519.html",
   "source": "kumatori-town",
   "events": [
@@ -191,6 +240,7 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/rengakan/arekore/3519.html",
   "checked_on": "2026-12-25"
  }
 ]

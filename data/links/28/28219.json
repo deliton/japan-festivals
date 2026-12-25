@@ -7,10 +7,49 @@
   "kind": "open_data",
   "dates": "none",
   "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "28219-002",
+  "url": "https://ja.wikipedia.org/wiki/菩提寺_(三田市)",
+  "source": "wikipedia",
+  "events": [
+   282190017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/菩提寺_(三田市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28219-003",
+  "url": "https://ja.wikipedia.org/wiki/高売布神社",
+  "source": "wikipedia",
+  "events": [
+   282190015,
+   282190016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高売布神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28219-004",
+  "url": "https://sanda-matsuri.com/",
+  "source": "other",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://sanda-matsuri.com/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28219-005",
   "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
   "source": "sanda-city",
   "events": [
@@ -27,10 +66,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://www.city.sanda.lg.jp/soshiki/2/gyomu/koho/koho/koho_sanda/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-003",
+  "id": "28219-006",
   "url": "https://www.city.sanda.lg.jp/soshiki/134/gyomu/shichouheya/message/otegamitodokemasu/31084.html",
   "source": "sanda-city",
   "events": [
@@ -39,20 +79,22 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-004",
+  "id": "28219-007",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/event/bunka/sanda_navi/reiwa5nenndo/24591.html",
   "source": "sanda-city",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-005",
+  "id": "28219-008",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_ken/15492.html",
   "source": "sanda-city",
   "events": [
@@ -61,20 +103,35 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_ken/15492.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-006",
+  "id": "28219-009",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19511.html",
   "source": "sanda-city",
   "events": [],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19511.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-007",
+  "id": "28219-010",
+  "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19512.html",
+  "source": "sanda-city",
+  "events": [
+   282190005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19512.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28219-011",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19513.html",
   "source": "sanda-city",
   "events": [
@@ -83,10 +140,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19513.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-008",
+  "id": "28219-012",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19515.html",
   "source": "sanda-city",
   "events": [
@@ -95,10 +153,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19515.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-009",
+  "id": "28219-013",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19516.html",
   "source": "sanda-city",
   "events": [
@@ -107,10 +166,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19516.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-010",
+  "id": "28219-014",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19520.html",
   "source": "sanda-city",
   "events": [
@@ -119,10 +179,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19520.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-011",
+  "id": "28219-015",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19521.html",
   "source": "sanda-city",
   "events": [
@@ -131,10 +192,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19521.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-012",
+  "id": "28219-016",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19524.html",
   "source": "sanda-city",
   "events": [
@@ -143,20 +205,22 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19524.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-013",
+  "id": "28219-017",
   "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/index.html",
   "source": "sanda-city",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-014",
+  "id": "28219-018",
   "url": "https://www.city.sanda.lg.jp/soshiki/17/gyomu/gaiyo/city_sales/35422.html",
   "source": "sanda-city",
   "events": [
@@ -165,10 +229,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sanda.lg.jp/soshiki/17/gyomu/gaiyo/city_sales/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-015",
+  "id": "28219-019",
+  "url": "https://www.city.sanda.lg.jp/soshiki/17/gyomu/gaiyo/city_sales/index.html",
+  "source": "sanda-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/17/gyomu/gaiyo/city_sales/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28219-020",
+  "url": "https://www.city.sanda.lg.jp/soshiki/2/gyomu/koho/koho/koho_sanda/index.html",
+  "source": "sanda-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sanda.lg.jp/soshiki/2/gyomu/koho/koho/koho_sanda/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28219-021",
   "url": "https://www.hyogo-jinjacho.com/data/6306001.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -179,10 +266,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6306001.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28219-016",
+  "id": "28219-022",
   "url": "https://www.hyogo-jinjacho.com/data/6306004.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -191,6 +279,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6306004.html",
   "checked_on": "2026-12-25"
  }
 ]

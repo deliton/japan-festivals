@@ -10,6 +10,7 @@
   "kind": "organiser",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://aioi-peron.jp/",
   "checked_on": "2026-12-25"
  },
  {
@@ -23,6 +24,7 @@
   "kind": "organiser",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://aioi-peron.jp/",
   "checked_on": "2026-12-25"
  },
  {
@@ -36,6 +38,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E7%94%9F%E3%83%9A%E3%83%BC%E3%83%AD%E3%83%B3%E7%A5%AD",
   "checked_on": "2026-12-25"
  },
  {
@@ -46,6 +49,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.aioi.lg.jp/calendar/",
   "checked_on": "2026-12-25"
  },
  {
@@ -56,6 +60,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2027,
+  "index": "https://www.city.aioi.lg.jp/life/3/27/116/",
   "checked_on": "2026-12-25"
  },
  {
@@ -66,6 +71,7 @@
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -78,10 +84,50 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2022,
+  "index": "https://www.city.aioi.lg.jp/site/pe-ron/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28208-008",
+  "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2025momijimatsuri.html",
+  "source": "aioi-city",
+  "events": [
+   282080004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.aioi.lg.jp/soshiki/list5-1.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28208-009",
+  "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2026momijimatsuri.html",
+  "source": "aioi-city",
+  "events": [
+   282080004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.aioi.lg.jp/soshiki/list5-1.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28208-010",
+  "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2026momijimaturi.html",
+  "source": "aioi-city",
+  "events": [
+   282080004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.aioi.lg.jp/soshiki/list5-1.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28208-011",
   "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2027aioikakimaturi.html",
   "source": "aioi-city",
   "events": [
@@ -90,10 +136,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28208-009",
+  "id": "28208-012",
+  "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/index-2.html",
+  "source": "aioi-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/index-2.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28208-013",
   "url": "https://www.city.aioi.lg.jp/soshiki/list5-1.html",
   "source": "aioi-city",
   "events": [
@@ -102,30 +160,44 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.aioi.lg.jp/soshiki/list5-1.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28208-010",
+  "id": "28208-014",
+  "url": "https://www.city.aioi.lg.jp/soshiki/norinsuisan/",
+  "source": "aioi-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.aioi.lg.jp/soshiki/norinsuisan/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28208-015",
   "url": "https://www.city.aioi.lg.jp/soshiki/norinsuisan/noringyousaikeitoraasaichi-r8.html",
   "source": "aioi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.aioi.lg.jp/soshiki/norinsuisan/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28208-011",
+  "id": "28208-016",
   "url": "https://www.hyogo-jinjacho.com/data/6321006.html",
   "source": "hyogo-jinjacho",
   "events": [],
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6321006.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28208-012",
+  "id": "28208-017",
   "url": "https://www.hyogo-jinjacho.com/data/6321019.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -134,20 +206,22 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6321019.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28208-013",
+  "id": "28208-018",
   "url": "https://www.hyogo-jinjacho.com/data/6321034.html",
   "source": "hyogo-jinjacho",
   "events": [],
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6321034.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28208-014",
+  "id": "28208-019",
   "url": "https://www.nishiharima.jp/spot/2482",
   "source": "nishiharima",
   "events": [
@@ -156,6 +230,7 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.nishiharima.jp/spot/2482",
   "checked_on": "2026-12-25"
  }
 ]

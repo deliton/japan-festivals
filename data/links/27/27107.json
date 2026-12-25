@@ -10,6 +10,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B4%A5%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -23,6 +24,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%A4%BE%E7%A5%9E%E7%A4%BE%20%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -35,6 +37,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -48,6 +51,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B4%8E%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -60,6 +64,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%87%88%E8%BF%A6%E9%99%A2%20%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -70,10 +75,44 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "27107-007",
+  "url": "https://www.city.osaka.lg.jp/minato/category/3167-1-1-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3167-1-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27107-008",
+  "url": "https://www.city.osaka.lg.jp/minato/category/3167-3-8-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3167-3-8-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27107-009",
+  "url": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27107-010",
   "url": "https://www.city.osaka.lg.jp/minato/cmsfiles/contents/0000568/568555/P54-55.pdf",
   "source": "osaka-city",
   "events": [
@@ -89,40 +128,44 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-008",
+  "id": "27107-011",
   "url": "https://www.city.osaka.lg.jp/minato/cmsfiles/contents/0000678/678421/202608majikora01.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-009",
+  "id": "27107-012",
   "url": "https://www.city.osaka.lg.jp/minato/cmsfiles/contents/0000678/678421/202610majikora01.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-010",
+  "id": "27107-013",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000196221.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/minato/page/0000196221.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-011",
+  "id": "27107-014",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000616326.html",
   "source": "osaka-city",
   "events": [
@@ -138,10 +181,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3167-1-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-012",
+  "id": "27107-015",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000630859.html",
   "source": "osaka-city",
   "events": [
@@ -151,10 +195,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-013",
+  "id": "27107-016",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000635107.html",
   "source": "osaka-city",
   "events": [
@@ -172,10 +217,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3167-1-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-014",
+  "id": "27107-017",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000657577.html",
   "source": "osaka-city",
   "events": [
@@ -194,10 +240,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-015",
+  "id": "27107-018",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000659696.html",
   "source": "osaka-city",
   "events": [
@@ -207,10 +254,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-016",
+  "id": "27107-019",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000661336.html",
   "source": "osaka-city",
   "events": [
@@ -219,10 +267,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-017",
+  "id": "27107-020",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000668141.html",
   "source": "osaka-city",
   "events": [
@@ -243,10 +292,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3167-1-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-018",
+  "id": "27107-021",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000675640.html",
   "source": "osaka-city",
   "events": [
@@ -255,20 +305,22 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-019",
+  "id": "27107-022",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000681296.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-020",
+  "id": "27107-023",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000684036.html",
   "source": "osaka-city",
   "events": [
@@ -287,10 +339,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-021",
+  "id": "27107-024",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000684697.html",
   "source": "osaka-city",
   "events": [
@@ -299,10 +352,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-022",
+  "id": "27107-025",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000687006.html",
   "source": "osaka-city",
   "events": [
@@ -311,10 +365,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3167-3-8-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-023",
+  "id": "27107-026",
   "url": "https://www.city.osaka.lg.jp/minato/page/0000687420.html",
   "source": "osaka-city",
   "events": [
@@ -324,10 +379,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/minato/category/3179-13-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-024",
+  "id": "27107-027",
   "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "source": "osaka-city",
   "events": [
@@ -336,16 +392,18 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27107-025",
+  "id": "27107-028",
   "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o150010010/prs_51166.html",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

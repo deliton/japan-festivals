@@ -793,14 +793,14 @@
    "rule": "F:5:8:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-08",
      "end": "2027-05-09",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

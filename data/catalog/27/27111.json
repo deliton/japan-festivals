@@ -400,7 +400,7 @@
      "start": "2027-07-22",
      "end": "2027-07-23",
      "month": 7,
-     "state": "expected",
+     "state": "cancelled",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -416,6 +416,11 @@
     {
      "source": "imamiya-ebisu",
      "url": "https://www.imamiya-ebisu.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "imamiya-ebisu",
+     "url": "https://www.imamiya-ebisu.jp/kodomoebisu",
      "checked_on": "2026-12-25"
     }
    ]

@@ -9,6 +9,7 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://event.nishinomiya-style.jp/",
   "checked_on": "2026-12-25"
  },
  {
@@ -33,10 +34,179 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://hirotahonsya.or.jp/pages/32/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28204-003",
+  "url": "https://ja.wikipedia.org/wiki/公智神社",
+  "source": "wikipedia",
+  "events": [
+   282040013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/公智神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-004",
+  "url": "https://ja.wikipedia.org/wiki/岡太神社_(西宮市)",
+  "source": "wikipedia",
+  "events": [
+   282040048
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岡太神社_(西宮市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-005",
+  "url": "https://ja.wikipedia.org/wiki/東光寺_(西宮市)",
+  "source": "wikipedia",
+  "events": [
+   282040040,
+   282040041,
+   282040042,
+   282040043,
+   282040044
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/東光寺_(西宮市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-006",
+  "url": "https://ja.wikipedia.org/wiki/松原神社_(西宮市)",
+  "source": "wikipedia",
+  "events": [
+   282040054,
+   282040055,
+   282040056
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/松原神社_(西宮市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-007",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(西宮市)",
+  "source": "wikipedia",
+  "events": [
+   282040046,
+   282040047
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(西宮市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-008",
+  "url": "https://ja.wikipedia.org/wiki/生瀬皇太神社",
+  "source": "wikipedia",
+  "events": [
+   282040049,
+   282040050,
+   282040051
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/生瀬皇太神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-009",
+  "url": "https://ja.wikipedia.org/wiki/神呪寺",
+  "source": "wikipedia",
+  "events": [
+   282040045
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神呪寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-010",
+  "url": "https://ja.wikipedia.org/wiki/福應神社",
+  "source": "wikipedia",
+  "events": [
+   282040052,
+   282040053
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/福應神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-011",
+  "url": "https://ja.wikipedia.org/wiki/素盞嗚神社_(西宮市)",
+  "source": "wikipedia",
+  "events": [
+   282040022,
+   282040023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/素盞嗚神社_(西宮市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-012",
+  "url": "https://ja.wikipedia.org/wiki/西宮十日えびす",
+  "source": "wikipedia",
+  "events": [
+   282040001,
+   282040003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/西宮十日えびす",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-013",
+  "url": "https://ja.wikipedia.org/wiki/西宮神社",
+  "source": "wikipedia",
+  "events": [
+   282040001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/西宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-014",
+  "url": "https://ja.wikipedia.org/wiki/鳴尾八幡神社",
+  "source": "wikipedia",
+  "events": [
+   282040025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鳴尾八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-015",
   "url": "https://nishinomiya-ebisu.com/event/event01.html",
   "source": "nishinomiya-shrine",
   "events": [
@@ -52,10 +222,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://nishinomiya-ebisu.com/event/event01.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-004",
+  "id": "28204-016",
   "url": "https://nishinomiya-ebisu.com/event/mutsuki/",
   "source": "nishinomiya-shrine",
   "events": [
@@ -66,10 +237,22 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://nishinomiya-ebisu.com/event/mutsuki/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-005",
+  "id": "28204-017",
+  "url": "https://nishinomiya-kanko.jp/event/",
+  "source": "nishinomiya-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://nishinomiya-kanko.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-018",
   "url": "https://nishinomiya-kanko.jp/event/1226/",
   "source": "nishinomiya-tourism",
   "events": [
@@ -78,10 +261,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-kanko.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-006",
+  "id": "28204-019",
   "url": "https://nishinomiya-kanko.jp/event/2268/",
   "source": "nishinomiya-tourism",
   "events": [
@@ -90,10 +274,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-kanko.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-007",
+  "id": "28204-020",
   "url": "https://nishinomiya-kanko.jp/event/2350/",
   "source": "nishinomiya-tourism",
   "events": [
@@ -102,10 +287,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-kanko.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-008",
+  "id": "28204-021",
   "url": "https://nishinomiya-kanko.jp/event/2475/",
   "source": "nishinomiya-tourism",
   "events": [
@@ -114,10 +300,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-kanko.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-009",
+  "id": "28204-022",
   "url": "https://nishinomiya-style.jp/blog/2025/10/08/67878",
   "source": "nishinomiya-style",
   "events": [
@@ -130,10 +317,11 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://nishinomiya-style.jp/blog/category/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-010",
+  "id": "28204-023",
   "url": "https://nishinomiya-style.jp/blog/2026/10/21/74915",
   "source": "nishinomiya-style",
   "events": [
@@ -143,10 +331,22 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-style.jp/blog/category/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-011",
+  "id": "28204-024",
+  "url": "https://nishinomiya-style.jp/blog/category/event",
+  "source": "nishinomiya-style",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://nishinomiya-style.jp/blog/category/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28204-025",
   "url": "https://nishinomiya-style.jp/glossary/reitaisai-koshikiiwa",
   "source": "nishinomiya-style",
   "events": [
@@ -155,10 +355,11 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://nishinomiya-style.jp/glossary/reitaisai-koshikiiwa",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-012",
+  "id": "28204-026",
   "url": "https://nishinomiya-yamaguchi.jp/?cat=27",
   "source": "yamaguchi-town",
   "events": [
@@ -168,10 +369,11 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-yamaguchi.jp/?cat=27",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-013",
+  "id": "28204-027",
   "url": "https://nishinomiya-yamaguchi.jp/?p=28315",
   "source": "yamaguchi-town",
   "events": [
@@ -180,10 +382,11 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://nishinomiya-yamaguchi.jp/?cat=27",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-014",
+  "id": "28204-028",
   "url": "https://spot.nishinomiya-kanko.jp/spot/2012/03/28/661/",
   "source": "nishinomiya-tourism",
   "events": [
@@ -193,10 +396,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2012,
+  "index": "https://spot.nishinomiya-kanko.jp/spot/2012/03/28/661/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-015",
+  "id": "28204-029",
   "url": "https://www.nishi.or.jp/shisei/mayor/schedule.html",
   "source": "nishinomiya-city",
   "events": [
@@ -205,10 +409,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.nishi.or.jp/shisei/mayor/schedule.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-016",
+  "id": "28204-030",
   "url": "https://www.nishi.or.jp/shisei/sankaku/community/shiminmatsuri/shiminmatsuri.html",
   "source": "nishinomiya-city",
   "events": [
@@ -217,10 +422,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.nishi.or.jp/shisei/sankaku/community/shiminmatsuri/shiminmatsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28204-017",
+  "id": "28204-031",
   "url": "https://www.nishi.or.jp/shisei/shinogaiyo/shunenjigyou/hojo2025-ichiran.html",
   "source": "nishinomiya-city",
   "events": [
@@ -232,6 +438,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

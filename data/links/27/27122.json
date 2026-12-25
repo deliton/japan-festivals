@@ -7,6 +7,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%82%8A%E3%82%93%E5%9C%B0%E5%8C%BA",
   "checked_on": "2026-12-25"
  },
  {
@@ -17,6 +18,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B9%83%E6%9C%A8%E5%A4%A7%E6%98%8E%E7%A5%9E",
   "checked_on": "2026-12-25"
  },
  {
@@ -32,6 +34,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%AE%88%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -44,6 +47,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%94%9F%E6%A0%B9%E7%A5%9E%E7%A4%BE%20%28%E5%A4%A7%E9%98%AA%E5%B8%82%E8%A5%BF%E6%88%90%E5%8C%BA%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -56,10 +60,22 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%8B%94%E5%B1%B1%E9%BE%8D%E7%8E%8B",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27122-006",
+  "url": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27122-007",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000295/295181/ssnishinari-pub_[202607].txt",
   "source": "osaka-city",
   "events": [
@@ -68,10 +84,11 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/page/0000295181.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-007",
+  "id": "27122-008",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000295/295181/ssnishinari-pub_[202608].txt",
   "source": "osaka-city",
   "events": [
@@ -80,20 +97,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/page/0000295181.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-008",
+  "id": "27122-009",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000295/295181/ssnishinari-pub_[202609].txt",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/page/0000295181.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-009",
+  "id": "27122-010",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000595/595600/20230716.pdf",
   "source": "osaka-city",
   "events": [
@@ -110,20 +129,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-010",
+  "id": "27122-011",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000623/623229/nishinari20240808.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-011",
+  "id": "27122-012",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000623/623229/nishinari20241108.pdf",
   "source": "osaka-city",
   "events": [
@@ -132,40 +153,44 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-012",
+  "id": "27122-013",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000650/650023/nishinari20250703.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-013",
+  "id": "27122-014",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000650/650023/nishinari20250803.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-014",
+  "id": "27122-015",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000650/650023/nishinari20250808.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-015",
+  "id": "27122-016",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000650/650023/nishinari20251108.pdf",
   "source": "osaka-city",
   "events": [
@@ -174,10 +199,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-016",
+  "id": "27122-017",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000677/677113/nishinari20260701.pdf",
   "source": "osaka-city",
   "events": [
@@ -195,10 +221,11 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-017",
+  "id": "27122-018",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000677/677113/nishinari20261008.pdf",
   "source": "osaka-city",
   "events": [
@@ -207,10 +234,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-018",
+  "id": "27122-019",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000677/677113/nishinari20261101.pdf",
   "source": "osaka-city",
   "events": [
@@ -219,20 +247,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-019",
+  "id": "27122-020",
   "url": "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000677/677113/nishinari20261108.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/nishinari/category/3483-3-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27122-020",
+  "id": "27122-021",
+  "url": "https://www.city.osaka.lg.jp/nishinari/page/0000295181.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/nishinari/page/0000295181.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27122-022",
   "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R8kumin.pdf",
   "source": "osaka-city",
   "events": [
@@ -241,6 +282,18 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27122-023",
+  "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  }
 ]

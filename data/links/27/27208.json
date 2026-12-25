@@ -1,16 +1,56 @@
 [
  {
   "id": "27208-001",
+  "url": "https://ja.wikipedia.org/wiki/感田神社",
+  "source": "wikipedia",
+  "events": [
+   272080001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/感田神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-002",
+  "url": "https://mizumadera.or.jp/event/",
+  "source": "mizumadera",
+  "events": [
+   272080006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://mizumadera.or.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-003",
+  "url": "https://mizumadera.or.jp/open-event/%E5%88%9D%E8%A9%A3%E3%81%A8%E6%AD%A3%E6%9C%88%E6%B3%95%E4%BC%9A%E3%83%BB%E3%81%94%E7%A5%88%E7%A5%B7%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+  "source": "mizumadera",
+  "events": [
+   272080006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://mizumadera.or.jp/open-event/%E5%88%9D%E8%A9%A3%E3%81%A8%E6%AD%A3%E6%9C%88%E6%B3%95%E4%BC%9A%E3%83%BB%E3%81%94%E7%A5%88%E7%A5%B7%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-004",
   "url": "https://prtimes.jp/main/html/rd/p/000000006.000176000.html",
   "source": "other",
   "events": [],
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-002",
+  "id": "27208-005",
   "url": "https://www.city.kaizuka.lg.jp/bunkazai/bunkazaidata/bunkazai/fu_shitei/higasibonodori.html",
   "source": "kaizuka-city",
   "events": [
@@ -19,40 +59,55 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/bunkazai/bunkazaidata/bunkazai/fu_shitei/higasibonodori.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-003",
+  "id": "27208-006",
   "url": "https://www.city.kaizuka.lg.jp/calendar.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/calendar.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-004",
+  "id": "27208-007",
   "url": "https://www.city.kaizuka.lg.jp/copyright.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/copyright.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-005",
+  "id": "27208-008",
+  "url": "https://www.city.kaizuka.lg.jp/kakuka/sogoseisaku/miryoku/menu/kohokocho/k1/index.html",
+  "source": "kaizuka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/kakuka/sogoseisaku/miryoku/menu/kohokocho/k1/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-009",
   "url": "https://www.city.kaizuka.lg.jp/kakuka/sogoseisaku/miryoku/menu/kohokocho/k1/reiwa7nen/7gatsugou_no_1028/index.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.kaizuka.lg.jp/kakuka/sogoseisaku/miryoku/menu/kohokocho/k1/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-006",
+  "id": "27208-010",
   "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html",
   "source": "kaizuka-city",
   "events": [
@@ -61,30 +116,33 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-007",
+  "id": "27208-011",
   "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/higasibonodori.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/higasibonodori.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-008",
+  "id": "27208-012",
   "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/index.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-009",
+  "id": "27208-013",
   "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/sanyaondo.html",
   "source": "kaizuka-city",
   "events": [
@@ -93,10 +151,11 @@
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/sanyaondo.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-010",
+  "id": "27208-014",
   "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html",
   "source": "kaizuka-city",
   "events": [
@@ -105,10 +164,11 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-011",
+  "id": "27208-015",
   "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/wakihamaebisu.html",
   "source": "kaizuka-city",
   "events": [
@@ -117,20 +177,22 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/wakihamaebisu.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-012",
+  "id": "27208-016",
   "url": "https://www.city.kaizuka.lg.jp/material/files/group/80/2024-07-11pkoho.pdf",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/kakuka/sogoseisaku/miryoku/menu/kohokocho/k1/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-013",
+  "id": "27208-017",
   "url": "https://www.city.kaizuka.lg.jp/material/files/group/80/20260703hyousi.pdf",
   "source": "kaizuka-city",
   "events": [
@@ -139,20 +201,71 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/kakuka/sogoseisaku/miryoku/menu/kohokocho/k1/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-014",
+  "id": "27208-018",
+  "url": "https://www.city.kaizuka.lg.jp/shicho/shicho_kodoroku/shicho_kodoroku/index.html",
+  "source": "kaizuka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/shicho_kodoroku/shicho_kodoroku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-019",
+  "url": "https://www.city.kaizuka.lg.jp/shicho/shicho_kodoroku/shicho_kodoroku/reiwa5nendo/33275.html",
+  "source": "kaizuka-city",
+  "events": [
+   272080002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/shicho_kodoroku/shicho_kodoroku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-020",
+  "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/index.html",
+  "source": "kaizuka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-021",
+  "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa7nendo/36207.html",
+  "source": "kaizuka-city",
+  "events": [
+   272080004,
+   272080005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27208-022",
   "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa8nendo/5gatsu.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-015",
+  "id": "27208-023",
   "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa8nendo/8gatsu.html",
   "source": "kaizuka-city",
   "events": [
@@ -162,16 +275,18 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27208-016",
+  "id": "27208-024",
   "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa8nendo/index.html",
   "source": "kaizuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/index.html",
   "checked_on": "2026-12-25"
  }
 ]

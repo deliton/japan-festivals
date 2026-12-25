@@ -1,6 +1,148 @@
 [
  {
   "id": "27207-001",
+  "url": "https://ja.wikipedia.org/wiki/三島鴨神社",
+  "source": "wikipedia",
+  "events": [
+   272070023,
+   272070024,
+   272070025,
+   272070026,
+   272070027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三島鴨神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-002",
+  "url": "https://ja.wikipedia.org/wiki/三輪神社_(高槻市)",
+  "source": "wikipedia",
+  "events": [
+   272070028,
+   272070029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三輪神社_(高槻市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-003",
+  "url": "https://ja.wikipedia.org/wiki/上宮天満宮",
+  "source": "wikipedia",
+  "events": [
+   272070007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/上宮天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-004",
+  "url": "https://ja.wikipedia.org/wiki/安岡寺_(高槻市)",
+  "source": "wikipedia",
+  "events": [
+   272070030,
+   272070031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/安岡寺_(高槻市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-005",
+  "url": "https://ja.wikipedia.org/wiki/春日神社_(高槻市成合北の町)",
+  "source": "wikipedia",
+  "events": [
+   272070012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/春日神社_(高槻市成合北の町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-006",
+  "url": "https://ja.wikipedia.org/wiki/畑山神社",
+  "source": "wikipedia",
+  "events": [
+   272070013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/畑山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-007",
+  "url": "https://ja.wikipedia.org/wiki/磐手杜神社",
+  "source": "wikipedia",
+  "events": [
+   272070008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/磐手杜神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-008",
+  "url": "https://ja.wikipedia.org/wiki/神服神社",
+  "source": "wikipedia",
+  "events": [
+   272070022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神服神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-009",
+  "url": "https://ja.wikipedia.org/wiki/野見神社_(高槻市)",
+  "source": "wikipedia",
+  "events": [
+   272070014,
+   272070015,
+   272070016,
+   272070017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/野見神社_(高槻市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-010",
+  "url": "https://ja.wikipedia.org/wiki/阿久刀神社",
+  "source": "wikipedia",
+  "events": [
+   272070018,
+   272070019,
+   272070020,
+   272070021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/阿久刀神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-011",
   "url": "https://prtimes.com/main/html/rd/p/000000154.000118013.html",
   "source": "other",
   "events": [
@@ -9,10 +151,11 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/94369.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-002",
+  "id": "27207-012",
   "url": "https://prtimes.jp/main/html/rd/p/000001009.000118013.html",
   "source": "other",
   "events": [
@@ -21,40 +164,44 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/94369.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-003",
+  "id": "27207-013",
   "url": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/183524.html",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-004",
+  "id": "27207-014",
   "url": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/185815.html",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-005",
+  "id": "27207-015",
   "url": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2027,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-006",
+  "id": "27207-016",
   "url": "https://www.city.takatsuki.osaka.jp/soshiki/58/155235.html",
   "source": "takatsuki-city",
   "events": [
@@ -63,10 +210,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-007",
+  "id": "27207-017",
   "url": "https://www.city.takatsuki.osaka.jp/soshiki/6/181904.html",
   "source": "takatsuki-city",
   "events": [
@@ -75,30 +223,55 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/6312.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-008",
+  "id": "27207-018",
   "url": "https://www.city.takatsuki.osaka.jp/soshiki/6/184850.html",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/6312.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-009",
+  "id": "27207-019",
   "url": "https://www.city.takatsuki.osaka.jp/soshiki/6/38436.html",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/38436.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-010",
+  "id": "27207-020",
+  "url": "https://www.city.takatsuki.osaka.jp/soshiki/6/6312.html",
+  "source": "takatsuki-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/6312.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-021",
+  "url": "https://www.city.takatsuki.osaka.jp/soshiki/6/94369.html",
+  "source": "takatsuki-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.takatsuki.osaka.jp/soshiki/6/94369.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-022",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/62603.pdf",
   "source": "takatsuki-city",
   "events": [
@@ -107,10 +280,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-011",
+  "id": "27207-023",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/65554.pdf",
   "source": "takatsuki-city",
   "events": [
@@ -120,20 +294,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-012",
+  "id": "27207-024",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/66721.pdf",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-013",
+  "id": "27207-025",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/66730.pdf",
   "source": "takatsuki-city",
   "events": [
@@ -142,20 +318,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-014",
+  "id": "27207-026",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/67866.pdf",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-015",
+  "id": "27207-027",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/67869.pdf",
   "source": "takatsuki-city",
   "events": [
@@ -165,10 +343,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-016",
+  "id": "27207-028",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/69161.pdf",
   "source": "takatsuki-city",
   "events": [
@@ -177,10 +356,11 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-017",
+  "id": "27207-029",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/69296.pdf",
   "source": "takatsuki-city",
   "events": [
@@ -189,20 +369,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-018",
+  "id": "27207-030",
   "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/70336.pdf",
   "source": "takatsuki-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takatsuki.osaka.jp/site/takatsukidays/index-2.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-019",
+  "id": "27207-031",
   "url": "https://www.citybus.city.takatsuki.osaka.jp/event/",
   "source": "takatsuki-city",
   "events": [
@@ -215,10 +397,11 @@
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.citybus.city.takatsuki.osaka.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-020",
+  "id": "27207-032",
   "url": "https://www.citybus.city.takatsuki.osaka.jp/event/detail/2018112700730/",
   "source": "takatsuki-city",
   "events": [
@@ -227,10 +410,22 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.citybus.city.takatsuki.osaka.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-021",
+  "id": "27207-033",
+  "url": "https://www.takatsuki-kankou.org/about/",
+  "source": "takatsuki-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.takatsuki-kankou.org/about/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27207-034",
   "url": "https://www.takatsuki-kankou.org/about/r07jigyou.pdf",
   "source": "takatsuki-tourism",
   "events": [
@@ -245,10 +440,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.takatsuki-kankou.org/about/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-022",
+  "id": "27207-035",
   "url": "https://www.takatsuki-kankou.org/calendar/",
   "source": "takatsuki-tourism",
   "events": [
@@ -261,10 +457,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.takatsuki-kankou.org/calendar/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-023",
+  "id": "27207-036",
   "url": "https://www.takatsuki-kankou.org/info/3965/",
   "source": "takatsuki-tourism",
   "events": [
@@ -273,10 +470,11 @@
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.takatsuki-kankou.org/info/s1/c1/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-024",
+  "id": "27207-037",
   "url": "https://www.takatsuki-kankou.org/info/3994/",
   "source": "takatsuki-tourism",
   "events": [
@@ -285,10 +483,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.takatsuki-kankou.org/info/s1/c1/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-025",
+  "id": "27207-038",
   "url": "https://www.takatsuki-kankou.org/info/s1/c1/",
   "source": "takatsuki-tourism",
   "events": [
@@ -297,16 +496,18 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.takatsuki-kankou.org/info/s1/c1/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27207-026",
+  "id": "27207-039",
   "url": "https://www.takatsuki2.jp/matome/sanrenkyu-20261009.html",
   "source": "other",
   "events": [],
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

@@ -4,11 +4,13 @@ mkdir -p "$out"
 bundle=com.delitonjunior.Yoibi
 app="$PWD/build/app/Build/Products/Release-iphonesimulator/Yoibi.app"
 
-find_device() {
-    xcrun simctl list devices available --json | python3 -c 'import json,sys
-d=json.load(sys.stdin)["devices"]
-c=[(k,x["udid"]) for k,v in d.items() for x in v if x["name"] in sys.argv[1].split("|") and "iOS" in k]
-print(sorted(c)[-1][1] if c else "")' "$1"
+make_device() {
+    local type
+    for type in "$@"; do
+        xcrun simctl create "yoibi-tour" "$type" 2>/dev/null && return
+    done
+    echo "none of these simulators can be made: $*" >&2
+    exit 1
 }
 
 ready() {
@@ -34,7 +36,9 @@ film() {
     kill "$log" || true
 }
 
-pro="$(find_device "iPhone 16 Pro|iPhone 17 Pro")"
+pro="$(make_device "iPhone 16 Pro" "iPhone 17 Pro" "iPhone 18 Pro")"
+small="$(make_device "iPhone SE (3rd generation)" "iPhone 16e" "iPhone 17e")"
+trap 'xcrun simctl shutdown "$pro"; xcrun simctl shutdown "$small"; xcrun simctl delete "$pro" "$small"' EXIT
 ready "$pro"
 film "$pro" warm testEnglish grant
 film "$pro" full testFull grant
@@ -50,10 +54,6 @@ xcrun simctl shutdown "$pro"
 ready "$pro"
 film "$pro" still testQuick grant
 xcrun simctl shutdown "$pro"
-small="$(find_device "iPhone SE (3rd generation)")"
-if [ -z "$small" ]; then
-    small="$(xcrun simctl create small "iPhone SE (3rd generation)")"
-fi
 ready "$small"
 film "$small" small testEnglish grant
 cat "$out"/log-*.txt | grep METER | sed 's/.*METER/METER/'

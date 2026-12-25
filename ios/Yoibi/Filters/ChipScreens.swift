@@ -18,7 +18,6 @@ struct SaveChipSheet: View {
                 .buttonStyle(PrimaryButtonStyle())
                 .disabled(model.chips.count >= FilterChip.limit)
         }
-        .presentationDetents([.medium, .large])
     }
 
     private var limits: String {

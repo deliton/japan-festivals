@@ -13,45 +13,20 @@ concurrency:
 
 jobs:
   record:
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { image: macos-26, xcode: "" }
-          - { image: macos-14, xcode: /Applications/Xcode_16.2.app/Contents/Developer }
-    runs-on: ${{ matrix.image }}
-    timeout-minutes: 45
+    runs-on: macos-26
+    timeout-minutes: 60
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - if: matrix.xcode
-        run: echo "DEVELOPER_DIR=${{ matrix.xcode }}" >> "$GITHUB_ENV"
-      - run: xcodebuild -version && xcrun simctl list devices available
-      - name: Lint
-        run: |
-          swift format --version
-          swift format lint --strict --configuration .swift-format --recursive ios/Yoibi/Onboarding 2>&1 | tee build-format.txt || true
-          which swiftlint || echo "no swiftlint"
-          swiftlint lint --strict --config .swiftlint.yml ios/Yoibi/Onboarding 2>&1 | tail -60 || true
-      - run: python3 scripts/data/build.py
-      - run: python3 ios/scripts/sample_db.py --source db/yoibi.sqlite --out ios/build/sample.sqlite
-      - name: Build
-        run: |
-          mkdir -p build
-          xcodebuild build-for-testing -project tour/Tour.xcodeproj -scheme Tour -destination "generic/platform=iOS Simulator" \
-            -derivedDataPath build/tour ARCHS=arm64 >build/tour.log 2>&1 &
-          tour=$!
-          xcodebuild build -project ios/Yoibi.xcodeproj -scheme Yoibi -configuration Release \
-            -destination "generic/platform=iOS Simulator" -derivedDataPath build/app ARCHS=arm64 CODE_SIGNING_ALLOWED=NO \
-            YOIBI_DATABASE="$PWD/ios/build/sample.sqlite" >build/app.log 2>&1 || { grep -E "error: " build/app.log | sort -u | head -80; exit 1; }
-          wait "$tour" || { grep -E "error: " build/tour.log | sort -u | head; tail -20 build/tour.log; exit 1; }
       - name: Record
-        run: bash tour/record.sh
+        run: bash tour/on_mac.sh
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: recording-${{ matrix.image }}
-          path: build/out
-          retention-days: 7
+          name: recording
+          path: |
+            build/out
+            build/*.log
+          retention-days: 14

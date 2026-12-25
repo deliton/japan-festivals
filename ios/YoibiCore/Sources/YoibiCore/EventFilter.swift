@@ -24,6 +24,15 @@ public enum Period: Codable, Hashable, Sendable {
         case .range(let start, let end): return min(start, end)...max(start, end)
         }
     }
+
+    func isTooShort(for event: EventSummary) -> Bool {
+        guard event.start == nil else { return false }
+        switch self {
+        case .any, .month: return false
+        case .today, .weekend: return true
+        case .range(let start, let end): return abs(end - start) < 13
+        }
+    }
 }
 
 public struct EventFilter: Codable, Hashable, Sendable {
@@ -67,6 +76,7 @@ public struct EventFilter: Codable, Hashable, Sendable {
     public func accepts(_ event: EventSummary, places saved: [SavedPlace], today: Day) -> Bool {
         guard acceptsType(event), acceptsScale(event) else { return false }
         if !includesUncertain, event.state == .uncertain || event.state == .monthOnly { return false }
+        if period.isTooShort(for: event) { return false }
         if let days = period.days(from: today), !event.overlaps(days) { return false }
         return acceptsDistance(event, saved)
     }

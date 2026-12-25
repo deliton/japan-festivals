@@ -31,6 +31,16 @@ struct EventFilterTests {
         #expect(!accepts(EventFilter(includesUncertain: false), fireworks))
     }
 
+    @Test func aShortPeriodLeavesOutEventsWithoutADay() {
+        let undated = Fixture.event(1, start: nil, state: .monthOnly) { $0.month = 10 }
+        let (first, last) = (Day(year: 2027, month: 10, day: 1), Day(year: 2027, month: 10, day: 31))
+        #expect(!accepts(EventFilter(period: .today), undated))
+        #expect(!accepts(EventFilter(period: .weekend), undated))
+        #expect(!accepts(EventFilter(period: .range(first, first + 3)), undated))
+        #expect(accepts(EventFilter(period: .month), undated))
+        #expect(accepts(EventFilter(period: .range(first, last)), undated))
+    }
+
     @Test func distanceNeedsAPositionOnlyWhenAsked() {
         let far = Fixture.event(1, at: Fixture.coordinate(40, southOf: Fixture.home))
         let nearby = EventFilter(places: [.home])

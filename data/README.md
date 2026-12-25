@@ -3,19 +3,43 @@
 | File | Content | Written by |
 | --- | --- | --- |
 | `catalog/<prefecture>/<municipality>.json` | Places and festivals of one municipality | by hand, collectors and the scheduled update |
+| `addresses/<prefecture>/<municipality>.json` | Address of each festival's page in both languages, and its old ones | `scripts/data/addresses.py` |
 | `media/images/<prefecture>/<municipality>.json` | Photos: links, authors, licences | collectors, looked at by a person |
 | `media/texts/<prefecture>/<municipality>.json` | Descriptions and histories, by festival | by hand |
 | `media/subjects/`, `media/reviews/`, `media/stories/` | What the photos and texts are made from, described in [media/README.md](media/README.md) | `scripts/media` and whoever looked at the photos |
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
-| `sources.json` | Each source, its terms and the credit it needs | by hand |
+| `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
+| `links/<prefecture>/<municipality>.json` | Pages where a date can be checked: `id`, `url`, `source`, `events` | collectors and by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
 | `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
 
-New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. A festival enters this repository only when every source it names is openly licensed; the others stay in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
+New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. After adding festivals, run `python3 scripts/data/addresses.py`: the build stops when one has no address. What may not be here stays in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
+
+## What may be used from a source
+
+`use` in `sources.json` is one of three:
+
+| `use` | When | What may be here |
+| --- | --- | --- |
+| `open` | Its terms are an open licence, listed in `quality/config.json` | Everything, with its credit |
+| `facts_only` | It has no open licence: all rights reserved, or nothing said | The name of the festival, its date with the rule, and its place, with a link to the page |
+| `not_allowed` | Its terms forbid reproduction, as in Walkerplus and Jorudan | Nothing, not even a fact or a link |
+
+- `terms` is the licence, or `reserved` or `unstated`. Read the terms of a site before adding it. When they forbid reproduction, it is `not_allowed`.
+- `match` is the domain of the source and counts for its subdomains, with or without `www.`. The page of each source has to be on it, and a page of a listed site cannot be called `other`. `other` is for a site not listed here, and is `facts_only`.
+- When a festival has one `facts_only` source, `highlight_ja` and any other field with words of the page stay empty, even with an open source beside it. Put what the open source says in `facts`, with its name.
+- A name, title or address of such a festival is a name: up to 40 characters in Japanese and 80 in Latin letters or kana reading, with no `。`, no `、` and no hour. A description that is short enough to look like a name still passes, so do not write one.
+- `type`, `has_fireworks`, `category`, `scale` and `motif` are our own sorting. Take them from the name, the kind of place or an open source, never from the words of a `facts_only` page. The check cannot see where they came from.
+- A text on such a festival needs its facts in `media/facts/`, with their open source.
+- A row of `links/` to a `facts_only` page holds no words, only the address and codes.
+- `facts`, the statements of `platinum` and the facts our own texts are written from come from `open` sources only.
+- A photo from a `facts_only` site needs the written permission of its owner.
+
+`python3 scripts/quality/run.py repository` checks all the rest of this.
 
 The numbers below are for both editions together, on 25 December 2026.
 

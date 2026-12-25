@@ -59,7 +59,9 @@ struct PageScaffold<Content: View>: View {
 struct SheetScaffold<Content: View>: View {
     @Environment(\.language) private var language
     @Environment(\.dismiss) private var dismiss
+    @State private var height: CGFloat?
     let title: String
+    var fitsContent = true
     @ViewBuilder let content: Content
 
     var body: some View {
@@ -74,13 +76,25 @@ struct SheetScaffold<Content: View>: View {
             }
             .padding(.horizontal, 16).padding(.top, 24).padding(.bottom, 24)
             .frame(maxWidth: .infinity, alignment: .leading)
+            .onGeometryChange(for: CGFloat.self) {
+                $0.size.height
+            } action: {
+                height = $0
+            }
         }
         .scrollBounceBehavior(.basedOnSize)
         .foregroundStyle(Color.ink)
         .background(Color.surface)
+        .presentationDetents(detents)
         .presentationDragIndicator(.visible)
         .presentationCornerRadius(16)
         .presentationBackground(Color.surface)
+    }
+
+    private var detents: Set<PresentationDetent> {
+        guard fitsContent else { return [.large] }
+        guard let height else { return [.medium] }
+        return [.height(height)]
     }
 }
 

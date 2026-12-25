@@ -74,8 +74,8 @@ public struct Delta: Decodable, Sendable {
 
 public enum ContentHash {
     static let tables = [
-        "municipality", "source", "place", "event", "event_text", "event_fact", "rule", "occurrence", "past_date",
-        "event_source",
+        "municipality", "source", "place", "event", "old_address", "event_text", "event_fact", "rule", "occurrence",
+        "past_date", "event_source",
         "image", "event_image", "platinum_criterion",
     ]
 

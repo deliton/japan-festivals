@@ -35,6 +35,15 @@ final class Tour: XCTestCase {
         button.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
     }
 
+    private func pressLow(_ name: String) {
+        let button = app.buttons[name].firstMatch
+        for _ in 0..<6 where !(button.exists && button.isHittable) {
+            app.swipeUp()
+            Thread.sleep(forTimeInterval: 0.8)
+        }
+        press(name)
+    }
+
     private func rest(_ seconds: Double) {
         Thread.sleep(forTimeInterval: seconds)
     }
@@ -64,7 +73,7 @@ final class Tour: XCTestCase {
         press("現在地を使う")
         rest(7)
         find(2, "三ノ宮駅")
-        press("名前を変更")
+        press("場所2の名前を変更")
         rest(1.5)
         app.typeText("職場")
         rest(0.6)
@@ -95,7 +104,7 @@ final class Tour: XCTestCase {
     func testQuick() {
         open("ja")
         rest(5)
-        press("はじめる")
+        pressLow("はじめる")
         rest(5)
         press("place-1")
         rest(2.5)

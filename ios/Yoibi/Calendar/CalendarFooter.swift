@@ -145,7 +145,7 @@ struct DayRow: View {
                         Text(EventText(language: language, today: today).name(event)).font(.zenBlack(15))
                     }
                     FlowLayout(spacing: 6) {
-                        StatusPill(state: event.state, isSmall: true)
+                        StatusPill(state: event.state, size: .small)
                         if let nearest = ranked.nearest { DistanceLabel(nearest: nearest, today: today) }
                     }
                     .font(.footnote).foregroundStyle(Color.inkSecondary)

@@ -3,5 +3,5 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
-  test: { include: ["tests/**/*.test.ts"], pool: "forks" },
+  test: { include: ["tests/**/*.test.ts"], pool: "forks", env: { YOIBI_DATABASE: "tests/sample/db/yoibi.sqlite" } },
 });

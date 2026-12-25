@@ -33,7 +33,7 @@ enum SampleDatabase {
         )
         for id in [1, 2] { try SearchIndex.add(id, connection) }
         try connection.run(
-            "INSERT INTO meta VALUES ('schema_version', '2'), ('updated_on', '2026-12-25'), ('content_sha256', ?)",
+            "INSERT INTO meta VALUES ('schema_version', '3'), ('updated_on', '2026-12-25'), ('content_sha256', ?)",
             [.text(try ContentHash.of(connection))]
         )
     }
@@ -51,10 +51,12 @@ enum SampleDatabase {
         INSERT INTO place (id, name_ja, kind, municipality_code, town_ja, lat, lon, position_precision)
           VALUES (1, '見本神社', 'shrine', '28203', '見本町一丁目', 34.65, 135.0, 'point'),
             (2, '見本公園', 'venue', '28203', NULL, NULL, NULL, 'unknown');
-        INSERT INTO event (id, place_id, name_ja, title_ja, type, has_fireworks, category, scale, motif, official_url)
+        INSERT INTO event (id, place_id, name_ja, title_ja, type, has_fireworks, category, scale, motif, official_url,
+            slug_ja, slug_en)
           VALUES (1, 1, '見本神社 秋祭り', '秋祭り', 'matsuri', 0, 'shrine', 'neighbourhood', 'general',
-              'https://example.invalid/festival'),
-            (2, 2, '見本花火大会', '花火大会', 'fireworks', 1, 'city', 'regional', 'fireworks', NULL);
+              'https://example.invalid/festival', '見本神社-秋祭り', 'mihon'),
+            (2, 2, '見本花火大会', '花火大会', 'fireworks', 1, 'city', 'regional', 'fireworks', NULL, '見本花火大会', 'mihon-2');
+        INSERT INTO old_address (id, event_id, slug) VALUES (1, 1, '見本の祭り');
         INSERT INTO event_fact (event_id, key, value_ja, value_en, source_id)
           VALUES (1, 'stalls', '屋台あり', 'Food stalls', 'sample');
         INSERT INTO rule (event_id, kind, month, nth, length, basis, stability)

@@ -4,12 +4,34 @@ import YoibiCore
 struct StatusPill: View {
     @Environment(\.language) private var language
     let state: DateState
-    var isSmall = false
+    var size = Size.usual
+
+    enum Size {
+        case small
+        case usual
+        case large
+
+        var icon: CGFloat {
+            switch self {
+            case .small: 13
+            case .usual: 14
+            case .large: 20
+            }
+        }
+
+        var font: Font {
+            switch self {
+            case .small: .caption
+            case .usual: .footnote
+            case .large: .body
+            }
+        }
+    }
 
     var body: some View {
-        HStack(spacing: 4) {
-            YoibiIcon(YoibiIcon.Name(state), size: isSmall ? 13 : 14)
-            Text(RuleText(language: language).label(state)).font((isSmall ? Font.caption : .footnote).weight(.bold))
+        HStack(spacing: size == .large ? 6 : 4) {
+            YoibiIcon(YoibiIcon.Name(state), size: size.icon)
+            Text(RuleText(language: language).label(state)).font(size.font.weight(.bold))
         }
         .foregroundStyle(state.textColor)
         .padding(.leading, state == .confirmed ? 0 : 6)

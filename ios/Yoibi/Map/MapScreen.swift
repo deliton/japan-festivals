@@ -22,7 +22,7 @@ struct MapScreen: View {
                 grouping: grouping, revision: revision, places: model.places, today: model.today, move: move,
                 showsUser: showsUser, picked: $picked, isEmptyHere: $isEmptyHere
             )
-            .ignoresSafeArea(edges: .top)
+            .ignoresSafeArea()
             .overlay(alignment: .top) { top }
             .overlay(alignment: .bottom) { bottom }
             .overlay { if isEmptyHere, picked.isEmpty, grouping != nil { emptyCard } }
@@ -49,6 +49,7 @@ struct MapScreen: View {
             MapBanner(isLocationMissing: isLocationMissing).padding(.horizontal, 16)
         }
         .padding(.top, 6)
+        .modifier(MapShadow())
     }
 
     private var bottom: some View {
@@ -68,6 +69,7 @@ struct MapScreen: View {
             PeriodBar(period: $period)
         }
         .padding(.horizontal, 16).padding(.bottom, 12)
+        .modifier(MapShadow())
     }
 
     private var emptyCard: some View {
@@ -262,6 +264,12 @@ struct MapBanner: View {
             Text(text).font(.subheadline).lineSpacing(4)
         }
         .modifier(BannerFrame())
+    }
+}
+
+struct MapShadow: ViewModifier {
+    func body(content: Content) -> some View {
+        content.shadow(color: Color.night.opacity(0.18), radius: 4, y: 1)
     }
 }
 

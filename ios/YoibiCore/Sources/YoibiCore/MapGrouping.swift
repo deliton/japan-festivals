@@ -3,9 +3,15 @@ import Foundation
 public struct MapGroup: Identifiable, Hashable, Sendable {
     public let coordinate: Coordinate
     public let events: [EventSummary]
+    public let id: String
+    let order: Int
 
-    public var id: String {
-        "\(events.count)-\(events.map(\.id).min() ?? 0)-\(events.map(\.id).max() ?? 0)"
+    init(coordinate: Coordinate, events: [EventSummary]) {
+        self.coordinate = coordinate
+        self.events = events
+        let bounds = events.reduce((least: Int.max, most: 0)) { (min($0.least, $1.id), max($0.most, $1.id)) }
+        order = bounds.least
+        id = "\(events.count)-\(bounds.least)-\(bounds.most)"
     }
 
     public var isSameSpot: Bool {
@@ -96,7 +102,7 @@ public struct MapGrouping: Sendable {
     private func sameSpots(_ points: [Point]) -> [MapGroup] {
         Dictionary(grouping: points, by: \.coordinate)
             .map { MapGroup(coordinate: $0.key, events: $0.value.map(\.event)) }
-            .sorted { $0.id < $1.id }
+            .sorted { $0.order < $1.order }
     }
 
     private func merged(_ points: [Point], level: Double) -> [MapGroup] {
@@ -120,7 +126,7 @@ public struct MapGrouping: Sendable {
         for cell in order where cells[cell] != nil {
             mergeNeighbours(of: cell, size: size, in: &cells)
         }
-        return cells.values.map(\.group).sorted { $0.id < $1.id }
+        return cells.values.map(\.group).sorted { $0.order < $1.order }
     }
 
     private func mergeNeighbours(of cell: Cell, size: Double, in cells: inout [Cell: Pile]) {

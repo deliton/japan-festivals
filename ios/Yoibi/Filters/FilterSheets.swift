@@ -43,7 +43,7 @@ struct FilterSheet: View {
     @State private var count: Int?
 
     var body: some View {
-        SheetScaffold(title: language("絞り込み", "Filters")) {
+        SheetScaffold(title: language("絞り込み", "Filters"), fitsContent: false) {
             FilterSection(title: language("種類", "Type")) { TypeButtons(types: $filter.types) }
             FilterSection(title: language("いつ", "When")) {
                 PeriodChoice(period: $filter.period, today: model.today)

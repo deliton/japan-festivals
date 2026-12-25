@@ -18,7 +18,7 @@ struct HeroView: View {
                 TimelineView(.animation(minimumInterval: Self.interval, paused: !isRunning)) { timeline in
                     let painter = HeroPainter(model, time: model.clock.time(at: timeline.date))
                     Canvas(opaque: true) { context, size in
-                        painter.drawHero(in: stage(context, size))
+                        FrameMeter.time { painter.drawHero(in: stage(context, size)) }
                     }
                 }
             }
@@ -53,8 +53,9 @@ struct HeroView: View {
     }
 
     private func stillScene(hasCrossed: Bool) -> some View {
-        Canvas(opaque: true) { context, size in
-            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: model.festivalCrop, in: stage(context, size))
+        let crop = model.festivalCrop
+        return Canvas(opaque: true) { context, size in
+            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: crop, in: stage(context, size))
         }
     }
 

@@ -37,11 +37,13 @@ struct ListHeader: View {
             ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
             : AnyLayout(HStackLayout(alignment: .bottom, spacing: 10))
         return layout {
-            Text("\(month).\(day)").font(.poster(64)).lineLimit(1).minimumScaleFactor(0.6)
+            Text("\(month).\(day)").font(.poster(64)).lineLimit(1).minimumScaleFactor(isLargeText ? 0.6 : 1)
+                .fixedSize(horizontal: !isLargeText, vertical: true)
                 .frame(height: isLargeText ? nil : 62)
             VStack(alignment: .leading, spacing: 0) {
                 Text(text.longWeekday(model.today)).font(.body.weight(.bold))
                 Text(language("\(year)年\(month)月", "\(EventText.months[month - 1]) \(year)"))
+                    .lineLimit(1).minimumScaleFactor(0.6)
                     .font(.footnote).foregroundStyle(Color.inkSecondary)
             }
             .padding(.bottom, 4)
@@ -90,7 +92,7 @@ struct ChipBar: View {
             FlowLayout { chips }
         } else {
             ScrollView(.horizontal) { HStack(spacing: 6) { chips }.padding(.horizontal, 16) }
-                .scrollIndicators(.hidden)
+                .scrollIndicators(.hidden).scrollClipDisabled()
         }
     }
 

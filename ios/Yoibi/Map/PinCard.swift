@@ -57,7 +57,6 @@ struct SameSpotSheet: View {
         SheetScaffold(title: language("同じ場所の予定 \(events.count)件", "\(events.count) events in one place")) {
             VStack(spacing: 10) { ForEach(events) { row($0) } }
         }
-        .presentationDetents([.medium, .large])
     }
 
     private func row(_ event: EventSummary) -> some View {

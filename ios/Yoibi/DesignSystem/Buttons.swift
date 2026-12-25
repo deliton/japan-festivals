@@ -69,6 +69,7 @@ struct RoundIconButton: View {
         Button(action: action) {
             YoibiIcon(icon, size: 22)
                 .foregroundStyle(Color.ink)
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
                 .frame(minWidth: 44, minHeight: 44)
                 .background(fill, in: .circle)
                 .overlay(alignment: .topTrailing) {
@@ -109,7 +110,7 @@ struct Segments<Value: Hashable & Identifiable>: View {
                 Button {
                     selection = option
                 } label: {
-                    Text(title(option)).font(.footnote.weight(.bold)).multilineTextAlignment(.center)
+                    Text(title(option)).font(.footnote.weight(.bold)).lineLimit(1).minimumScaleFactor(0.4)
                         .foregroundStyle(isOn ? Color.ink : Color.inkSecondary)
                         .padding(.horizontal, fillsWidth ? 6 : 16).padding(.vertical, 4)
                         .frame(maxWidth: fillsWidth ? .infinity : nil, minHeight: 44)

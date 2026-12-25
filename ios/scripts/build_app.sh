@@ -6,6 +6,8 @@ target="${1:?$usage}"
 database="$(cd "$(dirname "${2:?$usage}")" && pwd)/$(basename "$2")"
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 mkdir -p build
+DEVELOPER_DIR="$(scripts/find_xcode.sh)"
+export DEVELOPER_DIR
 
 case "$target" in
 simulator) options=(-configuration Debug -destination "generic/platform=iOS Simulator" ARCHS="$(uname -m)") ;;

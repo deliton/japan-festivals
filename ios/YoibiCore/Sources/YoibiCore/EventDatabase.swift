@@ -1,7 +1,7 @@
 import Foundation
 
 public final class EventDatabase {
-    public static let schema = 2
+    public static let schema = 3
     private let connection: SQLiteDatabase
 
     public init(url: URL) throws {

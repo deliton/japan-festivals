@@ -30,6 +30,7 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 - `terms` is the licence, or `reserved` or `unstated`. Read the terms of a site before adding it. When they forbid reproduction, it is `not_allowed`.
 - `match` is the domain of the source and counts for its subdomains, with or without `www.`. The page of each source has to be on it, and a page of a listed site cannot be called `other`. `other` is for a site not listed here, and is `facts_only`.
 - When a festival has one `facts_only` source, `highlight_ja` and any other field with words of the page stay empty, even with an open source beside it. Put what the open source says in `facts`, with its name.
+- A name, title or address of such a festival is a name: up to 40 characters in Japanese and 80 in Latin letters or kana reading, with no `。`, no `、` and no hour. A description that is short enough to look like a name still passes, so do not write one.
 - `type`, `has_fireworks`, `category`, `scale` and `motif` are our own sorting. Take them from the name, the kind of place or an open source, never from the words of a `facts_only` page. The check cannot see where they came from.
 - A text on such a festival needs its facts in `media/facts/`, with their open source.
 - A row of `links/` to a `facts_only` page holds no words, only the address and codes.

@@ -9,8 +9,9 @@ CODE = re.compile(r"[A-Za-z0-9_:+-]*")
 DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 DAYS = ("start", "end", "alternative_start", "alternative_end", "day", "checked_on")
 LINKS = ("official_url", "url")
-LONGEST_NAME = {"ja": 30, "reading": 60, "en": 60}
-MORE_THAN_A_NAME = re.compile(r"[。、\n]|[！？].|\d時|\d[:：]\d\d")
+LONGEST_NAME = {"ja": 40, "reading": 80, "en": 80}
+ROWS = ("occurrences", "past", "sources", "facts", "platinum")
+MORE_THAN_A_NAME = re.compile(r"[。、\n]|\d時|\d[:：]\d\d")
 NO_SITE = "other"
 NAMES = ("name_ja", "name_reading", "name_en", "title_ja", "title_en", "address_ja", "town_ja", "town_en")
 FACT_FIELDS = {
@@ -146,9 +147,7 @@ def filled(row: dict, kind: str) -> list[str]:
     return sorted(key for key, value in row.items() if value not in (None, "", [], {}) and key not in FACT_FIELDS[kind])
 
 
-def is_sentence(key: str, value: object) -> bool:
-    if not isinstance(value, str):
-        return False
+def is_sentence(key: str, value: str) -> bool:
     if key in NAMES:
         return len(value) > LONGEST_NAME[key.rsplit("_", 1)[1]] or MORE_THAN_A_NAME.search(value) is not None
     shape = LINK if key in LINKS else DAY if key in DAYS else CODE
@@ -156,7 +155,11 @@ def is_sentence(key: str, value: object) -> bool:
 
 
 def sentences(row: dict, kind: str) -> list[str]:
-    return [key for key, value in row.items() if key in FACT_FIELDS[kind] and is_sentence(key, value)]
+    return [
+        key
+        for key, value in row.items()
+        if key in FACT_FIELDS[kind] and key not in ROWS and any(is_sentence(key, text) for text in strings(value))
+    ]
 
 
 def only_facts_errors(event: dict, place: dict) -> list[str]:
@@ -175,7 +178,7 @@ def lookup_errors(row: dict, sources: dict[str, dict]) -> list[str]:
     return [
         f"link {row.get('id')}: {key} holds words, and its source has no open licence"
         for key, value in row.items()
-        if is_sentence(key, value)
+        if any(is_sentence(key, text) for text in strings(value))
     ]
 
 

@@ -79,7 +79,7 @@ class SourceTests(unittest.TestCase):
 class FestivalTests(unittest.TestCase):
     def test_name_date_and_place_may_rest_on_any_source_that_allows_facts(self):
         elsewhere = BY_SHRINE | {"sources": [link("other", "http://blog.example.com/a")]}
-        shouted = BY_SHRINE | {"name_ja": "みなと音楽祭！", "official_url": "https://shrine.jp/祭"}
+        shouted = BY_SHRINE | {"name_ja": "踊れ！第13回みんなで盆踊り大会", "official_url": "https://shrine.jp/祭"}
         for event in (BY_CITY, BY_CITY | {"highlight_ja": "花火"}, BY_SHRINE, elsewhere, shouted):
             self.assertEqual(errors_of(event), [])
 
@@ -96,6 +96,7 @@ class FestivalTests(unittest.TestCase):
             {"name_ja": "秋祭り（獅子舞、餅まき）"},
             {"name_ja": "秋祭り 10時から"},
             {"name_ja": "秋祭り 10:30"},
+            {"name_ja": ["秋祭り。神輿が出る"]},
             {"official_url": "獅子舞は10時から"},
             {"occurrences": [{"year": 2027, "start": "2027-10-10T10:00"}]},
             {"title_en": "The procession leaves the shrine and goes around the whole town until night"},
@@ -150,7 +151,8 @@ class FestivalTests(unittest.TestCase):
     def test_a_link_to_a_closed_source_holds_no_words(self):
         row = {"id": "a", "url": "https://shrine.jp/a", "source": "shrine", "events": [2]}
         self.assertEqual(lookup_errors(row, SOURCES), [])
-        self.assertEqual(len(lookup_errors(row | {"note": "10時から"}, SOURCES)), 1)
+        for note in ("10時から", ["10時から"], {"text": "10時から"}):
+            self.assertEqual(len(lookup_errors(row | {"note": note}, SOURCES)), 1, note)
         self.assertEqual(lookup_errors(row | {"source": "city", "url": "https://city.jp", "note": "10時"}, SOURCES), [])
 
 

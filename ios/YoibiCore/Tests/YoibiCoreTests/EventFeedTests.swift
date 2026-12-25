@@ -4,7 +4,7 @@ import Testing
 
 struct EventFeedTests {
     private func feed(
-        _ events: [EventSummary], _ filter: EventFilter = EventFilter(), sort: SortOrder = .best,
+        _ events: [EventSummary], _ filter: EventFilter = EventFilter(), sort: EventOrder = .best,
         places: [SavedPlace] = Fixture.places
     ) -> EventFeed {
         EventFeed.make(events: events, filter: filter, places: places, today: Fixture.today, sort: sort)

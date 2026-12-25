@@ -22,7 +22,7 @@ struct Preferences {
         nonmutating set { write(newValue, .chips) }
     }
 
-    var sort: SortOrder {
+    var sort: EventOrder {
         get { read(.sort) ?? .best }
         nonmutating set { write(newValue, .sort) }
     }

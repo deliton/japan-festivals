@@ -1,6 +1,6 @@
 import Foundation
 
-public enum SortOrder: String, Codable, Sendable, CaseIterable, Identifiable {
+public enum EventOrder: String, Codable, Sendable, CaseIterable, Identifiable {
     case best
     case date
     case distance
@@ -33,7 +33,7 @@ public struct EventFeed: Sendable {
     static let advertGap = 12
 
     public static func make(
-        events: [EventSummary], filter: EventFilter, places: [SavedPlace], today: Day, sort: SortOrder
+        events: [EventSummary], filter: EventFilter, places: [SavedPlace], today: Day, sort: EventOrder
     ) -> EventFeed {
         let ranking = Ranking(today: today, places: places)
         let ranked = upcoming(events, filter: filter, places: places, today: today).map { ranking.rank($0) }
@@ -68,7 +68,7 @@ public struct EventFeed: Sendable {
         return next.values.sorted { $0.id < $1.id }
     }
 
-    private static func precedes(_ left: RankedEvent, _ right: RankedEvent, by sort: SortOrder) -> Bool {
+    private static func precedes(_ left: RankedEvent, _ right: RankedEvent, by sort: EventOrder) -> Bool {
         switch sort {
         case .best: break
         case .date: if left.event.sortDay != right.event.sortDay { return left.event.sortDay < right.event.sortDay }

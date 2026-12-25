@@ -6,7 +6,7 @@ struct FeedRequest: Hashable, Sendable {
     let filter: EventFilter
     let places: [SavedPlace]
     let today: Day
-    let sort: SortOrder
+    let sort: EventOrder
 
     func feed() async -> EventFeed {
         EventFeed.make(events: snapshot?.events ?? [], filter: filter, places: places, today: today, sort: sort)

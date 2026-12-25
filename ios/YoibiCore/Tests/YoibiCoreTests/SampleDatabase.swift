@@ -31,6 +31,20 @@ enum SampleDatabase {
             """,
             [.blob(try deflate(story))]
         )
+        try connection.run(
+            """
+            INSERT INTO place_text (place_id, lang, content, content_sha256, origin, source_name, source_url, licence)
+            VALUES (1, 'ja', ?, 'x', 'own', '見本百科', 'https://example.invalid/p', 'own')
+            """,
+            [.blob(try deflate(general))]
+        )
+        try connection.run(
+            """
+            INSERT INTO kind_text (kind, name, lang, content, content_sha256, origin, source_name, source_url, licence)
+            VALUES ('shrine_autumn', '見本の秋祭り', 'ja', ?, 'x', 'own', '見本百科', 'https://example.invalid/k', 'own')
+            """,
+            [.blob(try deflate(general))]
+        )
         for id in [1, 2] { try SearchIndex.add(id, connection) }
         try connection.run(
             "INSERT INTO meta VALUES ('schema_version', '3'), ('updated_on', '2026-12-25'), ('content_sha256', ?)",
@@ -44,6 +58,14 @@ enum SampleDatabase {
 
     private static let story = Data(#"{"about": "見本の文章です。", "history": null}"#.utf8)
 
+    private static let general = Data(
+        """
+        {"about": "見本の説明です。", "history": "見本の由来です。", "sources": [
+        {"name": "見本百科", "title": "秋祭り", "url": "https://example.invalid/1"},
+        {"name": "見本百科", "title": "秋祭り", "url": "https://example.invalid/2"}, {"name": "見本市", "url": "x"}]}
+        """.utf8
+    )
+
     private static let rows = """
         INSERT INTO municipality (code, prefecture_ja, prefecture_en, name_ja, name_en)
           VALUES ('28203', '兵庫県', 'Hyogo', '明石市', 'Akashi');
@@ -51,11 +73,11 @@ enum SampleDatabase {
         INSERT INTO place (id, name_ja, kind, municipality_code, town_ja, lat, lon, position_precision)
           VALUES (1, '見本神社', 'shrine', '28203', '見本町一丁目', 34.65, 135.0, 'point'),
             (2, '見本公園', 'venue', '28203', NULL, NULL, NULL, 'unknown');
-        INSERT INTO event (id, place_id, name_ja, title_ja, type, has_fireworks, category, scale, motif, official_url,
-            slug_ja, slug_en, festival_kind)
-          VALUES (1, 1, '見本神社 秋祭り', '秋祭り', 'matsuri', 0, 'shrine', 'neighbourhood', 'general',
+        INSERT INTO event (id, place_id, name_ja, name_reading, title_ja, type, has_fireworks, category, scale, motif,
+            official_url, slug_ja, slug_en, festival_kind)
+          VALUES (1, 1, '見本神社 秋祭り', 'みほんじんじゃあきまつり', '秋祭り', 'matsuri', 0, 'shrine', 'neighbourhood', 'general',
               'https://example.invalid/festival', '見本神社-秋祭り', 'mihon', 'shrine_autumn'),
-            (2, 2, '見本花火大会', '花火大会', 'fireworks', 1, 'city', 'regional', 'fireworks', NULL, '見本花火大会', 'mihon-2',
+            (2, 2, '見本花火大会', NULL, '花火大会', 'fireworks', 1, 'city', 'regional', 'fireworks', NULL, '見本花火大会', 'mihon-2',
               'fireworks');
         INSERT INTO old_address (id, event_id, slug) VALUES (1, 1, '見本の祭り');
         INSERT INTO event_fact (event_id, key, value_ja, value_en, source_id)

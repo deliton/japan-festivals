@@ -33,13 +33,6 @@ public struct EventSource: Hashable, Sendable {
     public let checkedOn: Day?
 }
 
-public struct EventStory: Hashable, Sendable {
-    public let about: String?
-    public let history: String?
-    public let isAboutPlace: Bool
-    public let credit: StoryCredit
-}
-
 public struct StoryCredit: Hashable, Sendable {
     public enum Origin: String, Sendable {
         case own
@@ -127,6 +120,8 @@ public struct EventDetail: Sendable {
     public let past: [PastDate]
     public let sources: [EventSource]
     public let stories: [Language: EventStory]
+    public let placeTexts: [Language: SourcedText]
+    public let kind: FestivalKind?
     public let photos: [EventPhoto]
     public let platinum: [PlatinumCriterion]
     public let facts: [EventFact]

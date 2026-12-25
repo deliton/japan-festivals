@@ -72,4 +72,10 @@ struct ModelTests {
         let all = EventFeed.upcoming([second, first], filter: EventFilter(), places: [], today: Fixture.today)
         #expect(all.map(\.id) == [1])
     }
+
+    @Test func onlyANameInKanjiWithoutAReadingIsUnread() {
+        #expect(Fixture.event(1).isUnread)
+        #expect(!Fixture.event(1) { $0.reading = "みほんじんじゃあきまつり" }.isUnread)
+        #expect(!Fixture.event(1) { $0.nameJa = "えべっさん" }.isUnread)
+    }
 }

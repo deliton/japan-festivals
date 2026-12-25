@@ -6,12 +6,16 @@ struct FactRow: View {
     @ScaledMetric(relativeTo: .subheadline) private var titleWidth: CGFloat = 104
     let title: String
     let value: String
+    var note: String?
 
     var body: some View {
         AdaptiveStack(spacing: isLargeText ? 2 : 12) {
             Text(title).font(.subheadline).foregroundStyle(Color.inkSecondary)
                 .frame(width: isLargeText ? nil : titleWidth, alignment: .leading).padding(.top, 2)
-            Text(value).lineSpacing(5).fixedSize(horizontal: false, vertical: true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(value).lineSpacing(5).fixedSize(horizontal: false, vertical: true)
+                if let note { Text(note).font(.footnote).foregroundStyle(Color.inkSecondary) }
+            }
         }
         .accessibilityElement(children: .combine)
     }
@@ -28,7 +32,10 @@ struct EventFacts: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            FactRow(title: language("場所", "Place"), value: text.fullPlace(event.place))
+            FactRow(
+                title: language("場所", "Place"), value: text.fullPlace(event.place),
+                note: event.place.reading.map { language("読み方：\($0)", "Reading: \($0)") }
+            )
             if let habit = detail.rule.flatMap(RuleText(language: language).habit) {
                 FactRow(title: language("開催日", "Days"), value: habit)
             }
@@ -136,7 +143,7 @@ struct UnknownFacts: View {
     }
 
     private var festival: [String] {
-        let isDescribed = detail.stories.values.contains { $0.about != nil }
+        let isDescribed = detail.stories.values.contains { $0.text.about != nil }
         return [
             missing(.hours, language("開始時刻", "start time")),
             isDescribed ? nil : missing(.mainMoments, language("行事の内容", "what happens")),

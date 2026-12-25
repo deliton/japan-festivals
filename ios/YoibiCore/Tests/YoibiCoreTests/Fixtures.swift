@@ -37,9 +37,10 @@ enum Fixture {
         edit(&draft)
         let first = start.flatMap { Day($0) }
         return EventSummary(
-            id: id, eventID: draft.event ?? id, nameJa: "見本神社 秋祭り", nameEn: draft.nameEn, titleJa: "秋祭り",
+            id: id, eventID: draft.event ?? id, nameJa: draft.nameJa, reading: draft.reading, nameEn: draft.nameEn,
+            titleJa: "秋祭り",
             titleEn: "Autumn Festival", type: draft.type, hasFireworks: draft.type == .fireworks,
-            category: "shrine", scale: draft.scale, motif: draft.motif, isPlatinum: draft.isPlatinum,
+            scale: draft.scale, motif: draft.motif, isPlatinum: draft.isPlatinum,
             place: place(coordinate), year: first?.year ?? draft.year, start: first,
             end: draft.end.flatMap { Day($0) } ?? first, month: first?.month ?? draft.month, state: state, photo: nil,
             officialURL: nil
@@ -49,6 +50,8 @@ enum Fixture {
     struct Draft {
         var event: Int?
         var end: String?
+        var nameJa = "見本神社 秋祭り"
+        var reading: String?
         var nameEn: String?
         var type = EventType.matsuri
         var scale = EventScale.neighbourhood

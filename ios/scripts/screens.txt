@@ -20,6 +20,9 @@ event-month-only|light|large|4|-screen event -event 900006 -database sample
 event-cancelled|light|large|4|-screen event -event 900007 -database sample
 event-photo|light|large|12|-screen event -event 1205020270 -today 2027-01-02
 event-photo-credits|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
+event-kind|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 620
+event-kind-english|dark|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 620 -yoibiLanguage en
+event-reading|light|large|12|-screen event -event 271090001020270 -today 2027-01-02
 event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en -database sample
 basis|light|large|5|-screen basis -event 900001 -database sample
 platinum|light|large|5|-screen platinum -event 900004 -database sample

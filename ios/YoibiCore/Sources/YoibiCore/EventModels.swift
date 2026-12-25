@@ -113,12 +113,12 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
     public let id: Int
     public let eventID: Int
     public let nameJa: String
+    public let reading: String?
     public let nameEn: String?
     public let titleJa: String?
     public let titleEn: String?
     public let type: EventType
     public let hasFireworks: Bool
-    public let category: String
     public let scale: EventScale
     public let motif: Motif
     public let isPlatinum: Bool
@@ -160,5 +160,12 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
         if let start, let end { return start <= range.upperBound && end >= range.lowerBound }
         guard let yearMonth else { return false }
         return yearMonth.first <= range.upperBound && yearMonth.last >= range.lowerBound
+    }
+}
+
+extension EventSummary {
+    public var isUnread: Bool {
+        guard reading == nil, place.reading == nil, place.kind != .venue else { return false }
+        return nameJa.unicodeScalars.contains(where: \.properties.isIdeographic)
     }
 }

@@ -1,0 +1,938 @@
+{
+ "places": [
+  {
+   "id": 284460001,
+   "registry": null,
+   "name_ja": "神崎小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284460002,
+   "registry": null,
+   "name_ja": "JR長谷駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "長谷",
+   "town_en": "Hase",
+   "lat": 35.125142,
+   "lon": 134.73088,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284460003,
+   "registry": null,
+   "name_ja": "JR寺前駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "寺前",
+   "town_en": "Teramae",
+   "lat": 35.074469,
+   "lon": 134.731737,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284460004,
+   "registry": null,
+   "name_ja": "JR新野駅西広場 新野水車の郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "新野",
+   "town_en": "Niino",
+   "lat": 35.049108,
+   "lon": 134.746419,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284460005,
+   "registry": null,
+   "name_ja": "中村・粟賀町 旧街道筋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "粟賀町",
+   "town_en": "Awagamachi",
+   "lat": 35.06643,
+   "lon": 134.775681,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284460007,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284460009,
+   "registry": null,
+   "name_ja": "東柏尾地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "東柏尾",
+   "town_en": "Higashikashio",
+   "lat": 35.0666,
+   "lon": 134.762099,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284460010,
+   "registry": null,
+   "name_ja": "観光案内所前広場・まちの灯り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284460011,
+   "registry": null,
+   "name_ja": "桜華園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284460012,
+   "registry": null,
+   "name_ja": "中村ドリームホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "中村",
+   "town_en": "Nakamura",
+   "lat": 35.067193,
+   "lon": 134.792058,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284460013,
+   "registry": null,
+   "name_ja": "神河町町民体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284460014,
+   "registry": null,
+   "name_ja": "根宇野区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28446",
+   "address_ja": null,
+   "town_ja": "根宇野",
+   "town_en": "Miyono",
+   "lat": 35.080571,
+   "lon": 134.821412,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 284460001,
+   "place": 284460001,
+   "name_ja": "かみかわ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004061.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000003601.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/town/schedule",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://harimarche.com/topics/93182_93182/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460002,
+   "place": 284460002,
+   "name_ja": "長谷駅前納涼まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-19",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000003601.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460003,
+   "place": 284460003,
+   "name_ja": "寺前駅前広場 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460004,
+   "place": 284460004,
+   "name_ja": "新野水車の郷 夕涼み会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460005,
+   "place": 284460004,
+   "name_ja": "新野水車まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:5:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/town/schedule",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460006,
+   "place": 284460005,
+   "name_ja": "かみかわ銀の馬車道まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004061.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460008,
+   "place": 284460007,
+   "name_ja": "日吉神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-19",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004124.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000003695.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460011,
+   "place": 284460003,
+   "name_ja": "寺前銀座おもてなし祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-05",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000003695.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460012,
+   "place": 284460009,
+   "name_ja": "薬神さん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-19",
+     "end": "2027-02-19",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/town/schedule",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460013,
+   "place": 284460010,
+   "name_ja": "カーミンの春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-20",
+     "end": "2027-03-20",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460014,
+   "place": 284460011,
+   "name_ja": "桜華園さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さくらまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/town/schedule",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460015,
+   "place": 284460012,
+   "name_ja": "中村区ほたる祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/town/schedule",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460016,
+   "place": 284460013,
+   "name_ja": "犬見川ホタルまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:6:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-12",
+     "end": "2027-06-12",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/town/schedule",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284460017,
+   "place": 284460014,
+   "name_ja": "根宇野ゆず祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamikawa-tourism",
+     "url": "https://www.kamikawa-navi.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamikawa-town",
+     "url": "https://www.town.kamikawa.hyogo.jp/0000004164.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

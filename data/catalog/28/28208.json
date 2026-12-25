@@ -1,0 +1,372 @@
+{
+ "places": [
+  {
+   "id": 282080001,
+   "registry": null,
+   "name_ja": "相生湾（ポート公園前）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282080002,
+   "registry": null,
+   "name_ja": "相生湾",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282080003,
+   "registry": null,
+   "name_ja": "IHIふれあい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282080004,
+   "registry": null,
+   "name_ja": "羅漢の里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28208",
+   "address_ja": null,
+   "town_ja": "矢野町瓜生",
+   "town_en": "Yanocho Uryu",
+   "lat": 34.886126,
+   "lon": 134.445572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282080006,
+   "registry": null,
+   "name_ja": "若狭野天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28208",
+   "address_ja": null,
+   "town_ja": "若狭野町野々",
+   "town_en": "Wakasanocho Nono",
+   "lat": 34.831541,
+   "lon": 134.439949,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 282080001,
+   "place": 282080001,
+   "name_ja": "相生ペーロン祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://aioi-peron.jp/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "S:5:-1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-31",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-30",
+     "end": "2027-05-30",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-25",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-05-31",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aioi-peron",
+     "url": "https://aioi-peron.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aioi-peron",
+     "url": "https://aioi-peron.jp/2025%E7%9B%B8%E7%94%9F%E3%83%9A%E3%83%BC%E3%83%AD%E3%83%B3%E7%A5%AD/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aioi-city",
+     "url": "https://www.city.aioi.lg.jp/site/pe-ron/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aioi-city",
+     "url": "https://www.city.aioi.lg.jp/soshiki/list5-1.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E7%94%9F%E3%83%9A%E3%83%BC%E3%83%AD%E3%83%B3%E7%A5%AD",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282080002,
+   "place": 282080002,
+   "name_ja": "相生ペーロン祭 前夜祭 海上花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://aioi-peron.jp/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "WD:5:-1:6:-1:-1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-30",
+     "end": "2026-05-30",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-29",
+     "end": "2027-05-29",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aioi-peron",
+     "url": "https://aioi-peron.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aioi-peron",
+     "url": "https://aioi-peron.jp/2025%E7%9B%B8%E7%94%9F%E3%83%9A%E3%83%BC%E3%83%AD%E3%83%B3%E7%A5%AD/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E7%94%9F%E3%83%9A%E3%83%BC%E3%83%AD%E3%83%B3%E7%A5%AD",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282080003,
+   "place": 282080003,
+   "name_ja": "相生かきまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2027aioikakimaturi.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aioi-city",
+     "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2027aioikakimaturi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282080004,
+   "place": 282080004,
+   "name_ja": "羅漢の里もみじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "もみじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aioi-city",
+     "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2026momijimatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aioi-city",
+     "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2025momijimatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aioi-city",
+     "url": "https://www.city.aioi.lg.jp/soshiki/chiikishinko/2026momijimaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishiharima",
+     "url": "https://www.nishiharima.jp/spot/2482",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282080006,
+   "place": 282080006,
+   "name_ja": "若狭野天満神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6321019.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

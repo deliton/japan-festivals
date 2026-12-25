@@ -28,7 +28,7 @@ export function nearExamples(today: string, limit: number): CardEvent[] {
       const near = event.start_date ? nearest(event) : null;
       return near ? [{ ...event, ...near }] : [];
     })
-    .sort((a, b) => score(b, today, b.distance_km) - score(a, today, a.distance_km) || a.id - b.id);
+    .toSorted((a, b) => score(b, today, b.distance_km) - score(a, today, a.distance_km) || a.id - b.id);
   return withImages(ranked.slice(0, limit));
 }
 

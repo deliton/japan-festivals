@@ -1,4 +1,4 @@
-export type Trouble = "tiles" | "slow" | "webgl" | "script" | "points";
+type Trouble = "tiles" | "slow" | "webgl" | "script" | "points";
 
 export type Signal =
   "tile" | "tileError" | "settled" | "serverDown" | "noWebgl" | "scriptError" | "pointsError" | "timeout" | "retry";

@@ -24,7 +24,7 @@ function monthsWithEvents(): string[] {
   for (const { first_month, last_month } of spans) {
     for (let month = first_month; month <= last_month; month = nextMonth(month)) months.add(month);
   }
-  return [...months].sort();
+  return [...months].toSorted();
 }
 
 function areaPages(): SitePage[] {

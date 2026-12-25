@@ -9,7 +9,7 @@ import { CLUSTER_PROPERTIES, leaves } from "./markers";
 import type { MapPoint } from "./points";
 
 export const BASE = "base";
-export const EVENTS = "events";
+const EVENTS = "events";
 export const PLATINUM = "platinum";
 export const POINT_SOURCES = [EVENTS, PLATINUM] as const;
 

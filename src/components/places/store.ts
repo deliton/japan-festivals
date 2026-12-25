@@ -10,7 +10,6 @@ export interface Place {
 
 export type Places = readonly (Place | null)[];
 
-export const SLOTS = 3;
 const KEY = "yoibi.places";
 const EMPTY: Places = [null, null, null];
 

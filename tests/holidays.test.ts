@@ -2,7 +2,7 @@ import { expect, test } from "vitest";
 import { holidays } from "@/components/calendar/holidays";
 
 test("the public holidays of 2026 include the substitutes and the day between two holidays", () => {
-  expect([...holidays(2026)].sort()).toEqual([
+  expect([...holidays(2026)].toSorted()).toEqual([
     "2026-01-01",
     "2026-01-12",
     "2026-02-11",
@@ -25,7 +25,7 @@ test("the public holidays of 2026 include the substitutes and the day between tw
 });
 
 test("the public holidays of 2027 move the spring equinox off a Sunday", () => {
-  expect([...holidays(2027)].sort()).toEqual([
+  expect([...holidays(2027)].toSorted()).toEqual([
     "2027-01-01",
     "2027-01-11",
     "2027-02-11",

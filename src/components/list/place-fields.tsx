@@ -21,7 +21,7 @@ function useChoices(lang: Lang, near: readonly string[]) {
   const origins = originsOf(points, places, lang);
   return points
     .map((point, index) => ({ point, name: origins[index]?.name ?? "", slot: origins[index]?.slot ?? index }))
-    .sort((a, b) => a.slot - b.slot);
+    .toSorted((a, b) => a.slot - b.slot);
 }
 
 function Places({ lang, draft, change, address }: FieldProps & { address: { near: readonly string[] } }) {
@@ -56,7 +56,7 @@ function Places({ lang, draft, change, address }: FieldProps & { address: { near
 function Radius({ lang, draft, change }: FieldProps) {
   const words = LIST[lang];
   const { near, radius } = draft.address;
-  const options = [...new Set([...RADII, ...(radius ? [radius] : [])])].sort((a, b) => a - b);
+  const options = [...new Set([...RADII, ...(radius ? [radius] : [])])].toSorted((a, b) => a - b);
   return (
     <label className={styles.select}>
       {words.radius}

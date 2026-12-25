@@ -99,7 +99,7 @@ export function buildAreas(prefecture: Prefecture, municipalities: readonly Muni
   const own = municipalities.filter((row) => row.code.startsWith(prefecture.code));
   const groups = Map.groupBy(own, (row) => parentCode(row.code) ?? row.code);
   const areas = [...groups]
-    .sort(([a], [b]) => a.localeCompare(b))
+    .toSorted(([a], [b]) => a.localeCompare(b))
     .map(([code, rows]) => {
       const [firstRow] = rows;
       const self = rows.find((row) => row.code === code);

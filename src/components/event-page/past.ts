@@ -47,5 +47,5 @@ export function pastRows(detail: PageDetail, lang: Lang): PastRow[] {
       text: editionText(edition, lang),
     }))
     .filter((row) => row.text)
-    .sort((a, b) => b.year - a.year);
+    .toSorted((a, b) => b.year - a.year);
 }

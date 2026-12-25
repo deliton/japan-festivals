@@ -25,7 +25,7 @@ export function upcoming(today: string): CardEvent[] {
   ).items;
   const ranked = pool
     .map((event) => ({ event, value: score(event, today, 0) }))
-    .sort((a, b) => b.value - a.value || a.event.id - b.event.id)
+    .toSorted((a, b) => b.value - a.value || a.event.id - b.event.id)
     .map(({ event }) => event);
   return withImages(fillCells(ranked));
 }

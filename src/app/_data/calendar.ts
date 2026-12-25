@@ -41,7 +41,7 @@ function eventRows(filters: Filters, scope: Scope, day: string): RankedEvents {
       const km = nearest(event, points);
       return { event, km, value: score(event, day, km ?? 0) };
     })
-    .sort((a, b) => b.value - a.value || a.event.id - b.event.id)
+    .toSorted((a, b) => b.value - a.value || a.event.id - b.event.id)
     .slice(0, ROWS)
     .map(({ event, km }): EventSummary & { distance_km?: number } =>
       km === null ? event : { ...event, distance_km: km },

@@ -39,7 +39,7 @@ export function prefectureCounts(): PrefectureCount[] {
 export function busiestPrefectures(limit: number): PrefectureCount[] {
   return prefectureCounts()
     .filter(({ events }) => events > 0)
-    .sort((a, b) => b.events - a.events || a.code.localeCompare(b.code))
+    .toSorted((a, b) => b.events - a.events || a.code.localeCompare(b.code))
     .slice(0, limit);
 }
 
@@ -85,7 +85,7 @@ export function nearbyAreas({ city, ward }: FoundArea): Area[] {
       area.point ? [{ area, km: distanceKm(from.lat, from.lon, area.point.lat, area.point.lon) }] : [],
     )
     .filter(({ km }) => km <= NEARBY_KM)
-    .sort((a, b) => a.km - b.km)
+    .toSorted((a, b) => a.km - b.km)
     .slice(0, NEARBY_LIMIT)
     .map(({ area }) => area);
 }

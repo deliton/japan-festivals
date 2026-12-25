@@ -48,5 +48,5 @@ export function nearestPlace(spot: { lat: number | null; lon: number | null }, p
   const all = places.flatMap((place, slot) =>
     place ? [{ slot, name: place.name, km: distanceKm(place.lat, place.lon, lat, lon) }] : [],
   );
-  return all.sort((a, b) => a.km - b.km)[0] ?? null;
+  return all.toSorted((a, b) => a.km - b.km)[0] ?? null;
 }

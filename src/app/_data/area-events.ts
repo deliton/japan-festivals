@@ -26,7 +26,7 @@ export const eventsIn = cache((codes: string): EventSummary[] =>
     .filter(Boolean)
     .flatMap((city) => listEvents(database(), { city }, ALL).items)
     .map((event) => ({ ...event }))
-    .sort((a, b) => sortDay(a).localeCompare(sortDay(b)) || b.is_platinum - a.is_platinum || a.id - b.id),
+    .toSorted((a, b) => sortDay(a).localeCompare(sortDay(b)) || b.is_platinum - a.is_platinum || a.id - b.id),
 );
 
 export function isAhead(event: EventSummary, today: string): boolean {
@@ -38,7 +38,7 @@ export function isAhead(event: EventSummary, today: string): boolean {
 export function nextCards(events: readonly EventSummary[], today: string, order: "date" | "best"): CardEvent[] {
   const ahead = events.filter((event) => isAhead(event, today));
   if (order === "date") return withImages(fillCells(ahead));
-  const ranked = ahead.map((event) => ({ event, value: score(event, today, 0) })).sort((a, b) => b.value - a.value);
+  const ranked = ahead.map((event) => ({ event, value: score(event, today, 0) })).toSorted((a, b) => b.value - a.value);
   return withImages(fillCells(ranked.map(({ event }) => event)));
 }
 

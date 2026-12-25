@@ -3,7 +3,7 @@ const SOURCE = /src: url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\) format\('(?:t
 const MONTH = 2_592_000;
 const PATIENCE = 6000;
 
-export type Weight = 700 | 900;
+type Weight = 700 | 900;
 
 export interface ShareFont {
   name: string;
@@ -25,7 +25,7 @@ async function subset(letters: string, weight: Weight): Promise<ShareFont> {
   return { name: "Zen", data: await (await ask(source)).arrayBuffer(), weight, style: "normal" };
 }
 
-export const lettersOf = (texts: readonly string[]): string => [...new Set(texts.join(""))].sort().join("");
+const lettersOf = (texts: readonly string[]): string => [...new Set(texts.join(""))].toSorted().join("");
 
 export async function shareFonts(texts: readonly string[]): Promise<ShareFont[] | null> {
   const letters = lettersOf(texts);

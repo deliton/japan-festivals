@@ -46,13 +46,13 @@ const byDate = (a: EventSummary, b: EventSummary) =>
   dayOf(a).localeCompare(dayOf(b)) || b.is_platinum - a.is_platinum || a.id - b.id;
 
 export function sorted(events: readonly CardEvent[], sort: Sort, near: readonly string[], today: string): CardEvent[] {
-  if (sort === "date") return [...events].sort(byDate);
+  if (sort === "date") return [...events].toSorted(byDate);
   if (sort === "distance") {
-    return [...events].sort((a, b) => kmOf(a) - kmOf(b) || byDate(a, b));
+    return [...events].toSorted((a, b) => kmOf(a) - kmOf(b) || byDate(a, b));
   }
   return events
     .map((event) => ({ event, points: value(event, near, today) }))
-    .sort((a, b) => b.points - a.points || byDate(a.event, b.event))
+    .toSorted((a, b) => b.points - a.points || byDate(a.event, b.event))
     .map(({ event }) => event);
 }
 

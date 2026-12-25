@@ -33,7 +33,7 @@ const WORDS = {
   },
   en: {
     illustration: "Illustration",
-    place: "The place",
+    place: "Venue",
     visitor: "Visitor photo",
     organiser: "Organiser",
     famous: "Famous nationwide",

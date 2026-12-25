@@ -14,7 +14,7 @@ interface Found {
   more: boolean;
 }
 
-export interface Area {
+interface Area {
   code: string;
   name_ja: string;
   name_en: string;

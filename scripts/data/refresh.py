@@ -52,7 +52,7 @@ def is_known(doubt: dict, item: dict) -> bool:
 
 
 def is_answered(doubt: dict, event: int, checked: dict[int, str]) -> bool:
-    return bool(doubt) and checked.get(event, "") >= doubt["since"]
+    return bool(doubt) and checked.get(event, "") >= doubt["since"] and checked[event] > doubt["checked"]
 
 
 def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str]) -> list[int]:
@@ -60,20 +60,21 @@ def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[in
     return [number for number, doubt, item in known if is_known(doubt, item) and is_answered(doubt, number, checked)]
 
 
-def renewed(doubt: dict, item: dict, answered: bool, today: str) -> dict:
+def renewed(doubt: dict, item: dict, checked: dict[int, str], today: str) -> dict:
+    answered = is_answered(doubt, item["event"], checked)
     if is_known(doubt, item) and (answered or doubt["pages"] == item["pages"]):
         return doubt
     year = item["before"]["year"]
     earlier = doubt["pages"] if answered and doubt["year"] == year else {}
-    return {"year": year, "pages": earlier | item["pages"], "since": today}
+    pages = earlier | item["pages"]
+    return {"year": year, "pages": pages, "since": today, "checked": checked.get(item["event"], "")}
 
 
 def kept_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str], today: str) -> dict[str, dict]:
     asked = {}
     for item in items:
-        number = item["event"]
-        doubt = doubts.get(str(number), {})
-        asked[str(number)] = renewed(doubt, item, is_answered(doubt, number, checked), today)
+        number = str(item["event"])
+        asked[number] = renewed(doubts.get(number, {}), item, checked, today)
     return doubts | asked
 
 
@@ -126,10 +127,13 @@ def look_command(
     today = today_of(options)
     pages = pages or Pages(options.cache)
     add_following(calendar.events, today)
-    given = look(calendar, sources, pages, today) | {"answered": []}
+    checked, before = checked_days(Calendar(calendar.data), today), tree.read_json(options.cache / DOUBTS, {})
+    waiting = {int(number) for number, doubt in before.items() if not is_answered(doubt, int(number), checked)}
+    also = {event["id"] for event in calendar.events} if options.everything else waiting
+    given = look(calendar, sources, pages, today, also) | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
-    items, checked = told(report), checked_days(Calendar(calendar.data), today)
-    doubts = still_open(tree.read_json(options.cache / DOUBTS, {}), report, given, checked)
+    items = told(report)
+    doubts = still_open(before, report, given, checked)
     answered = answered_doubts(doubts, items, checked)
     looked = given["looked"] | {str(number): given["today"] for number in [*report["quiet"], *answered]}
     tree.write_json(options.cache / LOOKED, looked)
@@ -171,6 +175,7 @@ def main() -> None:
     parser.add_argument("command", choices=("look", "apply"))
     parser.add_argument("--edition", choices=("open", "full"), default="open")
     parser.add_argument("--today")
+    parser.add_argument("--everything", action="store_true")
     parser.add_argument("--observations", type=Path, default=ROOT / "build/refresh/observations.json")
     parser.add_argument("--cache", type=Path, default=ROOT / "build/refresh/cache")
     parser.add_argument("--report", type=Path, default=ROOT / "build/refresh")

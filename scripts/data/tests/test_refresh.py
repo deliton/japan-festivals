@@ -5,6 +5,7 @@ from datetime import date
 
 import build_db
 import refresh
+import tree
 from update.calendar import Calendar
 from update.following import add_following
 from update.pages import Pages
@@ -53,11 +54,15 @@ class WholeUpdateTests(RefreshCase):
         )
         self.assertIn("Not read (http_500)", self.pull_request)
 
-        catalog, reference = build_db.load("open", self.root)
-        reference["sources"] = [
-            {"id": "city", **{key: SOURCES["city"][key] for key in ("name_ja", "name_en", "terms", "attribution")}}
-        ]
-        build_db.build(catalog, reference, self.root / "yoibi.sqlite")
+        tree.write_json(self.data / "sources.json", SOURCES)
+        build_db.build(*build_db.load("open", self.root), self.root / "yoibi.sqlite")
+
+    def test_every_page_by_hand(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月31日（土）"))
+        self.assertEqual(self.look("2026-12-25")["observations"], [])
+        [seen] = self.look("2026-12-25", everything=True)["observations"]
+        self.assertEqual((seen["status"], seen["start"]), ("found", "2027-07-31"))
 
     def test_only_what_is_due_is_asked_and_an_unchanged_page_is_not_sent_again(self):
         self.listed("/summer", KOMAGABAYASHI)
@@ -80,7 +85,7 @@ class WholeUpdateTests(RefreshCase):
             path: town | {"events": [event for event in town["events"] if event["sources"]]}
             for path, town in calendar.towns.items()
         }
-        given = refresh.look(calendar, SOURCES, pages, date(2027, 7, 5))
+        given = refresh.look(calendar, SOURCES, pages, date(2027, 7, 5), set())
         self.assertEqual([item["event"] for item in given["observations"]], [KOMAGABAYASHI])
         self.assertEqual(given["waiting"], [TAISHOSUJI])
 

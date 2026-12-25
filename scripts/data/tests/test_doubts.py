@@ -132,6 +132,14 @@ class DoubtTests(RefreshCase):
         self.site.pages["/guide"] = doubtful
         self.assertEqual(self.held("2027-07-12"), {})
 
+    def test_a_run_by_hand_on_the_day_of_the_catalogue_answers_nothing(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月31日（土）"))
+        for today, everything in (("2026-12-25", True), ("2026-12-28", False), ("2027-07-05", False)):
+            report = self.run_update(today, everything)
+            self.assertEqual(self.kinds(report), {TAISHOSUJI: "moved"}, today)
+            self.calendar.save()
+
     def test_a_date_without_a_proven_year_is_told(self):
         self.listed("/summer", TAISHOSUJI)
         self.site.pages["/summer"] = "<h1>大正筋縁日</h1><p>7月31日</p>"

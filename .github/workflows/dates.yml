@@ -5,6 +5,11 @@ on:
     - cron: "17 6 * * 1,4"
       timezone: "Asia/Tokyo"
   workflow_dispatch:
+    inputs:
+      everything:
+        description: Read every page, not only the ones that are due, for up to 30 minutes
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -35,7 +40,10 @@ jobs:
           path: build/refresh/cache
           key: festival-pages-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: festival-pages-
-      - run: python3 scripts/data/refresh.py look
+      - name: Read the pages
+        env:
+          EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
+        run: python3 scripts/data/refresh.py look ${EVERYTHING:+"$EVERYTHING"}
       - name: Hand over what was read, upload-artifact 7.0.2
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:

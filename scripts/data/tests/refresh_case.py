@@ -77,9 +77,10 @@ class RefreshCase(unittest.TestCase):
                 event["sources"].append({"source": source, "url": self.site.url(path), "checked_on": "2026-12-25"})
         self.calendar.save()
 
-    def look(self, today: str) -> dict:
+    def look(self, today: str, everything: bool = False) -> dict:
         options = argparse.Namespace(
             today=today,
+            everything=everything,
             edition="open",
             cache=self.root / "cache",
             observations=self.root / "observations.json",
@@ -91,8 +92,8 @@ class RefreshCase(unittest.TestCase):
         self.options = options
         return tree.read_json(options.observations)
 
-    def run_update(self, today: str) -> dict:
-        self.look(today)
+    def run_update(self, today: str, everything: bool = False) -> dict:
+        self.look(today, everything)
         with contextlib.redirect_stdout(io.StringIO()):
             refresh.apply_command(self.options, Calendar(self.data), SOURCES)
         self.pull_request = (self.root / "report" / "pull-request.md").read_text("utf-8")

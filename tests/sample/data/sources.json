@@ -4,6 +4,7 @@
     "name_ja": "兵庫県神社庁",
     "name_en": "Hyogo Shrine Association registry",
     "terms": "reserved",
+    "use": "facts_only",
     "attribution": null
   },
   "kobe-city": {
@@ -12,6 +13,7 @@
     "name_ja": "神戸市ウェブサイト",
     "name_en": "City of Kobe website",
     "terms": "CC-BY-4.0",
+    "use": "open",
     "attribution": "神戸市ウェブサイト（神戸市）を加工して作成"
   },
   "akashi-ganbaro": {
@@ -19,6 +21,7 @@
     "name_ja": "さあ明石",
     "name_en": "Saa Akashi",
     "terms": "reserved",
+    "use": "facts_only",
     "attribution": null
   },
   "akashi-towns": {
@@ -26,6 +29,7 @@
     "name_ja": "明石タウンズ",
     "name_en": "Akashi Towns",
     "terms": "reserved",
+    "use": "facts_only",
     "attribution": null
   },
   "akashi-journal": {
@@ -33,6 +37,7 @@
     "name_ja": "明石じゃーなる",
     "name_en": "Akashi Journal",
     "terms": "reserved",
+    "use": "facts_only",
     "attribution": null
   },
   "iwanee": {
@@ -40,6 +45,7 @@
     "name_ja": "兵庫県の祭り一覧（個人サイト）",
     "name_en": "Hyogo festival list (personal site)",
     "terms": "unstated",
+    "use": "facts_only",
     "attribution": null
   },
   "nagata-shrine": {
@@ -48,6 +54,7 @@
     "name_ja": "長田神社",
     "name_en": "Nagata Shrine",
     "terms": "unstated",
+    "use": "facts_only",
     "attribution": null
   },
   "yanagihara-ebisu": {
@@ -56,6 +63,7 @@
     "name_ja": "柳原蛭子神社",
     "name_en": "Yanagihara Ebisu Shrine",
     "terms": "unstated",
+    "use": "facts_only",
     "attribution": null
   },
   "nankinmachi": {
@@ -64,6 +72,7 @@
     "name_ja": "南京町商店街振興組合",
     "name_en": "Nankinmachi",
     "terms": "unstated",
+    "use": "facts_only",
     "attribution": null
   },
   "kobe-matsuri": {
@@ -72,6 +81,7 @@
     "name_ja": "神戸まつり",
     "name_en": "Kobe Festival",
     "terms": "unstated",
+    "use": "facts_only",
     "attribution": null
   },
   "walkerplus": {
@@ -79,6 +89,7 @@
     "name_ja": "ウォーカープラス",
     "name_en": "Walkerplus",
     "terms": "reserved",
+    "use": "not_allowed",
     "attribution": null
   },
   "other": {
@@ -86,6 +97,7 @@
     "name_ja": "その他のウェブページ",
     "name_en": "Other web page",
     "terms": "unstated",
+    "use": "facts_only",
     "attribution": null
   }
 }

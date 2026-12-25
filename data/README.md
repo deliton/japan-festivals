@@ -98,10 +98,12 @@ A Wikidata item is used only when its name equals the shrine's, it lies within 1
 
 ## Photos
 
+For Akashi and Kobe, in the public edition:
+
 | Entries of the calendar | Photos |
 | --- | --- |
 | 1 | Photo of the festival itself: 長田神社 節分祭・古式追儺式 |
-| 67 | Photo of the shrine or temple, the one above included |
-| 370 | None. They wait for an illustration |
+| 68 | Photo of the shrine or temple, the one above included |
+| 361 | None. They wait for an illustration |
 
-No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. Two photos found on Commons are held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in, and one of 湊川神社, because its page names no author.
+No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. One photo found on Commons is held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in.

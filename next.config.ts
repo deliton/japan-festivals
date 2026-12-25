@@ -15,6 +15,10 @@ const config: NextConfig = {
         source: "/data/:file(.*\\.gz)",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
+      {
+        source: "/photos/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800" }],
+      },
     ];
   },
   async redirects() {

@@ -57,6 +57,7 @@ jobs:
     env:
       DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
       NAMES: ${{ matrix.names }}
+      SCREENS_PATIENCE: "3"
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1

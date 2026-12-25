@@ -1,3 +1,4 @@
+import { weekendsAt } from "@/components/weekend/days";
 import { todayInJapan } from "@/lib/dates";
 import { all, database } from "@/lib/db";
 import { indexableEvents } from "@/lib/queries";
@@ -5,6 +6,7 @@ import { bothLanguages, eventPaths, type Paths } from "@/lib/site";
 import { coveredCities, coveredPrefectures, coveredWards } from "./areas";
 import { everySpan } from "./days";
 import { monthsWithEvents } from "./spans";
+import { weekendPaths } from "./weekend";
 
 interface SitePage {
   paths: Paths;
@@ -37,6 +39,10 @@ export function sitePages(): SitePage[] {
     ...FIXED.map((path) => ({ paths: bothLanguages(path) })),
     ...monthsWithEvents(everySpan(), todayInJapan()).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
     ...areaPages(),
+    ...weekendPaths().map((path) => ({
+      paths: bothLanguages(path),
+      checked: weekendsAt(todayInJapan()).since,
+    })),
     ...indexableEvents(database()).map((event) => ({ paths: eventPaths(event), checked: event.checked_on })),
   ];
 }

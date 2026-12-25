@@ -12,6 +12,7 @@ import {
   pageHeading,
   pageTitle,
 } from "@/components/areas/copy";
+import { MoreLink } from "@/components/areas/more-link";
 import { Trail } from "@/components/areas/trail";
 import { planYear } from "@/components/areas/year";
 import { YearChart } from "@/components/areas/year-chart";
@@ -19,10 +20,12 @@ import { EventGrid } from "@/components/event/event-grid";
 import { AppNote } from "@/components/home/app-note";
 import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
+import { WEEKEND } from "@/components/weekend/copy";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { dataYear, eventsIn, nextCards } from "../../../_data/area-events";
 import { byEvents, findPrefecture, type PrefectureAreas, prefectures } from "../../../_data/areas";
 import { pageMetadata } from "../../../_data/metadata";
+import { weekendPath } from "../../../_data/weekend";
 import { monthHref } from "../month-href";
 import { NotCovered } from "../not-covered";
 
@@ -80,6 +83,7 @@ function Covered({ prefecture, lang }: { prefecture: PrefectureAreas; lang: Lang
       </Section>
       <Section title={words.coming} more={{ href: list, label: words.list }}>
         {cards.length > 0 ? <EventGrid events={cards} lang={lang} today={today} /> : <p>{words.noneAhead}</p>}
+        <MoreLink href={`/${lang}${weekendPath(prefecture.path)}`} label={WEEKEND[lang].link} />
       </Section>
       <Section title={words.busyMonths}>
         <p>{busiestLine(events, lang)}</p>

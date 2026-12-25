@@ -46,8 +46,8 @@ struct LaunchOptions {
         #if DEBUG
             options.today = defaults.string(forKey: "today").flatMap { Day($0) }
             options.screen = defaults.string(forKey: "screen").flatMap(Screen.init)
-            options.event = defaults.object(forKey: "event").map { _ in defaults.integer(forKey: "event") }
-            options.scroll = defaults.object(forKey: "scroll").map { _ in defaults.double(forKey: "scroll") }
+            options.event = defaults.string(forKey: "event").flatMap { Int($0) }
+            options.scroll = defaults.string(forKey: "scroll").flatMap { Double($0) }
             options.day = defaults.string(forKey: "day").flatMap { Day($0) }
             options.places = defaults.string(forKey: "places").map(SavedPlace.list)
             options.showsAdFrames = defaults.object(forKey: "adFrames") == nil || defaults.bool(forKey: "adFrames")
@@ -61,7 +61,7 @@ struct LaunchOptions {
             options.language = defaults.string(forKey: "yoibiLanguage").flatMap(LanguageChoice.init)
             options.chips = (defaults.string(forKey: "chips") ?? "").split(separator: ",")
                 .compactMap { FilterChip.Preset(rawValue: String($0)) }
-            options.pick = defaults.object(forKey: "pick").map { _ in defaults.integer(forKey: "pick") }
+            options.pick = defaults.string(forKey: "pick").flatMap { Int($0) }
             options.showsJapan = defaults.bool(forKey: "japan")
             options.search = defaults.string(forKey: "search")
             options.skipsOnboarding = options.screen != nil || options.places != nil

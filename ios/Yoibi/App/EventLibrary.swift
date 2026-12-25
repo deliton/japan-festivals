@@ -50,7 +50,7 @@ actor EventLibrary {
 
     private func open() throws -> EventDatabase {
         if let database { return database }
-        let opened = try EventDatabase(url: try locate().prepare())
+        let opened = try EventDatabase(url: AppConfiguration.otherDatabase ?? locate().prepare())
         database = opened
         return opened
     }

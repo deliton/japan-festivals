@@ -50,7 +50,7 @@ final class AppModel {
         self.preferences = preferences
         store = AdFreeStore(product: AppConfiguration.adFreeProduct, isAlwaysOwned: options.isAdFree)
         today = options.today ?? Day(Date())
-        places = options.hasSamplePlaces ? SavedPlace.samples : options.skipsOnboarding ? [] : preferences.places
+        places = options.places ?? (options.skipsOnboarding ? [] : preferences.places)
         chips = preferences.chips
         sort = preferences.sort
         scope = preferences.scope
@@ -138,11 +138,15 @@ final class AppModel {
 }
 
 extension SavedPlace {
-    static let samples = [
-        SavedPlace(slot: .home, name: "明石", latitude: 34.6491, longitude: 134.9932),
-        SavedPlace(slot: .second, name: "三宮", latitude: 34.6946, longitude: 135.1955),
-        SavedPlace(slot: .third, name: "京都", latitude: 34.9858, longitude: 135.7588),
-    ]
+    static func list(_ text: String) -> [SavedPlace] {
+        zip(PlaceSlot.allCases, text.split(separator: ",")).compactMap { slot, entry in
+            let parts = entry.split(separator: ":")
+            guard parts.count == 3, let latitude = Double(parts[1]), let longitude = Double(parts[2]) else {
+                return nil
+            }
+            return SavedPlace(slot: slot, name: String(parts[0]), latitude: latitude, longitude: longitude)
+        }
+    }
 }
 
 extension LanguageChoice {

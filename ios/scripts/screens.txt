@@ -6,24 +6,24 @@ list-english|light|large|4|-screen list -yoibiLanguage en
 list-large-text|light|accessibility-extra-large|4|-screen list
 list-offline|light|large|4|-screen list -offline YES
 list-checking|light|large|4|-screen list -checking YES
-list-no-places|light|large|4|-screen list -noPlaces YES
+list-no-places|light|large|4|-screen list -places none
 list-quiet|light|large|4|-screen list -today 2027-03-01
 list-no-result|light|large|4|-screen list -today 2027-10-05 -chips fireworks,weekend,nearby
-event|light|large|4|-screen event -event 900001
-event-middle|light|large|4|-screen event -event 900001 -scroll 620
-event-below|light|large|4|-screen event -event 900001 -scroll 1300
-event-dark|dark|large|4|-screen event -event 900001
-event-large-text|light|accessibility-extra-large|4|-screen event -event 900001
-event-platinum|light|large|4|-screen event -event 900004
-event-fireworks|light|large|4|-screen event -event 900005
-event-month-only|light|large|4|-screen event -event 900006
-event-cancelled|light|large|4|-screen event -event 900007
+event|light|large|4|-screen event -event 900001 -database sample
+event-middle|light|large|4|-screen event -event 900001 -scroll 620 -database sample
+event-below|light|large|4|-screen event -event 900001 -scroll 1300 -database sample
+event-dark|dark|large|4|-screen event -event 900001 -database sample
+event-large-text|light|accessibility-extra-large|4|-screen event -event 900001 -database sample
+event-platinum|light|large|4|-screen event -event 900004 -database sample
+event-fireworks|light|large|4|-screen event -event 900005 -database sample
+event-month-only|light|large|4|-screen event -event 900006 -database sample
+event-cancelled|light|large|4|-screen event -event 900007 -database sample
 event-photo|light|large|12|-screen event -event 1205020270 -today 2027-01-02
 event-photo-credits|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
-event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en
-basis|light|large|5|-screen basis -event 900001
-platinum|light|large|5|-screen platinum -event 900004
-send|light|large|5|-screen send -event 900001 -photoSharing YES
+event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en -database sample
+basis|light|large|5|-screen basis -event 900001 -database sample
+platinum|light|large|5|-screen platinum -event 900004 -database sample
+send|light|large|5|-screen send -event 900001 -photoSharing YES -database sample
 report|light|large|12|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
 calendar|light|large|5|-screen calendar
 calendar-dark|dark|large|5|-screen calendar
@@ -37,8 +37,8 @@ legend|light|large|5|-screen legend
 map|light|large|14|-screen map
 map-japan|light|large|14|-screen map -japan YES
 map-japan-dark|dark|large|14|-screen map -japan YES
-map-pin|light|large|14|-screen map -pick 900001
-map-same-spot|light|large|14|-screen map -pick 900002
+map-pin|light|large|14|-screen map -pick 1349020270
+map-same-spot|light|large|14|-screen map -pick 900002 -database sample
 map-empty|light|large|14|-screen map -today 2027-12-20 -mapPeriod weekend
 map-offline|light|large|14|-screen map -offline YES
 map-denied|light|large|14|-screen map -locationDenied YES
@@ -58,5 +58,5 @@ bought|light|large|5|-screen removeAds -adFree YES
 about|light|large|4|-screen about
 about-below|light|large|4|-screen about -scroll 700
 credits|light|large|4|-screen credits
-credits-contact|light|large|4|-screen credits -contact removal@example.com
+credits-no-contact|light|large|4|-screen credits -contact none
 privacy|light|large|4|-screen privacy

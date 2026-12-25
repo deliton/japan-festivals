@@ -8,13 +8,10 @@ import zlib
 from pathlib import Path
 
 CHECKED = "2027-10-03"
-COUNTS = [2, 5, 10, 0, 1, 1, 2, 6, 38, 12, 23, 2, 0, 2, 6, 11, 25, 4, 2, 0, 0, 1, 2, 3, 1, 0, 2, 0, 0, 1, 1]
-AKASHI = (34.6491, 134.9932)
 MOTIFS = ["mikoshi", "danjiri", "futon_daiko", "lion_dance", "sea_procession", "lantern", "kagura", "general"]
 TOWNS = [("見本東町", "Mihon Higashimachi"), ("見本西町", "Mihon Nishimachi"), ("見本浜", "Mihonhama")]
 CITY = "99001"
 FAR_CITIES = ("99002", "99003")
-KANJI = "一二三四五六七八九"
 
 STORY = {
     "ja": {
@@ -97,28 +94,6 @@ class Sample:
     def past(self, event: int, days: list[str]) -> None:
         for day in days:
             self.add("past_date", event_id=event, year=int(day[:4]), main_day=day, state="held")
-
-
-def neighbourhood(sample: Sample) -> None:
-    index = 0
-    for day, count in enumerate(COUNTS, start=1):
-        for _ in range(count):
-            index += 1
-            digits = "".join(KANJI[int(digit) - 1] if digit != "0" else "〇" for digit in str(index))
-            angle, reach = index * 2.4, 0.012 + 0.0016 * (index % 90)
-            place = {
-                "lat": AKASHI[0] + abs(reach * ((angle * 7) % 2 - 0.4)),
-                "lon": AKASHI[1] + reach * 1.6 * ((angle * 3) % 2 - 1),
-                "precision": "town" if index % 7 == 0 else "point",
-            }
-            unsure = day in (1, 5, 6, 7, 22, 25) or index % 5 == 0
-            date = f"2027-10-{day:02d}"
-            state = "uncertain" if unsure else "expected"
-            sample.event(
-                (f"見本{digits}神社", f"Mihon No. {index} Shrine"),
-                {"start_date": date, "end_date": date, "month": 10, "state": state},
-                place,
-            )
 
 
 def confirmed(sample: Sample) -> None:
@@ -247,7 +222,7 @@ def main() -> None:
             name_ja=city[0],
             name_en=city[1],
         )
-    for fill in (detailed, platinum, confirmed, undated, cancelled, neighbourhood):
+    for fill in (detailed, platinum, confirmed, undated, cancelled):
         fill(sample)
     sample.db.execute("UPDATE meta SET value = ? WHERE key = 'updated_on'", (CHECKED,))
     sample.db.execute("UPDATE meta SET value = 'ios screens' WHERE key = 'synthetic'")

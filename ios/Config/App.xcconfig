@@ -1,7 +1,7 @@
 YOIBI_BUNDLE_ID = com.delitonjunior.Yoibi
 YOIBI_DATABASE = $(SRCROOT)/../db/yoibi.sqlite
 YOIBI_SERVER_HOST =
-YOIBI_CONTACT_EMAIL =
+YOIBI_CONTACT_EMAIL = deliton@sakurabit.net
 YOIBI_PHOTO_SHARING = NO
 YOIBI_AD_FREE_PRODUCT = $(YOIBI_BUNDLE_ID).adfree
 

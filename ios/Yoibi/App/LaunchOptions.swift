@@ -24,7 +24,7 @@ struct LaunchOptions {
     var event: Int?
     var scroll: Double?
     var day: Day?
-    var hasSamplePlaces = false
+    var places: [SavedPlace]?
     var showsAdFrames = false
     var isOffline = false
     var isChecking = false
@@ -48,7 +48,7 @@ struct LaunchOptions {
             options.event = defaults.object(forKey: "event").map { _ in defaults.integer(forKey: "event") }
             options.scroll = defaults.object(forKey: "scroll").map { _ in defaults.double(forKey: "scroll") }
             options.day = defaults.string(forKey: "day").flatMap { Day($0) }
-            options.hasSamplePlaces = defaults.bool(forKey: "samplePlaces") && !defaults.bool(forKey: "noPlaces")
+            options.places = defaults.string(forKey: "places").map(SavedPlace.list)
             options.showsAdFrames = defaults.object(forKey: "adFrames") == nil || defaults.bool(forKey: "adFrames")
             options.isOffline = defaults.bool(forKey: "offline")
             options.isChecking = defaults.bool(forKey: "checking")
@@ -62,20 +62,28 @@ struct LaunchOptions {
                 .compactMap { FilterChip.Preset(rawValue: String($0)) }
             options.pick = defaults.object(forKey: "pick").map { _ in defaults.integer(forKey: "pick") }
             options.showsJapan = defaults.bool(forKey: "japan")
-            options.skipsOnboarding = options.screen != nil || options.hasSamplePlaces
+            options.skipsOnboarding = options.screen != nil || options.places != nil
         #endif
         return options
     }
 }
 
 enum AppConfiguration {
+    static var otherDatabase: URL? {
+        #if DEBUG
+            UserDefaults.standard.string(forKey: "database").map { URL(fileURLWithPath: $0) }
+        #else
+            nil
+        #endif
+    }
+
     static var server: URL? {
         text("YoibiServerHost").flatMap { URL(string: "https://\($0)") }
     }
 
     static var contact: String? {
         #if DEBUG
-            if let sample = UserDefaults.standard.string(forKey: "contact") { return sample }
+            if UserDefaults.standard.string(forKey: "contact") == "none" { return nil }
         #endif
         return text("YoibiContactEmail")
     }

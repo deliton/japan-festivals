@@ -1,0 +1,68 @@
+Command line invocation:
+    <Xcode>/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=7D7CDB61-6EEF-4629-8913-C2EFD1F1DFA8 -derivedDataPath build/tour -only-testing Tour/Tour/testQuick
+
+2026-12-25 17:52:00.306581+0900 Tour-Runner[40528:812303] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 17:52:01.922.
+Test Suite 'Tour.xctest' started at 2026-12-25 17:52:01.922.
+Test Suite 'Tour' started at 2026-12-25 17:52:01.922.
+    t =      nans Suite Set Up
+2026-12-25 17:52:01.922896+0900 Tour-Runner[40528:812303] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+Test Case '-[Tour.Tour testQuick]' started.
+    t =     0.00s Start Test at 2026-12-25 17:52:01.925
+    t =     0.04s Set Up
+    t =     0.04s Open com.delitonjunior.Yoibi
+    t =     0.04s     Launch com.delitonjunior.Yoibi
+    t =     0.08s         Setting up automation session
+objc[40528]: Class UIAccessibilityLoaderWebShared is implemented in both <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107c58310) and <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1077b0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[40528]: Class AXSpringBoardUtilities is implemented in both <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardUIServices.axbundle/SpringBoardUIServices (0x22dea1ea0) and <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardFoundation.axbundle/SpringBoardFoundation (0x107cac438). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     7.36s Checking existence of `"はじめる" Button`
+    t =     7.40s Find the "はじめる" Button
+    t =     7.51s Checking existence of `"はじめる" Button`
+    t =     7.52s Find the "はじめる" Button
+    t =     7.55s Checking existence of `"はじめる" Button`
+    t =     7.55s Find the "はじめる" Button
+    t =     7.58s Checking existence of `"はじめる" Button`
+    t =     7.59s Find the "はじめる" Button
+    t =     7.62s Checking existence of `"はじめる" Button`
+    t =     7.62s Find the "はじめる" Button
+    t =     7.65s Checking existence of `"はじめる" Button`
+    t =     7.65s Find the "はじめる" Button
+    t =     7.68s Waiting 12.0s for "はじめる" Button to exist
+    t =     8.72s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
+    t =     8.72s         Checking existence of `"はじめる" Button`
+    t =     8.72s Tap "はじめる" Button[0.50, 0.50]
+    t =     8.72s     Find the "はじめる" Button
+    t =     8.73s     Check for interrupting elements affecting "はじめる" Button
+    t =     8.77s     Synthesize event
+    t =     8.78s         Find the "はじめる" Button
+    t =     8.78s         Find the "はじめる" Button
+    t =     8.79s         Find the "はじめる" Button
+    t =    14.10s Waiting 12.0s for "place-1" Button to exist
+    t =    15.14s     Checking `Expect predicate `existsNoRetry == 1` for object "place-1" Button`
+    t =    15.14s         Checking existence of `"place-1" Button`
+    t =    15.16s Tap "place-1" Button[0.50, 0.50]
+    t =    15.16s     Find the "place-1" Button
+    t =    15.17s     Check for interrupting elements affecting "place-1" Button
+    t =    15.21s     Synthesize event
+    t =    15.21s         Find the "place-1" Button
+    t =    15.22s         Find the "place-1" Button
+    t =    15.24s         Find the "place-1" Button
+    t =    18.05s Tear Down
+Test Case '-[Tour.Tour testQuick]' passed (18.376 seconds).
+Test Suite 'Tour' passed at 2026-12-25 17:52:20.302.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.376 (18.379) seconds
+Test Suite 'Tour.xctest' passed at 2026-12-25 17:52:20.303.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.376 (18.381) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 17:52:20.306.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.376 (18.384) seconds
+2026-12-25 17:52:20.591 xcodebuild[40509:812104] [MT] IDETestOperationsObserverDebug: 21.561 elapsed -- Testing started completed.
+2026-12-25 17:52:20.591 xcodebuild[40509:812104] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 17:52:20.591 xcodebuild[40509:812104] [MT] IDETestOperationsObserverDebug: 21.561 sec, +21.561 sec -- end
+
+Test session results, code coverage, and logs:
+	<worktree>/build/tour/Logs/Test/Test-Tour-2026.12.25_17-51-59-+0900.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

@@ -1,0 +1,26 @@
+.credits.credits {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.credits.credits h2 {
+  font-size: 1rem;
+}
+
+.credits ul {
+  margin-top: 0.75rem;
+}
+
+.credits li {
+  padding: 0.25rem 0;
+  break-inside: avoid;
+}
+
+@media (min-width: 60rem) {
+  .credits ul {
+    columns: 2;
+    column-gap: 3rem;
+  }
+}

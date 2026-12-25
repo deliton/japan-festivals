@@ -13,7 +13,15 @@ interface PrivacyCopy {
   draftText: string;
   short: Part;
   parts: readonly Part[];
-  operator: { title: string; runBy: string; contact: string; address: string; requests: string; since: string };
+  operator: {
+    title: string;
+    runBy: string;
+    contact: string;
+    address: string;
+    requests: string;
+    changes: string;
+    since: string;
+  };
 }
 
 const VERCEL_LOGS = "https://vercel.com/docs/logs/runtime#limits";
@@ -41,15 +49,15 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
         title: "マイ場所と現在地",
         text: [
           "選んだ場所（最大3つ）は、名前とおおよその位置を、お使いのブラウザに保存します（保存名は yoibi.places）。「マイ場所」の「消す」か、ブラウザのサイトデータの削除で消せます。",
-          "現在地は、ボタンを押し、ブラウザで許可したときだけ使います。受け取った位置は、保存する前にブラウザの中で小数点以下2桁（約1km）に丸めます。トップページのボタンで使った現在地は、そのタブを閉じるか、「マイ場所」で「現在地をやめる」を押すまで残ります（保存名は yoibi.here）。「マイ場所」で自宅に設定した現在地は、消すまで残ります。",
+          "現在地は、ボタンを押し、ブラウザで許可したときだけ使います。受け取った位置は、保存する前にブラウザの中で小数点以下2桁（約1km）に丸めます。トップページのボタンで使った現在地は、そのタブを閉じるか、「マイ場所」で「現在地をやめる」を押すか、場所を変えるまで残ります（保存名は yoibi.here）。「マイ場所」で自宅に設定した現在地は、消すまで残ります。",
           "場所を選ぶか現在地を使うと、近くの予定を出すために、トップページを開くたびに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも同じ位置が入り、開くとサイトに送られます。日本から離れた場所の位置は送りません。韓国など日本に近い場所の位置は、送られることがあります。位置はアドレスに入るので、ブラウザの履歴や、下に書いた通信の記録に残ることがあります。場所の名前は送りません。",
         ],
       },
       {
         title: "検索と地図",
         text: [
-          "検索した言葉と、選んだ絞り込みは、結果を出すためにサイトへ送られます。",
-          "地図の絵は OpenFreeMap から直接読み込みます。地図を開くと、IPアドレスと、読み込む地図の範囲が OpenFreeMap のサーバーに伝わります。この範囲には、選んだ場所や現在地のまわりが含まれます。",
+          "検索した言葉と、選んだ絞り込みは、結果を出すためにサイトへ送られます。どちらもアドレスに入るので、ブラウザの履歴や、下に書いた通信の記録に残ることがあります。",
+          "地図の絵は OpenFreeMap から直接読み込みます。地図を開くと、IPアドレスと、読み込む地図の範囲が OpenFreeMap のサーバーに伝わります。この範囲に、選んだ場所や現在地のまわりが含まれることがあります。地図の上の現在地ボタンで使った位置は、保存せず、サイトにも送りません。",
           "OpenFreeMap の説明では、通常の記録にIPアドレスは残さず、エラーの記録には残ることがあり、どちらも7日で消します。攻撃などを調べる間だけ残す記録は、長くて30日です。",
         ],
         links: [{ label: "OpenFreeMap のプライバシーの説明（英語）", href: OPENFREEMAP_PRIVACY }],
@@ -57,8 +65,8 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       {
         title: "写真と、ほかのサイト",
         text: [
-          "写真の多くは、ウィキメディアのサーバーから直接読み込みます。写真のあるページを開くと、IPアドレスがウィキメディアに伝わります。",
-          "「経路を見る」を押すと Google マップが開き、会場の位置が渡されます。押すまでは、Google には何も送りません。",
+          "写真は、ウィキメディアのサーバーから直接読み込みます。写真のあるページを開くと、IPアドレスがウィキメディアに伝わります。",
+          "「経路」か「地図で探す」を押すと Google マップが開き、会場の位置、または会場の名前と所在地が渡されます。押すまで、お使いのブラウザから Google には何も送りません。",
           "主催者などのサイトへのリンクを開いた先では、そのサイトの決まりが適用されます。",
         ],
         links: [{ label: "ウィキメディア財団のプライバシーポリシー（英語）", href: WIKIMEDIA_PRIVACY }],
@@ -66,9 +74,9 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       {
         title: "通信の記録",
         text: [
-          "サイトは、アメリカの会社 Vercel のサーバーで動かしています。開いたページのアドレス、時刻、ブラウザの種類などが、Vercel に記録されます。IPアドレスと、そこから分かるおおよその国と都市も Vercel に伝わります。情報はアメリカなど日本の外で扱われることがあります。",
+          "サイトは、アメリカの会社 Vercel のサーバーで動かしています。開いたページのアドレス、時刻、ブラウザの種類、IPアドレスなどが、Vercel に記録されます。IPアドレスからは、おおよその国と都市が分かります。情報はアメリカなど日本の外で扱われることがあります。",
           "この記録は、サイトを動かし、不具合や攻撃を調べるためだけに見ます。ほかの情報と組み合わせて、だれが見たかを調べることはしません。",
-          "Vercel の説明では、私たちが見られる記録は長くて30日で消えます。Vercel が自社のサービスを動かして守るために残す情報は、法律と契約の義務に必要な最短の期間とされていて、日数は書かれていません。",
+          "Vercel の説明では、私たちが見られる記録は長くて30日で消えます。Vercel が自社で残す情報は、必要な最短の期間とされていて、日数は書かれていません。",
         ],
         links: [
           { label: "Vercel の記録の保存期間（英語）", href: VERCEL_LOGS },
@@ -82,8 +90,9 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       contact: "連絡先：",
       address: "運営者の住所は、連絡先でおたずねいただければ、すぐにお答えします。",
       requests:
-        "アカウントがないので、通信の記録のどれがあなたのものか、私たちには分かりません。選んだ場所は、上に書いた方法でご自分で消せます。ご自分の情報についての質問、開示や削除の求め、苦情は、この連絡先で受け付けます。",
-      since: "この文書が有効になった日：",
+        "アカウントがないので、通信の記録のどれがあなたのものか、私たちには分かりません。選んだ場所は、上に書いた方法でご自分で消せます。ご自分の情報についての質問、開示や削除の求め、苦情は、この連絡先で受け付けます。いただいた連絡は、お返事と対応のためだけに使います。",
+      changes: "扱い方を変えるときは、変える前にこのページを書き換え、日付を新しくします。",
+      since: "この文書が有効になる日：",
     },
   },
   en: {
@@ -105,15 +114,15 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
         title: "Your places and your location",
         text: [
           "The places you choose, up to three, are saved in your browser with their name and rough position (under the name yoibi.places). Remove them with “Clear” in My places, or by deleting the site’s data in your browser.",
-          "Your current location is used only when you tap the button and allow it in your browser. Before it is saved, it is rounded inside your browser to two decimal places, about 1 km. A location used with the button on the home page is kept until you close the tab or press “Stop using it” in My places (under the name yoibi.here). One you set as Home in My places stays until you clear it.",
+          "Your current location is used only when you tap the button and allow it in your browser. Before it is saved, it is rounded inside your browser to two decimal places, about 1 km. A location used with the button on the home page is kept until you close the tab or press “Stop using it” or change a place in My places (under the name yoibi.here). One you set as Home in My places stays until you clear it.",
           "Once you choose a place or use your current location, the home page sends the rounded position to the site on every visit, to show what is near. The links to the list and the calendar carry it too, and it is sent when you open them. A position far from Japan is not sent. One close to Japan, such as in Korea, can be. Positions are part of the address, so they can stay in your browser history and in the connection records described below. The names of your places are not sent.",
         ],
       },
       {
         title: "Search and map",
         text: [
-          "The words you search for and the filters you choose are sent to the site to find results.",
-          "The map itself is loaded straight from OpenFreeMap. When you open it, OpenFreeMap’s servers see your IP address and which parts of the map you load. Those parts include the area around your places or your current location.",
+          "The words you search for and the filters you choose are sent to the site to find results. They are part of the address, so they can stay in your browser history and in the connection records described below.",
+          "The map itself is loaded straight from OpenFreeMap. When you open it, OpenFreeMap’s servers see your IP address and which parts of the map you load. Those parts can include the area around your places or your current location. A location used with the button on the map is not saved and not sent to the site.",
           "OpenFreeMap says that its normal logs hold no IP addresses, that its error logs may, and that it deletes both after 7 days. Logs kept while it looks into an attack last 30 days at most.",
         ],
         links: [{ label: "OpenFreeMap’s privacy policy", href: OPENFREEMAP_PRIVACY }],
@@ -121,8 +130,8 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       {
         title: "Photos and other sites",
         text: [
-          "Most photos are loaded straight from Wikimedia’s servers. When you open a page with one, Wikimedia sees your IP address.",
-          "Tapping directions opens Google Maps with the position of the venue. Nothing is sent to Google before you tap.",
+          "Photos are loaded straight from Wikimedia’s servers. When you open a page with one, Wikimedia sees your IP address.",
+          "“Directions” and “Find it on a map” open Google Maps with the position of the venue, or its name and address. Your browser sends nothing to Google before you tap.",
           "Links to organisers and other sites take you to pages with their own rules.",
         ],
         links: [{ label: "Wikimedia Foundation privacy policy", href: WIKIMEDIA_PRIVACY }],
@@ -130,9 +139,9 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       {
         title: "Connection records",
         text: [
-          "The site runs on the servers of Vercel, a company in the United States. Vercel records the address of each page you open, the time and the type of browser. It also receives your IP address and the rough country and city it points to. This information may be handled in the United States and other countries outside Japan.",
+          "The site runs on the servers of Vercel, a company in the United States. Vercel records the address of each page you open, the time, the type of browser, your IP address and similar details. An IP address points to a rough country and city. This information may be handled in the United States and other countries outside Japan.",
           "We look at these records only to run the site and to look into faults and attacks. We do not combine them with anything else to find out who visited.",
-          "Vercel’s documents say that the records we can see are gone after 30 days at the longest. For what it keeps itself to run and protect its service, Vercel promises the shortest time that its legal and contractual duties need, and gives no number of days.",
+          "Vercel’s documents say that the records we can see are gone after 30 days at the longest. For information it keeps itself, Vercel promises the minimum necessary period and gives no number of days.",
         ],
         links: [
           { label: "How long Vercel keeps these records", href: VERCEL_LOGS },
@@ -146,7 +155,8 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       contact: "Contact: ",
       address: "Ask at this contact for the operator’s address and we will tell you without delay.",
       requests:
-        "There are no accounts, so we cannot tell which connection records are yours. You can remove your places yourself, as described above. Send questions, requests to see or delete your information, and complaints to this contact.",
+        "There are no accounts, so we cannot tell which connection records are yours. You can remove your places yourself, as described above. Send questions, requests to see or delete your information, and complaints to this contact. We use your message only to answer it and act on it.",
+      changes: "If any of this changes, we will update this page and its date first.",
       since: "In force from: ",
     },
   },

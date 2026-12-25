@@ -93,9 +93,9 @@ struct FestivalRig {
     private func hangLanterns(on look: inout SceneLook) {
         let string = string
         for (index, lantern) in garland.lanterns.enumerated() {
-            let place = Double(index)
+            let (place, bone) = (Double(index), lantern.bone)
             let spot = Self.point(on: string, at: lantern.share)
-            look.poses[lantern.bone] = Pose(
+            look.poses[bone] = Pose(
                 across: (spot.x - lantern.across) / Self.lanternSize,
                 down: (spot.y + 3 - lantern.down) / Self.lanternSize,
                 turn: wave(1.9, place * 0.9, 4.5) + 13 * mood.gust
@@ -103,10 +103,10 @@ struct FestivalRig {
             let glowing = isStill ? 1 : Motion.clamp((time - 0.12 - abs(place - 4) * 0.1) / 0.16)
             let spark = glowing > 0 && glowing < 1 ? Motion.hash(Int(time * 24), index) : 1
             let breath = wave(2.7, place * 1.7)
-            look.glows["lantern:\(lantern.bone)"] = GlowLevel(
+            look.glows["lantern:\(bone)"] = GlowLevel(
                 level: glowing * (0.55 + 0.45 * spark) + 0.05 * breath + 0.25 * light.strength
             )
-            look.glows["halo:\(lantern.bone)"] = GlowLevel(level: glowing * (1 + 0.22 * breath + 0.8 * light.strength))
+            look.glows["halo:\(bone)"] = GlowLevel(level: glowing * (1 + 0.22 * breath + 0.8 * light.strength))
         }
     }
 

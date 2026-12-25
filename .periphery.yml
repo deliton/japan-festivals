@@ -1,0 +1,5 @@
+project: ios/Yoibi.xcodeproj
+schemes:
+  - Yoibi
+retain_swift_ui_previews: true
+strict: true

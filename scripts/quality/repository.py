@@ -15,6 +15,7 @@ CHECK_SETTINGS = (
     ".shellcheckrc",
     "ruff.toml",
     ".jscpd.json",
+    ".periphery.yml",
     ".oxlintrc.json",
     ".prettierrc.json",
     ".prettierignore",

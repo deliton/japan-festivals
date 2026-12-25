@@ -20,7 +20,7 @@ esac
 
 if ! xcodebuild build \
     -project Yoibi.xcodeproj -scheme Yoibi -derivedDataPath "build/$target" "${options[@]}" \
-    CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO YOIBI_DATABASE="$database" \
+    CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE="${INDEX_STORE:-NO}" YOIBI_DATABASE="$database" \
     >"build/$target.log" 2>&1; then
     { grep -E "(error|warning): " "build/$target.log" || true; } | sort -u | sed -n 1,150p
     tail -30 "build/$target.log"

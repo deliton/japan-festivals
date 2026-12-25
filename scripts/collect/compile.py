@@ -17,12 +17,14 @@ DATA = ROOT / "data"
 
 def with_newer(known: dict | None, fresh: dict) -> dict:
     looked = fresh["occurrences"][-1]["checked_on"]
-    later = {row["year"]: row for row in (known or fresh)["occurrences"] if row["checked_on"] > looked}
-    if not later:
-        return fresh
-    others = [row for row in fresh["occurrences"] if row["year"] not in later]
-    rows = [row for row in (known or fresh)["occurrences"] if row["year"] in later]
-    return fresh | {"occurrences": sorted([*others, *rows], key=lambda row: (row["year"], row["start"] or ""))}
+    later = [row for row in (known or fresh)["occurrences"] if row["checked_on"] > looked]
+    years = {row["year"] for row in later}
+    rows = [row for row in fresh["occurrences"] if row["year"] not in years] + later
+    return fresh | {"occurrences": sorted(rows, key=when)}
+
+
+def when(occurrence: dict) -> tuple[int, str]:
+    return occurrence["year"], occurrence["start"] or ""
 
 
 def write_town(code: str, done: Compiled, research: Path) -> None:

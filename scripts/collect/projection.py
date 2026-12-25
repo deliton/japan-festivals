@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from datetime import date
 
 import rules
-from evidence import HAPPENED, Edition, Evidence
+from evidence import Edition, Evidence
 from ledger import lasting_name
 
 NEXT_YEAR = 2027
@@ -150,21 +150,17 @@ def overlap(one: Edition, other: Edition) -> bool:
     return one.start <= other.end and other.start <= one.end
 
 
+def called_off(edition: Edition, editions: list[Edition]) -> bool:
+    return any(other.state == "cancelled" and overlap(edition, other) for other in editions)
+
+
 def this_year(evidence: Evidence, checked_on: str) -> list[dict]:
+    states = {"held": "confirmed", "announced": "confirmed", "cancelled": "cancelled"}
     official = [item for item in evidence.editions if item.year == NEXT_YEAR - 1 and item.official]
-    cancelled = [item for item in official if item.state == "cancelled"]
-    found: dict[date, Edition] = {item.start: item for item in cancelled}
-    for item in official:
-        known = found.get(item.start)
-        if item.state not in HAPPENED or any(overlap(item, other) for other in cancelled):
-            continue
-        if known is None or item.end > known.end:
-            found[item.start] = item
-    states = {"cancelled": "cancelled"}
-    return [
-        occurrence(item.start, item.end, states.get(item.state, "confirmed"), checked_on)
-        for _, item in sorted(found.items())
-    ]
+    known = [item for item in official if item.state in states]
+    shown = [item for item in known if item.state == "cancelled" or not called_off(item, known)]
+    longest = {item.start: item for item in sorted(shown, key=lambda item: (item.start, item.end))}
+    return [occurrence(item.start, item.end, states[item.state], checked_on) for item in longest.values()]
 
 
 def past(evidence: Evidence) -> list[dict]:

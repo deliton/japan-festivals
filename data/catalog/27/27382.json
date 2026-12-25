@@ -1,0 +1,535 @@
+{
+ "places": [
+  {
+   "id": 273820002,
+   "registry": null,
+   "name_ja": "顕証寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.505333,
+   "lon": 135.626194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11665130"
+  },
+  {
+   "id": 273820003,
+   "registry": null,
+   "name_ja": "一須何神社",
+   "name_reading": "いちすかじんじゃ",
+   "name_en": "Ichisuka Shrine",
+   "kind": "shrine",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.506808,
+   "lon": 135.625809,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11353282"
+  },
+  {
+   "id": 273820005,
+   "registry": null,
+   "name_ja": "鴨習太神社",
+   "name_reading": "かもならいたじんじゃ",
+   "name_en": "Kamonaraita Shrine",
+   "kind": "shrine",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.480271,
+   "lon": 135.619595,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11675603"
+  },
+  {
+   "id": 273820006,
+   "registry": null,
+   "name_ja": "河南町内各地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273820008,
+   "registry": null,
+   "name_ja": "白木山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273820009,
+   "registry": null,
+   "name_ja": "近つ飛鳥風土記の丘・近つ飛鳥博物館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273820010,
+   "registry": null,
+   "name_ja": "河南町役場西側多目的広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273820001,
+   "place": 273820006,
+   "name_ja": "河南町 だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/1_1/aki/6731.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/1_1/aki/6731.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/machisozobu/norinshokokankoka/gyomuannai/2/6/348.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/1_1/sonota/7482.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202610kouhou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820002,
+   "place": 273820003,
+   "name_ja": "一須何神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SAT:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/一須何神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/1_1/aki/6731.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820003,
+   "place": 273820005,
+   "name_ja": "鴨習太神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鴨習太神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820005,
+   "place": 273820002,
+   "name_ja": "顕証寺 八朔法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八朔法要",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/顕証寺%20(大阪府河南町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820006,
+   "place": 273820008,
+   "name_ja": "かなん桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kanan.osaka.jp/soshiki/machisozobu/norinshokokankoka/oshirase/8315.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:3:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-28",
+     "end": "2026-03-28",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-03-27",
+     "end": "2027-03-27",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-03-30",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/machisozobu/norinshokokankoka/oshirase/8315.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/1_1/haru/7048.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202405ko.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820007,
+   "place": 273820009,
+   "name_ja": "うめまつり（近つ飛鳥風土記の丘）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "W:2:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-21",
+     "end": "2026-02-22",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-27",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202602kouhou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/o180010/kyoikusomu/news/274-5.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820008,
+   "place": 273820009,
+   "name_ja": "古墳時代まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202405ko.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273820009,
+   "place": 273820010,
+   "name_ja": "河南町町制施行70周年記念だんじりパレード",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/oshirase/8543.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/oshirase/8543.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanan-town",
+     "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202610kouhou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

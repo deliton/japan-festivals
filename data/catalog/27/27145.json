@@ -1,0 +1,2035 @@
+{
+ "places": [
+  {
+   "id": 271450001,
+   "registry": null,
+   "name_ja": "美多彌神社",
+   "name_reading": "みたみじんじゃ",
+   "name_en": "Mitami Shrine",
+   "kind": "shrine",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.475155,
+   "lon": 135.4856,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q276831"
+  },
+  {
+   "id": 271450002,
+   "registry": null,
+   "name_ja": "多治速比売神社",
+   "name_reading": "たじはやひめじんじゃ",
+   "name_en": "Tajihayahime Shrine",
+   "kind": "shrine",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.502123,
+   "lon": 135.497838,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11430889"
+  },
+  {
+   "id": 271450003,
+   "registry": null,
+   "name_ja": "感応寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.474306,
+   "lon": 135.521611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11494936"
+  },
+  {
+   "id": 271450005,
+   "registry": null,
+   "name_ja": "観音院",
+   "name_reading": null,
+   "name_en": "Kannon'-in Temple",
+   "kind": "temple",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.499389,
+   "lon": 135.538444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11630659"
+  },
+  {
+   "id": 271450007,
+   "registry": null,
+   "name_ja": "来迎寺",
+   "name_reading": null,
+   "name_en": "Raikō-ji Temple",
+   "kind": "temple",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.503028,
+   "lon": 135.486444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65271220"
+  },
+  {
+   "id": 271450008,
+   "registry": null,
+   "name_ja": "櫻井神社",
+   "name_reading": "さくらいじんじゃ",
+   "name_en": "Sakurai Shrine",
+   "kind": "shrine",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": "片蔵",
+   "town_en": "Katakura",
+   "lat": 34.485111,
+   "lon": 135.50627,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11537864"
+  },
+  {
+   "id": 271450014,
+   "registry": null,
+   "name_ja": "西原公園グラウンドと南区役所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.49158,
+   "lon": 135.486501,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271450016,
+   "registry": null,
+   "name_ja": "御池台小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.4655,
+   "lon": 135.503167,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428190"
+  },
+  {
+   "id": 271450017,
+   "registry": null,
+   "name_ja": "泉北高倉小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.493435,
+   "lon": 135.526062,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q82715934"
+  },
+  {
+   "id": 271450018,
+   "registry": null,
+   "name_ja": "庭代台自治会館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450019,
+   "registry": null,
+   "name_ja": "竹城台小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.496185,
+   "lon": 135.502411,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428246"
+  },
+  {
+   "id": 271450020,
+   "registry": null,
+   "name_ja": "原山ひかり小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.483578,
+   "lon": 135.497284,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q82715939"
+  },
+  {
+   "id": 271450021,
+   "registry": null,
+   "name_ja": "三原台小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.501194,
+   "lon": 135.519889,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428135"
+  },
+  {
+   "id": 271450022,
+   "registry": null,
+   "name_ja": "福泉中央小学校",
+   "name_reading": null,
+   "name_en": "Fukuizumi Chūō Elementary School",
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.496917,
+   "lon": 135.483306,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428240"
+  },
+  {
+   "id": 271450023,
+   "registry": null,
+   "name_ja": "宮山台小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.503185,
+   "lon": 135.495712,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428180"
+  },
+  {
+   "id": 271450024,
+   "registry": null,
+   "name_ja": "若松台小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.491833,
+   "lon": 135.506833,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428258"
+  },
+  {
+   "id": 271450025,
+   "registry": null,
+   "name_ja": "若松台校区地域会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450026,
+   "registry": null,
+   "name_ja": "槇塚台小学校",
+   "name_reading": null,
+   "name_en": "Makitsukadai Elementary School",
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.482861,
+   "lon": 135.52725,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428212"
+  },
+  {
+   "id": 271450027,
+   "registry": null,
+   "name_ja": "はるみ小学校",
+   "name_reading": null,
+   "name_en": "Harumi Elementary School",
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.490972,
+   "lon": 135.53125,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428131"
+  },
+  {
+   "id": 271450028,
+   "registry": null,
+   "name_ja": "城山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450029,
+   "registry": null,
+   "name_ja": "西原公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450030,
+   "registry": null,
+   "name_ja": "青少年の家グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450031,
+   "registry": null,
+   "name_ja": "美木多上公園と美木多校区地域会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450033,
+   "registry": null,
+   "name_ja": "大阪健康福祉短期大学 堺・泉ヶ丘キャンパス",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271450034,
+   "registry": null,
+   "name_ja": "新檜尾公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27145",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271450001,
+   "place": 271450008,
+   "name_ja": "櫻井神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "NS:10:5",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/桜井神社_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450002,
+   "place": 271450002,
+   "name_ja": "多治速比売神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "NS:10:5",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多治速比売神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450003,
+   "place": 271450001,
+   "name_ja": "美多彌神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "W:10:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美多彌神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450004,
+   "place": 271450014,
+   "name_ja": "南区ふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/df_.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/75912220230809095810194.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r810/081030_04.files/1030_04.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450006,
+   "place": 271450003,
+   "name_ja": "感応寺 万灯供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "万灯供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450007,
+   "place": 271450008,
+   "name_ja": "えびす（櫻井神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450008,
+   "place": 271450002,
+   "name_ja": "とんど焼き（多治速比売神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450009,
+   "place": 271450002,
+   "name_ja": "古武道奉納（多治速比売神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450011,
+   "place": 271450002,
+   "name_ja": "節分祭（多治速比売神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多治速比売神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450012,
+   "place": 271450005,
+   "name_ja": "千日祭（観音院）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-10",
+     "end": "2027-08-10",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/観音院_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450013,
+   "place": 271450005,
+   "name_ja": "星祭会（観音院）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/観音院_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450014,
+   "place": 271450005,
+   "name_ja": "初午祭（観音院）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/観音院_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450015,
+   "place": 271450005,
+   "name_ja": "花祭（観音院）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/観音院_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450016,
+   "place": 271450007,
+   "name_ja": "千日詣法要（来迎寺）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/来迎寺_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450017,
+   "place": 271450016,
+   "name_ja": "御池ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450018,
+   "place": 271450017,
+   "name_ja": "たかくらふれあい秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450019,
+   "place": 271450018,
+   "name_ja": "ふるさと庭代台秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450020,
+   "place": 271450018,
+   "name_ja": "ふるさと庭代台こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450021,
+   "place": 271450019,
+   "name_ja": "たけしろパワーフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450022,
+   "place": 271450020,
+   "name_ja": "原山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-17",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450023,
+   "place": 271450021,
+   "name_ja": "みはらふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450024,
+   "place": 271450022,
+   "name_ja": "ふくふくまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450025,
+   "place": 271450023,
+   "name_ja": "宮山台フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450026,
+   "place": 271450024,
+   "name_ja": "若松台フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450027,
+   "place": 271450025,
+   "name_ja": "若松台サマーフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450028,
+   "place": 271450026,
+   "name_ja": "槇塚夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450029,
+   "place": 271450027,
+   "name_ja": "晴美まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-22",
+     "end": "2026-09-22",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450030,
+   "place": 271450028,
+   "name_ja": "城山台ふるさと夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450031,
+   "place": 271450029,
+   "name_ja": "ももふく夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450032,
+   "place": 271450030,
+   "name_ja": "上神谷サマーフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450033,
+   "place": 271450031,
+   "name_ja": "美木多夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450035,
+   "place": 271450033,
+   "name_ja": "たかにしDEけんぷくふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-15",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271450036,
+   "place": 271450034,
+   "name_ja": "秋の公園まつり（新檜尾台）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

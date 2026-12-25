@@ -11,6 +11,8 @@ WIDEST = 1280
 
 
 def widths_of(copy: dict, rules: dict) -> list[int]:
+    if copy.get("small"):
+        return [min(rules["widths"])]
     return [*rules["widths"], rules["wide"]] if "wide" in copy else rules["widths"]
 
 
@@ -53,7 +55,7 @@ def size_of(content: bytes) -> dict[str, int]:
 
 def fits(size: dict[str, int], copy: dict, widest: int) -> bool:
     width, height = copy.get("width") or 0, copy.get("height") or 0
-    if widest == WIDEST:
+    if widest == WIDEST or copy.get("small"):
         return size == {"width": width, "height": height}
     if widest > WIDEST and size != copy.get("wide"):
         return False
@@ -67,6 +69,8 @@ def copy_errors(name: str, content: bytes, copy: dict | None, image: dict | None
     errors = []
     if copy.get("page_url") != image.get("page_url"):
         errors.append(f"{name}: made from another page than the one its row credits, make the copy again")
+    if copy.get("small") and image.get("kind") != "place":
+        errors.append(f"{name}: only a photo of a place may have the small size alone, make the copy again")
     if not fits(size_of(content), copy, int(name.rsplit("-", 1)[1].removesuffix(".webp"))):
         errors.append(f"{name}: data/media/copies gives another size")
     return errors

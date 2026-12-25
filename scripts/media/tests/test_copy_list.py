@@ -5,7 +5,7 @@ from importlib.util import find_spec
 from pathlib import Path
 from unittest import mock
 
-from copy_list import copy_all, copy_path, widen
+from copy_list import copy_all, copy_path, widen, widths_for
 from region import read, write
 from take_down import take_down
 
@@ -71,6 +71,23 @@ class CopyTest(unittest.TestCase):
         self.assertEqual(self.files(), ["1-1280.webp", "1-640.webp"])
         self.assertEqual(list(self.listed()), ["1"])
         self.assertIn("public/photos/27/2-640.webp", found["files"])
+
+    def test_a_photo_of_a_place_may_have_only_the_small_size(self):
+        def make_small(root, code, image):
+            size = self.make(root, code, image)
+            copy_path(root, code, image["id"], 1280).unlink()
+            return size | {"width": 640, "small": True}
+
+        self.assertEqual((widths_for("place"), widths_for("event")), ((640,), (640, 1280)))
+        self.rows(row(1))
+        copy_all("27", make_small, self.root)
+        self.copy()
+        self.assertEqual((self.files(), self.made), (["1-640.webp"], [1]))
+        with self.assertRaises(ValueError):
+            widen("27", ["1"], make_small, self.root)
+        self.rows(row(1, "event"))
+        self.copy()
+        self.assertEqual(self.files(), ["1-1280.webp", "1-640.webp"])
 
     def test_two_pictures_that_swap_numbers_are_copied_again(self):
         self.copy()

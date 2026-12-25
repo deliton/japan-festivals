@@ -174,6 +174,8 @@ class TreeTests(unittest.TestCase):
             tree.with_copy(picture | {"changes": "明るく"}, "27", size)["changes"], "明るく, 縮小 / Resized"
         )
         self.assertEqual(tree.with_copy(picture, "27", None), picture)
+        small = tree.with_copy(picture, "27", size | {"small": True})
+        self.assertEqual(small["url"], "/photos/27/271270001-640.webp")
 
     def test_an_english_name_fills_only_what_is_empty(self):
         with tempfile.TemporaryDirectory() as folder:

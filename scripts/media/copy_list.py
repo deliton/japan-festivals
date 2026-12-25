@@ -9,6 +9,7 @@ from region import ROOT, read, write
 FOLDER = Path("public") / "photos"
 WIDTHS = (640, 1280)
 WIDE = 1920
+SMALL = min(WIDTHS)
 Maker = Callable[[Path, str, dict], dict[str, int]]
 
 
@@ -44,7 +45,13 @@ def forget(root: Path, code: str, number: int) -> list[str]:
     return [file.relative_to(root).as_posix() for file in changed]
 
 
+def widths_for(kind: str) -> tuple[int, ...]:
+    return (SMALL,) if kind == "place" else WIDTHS
+
+
 def widths_of(copy: dict) -> tuple[int, ...]:
+    if copy.get("small"):
+        return (SMALL,)
     return (*WIDTHS, WIDE) if "wide" in copy else WIDTHS
 
 
@@ -57,6 +64,7 @@ def still_right(root: Path, code: str, images: dict[str, dict]) -> dict[str, dic
         for number, copy in listed.items()
         if number in images
         and copy.get("page_url") == images[number]["page_url"]
+        and not (copy.get("small") and images[number]["kind"] != "place")
         and {f"{number}-{width}.webp" for width in widths_of(copy)} <= in_folder
     }
 
@@ -66,6 +74,8 @@ def widen(code: str, numbers: list[str], make_wide: Maker, root: Path = ROOT) ->
     images, listed = images_of(root, code), read(listed_at)
     if unknown := sorted(set(numbers) - images.keys() | set(numbers) - listed.keys()):
         raise ValueError(f"no light copy to widen: {unknown}")
+    if small := [number for number in numbers if listed[number].get("small")]:
+        raise ValueError(f"only the small size is kept: {small}")
     for number in numbers:
         listed[number]["wide"] = make_wide(root, code, images[number])
         write(listed_at, listed)

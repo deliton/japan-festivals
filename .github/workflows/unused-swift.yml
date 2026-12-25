@@ -5,6 +5,9 @@ on:
     paths:
       - ios/**
       - .periphery.yml
+      - scripts/data/build.py
+      - scripts/quality/settings.py
+      - scripts/quality/tools.py
       - scripts/quality/unused_swift.py
       - .github/workflows/unused-swift.yml
 

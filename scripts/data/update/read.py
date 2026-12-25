@@ -155,10 +155,10 @@ def says_something(text: str, year: int) -> bool:
 def without_others_paused(lines: list[Line], keys: list[str], ours: dict[int, list[tuple[int, int]]]) -> list[Line]:
     heard, paused = [], 0
     for at, line in enumerate(lines):
-        text = without_paused(line.text, keys)
-        if line.kind == "heading" and (not paused or line.level <= paused):
+        text = line.text if at in ours else without_paused(line.text, keys)
+        if line.kind == "heading" and (at in ours or not paused or line.level <= paused):
             paused = line.level if text != line.text else 0
-        heard.append(replace(line, text="" if paused and at not in ours else text))
+        heard.append(replace(line, text=text.replace("休止", "") if paused else text))
     return heard
 
 

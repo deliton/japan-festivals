@@ -1,4 +1,5 @@
 import SwiftUI
+import YoibiCore
 
 struct HeroView: View {
     let model: OnboardingModel
@@ -6,6 +7,7 @@ struct HeroView: View {
     let height: Double
     let isRunning: Bool
 
+    @Environment(\.language) private var language
     @Environment(\.accessibilityReduceMotion) private var isStill
 
     var body: some View {
@@ -18,7 +20,7 @@ struct HeroView: View {
                     Canvas(opaque: true) { context, size in
                         var layer = context
                         layer.scaleBy(x: scale, y: scale)
-                        painter.drawHero(in: layer, crop: crop(size))
+                        FrameMeter.time { painter.drawHero(in: layer, crop: crop(size)) }
                     }
                 }
             }
@@ -29,7 +31,7 @@ struct HeroView: View {
         .gesture(SpatialTapGesture().onEnded { ignite(at: $0.location) })
         .overlay(alignment: .bottomTrailing) { label }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(model.copy.illustration))
+        .accessibilityLabel(caption)
     }
 
     private func ignite(at location: CGPoint) {
@@ -60,14 +62,16 @@ struct HeroView: View {
         }
     }
 
+    private var caption: String { language("イラスト", "Illustration") }
+
     private func crop(_ size: CGSize) -> Double {
         model.hasCrossed ? 0 : max(0, FestivalStage.size.height - size.height / scale)
     }
 
     private var label: some View {
-        Text(model.copy.illustration)
-            .font(.system(size: 12, weight: .bold))
-            .foregroundStyle(Ink.night.color())
+        Text(caption)
+            .font(.caption.weight(.bold))
+            .foregroundStyle(Color.night)
             .padding(.horizontal, 6)
             .frame(minHeight: 18)
             .background(.white, in: .rect(cornerRadius: 5))

@@ -1,0 +1,219 @@
+import SwiftUI
+import YoibiCore
+
+struct CalendarFooter: View {
+    @Environment(\.language) private var language
+    let plan: MonthPlan
+    let planner: CalendarPlanner?
+    @Binding var selection: CalendarSelection?
+    let open: (Day) -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if !plan.undated.isEmpty { undatedStrip }
+            if selection == nil, let sentence {
+                Text(sentence).font(.subheadline).lineSpacing(4).foregroundStyle(Color.inkSecondary)
+            }
+            switch selection {
+            case .day(let day):
+                if let planner { DaySection(day: day, planner: planner, open: open) }
+            case .undated:
+                ForEach(plan.undated) { DayRow(ranked: $0, today: plan.month.first) }
+            case nil: EmptyView()
+            }
+        }
+        .padding(.horizontal, 16)
+    }
+
+    private var undatedStrip: some View {
+        Button {
+            selection = selection == .undated ? nil : .undated
+        } label: {
+            HStack(spacing: 8) {
+                YoibiIcon(.monthOnly, size: 20)
+                Text(
+                    language(
+                        "\(plan.month.month)月・日にち未定 \(plan.undated.count)件",
+                        "\(plan.undated.count) in \(EventText.months[plan.month.month - 1]), day not set"
+                    )
+                )
+                .multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+                YoibiIcon(.chevronRight, size: 18)
+            }
+            .font(.subheadline.weight(.bold)).foregroundStyle(Color.warningText)
+            .padding(.horizontal, 14).padding(.vertical, 8).frame(minHeight: 48)
+            .overlay {
+                RoundedRectangle(cornerRadius: 10)
+                    .strokeBorder(Color.warningLine, style: StrokeStyle(lineWidth: 1.5, dash: [4, 3]))
+            }
+            .contentShape(.rect)
+        }
+        .buttonStyle(PressableStyle())
+    }
+
+    private var sentence: String? {
+        let month = EventText(language: language, today: plan.month.first).month(plan.month)
+        guard plan.total > 0 else { return language("\(month)の予定はありません。", "There are no events in \(month).") }
+        let busy = plan.cells.filter { $0.hasEvents }
+        guard plan.total == 1, plan.undated.isEmpty, let cell = busy.first else { return nil }
+        let day = EventText(language: language, today: plan.month.first)
+        let base = language(
+            "\(month)の予定は、\(cell.day.day)日(\(day.weekday(cell.day)))の1件だけです。",
+            "The only event in \(month) is on \(day.day(cell.day))."
+        )
+        return cell.isAllUncertain ? base + language("日程は未確認です。", " Its date is not confirmed.") : base
+    }
+}
+
+struct DaySection: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.language) private var language
+    let day: Day
+    let planner: CalendarPlanner
+    let open: (Day) -> Void
+    @State private var showsAll = false
+    private static let shown = 5
+
+    private var text: EventText { EventText(language: language, today: day) }
+
+    var body: some View {
+        let events = planner.events(on: day)
+        let count = events.filter { $0.event.state != .cancelled }.count
+        VStack(spacing: 10) {
+            heading(count)
+            if events.isEmpty { empty }
+            ForEach(showsAll ? events : Array(events.prefix(Self.shown))) { DayRow(ranked: $0, today: day) }
+            if !showsAll, events.count > Self.shown {
+                Button(
+                    language("ほか\(events.count - Self.shown)件を表示", "Show \(events.count - Self.shown) more")
+                ) { showsAll = true }
+                .buttonStyle(SecondaryButtonStyle())
+            }
+            if count >= Self.shown { AdSlot(size: .strip).padding(.top, 8) }
+        }
+        .padding(.top, 10)
+        .onChange(of: day) { showsAll = false }
+    }
+
+    private func heading(_ count: Int) -> some View {
+        HStack(spacing: 8) {
+            step(.chevronLeft, language("前の予定がある日", "Previous day with events"), -1)
+            VStack(spacing: 0) {
+                Text(text.day(day)).font(.zenBlack(20)).accessibilityAddTraits(.isHeader)
+                Text(text.count(count)).font(.footnote).foregroundStyle(Color.inkSecondary)
+            }
+            .foregroundStyle(Color.ink).frame(maxWidth: .infinity)
+            step(.chevronRight, language("次の予定がある日", "Next day with events"), 1)
+        }
+    }
+
+    private func step(_ icon: YoibiIcon.Name, _ title: String, _ direction: Int) -> some View {
+        let target = planner.nextDay(after: day, step: direction)
+        return RoundIconButton(icon: icon, title: title) { if let target { open(target) } }
+            .disabled(target == nil).opacity(target == nil ? 0.4 : 1)
+    }
+
+    @ViewBuilder private var empty: some View {
+        if let next = planner.nextDay(after: day, step: 1) {
+            let count = planner.events(on: next).count
+            Text(
+                language(
+                    "この日の予定はありません。次は\(text.day(next))で、\(count)件あります。",
+                    "Nothing on this day. The next is \(text.day(next)), with \(text.count(count))."
+                )
+            )
+            .font(.subheadline).lineSpacing(4).multilineTextAlignment(.center).foregroundStyle(Color.ink)
+            Button(language("\(text.shortDay(next))を開く", "Open \(text.shortDay(next))")) { open(next) }
+                .buttonStyle(SecondaryButtonStyle())
+        } else {
+            Text(language("この日の予定はありません。", "Nothing on this day.")).font(.subheadline)
+        }
+    }
+}
+
+struct DayRow: View {
+    @Environment(\.language) private var language
+    @Environment(\.isLargeText) private var isLargeText
+    let ranked: RankedEvent
+    let today: Day
+
+    private var event: EventSummary { ranked.event }
+
+    var body: some View {
+        NavigationLink(value: Route.event(event.eventID)) {
+            AdaptiveStack(spacing: 12) {
+                EventThumb(event: event, size: 72, fillsWidth: isLargeText)
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(alignment: .top, spacing: 6) {
+                        YoibiIcon(YoibiIcon.Name(event.type), size: 16).foregroundStyle(event.type.color)
+                            .padding(.top, 3)
+                        Text(EventText(language: language, today: today).name(event)).font(.zenBlack(15))
+                    }
+                    FlowLayout(spacing: 6) {
+                        StatusPill(state: event.state, isSmall: true)
+                        if let nearest = ranked.nearest { DistanceLabel(nearest: nearest, today: today) }
+                    }
+                    .font(.footnote).foregroundStyle(Color.inkSecondary)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                if event.isPlatinum {
+                    PlatinumMark(size: 20).accessibilityElement()
+                        .accessibilityLabel(language("プラチナ", "Platinum"))
+                }
+            }
+            .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
+            .padding(10)
+            .background(Color.surface, in: .rect(cornerRadius: 16))
+            .contentShape(.rect(cornerRadius: 16))
+        }
+        .buttonStyle(PressableStyle())
+    }
+}
+
+struct LegendSheet: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.language) private var language
+
+    var body: some View {
+        SheetScaffold(title: language("カレンダーの見かた", "How to read the calendar")) {
+            VStack(alignment: .leading, spacing: 8) {
+                row(language("消灯：予定なし", "Unlit: no events")) { Lantern(level: 0) }
+                row(language("1〜2件", "1–2 events")) { Lantern(level: 1) }
+                row(language("3〜9件", "3–9 events")) { Lantern(level: 2) }
+                row(language("10〜29件", "10–29 events")) { Lantern(level: 3) }
+                row(language("30件以上", "30 events or more")) { Lantern(level: 4) }
+                row(language("輪郭だけ：その日はすべて日程未確認", "Outline only: every date that day is unconfirmed")) {
+                    Lantern(level: 0, isOutline: true)
+                }
+                row(language("数字の下の点：日程確定が1件以上", "Dot under the number: at least one confirmed date")) {
+                    Circle().fill(Color.nightConfirmed).frame(width: 5, height: 5)
+                }
+                row(language("開いた花：花火あり", "Burst: fireworks")) {
+                    YoibiIcon(.fireworks, size: 20).foregroundStyle(Color.nightFireworks)
+                }
+                row(language("プラチナあり（全国）", "Platinum event (all Japan)")) {
+                    Image(decorative: "platinum").resizable().frame(width: 24, height: 24)
+                }
+                row(language("祝日。日曜は左端の列", "National holiday. Sundays are the first column")) {
+                    Text(language("祝", "H")).font(.system(size: 15, weight: .bold)).foregroundStyle(Color.holiday)
+                }
+            }
+            Text(note).font(.footnote).lineSpacing(3).foregroundStyle(Color.inkSecondary)
+        }
+    }
+
+    private var note: String {
+        model.scope == .near
+            ? language("灯りの高さは、設定した場所の近くの件数です。", "The height of the light is the number of events near your places.")
+            : language("灯りの高さは、全国の件数です。", "The height of the light is the number of events in all Japan.")
+    }
+
+    private func row(_ text: String, @ViewBuilder mark: () -> some View) -> some View {
+        HStack(spacing: 14) {
+            mark().padding(.horizontal, 10).frame(width: 56, height: 48)
+                .background(Color.night, in: .rect(cornerRadius: 10)).accessibilityHidden(true)
+            Text(text).font(.subheadline)
+        }
+    }
+}

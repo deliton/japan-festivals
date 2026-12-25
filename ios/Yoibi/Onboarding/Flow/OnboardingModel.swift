@@ -1,84 +1,86 @@
 import Observation
 import SwiftUI
+import YoibiCore
 
 @MainActor
 @Observable
 final class OnboardingModel {
+    enum Answer {
+        case none
+        case failed
+        case found([PlaceResult])
+    }
+
     struct Comet {
         let start: Double
         let place: Int
         let origin: CGPoint
     }
 
-    static let crossing = 1.1
+    private static let crossing = 1.1
+    private static let pause = Duration.milliseconds(300)
 
     private(set) var hasCrossed = false
-    private(set) var places: [OnboardingPlace?] = [nil, nil, nil]
+    private(set) var places: [PlaceSlot: PlaceResult] = [:]
+    private(set) var labels: [PlaceSlot: String] = [:]
     private(set) var isLocating = false
-    private(set) var isLocationOff = false
-    private(set) var searched: Int?
+    private(set) var locationProblem: PlaceError?
+    private(set) var searched: PlaceSlot?
     private(set) var landings = 0
-    var language: OnboardingLanguage
 
     @ObservationIgnored var clock = SceneClock()
-    @ObservationIgnored var festival = FestivalStage.show
-    @ObservationIgnored var town = TownState.show(arrival: .infinity, origin: .zero)
+    @ObservationIgnored var scale = 1.0
+    @ObservationIgnored var startCentre = CGPoint(x: 195, y: 768)
+    @ObservationIgnored var rowCentres: [PlaceSlot: CGPoint] = [:]
+    @ObservationIgnored private(set) var festival = FestivalStage.show
+    @ObservationIgnored private(set) var town = TownState.show(arrival: .infinity, origin: .zero)
     @ObservationIgnored private(set) var townState = TownState()
     @ObservationIgnored private(set) var crossed = Double.infinity
     @ObservationIgnored private(set) var comets: [Comet] = []
-    @ObservationIgnored var startCentre = CGPoint(x: 195, y: 768)
-    @ObservationIgnored var rowCentres = [CGPoint(x: 42, y: 290), CGPoint(x: 42, y: 420), CGPoint(x: 42, y: 500)]
-    @ObservationIgnored private var search: Task<Void, Never>?
+    @ObservationIgnored private var locating: Task<Void, Never>?
 
-    private let finder: any OnboardingPlaceFinding
-    private let onFinish: (OnboardingResult) -> Void
+    private let services: OnboardingServices
+    private let onFinish: @MainActor (OnboardingOutcome) -> Void
 
-    init(
-        language: OnboardingLanguage, finder: any OnboardingPlaceFinding,
-        onFinish: @escaping (OnboardingResult) -> Void
-    ) {
-        self.language = language
-        self.finder = finder
+    init(services: OnboardingServices, onFinish: @MainActor @escaping (OnboardingOutcome) -> Void) {
+        self.services = services
         self.onFinish = onFinish
     }
-
-    var copy: OnboardingCopy { .text(language) }
 
     func cross(isStill: Bool) {
         guard !hasCrossed else { return }
         crossed = clock.now
         townState.arrival = crossed + Self.crossing
-        town = TownState.show(arrival: townState.arrival, origin: startCentre)
+        town = TownState.show(arrival: townState.arrival, origin: onStage(startCentre))
         withAnimation(isStill ? .easeInOut(duration: 0.25) : .timingCurve(0.5, 0, 0.15, 1, duration: 0.62)) {
             hasCrossed = true
         }
     }
 
-    func locate() {
+    func locate(in language: Language) {
         guard !isLocating else { return }
         townState.locating = clock.now
         townState.denied = nil
         withAnimation(.snappy) {
             isLocating = true
-            isLocationOff = false
+            locationProblem = nil
         }
-        search = Task {
-            let found = try? await finder.currentPlace(in: language)
-            guard !Task.isCancelled, isLocating else { return }
-            if let found {
-                choose(found, for: 0)
-            } else {
-                refuse()
+        locating = Task {
+            do {
+                let found = try await services.locator.currentPlace(language: language)
+                guard !Task.isCancelled else { return }
+                choose(found, for: .home)
+            } catch {
+                guard !Task.isCancelled else { return }
+                refuse(error as? PlaceError ?? .unavailable)
             }
         }
     }
 
-    func openSearch(_ place: Int) {
-        search?.cancel()
-        townState.locating = nil
-        isLocating = false
+    func openSearch(_ slot: PlaceSlot) {
+        stopLocating()
         withAnimation(.smooth(duration: 0.3)) {
-            searched = place
+            searched = slot
         }
     }
 
@@ -88,45 +90,70 @@ final class OnboardingModel {
         }
     }
 
-    func matches(_ text: String) async -> [OnboardingPlace] {
-        await finder.places(matching: text, in: language)
+    func matches(_ text: String, in language: Language) async -> Answer {
+        let query = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !query.isEmpty else { return .none }
+        do {
+            try await Task.sleep(for: Self.pause)
+            return .found(try await services.places.places(matching: query, language: language))
+        } catch {
+            return .failed
+        }
     }
 
-    func choose(_ place: OnboardingPlace, for index: Int) {
+    func choose(_ place: PlaceResult, for slot: PlaceSlot) {
         closeSearch()
-        celebrate(index)
+        stopLocating()
+        celebrate(slot)
         withAnimation(.snappy) {
-            places[index] = place
-            isLocating = false
-            isLocationOff = isLocationOff && index != 0
+            places[slot] = place
+            locationProblem = slot == .home ? nil : locationProblem
         }
         landings += 1
     }
 
-    func finish() {
-        search?.cancel()
-        onFinish(OnboardingResult(language: language, places: places))
+    func rename(_ slot: PlaceSlot, to name: String) {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        labels[slot] = trimmed.isEmpty ? nil : String(trimmed.prefix(20))
     }
 
-    private func refuse() {
+    func finish() {
+        stopLocating()
+        let saved = PlaceSlot.allCases.compactMap { slot in
+            places[slot]?.saved(in: slot, label: labels[slot])
+        }
+        onFinish(OnboardingOutcome(places: saved))
+    }
+
+    private func stopLocating() {
+        locating?.cancel()
         townState.locating = nil
+        isLocating = false
+    }
+
+    private func refuse(_ problem: PlaceError) {
         townState.denied = clock.now
         withAnimation(.snappy) {
-            isLocating = false
-            isLocationOff = true
+            stopLocating()
+            locationProblem = problem
         }
     }
 
-    private func celebrate(_ index: Int) {
+    private func onStage(_ point: CGPoint) -> CGPoint {
+        CGPoint(x: point.x / scale, y: point.y / scale)
+    }
+
+    private func celebrate(_ slot: PlaceSlot) {
         let now = clock.now
-        townState.locating = nil
-        townState.denied = index == 0 ? nil : townState.denied
+        let index = slot.rawValue - 1
+        townState.denied = slot == .home ? nil : townState.denied
         townState.placed[index] = now
         let origin = townState.walks.last?.goal ?? 0
         townState.walks.append(
             .init(start: now + TownState.spark + 0.12, origin: origin, goal: TownState.foxStops[index])
         )
-        comets = comets.suffix(3) + [Comet(start: now, place: index, origin: rowCentres[index])]
+        let row = rowCentres[slot].map(onStage) ?? CGPoint(x: 42, y: 300)
+        comets = comets.suffix(3) + [Comet(start: now, place: index, origin: row)]
         let colours: [ShellColours] = [.coral, .sky, .gold]
         let spot = Spot(TownState.sky.x, TownState.sky.y, 27)
         _ = town.add(

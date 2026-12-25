@@ -46,7 +46,7 @@ struct BrandMark: View {
                 ArtShape(
                     source: OnboardingArt.shared.wordmark[index], canvas: CGRect(x: -2, y: -2, width: 292, height: 104)
                 )
-                .fill(Ink.night.color())
+                .fill(Color.ink)
                 .offset(x: isShown || !isDot ? 0 : 7, y: isShown ? 0 : isDot ? -15 : 5)
                 .opacity(isShown ? 1 : 0)
                 .animation(

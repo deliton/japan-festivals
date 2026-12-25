@@ -1,0 +1,21 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A1B2C3D4E5F6000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Tour.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F6000000000002 = {isa = PBXFileSystemSynchronizedRootGroup; path = Tour; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000003 = {isa = PBXGroup; children = (A1B2C3D4E5F6000000000002, A1B2C3D4E5F6000000000004); sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000004 = {isa = PBXGroup; children = (A1B2C3D4E5F6000000000001); name = Products; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1B2C3D4E5F6000000000006 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1B2C3D4E5F6000000000007 = {isa = PBXNativeTarget; buildConfigurationList = A1B2C3D4E5F6000000000009; buildPhases = (A1B2C3D4E5F6000000000005, A1B2C3D4E5F6000000000006); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A1B2C3D4E5F6000000000002); name = Tour; productName = Tour; productReference = A1B2C3D4E5F6000000000001; productType = "com.apple.product-type.bundle.ui-testing"; };
+		A1B2C3D4E5F6000000000008 = {isa = PBXProject; attributes = {LastUpgradeCheck = 1640; }; buildConfigurationList = A1B2C3D4E5F6000000000010; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = A1B2C3D4E5F6000000000003; productRefGroup = A1B2C3D4E5F6000000000004; projectDirPath = ""; projectRoot = ""; targets = (A1B2C3D4E5F6000000000007); };
+		A1B2C3D4E5F6000000000009 = {isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E5F6000000000011); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+		A1B2C3D4E5F6000000000010 = {isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E5F6000000000012); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+		A1B2C3D4E5F6000000000011 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = demo.tour; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
+		A1B2C3D4E5F6000000000012 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.0; ONLY_ACTIVE_ARCH = YES; ENABLE_TESTABILITY = YES; }; name = Debug; };
+	};
+	rootObject = A1B2C3D4E5F6000000000008;
+}

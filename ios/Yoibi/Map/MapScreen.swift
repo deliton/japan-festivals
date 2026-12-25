@@ -1,0 +1,223 @@
+import CoreLocation
+import SwiftUI
+import YoibiCore
+
+struct MapScreen: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.language) private var language
+    @State private var path: [Route] = []
+    @State private var period = MapPeriod.all
+    @State private var grouping: MapGrouping?
+    @State private var picked: [EventSummary] = []
+    @State private var isEmptyHere = false
+    @State private var move: MapMove?
+    @State private var isLocating = false
+
+    var body: some View {
+        RoutedStack(path: $path) {
+            EventMap(
+                grouping: grouping, places: model.places, today: model.today, move: move, isLocating: isLocating,
+                picked: $picked, isEmptyHere: $isEmptyHere
+            )
+            .ignoresSafeArea(edges: .top)
+            .overlay(alignment: .top) { top }
+            .overlay(alignment: .bottom) { bottom }
+            .overlay { if isEmptyHere, picked.isEmpty, grouping != nil { emptyCard } }
+            .toolbar(.hidden, for: .navigationBar)
+        }
+        .task(id: request, compute)
+        .sheet(isPresented: showsList) {
+            SameSpotSheet(events: picked, today: model.today) { path.append(.event($0)) }
+        }
+        .onAppear {
+            if let requested = model.options.mapPeriod { period = requested }
+            if model.options.showsJapan { move = MapMove(target: .japan) }
+        }
+    }
+
+    private var top: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ChipBar(isWrapping: false) { path.append(.chips) }
+            MapBanner().padding(.horizontal, 16)
+        }
+        .padding(.top, 6)
+    }
+
+    private var bottom: some View {
+        VStack(alignment: .trailing, spacing: 12) {
+            if picked.count != 1 {
+                VStack(spacing: 8) {
+                    if !model.places.isEmpty {
+                        RoundIconButton(icon: .pin, title: language("登録した場所へ移動", "Go to my places")) {
+                            move = MapMove(target: .places)
+                        }
+                    }
+                    RoundIconButton(icon: .locate, title: language("現在地", "Current location"), action: locate)
+                }
+            }
+            if picked.count == 1, let event = picked.first { PinCard(event: event) }
+            PeriodBar(period: $period)
+        }
+        .padding(.horizontal, 16).padding(.bottom, 12)
+    }
+
+    private var emptyCard: some View {
+        VStack(spacing: 14) {
+            Text(language("この範囲にはありません", "Nothing in this area")).font(.zenBlack(20))
+            Button {
+                move = MapMove(target: .wider)
+            } label: {
+                IconLabel(icon: .minus, text: language("地図を広げる", "Zoom out"))
+            }
+            .buttonStyle(PrimaryButtonStyle())
+        }
+        .foregroundStyle(Color.ink)
+        .padding(.horizontal, 20).padding(.vertical, 24)
+        .background(Color.surface, in: .rect(cornerRadius: 16))
+        .padding(.horizontal, 32)
+    }
+
+    private var showsList: Binding<Bool> {
+        Binding {
+            picked.count > 1
+        } set: {
+            if !$0 { picked = [] }
+        }
+    }
+
+    private var request: MapRequest {
+        var filter = model.activeFilter
+        if let days = period.period { filter.period = days }
+        return MapRequest(snapshot: model.snapshot, filter: filter, places: model.places, today: model.today)
+    }
+
+    @Sendable private func compute() async {
+        guard model.snapshot != nil else { return }
+        let made = await request.grouping()
+        guard !Task.isCancelled else { return }
+        picked = []
+        grouping = made
+        if let pick = model.options.pick, let event = model.events.first(where: { $0.eventID == pick }) {
+            move = MapMove(target: .event(event))
+        }
+    }
+
+    private func locate() {
+        isLocating = true
+        Task {
+            do {
+                _ = try await model.finder.currentPlace(language: language)
+                model.isLocationDenied = false
+                move = MapMove(target: .user)
+            } catch {
+                model.isLocationDenied = error as? PlaceError == .denied
+            }
+        }
+    }
+}
+
+struct MapRequest: Hashable, Sendable {
+    let snapshot: EventSnapshot?
+    let filter: EventFilter
+    let places: [SavedPlace]
+    let today: Day
+
+    func grouping() async -> MapGrouping {
+        MapGrouping(
+            events: EventFeed.upcoming(snapshot?.events ?? [], filter: filter, places: places, today: today)
+        )
+    }
+}
+
+enum MapPeriod: String, CaseIterable, Identifiable {
+    case weekend
+    case month
+    case all
+
+    var id: String { rawValue }
+
+    var period: Period? {
+        switch self {
+        case .weekend: .weekend
+        case .month: .month
+        case .all: nil
+        }
+    }
+
+    func title(_ language: Language) -> String {
+        switch self {
+        case .weekend: language("今週末", "This weekend")
+        case .month: language("今月", "This month")
+        case .all: language("すべて", "All")
+        }
+    }
+}
+
+struct PeriodBar: View {
+    @Environment(\.language) private var language
+    @Binding var period: MapPeriod
+
+    var body: some View {
+        HStack(spacing: 2) {
+            ForEach(MapPeriod.allCases) { option in
+                let isOn = option == period
+                Button {
+                    period = option
+                } label: {
+                    Text(option.title(language)).font(.footnote.weight(.bold))
+                        .foregroundStyle(isOn ? Color.onInk : Color.ink)
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                        .background(isOn ? Color.ink : Color.clear, in: .rect(cornerRadius: 10))
+                        .contentShape(.rect)
+                }
+                .buttonStyle(PressableStyle())
+                .accessibilityAddTraits(isOn ? .isSelected : [])
+            }
+        }
+        .padding(4)
+        .background(Color.surface, in: .rect(cornerRadius: 14))
+    }
+}
+
+struct MapBanner: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.language) private var language
+
+    var body: some View {
+        if !model.isOnline {
+            banner(
+                .offline,
+                language(
+                    "オフラインです。地図の背景は表示できないことがありますが、予定は一覧で見られます。",
+                    "You are offline. The map may be blank, but the list still works."
+                )
+            )
+        } else if model.isLocationDenied {
+            HStack(alignment: .top, spacing: 10) {
+                YoibiIcon(.locate, size: 20)
+                LocationProblem(problem: .denied)
+            }
+            .modifier(BannerFrame())
+        } else if model.isChecking || model.phase == .loading {
+            banner(.map, language("最新の情報を確認中", "Checking for updates"))
+        } else if model.phase == .failed {
+            banner(.map, language("予定を読み込めませんでした。", "The events could not be loaded."))
+        }
+    }
+
+    private func banner(_ icon: YoibiIcon.Name, _ text: String) -> some View {
+        HStack(alignment: .top, spacing: 10) {
+            YoibiIcon(icon, size: 20)
+            Text(text).font(.subheadline).lineSpacing(4)
+        }
+        .modifier(BannerFrame())
+    }
+}
+
+struct BannerFrame: ViewModifier {
+    func body(content: Content) -> some View {
+        content.foregroundStyle(Color.ink)
+            .padding(14).frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color.surface, in: .rect(cornerRadius: 14))
+    }
+}

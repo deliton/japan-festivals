@@ -1,23 +1,24 @@
 import SwiftUI
+import YoibiCore
 
 struct PlacesPanel: View {
     let model: OnboardingModel
 
-    @ScaledMetric(relativeTo: .title) private var titleSize = 28
+    @Environment(\.language) private var language
     @Environment(\.accessibilityReduceMotion) private var isStill
     @State private var hasArrived = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             arriving(0, title)
-            if model.isLocationOff {
-                LocationOffNotice(copy: model.copy)
+            if let problem = model.locationProblem {
+                LocationNotice(problem: problem)
                     .transition(.offset(y: -10).combined(with: .opacity))
             }
-            ForEach(0..<3, id: \.self) { index in
-                arriving(index + 1, PlaceCard(model: model, index: index))
+            ForEach(PlaceSlot.allCases) { slot in
+                arriving(slot.rawValue, PlaceCard(model: model, slot: slot))
             }
-            arriving(4, Text(model.copy.saved).font(.footnote).foregroundStyle(Palette.quiet))
+            arriving(4, note)
             Spacer(minLength: 8)
             arriving(5, actions)
         }
@@ -26,22 +27,28 @@ struct PlacesPanel: View {
     }
 
     private var title: some View {
-        Text(model.copy.question)
-            .font(.system(size: titleSize, weight: .black))
-            .lineSpacing(6)
+        Text(language("よく行く場所を\n教えてください", "Which places matter to you?"))
+            .font(.zenBlack(28))
+            .lineSpacing(4)
+            .fixedSize(horizontal: false, vertical: true)
             .accessibilityAddTraits(.isHeader)
+    }
+
+    private var note: some View {
+        Text(language("場所はこのiPhoneに保存されます", "Your places are saved on this iPhone"))
+            .font(.footnote)
+            .foregroundStyle(Color.inkSecondary)
     }
 
     private var actions: some View {
         VStack(spacing: 8) {
-            Button(model.copy.seeEvents, action: model.finish)
-                .buttonStyle(MainButtonStyle())
-                .accessibilityIdentifier("onboarding.finish")
+            Button(language("一覧を見る", "See events"), action: model.finish)
+                .buttonStyle(PrimaryButtonStyle())
             Button(action: model.finish) {
-                Text(model.copy.later).font(.headline).frame(maxWidth: .infinity, minHeight: 44)
+                Text(language("あとで", "Later"))
+                    .font(.headline).frame(maxWidth: .infinity, minHeight: 44).contentShape(.rect)
             }
-            .buttonStyle(.plain)
-            .accessibilityIdentifier("onboarding.later")
+            .buttonStyle(PressableStyle())
         }
     }
 
@@ -55,29 +62,5 @@ struct PlacesPanel: View {
                 isStill ? nil : .timingCurve(0.2, 0.9, 0.25, 1, duration: 0.62).delay(0.12 + Double(order) * 0.045),
                 value: hasArrived
             )
-    }
-}
-
-struct LocationOffNotice: View {
-    let copy: OnboardingCopy
-
-    @Environment(\.openURL) private var openURL
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(copy.locationOff).font(.subheadline).fixedSize(horizontal: false, vertical: true)
-            Button {
-                if let settings = URL(string: UIApplication.openSettingsURLString) {
-                    openURL(settings)
-                }
-            } label: {
-                Text(copy.openSettings).font(.subheadline.bold()).underline().frame(minHeight: 44)
-            }
-            .buttonStyle(.plain)
-            .accessibilityIdentifier("onboarding.openSettings")
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(EdgeInsets(top: 12, leading: 14, bottom: 12, trailing: 14))
-        .background(Palette.soft, in: .rect(cornerRadius: 10))
     }
 }

@@ -1,39 +1,64 @@
 import SwiftUI
+import YoibiCore
 
 struct SearchPanel: View {
     let model: OnboardingModel
-    let index: Int
+    let slot: PlaceSlot
 
+    @Environment(\.language) private var language
     @State private var text = ""
-    @State private var places: [OnboardingPlace] = []
+    @State private var answer = OnboardingModel.Answer.none
     @FocusState private var isTyping: Bool
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             bar
-            Text(model.copy.searches[index])
+            Text(title)
                 .font(.footnote.bold())
-                .foregroundStyle(Palette.quiet)
+                .foregroundStyle(Color.inkSecondary)
                 .accessibilityAddTraits(.isHeader)
             ScrollView {
-                LazyVStack(spacing: 0) {
-                    ForEach(Array(places.enumerated()), id: \.element.id) { order, place in
-                        SearchHit(place: place, order: order) {
-                            model.choose(place, for: index)
-                        }
-                    }
-                }
+                results.frame(maxWidth: .infinity, alignment: .leading)
             }
             .scrollDismissesKeyboard(.interactively)
         }
         .padding(.horizontal, 16)
         .padding(.top, 10)
-        .background(Palette.page.ignoresSafeArea())
+        .background(Color.ground.ignoresSafeArea())
         .onAppear { isTyping = true }
         .task(id: text) {
-            let found = await model.matches(text)
+            let found = await model.matches(text, in: language)
             guard !Task.isCancelled else { return }
-            places = found
+            answer = found
+        }
+    }
+
+    private var title: String {
+        switch slot {
+        case .home: language("自宅を検索", "Search for home")
+        case .second: language("場所2を検索", "Search for place 2")
+        case .third: language("場所3を検索", "Search for place 3")
+        }
+    }
+
+    @ViewBuilder private var results: some View {
+        switch answer {
+        case .none:
+            Text(language("駅・市区町村・郵便番号", "Station, city or postcode"))
+                .font(.subheadline).foregroundStyle(Color.inkSecondary)
+        case .failed:
+            Text(language("検索できませんでした。接続を確認してください。", "Search is not available. Check your connection."))
+                .font(.subheadline)
+        case .found(let places) where places.isEmpty:
+            Text(language("見つかりませんでした。", "Nothing found.")).font(.subheadline)
+        case .found(let places):
+            LazyVStack(spacing: 0) {
+                ForEach(Array(places.enumerated()), id: \.element.id) { order, place in
+                    SearchHit(place: place, order: order) {
+                        model.choose(place, for: slot)
+                    }
+                }
+            }
         }
     }
 
@@ -41,25 +66,25 @@ struct SearchPanel: View {
         HStack(spacing: 8) {
             HStack(spacing: 8) {
                 LineIcon(name: "search", size: 18)
-                TextField(model.copy.searches[index], text: $text)
+                TextField(title, text: $text)
                     .focused($isTyping)
                     .autocorrectionDisabled()
-                    .accessibilityIdentifier("onboarding.search.field")
+                    .submitLabel(.search)
             }
             .padding(.horizontal, 12)
             .frame(minHeight: 44)
-            .background(Palette.soft, in: .rect(cornerRadius: 12))
+            .background(Color.sunk, in: .rect(cornerRadius: 12))
             Button(action: model.closeSearch) {
-                Text(model.copy.cancel).font(.subheadline.bold()).frame(minHeight: 44)
+                Text(language("キャンセル", "Cancel"))
+                    .font(.subheadline.bold()).frame(minHeight: 44).contentShape(.rect)
             }
-            .buttonStyle(.plain)
-            .accessibilityIdentifier("onboarding.search.cancel")
+            .buttonStyle(PressableStyle())
         }
     }
 }
 
 private struct SearchHit: View {
-    let place: OnboardingPlace
+    let place: PlaceResult
     let order: Int
     let onChoose: () -> Void
 
@@ -73,20 +98,23 @@ private struct SearchHit: View {
                     .offset(y: isShown ? 0 : -9)
                 VStack(alignment: .leading, spacing: 0) {
                     Text(place.name).font(.body.bold())
-                    Text(place.area).font(.footnote).foregroundStyle(Palette.quiet)
+                    if !place.area.isEmpty {
+                        Text(place.area).font(.footnote).foregroundStyle(Color.inkSecondary)
+                    }
                 }
-                Spacer()
+                .multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
             }
+            .padding(.vertical, 6)
             .frame(minHeight: 56)
             .contentShape(.rect)
-            .overlay(alignment: .bottom) { Palette.line.frame(height: 1) }
+            .overlay(alignment: .bottom) { Color.hairline.frame(height: 1) }
         }
-        .buttonStyle(.plain)
+        .buttonStyle(PressableStyle())
         .offset(y: isShown ? 0 : 14)
         .opacity(isShown ? 1 : 0)
         .animation(isStill ? nil : .spring(duration: 0.34, bounce: 0.3).delay(Double(order) * 0.032), value: hasArrived)
         .onAppear { hasArrived = true }
-        .accessibilityIdentifier("onboarding.search.result.\(order)")
     }
 
     private var isShown: Bool { isStill || hasArrived }

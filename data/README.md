@@ -28,12 +28,15 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 | `not_allowed` | Its terms forbid reproduction, as in Walkerplus and Jorudan | Nothing, not even a fact or a link |
 
 - `terms` is the licence, or `reserved` or `unstated`. Read the terms of a site before adding it. When they forbid reproduction, it is `not_allowed`.
-- `match` is the domain of the source and counts for its subdomains. The page of each source has to be on it, and a page of a listed site cannot be called `other`. `other` is for a site not listed here, and is `facts_only`.
-- When a festival has one `facts_only` source, `highlight_ja` and any field beyond name, date and place stay empty, even with an open source beside it. Put what the open source says in `facts`, with its name.
+- `match` is the domain of the source and counts for its subdomains, with or without `www.`. The page of each source has to be on it, and a page of a listed site cannot be called `other`. `other` is for a site not listed here, and is `facts_only`.
+- When a festival has one `facts_only` source, `highlight_ja` and any other field with words of the page stay empty, even with an open source beside it. Put what the open source says in `facts`, with its name.
+- `type`, `has_fireworks`, `category`, `scale` and `motif` are our own sorting. Take them from the name, the kind of place or an open source, never from the words of a `facts_only` page. The check cannot see where they came from.
+- A text on such a festival needs its facts in `media/facts/`, with their open source.
+- A row of `links/` to a `facts_only` page holds no words, only the address and codes.
 - `facts`, the statements of `platinum` and the facts our own texts are written from come from `open` sources only.
 - A photo from a `facts_only` site needs the written permission of its owner.
 
-`python3 scripts/quality/run.py repository` checks all of this.
+`python3 scripts/quality/run.py repository` checks all the rest of this.
 
 The numbers below are for both editions together, on 25 December 2026.
 

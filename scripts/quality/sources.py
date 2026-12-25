@@ -6,8 +6,12 @@ TERMS_WITHOUT_LICENCE = ("reserved", "unstated")
 USES = ("open", "facts_only", "not_allowed")
 LINK = re.compile(r"https?://[^\s/]+\.[^\s]+")
 CODE = re.compile(r"[A-Za-z0-9_:+-]*")
-LONGEST_NAME = 60
+DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
+DAYS = ("start", "end", "alternative_start", "alternative_end", "day", "checked_on")
 LINKS = ("official_url", "url")
+LONGEST_NAME = {"ja": 30, "reading": 60, "en": 60}
+MORE_THAN_A_NAME = re.compile(r"[。、\n]|[！？].|\d時|\d[:：]\d\d")
+NO_SITE = "other"
 NAMES = ("name_ja", "name_reading", "name_en", "title_ja", "title_en", "address_ja", "town_ja", "town_en")
 FACT_FIELDS = {
     "event": {
@@ -55,8 +59,11 @@ def use_errors(name: str, source: dict, config: dict) -> list[str]:
     errors = []
     if use == "open" and not is_open(source.get("terms"), config):
         errors.append(f"source {name}: use is open, but its terms are no open licence")
-    if use != "facts_only" and not re.fullmatch(r"([a-z0-9-]+\.)+[a-z0-9-]+", source.get("match") or ""):
-        errors.append(f"source {name}: use is {use}, so match must be its domain, in small letters")
+    if name == NO_SITE:
+        if use != "facts_only" or source.get("match"):
+            errors.append(f"source {name}: it stands for sites not listed, so it is facts_only and has no match")
+    elif not re.fullmatch(r"([a-z0-9-]+\.)+[a-z0-9-]+", source.get("match") or ""):
+        errors.append(f"source {name}: match must be its domain, in small letters")
     return errors
 
 
@@ -68,12 +75,14 @@ def source_errors(sources: dict[str, dict], config: dict) -> list[str]:
     ]
 
 
+def domain(source: dict) -> str:
+    return (source.get("match") or "").removeprefix("www.")
+
+
 def owner_of(url: str | None, sources: dict[str, dict]) -> str | None:
     host = (urlsplit(url or "").hostname or "").lower()
-    owners = [
-        name for name, source in sources.items() if source.get("match") and f".{host}".endswith(f".{source['match']}")
-    ]
-    return max(owners, key=lambda name: len(sources[name]["match"]), default=None)
+    owners = [name for name, source in sources.items() if domain(source) and f".{host}".endswith(f".{domain(source)}")]
+    return max(owners, key=lambda name: len(domain(sources[name])), default=None)
 
 
 def use_of(name: str | None, sources: dict[str, dict]) -> str | None:
@@ -93,13 +102,16 @@ def strings(content: dict | list | str | float | None) -> Iterator[str]:
 
 
 def banned_errors(where: str, content: dict | list, sources: dict[str, dict]) -> list[str]:
-    banned = {name: source["match"] for name, source in sources.items() if source.get("use") == "not_allowed"}
     text = "\n".join(unquote(value).lower() for value in strings(content))
-    return [
-        f"{where}: names {domain}, and nothing from source {name} may be here, not even a fact"
-        for name, domain in banned.items()
-        if domain and re.search(rf"(?<![\w-]){re.escape(domain)}(?![\w-])", text)
-    ]
+    errors = []
+    for name, source in sources.items():
+        if source.get("use") != "not_allowed":
+            continue
+        marks = {mark.lower() for mark in (name, domain(source), source.get("name_ja"), source.get("name_en")) if mark}
+        found = [mark for mark in sorted(marks) if re.search(rf"(?<![a-z0-9-]){re.escape(mark)}(?![a-z0-9-])", text)]
+        if found:
+            errors.append(f"{where}: names {found[-1]}, and nothing from source {name} may be here, not even a fact")
+    return errors
 
 
 def link_errors(item: dict, sources: dict[str, dict]) -> list[str]:
@@ -135,11 +147,12 @@ def filled(row: dict, kind: str) -> list[str]:
 
 
 def is_sentence(key: str, value: object) -> bool:
-    if not isinstance(value, str) or key in LINKS:
+    if not isinstance(value, str):
         return False
     if key in NAMES:
-        return len(value) > LONGEST_NAME or re.search(r"[。！？\n]", value) is not None
-    return not CODE.fullmatch(value)
+        return len(value) > LONGEST_NAME[key.rsplit("_", 1)[1]] or MORE_THAN_A_NAME.search(value) is not None
+    shape = LINK if key in LINKS else DAY if key in DAYS else CODE
+    return value != "" and not shape.fullmatch(value)
 
 
 def sentences(row: dict, kind: str) -> list[str]:
@@ -151,8 +164,33 @@ def only_facts_errors(event: dict, place: dict) -> list[str]:
     errors = []
     for kind, row in [("event", event), ("place", place), *inside]:
         errors += [f"{kind}.{key} is more than the name, the date and the place" for key in filled(row, kind)]
-        errors += [f"{kind}.{key} is a sentence" for key in sentences(row, kind)]
+        errors += [f"{kind}.{key} holds more than its field is for" for key in sentences(row, kind)]
     return errors
+
+
+def lookup_errors(row: dict, sources: dict[str, dict]) -> list[str]:
+    names = {row.get("source"), owner_of(row.get("url"), sources)} - {None}
+    if all(use_of(name, sources) == "open" for name in names) and names:
+        return []
+    return [
+        f"link {row.get('id')}: {key} holds words, and its source has no open licence"
+        for key, value in row.items()
+        if is_sentence(key, value)
+    ]
+
+
+def unused_place_errors(events: list[dict], places: dict[int, dict]) -> list[str]:
+    used = {event.get("place") for event in events}
+    return [
+        f"place {number}: {key} is more than its name and position, and no festival says where it comes from"
+        for number, place in places.items()
+        if number not in used
+        for key in dict.fromkeys([*filled(place, "place"), *sentences(place, "place")])
+    ]
+
+
+def has_closed_source(event: dict, sources: dict[str, dict]) -> bool:
+    return any(use_of(item["source"], sources) != "open" for item in event.get("sources") or [])
 
 
 def event_errors(events: list[dict], places: dict[int, dict], sources: dict[str, dict]) -> list[str]:
@@ -161,7 +199,7 @@ def event_errors(events: list[dict], places: dict[int, dict], sources: dict[str,
         used = event.get("sources") or []
         found = [error for item in used for error in link_errors(item, sources)] if used else ["no source"]
         found += words_errors(event, sources)
-        if any(use_of(item["source"], sources) != "open" for item in used):
+        if has_closed_source(event, sources):
             found += [
                 f"{error}, and one of its sources has no open licence"
                 for error in only_facts_errors(event, places.get(event.get("place"), {}))

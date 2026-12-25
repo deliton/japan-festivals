@@ -3,14 +3,14 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from licences import data_errors, history_errors, image_errors, text_errors
+from licences import data_errors, history_errors, image_errors, text_errors, unfounded_errors
 from settings import load
-from sources import banned_errors, event_errors, owner_of, source_errors
+from sources import banned_errors, event_errors, lookup_errors, owner_of, source_errors, unused_place_errors
 
 CONFIG = load()
 CITY = {"match": "city.jp", "terms": "CC-BY-4.0", "use": "open", "attribution": "City"}
-SHRINE = {"match": "shrine.jp", "terms": "reserved", "use": "facts_only", "attribution": None}
-GUIDE = {"match": "guide.com", "terms": "reserved", "use": "not_allowed", "attribution": None}
+SHRINE = {"match": "www.shrine.jp", "terms": "reserved", "use": "facts_only", "attribution": None}
+GUIDE = {"match": "guide.com", "name_ja": "祭りガイド", "terms": "reserved", "use": "not_allowed", "attribution": None}
 OTHER = {"match": "", "terms": "unstated", "use": "facts_only", "attribution": None}
 SOURCES = {"city": CITY, "shrine": SHRINE, "guide": GUIDE, "other": OTHER}
 PHOTO = {
@@ -59,11 +59,14 @@ class SourceTests(unittest.TestCase):
             "unknown use": SHRINE | {"use": "maybe"},
             "open without a licence": SHRINE | {"use": "open"},
             "open without a domain": CITY | {"match": ""},
+            "facts only without a domain": SHRINE | {"match": ""},
             "banned without a domain": GUIDE | {"match": ""},
             "banned with an address": GUIDE | {"match": "https://guide.com/a"},
         }
         for name, source in broken.items():
             self.assertEqual(len(source_errors({name: source}, CONFIG)), 1, name)
+        for change in ({"use": "not_allowed"}, {"match": "a.jp"}):
+            self.assertEqual(len(source_errors({"other": OTHER | change}, CONFIG)), 1, change)
 
     def test_the_owner_of_a_page_is_the_closest_domain(self):
         sources = SOURCES | {"ward": CITY | {"match": "ward.city.jp"}}
@@ -76,7 +79,8 @@ class SourceTests(unittest.TestCase):
 class FestivalTests(unittest.TestCase):
     def test_name_date_and_place_may_rest_on_any_source_that_allows_facts(self):
         elsewhere = BY_SHRINE | {"sources": [link("other", "http://blog.example.com/a")]}
-        for event in (BY_CITY, BY_CITY | {"highlight_ja": "花火"}, BY_SHRINE, elsewhere):
+        shouted = BY_SHRINE | {"name_ja": "みなと音楽祭！", "official_url": "https://shrine.jp/祭"}
+        for event in (BY_CITY, BY_CITY | {"highlight_ja": "花火"}, BY_SHRINE, elsewhere, shouted):
             self.assertEqual(errors_of(event), [])
 
     def test_a_source_without_a_licence_gives_nothing_more(self):
@@ -89,6 +93,11 @@ class FestivalTests(unittest.TestCase):
             {"platinum": [statement]},
             {"platinum": [statement | {"source_url": "https://unknown.jp"}]},
             {"name_ja": "秋祭りです。獅子舞が出ます"},
+            {"name_ja": "秋祭り（獅子舞、餅まき）"},
+            {"name_ja": "秋祭り 10時から"},
+            {"name_ja": "秋祭り 10:30"},
+            {"official_url": "獅子舞は10時から"},
+            {"occurrences": [{"year": 2027, "start": "2027-10-10T10:00"}]},
             {"title_en": "The procession leaves the shrine and goes around the whole town until night"},
             {"basis": "the priest said so"},
             {"occurrences": [{"year": 2027, "note": "10:00"}]},
@@ -118,7 +127,7 @@ class FestivalTests(unittest.TestCase):
             [link("guide", "https://guide.com/a")],
             [link("other", "https://summer.guide.com/a")],
         ):
-            self.assertEqual(len(errors_of(BY_CITY | {"sources": sources})), 1, sources)
+            self.assertNotEqual(errors_of(BY_CITY | {"sources": sources}), [], sources)
 
     def test_a_banned_site_is_refused_wherever_it_is_named(self):
         for text in (
@@ -126,9 +135,23 @@ class FestivalTests(unittest.TestCase):
             "http://summer.guide.com",
             "https://web.archive.org/web/2026/https%3A%2F%2FGuide.com%2Fa",
             "seen on guide.com",
+            "出典はguide.comより",
+            "祭りガイド",
+            "guide",
         ):
             self.assertEqual(len(banned_errors("a file", [{"official_url": text}], SOURCES)), 1, text)
         self.assertEqual(banned_errors("a file", ["https://myguide.com", "https://shrine.jp"], SOURCES), [])
+
+    def test_a_place_that_no_festival_uses_has_only_its_name_and_position(self):
+        self.assertEqual(unused_place_errors([BY_SHRINE], {9: PLACE | {"registry": "6312"}}), [])
+        self.assertEqual(unused_place_errors([], {9: PLACE}), [])
+        self.assertEqual(len(unused_place_errors([], {9: PLACE | {"registry": "6312", "note": "宮司の話"}})), 2)
+
+    def test_a_link_to_a_closed_source_holds_no_words(self):
+        row = {"id": "a", "url": "https://shrine.jp/a", "source": "shrine", "events": [2]}
+        self.assertEqual(lookup_errors(row, SOURCES), [])
+        self.assertEqual(len(lookup_errors(row | {"note": "10時から"}, SOURCES)), 1)
+        self.assertEqual(lookup_errors(row | {"source": "city", "url": "https://city.jp", "note": "10時"}, SOURCES), [])
 
 
 class PhotoAndTextTests(unittest.TestCase):
@@ -144,7 +167,11 @@ class PhotoAndTextTests(unittest.TestCase):
             PHOTO | {"page_url": "https://shrine.jp/a"},
             PHOTO | {"url": "https://shrine.jp/a.jpg"},
             PHOTO | {"clearance": "site_terms", "page_url": "https://shrine.jp/a", "note": "seen"},
+            PHOTO | {"clearance": "sender", "page_url": "https://shrine.jp/a", "note": "seen"},
+            PHOTO | {"clearance": None, "page_url": "https://shrine.jp/a", "note": "seen"},
         ]
+        allowed = PHOTO | {"clearance": "permission", "page_url": "https://shrine.jp/a", "note": "letter of 1 December"}
+        self.assertEqual(image_errors([allowed], SOURCES, CONFIG), [])
         for image in broken:
             self.assertEqual(len(image_errors([image], SOURCES, CONFIG)), 1, image)
 
@@ -161,8 +188,15 @@ class PhotoAndTextTests(unittest.TestCase):
             {"source_url": ""},
             {"source_url": "https://shrine.jp/a"},
             {"licence": "own", "source_url": "https://shrine.jp/a"},
+            {"licence": "own", "origin": "copied"},
         ):
             self.assertEqual(len(text_errors({"1": [TEXT | broken]}, SOURCES, CONFIG)), 1, broken)
+
+    def test_a_text_on_a_festival_of_a_closed_source_says_what_it_is_written_from(self):
+        texts = {"1": [{"licence": "own"}], "2": [{"licence": "own"}]}
+        self.assertEqual(unfounded_errors(texts, [BY_CITY, BY_SHRINE], {"2"}, SOURCES), [])
+        found = unfounded_errors(texts, [BY_CITY, BY_SHRINE], {"1"}, SOURCES)
+        self.assertEqual([error.split(":")[0] for error in found], ["text 2"])
 
     def test_our_own_texts_are_written_from_open_sources(self):
         fact = {"key": "origin", "ja": "古い", "source_url": "https://www.city.jp/a"}

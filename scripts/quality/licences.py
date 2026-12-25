@@ -4,7 +4,17 @@ from collections.abc import Iterator
 from pathlib import Path
 
 from settings import ROOT, load
-from sources import banned_errors, event_errors, is_open, owner_of, source_errors, use_of
+from sources import (
+    banned_errors,
+    event_errors,
+    has_closed_source,
+    is_open,
+    lookup_errors,
+    owner_of,
+    source_errors,
+    unused_place_errors,
+    use_of,
+)
 
 CLEARANCES = ("licence", "site_terms", "permission", "sender", "own_work")
 PROOF = {
@@ -41,7 +51,7 @@ def image_errors(images: list[dict], sources: dict[str, dict], config: dict) -> 
         errors += [f"image {image['id']}: no {field}" for field in missing(image, PROOF[clearance])]
         if clearance == "licence" and image.get("licence") and not is_open(image["licence"], config):
             errors.append(f"image {image['id']}: '{image['licence']}' is not an accepted open licence")
-        if clearance in ("licence", "site_terms"):
+        if clearance != "permission":
             errors += [f"image {image['id']}: {error}" for error in site_errors(image, sources)]
     return errors
 
@@ -55,6 +65,8 @@ def text_errors(texts: dict[str, list[dict]], sources: dict[str, dict], config: 
             if use_of(owner, sources) in ("facts_only", "not_allowed"):
                 errors.append(f"{where}: it comes from {owner}, which has no open licence")
             if text.get("licence") == "own":
+                if text.get("origin", "own") != "own":
+                    errors.append(f"{where}: its licence is own, but its origin is {text['origin']}")
                 continue
             errors += [f"{where}: no {field}" for field in missing(text, TEXT_PROOF)]
             if not is_open(text.get("licence"), config):
@@ -68,6 +80,14 @@ def history_errors(histories: list[tuple[str, list[dict]]], sources: dict[str, d
         for name, facts in histories
         for fact in facts
         if use_of(owner_of(fact.get("source_url"), sources), sources) != "open"
+    ]
+
+
+def unfounded_errors(texts: dict[str, list[dict]], events: list[dict], facts: set[str], sources: dict) -> list[str]:
+    closed = {str(event["id"]) for event in events if has_closed_source(event, sources)}
+    return [
+        f"text {event}: its festival has a source without an open licence, so its facts have to be in data/media/facts"
+        for event in sorted(texts.keys() & closed - facts)
     ]
 
 
@@ -114,10 +134,13 @@ def data_errors(data: Path, config: dict) -> tuple[list[str], str]:
     events, images = catalogue_rows(data, "events"), catalogue_images(data)
     places = {place["id"]: place for place in catalogue_rows(data, "places")}
     texts = [town for _, town in documents(data / "media" / "texts")]
+    written_from = {name for name, facts in histories(data) if facts}
     errors = source_errors(sources, config) + event_errors(events, places, sources)
+    errors += unused_place_errors(events, places)
     errors += image_errors(images, sources, config) + history_errors(histories(data), sources)
     for town in texts:
-        errors += text_errors(town, sources, config)
+        errors += text_errors(town, sources, config) + unfounded_errors(town, events, written_from, sources)
+    errors += [error for _, rows in documents(data / "links") for row in rows for error in lookup_errors(row, sources)]
     errors += banned_everywhere(data, sources)
     if not events:
         errors.append("no festival found in data/catalog, so nothing was checked")

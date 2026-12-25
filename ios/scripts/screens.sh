@@ -20,9 +20,9 @@ sim() {
 
 start() {
     sim 60 shutdown "$device" 2>/dev/null || true
-    sim 120 boot "$device"
-    sim 600 bootstatus "$device" -b >/dev/null
-    sim 60 status_bar "$device" override --time 9:41 --batteryState discharging \
+    sim 120 boot "$device" || return 1
+    sim 600 bootstatus "$device" -b >/dev/null || return 1
+    sim 240 status_bar "$device" override --time 9:41 --batteryState discharging \
         --batteryLevel 100 --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4
 }
 
@@ -45,7 +45,7 @@ shoot() {
 jobs="$(mktemp)"
 device="$(xcrun simctl create yoibi-screens "$device_type")"
 trap 'sim 60 shutdown "$device" >/dev/null 2>&1 || true; sim 60 delete "$device" || true; rm -f "$jobs"' EXIT
-start
+start || start
 sim 300 install "$device" "$app"
 
 while IFS='|' read -r name look size pause arguments; do

@@ -75,8 +75,7 @@
 
   .scene {
     order: 0;
-    height: 27rem;
-    aspect-ratio: auto;
+    aspect-ratio: 16 / 11;
   }
 
   .words h1 {

@@ -6,15 +6,15 @@ import styles from "./scene.module.css";
 const HEIGHTS: Record<SkyName, number> = { home: 480, app: 1000 };
 
 export function Scene({ lang, name, className }: { lang: Lang; name: SkyName; className: string | undefined }) {
-  const picture = { alt: "", width: 1600, height: HEIGHTS[name], loading: "lazy" } as const;
+  const picture = { width: 1600, height: HEIGHTS[name], loading: "lazy" } as const;
   return (
     <div className={`${styles.scene} ${className}`}>
-      <img src={`/art/${name}-day.svg`} {...picture} className={styles.day} />
+      <img src={`/art/${name}-day.svg`} alt="" {...picture} className={styles.day} />
       <div className={styles.night}>
         <Fireworks lang={lang} sky={name} className={styles.sky}>
-          <img src={`/art/${name}-sky.svg`} {...picture} />
+          <img src={`/art/${name}-sky.svg`} alt="" {...picture} />
         </Fireworks>
-        <img src={`/art/${name}-skyline.svg`} {...picture} className={styles.skyline} />
+        <img src={`/art/${name}-skyline.svg`} alt="" {...picture} className={styles.skyline} />
       </div>
     </div>
   );

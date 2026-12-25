@@ -5,7 +5,7 @@ export function UnlitLantern() {
       height="62"
       viewBox="0 0 44 62"
       fill="none"
-      stroke="#ff8a63"
+      stroke="var(--matsuri)"
       strokeWidth="2"
       strokeLinejoin="round"
       aria-hidden="true"

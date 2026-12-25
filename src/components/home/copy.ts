@@ -6,7 +6,6 @@ export const HOME: Record<
     title: string;
     search: string;
     searchHint: string;
-    go: string;
     here: string;
     locating: string;
     denied: string;
@@ -31,7 +30,6 @@ export const HOME: Record<
     title: "近くの祭りと花火が見つかる",
     search: "祭りや市区町村で探す",
     searchHint: "市区町村・祭り",
-    go: "探す",
     here: "現在地",
     locating: "確認中",
     denied: "現在地を使えませんでした。市区町村の名前で探せます。",
@@ -55,7 +53,6 @@ export const HOME: Record<
     title: "Find matsuri and fireworks near you",
     search: "Search a festival or city",
     searchHint: "City or festival",
-    go: "Search",
     here: "Near me",
     locating: "Checking",
     denied: "We could not use your location. You can search by city instead.",

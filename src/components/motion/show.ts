@@ -1,5 +1,5 @@
 import { INK } from "./ink";
-import { launch, opensAt, type Colours, type Launch, type Spot } from "./launch";
+import { launch, type Colours, type Launch, type Spot } from "./launch";
 import { hash, pick } from "./maths";
 import type { ShellKind } from "./shells";
 
@@ -40,8 +40,6 @@ export interface Rhythm {
   rest: number;
 }
 
-const NEVER: Rhythm = { from: Infinity, launches: 0, rest: 0 };
-
 function phrase(stage: Stage, n: number, { from, launches, rest }: Rhythm): Launch[] {
   let opens = from + n * PHRASE + 1.4;
   return Array.from({ length: launches }, (_, i) => {
@@ -54,25 +52,17 @@ function phrase(stage: Stage, n: number, { from, launches, rest }: Rhythm): Laun
 
 export class Show {
   private phrases = new Map<number, Launch[]>();
-  private extra: Launch[] = [];
 
   constructor(
     readonly stage: Stage,
     readonly opening: readonly Launch[],
-    private readonly rhythm = NEVER,
+    private readonly rhythm: Rhythm,
   ) {}
 
   at(t: number): Launch[] {
-    const scripted = [...this.opening, ...this.extra];
-    if (t < this.rhythm.from) return scripted;
+    if (t < this.rhythm.from) return [...this.opening];
     const now = Math.floor((t - this.rhythm.from) / PHRASE);
-    return [...scripted, ...(now > 0 ? this.phrase(now - 1) : []), ...this.phrase(now)];
-  }
-
-  add(l: Launch): boolean {
-    if (this.at(l.at + 1.2).some((o) => Math.abs(opensAt(o) - opensAt(l)) < 0.4)) return false;
-    this.extra = [...this.extra.slice(-11), l];
-    return true;
+    return [...this.opening, ...(now > 0 ? this.phrase(now - 1) : []), ...this.phrase(now)];
   }
 
   private phrase(n: number): Launch[] {

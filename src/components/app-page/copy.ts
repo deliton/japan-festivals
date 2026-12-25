@@ -80,7 +80,7 @@ export const APP: Record<Lang, AppCopy> = {
       text: ["地図を動かすと、そのあたりの祭りと花火が出てきます。印を押せば、日付と場所が分かります。"],
       city: "神戸市",
       lights: "灯りは、いまデータに入っている神戸市内の会場です。おおよその位置のものもあります。",
-      picked: "選んだ灯り",
+      picked: "白い丸で囲んだ灯り",
     },
     rack: "気軽に使えるように",
     plaques: [
@@ -148,7 +148,7 @@ export const APP: Record<Lang, AppCopy> = {
       text: ["Move the map and the matsuri and fireworks of that area appear. Tap one for its date and place."],
       city: "Kobe",
       lights: "Each light is a venue in Kobe that is in our data now. Some positions are approximate.",
-      picked: "The light you picked",
+      picked: "The circled light",
     },
     rack: "Easy to use",
     plaques: [

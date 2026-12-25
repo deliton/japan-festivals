@@ -9,6 +9,4 @@ export const INK = {
   ember: rgb("#B4320F"),
   night: rgb("#141B2E"),
   dusk: rgb("#7C8AA8"),
-  unlit: rgb("#39415C"),
-  warm: rgb("#FFE3A3"),
 } as const;

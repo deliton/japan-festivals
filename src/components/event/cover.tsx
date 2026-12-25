@@ -1,5 +1,5 @@
 import type { Art } from "../art/covers";
-import { motifOf } from "../art/motifs";
+import { COVERS, motifOf } from "../art/motifs";
 import styles from "./cover.module.css";
 import type { CardEvent } from "./types";
 
@@ -18,7 +18,7 @@ export function Picture({ art, scheme }: { art: Art; scheme: Scheme }) {
       preserveAspectRatio="xMidYMid slice"
       aria-hidden="true"
     >
-      <use href={`/art/covers.svg#${art}`} width="400" height="300" />
+      <use href={`${COVERS}#${art}`} width="400" height="300" />
     </svg>
   );
 }

@@ -1,0 +1,111 @@
+from __future__ import annotations
+
+import re
+from collections.abc import Iterator
+from dataclasses import dataclass
+from datetime import date
+
+WEEKDAYS = "月火水木金土日"
+REIWA = 2018
+YEAR = r"(?:(?P<{0}y>\d{{4}})年(?:\(令和[\d元]+年?\))?|令和(?P<{0}r>\d+|元)年(?:\(\d{{4}}年?\))?)?\s*"
+WEEKDAY = r"\s*(?:\((?P<{0}w>[月火水木金土日])(?:曜日?)?(?:[・,、 ]?(?:祝日?|休日?|祭日?|振替休日))?\))?"
+FIRST = re.compile(YEAR.format("a") + r"(?P<am>\d{1,2})月\s*(?P<ad>\d{1,2})日" + WEEKDAY.format("a"))
+REST = re.compile(
+    r"\s*(?P<join>~|から|-|–|—|・|、|,|と|及び|および)\s*"
+    + YEAR.format("b")
+    + r"(?:(?P<bm>\d{1,2})月)?\s*(?P<bd>\d{1,2})日"
+    + WEEKDAY.format("b")
+)
+RANGE = {"~", "から", "-", "–", "—"}
+AFTER_ANOTHER_DAY = re.compile(r"\s*(?:現在|時点|更新|発表|公開|掲載|締切|締め切り|必着|消印|申込|応募)")
+DEADLINE = re.compile(r"\s*(?:まで|より前)")
+BEFORE_ANOTHER_DAY = re.compile(
+    r"(?:更新日|公開日|掲載日|締切|締め切り|期限|申込|応募|募集|資料提供|発表|販売|受付|予備日|順延)[^\d]{0,12}$"
+)
+YEARS_ON_PAGE = re.compile(r"(?P<y>\d{4})年|令和(?P<r>\d+|元)年")
+WITH_SLASHES = re.compile(r"(?<!\d)(\d{4})[/.](\d{1,2})[/.](\d{1,2})(?!\d)")
+SHORT_WITH_WEEKDAY = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})(?=\s*\([月火水木金土日][)曜・祝])")
+
+
+@dataclass(frozen=True, order=True)
+class Span:
+    start: date
+    end: date
+
+
+def spelled(line: str) -> str:
+    return SHORT_WITH_WEEKDAY.sub(r"\1月\2日", WITH_SLASHES.sub(r"\1年\2月\3日", line))
+
+
+def year_of(western: str | None, reiwa: str | None) -> int | None:
+    if western:
+        return int(western)
+    if reiwa:
+        return REIWA + (1 if reiwa == "元" else int(reiwa))
+    return None
+
+
+def years_on(lines: list[str]) -> set[int]:
+    found = (year_of(match["y"], match["r"]) for line in lines for match in YEARS_ON_PAGE.finditer(spelled(line)))
+    return {year for year in found if year}
+
+
+def day(year: int, month: str, number: str, weekday: str | None) -> date | None:
+    try:
+        found = date(year, int(month), int(number))
+    except ValueError:
+        return None
+    return found if weekday is None or WEEKDAYS[found.weekday()] == weekday else None
+
+
+def weekday_year(found: re.Match, today: date) -> int | None:
+    near = range(today.year - 1, today.year + 2)
+    fitting = [year for year in near if day(year, found["am"], found["ad"], found["aw"])]
+    return fitting[0] if found["aw"] and len(fitting) == 1 else None
+
+
+def proven_year(found: re.Match, on_page: set[int], today: date) -> int | None:
+    written = year_of(found["ay"], found["ar"])
+    if written or not on_page:
+        return written
+    newest, meant = max(on_page), weekday_year(found, today)
+    return meant if meant == newest or (newest == today.year and meant == newest + 1) else None
+
+
+def last_day(start: date, steps: list[re.Match]) -> date | None:
+    reached = start
+    for step in steps:
+        month = step["bm"] or str(reached.month)
+        year = year_of(step["by"], step["br"]) or reached.year + (int(month) < reached.month)
+        following = day(year, month, step["bd"], step["bw"])
+        if not following or following <= reached:
+            return None
+        if step["join"] not in RANGE and (following - reached).days > 1:
+            return None
+        reached = following
+    return reached
+
+
+def steps_after(line: str, at: int, month: str) -> tuple[list[re.Match], int]:
+    steps: list[re.Match] = []
+    while (more := REST.match(line, at)) and (more["join"] in RANGE or more["bm"] in (None, month)):
+        steps.append(more)
+        at = more.end()
+    return steps, at
+
+
+def is_another_day(line: str, start: int, end: int, alone: bool) -> bool:
+    if AFTER_ANOTHER_DAY.match(line, end) or BEFORE_ANOTHER_DAY.search(line[:start]):
+        return True
+    return alone and bool(DEADLINE.match(line, end))
+
+
+def spans(text: str, on_page: set[int], today: date) -> Iterator[Span]:
+    line, at = spelled(text), 0
+    while found := FIRST.search(line, at):
+        steps, at = steps_after(line, found.end(), found["am"])
+        year = proven_year(found, on_page, today)
+        start = day(year, found["am"], found["ad"], found["aw"]) if year else None
+        end = last_day(start, steps) if start else None
+        if start and end and not is_another_day(line, found.start(), at, not steps):
+            yield Span(start, end)

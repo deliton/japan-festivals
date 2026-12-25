@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { AdSlot } from "@/components/ad-slot";
 import type { Lang } from "@/lib/dates";
+import { FORMS_OPEN } from "../forms/open";
 import ui from "../ui/ui.module.css";
 import { EVENT_PAGE } from "./copy";
 import { unknownText } from "./facts";
@@ -84,7 +85,7 @@ export function Story({ detail, lang, today }: { detail: EventDetail; lang: Lang
   return (
     <div className={styles.story}>
       <Texts detail={detail} lang={lang} />
-      <PhotoAsk detail={detail} lang={lang} />
+      {FORMS_OPEN && <PhotoAsk detail={detail} lang={lang} />}
       {past.length > 0 && (
         <Part title={words.past}>
           <FactsList facts={past.map(({ year, label, text }) => ({ key: `${year}${text}`, label, value: text }))} />

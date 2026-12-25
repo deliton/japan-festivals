@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { ImageResponse } from "next/og";
 import type { ReactNode } from "react";
 import type { Lang } from "@/lib/dates";
@@ -12,6 +13,9 @@ const GROUND = "#f2f5f9";
 const INK = "#141b2e";
 export const COVER_SIZE = 534;
 const HEADERS = { "Cache-Control": "public, max-age=3600, s-maxage=86400" };
+const RETRY = 60;
+
+const shortenCache = unstable_cache(async () => RETRY, ["share-retry"], { revalidate: RETRY });
 
 interface CardProps {
   picture: string;
@@ -110,7 +114,11 @@ interface ShareProps extends CardProps {
 export async function shareImage({ texts, ...card }: ShareProps): Promise<ImageResponse> {
   const answer = await shareFonts([...texts, card.label, SITE[card.lang].name]);
   if ("missing" in answer) {
-    const headers = { ...HEADERS, "X-Fonts-Missing": encodeURIComponent(answer.missing) };
+    const seconds = await shortenCache();
+    const headers = {
+      "Cache-Control": `public, max-age=${seconds}, s-maxage=${seconds}`,
+      "X-Fonts-Missing": encodeURIComponent(answer.missing),
+    };
     return new ImageResponse(<Wordless picture={card.picture} />, { ...SHARE_SIZE, headers });
   }
   return new ImageResponse(<Card {...card} />, { ...SHARE_SIZE, headers: HEADERS, fonts: answer.fonts });

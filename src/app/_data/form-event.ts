@@ -1,11 +1,20 @@
-import type { FormEventName } from "@/components/forms/form-page";
-import { type Lang, todayInJapan } from "@/lib/dates";
-import { database } from "@/lib/db";
-import { eventDetail } from "@/lib/queries";
+import type { FormEventName, FormPhoto } from "@/components/forms/form-page";
+import { photoText } from "@/components/event-page/photos";
+import type { Lang } from "@/lib/dates";
 import { eventName } from "@/lib/text";
+import { loadEvent } from "./event-page";
 
-export function formEvent(id: string | string[] | undefined, lang: Lang): FormEventName | null {
-  if (typeof id !== "string" || !/^\d{1,12}$/.test(id)) return null;
-  const event = eventDetail(database(), Number(id), todayInJapan())?.event;
+type Parameter = string | string[] | undefined;
+
+const detailOf = (id: Parameter) => (typeof id === "string" ? loadEvent(id) : null);
+
+export function formEvent(id: Parameter, lang: Lang): FormEventName | null {
+  const event = detailOf(id)?.event;
   return event ? { id: event.id, name: eventName(event, lang) } : null;
+}
+
+export function formPhoto(event: Parameter, photo: Parameter, lang: Lang): FormPhoto | null {
+  const detail = detailOf(event);
+  const image = detail?.images.find(({ id }) => String(id) === photo);
+  return detail && image ? { id: image.id, url: image.url, name: photoText(image, detail.event, lang) } : null;
 }

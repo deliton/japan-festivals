@@ -11,10 +11,12 @@ function textFields(form: HTMLFormElement): Record<string, string> {
   );
 }
 
-export function useSending(about: Pick<Submission, "kind" | "lang" | "event">) {
+type About = Pick<Submission, "kind" | "lang" | "event"> & Partial<Pick<Submission, "photo">>;
+
+export function useSending({ photo = null, ...about }: About) {
   const [stage, setStage] = useState<Stage>("editing");
   const submit = async (form: HTMLFormElement, photos: readonly File[] = []) => {
-    const submission = { ...about, fields: textFields(form), photos };
+    const submission = { ...about, photo, fields: textFields(form), photos };
     setStage("sending");
     try {
       const { state } = await send(submission);

@@ -35,6 +35,7 @@ export default async function Page({ params }: PageProps<"/[lang]/app">) {
   if (!isLang(lang)) notFound();
   const today = todayInJapan();
   const month = liveliestMonth(today);
+  const picked = pickedInKobe(today);
   return (
     <>
       <AppHero lang={lang} />
@@ -44,7 +45,7 @@ export default async function Page({ params }: PageProps<"/[lang]/app">) {
           <NearStop lang={lang} today={today} events={nearExamples(today, 4)} />
           <SureStop lang={lang} examples={stateExamples(today)} />
           <CalendarStop lang={lang} month={month} days={dayCounts(`${month}-01`, daysOf(month).at(-1) ?? month)} />
-          <MapStop lang={lang} today={today} venues={kobeVenues()} picked={pickedInKobe(today)} />
+          <MapStop lang={lang} today={today} venues={kobeVenues(picked)} picked={picked} />
         </div>
       </div>
       <Rack lang={lang} />

@@ -13,15 +13,16 @@ import type { EventDetail } from "@/lib/types";
 
 export const BASIS_ID = "date-basis";
 
-function reasons(detail: EventDetail, lang: Lang): Fact[] {
+export function reasons(detail: EventDetail, lang: Lang): Fact[] {
   const { event, rule } = detail;
   const words = EVENT_PAGE[lang];
   const usual = rule && ruleText(rule, lang);
   const alternative = alternativeText(detail, lang);
+  const isFromRule = usual && event.state !== "confirmed";
   const stability = STABILITY_TEXT[event.stability]?.[lang];
   return [
     ...(usual ? [{ key: "rule", label: words.rule, value: usual }] : []),
-    { key: "date", label: usual ? words.applied(event.year) : words.announced, value: whenText(event, lang) },
+    { key: "date", label: isFromRule ? words.applied(event.year) : words.announced, value: whenText(event, lang) },
     ...(alternative ? [{ key: "alternative", label: words.alternative, value: alternative }] : []),
     {
       key: "evidence",

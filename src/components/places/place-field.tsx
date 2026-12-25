@@ -11,7 +11,7 @@ import { type Place, savePlace } from "./store";
 
 const ICONS: readonly IconName[] = ["home", "place2", "place3"];
 
-type Trouble = "unknown" | "denied" | null;
+type Trouble = "unclear" | "uncovered" | "denied" | null;
 
 function LocateButton({ lang, slot, onTrouble }: { lang: Lang; slot: number; onTrouble: (trouble: Trouble) => void }) {
   const [busy, setBusy] = useState(false);
@@ -55,11 +55,16 @@ function NameLabel({ label, place, hint, suggestions, message, trouble }: NameLa
         list={suggestions}
         autoComplete="off"
         aria-describedby={trouble ? message : undefined}
-        aria-invalid={trouble === "unknown" || undefined}
+        aria-invalid={(trouble !== null && trouble !== "denied") || undefined}
         onBlur={(event) => event.currentTarget.form?.requestSubmit()}
       />
     </label>
   );
+}
+
+function chosenBy(text: string, place: Place | null, all: readonly Place[]) {
+  if (!text) return null;
+  return text === place?.name ? place : findMunicipality(all, text);
 }
 
 interface Props {
@@ -79,9 +84,9 @@ export function PlaceField({ lang, slot, place, all, suggestions, withLocation }
     event.preventDefault();
     const input = event.currentTarget.elements.namedItem("place") as HTMLInputElement;
     const text = input.value.trim();
-    const found = text === place?.name ? place : findMunicipality(all, text);
-    setTrouble(text && !found ? "unknown" : null);
-    if (found || !text) savePlace(slot, found);
+    const found = chosenBy(text, place, all);
+    setTrouble(typeof found === "string" ? found : null);
+    if (typeof found !== "string" && (found || place)) savePlace(slot, found);
   };
   return (
     <form className={styles.field} onSubmit={choose}>

@@ -4,8 +4,9 @@ import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
 import { EVENT_PAGE } from "./copy";
 import { BASIS_ID } from "./date-basis";
-import { isOver, posterParts, posterYear } from "./dates";
+import { isOver, lastDay, posterParts, posterYear } from "./dates";
 import styles from "./date-panel.module.css";
+import { Warning } from "./warning";
 import type { EventDetail, EventSummary } from "@/lib/types";
 
 const AROUND: Record<Lang, { text: string; isFirst: boolean }> = {
@@ -70,11 +71,12 @@ function StateBox({ detail: { event, rule }, lang, today }: Props) {
       </div>
     );
   }
-  const text = isOver(event, today) ? words.over : warningText(event, rule, lang);
+  const passed = isOver(event, today);
+  const text = passed ? words.over : warningText(event, rule, lang);
   return (
     <button type="button" popoverTarget={BASIS_ID} className={`${styles.box} ${styles[event.state]}`}>
       <StateTitle event={event} lang={lang} />
-      {text && <span>{text}</span>}
+      {text && <Warning text={text} over={words.over} until={passed ? null : lastDay(event)} />}
       <BasisLink lang={lang} />
     </button>
   );

@@ -16,7 +16,7 @@ export function shortWhen(event: Dated, lang: Lang, today: string): string {
     return monthText(year, month, lang);
   }
   const full = rangeText(start, end, lang);
-  const near = start.slice(0, 4) === end.slice(0, 4) && start < addDays(today, MONTHS_WITHOUT_YEAR);
+  const near = start.slice(0, 4) === end.slice(0, 4) && end >= today && start < addDays(today, MONTHS_WITHOUT_YEAR);
   const text = near ? withoutYear(full, lang) : full;
   if (state !== "uncertain") return text;
   return lang === "ja" ? `${text}ごろ` : `Around ${text}`;
@@ -35,21 +35,40 @@ export function thisWeekend(today: string): { from: string; to: string } {
 
 interface SoonWords {
   now: string;
+  usual: string;
   weekend: string;
   tomorrow: string;
   days: (count: number) => string;
 }
 
 const SOON: Record<Lang, SoonWords> = {
-  ja: { now: "開催中", weekend: "今週末", tomorrow: "明日", days: (count) => `${count}日後` },
-  en: { now: "On now", weekend: "This weekend", tomorrow: "Tomorrow", days: (count) => `In ${count} days` },
+  ja: {
+    now: "開催中",
+    usual: "例年なら今日",
+    weekend: "今週末",
+    tomorrow: "明日",
+    days: (count) => `${count}日後`,
+  },
+  en: {
+    now: "On now",
+    usual: "Usually today",
+    weekend: "This weekend",
+    tomorrow: "Tomorrow",
+    days: (count) => `In ${count} days`,
+  },
 };
 
-export function soonText({ start_date: start, end_date: end }: Dated, lang: Lang, today: string): string | null {
-  if (!start || !end || end < today) return null;
+export type Counted = Pick<EventSummary, "start_date" | "end_date" | "state">;
+
+export const hasCountdown = ({ start_date, end_date, state }: Counted): boolean =>
+  Boolean(start_date && end_date) && (state === "confirmed" || state === "expected");
+
+export function soonText(event: Counted, lang: Lang, today: string): string | null {
+  const { start_date: start, end_date: end, state } = event;
+  if (!start || !end || end < today || !hasCountdown(event)) return null;
   const words = SOON[lang];
   const days = daysBetween(today, start);
-  if (days <= 0) return words.now;
+  if (days <= 0) return state === "confirmed" ? words.now : words.usual;
   const weekend = thisWeekend(today);
   if (start <= weekend.to && end >= weekend.from) return words.weekend;
   return days === 1 ? words.tomorrow : words.days(days);

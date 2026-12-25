@@ -160,7 +160,7 @@ export const APP: Record<Lang, AppCopy> = {
       text: ["A month becomes a wall of paper lanterns, so you can spot the lively days before you plan a weekend."],
       legend: "How to read the lanterns",
       fills: ["Nothing listed", "1 to 2 events", "3 to 9", "10 to 29", "30 or more"],
-      unsure: "No date confirmed that day",
+      unsure: "Every date that day is marked “Date not confirmed”",
       dot: "At least one date confirmed",
     },
     map: {

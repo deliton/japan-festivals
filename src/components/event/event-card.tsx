@@ -6,10 +6,11 @@ import { Cover } from "./cover";
 import { Distance } from "./distance";
 import styles from "./event-card.module.css";
 import { PlatinumBadge } from "./platinum";
+import { Reason } from "./reason";
 import { StateBadge } from "./state-badge";
 import { TypeIcon } from "./type-icon";
 import type { CardEvent } from "./types";
-import { shortWhen, soonText } from "./when";
+import { hasCountdown, shortWhen } from "./when";
 
 export interface OriginPlace {
   slot: number;
@@ -75,17 +76,15 @@ function Name({ event, lang }: { event: CardEvent; lang: Lang }) {
   );
 }
 
-function reason(event: CardEvent, lang: Lang, today: string): string {
-  const parts = [
-    event.is_platinum || event.scale === "national" ? WORDS[lang].famous : null,
-    soonText(event, lang, today),
-  ];
-  return parts.filter(Boolean).join(lang === "ja" ? "・" : " · ");
+function CardReason({ event, lang }: { event: CardEvent; lang: Lang }) {
+  const famous = event.is_platinum || event.scale === "national" ? WORDS[lang].famous : null;
+  if (!famous && !hasCountdown(event)) return null;
+  const { start_date, end_date, state } = event;
+  return <Reason event={{ start_date, end_date, state }} famous={famous} lang={lang} />;
 }
 
 export function EventCard({ event, lang, today, origins = [], withReason = false }: Props) {
   const origin = typeof event.near_index === "number" ? origins[event.near_index] : undefined;
-  const why = withReason ? reason(event, lang, today) : "";
   return (
     <Link href={`/${lang}/events/${event.id}`} className={styles.card} prefetch={false}>
       <div className={styles.body}>
@@ -103,7 +102,7 @@ export function EventCard({ event, lang, today, origins = [], withReason = false
           </div>
         </div>
       </div>
-      {why && <div className={styles.reason}>{why}</div>}
+      {withReason && <CardReason event={event} lang={lang} />}
     </Link>
   );
 }

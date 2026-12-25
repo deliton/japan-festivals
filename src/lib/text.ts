@@ -31,13 +31,14 @@ const monthEn = (rule: Rule) => MONTHS_EN[field(rule, "month") - 1];
 const nthEn = (rule: Rule) => ORDINAL_EN[field(rule, "nth")];
 
 function fixedJa(rule: Rule): string {
-  const start = `毎年${rule.month}月${rule.day}日`;
+  const start = `${rule.every_years > 1 ? "" : "毎年"}${rule.month}月${rule.day}日`;
   return rule.length === 1 ? start : `${start}から${rule.length}日間`;
 }
 
 function fixedEn(rule: Rule): string {
   const start = `${monthEn(rule)} ${rule.day}`;
-  return rule.length === 1 ? `${start} every year` : `${rule.length} days from ${start} every year`;
+  const days = rule.length === 1 ? start : `${rule.length} days from ${start}`;
+  return rule.every_years > 1 ? days : `${days} every year`;
 }
 
 function weekdayJa(rule: Rule): string {
@@ -96,7 +97,9 @@ const RULE_WRITERS: Record<string, Record<Lang, RuleWriter>> = {
 };
 
 export function ruleText(rule: Rule, lang: Lang): string | null {
-  return RULE_WRITERS[rule.kind]?.[lang](rule) ?? null;
+  const days = RULE_WRITERS[rule.kind]?.[lang](rule) ?? null;
+  if (!days || rule.every_years <= 1) return days;
+  return lang === "ja" ? `${rule.every_years}年に一度、${days}` : `${days}, every ${rule.every_years} years`;
 }
 
 export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
@@ -111,10 +114,13 @@ export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
   none: { ja: "根拠なし", en: "No basis found" },
 };
 
+const habitJa = (usual: string, rule: Rule | null): string =>
+  rule && rule.every_years > 1 ? `${usual}の開催です。` : `例年は${usual}です。`;
+
 function expectedWarning(rule: Rule | null, lang: Lang): string {
   const usual = rule ? ruleText(rule, lang) : null;
   if (lang === "ja") {
-    const habit = usual ? `例年は${usual}です。` : "";
+    const habit = usual ? habitJa(usual, rule) : "";
     return `主催者の発表はまだありません。${habit}出かける前に公式情報を確認してください。`;
   }
   const habit = usual ? `It is usually held on ${usual}. ` : "";

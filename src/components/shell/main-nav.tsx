@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { Lang } from "@/lib/dates";
-import { nearParameter, usePlaces } from "../places/store";
+import { nearParameter, useOrigins } from "../places/store";
 import { SHELL } from "./copy";
 import styles from "./shell.module.css";
 
@@ -16,7 +16,7 @@ const ENTRIES = [
 
 export function MainNav({ lang }: { lang: Lang }) {
   const pathname = usePathname();
-  const near = nearParameter(usePlaces());
+  const near = nearParameter(useOrigins());
   const words = SHELL[lang];
   return (
     <nav aria-label={words.main} className={styles.nav}>

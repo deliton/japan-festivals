@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { isOver, plainWhen, posterParts, posterYear } from "@/components/event-page/dates";
+import { reasons } from "@/components/event-page/date-basis";
 import { directionsUrl, factRows, isUnread, unknownKeys, unknownText } from "@/components/event-page/facts";
 import { pageDescription, pageTitle } from "@/components/event-page/meta";
 import { pastRows } from "@/components/event-page/past";
@@ -105,7 +106,20 @@ describe("what is not known", () => {
     expect(unknownKeys(bare, "2027-12-01")[0]).toBe("next");
     expect(unknownKeys(detail(NO_POSITION), TODAY)).toContain("position");
     expect(unknownText({ ...bare, event: { ...bare.event, state: "cancelled" } }, "ja", TODAY)).toBeNull();
-    expect(unknownText(detail(HANABI), "ja", TODAY)).toMatch(/^日にち、打ち上げ時刻と時間、/);
+    expect(unknownText(detail(HANABI), "ja", TODAY)).toMatch(
+      /^日にち、打ち上げ時刻、打ち上げの長さ、打ち上げ数、打ち上げ場所、観覧場所、/,
+    );
+  });
+
+  it("names only the missing half of a pair", () => {
+    const value = { value_ja: "約30分", value_en: "About 30 minutes", source_ja: "市", source_en: "City" };
+    const facts = [
+      { key: "launch_length", ...value },
+      { key: "launch_site", ...value },
+    ];
+    expect(unknownText({ ...detail(HANABI), facts }, "en", TODAY)).toBe(
+      "The day, launch time, number of shells, viewing areas, paid seats, what happens in rain, access, official site",
+    );
   });
 
   it("never asks for the reading of a park or a school", () => {
@@ -114,6 +128,19 @@ describe("what is not known", () => {
     expect(isUnread(detail(SHIOYA).event)).toBe(false);
     expect(isUnread(detail(WATATSUMI).event)).toBe(false);
     expect(isUnread({ ...event, reading: "てんぽうりんじ" })).toBe(false);
+  });
+});
+
+const labels = (page: EventDetail) => reasons(page, "en").map(({ label }) => label);
+
+describe("where the date comes from", () => {
+  it("is the rule only while nobody has announced the date", () => {
+    const expected = detail(SHIOYA);
+    expect(labels(expected)).toContain("Applied to 2027");
+    const announced = labels({ ...expected, event: { ...expected.event, state: "confirmed" } });
+    expect(announced).toContain("Rule");
+    expect(announced).toContain("Date");
+    expect(announced).not.toContain("Applied to 2027");
   });
 });
 

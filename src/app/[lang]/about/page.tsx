@@ -15,6 +15,8 @@ import { coveredPrefectures } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
 import { dataFacts } from "../../_data/sources";
 
+const MAP_LICENCE = "/licences/maplibre-gl.txt";
+
 export const revalidate = 3600;
 
 export const dynamicParams = false;
@@ -135,6 +137,10 @@ function Licences({ lang }: { lang: Lang }) {
             </a>
             <br />
             {words.codeTerms}
+            <br />
+            <a href={MAP_LICENCE} rel="license">
+              {words.mapCode}
+            </a>
           </dd>
         </div>
         <div>

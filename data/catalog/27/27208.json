@@ -67,23 +67,6 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
-  },
-  {
-   "id": 272080011,
-   "registry": null,
-   "name_ja": "二色の浜海水浴場",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "27208",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
   }
  ],
  "events": [
@@ -360,58 +343,6 @@
     {
      "source": "kaizuka-city",
      "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa8nendo/8gatsu.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 272080007,
-   "place": 272080011,
-   "name_ja": "JAPAN FIREWORKS EXPO",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": "https://prtimes.jp/main/html/rd/p/000000006.000176000.html",
-   "wikidata": null,
-   "type": "fireworks",
-   "has_fireworks": true,
-   "category": "fireworks",
-   "scale": "regional",
-   "motif": "fireworks",
-   "rule": "M:6",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 6,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-04-04",
-     "state": "cancelled"
-    }
-   ],
-   "sources": [
-    {
-     "source": "other",
-     "url": "https://prtimes.jp/main/html/rd/p/000000006.000176000.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "kaizuka-city",
-     "url": "https://www.city.kaizuka.lg.jp/material/files/group/80/20260703hyousi.pdf",
      "checked_on": "2026-12-25"
     }
    ]

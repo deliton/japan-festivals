@@ -1,13 +1,14 @@
 import type { Lang } from "@/lib/dates";
 import { eventName, imageLabel } from "@/lib/text";
-import { thumb, type ThumbWidth } from "../event/thumb";
+import { isCopy, thumb, type ThumbWidth } from "../event/thumb";
 import { EVENT_PAGE } from "./copy";
 import type { EventDetail, EventSummary, EventImage } from "@/lib/types";
 
 const WIDTHS: readonly ThumbWidth[] = [500, 960];
+const COPY_WIDTHS: readonly ThumbWidth[] = [640];
 
 export function sourceSet({ url, width }: Pick<EventImage, "url" | "width">): string | undefined {
-  const smaller = WIDTHS.filter((size) => size < width && thumb(url, size) !== url);
+  const smaller = (isCopy(url) ? COPY_WIDTHS : WIDTHS).filter((size) => size < width && thumb(url, size) !== url);
   if (smaller.length === 0) return undefined;
   return [...smaller.map((size) => `${thumb(url, size)} ${size}w`), `${url} ${width}w`].join(", ");
 }

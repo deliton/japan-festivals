@@ -9,7 +9,7 @@ from collections.abc import Iterable
 from pathlib import Path
 
 import client
-from region import Region, load_region, write
+from region import ROOT, TREES, Region, catalogue, items_of_places, load_region, write
 
 CLASSES = {"shrine": "Q845945", "temple": "Q5393308", "festival": "Q132241", "park": "Q22698"}
 PICTURE = re.compile(r"\.(jpe?g|png|tiff?|webp)$", re.IGNORECASE)
@@ -97,6 +97,18 @@ def add_items_of_articles(items: dict[str, dict], titles: Iterable[str]) -> None
     fresh = sorted(found - set(items))
     items.update({item: new_item(["article"]) for item in fresh})
     add_details(items, fresh)
+
+
+def add_items_of_catalogue(region: Region, items: dict[str, dict]) -> None:
+    fresh: set[str] = set()
+    for name in TREES:
+        places = catalogue(region, ROOT / name)["places"]
+        venues = {place["id"] for place in places if place["kind"] == "venue"}
+        known = items_of_places(region, places)
+        fresh |= {item for place, item in known.items() if place not in venues}
+    fresh -= set(items)
+    items.update({item: new_item(["catalogue"]) for item in fresh})
+    add_details(items, sorted(fresh))
 
 
 def tree(url: str, roots: Iterable[str], depth: int) -> dict[str, set[str]]:
@@ -199,6 +211,7 @@ def article_titles(region: Region, items: dict[str, dict]) -> list[str]:
 
 def discover(region: Region, folder: Path) -> dict[str, int]:
     items = items_of(region)
+    add_items_of_catalogue(region, items)
     articles = articles_of(article_titles(region, items))
     add_items_of_articles(items, articles)
     files = files_of(region, items, articles)

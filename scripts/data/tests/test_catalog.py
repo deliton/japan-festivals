@@ -163,6 +163,18 @@ class SampleTests(unittest.TestCase):
 
 
 class TreeTests(unittest.TestCase):
+    def test_a_picture_with_a_copy_is_served_from_our_own_folder(self):
+        picture = {"id": 271270001, "url": "https://x/a.jpg", "width": 9, "height": 9}
+        size = {"width": 1280, "height": 853}
+        copied = tree.with_copy(picture, "27", size)
+        self.assertEqual(
+            copied, picture | size | {"url": "/photos/27/271270001-1280.webp", "changes": "縮小 / Resized"}
+        )
+        self.assertEqual(
+            tree.with_copy(picture | {"changes": "明るく"}, "27", size)["changes"], "明るく, 縮小 / Resized"
+        )
+        self.assertEqual(tree.with_copy(picture, "27", None), picture)
+
     def test_one_changed_date_is_one_changed_line(self):
         catalog = tree.read_tree(edition("open", SAMPLE).data)
         with tempfile.TemporaryDirectory() as folder:

@@ -20,14 +20,9 @@ The other festivals rest on sources that reserve their rights or state no terms.
 
 ## Photos
 
-`data/media/images/` and the `image` table hold links and credits. The image files are not in this repository.
+`public/photos/` holds copies of photos and prints from Wikimedia Commons, made smaller and saved as WebP. Each belongs to its author and keeps its own licence, a Creative Commons one or the public domain. The licence of the code does not cover them.
 
-| Photo | Author | License |
-| --- | --- | --- |
-| [Tamonji-sanmon.jpg](https://commons.wikimedia.org/wiki/File:Tamonji-sanmon.jpg) | Bio06940 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [Nagatajinjya0906.JPG](https://commons.wikimedia.org/wiki/File:Nagatajinjya0906.JPG) | Jnn | [CC BY 2.1 jp](https://creativecommons.org/licenses/by/2.1/jp/deed.en) |
-| [Kobe Komagabayashi-jinja 01.JPG](https://commons.wikimedia.org/wiki/File:Kobe_Komagabayashi-jinja_01.JPG) | tokisaku | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
-| [Watatsumi-jinja (Tarumi, Kobe), haiden.jpg](https://commons.wikimedia.org/wiki/File:Watatsumi-jinja_%28Tarumi,_Kobe%29,_haiden.jpg) | Saigen Jiro | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+A copy is called `<prefecture>/<id>-<width>.webp`. The row with that `id` in `data/media/images/<prefecture>/` names the author, the licence with its link and the page on Commons, and the website shows the same credit on the page of each festival and in the list of photos.
 
 ## Packages
 

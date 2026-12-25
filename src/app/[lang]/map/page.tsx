@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { preconnect, preload } from "react-dom";
+import { pointsAddress, TILES } from "@/components/map/addresses";
 import { MAP } from "@/components/map/copy";
 import { MapExplorer } from "@/components/map/explorer";
 import { Filters } from "@/components/map/filters";
-import { type MapQuery, oneOf, readQuery, TRIALS } from "@/components/map/period";
+import { type MapQuery, oneOf, readQuery, searchOf, TRIALS } from "@/components/map/period";
 import { ROWS } from "@/components/map/points";
 import { TroubleArt } from "@/components/map/trouble-art";
 import ui from "@/components/ui/ui.module.css";
@@ -36,6 +38,8 @@ export default async function Page({ params, searchParams }: PageProps<"/[lang]/
   if (area === null) notFound();
   const query: MapQuery = { ...asked, period: asked.period ?? shortestPeriod(asked, today) };
   const trial = process.env.NEXT_PUBLIC_PREVIEW === "1" ? oneOf(TRIALS, values.map) : undefined;
+  preconnect(TILES, { crossOrigin: "anonymous" });
+  preload(pointsAddress(lang, searchOf(query)), { as: "fetch", crossOrigin: "anonymous" });
   return (
     <div className={ui.page}>
       <MapExplorer

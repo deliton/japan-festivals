@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import unquote
 
+from copy_list import forget
 from region import ROOT, TREES, read, write
 
 
@@ -21,16 +22,16 @@ def page_of(number: int, root: Path) -> str:
     return next(iter(pages.values()))
 
 
-def take_out(path: Path, page: str) -> bool:
+def take_out(path: Path, page: str) -> list[int]:
     rows = read(path)
     left = [row for row in rows if unquote(row["page_url"]) != unquote(page)]
     if len(left) == len(rows):
-        return False
+        return []
     if left:
         write(path, left)
     else:
         path.unlink()
-    return True
+    return [row["id"] for row in rows if row not in left]
 
 
 def remember(listed_at: Path, picture: dict) -> None:
@@ -43,11 +44,12 @@ def take_down(number: int, day: str, root: Path = ROOT) -> dict:
     page = page_of(number, root)
     changed = []
     for tree in TREES:
-        found = [path for path in images_at(root, tree) if take_out(path, page)]
+        found = {path: ids for path in images_at(root, tree) if (ids := take_out(path, page))}
         if found:
             picture = {"id": number, "page_url": page, "taken_down_on": day}
             remember(root / tree / "media" / "taken_down.json", picture)
         changed += [path.relative_to(root).as_posix() for path in found]
+        changed += [copy for path, ids in found.items() for id_ in ids for copy in forget(root, path.parent.name, id_)]
     return {"page_url": page, "files": changed}
 
 

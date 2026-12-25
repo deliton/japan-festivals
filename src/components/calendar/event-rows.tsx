@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { eventName, placeText, TYPE_LABEL } from "@/lib/text";
+import { eventPath } from "@/lib/site";
 import { kmText } from "../event/distance";
 import { Picture } from "../event/event-card";
 import { PlatinumMark } from "../event/platinum";
@@ -28,7 +29,7 @@ function Where({ event, lang }: { event: CardEvent; lang: Lang }) {
 function Row({ event, lang }: { event: CardEvent; lang: Lang }) {
   const name = eventName(event, lang);
   return (
-    <Link href={`/${lang}/events/${event.id}`} prefetch={false} className={styles.row}>
+    <Link href={eventPath(event, lang)} prefetch={false} className={styles.row}>
       <Picture event={event} lang={lang} />
       <span className={styles.text}>
         <span className={styles.name}>

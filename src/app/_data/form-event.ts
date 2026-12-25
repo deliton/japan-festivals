@@ -1,6 +1,7 @@
 import type { FormEventName, FormPhoto } from "@/components/forms/form-page";
 import { photoText } from "@/components/event-page/photos";
 import type { Lang } from "@/lib/dates";
+import { eventPath } from "@/lib/site";
 import { eventName } from "@/lib/text";
 import { loadEvent } from "./event-page";
 
@@ -10,7 +11,7 @@ const detailOf = (id: Parameter) => (typeof id === "string" ? loadEvent(id) : nu
 
 export function formEvent(id: Parameter, lang: Lang): FormEventName | null {
   const event = detailOf(id)?.event;
-  return event ? { id: event.id, name: eventName(event, lang) } : null;
+  return event ? { id: event.id, name: eventName(event, lang), path: eventPath(event, lang) } : null;
 }
 
 export function formPhoto(event: Parameter, photo: Parameter, lang: Lang): FormPhoto | null {

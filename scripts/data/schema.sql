@@ -61,7 +61,15 @@ CREATE TABLE event (
   is_platinum INTEGER NOT NULL DEFAULT 0 CHECK (is_platinum IN (0, 1)),
   official_url TEXT,
   wikidata_id TEXT,
+  slug_ja TEXT NOT NULL,
+  slug_en TEXT NOT NULL,
   CHECK (type <> 'fireworks' OR has_fireworks = 1)
+);
+
+CREATE TABLE old_address (
+  id INTEGER PRIMARY KEY,
+  event_id INTEGER NOT NULL REFERENCES event (id),
+  slug TEXT NOT NULL
 );
 
 CREATE TABLE event_text (
@@ -193,6 +201,9 @@ CREATE TABLE platinum_criterion (
 );
 
 CREATE INDEX event_place ON event (place_id);
+CREATE INDEX event_slug_ja ON event (slug_ja);
+CREATE INDEX event_slug_en ON event (slug_en);
+CREATE INDEX old_address_slug ON old_address (slug);
 CREATE INDEX occurrence_event ON occurrence (event_id);
 CREATE INDEX occurrence_dates ON occurrence (start_date, end_date);
 CREATE INDEX occurrence_month ON occurrence (year, month) WHERE start_date IS NULL;

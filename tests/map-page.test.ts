@@ -10,6 +10,7 @@ import { boxOf, inBox, nearestPlace, startBox } from "@/components/map/view";
 const point = (changed: Partial<MapPoint> = {}): MapPoint => ({
   id: 1,
   name: "稲爪神社 秋祭り",
+  slug: "稲爪神社-秋祭り-明石市",
   when: "10月9日(土)",
   place: "明石市大蔵本町",
   type: "matsuri",

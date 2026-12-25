@@ -1,12 +1,13 @@
 import { todayInJapan } from "@/lib/dates";
 import { all, database } from "@/lib/db";
 import { indexableEvents } from "@/lib/queries";
+import { bothLanguages, eventPaths, type Paths } from "@/lib/site";
 import { coveredCities, coveredPrefectures, coveredWards } from "./areas";
 import { everySpan } from "./days";
 import { monthsWithEvents } from "./spans";
 
 interface SitePage {
-  path: string;
+  paths: Paths;
   checked?: string | undefined;
 }
 
@@ -26,16 +27,16 @@ function areaPages(): SitePage[] {
     }
   }
   return [...coveredPrefectures(), ...coveredCities(), ...coveredWards()].map(({ path, code }) => ({
-    path,
+    paths: bothLanguages(path),
     checked: checked.get(code),
   }));
 }
 
 export function sitePages(): SitePage[] {
   return [
-    ...FIXED.map((path) => ({ path })),
-    ...monthsWithEvents(everySpan(), todayInJapan()).map((month) => ({ path: `/calendar/${month}` })),
+    ...FIXED.map((path) => ({ paths: bothLanguages(path) })),
+    ...monthsWithEvents(everySpan(), todayInJapan()).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
     ...areaPages(),
-    ...indexableEvents(database()).map((event) => ({ path: `/events/${event.id}`, checked: event.checked_on })),
+    ...indexableEvents(database()).map((event) => ({ paths: eventPaths(event), checked: event.checked_on })),
   ];
 }

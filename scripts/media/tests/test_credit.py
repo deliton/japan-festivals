@@ -52,6 +52,7 @@ class CreditTest(unittest.TestCase):
             "Creator:Hasegawa Sadanobu": "Hasegawa Sadanobu",
             "ja:利用者:MASA": "MASA",
             "Hound at ja.wikipedia": "Hound",
+            "Mind meal at en.wikipedia": "Mind meal",
             "MASA (<a>talk</a>)（投稿者本人撮影）": "MASA",
             "the poster（<a>鉄虫</a>）. 投稿者。": "鉄虫",
             "Original uploader was Bakkai": "Bakkai",

@@ -17,7 +17,7 @@ PUBLIC_DOMAIN = "https://creativecommons.org/publicdomain/mark/1.0/"
 STEP = re.compile(r"/thumb/.+/(?:[a-z]+[^/]*-)?(\d+)px-[^/]*$")
 NOT_A_NAME = (
     re.compile(r"\s*(?:\(\s*(?:talk|トーク)\s*\)|（投稿者本人撮影）)"),
-    re.compile(r"\s+at (?:ja\.wikipedia|Japanese Wikipedia)\.?$"),
+    re.compile(r"\s+at (?:[a-z]{2}\.wikipedia|[A-Z]\w+ Wikipedia)\.?$"),
     re.compile(r"\s*/\s*cc-by[-\w.]*$", re.IGNORECASE),
     re.compile(r"^No machine-readable author provided\.\s*"),
     re.compile(r"\s*assumed\s*\(based on copyright claims\)\.?$"),

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import type { Lang } from "@/lib/dates";
 import { alternates } from "@/lib/site";
 import { UnlitLantern } from "../app-page/unlit-lantern";
+import { PhotoCredit } from "../event/event-card";
 import { thumb } from "../event/thumb";
 import { Breadcrumb } from "../ui/breadcrumb";
 import ui from "../ui/ui.module.css";
@@ -22,6 +23,7 @@ export interface FormPhoto {
   id: number;
   url: string;
   name: string;
+  credit: string | null;
 }
 
 export function formMetadata(lang: Lang, kind: FormKind, path: string): Metadata {
@@ -66,7 +68,10 @@ export function FormPage({ lang, kind, event, photo, form, after }: Props) {
         {photo && (
           <p className={styles.reported}>
             <img src={thumb(photo.url, 330)} alt="" width={128} height={96} decoding="async" />
-            {photo.name}
+            <span>
+              {photo.name}
+              <PhotoCredit event={{ image_credit: photo.credit }} />
+            </span>
           </p>
         )}
         {FORMS_OPEN ? form : <Closed lang={lang} kind={kind} event={event} />}

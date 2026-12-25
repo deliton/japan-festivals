@@ -6,7 +6,7 @@ import { eventName, placeText } from "@/lib/text";
 export const ROWS = 60;
 
 type Kept = Pick<CardEvent, "id" | "type" | "state" | "motif" | "is_platinum" | "position_precision"> &
-  Partial<Pick<CardEvent, "image_url" | "image_kind">>;
+  Partial<Pick<CardEvent, "image_url" | "image_kind" | "image_credit">>;
 
 export interface MapEvent extends Kept {
   name: string;
@@ -59,6 +59,7 @@ export function mapEvent(event: CardEvent, lang: Lang, today: string): MapEvent 
     is_platinum: event.is_platinum,
     position_precision: event.position_precision,
     ...(event.image_url && { image_url: event.image_url, image_kind: event.image_kind }),
+    ...(event.image_credit && { image_credit: event.image_credit }),
     lat: event.lat,
     lon: event.lon,
   };

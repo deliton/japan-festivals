@@ -34,6 +34,7 @@ test("a report names the photo it is about, only if that photo belongs to the ev
     id: shown.id,
     url: shown.url,
     name: "神社の写真：海神社",
+    credit: shown.credit_line,
   });
   expect(formPhoto("1212", String(shown.id), "ja")).toBeNull();
   expect(formPhoto("1205", undefined, "ja")).toBeNull();

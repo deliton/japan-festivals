@@ -4,6 +4,7 @@ from urllib.parse import unquote, urlsplit
 
 TERMS_WITHOUT_LICENCE = ("reserved", "unstated")
 USES = ("open", "facts_only", "not_allowed")
+PHOTO_TERMS = ("pages", "files", "credit", "accepted_on")
 LINK = re.compile(r"https?://[^\s/]+\.[^\s]+")
 CODE = re.compile(r"[A-Za-z0-9_:+-]*")
 DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
@@ -68,11 +69,29 @@ def use_errors(name: str, source: dict, config: dict) -> list[str]:
     return errors
 
 
+def photo_terms_errors(name: str, source: dict) -> list[str]:
+    terms = source.get("photos")
+    if terms is None:
+        return []
+    empty = [field for field in PHOTO_TERMS if not terms.get(field)]
+    if empty:
+        return [f"source {name}: the terms of its photos have no {field}" for field in empty]
+    return [
+        f"source {name}: {field} of its photos is not a folder of its own site"
+        for field in ("pages", "files")
+        if not terms[field].endswith("/") or owner_of(terms[field], {name: source}) != name
+    ]
+
+
 def source_errors(sources: dict[str, dict], config: dict) -> list[str]:
     return [
         error
         for name, source in sources.items()
-        for error in [*terms_errors(name, source, config), *use_errors(name, source, config)]
+        for error in [
+            *terms_errors(name, source, config),
+            *use_errors(name, source, config),
+            *photo_terms_errors(name, source),
+        ]
     ]
 
 

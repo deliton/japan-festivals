@@ -10,13 +10,17 @@ WEBP = (b"RIFF", b"WEBP")
 WIDEST = 1280
 
 
+def widths_of(copy: dict, rules: dict) -> list[int]:
+    return [*rules["widths"], rules["wide"]] if "wide" in copy else rules["widths"]
+
+
 def photo_files(files: list[str], rules: dict) -> list[str]:
     return [name for name in files if name.startswith(rules["folder"]) and name != f"{rules['folder']}README.md"]
 
 
 def parts_of(name: str, rules: dict) -> tuple[str, str, int] | None:
     found = re.fullmatch(r"(\d\d)/(\d+)-(\d+)\.webp", name.removeprefix(rules["folder"]))
-    if not found or int(found[3]) not in rules["widths"]:
+    if not found or int(found[3]) not in (*rules["widths"], rules["wide"]):
         return None
     return found[1], found[2], int(found[3])
 
@@ -51,8 +55,10 @@ def fits(size: dict[str, int], copy: dict, widest: int) -> bool:
     width, height = copy.get("width") or 0, copy.get("height") or 0
     if widest == WIDEST:
         return size == {"width": width, "height": height}
+    if widest > WIDEST and size != copy.get("wide"):
+        return False
     proportions = abs(size["width"] * height - size["height"] * width)
-    return size["width"] <= widest and proportions <= max(width, height)
+    return size["width"] <= widest and proportions <= max(width, height, *size.values())
 
 
 def copy_errors(name: str, content: bytes, copy: dict | None, image: dict | None) -> list[str]:
@@ -66,8 +72,8 @@ def copy_errors(name: str, content: bytes, copy: dict | None, image: dict | None
     return errors
 
 
-def list_errors(listed: set[tuple[str, str]], found: set[tuple[str, str, int]], rules: dict) -> list[str]:
-    wanted = {(code, number, width) for code, number in listed for width in rules["widths"]}
+def list_errors(listed: dict[tuple[str, str], dict], found: set[tuple[str, str, int]], rules: dict) -> list[str]:
+    wanted = {(code, number, width) for (code, number), copy in listed.items() for width in widths_of(copy, rules)}
     missing = [
         f"{code}/{number}-{width}.webp: in data/media/copies, but not in the folder"
         for code, number, width in sorted(wanted - found)
@@ -101,16 +107,17 @@ def errors_in(root: Path, files: list[str], config: dict) -> list[str]:
     rules = config["images"]["copies"]
     rows, listed = rows_of(root / "data"), listed_in(root / "data")
     found, errors = set(), []
+    widths = "|".join(map(str, (*rules["widths"], rules["wide"])))
     for name in photo_files(files, rules):
         parts = parts_of(name, rules)
         if parts is None:
-            errors.append(f"{name}: a copy is called <prefecture>/<id>-<{'|'.join(map(str, rules['widths']))}>.webp")
+            errors.append(f"{name}: a copy is called <prefecture>/<id>-<{widths}>.webp")
             continue
         found.add(parts)
         content, image = (root / name).read_bytes(), rows.get(parts[:2])
         errors += file_errors(name, content, rules) + credit_errors(name, image, config)
         errors += copy_errors(name, content, listed.get(parts[:2]), image)
-    return errors + list_errors(set(listed), found, rules)
+    return errors + list_errors(listed, found, rules)
 
 
 def main() -> int:

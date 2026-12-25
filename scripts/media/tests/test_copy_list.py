@@ -5,7 +5,7 @@ from importlib.util import find_spec
 from pathlib import Path
 from unittest import mock
 
-from copy_list import copy_all, copy_path
+from copy_list import copy_all, copy_path, widen
 from region import read, write
 from take_down import take_down
 
@@ -53,7 +53,9 @@ class CopyTest(unittest.TestCase):
     def test_only_open_licences_are_copied_and_festivals_come_first(self):
         self.assertEqual(self.copy(most=1)["left"], 1)
         self.assertEqual(self.made, [2])
-        self.assertEqual(self.copy(), {"copied": 2, "left": 0, "failed": {}, "removed files": 0, "bytes": 4})
+        self.assertEqual(
+            self.copy(), {"copied": 2, "left": 0, "failed": {}, "removed files": 0, "bytes": 4} | {"no longer wide": []}
+        )
         self.assertEqual(self.made, [2, 1])
         self.assertEqual(self.listed(), {str(number): {"page_url": page(number), **SIZE} for number in (1, 2)})
 
@@ -81,6 +83,22 @@ class CopyTest(unittest.TestCase):
         self.broken = [page(2)]
         report = self.copy()
         self.assertEqual((report["copied"], report["left"], list(report["failed"])), (1, 1, ["2"]))
+
+    def test_a_wide_copy_stays_until_its_photo_changes(self):
+        def make_wide(root, code, image):
+            copy_path(root, code, image["id"], 1920).write_bytes(b"x")
+            return {"width": 1920, "height": 1280}
+
+        self.copy()
+        with self.assertRaises(ValueError):
+            widen("27", ["3"], make_wide, self.root)
+        widen("27", ["2"], make_wide, self.root)
+        self.copy()
+        self.assertEqual(self.listed()["2"]["wide"], {"width": 1920, "height": 1280})
+        self.assertIn("2-1920.webp", self.files())
+        copy_path(self.root, "27", 2, 1920).unlink()
+        self.assertEqual(self.copy()["no longer wide"], ["2"])
+        self.assertNotIn("wide", self.listed()["2"])
 
     def test_copies_missing_from_the_list_are_deleted_too(self):
         self.copy()

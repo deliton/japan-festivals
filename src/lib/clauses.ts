@@ -12,7 +12,7 @@ export const SUMMARY = `
     municipality_code AS city_code, parent_code AS city_parent, municipality.name_ja AS city_ja, municipality.name_en AS city_en,
     prefecture_ja, prefecture_en, lat, lon, position_precision, occurrence.id AS occurrence_id, year, start_date, end_date, occurrence.month, state,
     basis, stability, image.id AS image_id, image.url AS image_url, image.kind AS image_kind,
-    image.width AS image_width, image.height AS image_height, focus_x AS image_focus_x, focus_y AS image_focus_y
+    image.width AS image_width, image.height AS image_height, focus_x AS image_focus_x, focus_y AS image_focus_y, image.credit_line AS image_credit
   FROM occurrence
   JOIN event ON event.id = occurrence.event_id
   JOIN place ON place.id = place_id

@@ -90,6 +90,21 @@ def read_tree(*folders: Path) -> dict:
     return catalog
 
 
+def with_names(data: Path, events: list[dict]) -> list[dict]:
+    names = read_json(data / "names_en.json", {})
+    return [
+        event | {field: event.get(field) or value for field, value in names.get(str(event["id"]), {}).items()}
+        for event in events
+    ]
+
+
+def read_named(*folders: Path) -> dict:
+    catalog = read_tree(*folders)
+    for data in folders:
+        catalog["events"] = with_names(data, catalog["events"])
+    return catalog
+
+
 def write_events(data: Path, catalog: dict) -> list[Path]:
     town_of = {place["id"]: place["municipality"] for place in catalog["places"]}
     towns: dict[str, dict] = defaultdict(lambda: {table: [] for table in TOWN_TABLES})

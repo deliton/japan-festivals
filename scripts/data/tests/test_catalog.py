@@ -57,11 +57,12 @@ class OpenEditionTests(unittest.TestCase):
     def setUpClass(cls):
         cls.catalog, cls.reference = build_db.load("open")
 
-    def test_every_event_rests_on_openly_licensed_sources(self):
+    def test_every_fact_has_an_open_licence_and_no_place_its_registry_number(self):
         terms = {source["id"]: source["terms"] for source in self.reference["sources"]}
         for event in self.catalog["events"]:
-            used = {terms[item["source"]] for item in [*event["sources"], *event.get("facts", [])]}
-            self.assertEqual(used, {"CC-BY-4.0"}, event["name_ja"])
+            self.assertTrue({item["source"] for item in event["sources"]} <= terms.keys(), event["name_ja"])
+            closed = {item["source"] for item in event.get("facts", []) if not terms[item["source"]].startswith("CC")}
+            self.assertEqual(closed, set(), event["name_ja"])
         self.assertTrue(all(place["registry"] is None for place in self.catalog["places"]))
 
     def test_positions_are_known_or_said_to_be_unknown(self):

@@ -1,0 +1,359 @@
+{
+ "places": [
+  {
+   "id": 262110001,
+   "registry": null,
+   "name_ja": "酬恩庵一休寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262110002,
+   "registry": null,
+   "name_ja": "観音寺",
+   "name_reading": null,
+   "name_en": "Kannon-ji Temple",
+   "kind": "temple",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.795333,
+   "lon": 135.761889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11630594"
+  },
+  {
+   "id": 262110003,
+   "registry": null,
+   "name_ja": "虚空蔵堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262110005,
+   "registry": null,
+   "name_ja": "月読神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262110006,
+   "registry": null,
+   "name_ja": "棚倉孫神社",
+   "name_reading": "たなくらひこじんじゃ",
+   "name_en": "Tanakurahiko Shrine",
+   "kind": "shrine",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.821431,
+   "lon": 135.763402,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153264"
+  },
+  {
+   "id": 262110007,
+   "registry": null,
+   "name_ja": "佐牙神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 262110001,
+   "place": 262110001,
+   "name_ja": "一休善哉の日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110002,
+   "place": 262110002,
+   "name_ja": "竹送り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110003,
+   "place": 262110003,
+   "name_ja": "十三まいり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110005,
+   "place": 262110005,
+   "name_ja": "大住隼人舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:14",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyotanabe-city",
+     "url": "https://www.city.kyotanabe.lg.jp/cmsfiles/contents/0000022/22860/2510kyotanabe1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110006,
+   "place": 262110006,
+   "name_ja": "瑞饋神輿",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 2,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyotanabe-city",
+     "url": "https://www.city.kyotanabe.lg.jp/cmsfiles/contents/0000022/22860/2510kyotanabe1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110007,
+   "place": 262110007,
+   "name_ja": "山本の百味と湯立",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyotanabe-city",
+     "url": "https://www.city.kyotanabe.lg.jp/cmsfiles/contents/0000022/22860/2510kyotanabe1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

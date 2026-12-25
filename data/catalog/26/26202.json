@@ -1,0 +1,1525 @@
+{
+ "places": [
+  {
+   "id": 262020003,
+   "registry": null,
+   "name_ja": "大川神社",
+   "name_reading": "おおかわじんじゃ",
+   "name_en": "Ōkawa Shrine",
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字大川",
+   "town_en": null,
+   "lat": 35.447987,
+   "lon": 135.258971,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11435192"
+  },
+  {
+   "id": 262020004,
+   "registry": null,
+   "name_ja": "朝代神社",
+   "name_reading": "あさしろじんじゃ",
+   "name_en": "Asashiro Shrine",
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字朝代",
+   "town_en": null,
+   "lat": 35.444056,
+   "lon": 135.324,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11517252"
+  },
+  {
+   "id": 262020005,
+   "registry": null,
+   "name_ja": "松尾寺",
+   "name_reading": null,
+   "name_en": "Matsunoo-dera Temple",
+   "kind": "temple",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字松尾",
+   "town_en": null,
+   "lat": 35.497428,
+   "lon": 135.469375,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11529611"
+  },
+  {
+   "id": 262020007,
+   "registry": null,
+   "name_ja": "多門院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262020008,
+   "registry": null,
+   "name_ja": "白糸浜神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字浜",
+   "town_en": null,
+   "lat": 35.474708,
+   "lon": 135.393147,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020009,
+   "registry": null,
+   "name_ja": "大森神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字森",
+   "town_en": null,
+   "lat": 35.459699,
+   "lon": 135.379626,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020010,
+   "registry": null,
+   "name_ja": "長谷日限地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字長谷",
+   "town_en": null,
+   "lat": 35.48749,
+   "lon": 135.253967,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020011,
+   "registry": null,
+   "name_ja": "雨引神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字城屋",
+   "town_en": null,
+   "lat": 35.416713,
+   "lon": 135.301936,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020012,
+   "registry": null,
+   "name_ja": "小橋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262020013,
+   "registry": null,
+   "name_ja": "伊佐津川河口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262020014,
+   "registry": null,
+   "name_ja": "河辺八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字河辺中",
+   "town_en": null,
+   "lat": 35.520923,
+   "lon": 135.404406,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020015,
+   "registry": null,
+   "name_ja": "山口神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字堂奥",
+   "town_en": null,
+   "lat": 35.461335,
+   "lon": 135.421206,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020016,
+   "registry": null,
+   "name_ja": "大俣",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262020017,
+   "registry": null,
+   "name_ja": "西飼神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字地頭",
+   "town_en": null,
+   "lat": 35.444299,
+   "lon": 135.20602,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020018,
+   "registry": null,
+   "name_ja": "湊十二社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262020019,
+   "registry": null,
+   "name_ja": "山王神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字蒲江",
+   "town_en": null,
+   "lat": 35.490782,
+   "lon": 135.293386,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020021,
+   "registry": null,
+   "name_ja": "阿良須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字小倉",
+   "town_en": null,
+   "lat": 35.47391,
+   "lon": 135.429191,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020022,
+   "registry": null,
+   "name_ja": "鈴鹿神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "田中町",
+   "town_en": "Tanakacho",
+   "lat": 35.482671,
+   "lon": 135.420989,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020023,
+   "registry": null,
+   "name_ja": "平八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字平",
+   "town_en": null,
+   "lat": 35.512422,
+   "lon": 135.380162,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020024,
+   "registry": null,
+   "name_ja": "富留山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字小倉",
+   "town_en": null,
+   "lat": 35.47391,
+   "lon": 135.429191,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020025,
+   "registry": null,
+   "name_ja": "東舞鶴公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262020026,
+   "registry": null,
+   "name_ja": "舞鶴公園（田辺城跡）",
+   "name_reading": null,
+   "name_en": "Maizuru Park Historical Grounds",
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.44575,
+   "lon": 135.330778,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q48757412"
+  }
+ ],
+ "events": [
+  {
+   "id": 262020003,
+   "place": 262020003,
+   "name_ja": "大川祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020004,
+   "place": 262020004,
+   "name_ja": "朝代神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020005,
+   "place": 262020005,
+   "name_ja": "松尾寺の仏舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "仏舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020007,
+   "place": 262020007,
+   "name_ja": "多門院の稲の虫送り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "稲の虫送り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020008,
+   "place": 262020008,
+   "name_ja": "白糸浜神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020009,
+   "place": 262020009,
+   "name_ja": "大森神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020010,
+   "place": 262020010,
+   "name_ja": "長谷地蔵祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020011,
+   "place": 262020011,
+   "name_ja": "城屋の揚松明",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020012,
+   "place": 262020012,
+   "name_ja": "小橋の精霊船",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "精霊船",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020013,
+   "place": 262020013,
+   "name_ja": "吉原の万灯籠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020014,
+   "place": 262020014,
+   "name_ja": "河辺八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020015,
+   "place": 262020015,
+   "name_ja": "山口神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020016,
+   "place": 262020016,
+   "name_ja": "大俣太鼓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太鼓",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020017,
+   "place": 262020017,
+   "name_ja": "地頭太鼓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020018,
+   "place": 262020018,
+   "name_ja": "神崎の扇踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020019,
+   "place": 262020019,
+   "name_ja": "蒲江の振物・踊り太鼓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:26",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-26",
+     "end": "2027-10-26",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020021,
+   "place": 262020008,
+   "name_ja": "白糸浜神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020022,
+   "place": 262020021,
+   "name_ja": "阿良須神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020023,
+   "place": 262020022,
+   "name_ja": "鈴鹿神社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:-1",
+   "every_years": 5,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": "2028-10-29",
+     "end": "2028-10-29",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-10-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020024,
+   "place": 262020004,
+   "name_ja": "朝代神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020025,
+   "place": 262020004,
+   "name_ja": "吉原の太刀振",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 4,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2030,
+     "start": "2030-11-03",
+     "end": "2030-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020026,
+   "place": 262020003,
+   "name_ja": "大川神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020027,
+   "place": 262020023,
+   "name_ja": "振物・神楽・三番叟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020028,
+   "place": 262020014,
+   "name_ja": "河辺八幡神社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 3,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2029,
+     "start": "2029-11-03",
+     "end": "2029-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020029,
+   "place": 262020024,
+   "name_ja": "おまつ行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:11:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-16",
+     "end": "2027-11-16",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020030,
+   "place": 262020025,
+   "name_ja": "舞鶴つつじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "http://www.maizuru-kanko.net/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020031,
+   "place": 262020026,
+   "name_ja": "田辺城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "http://www.maizuru-kanko.net/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

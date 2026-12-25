@@ -1,0 +1,49 @@
+[
+ {
+  "id": "26365-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26365-002",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26365-003",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   263650001,
+   263650002
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26365-004",
+  "url": "https://www.pref.kyoto.jp/yamashiro/ocha/yamashirocarendar.html",
+  "source": "kyoto-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2022,
+  "index": "https://www.pref.kyoto.jp/yamashiro/ocha/yamashirocarendar.html",
+  "checked_on": "2026-12-25"
+ }
+]

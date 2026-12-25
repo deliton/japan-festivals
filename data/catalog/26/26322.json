@@ -1,0 +1,557 @@
+{
+ "places": [
+  {
+   "id": 263220001,
+   "registry": null,
+   "name_ja": "東一口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 263220002,
+   "registry": null,
+   "name_ja": "雙栗神社",
+   "name_reading": "さぐりじんじゃ",
+   "name_en": "Saguri Shrine",
+   "kind": "shrine",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "佐山",
+   "town_en": "Sayama",
+   "lat": 34.876302,
+   "lon": 135.757556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q55532282"
+  },
+  {
+   "id": 263220003,
+   "registry": null,
+   "name_ja": "室城神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "下津屋",
+   "town_en": "Shimotsuya",
+   "lat": 34.876376,
+   "lon": 135.737958,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 263220004,
+   "registry": null,
+   "name_ja": "常磐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "野村",
+   "town_en": "Nomura",
+   "lat": 34.888534,
+   "lon": 135.741425,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 263220006,
+   "registry": null,
+   "name_ja": "佐古野神境内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 263220007,
+   "registry": null,
+   "name_ja": "玉田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "森",
+   "town_en": "Mori",
+   "lat": 34.897699,
+   "lon": 135.746566,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 263220008,
+   "registry": null,
+   "name_ja": "珠城神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "市田",
+   "town_en": "Ichida",
+   "lat": 34.89508,
+   "lon": 135.759142,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 263220009,
+   "registry": null,
+   "name_ja": "若宮八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "佐古",
+   "town_en": "Sako",
+   "lat": 34.881864,
+   "lon": 135.760996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 263220002,
+   "place": 263220002,
+   "name_ja": "粥占神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220003,
+   "place": 263220001,
+   "name_ja": "とんど",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220004,
+   "place": 263220003,
+   "name_ja": "矢形餅の神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220005,
+   "place": 263220004,
+   "name_ja": "鉢巻飯の神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220007,
+   "place": 263220006,
+   "name_ja": "野神の神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220008,
+   "place": 263220007,
+   "name_ja": "土割祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220009,
+   "place": 263220002,
+   "name_ja": "雙栗神社 八朔祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八朔祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:31",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-31",
+     "end": "2027-08-31",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220010,
+   "place": 263220008,
+   "name_ja": "珠城神社 八朔祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八朔祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:31",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-31",
+     "end": "2027-08-31",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220011,
+   "place": 263220009,
+   "name_ja": "千灯万灯会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:9:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-14",
+     "end": "2027-09-14",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220012,
+   "place": 263220007,
+   "name_ja": "玉田神社秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

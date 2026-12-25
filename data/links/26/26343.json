@@ -1,0 +1,40 @@
+[
+ {
+  "id": "26343-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26343-002",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   263430001
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26343-003",
+  "url": "https://www.town.ide.kyoto.jp/iju/live/1571184772424.html",
+  "source": "ide-town",
+  "events": [
+   263430001,
+   263430003
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.town.ide.kyoto.jp/iju/live/1571184772424.html",
+  "checked_on": "2026-12-25"
+ }
+]

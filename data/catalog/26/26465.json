@@ -1,0 +1,614 @@
+{
+ "places": [
+  {
+   "id": 264650001,
+   "registry": null,
+   "name_ja": "加悦谷一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 264650002,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": "字後野",
+   "town_en": null,
+   "lat": 35.49434,
+   "lon": 135.096397,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 264650003,
+   "registry": null,
+   "name_ja": "芝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": "字与謝",
+   "town_en": null,
+   "lat": 35.460273,
+   "lon": 135.085864,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 264650004,
+   "registry": null,
+   "name_ja": "岩滝地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 264650005,
+   "registry": null,
+   "name_ja": "倭文神社",
+   "name_reading": "しどりじんじゃ",
+   "name_en": "Shidori Shrine",
+   "kind": "shrine",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.51946,
+   "lon": 135.092136,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q55540540"
+  },
+  {
+   "id": 264650006,
+   "registry": null,
+   "name_ja": "出雲大社与謝分祠",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 264650007,
+   "registry": null,
+   "name_ja": "須代神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": "字明石",
+   "town_en": null,
+   "lat": 35.513364,
+   "lon": 135.110788,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 264650008,
+   "registry": null,
+   "name_ja": "滝の千年ツバキ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 264650009,
+   "registry": null,
+   "name_ja": "ちりめん街道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 264650001,
+   "place": 264650001,
+   "name_ja": "加悦谷祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yosano-town",
+     "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650002,
+   "place": 264650002,
+   "name_ja": "後野の屋台行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yosano-town",
+     "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650003,
+   "place": 264650003,
+   "name_ja": "二ツ岩の担い太鼓屋台",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yosano-town",
+     "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650004,
+   "place": 264650004,
+   "name_ja": "岩滝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:4:30:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-01",
+     "end": "2026-05-01",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-30",
+     "end": "2027-05-01",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yosano-town",
+     "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650005,
+   "place": 264650005,
+   "name_ja": "三河内曳山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yosano-town",
+     "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650006,
+   "place": 264650006,
+   "name_ja": "出雲大社与謝分祠 七夕星まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕星まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650007,
+   "place": 264650006,
+   "name_ja": "出雲大社与謝分祠 節分大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650008,
+   "place": 264650007,
+   "name_ja": "みょうが祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650009,
+   "place": 264650008,
+   "name_ja": "滝の千年ツバキまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650010,
+   "place": 264650009,
+   "name_ja": "ゆかたでぶらり☆ちりめん街道",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yosano-tourism",
+     "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

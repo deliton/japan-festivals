@@ -1,0 +1,103 @@
+[
+ {
+  "id": "26214-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26214-002",
+  "url": "https://www.0774.or.jp/event/yearly-calendar/",
+  "source": "kizugawa-tourism",
+  "events": [
+   262140003,
+   262140008,
+   262140009,
+   262140010,
+   262140011,
+   262140012,
+   262140013,
+   262140014,
+   262140015,
+   262140016,
+   262140017
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.0774.or.jp/event/yearly-calendar/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26214-003",
+  "url": "https://www.city.kizugawa.lg.jp/0000001932.html",
+  "source": "kizugawa-city",
+  "events": [
+   262140007
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://www.city.kizugawa.lg.jp/0000001932.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26214-004",
+  "url": "https://www.city.kizugawa.lg.jp/0000001938.html",
+  "source": "kizugawa-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.kizugawa.lg.jp/0000001938.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26214-005",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [
+   262140002,
+   262140003
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26214-006",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262140002,
+   262140005,
+   262140006,
+   262140007
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26214-007",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/r8october.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262140001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

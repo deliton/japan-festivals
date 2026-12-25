@@ -1,0 +1,79 @@
+[
+ {
+  "id": "26213-001",
+  "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_1010911.html",
+  "source": "nantan-city",
+  "events": [
+   262130002,
+   262130003,
+   262130004,
+   262130005
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_1010911.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26213-002",
+  "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78461.html",
+  "source": "nantan-city",
+  "events": [
+   262130015
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78461.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26213-003",
+  "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78615.html",
+  "source": "nantan-city",
+  "events": [
+   262130011,
+   262130012,
+   262130013,
+   262130014
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78615.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26213-004",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [
+   262130002,
+   262130003,
+   262130004,
+   262130005,
+   262130012,
+   262130014,
+   262130015
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26213-005",
+  "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262130001
+  ],
+  "kind": "fireworks",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

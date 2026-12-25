@@ -1,0 +1,55 @@
+[
+ {
+  "id": "26465-001",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [
+   264650002,
+   264650005
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26465-002",
+  "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+  "source": "yosano-town",
+  "events": [
+   264650001,
+   264650002,
+   264650003,
+   264650004,
+   264650005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26465-003",
+  "url": "https://yosano-kankou.net/event/",
+  "source": "yosano-tourism",
+  "events": [
+   264650001,
+   264650002,
+   264650003,
+   264650004,
+   264650005,
+   264650006,
+   264650007,
+   264650008,
+   264650009,
+   264650010
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://yosano-kankou.net/event/",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "id": "26209-001",
+  "url": "https://www.city.nagaokakyo.lg.jp/0000015387.html",
+  "source": "nagaokakyo-city",
+  "events": [
+   262090006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26209-002",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262090001,
+   262090002,
+   262090003,
+   262090004,
+   262090005,
+   262090006
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ }
+]

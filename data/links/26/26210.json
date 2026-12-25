@@ -1,0 +1,76 @@
+[
+ {
+  "id": "26210-001",
+  "url": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+  "source": "kyoto-city-tourism",
+  "events": [
+   262100001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-002",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-003",
+  "url": "https://www.kankou-yawata.org/event_news/",
+  "source": "yawata-tourism",
+  "events": [
+   262100001,
+   262100002,
+   262100004,
+   262100005,
+   262100006,
+   262100007,
+   262100008,
+   262100009,
+   262100011,
+   262100012
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-yawata.org/event_news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-004",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [
+   262100011
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-005",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262100002,
+   262100003,
+   262100004
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ }
+]

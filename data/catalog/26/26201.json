@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 262010008,
+   "registry": null,
+   "name_ja": "由良川河川敷（音無瀬橋）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 262010008,
+   "place": 262010008,
+   "name_ja": "福知山HANABI",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.fukuchiyama-hanabi.com/qa/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.fukuchiyama-hanabi.com/qa/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

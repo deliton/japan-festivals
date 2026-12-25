@@ -1,0 +1,654 @@
+{
+ "places": [
+  {
+   "id": 285010001,
+   "registry": null,
+   "name_ja": "瑠璃寺",
+   "name_reading": null,
+   "name_en": "Ruri-ji Temple",
+   "kind": "temple",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "船越",
+   "town_en": "Funakoshi",
+   "lat": 35.103417,
+   "lon": 134.423778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11573992"
+  },
+  {
+   "id": 285010002,
+   "registry": null,
+   "name_ja": "南光スポーツ公園周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "林崎",
+   "town_en": "Hayashisaki",
+   "lat": 34.992472,
+   "lon": 134.404659,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 285010003,
+   "registry": null,
+   "name_ja": "智頭急行平福駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "平福",
+   "town_en": "Hirafuku",
+   "lat": 35.048579,
+   "lon": 134.367869,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 285010004,
+   "registry": null,
+   "name_ja": "さよう文化情報センター駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 285010005,
+   "registry": null,
+   "name_ja": "田此商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "三日月",
+   "town_en": "Mikazuki",
+   "lat": 34.977692,
+   "lon": 134.448334,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 285010006,
+   "registry": null,
+   "name_ja": "上月歴史資料館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "上月",
+   "town_en": "Kozuki",
+   "lat": 34.982485,
+   "lon": 134.321473,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 285010008,
+   "registry": null,
+   "name_ja": "佐用都比賣神社",
+   "name_reading": "さよつひめのじんじゃ",
+   "name_en": "Sayotsuhimeno Shrine",
+   "kind": "shrine",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "本位田",
+   "town_en": "Honiden",
+   "lat": 35.017058,
+   "lon": 134.36558,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135041163"
+  },
+  {
+   "id": 285010009,
+   "registry": null,
+   "name_ja": "ホタルドーム駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": "上月",
+   "town_en": "Kozuki",
+   "lat": 34.982485,
+   "lon": 134.321473,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 285010010,
+   "registry": null,
+   "name_ja": "笹ヶ丘公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28501",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 285010001,
+   "place": 285010001,
+   "name_ja": "瑠璃寺 採燈大護摩・鬼追い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "採燈大護摩・鬼追い",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11772",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%91%A0%E7%92%83%E5%AF%BA_(%E5%85%B5%E5%BA%AB%E7%9C%8C%E4%BD%90%E7%94%A8%E7%94%BA)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010002,
+   "place": 285010002,
+   "name_ja": "佐用町南光ひまわり祭り花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11236",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11236",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11271",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010003,
+   "place": 285010002,
+   "name_ja": "佐用町南光ひまわり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-16",
+     "end": "2026-08-02",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11271",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/kouhou_sayo/sayo202609.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishiharima",
+     "url": "https://www.nishiharima.jp/cate/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=3614",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010004,
+   "place": 285010003,
+   "name_ja": "平福納涼大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11271",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/kouhou_sayo/sayo202609.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010005,
+   "place": 285010004,
+   "name_ja": "佐用ふるさと納涼夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11271",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/kouhou_sayo/sayo202609.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/page/3/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010006,
+   "place": 285010005,
+   "name_ja": "日限地蔵尊夏大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/event/detail.jsp?id=11300",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11271",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/%E3%80%908-24%E3%80%91%E6%97%A5%E9%99%90%E5%9C%B0%E8%94%B5%E5%B0%8A%E5%A4%8F%E5%A4%A7%E7%A5%AD%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010007,
+   "place": 285010006,
+   "name_ja": "上月行燈祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-town",
+     "url": "https://www.town.sayo.lg.jp/kouhou_sayo/sayo202609.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/%E3%80%908-9%E3%80%91%E4%B8%8A%E6%9C%88%E8%A1%8C%E7%87%88%E7%A5%AD/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010009,
+   "place": 285010008,
+   "name_ja": "佐用都比賣神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:30:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-30",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6319001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010010,
+   "place": 285010009,
+   "name_ja": "上月城ふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 285010011,
+   "place": 285010010,
+   "name_ja": "佐用町桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/page/2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sayo-tourism",
+     "url": "https://sayo-kanko.jp/event/page/3/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

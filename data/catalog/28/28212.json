@@ -1,0 +1,925 @@
+{
+ "places": [
+  {
+   "id": 282120001,
+   "registry": null,
+   "name_ja": "赤穂城跡ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": "上仮屋",
+   "town_en": "Kamikariya",
+   "lat": 34.747024,
+   "lon": 134.388374,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282120002,
+   "registry": null,
+   "name_ja": "大避神社",
+   "name_reading": "おおさけじんじゃ",
+   "name_en": "Osake Shrine",
+   "kind": "shrine",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": "坂越",
+   "town_en": "Sakoshi",
+   "lat": 34.768097,
+   "lon": 134.431986,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11439397"
+  },
+  {
+   "id": 282120003,
+   "registry": null,
+   "name_ja": "赤穂八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282120004,
+   "registry": null,
+   "name_ja": "荒神社（塩屋荒神社）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": "塩屋",
+   "town_en": "Shioya",
+   "lat": 34.773248,
+   "lon": 134.385906,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282120005,
+   "registry": null,
+   "name_ja": "伊和都比売神社",
+   "name_reading": "いわつひめじんじゃ",
+   "name_en": "Iwatsuhime Shrine",
+   "kind": "shrine",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": "御崎",
+   "town_en": "Misaki",
+   "lat": 34.727393,
+   "lon": 134.408187,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11379249"
+  },
+  {
+   "id": 282120006,
+   "registry": null,
+   "name_ja": "坂越本町大通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": "坂越",
+   "town_en": "Sakoshi",
+   "lat": 34.76106,
+   "lon": 134.426119,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282120007,
+   "registry": null,
+   "name_ja": "花岳寺通り商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282120008,
+   "registry": null,
+   "name_ja": "赤穂海浜公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282120009,
+   "registry": null,
+   "name_ja": "赤穂大石神社",
+   "name_reading": null,
+   "name_en": "Akō Ōishi Shrine",
+   "kind": "shrine",
+   "municipality": "28212",
+   "address_ja": null,
+   "town_ja": "上仮屋",
+   "town_en": "Kamikariya",
+   "lat": 34.749167,
+   "lon": 134.388611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q140190511"
+  }
+ ],
+ "events": [
+  {
+   "id": 282120001,
+   "place": 282120001,
+   "name_ja": "赤穂義士祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.ako.lg.jp/kensetsu/kankou/gishisai.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:12:14:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-14",
+     "end": "2026-12-14",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-14",
+     "end": "2027-12-14",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/gishisai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai122.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/faq/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/category/news",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E7%BE%A9%E5%A3%AB%E7%A5%AD",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120002,
+   "place": 282120002,
+   "name_ja": "坂越の船祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.ako.lg.jp/sangyoshinko/kanko/hunamaturi.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "sea_procession",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/sangyoshinko/kanko/hunamaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/autumn.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%81%BF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120003,
+   "place": 282120003,
+   "name_ja": "赤穂八幡宮秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": "https://www.city.ako.lg.jp/sangyoshinko/kanko/akohachimanguakimatsuri.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/sangyoshinko/kanko/akohachimanguakimatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/autumn.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120004,
+   "place": 282120004,
+   "name_ja": "塩屋荒神社秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/autumn.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NEAR:10:22:6:0:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6321055.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/autumn.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120005,
+   "place": 282120004,
+   "name_ja": "塩屋荒神社 とんど祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "NW:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-16",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6321055.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120006,
+   "place": 282120005,
+   "name_ja": "伊和都比売神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6321052.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120007,
+   "place": 282120006,
+   "name_ja": "たこまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/tako.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/tako.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120008,
+   "place": 282120007,
+   "name_ja": "土曜夜店",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/doyouyomise.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-13",
+     "end": "2026-06-13",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-06-20",
+     "end": "2026-06-20",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-06-27",
+     "end": "2026-06-27",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-04",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-07-11",
+     "end": "2026-07-11",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-city",
+     "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/doyouyomise.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120009,
+   "place": 282120008,
+   "name_ja": "AKO汐サイドヴィレッジ お盆納涼夏まつりナイト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://web.pref.hyogo.lg.jp/whk12/press/20260727_2.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/whk12/press/20260727_2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120010,
+   "place": 282120009,
+   "name_ja": "春の義士祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%A4%A7%E7%9F%B3%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120011,
+   "place": 282120009,
+   "name_ja": "赤穂大石神社 ゆかたまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ゆかたまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120012,
+   "place": 282120009,
+   "name_ja": "赤穂大石神社 とんど祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%A4%A7%E7%9F%B3%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120013,
+   "place": 282120009,
+   "name_ja": "赤穂大石神社 十日戎祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十日戎祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120014,
+   "place": 282120009,
+   "name_ja": "赤穂大石神社 お田植祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お田植祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120015,
+   "place": 282120009,
+   "name_ja": "赤穂大石神社 大祓式・輪越し祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祓式・輪越し祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282120016,
+   "place": 282120009,
+   "name_ja": "赤穂大石神社 天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ako-ooishijinjya.or.jp/events",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ako-oishi-shrine",
+     "url": "https://www.ako-ooishijinjya.or.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

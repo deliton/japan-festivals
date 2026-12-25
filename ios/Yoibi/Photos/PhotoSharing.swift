@@ -25,13 +25,6 @@ struct PhotoDraft: Identifiable, Sendable {
     }
 }
 
-struct PhotoSubmission: Sendable {
-    let event: Int
-    let photos: [Data]
-    let year: Int?
-    let credit: String?
-}
-
 enum PhotoReport: String, CaseIterable, Identifiable, Sendable {
     case wrongEvent
     case showsMe
@@ -65,16 +58,16 @@ enum SharingStep {
 }
 
 protocol PhotoSharing: Sendable {
-    func send(_ submission: PhotoSubmission) async throws
-    func report(_ photo: Int, reason: PhotoReport) async throws
+    func send(photos _: [Data], event _: Int, year _: Int?, credit _: String?) async throws
+    func report(photo _: Int, reason _: PhotoReport) async throws
 }
 
 struct DisconnectedPhotoSharing: PhotoSharing {
-    func send(_ submission: PhotoSubmission) async throws {
+    func send(photos _: [Data], event _: Int, year _: Int?, credit _: String?) async throws {
         throw PhotoSharingError.notConnected
     }
 
-    func report(_ photo: Int, reason: PhotoReport) async throws {
+    func report(photo _: Int, reason _: PhotoReport) async throws {
         throw PhotoSharingError.notConnected
     }
 }

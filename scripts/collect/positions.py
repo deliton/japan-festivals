@@ -31,7 +31,7 @@ class Town:
 
 def without_town(address: str, town: Town) -> str:
     text = re.sub(r"\s", "", address).removeprefix(town.prefecture)
-    short = re.sub(r"^.*郡", "", town.name)
+    short = re.sub(r"^.*?郡", "", town.name)
     ward = re.sub(r"^.*市(?=.*区$)", "", town.name)
     for prefix in (town.name, short, ward):
         text = text.removeprefix(prefix)
@@ -47,7 +47,7 @@ class Positions:
 
     def venue(self, town: Town, place: dict) -> dict | None:
         name = place["name_ja"]
-        city = re.match(r".*?市|.*", re.sub(r"^.*郡", "", town.name))[0]
+        city = re.match(r".*?市|.*", re.sub(r"^.*?郡", "", town.name))[0]
         labels = [name, f"{city}立{name}"]
         if place["kind"] == "venue":
             labels += [bare(name), f"{city}立{bare(name)}"]

@@ -1,0 +1,916 @@
+{
+ "places": [
+  {
+   "id": 282230001,
+   "registry": null,
+   "name_ja": "柏原八幡宮",
+   "name_reading": "かいばらはちまんじんじゃ",
+   "name_en": "Kaibara Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "柏原町柏原",
+   "town_en": "Kaibaracho Kaibara",
+   "lat": 35.130917,
+   "lon": 135.079417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11533670"
+  },
+  {
+   "id": 282230002,
+   "registry": null,
+   "name_ja": "成松地域（丹波市立中央小学校周辺）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "氷上町成松",
+   "town_en": "Hikamicho Narimatsu",
+   "lat": 35.174852,
+   "lon": 135.031708,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230003,
+   "registry": null,
+   "name_ja": "一宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "市島町中竹田",
+   "town_en": "Ichijimacho Nakatakeda",
+   "lat": 35.24866,
+   "lon": 135.122573,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230004,
+   "registry": null,
+   "name_ja": "国領市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "春日町国領",
+   "town_en": "Kasugacho Kokuryo",
+   "lat": 35.140807,
+   "lon": 135.12518,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230005,
+   "registry": null,
+   "name_ja": "愛育ピアいちじま",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "市島町上田",
+   "town_en": "Ichijimacho Kamida",
+   "lat": 35.207157,
+   "lon": 135.138991,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230006,
+   "registry": null,
+   "name_ja": "水分れ公園",
+   "name_reading": null,
+   "name_en": "Miwakare Park",
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "氷上町石生",
+   "town_en": "Hikamicho Iso",
+   "lat": 35.150556,
+   "lon": 135.071944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11548302"
+  },
+  {
+   "id": 282230007,
+   "registry": null,
+   "name_ja": "狭宮神社",
+   "name_reading": "さみやのじんじゃ",
+   "name_en": "Samiyano Shrine",
+   "kind": "shrine",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.094828,
+   "lon": 134.983414,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135040514"
+  },
+  {
+   "id": 282230008,
+   "registry": null,
+   "name_ja": "沼貫交流館付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "氷上町佐野",
+   "town_en": "Hikamicho Sano",
+   "lat": 35.128587,
+   "lon": 135.020651,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230009,
+   "registry": null,
+   "name_ja": "青垣住民センター駐車場・佐治川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "青垣町佐治",
+   "town_en": "Aogakicho Saji",
+   "lat": 35.242744,
+   "lon": 135.0025,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230010,
+   "registry": null,
+   "name_ja": "柏原自治会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "柏原町柏原",
+   "town_en": "Kaibaracho Kaibara",
+   "lat": 35.126571,
+   "lon": 135.081406,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230011,
+   "registry": null,
+   "name_ja": "旧鴨庄小学校グランド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "市島町上牧",
+   "town_en": "Ichijimacho Uemaki",
+   "lat": 35.205311,
+   "lon": 135.165352,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230012,
+   "registry": null,
+   "name_ja": "幸世交流施設周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "氷上町賀茂",
+   "town_en": "Hikamicho Kamo",
+   "lat": 35.193895,
+   "lon": 135.034289,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282230013,
+   "registry": null,
+   "name_ja": "石龕寺",
+   "name_reading": "せきがんじ",
+   "name_en": "Sekigan-ji Temple, Tamba",
+   "kind": "temple",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "山南町岩屋",
+   "town_en": "Sannancho Iwaya",
+   "lat": 35.10075,
+   "lon": 135.026167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11587359"
+  },
+  {
+   "id": 282230016,
+   "registry": null,
+   "name_ja": "兵主神社",
+   "name_reading": "ひょうずじんじゃ",
+   "name_en": "Hyōzu Shrine",
+   "kind": "shrine",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "春日町黒井",
+   "town_en": "Kasugacho Kuroi",
+   "lat": 35.177611,
+   "lon": 135.096167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11392796"
+  },
+  {
+   "id": 282230017,
+   "registry": null,
+   "name_ja": "延命寺",
+   "name_reading": "えんめいじ",
+   "name_en": "Enmei-ji Temple",
+   "kind": "temple",
+   "municipality": "28223",
+   "address_ja": null,
+   "town_ja": "山南町小畑",
+   "town_en": "Sannancho Obatake",
+   "lat": 35.102291,
+   "lon": 134.957369,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85880187"
+  }
+ ],
+ "events": [
+  {
+   "id": 282230001,
+   "place": 282230001,
+   "name_ja": "柏原八幡宮 厄除大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄除大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:17:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-17",
+     "end": "2027-02-18",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "burari-tambaji",
+     "url": "https://www.burari-tambaji.com/event/464",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%8E%9F%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230002,
+   "place": 282230002,
+   "name_ja": "愛宕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:23:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "burari-tambaji",
+     "url": "https://www.burari-tambaji.com/event/529",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230003,
+   "place": 282230003,
+   "name_ja": "丹波竹田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "burari-tambaji",
+     "url": "https://www.burari-tambaji.com/event/928",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230004,
+   "place": 282230004,
+   "name_ja": "国領水無月祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:7:31:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/pickup/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AE%95%E7%A5%AD_%28%E4%B8%B9%E6%B3%A2%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230005,
+   "place": 282230005,
+   "name_ja": "いちじま川裾まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230006,
+   "place": 282230006,
+   "name_ja": "生郷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230007,
+   "place": 282230007,
+   "name_ja": "狭宮神社 天神大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天神大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/pickup/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230008,
+   "place": 282230008,
+   "name_ja": "沼貫ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230009,
+   "place": 282230009,
+   "name_ja": "青垣佐治川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "burari-tambaji",
+     "url": "https://www.burari-tambaji.com/event/888",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230010,
+   "place": 282230010,
+   "name_ja": "ふるさと柏原夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230011,
+   "place": 282230011,
+   "name_ja": "鴨庄ふるさと夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/natsumatsuri_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230012,
+   "place": 282230012,
+   "name_ja": "さちよ花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/event/sachiyo_2027/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tamba-tourism",
+     "url": "https://www.tambacity-kankou.jp/images/2025/12/202512_monthry_tambacity.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230013,
+   "place": 282230013,
+   "name_ja": "石龕寺もみじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "もみじ祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E9%BE%95%E5%AF%BA",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "burari-tambaji",
+     "url": "https://www.burari-tambaji.com/event/56",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230016,
+   "place": 282230016,
+   "name_ja": "兵主神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E4%B8%BB%E7%A5%9E%E7%A4%BE_%28%E4%B8%B9%E6%B3%A2%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282230017,
+   "place": 282230017,
+   "name_ja": "延命寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%91%BD%E5%AF%BA_%28%E4%B8%B9%E6%B3%A2%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

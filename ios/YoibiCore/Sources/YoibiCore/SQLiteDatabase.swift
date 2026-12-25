@@ -6,59 +6,55 @@ import Foundation
     import CSQLite
 #endif
 
-public enum DatabaseError: Error, Equatable {
+enum DatabaseError: Error, Equatable {
     case open(String)
     case query(String)
 }
 
-public enum SQLiteValue: Hashable, Sendable {
+enum SQLiteValue: Hashable, Sendable {
     case null
     case integer(Int64)
     case real(Double)
     case text(String)
     case blob(Data)
 
-    public init(_ text: String?) {
-        self = text.map(SQLiteValue.text) ?? .null
-    }
-
-    public init(_ number: Int) {
+    init(_ number: Int) {
         self = .integer(Int64(number))
     }
 }
 
-public struct SQLiteRow {
+struct SQLiteRow {
     fileprivate let statement: OpaquePointer
 
-    public func isNull(_ column: Int32) -> Bool {
+    func isNull(_ column: Int32) -> Bool {
         sqlite3_column_type(statement, column) == SQLITE_NULL
     }
 
-    public func text(_ column: Int32) -> String {
+    func text(_ column: Int32) -> String {
         sqlite3_column_text(statement, column).map { String(cString: $0) } ?? ""
     }
 
-    public func optionalText(_ column: Int32) -> String? {
+    func optionalText(_ column: Int32) -> String? {
         isNull(column) ? nil : text(column)
     }
 
-    public func integer(_ column: Int32) -> Int {
+    func integer(_ column: Int32) -> Int {
         Int(sqlite3_column_int64(statement, column))
     }
 
-    public func optionalInteger(_ column: Int32) -> Int? {
+    func optionalInteger(_ column: Int32) -> Int? {
         isNull(column) ? nil : integer(column)
     }
 
-    public func real(_ column: Int32) -> Double {
+    func real(_ column: Int32) -> Double {
         sqlite3_column_double(statement, column)
     }
 
-    public func optionalReal(_ column: Int32) -> Double? {
+    func optionalReal(_ column: Int32) -> Double? {
         isNull(column) ? nil : real(column)
     }
 
-    public func blob(_ column: Int32) -> Data {
+    func blob(_ column: Int32) -> Data {
         guard let bytes = sqlite3_column_blob(statement, column) else { return Data() }
         return Data(bytes: bytes, count: Int(sqlite3_column_bytes(statement, column)))
     }
@@ -69,10 +65,10 @@ public struct SQLiteRow {
     }
 }
 
-public final class SQLiteDatabase {
+final class SQLiteDatabase {
     private let handle: OpaquePointer
 
-    public init(url: URL, writable: Bool = false) throws {
+    init(url: URL, writable: Bool = false) throws {
         var pointer: OpaquePointer?
         let flags = (writable ? SQLITE_OPEN_READWRITE : SQLITE_OPEN_READONLY) | SQLITE_OPEN_FULLMUTEX
         let status = sqlite3_open_v2(url.path, &pointer, flags, nil)
@@ -87,11 +83,11 @@ public final class SQLiteDatabase {
         sqlite3_close(handle)
     }
 
-    public func execute(_ sql: String) throws {
+    func execute(_ sql: String) throws {
         guard sqlite3_exec(handle, sql, nil, nil, nil) == SQLITE_OK else { throw failure() }
     }
 
-    public func forEach(_ sql: String, _ values: [SQLiteValue] = [], _ body: (SQLiteRow) throws -> Void) throws {
+    func forEach(_ sql: String, _ values: [SQLiteValue] = [], _ body: (SQLiteRow) throws -> Void) throws {
         let statement = try prepare(sql)
         defer { sqlite3_finalize(statement) }
         bind(values, to: statement)
@@ -103,7 +99,7 @@ public final class SQLiteDatabase {
         guard status == SQLITE_DONE else { throw failure() }
     }
 
-    public func rows<Row>(
+    func rows<Row>(
         _ sql: String, _ values: [SQLiteValue] = [], _ transform: (SQLiteRow) throws -> Row
     ) throws -> [Row] {
         var result: [Row] = []
@@ -111,17 +107,17 @@ public final class SQLiteDatabase {
         return result
     }
 
-    public func first<Row>(
+    func first<Row>(
         _ sql: String, _ values: [SQLiteValue] = [], _ transform: (SQLiteRow) throws -> Row
     ) throws -> Row? {
         try rows(sql, values, transform).first
     }
 
-    public func run(_ sql: String, _ values: [SQLiteValue] = []) throws {
+    func run(_ sql: String, _ values: [SQLiteValue] = []) throws {
         try forEach(sql, values) { _ in }
     }
 
-    public func runMany(_ sql: String, _ sets: [[SQLiteValue]]) throws {
+    func runMany(_ sql: String, _ sets: [[SQLiteValue]]) throws {
         let statement = try prepare(sql)
         defer { sqlite3_finalize(statement) }
         for values in sets {

@@ -121,7 +121,6 @@ struct EventSheetView: View {
 
 struct EventContent: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.language) private var language
     let detail: EventDetail
     @Binding var picture: Int
     @Binding var sheet: EventSheet?
@@ -139,7 +138,7 @@ struct EventContent: View {
                 EventFacts(detail: detail, today: model.today)
                 EventStorySections(detail: detail)
                 if model.options.sharesPhotos { SendPhotoCard(type: event.type) { sheet = .send } }
-                PastDates(detail: detail, today: model.today)
+                PastDates(detail: detail)
                 UnknownFacts(detail: detail)
                 AdSlot(size: .page).padding(.vertical, 2)
                 EventSources(detail: detail, today: model.today)

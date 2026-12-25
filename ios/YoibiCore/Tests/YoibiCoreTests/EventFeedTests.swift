@@ -17,7 +17,6 @@ struct EventFeedTests {
     @Test func foldsACrowdedDayAfterThree() {
         let events = (1...40).map { near($0, kilometres: Double($0) / 10) }
         let result = feed(events)
-        #expect(result.total == 40)
         #expect(result.items.count == 4)
         #expect(result.items.last == .folded(Day(year: 2027, month: 10, day: 9), count: 37))
     }

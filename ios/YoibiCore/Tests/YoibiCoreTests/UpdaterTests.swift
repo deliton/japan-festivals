@@ -54,6 +54,12 @@ struct UpdaterTests {
         }
     }
 
+    private static func matches(_ phrase: String, _ url: URL) throws -> [Int] {
+        try SQLiteDatabase(url: url).rows(
+            "SELECT rowid FROM event_search WHERE event_search MATCH ?", [.text("\"\(phrase)\"")]
+        ) { $0.integer(0) }
+    }
+
     @Test func countsTheSameHashAsThePublisher() throws {
         for version in 1...3 {
             let file = Published.folder.appendingPathComponent("v\(version).sqlite")
@@ -89,7 +95,7 @@ struct UpdaterTests {
         #expect(try ContentHash.of(setup.files.live) == ContentHash.of(published))
         let missing = try Set(Self.words(published)).symmetricDifference(Self.words(setup.files.live))
         #expect(missing.isEmpty)
-        #expect(try EventDatabase(url: setup.files.live).search("試験花火大会") == [9001])
+        #expect(try Self.matches("試験 験花 花火 火大 大会", setup.files.live) == [9001])
         #expect(try setup.files.prepare() == setup.files.live)
         #expect(try await setup.update(server) == .current)
     }

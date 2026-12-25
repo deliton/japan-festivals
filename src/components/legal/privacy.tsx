@@ -1,21 +1,26 @@
 import { type Lang, rangeText } from "@/lib/dates";
-import { Breadcrumb } from "../ui/breadcrumb";
+import { Breadcrumb, type Crumb } from "../ui/breadcrumb";
 import { Contact } from "../ui/contact";
 import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
-import { IN_FORCE } from "./in-force";
-import { type Part, PRIVACY } from "./privacy-copy";
+import type { Force } from "./in-force";
+import type { Part, PrivacyCopy } from "./privacy-copy";
 import styles from "./prose.module.css";
 
-function Operator({ lang }: { lang: Lang }) {
-  const words = PRIVACY[lang].operator;
-  if (!IN_FORCE) return null;
+interface Policy {
+  lang: Lang;
+  words: PrivacyCopy;
+  force: Force;
+}
+
+function Operator({ lang, words: { operator: words }, force }: Policy) {
+  if (!force) return null;
   return (
     <section className={styles.part}>
       <h2>{words.title}</h2>
       <p>
         {words.runBy}
-        {IN_FORCE.operator}
+        {force.operator}
       </p>
       <p>
         {words.contact}
@@ -25,7 +30,7 @@ function Operator({ lang }: { lang: Lang }) {
       <p>{words.changes}</p>
       <p>
         {words.since}
-        {rangeText(IN_FORCE.since, IN_FORCE.since, lang)}
+        {rangeText(force.since, force.since, lang)}
       </p>
     </section>
   );
@@ -47,14 +52,14 @@ function Topic({ title, text, links = [] }: Part) {
   );
 }
 
-export function Privacy({ lang }: { lang: Lang }) {
-  const words = PRIVACY[lang];
+export function Privacy({ under = [], ...policy }: Policy & { under?: Crumb[] }) {
+  const { lang, words, force } = policy;
   return (
     <div className={ui.page}>
-      <Breadcrumb lang={lang} trail={[{ label: words.title }]} />
+      <Breadcrumb lang={lang} trail={[...under, { label: words.title }]} />
       <div className={styles.column}>
         <h1>{words.title}</h1>
-        {!IN_FORCE && (
+        {!force && (
           <div className={styles.draft}>
             <strong>{words.draft}</strong>
             <p>{words.draftText}</p>
@@ -74,7 +79,7 @@ export function Privacy({ lang }: { lang: Lang }) {
         {words.parts.map((part) => (
           <Topic key={part.title} {...part} />
         ))}
-        <Operator lang={lang} />
+        <Operator {...policy} />
       </div>
     </div>
   );

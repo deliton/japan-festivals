@@ -38,12 +38,11 @@ struct SendPhotoCard: View {
 struct PastDates: View {
     @Environment(\.language) private var language
     let detail: EventDetail
-    let today: Day
 
     var body: some View {
         if !detail.past.isEmpty {
             PageSection(title: language("これまでの開催日", "Past dates") + detail.summary.type.mainDayNote(language)) {
-                PastDateRows(past: detail.past, today: today)
+                PastDateRows(past: detail.past)
             }
         }
     }
@@ -58,7 +57,6 @@ extension EventType {
 struct PastDateRows: View {
     @Environment(\.language) private var language
     let past: [PastDate]
-    let today: Day
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {

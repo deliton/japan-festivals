@@ -11,9 +11,11 @@
   overflow: hidden;
   aspect-ratio: 16 / 5;
   border-radius: 1rem;
-  background: #141b2e;
+  background: light-dark(#d7e3fa, #141b2e);
 }
 
+.day,
+.night,
 .sky,
 .sky img,
 .skyline {
@@ -23,6 +25,7 @@
   height: 100%;
 }
 
+.day,
 .sky img,
 .sky canvas,
 .skyline {
@@ -32,6 +35,10 @@
 
 .skyline {
   pointer-events: none;
+}
+
+.night {
+  display: none;
 }
 
 .find {
@@ -119,5 +126,15 @@
     order: 0;
     height: 8.5rem;
     aspect-ratio: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .day {
+    display: none;
+  }
+
+  .night {
+    display: block;
   }
 }

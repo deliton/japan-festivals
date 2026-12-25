@@ -27,10 +27,13 @@ export function Hero({ lang }: { lang: Lang }) {
         </form>
       </div>
       <div className={styles.scene}>
-        <Fireworks lang={lang} sky="home" className={styles.sky}>
-          <img src="/art/home-sky.svg" alt="" width={1600} height={480} />
-        </Fireworks>
-        <img src="/art/home-skyline.svg" alt="" width={1600} height={480} className={styles.skyline} />
+        <img src="/art/home-day.svg" alt="" width={1600} height={480} loading="lazy" className={styles.day} />
+        <div className={styles.night}>
+          <Fireworks lang={lang} sky="home" className={styles.sky}>
+            <img src="/art/home-sky.svg" alt="" width={1600} height={480} loading="lazy" />
+          </Fireworks>
+          <img src="/art/home-skyline.svg" alt="" width={1600} height={480} loading="lazy" className={styles.skyline} />
+        </div>
       </div>
     </div>
   );

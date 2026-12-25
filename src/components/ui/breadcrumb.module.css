@@ -1,0 +1,14 @@
+.trail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.375rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 2;
+}
+
+.trail li:not(:last-child)::after {
+  content: "›" / "";
+  margin-left: 0.375rem;
+  color: var(--muted);
+}

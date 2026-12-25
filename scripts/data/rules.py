@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from calendar import isleap
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date, timedelta
@@ -56,6 +57,11 @@ def setsubun(year: int) -> date | None:
     return date(year, 2, 2 if year in SETSUBUN_ON_FEBRUARY_2 else 3)
 
 
+def fixed_day(rule: Rule, year: int) -> date | None:
+    leap_day_missing = (rule.month, rule.day) == (2, 29) and not isleap(year)
+    return None if leap_day_missing else date(year, rule.month, rule.day)
+
+
 def weekend_of_nth_sunday(rule: Rule, year: int) -> date | None:
     sunday = nth_weekday(year, rule.month, SUNDAY, rule.nth)
     return sunday - SPAN if sunday else None
@@ -71,7 +77,7 @@ def around_sports_day(rule: Rule, year: int) -> date | None:
 
 
 STARTS = {
-    "fixed_date": lambda rule, year: date(year, rule.month, rule.day),
+    "fixed_date": fixed_day,
     "nth_weekday": lambda rule, year: nth_weekday(year, rule.month, rule.weekday, rule.nth),
     "weekend_of_nth_sunday": weekend_of_nth_sunday,
     "nearest_sunday": nearest_sunday,

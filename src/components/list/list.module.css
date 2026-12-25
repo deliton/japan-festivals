@@ -1,0 +1,51 @@
+.summary {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.note {
+  margin-top: 0.75rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.75rem;
+  background: var(--warning);
+  color: var(--warning-ink);
+  font-size: 0.8125rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.625rem;
+  margin-top: 0.75rem;
+}
+
+.layout > * {
+  min-width: 0;
+}
+
+.open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 3.125rem;
+  margin-bottom: 0.5rem;
+  border-radius: 1rem;
+  background: var(--sunk);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+@media (min-width: 60rem) {
+  .layout {
+    grid-template-columns: 17.5rem minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .open {
+    display: none;
+  }
+}

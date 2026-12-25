@@ -7,6 +7,8 @@ export type Credit = EventImage & {
   event_id: number | null;
   event_name_ja: string | null;
   event_name_en: string | null;
+  event_slug_ja: string | null;
+  event_slug_en: string | null;
 };
 
 export interface Source {
@@ -45,7 +47,8 @@ export function listCredits(
   const total = first<{ total: number }>(db, `SELECT count(*) AS total ${where}`, values)?.total ?? 0;
   const items = all<Credit>(
     db,
-    `SELECT ${IMAGE_COLUMNS}, event_id, event.name_ja AS event_name_ja, event.name_en AS event_name_en
+    `SELECT ${IMAGE_COLUMNS}, event_id, event.name_ja AS event_name_ja, event.name_en AS event_name_en,
+       slug_ja AS event_slug_ja, slug_en AS event_slug_en
      ${where} ORDER BY image.id LIMIT ? OFFSET ?`,
     [...values, limit, offset],
   );

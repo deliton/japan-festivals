@@ -1,0 +1,23 @@
+.art {
+  width: 100%;
+  height: 100%;
+  background: var(--c0);
+}
+
+.night {
+  --c0: var(--night);
+  --c1: #ff8a63;
+  --c2: #f2f5fa;
+}
+
+.sparks {
+  --c0: var(--night);
+  --c1: #9db1ff;
+  --c2: #f2f5fa;
+}
+
+.tint {
+  --c0: var(--matsuri-tint);
+  --c1: var(--matsuri);
+  --c2: var(--ink);
+}

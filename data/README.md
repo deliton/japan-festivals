@@ -3,13 +3,15 @@
 | File | Content | Written by |
 | --- | --- | --- |
 | `catalog/<prefecture>/<municipality>.json` | Places and festivals of one municipality | by hand, collectors and the scheduled update |
+| `addresses/<prefecture>/<municipality>.json` | Address of each festival's page in both languages, and its old ones | `scripts/data/addresses.py` |
 | `media/images/<prefecture>/<municipality>.json` | Photos: links, authors, licences | collectors, looked at by a person |
 | `media/texts/<prefecture>/<municipality>.json` | Descriptions and histories, by festival | by hand |
 | `media/subjects/`, `media/reviews/`, `media/stories/` | What the photos and texts are made from, described in [media/README.md](media/README.md) | `scripts/media` and whoever looked at the photos |
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
-| `sources.json` | Each source, its terms, what may be used from it and the credit it needs | by hand |
+| `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
+| `links/<prefecture>/<municipality>.json` | Pages where a date can be checked: `id`, `url`, `source`, `events` | collectors and by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
@@ -17,7 +19,7 @@
 | `links/<prefecture>/<municipality>.json` | Pages worth opening again for each municipality: `id`, `url`, `source`, `events`, `kind`, whether they give days or rules (`dates`), and `newest_year` | `scripts/collect/compile.py` |
 | `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
 
-New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. What may not be here stays in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
+New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. After adding festivals, run `python3 scripts/data/addresses.py`: the build stops when one has no address. What may not be here stays in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
 
 ## What may be used from a source
 

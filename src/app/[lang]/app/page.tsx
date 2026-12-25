@@ -11,7 +11,7 @@ import type { Pair } from "@/components/landing/day-night";
 import { isLang, todayInJapan } from "@/lib/dates";
 import { alternates, pageGraph } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 const NEAR: Pair = { day: "hirano", night: "kishiwada" };
 const MAP: Pair = { day: "otori", night: "yodogawa" };

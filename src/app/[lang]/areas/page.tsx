@@ -12,7 +12,7 @@ import { coveredPrefectures, prefectures } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
 import { REGIONS } from "../../_data/prefectures";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const dynamicParams = false;
 

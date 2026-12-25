@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const config: NextConfig = {
   poweredByHeader: false,
   htmlLimitedBots: /.*/,
-  expireTime: 7200,
+  expireTime: 120,
   experimental: { globalNotFound: true },
   outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite"] },
   async headers() {

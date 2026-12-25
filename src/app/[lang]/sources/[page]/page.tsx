@@ -6,7 +6,7 @@ import { isLang } from "@/lib/dates";
 import { pageMetadata } from "../../../_data/metadata";
 import { CreditLists, creditsOn } from "../credit-lists";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const generateStaticParams = () => [];
 

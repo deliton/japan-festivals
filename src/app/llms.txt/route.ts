@@ -1,7 +1,7 @@
 import { SITE, SITE_URL } from "@/lib/site";
 import { coveredPrefectures } from "../_data/areas";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 const both = (name: string, path: string): string =>
   `- ${name}: [English](${SITE_URL}/en${path}), [日本語](${SITE_URL}/ja${path})`;

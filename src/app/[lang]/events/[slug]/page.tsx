@@ -22,7 +22,7 @@ import { eventName } from "@/lib/text";
 import { areaSteps } from "../../../_data/areas";
 import { loadEvent, sameDaysNearby } from "../../../_data/event-page";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const generateStaticParams = () => [];
 

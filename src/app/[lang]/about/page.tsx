@@ -18,7 +18,7 @@ import { dataFacts } from "../../_data/sources";
 
 const MAP_LICENCE = "/licences/maplibre-gl.txt";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const dynamicParams = false;
 

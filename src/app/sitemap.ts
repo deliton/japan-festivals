@@ -3,7 +3,7 @@ import { type Lang, LANGS } from "@/lib/dates";
 import { SITE_URL } from "@/lib/site";
 import { sitePages } from "./_data/site-pages";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const generateSitemaps = async () => LANGS.map((id) => ({ id }));
 

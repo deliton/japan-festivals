@@ -21,7 +21,7 @@ import { coveredPrefectures } from "../_data/areas";
 import { dayCounts, nextMonthWithEvents } from "../_data/days";
 import { upcoming } from "../_data/upcoming";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const dynamicParams = false;
 

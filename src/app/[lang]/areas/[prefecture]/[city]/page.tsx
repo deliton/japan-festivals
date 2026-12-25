@@ -4,7 +4,7 @@ import { isLang } from "@/lib/dates";
 import { coveredCities, findArea } from "../../../../_data/areas";
 import { AreaView, areaMetadata } from "../../area-view";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export function generateStaticParams() {
   return coveredCities().map(({ path }) => {

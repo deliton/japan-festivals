@@ -5,7 +5,7 @@ import { eventShare } from "@/components/share/event-share";
 import { isLang } from "@/lib/dates";
 import { loadEvent } from "../../../_data/event-page";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 interface Address {
   lang: string;

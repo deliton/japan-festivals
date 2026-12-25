@@ -11,7 +11,7 @@ import { pageMetadata } from "../../_data/metadata";
 import { usedSources } from "../../_data/sources";
 import { CreditLists, creditsOn } from "./credit-lists";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const dynamicParams = false;
 

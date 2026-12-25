@@ -27,7 +27,7 @@ import { pageMetadata } from "../../../_data/metadata";
 import { monthHref } from "../month-href";
 import { NotCovered } from "../not-covered";
 
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const dynamicParams = false;
 

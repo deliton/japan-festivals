@@ -5,6 +5,7 @@ import { type FormEvent, useState } from "react";
 import type { Lang } from "@/lib/dates";
 import { FORMS } from "./copy";
 import { Check, Field } from "./fields";
+import type { FormEventName } from "./form-page";
 import styles from "./forms.module.css";
 import { PhotoPicker } from "./photo-picker";
 import { findProblem } from "./photos";
@@ -12,8 +13,8 @@ import { SendArea } from "./send-area";
 import { Sent } from "./sent";
 import { useSending } from "./use-sending";
 
-export function PhotoForm({ lang, event }: { lang: Lang; event: number | null }) {
-  const { stage, submit } = useSending({ kind: "photo", lang, event });
+export function PhotoForm({ lang, event }: { lang: Lang; event: FormEventName | null }) {
+  const { stage, submit } = useSending({ kind: "photo", lang, event: event?.id ?? null });
   const [photos, setPhotos] = useState<readonly File[]>([]);
   const [agreed, setAgreed] = useState(false);
   const words = FORMS[lang];
@@ -45,7 +46,7 @@ export function PhotoForm({ lang, event }: { lang: Lang; event: number | null })
       <p className={styles.note}>{words.checked}</p>
       <SendArea lang={lang} stage={stage} label={words.send} disabled={!ready} hint={words.ready} />
       <p className={styles.other}>
-        <Link href={`/${lang}/organisers${event ? `?event=${event}` : ""}`}>{words.organisersLink}</Link>
+        <Link href={`/${lang}/organisers${event ? `?event=${event.id}` : ""}`}>{words.organisersLink}</Link>
       </p>
     </form>
   );

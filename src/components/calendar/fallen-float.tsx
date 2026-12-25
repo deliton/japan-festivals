@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/dates";
+import { COVERS } from "../art/motifs";
 import styles from "./calendar.module.css";
 
 const LABEL: Record<Lang, string> = { ja: "倒れただんじりのイラスト", en: "Drawing of a tipped-over danjiri float" };
@@ -15,7 +16,7 @@ export function FallenFloat({ lang }: { lang: Lang }) {
         <circle cx="346" cy="240" r="9" />
       </g>
       <g transform="translate(206 150) rotate(-74) scale(.82) translate(-200 -160)">
-        <use href="/art/covers.svg#danjiri" width="400" height="300" />
+        <use href={`${COVERS}#danjiri`} width="400" height="300" />
       </g>
     </svg>
   );

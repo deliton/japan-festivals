@@ -30,6 +30,7 @@ export interface EventSummary {
   place_reading: string | null;
   place_en: string | null;
   address_ja: string | null;
+  town_ja: string | null;
   town_en: string | null;
   prefecture_code: string;
   city_code: string;

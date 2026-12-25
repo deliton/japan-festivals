@@ -1,3 +1,5 @@
+import { must } from "./must";
+
 export type Lang = "ja" | "en";
 export const LANGS: readonly Lang[] = ["ja", "en"];
 
@@ -23,17 +25,30 @@ export function daysBetween(from: string, to: string): number {
   return Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / DAY);
 }
 
-const WEEKDAYS = { ja: ["日", "月", "火", "水", "木", "金", "土"], en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] };
+const WEEKDAYS = {
+  ja: ["日", "月", "火", "水", "木", "金", "土"],
+  en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+};
 export const MONTHS_EN = [
-  "January", "February", "March", "April", "May", "June",
-  "July", "August", "September", "October", "November", "December",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
 ];
 
 function dayText(day: string, lang: Lang, withYear: boolean): string {
   const [year, month, date] = day.split("-").map(Number) as [number, number, number];
   const weekday = WEEKDAYS[lang][new Date(`${day}T00:00:00Z`).getUTCDay()];
   if (lang === "ja") return `${withYear ? `${year}年` : ""}${month}月${date}日(${weekday})`;
-  return `${weekday}, ${MONTHS_EN[month - 1]!.slice(0, 3)} ${date}${withYear ? `, ${year}` : ""}`;
+  return `${weekday}, ${must(MONTHS_EN[month - 1], "month").slice(0, 3)} ${date}${withYear ? `, ${year}` : ""}`;
 }
 
 export function rangeText(start: string, end: string, lang: Lang): string {

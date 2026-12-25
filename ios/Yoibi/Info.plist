@@ -26,5 +26,7 @@
 	<string>$(YOIBI_PHOTO_SHARING)</string>
 	<key>YoibiServerHost</key>
 	<string>$(YOIBI_SERVER_HOST)</string>
+	<key>YoibiWebsiteHost</key>
+	<string>$(YOIBI_WEBSITE_HOST)</string>
 </dict>
 </plist>

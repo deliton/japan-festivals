@@ -1,0 +1,19 @@
+{
+  "areas": {
+    "swift": ["ios/*", ".swiftlint.yml", ".swift-format"],
+    "web": ["src/*", "tests/*", "bench/*", "public/*", "*.ts", "*.mjs", "package.json", "package-lock.json", "tsconfig.json", ".env.example"],
+    "data": ["scripts/*", "data/*", "db/*", "public/data/*", "package.json", "ruff.toml"],
+    "docs": ["*.md", "LICENSE", ".gitignore"]
+  },
+  "everything": [".github/*", "quality/*", "scripts/quality/*", "scripts/verify.sh", ".shellcheckrc", ".jscpd.json"],
+  "complexity": {
+    "maxCyclomaticComplexity": 10,
+    "maxFunctionLines": 40,
+    "maxParameters": 5
+  },
+  "images": {
+    "extensions": ["avif", "bmp", "gif", "heic", "heif", "jpeg", "jpg", "mov", "mp4", "png", "psd", "tif", "tiff", "webm", "webp"],
+    "ownArtwork": ["ios/*.appiconset/*.png", "src/app/apple-icon.png", "src/app/icon.png"]
+  },
+  "openLicences": ["CC-BY-2.0", "CC-BY-2.1-JP", "CC-BY-2.5", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-2.0", "CC-BY-SA-2.1-JP", "CC-BY-SA-2.5", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "CC0", "CC0-1.0", "PDL-1.0", "PUBLIC-DOMAIN"]
+}

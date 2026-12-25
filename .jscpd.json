@@ -1,0 +1,11 @@
+{
+  "threshold": 0,
+  "minTokens": 60,
+  "minLines": 6,
+  "format": ["swift", "typescript", "tsx", "python", "css", "sql"],
+  "path": ["."],
+  "ignore": ["data/**", "public/**", "build/**", "private/**", "node_modules/**", ".next/**"],
+  "reporters": ["console"],
+  "absolute": false,
+  "gitignore": true
+}

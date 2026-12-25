@@ -17,7 +17,6 @@ interface PrivacyCopy {
     title: string;
     runBy: string;
     contact: string;
-    address: string;
     requests: string;
     changes: string;
     since: string;
@@ -88,7 +87,6 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       title: "運営者と連絡先",
       runBy: "運営者：",
       contact: "連絡先：",
-      address: "運営者の住所は、連絡先でおたずねいただければ、すぐにお答えします。",
       requests:
         "アカウントがないので、通信の記録のどれがあなたのものか、私たちには分かりません。選んだ場所は、上に書いた方法でご自分で消せます。ご自分の情報についての質問、開示や削除の求め、苦情は、この連絡先で受け付けます。いただいた連絡は、お返事と対応のためだけに使います。",
       changes: "扱い方を変えるときは、変える前にこのページを書き換え、日付を新しくします。",
@@ -153,7 +151,6 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       title: "Who runs Yoibi",
       runBy: "Run by: ",
       contact: "Contact: ",
-      address: "Ask at this contact for the operator’s address and we will tell you without delay.",
       requests:
         "There are no accounts, so we cannot tell which connection records are yours. You can remove your places yourself, as described above. Send questions, requests to see or delete your information, and complaints to this contact. We use your message only to answer it and act on it.",
       changes: "If any of this changes, we will update this page and its date first.",

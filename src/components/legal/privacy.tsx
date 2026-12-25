@@ -21,7 +21,6 @@ function Operator({ lang }: { lang: Lang }) {
         {words.contact}
         <Contact lang={lang} />
       </p>
-      <p>{words.address}</p>
       <p>{words.requests}</p>
       <p>{words.changes}</p>
       <p>

@@ -36,13 +36,14 @@ struct MonthPanel: View {
                 .accessibilityAddTraits(selection == .day(cell.day) ? .isSelected : [])
             }
         }
+        .dynamicTypeSize(.large)
         .padding(8)
         .background(Color.nightPanel, in: .rect(cornerRadius: 16))
         .contentShape(.rect)
         .gesture(swipe)
         .task(id: plan?.month) {
-            isLit = false
-            guard plan?.month == month else { return }
+            isLit = reducesMotion
+            guard plan?.month == month, !reducesMotion else { return }
             try? await Task.sleep(for: .milliseconds(30))
             isLit = true
         }
@@ -139,7 +140,13 @@ struct YearBar: View {
                 }
             }
             .contentShape(.rect)
-            .gesture(DragGesture(minimumDistance: 0).onChanged { choose(at: $0.location.x, of: area.size.width) })
+            .onTapGesture { choose(at: $0.x, of: area.size.width) }
+            .gesture(
+                DragGesture(minimumDistance: 12).onChanged { drag in
+                    guard abs(drag.translation.width) > abs(drag.translation.height) else { return }
+                    choose(at: drag.location.x, of: area.size.width)
+                }
+            )
         }
         .frame(height: 54)
         .padding(.horizontal, 16)

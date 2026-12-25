@@ -7,18 +7,21 @@
     "node": ">=22.13"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "npm run data:build && next dev",
+    "build": "npm run data:build && next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run",
-    "test:data": "python3 -m unittest discover -s scripts/data/tests",
-    "data:compile": "python3 scripts/data/compile_study.py",
+    "test": "npm run data:build && npm run data:sample && vitest run",
+    "test:data": "python3 -m unittest discover -s scripts/data/tests -t scripts/data && python3 -m unittest discover -s scripts/media/tests -t scripts/media",
+    "lint": "oxlint --config .oxlintrc.json --disable-nested-config",
+    "format": "prettier --config .prettierrc.json --no-editorconfig --write .",
+    "format:check": "prettier --config .prettierrc.json --no-editorconfig --check .",
+    "unused": "knip",
     "bench": "vitest run --config bench/vitest.config.ts",
-    "test:http": "next build && vitest run --config tests/http/vitest.config.ts",
-    "data:release": "python3 scripts/data/release.py",
-    "data:open": "python3 scripts/data/open_edition.py",
-    "data:images": "python3 scripts/data/commons.py"
+    "test:http": "npm run data:sample && YOIBI_DATABASE=tests/sample/db/yoibi.sqlite npm run build && YOIBI_DATABASE=tests/sample/db/yoibi.sqlite vitest run --config tests/http/vitest.config.ts",
+    "data:build": "python3 scripts/data/build.py",
+    "data:sample": "python3 scripts/data/build.py --root tests/sample",
+    "bench:history": "PYTHONPATH=scripts/data python3 bench/history.py"
   },
   "dependencies": {
     "next": "^16.5.3",
@@ -29,6 +32,10 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "knip": "6.58.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "prettier": "3.10.3",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },

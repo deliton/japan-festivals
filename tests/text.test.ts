@@ -1,20 +1,23 @@
 import { describe, expect, it } from "vitest";
-import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { openDatabase } from "@/lib/db";
+import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
+import { must } from "@/lib/must";
 import { eventDetail, listEvents } from "@/lib/queries";
 import { structuredData } from "@/lib/structured";
 import { eventName, warningText, whenText } from "@/lib/text";
-import { expectRuleSentences } from "./expectations";
+import { expectRuleSentences, SAMPLE } from "./expectations";
 
-const db = openDatabase("db/yoibi.sqlite");
-const detail = (query: string) => eventDetail(db, listEvents(db, { query }).items[0]!.id, "2027-01-01")!;
+const db = openDatabase(SAMPLE);
+const detail = (query: string) => must(eventDetail(db, must(listEvents(db, { query }).items[0]).id, "2027-01-01"));
 
 describe("text", () => {
   it("writes the expected state as the design brief does", () => {
     const { event, rule } = detail("塩屋 盆踊り");
     expect(whenText(event, "ja")).toBe("2027年8月28日(土)〜8月29日(日)");
     expect(whenText(event, "en")).toBe("Sat, Aug 28 – Sun, Aug 29, 2027");
-    expect(warningText(event, rule, "ja")).toBe("主催者の発表はまだありません。例年は8月の第4土曜とその翌日です。出かける前に公式情報を確認してください。");
+    expect(warningText(event, rule, "ja")).toBe(
+      "主催者の発表はまだありません。例年は8月の第4土曜とその翌日です。出かける前に公式情報を確認してください。",
+    );
     expect(warningText(event, rule, "en")).toContain("the fourth Saturday of August and the day after");
     expect(eventName(detail("海神社 盆踊り").event, "en")).toBe("Watatsumi Shrine Bon Dance");
   });
@@ -32,7 +35,9 @@ describe("text", () => {
 
   it("offers event data to search engines only for announced dates", () => {
     expect(structuredData(detail("塩屋 盆踊り"), "ja")).toEqual([]);
-    expect(structuredData(detail("神戸ルミナリエ"), "en")).toMatchObject([{ startDate: "2027-01-29", endDate: "2027-02-07", name: "32nd Kobe Luminarie" }]);
+    expect(structuredData(detail("神戸ルミナリエ"), "en")).toMatchObject([
+      { startDate: "2027-01-29", endDate: "2027-02-07", name: "32nd Kobe Luminarie" },
+    ]);
   });
 });
 

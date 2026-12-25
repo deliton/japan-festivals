@@ -4,7 +4,8 @@ import YoibiCore
 struct SettingsPage: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
-    @State private var restored: String?
+    @State private var restoration: AdFreeStore.Restoration?
+    @State private var isRestoring = false
 
     var body: some View {
         @Bindable var model = model
@@ -17,13 +18,17 @@ struct SettingsPage: View {
                 link(.chips, language("絞り込みチップ", "Filter chips"))
             }
             RowGroup {
-                link(.removeAds, language("広告を非表示にする", "Remove ads"), detail: adDetail)
-                Button(action: restore) { LinkRow(title: language("購入を復元", "Restore purchase"), detail: restored) }
-                    .buttonStyle(PressableStyle())
+                if model.offersAdFree {
+                    link(.removeAds, language("広告を非表示にする", "Remove ads"), detail: adDetail)
+                }
+                Button(action: restore) {
+                    LinkRow(title: language("購入を復元", "Restore purchase"), detail: restoration?.title(language))
+                }
+                .buttonStyle(PressableStyle()).disabled(isRestoring)
             }
             RowGroup {
                 link(.about, language("データについて", "About the data"))
-                link(.credits, language("写真の出典", "Photo credits"))
+                link(.credits, language("写真と文章の出典", "Photo and text credits"))
                 link(.privacy, language("プライバシー", "Privacy"))
                 HStack {
                     Text(language("バージョン", "Version"))
@@ -48,9 +53,11 @@ struct SettingsPage: View {
     }
 
     private func restore() {
+        isRestoring = true
+        restoration = nil
         Task {
-            await model.store.restore()
-            restored = model.store.isAdFree ? language("復元しました", "Restored") : language("購入なし", "Nothing to restore")
+            restoration = await model.store.restore()
+            isRestoring = false
         }
     }
 }

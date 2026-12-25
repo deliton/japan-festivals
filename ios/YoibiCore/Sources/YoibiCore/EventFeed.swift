@@ -56,7 +56,7 @@ public struct EventFeed: Sendable {
     public static func upcoming(
         _ events: [EventSummary], filter: EventFilter, places: [SavedPlace], today: Day
     ) -> [EventSummary] {
-        upcoming(events, on: today).filter { filter.accepts($0, places: places, today: today) }
+        upcoming(events.filter { filter.accepts($0, places: places, today: today) }, on: today)
     }
 
     static func upcoming(_ events: [EventSummary], on today: Day) -> [EventSummary] {

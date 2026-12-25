@@ -7,12 +7,11 @@ struct ReportPhotoSheet: View {
     @Environment(\.dismiss) private var dismiss
     let photo: EventPhoto
     @State private var reason: PhotoReport?
-    @State private var isSent = false
-    @State private var hasFailed = false
+    @State private var step = SharingStep.editing
 
     var body: some View {
         SheetScaffold(title: language("この写真を報告", "Report this photo")) {
-            if isSent {
+            if step == .sent {
                 Text(language("報告を受け付けました。確認します。", "Thank you. We will look at it.")).bold()
                     .frame(maxWidth: .infinity).padding(.vertical, 24)
                 Button(language("閉じる", "Close")) { dismiss() }.buttonStyle(SecondaryButtonStyle())
@@ -25,7 +24,8 @@ struct ReportPhotoSheet: View {
 
     @ViewBuilder private var form: some View {
         HStack(spacing: 12) {
-            RemotePhoto(url: photo.url) { Color.sunk }.frame(width: 64, height: 48).clipShape(.rect(cornerRadius: 8))
+            RemotePhoto(url: photo.url, focus: photo.focus) { Color.sunk }.frame(width: 64, height: 48)
+                .clipShape(.rect(cornerRadius: 8))
                 .accessibilityHidden(true)
             Text(photo.title(language)).font(.footnote)
         }
@@ -33,11 +33,15 @@ struct ReportPhotoSheet: View {
             Text(language("理由", "Reason")).font(.footnote.weight(.bold))
             ForEach(PhotoReport.allCases) { row($0) }
         }
-        if hasFailed {
-            Notice(text: language("接続できません。もう一度お試しください。", "No connection. Please try again."))
+        if step == .closed {
+            Notice(text: language("写真の報告は、まだ受け付けていません。", "Reports about photos are not open yet."))
+        } else {
+            if step == .failed {
+                Notice(text: language("接続できません。もう一度お試しください。", "No connection. Please try again."))
+            }
+            Button(language("報告する", "Report"), action: send).buttonStyle(PrimaryButtonStyle())
+                .disabled(!canSend).opacity(canSend ? 1 : 0.5)
         }
-        Button(language("報告する", "Report"), action: send).buttonStyle(PrimaryButtonStyle())
-            .disabled(reason == nil).opacity(reason == nil ? 0.5 : 1)
     }
 
     private func row(_ option: PhotoReport) -> some View {
@@ -57,16 +61,16 @@ struct ReportPhotoSheet: View {
         .accessibilityAddTraits(reason == option ? .isSelected : [])
     }
 
+    private var canSend: Bool { reason != nil && step != .sending }
+
     private func send() {
         guard let reason else { return }
-        Task {
-            do {
-                try await model.sharing.report(photo.id, reason: reason)
-                isSent = true
-            } catch {
-                hasFailed = true
-            }
-        }
+        step = .sending
+        Task { await deliver(reason) }
+    }
+
+    private func deliver(_ reason: PhotoReport) async {
+        step = await SharingStep.after { try await model.sharing.report(photo.id, reason: reason) }
     }
 }
 

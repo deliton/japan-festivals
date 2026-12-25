@@ -16,9 +16,11 @@
 	</array>
 	<key>YoibiAdFreeProduct</key>
 	<string>$(YOIBI_AD_FREE_PRODUCT)</string>
+	<key>YoibiContactEmail</key>
+	<string>$(YOIBI_CONTACT_EMAIL)</string>
 	<key>YoibiPhotoSharing</key>
 	<string>$(YOIBI_PHOTO_SHARING)</string>
-	<key>YoibiServerURL</key>
-	<string>$(YOIBI_SERVER_URL)</string>
+	<key>YoibiServerHost</key>
+	<string>$(YOIBI_SERVER_HOST)</string>
 </dict>
 </plist>

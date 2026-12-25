@@ -6,9 +6,9 @@ let shared: DatabaseSync | undefined;
 
 export function openDatabase(path: string): DatabaseSync {
   if (!existsSync(path)) throw new Error(`Database not found: ${path}`);
-  const database = new DatabaseSync(path, { readOnly: true });
-  database.exec("PRAGMA query_only = ON; PRAGMA mmap_size = 268435456;");
-  return database;
+  const opened = new DatabaseSync(path, { readOnly: true });
+  opened.exec("PRAGMA query_only = ON; PRAGMA mmap_size = 268435456;");
+  return opened;
 }
 
 export function database(): DatabaseSync {

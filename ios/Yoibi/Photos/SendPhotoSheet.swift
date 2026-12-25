@@ -3,20 +3,14 @@ import SwiftUI
 import YoibiCore
 
 struct SendPhotoSheet: View {
-    enum Step {
-        case editing
-        case sending
-        case sent
-        case failed
-    }
-
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
     @Environment(\.dismiss) private var dismiss
     let event: EventSummary
-    @State private var step = Step.editing
+    @State private var step = SharingStep.editing
     @State private var picked: [PhotosPickerItem] = []
-    @State private var drafts: [PhotoDraft] = []
+    @State private var prepared: [PhotosPickerItem: PhotoDraft] = [:]
+    @State private var unreadable = 0
     @State private var year = ""
     @State private var credit = ""
     @State private var isMine = false
@@ -34,6 +28,9 @@ struct SendPhotoSheet: View {
         }
         .task(id: picked, load)
     }
+
+    private var drafts: [PhotoDraft] { picked.compactMap { prepared[$0] } }
+    private var isPreparing: Bool { drafts.count < picked.count }
 
     private var sent: some View {
         VStack(spacing: 32) {
@@ -59,6 +56,12 @@ struct SendPhotoSheet: View {
             )
             .buttonStyle(SecondaryButtonStyle())
         }
+        if isPreparing {
+            Text(language("写真を準備しています", "Preparing your photos")).font(.footnote).foregroundStyle(Color.inkSecondary)
+        }
+        if unreadable > 0 {
+            Notice(text: language("読み込めない写真が\(unreadable)枚ありました。", "Photos that could not be read: \(unreadable)."))
+        }
         if let index = drafts.firstIndex(where: \.isTooLarge) { Notice(text: tooLarge(index)) }
         FormField(title: language("撮った年", "Year it was taken"), prompt: "", text: $year)
             .keyboardType(.numberPad)
@@ -80,11 +83,19 @@ struct SendPhotoSheet: View {
     @ViewBuilder private var notes: some View {
         Text(
             language(
-                "すべての写真は、掲載の前に確認します。位置情報は削除します。",
-                "Every photo is checked before it appears. Location data is removed."
+                "すべての写真は、掲載の前に確認します。位置情報は、送る前に削除します。",
+                "Every photo is checked before it appears. Location data is removed before sending."
             )
         )
         .font(.footnote).lineSpacing(4).foregroundStyle(Color.inkSecondary)
+        if step == .closed {
+            Notice(
+                text: language(
+                    "写真の受け付けは、まだ始まっていません。選んだ写真は送られていません。",
+                    "Yoibi does not accept photos yet. Your photos were not sent."
+                )
+            )
+        }
         if step == .failed {
             Image(decorative: "tipped-float").resizable().scaledToFit().frame(maxWidth: 200)
                 .frame(maxWidth: .infinity)
@@ -100,11 +111,13 @@ struct SendPhotoSheet: View {
         switch step {
         case .sending:
             Button(language("送信中です…", "Sending…")) {}.buttonStyle(WaitingButtonStyle()).disabled(true)
-        case .failed:
+        case .closed:
+            Button(language("閉じる", "Close")) { dismiss() }.buttonStyle(SecondaryButtonStyle())
+        case .failed where canSend:
             Button(language("もう一度送る", "Try again"), action: send).buttonStyle(PrimaryButtonStyle())
         case .editing where canSend:
             Button(language("送る", "Send"), action: send).buttonStyle(PrimaryButtonStyle())
-        case .editing, .sent:
+        case .editing, .failed, .sent:
             Button(language("送る", "Send")) {}.buttonStyle(WaitingButtonStyle()).disabled(true)
             Text(
                 language("写真を選び、2つの項目にチェックすると送れます。", "Choose a photo and tick both boxes to send.")
@@ -114,7 +127,7 @@ struct SendPhotoSheet: View {
     }
 
     private var canSend: Bool {
-        !drafts.isEmpty && !drafts.contains(where: \.isTooLarge) && isMine && hasNoFaces
+        !drafts.isEmpty && !isPreparing && !drafts.contains(where: \.isTooLarge) && isMine && hasNoFaces
     }
 
     private func tooLarge(_ index: Int) -> String {
@@ -126,20 +139,28 @@ struct SendPhotoSheet: View {
     }
 
     private func remove(_ draft: PhotoDraft) {
-        guard let index = drafts.firstIndex(where: { $0.id == draft.id }) else { return }
-        drafts.remove(at: index)
-        if picked.indices.contains(index) { picked.remove(at: index) }
+        guard let item = picked.first(where: { prepared[$0]?.id == draft.id }) else { return }
+        picked.removeAll { $0 == item }
+        prepared[item] = nil
     }
 
     @Sendable private func load() async {
-        guard picked.count != drafts.count else { return }
-        var loaded: [PhotoDraft] = []
-        for item in picked {
-            guard let data = try? await item.loadTransferable(type: Data.self) else { continue }
-            if let draft = await PhotoDraft.prepare(data) { loaded.append(draft) }
+        prepared = prepared.filter { picked.contains($0.key) }
+        guard isPreparing else { return }
+        unreadable = 0
+        var failed: Set<PhotosPickerItem> = []
+        for item in picked where prepared[item] == nil {
+            let draft = await Self.read(item)
+            guard !Task.isCancelled else { return }
+            if let draft { prepared[item] = draft } else { failed.insert(item) }
         }
-        guard !Task.isCancelled else { return }
-        drafts = loaded
+        unreadable = failed.count
+        picked.removeAll { failed.contains($0) }
+    }
+
+    private static func read(_ item: PhotosPickerItem) async -> PhotoDraft? {
+        guard let data = try? await item.loadTransferable(type: Data.self) else { return nil }
+        return await PhotoDraft.prepare(data)
     }
 
     private func send() {
@@ -147,14 +168,11 @@ struct SendPhotoSheet: View {
             event: event.eventID, photos: drafts.map(\.upload), year: Int(year), credit: credit.isEmpty ? nil : credit
         )
         step = .sending
-        Task {
-            do {
-                try await model.sharing.send(submission)
-                step = .sent
-            } catch {
-                step = .failed
-            }
-        }
+        Task { await deliver(submission) }
+    }
+
+    private func deliver(_ submission: PhotoSubmission) async {
+        step = await SharingStep.after { try await model.sharing.send(submission) }
     }
 }
 

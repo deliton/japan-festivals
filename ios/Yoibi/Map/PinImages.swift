@@ -9,12 +9,12 @@ struct PinStyle: Hashable {
     let count: Int
     var isSelected = false
 
-    init(_ event: EventSummary, count: Int = 1) {
-        type = event.type
-        isUnsure = event.state != .confirmed
-        isPlatinum = event.isPlatinum
-        isApproximate = event.place.precision.isApproximate
-        self.count = count
+    init(_ first: EventSummary, among events: [EventSummary]) {
+        type = first.type
+        isUnsure = events.contains { $0.state != .confirmed }
+        isPlatinum = events.contains(where: \.isPlatinum)
+        isApproximate = events.contains { $0.place.precision.isApproximate }
+        count = events.count
     }
 }
 

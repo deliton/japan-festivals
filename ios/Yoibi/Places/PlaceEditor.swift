@@ -89,10 +89,10 @@ struct PlaceEditor: View {
         state = .searching
         do {
             try await Task.sleep(for: .milliseconds(300))
-            results = try await model.finder.places(matching: wanted, language: language)
+            let found = try await model.finder.places(matching: wanted, language: language)
+            guard !Task.isCancelled else { return }
+            results = found
             state = .found
-        } catch is CancellationError {
-            return
         } catch {
             guard !Task.isCancelled else { return }
             state = .failed

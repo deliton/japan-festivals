@@ -10,7 +10,37 @@ public struct RuleText: Sendable {
     public func text(_ rule: DateRule) -> String? {
         guard let base = base(rule) else { return nil }
         guard rule.everyYears > 1 else { return base }
-        return language("\(rule.everyYears)年に1度、\(base)", "every \(rule.everyYears) years, \(base)")
+        return language("\(rule.everyYears)年に1度、\(base)", "\(base), every \(rule.everyYears) years")
+    }
+
+    public func isAssumed(_ rule: DateRule) -> Bool {
+        rule.stability == "single_year" || rule.stability == "unstable"
+    }
+
+    public func habit(_ rule: DateRule) -> String? {
+        guard !isAssumed(rule), let base = base(rule) else { return nil }
+        guard rule.everyYears > 1 else { return language("例年、\(base)", "Usually \(base)") }
+        return text(rule)
+    }
+
+    private func habitSentence(_ rule: DateRule) -> String? {
+        guard habit(rule) != nil, let base = base(rule) else { return nil }
+        let link = rule.kind == "fixed_date" && rule.length > 1 ? "for" : "on"
+        guard rule.everyYears > 1 else {
+            return language("例年は\(base)です。", "It is usually held \(link) \(base). ")
+        }
+        return language(
+            "\(rule.everyYears)年に1度、\(base)に開かれます。",
+            "It is held every \(rule.everyYears) years, \(link) \(base). "
+        )
+    }
+
+    private func expectation(_ rule: DateRule?) -> String {
+        guard let rule else { return "" }
+        if rule.stability == "single_year" {
+            return language("前回の開催日から推定した日程です。", "This date is worked out from the last known edition. ")
+        }
+        return habitSentence(rule) ?? ""
     }
 
     public func basis(_ rule: DateRule) -> String {
@@ -35,9 +65,9 @@ public struct RuleText: Sendable {
 
     private func fixed(_ rule: DateRule) -> String? {
         guard let month = rule.month, let day = rule.day else { return nil }
-        if rule.length == 1 { return language("毎年\(month)月\(day)日", "\(self.month(month)) \(day) every year") }
+        if rule.length == 1 { return language("\(month)月\(day)日", "\(self.month(month)) \(day)") }
         return language(
-            "毎年\(month)月\(day)日から\(rule.length)日間", "\(rule.length) days from \(self.month(month)) \(day) every year"
+            "\(month)月\(day)日から\(rule.length)日間", "\(rule.length) days from \(self.month(month)) \(day)"
         )
     }
 
@@ -110,7 +140,7 @@ extension RuleText {
     public func label(_ state: DateState) -> String {
         switch state {
         case .confirmed: language("日程確定", "Date confirmed")
-        case .expected: language("例年の見込み", "Expected date")
+        case .expected: language("日程見込み", "Expected date")
         case .uncertain: language("日程未確認", "Date not confirmed")
         case .monthOnly: language("日にち未定", "Day not set")
         case .cancelled: language("中止", "Cancelled")
@@ -121,12 +151,11 @@ extension RuleText {
         switch event.state {
         case .confirmed: return nil
         case .expected:
-            let usual = rule.flatMap(text)
-            let japanese = usual.map { "例年は\($0)です。" } ?? ""
-            let english = usual.map { "It is usually held on \($0). " } ?? ""
+            let usual = expectation(rule)
             return language(
-                "主催者の発表はまだありません。\(japanese)出かける前に公式情報を確認してください。",
-                "The organiser has not announced this date yet. \(english)Check official information before you go."
+                "主催者の発表は、まだ確認できていません。\(usual)出かける前に公式情報を確認してください。",
+                "We have not found an announcement from the organiser yet. \(usual)"
+                    + "Check official information before you go."
             )
         case .uncertain:
             return language(

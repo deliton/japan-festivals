@@ -11,12 +11,16 @@ public struct EventText: Sendable {
 
     public func name(_ event: EventSummary) -> String {
         if language == .japanese {
-            return event.titleJa != nil || event.category != "shrine" ? event.nameJa : "\(event.nameJa)の祭り"
+            return isNamedAfterPlace(event) ? "\(event.nameJa)の祭り" : event.nameJa
         }
         if let name = event.nameEn { return name }
         let place = event.place.nameEn ?? event.place.nameJa
         if let title = event.titleEn { return "\(place) \(title)" }
-        return event.category == "shrine" && event.titleJa == nil ? "Festival at \(place)" : event.nameJa
+        return isNamedAfterPlace(event) ? "Festival at \(place)" : event.nameJa
+    }
+
+    private func isNamedAfterPlace(_ event: EventSummary) -> Bool {
+        event.titleJa == nil && event.nameJa == event.place.nameJa
     }
 
     public func secondName(_ event: EventSummary) -> String? {
@@ -31,7 +35,7 @@ public struct EventText: Sendable {
 
     public func area(_ place: EventPlace, withPrefecture: Bool = false) -> String {
         if language == .japanese {
-            let town = place.addressJa.map(Self.withoutNumbers) ?? ""
+            let town = place.townJa ?? address(place).map(Self.withoutNumbers) ?? ""
             return (withPrefecture ? place.prefectureJa : "") + place.cityJa + town
         }
         let parts = [place.townEn, place.cityEn] + (withPrefecture ? [place.prefectureEn] : [])
@@ -42,8 +46,13 @@ public struct EventText: Sendable {
         let name = placeName(place)
         let area =
             language == .japanese
-            ? place.prefectureJa + place.cityJa + (place.addressJa ?? "") : self.area(place, withPrefecture: true)
+            ? place.prefectureJa + place.cityJa + (address(place) ?? place.townJa ?? "")
+            : self.area(place, withPrefecture: true)
         return language("\(name)（\(area)）", "\(name) (\(area))")
+    }
+
+    public func address(_ place: EventPlace) -> String? {
+        place.addressJa.flatMap { $0 == place.nameJa ? nil : $0 }
     }
 
     static func withoutNumbers(_ address: String) -> String {
@@ -146,12 +155,26 @@ extension EventText {
             ? capitalised(parts[0]) : parts.joined(separator: language("・", ", "))
     }
 
+    public func coverage(_ events: [EventSummary]) -> String {
+        var counts: [String: Set<Int>] = [:]
+        for event in events {
+            counts[language(event.place.prefectureJa, event.place.prefectureEn), default: []].insert(event.eventID)
+        }
+        return counts.sorted { ($1.value.count, $0.key) < ($0.value.count, $1.key) }
+            .map { language("\($0.key)\($0.value.count)件", "\($0.key) (\($0.value.count))") }
+            .joined(separator: language("、", ", "))
+    }
+
     public func soon(_ event: EventSummary) -> String? {
+        guard event.state != .uncertain else { return nil }
         guard let start = event.start, let end = event.end else {
             guard let month = event.yearMonth else { return nil }
             return language("\(self.month(month))の開催見込み", "expected in \(self.month(month))")
         }
-        if start <= today, end >= today { return language("今日", "today") }
+        return start <= today && end >= today ? language("今日", "today") : countdown(to: start, event)
+    }
+
+    private func countdown(to start: Day, _ event: EventSummary) -> String? {
         if let weekend = Period.weekend.days(from: today), event.overlaps(weekend) {
             return language("今週末", "this weekend")
         }

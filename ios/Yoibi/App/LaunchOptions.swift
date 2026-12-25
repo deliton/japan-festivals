@@ -70,7 +70,14 @@ struct LaunchOptions {
 
 enum AppConfiguration {
     static var server: URL? {
-        text("YoibiServerURL").flatMap { URL(string: $0) }
+        text("YoibiServerHost").flatMap { URL(string: "https://\($0)") }
+    }
+
+    static var contact: String? {
+        #if DEBUG
+            if let sample = UserDefaults.standard.string(forKey: "contact") { return sample }
+        #endif
+        return text("YoibiContactEmail")
     }
 
     static var sharesPhotos: Bool { text("YoibiPhotoSharing") == "YES" }

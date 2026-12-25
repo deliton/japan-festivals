@@ -44,6 +44,13 @@ public struct EventFilter: Codable, Hashable, Sendable {
         return plain == EventFilter() || (places == nil && plain == EventFilter())
     }
 
+    public func resolved(for saved: [SavedPlace]) -> EventFilter {
+        var result = self
+        let known = places?.intersection(saved.map(\.slot)) ?? []
+        result.places = known.isEmpty ? nil : known
+        return result
+    }
+
     public func merged(with other: EventFilter) -> EventFilter {
         var result = self
         result.types.formIntersection(other.types)
@@ -174,8 +181,8 @@ public struct Widening: Hashable, Sendable {
     public static func first(
         for filter: EventFilter, events: [EventSummary], places: [SavedPlace], today: Day
     ) -> Widening? {
-        options(for: filter).first { option in
-            events.contains { !$0.isOver(on: today) && option.filter.accepts($0, places: places, today: today) }
+        options(for: filter).first {
+            EventFeed.count(events: events, filter: $0.filter, places: places, today: today) > 0
         }
     }
 

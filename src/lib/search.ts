@@ -14,7 +14,7 @@ export function fold(text: string): string {
 const isAscii = (run: string) => run.charCodeAt(0) < 128;
 
 function bigrams(run: string): string[] {
-  const chars = [...run];
+  const chars = Array.from(run);
   return chars.map((_, index) => chars.slice(index, index + 2).join(""));
 }
 

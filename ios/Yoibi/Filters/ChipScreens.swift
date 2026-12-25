@@ -11,7 +11,8 @@ struct SaveChipSheet: View {
     var body: some View {
         SheetScaffold(title: language("この条件を保存", "Save this filter")) {
             NameField(title: language("チップの名前", "Chip name"), text: $name)
-            Text("\(FilterSummary(language: language).text(filter))\(limits)").font(.footnote).lineSpacing(3)
+            Text("\(FilterSummary(language: language, places: model.places).text(filter))\(limits)").font(.footnote)
+                .lineSpacing(3)
                 .foregroundStyle(Color.inkSecondary)
             Button(language("保存", "Save"), action: save)
                 .buttonStyle(PrimaryButtonStyle())
@@ -37,31 +38,6 @@ struct SaveChipSheet: View {
     }
 }
 
-struct FilterSummary {
-    let language: Language
-
-    func text(_ filter: EventFilter) -> String {
-        [period(filter), types(filter), place(filter)].compactMap { $0 }.joined(separator: language("・", ", "))
-    }
-
-    private func period(_ filter: EventFilter) -> String? {
-        filter.period == .any ? nil : filter.period.title(language)
-    }
-
-    private func types(_ filter: EventFilter) -> String {
-        EventType.allCases.filter { filter.types.contains($0) }.map { $0.name(language) }
-            .joined(separator: language("と", " and "))
-    }
-
-    private func place(_ filter: EventFilter) -> String {
-        guard let places = filter.places else { return language("全国", "all Japan") }
-        return language(
-            "\(places.count)か所から\(filter.radius)km",
-            "within \(filter.radius) km of \(places.count == 1 ? "1 place" : "\(places.count) places")"
-        )
-    }
-}
-
 struct NameField: View {
     let title: String
     @Binding var text: String
@@ -81,7 +57,10 @@ struct NameField: View {
 struct ChipsPage: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.isLargeText) private var isLargeText
+    @Environment(\.accessibilityReduceMotion) private var reducesMotion
     @State private var renaming: FilterChip?
+    @State private var rowHeight = MoveHandle.usualRow
     @State private var name = ""
 
     var body: some View {
@@ -110,13 +89,21 @@ struct ChipsPage: View {
                     ) {
                         delete(chip)
                     }
-                    Text(chip.title(language))
-                    Spacer(minLength: 0)
-                    LinkButton(title: language("名前を変更", "Rename")) {
-                        name = chip.title(language)
-                        renaming = chip
+                    AdaptiveStack(spacing: isLargeText ? 0 : 10) {
+                        Text(chip.title(language)).multilineTextAlignment(.leading)
+                            .padding(.vertical, isLargeText ? 6 : 0)
+                            .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                        LinkButton(title: language("名前を変更", "Rename")) {
+                            name = chip.title(language)
+                            renaming = chip
+                        }
                     }
-                    MoveHandle(title: chip.title(language)) { move(chip, by: $0) }
+                    MoveHandle(title: chip.title(language), rowHeight: rowHeight) { move(chip, by: $0) }
+                }
+                .onGeometryChange(for: CGFloat.self) {
+                    $0.size.height
+                } action: {
+                    rowHeight = max($0 + 1, MoveHandle.usualRow)
                 }
             }
         }
@@ -159,7 +146,7 @@ struct ChipsPage: View {
     private func move(_ chip: FilterChip, by step: Int) {
         guard let index = model.chips.firstIndex(where: { $0.id == chip.id }) else { return }
         let target = min(max(index + step, 0), model.chips.count - 1)
-        withAnimation(.snappy) { model.chips.insert(model.chips.remove(at: index), at: target) }
+        withAnimation(reducesMotion ? nil : .snappy) { model.chips.insert(model.chips.remove(at: index), at: target) }
     }
 }
 
@@ -178,17 +165,20 @@ struct RowButton: View {
 }
 
 struct MoveHandle: View {
+    static let usualRow: CGFloat = 53
+
     @Environment(\.language) private var language
     @State private var moved = 0
     let title: String
+    var rowHeight = MoveHandle.usualRow
     let move: (Int) -> Void
 
     var body: some View {
-        YoibiIcon(.handle, size: 22).foregroundStyle(Color.ink).frame(minWidth: 32, minHeight: 44).contentShape(.rect)
+        YoibiIcon(.handle, size: 22).foregroundStyle(Color.ink).frame(minWidth: 44, minHeight: 44).contentShape(.rect)
             .gesture(
                 DragGesture(minimumDistance: 4, coordinateSpace: .global)
                     .onChanged { drag in
-                        let steps = Int((drag.translation.height / 53).rounded())
+                        let steps = Int((drag.translation.height / rowHeight).rounded())
                         if steps != moved { move(steps - moved) }
                         moved = steps
                     }

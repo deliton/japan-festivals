@@ -38,7 +38,7 @@ struct EventTextTests {
         #expect(japanese.name(event) == "見本神社 秋祭り")
         #expect(english.name(event) == "Mihon Shrine Autumn Festival")
         #expect(japanese.secondName(event) == "Mihon Shrine Autumn Festival")
-        #expect(japanese.area(event.place) == "明石市見本町")
+        #expect(japanese.area(event.place) == "明石市見本町一丁目")
         #expect(english.area(event.place) == "Mihoncho 1, Akashi")
         #expect(japanese.folded(Day(year: 2027, month: 10, day: 9), count: 37) == "10月9日(土) ほか37件")
         #expect(english.folded(Day(year: 2027, month: 10, day: 9), count: 37) == "37 more on Sat, Oct 9")
@@ -50,11 +50,11 @@ struct EventTextTests {
         #expect(RuleText(language: .english).text(sunday) == "the second Sunday of October and the day before")
         #expect(
             RuleText(language: .japanese).warning(Fixture.event(1), rule: sunday)
-                == "主催者の発表はまだありません。例年は10月の第2日曜とその前日です。出かける前に公式情報を確認してください。"
+                == "主催者の発表は、まだ確認できていません。例年は10月の第2日曜とその前日です。出かける前に公式情報を確認してください。"
         )
         #expect(
             RuleText(language: .english).warning(Fixture.event(1), rule: nil)
-                == "The organiser has not announced this date yet. Check official information before you go."
+                == "We have not found an announcement from the organiser yet. Check official information before you go."
         )
         #expect(RuleText(language: .japanese).warning(Fixture.event(1, state: .confirmed), rule: sunday) == nil)
         for kind in ["fixed_date", "nth_weekday", "nearest_sunday", "nearest_weekend", "first_horse_day", "setsubun"] {
@@ -62,5 +62,19 @@ struct EventTextTests {
             #expect(RuleText(language: .english).text(rule) != nil, "\(kind)")
         }
         #expect(RuleText(language: .japanese).text(DateRule(kind: "none")) == nil)
+    }
+
+    @Test func neverCallsOneEditionUsual() {
+        let text = RuleText(language: .english)
+        var rule = DateRule(kind: "fixed_date", month: 10, day: 9, length: 3)
+        #expect(text.habit(rule) == "Usually 3 days from October 9")
+        #expect(text.warning(Fixture.event(1), rule: rule)?.contains("usually held for 3 days from October 9.") == true)
+        rule.everyYears = 6
+        #expect(text.habit(rule) == "3 days from October 9, every 6 years")
+        #expect(text.warning(Fixture.event(1), rule: rule)?.contains("held every 6 years, for 3 days") == true)
+        rule.stability = "single_year"
+        #expect(text.habit(rule) == nil)
+        #expect(text.warning(Fixture.event(1), rule: rule)?.contains("from the last known edition") == true)
+        #expect(RuleText(language: .japanese).warning(Fixture.event(1), rule: rule)?.contains("例年") == false)
     }
 }

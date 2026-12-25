@@ -19,8 +19,8 @@ struct YoibiApp: App {
                 .environment(\.locale, Locale(identifier: model.language == .japanese ? "ja_JP" : "en_US"))
                 .task { await model.start() }
                 .onChange(of: scenePhase) { _, phase in
-                    guard phase == .active, model.phase == .ready else { return }
-                    Task { await model.refresh() }
+                    guard phase == .active else { return }
+                    Task { await model.becomeActive() }
                 }
         }
     }

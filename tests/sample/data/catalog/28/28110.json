@@ -1,0 +1,122 @@
+{
+  "places": [
+    {
+      "id": 1045,
+      "registry": null,
+      "name_ja": "メリケンパーク・東遊園地",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28110",
+      "address_ja": "メリケンパーク・東遊園地",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.68166667,
+      "lon": 135.18833333,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1213,
+      "registry": null,
+      "name_ja": "メリケンパーク",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28110",
+      "address_ja": "メリケンパーク",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.68166667,
+      "lon": 135.18833333,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    }
+  ],
+  "events": [
+    {
+      "id": 1045,
+      "place": 1045,
+      "name_ja": "第32回 神戸ルミナリエ",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": "32nd Kobe Luminarie",
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "city",
+      "scale": "regional",
+      "rule": null,
+      "every_years": 1,
+      "basis": "announcement",
+      "stability": "announced",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-01-29",
+          "end": "2027-02-07",
+          "month": 1,
+          "state": "confirmed",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/a64051/850149924402.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "general"
+    },
+    {
+      "id": 1423,
+      "place": 1213,
+      "name_ja": "みなとHANABI",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": "Minato HANABI",
+      "highlight_ja": null,
+      "type": "fireworks",
+      "has_fireworks": true,
+      "category": "fireworks",
+      "scale": "regional",
+      "rule": "M:10",
+      "every_years": 1,
+      "basis": "last_known_date",
+      "stability": "unstable",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": null,
+          "end": null,
+          "month": 10,
+          "state": "month_only",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-10-23",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/a44800/908862138215.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "fireworks"
+    }
+  ]
+}

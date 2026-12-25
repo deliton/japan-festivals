@@ -1,5 +1,6 @@
 import Observation
 import StoreKit
+import YoibiCore
 
 @MainActor
 @Observable
@@ -10,6 +11,12 @@ final class AdFreeStore {
         case unavailable
         case buying
         case pending
+        case failed
+    }
+
+    enum Restoration {
+        case restored
+        case nothing
         case failed
     }
 
@@ -34,6 +41,7 @@ final class AdFreeStore {
             guard case .verified(let transaction) = result else { continue }
             await transaction.finish()
             await checkOwnership()
+            if isAdFree, state == .pending { state = .ready }
         }
     }
 
@@ -62,9 +70,17 @@ final class AdFreeStore {
         }
     }
 
-    func restore() async {
-        try? await AppStore.sync()
+    func restore() async -> Restoration? {
+        var problem: Restoration? = .nothing
+        do {
+            try await AppStore.sync()
+        } catch StoreKitError.userCancelled {
+            problem = nil
+        } catch {
+            problem = .failed
+        }
         await checkOwnership()
+        return isAdFree ? .restored : problem
     }
 
     private func checkOwnership() async {
@@ -74,5 +90,15 @@ final class AdFreeStore {
             owns = owns || transaction.revocationDate == nil
         }
         isAdFree = owns
+    }
+}
+
+extension AdFreeStore.Restoration {
+    func title(_ language: Language) -> String {
+        switch self {
+        case .restored: language("復元しました", "Restored")
+        case .nothing: language("復元できる購入はありません", "Nothing to restore")
+        case .failed: language("復元できませんでした", "Could not restore")
+        }
     }
 }

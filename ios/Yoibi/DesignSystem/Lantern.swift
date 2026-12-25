@@ -43,9 +43,3 @@ struct Lantern: View {
         .accessibilityHidden(true)
     }
 }
-
-struct FireworkMark: View {
-    var body: some View {
-        YoibiIcon(.fireworks, size: 13).foregroundStyle(Color.nightFireworks)
-    }
-}

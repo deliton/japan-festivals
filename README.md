@@ -2,16 +2,22 @@
 
 A website and a data service about festivals and fireworks in Japan, in Japanese and English. It says what is on near a place and when, and it says how sure the date is. An iPhone app will ship with the same database inside and fetch only what changed. "Yoibi" (よいび) is the working name.
 
-> Status: first version of the data pipeline, the database, the API and plain pages. There is no visual design yet, no iPhone app, and nothing is deployed.
+> Status: first version of the data pipeline, the database, the API and plain pages. Nothing is deployed.
 
-## Two editions of the data
+## Where the data lives
 
-| Edition | Where | Festivals | What it holds |
-| --- | --- | --- | --- |
-| open | this repository | 26 | Kobe festivals known only from pages the city publishes under CC BY 4.0 |
-| full | `private/`, not in this repository | 436 | All of the Akashi and Kobe study, including rows from sources without an open licence |
+The source of truth is a readable JSON file per municipality, in `data/`. The SQLite database, the file the app downloads and the update files are built from them and stay out of git.
 
-Everything here runs on the open edition. When `private/` exists, the data scripts and tests use it too.
+| | What | Kept in git |
+| --- | --- | --- |
+| `data/catalog/28/28106.json` | Places and festivals of one municipality | yes |
+| `data/media/` | Photos (links and licences) and texts, by municipality | yes |
+| `db/yoibi.sqlite` | The database that the site reads and the app ships with | no, built |
+| `public/data/` | Manifest, whole database and deltas, for the app to download | no, built |
+
+There are two editions. The open one is this repository: festivals known only from openly licensed pages. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
+
+Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 45 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
 
 ## Getting started
 
@@ -26,49 +32,62 @@ npm run dev
 
 | Command | What it does |
 | --- | --- |
-| `npm test` | Unit tests for queries, search, texts and updates |
+| `npm run data:build` | Builds the database and the files for the app. `dev`, `build` and `test` run it first |
+| `npm test` | Unit tests for queries, search, texts and updates, on the fixed festivals of `tests/sample`, and a check of what every page of the current data says |
 | `npm run test:http` | Builds the site, starts it and tests pages and API over HTTP |
-| `npm run test:data` | Python tests for rules, catalogue and database build |
+| `npm run test:data` | Python tests for rules, catalogue, database and update files |
 | `npm run typecheck` | Type check |
-| `npm run data:release -- 2027010101` | Builds the database and publishes the file and the delta from the previous version |
-| `npm run data:open` | Cuts the open edition from the full one |
+| `npm run bench`, `npm run bench:history` | Measurements |
 
 ## Layout
 
 ```
-data/            Shared reference data and the open catalogue
-db/              The database the site reads
-public/data/     What the app downloads: manifest, whole file, deltas
-scripts/data/    Rules, geocoding, database build, deltas, releases
+data/            Catalogue, media and reference data
+scripts/data/    Rules, geocoding, database build, update files
 src/app/         Pages and API routes
 src/lib/         Queries, search, texts, update planning, delta reference code
-tests/           Unit and HTTP tests
+tests/           Unit and HTTP tests, and `sample/`, the fixed festivals they read
 bench/           Measurements
 ```
 
 ## Settings
 
-All are optional. See `.env.example`.
+All are optional. See `.env.example`. The Python build reads the environment only, not `.env.local`.
 
 | Variable | Use |
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps |
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
-| `YOIBI_FILES` | Folder with the manifest instead of `public/data` |
-| `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/` |
+| `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
+| `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |
 | `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent |
 
 ## API
 
-All answers are JSON. A wrong parameter answers 400 with a reason.
+Files made once at build, served without running code:
 
-| Route | Parameters |
+| Address | Content |
 | --- | --- |
-| `/api/v1/events` | `from`, `to`, `type`, `state`, `city`, `q`, `undated`, `limit`, `offset` |
-| `/api/v1/near` | `lat`, `lon`, `radius_km`, `sort` (`best`, `distance`, `date`), and the filters above |
-| `/api/v1/map` | `bbox` (west, south, east, north), `zoom`, and the filters above. Clusters when far, single events when near |
-| `/api/v1/events/{id}` | One event with rule, years, past dates, sources, texts, images and Platinum criteria |
-| `/api/v1/updates` | `version` and `schema` that the app holds |
+| `/data/manifest.json` | Version of the data, the whole file and the deltas |
+| `/api/v1/areas` | The 47 prefectures and their municipalities, with counts |
+| `/api/v1/sources` | Sources, terms and credits |
+
+Functions that read the database:
+
+| Address | Adds to the filters |
+| --- | --- |
+| `/api/v1/events` | `sort` (`date`, `best`, `distance`), `fold`, `limit`, `offset` |
+| `/api/v1/events/{id}` | One festival with rule, years, past dates, sources, texts, images, facts and Platinum criteria |
+| `/api/v1/days` | How many festivals each day has, `from` and `to` required |
+| `/api/v1/map` | `bbox` (west, south, east, north), `zoom`. Clusters when far, single festivals when near |
+| `/api/v1/search` | `q`: festivals and areas for the search field |
+| `/api/v1/credits` | `q`, `ids`, `limit`, `offset`: photos with author and licence |
+
+Filters of events, days and map: `from`, `to`, `type`, `state`, `scale`, `platinum`, `prefecture`, `city`, `q`, `undated`, `near` (up to three points, home first), `radius_km`.
+
+A wrong, unknown or repeated parameter answers 400 with `{"error": {"code", "parameter", "message"}}`, and a missing festival 404. The network keeps an answer until midnight in Japan, because lists start today, and a deployment empties that cache.
+
+The code does not count requests: each function instance would only see its own share. At launch, one rate limit rule in the hosting firewall covers `/api/`.
 
 ## Date states
 
@@ -84,18 +103,23 @@ All answers are JSON. A wrong parameter answers 400 with a reason.
 | `place` | 神社の写真, お寺の写真 or 会場の写真 / Photo of the shrine, temple or place |
 | `illustration` | イラスト / Illustration, chosen by `event.motif` when the page has only a photo of the place or none |
 
-Each image carries author, source, licence, link to the original page and `clearance`, the reason it may be used: `licence`, `site_terms`, `permission`, `sender` or `own_work`. An image without a clearance stays in the catalogue with a note and never enters the database, so neither the site nor the app can show it. Credits are the last block of the page. `credit_line` holds wording that a source asks for, such as 写真提供：神戸市.
+Each image carries author, source, licence, link to the original page and `clearance`, the reason it may be used. An image enters the database only when it has a clearance and somebody looked at it (`looked_on`), so neither the site nor the app can show another one. Credits are the last block of the page.
 
-There are no illustrations yet, and no way to send a photo. No image file is in this repository: the pages load them from Wikimedia Commons. Before launch they should be copied to our own storage.
+No image file is in this repository: the pages load them from Wikimedia Commons. Before launch they should be copied to our own storage.
 
 ## Updates for the app
 
 1. The app ships with the database and copies it to a writable folder.
-2. It asks `/api/v1/updates` with its version. The answer is `none`, a chain of deltas, or the whole file. The whole file comes when the schema changed, when the app missed more than 24 versions, or when the deltas would weigh more than 30% of it.
-3. It checks the SHA-256 of what it downloaded, applies a delta in one transaction, and compares a hash of the resulting content with the one the server published. Any mismatch rolls back.
-4. Without a connection it keeps what it has.
+2. It reads `/data/manifest.json`. A state of the data is named by the hash of its rows, not by a number.
+3. `src/lib/updates.ts` says what to do: nothing, a chain of deltas, or the whole file. The whole file comes when no chain starts at what the app holds, or when the chain would weigh more than 30% of it. When the schema changed, there is nothing to download: the next version of the app brings its own database.
+4. It checks the SHA-256 of what it downloaded, applies a delta in one transaction, and compares the hash of the rows with the published one. Any mismatch rolls back, and after a delta that failed the app takes the whole file (`deltaFailed` in `planUpdate`).
+5. Without a connection it keeps what it has.
 
-`src/lib/delta.ts` is the reference for the Swift version. The content hash is over rows, not over the file, so two SQLite versions agree on it. Things the user saves belong in another file.
+Nobody writes the deltas by hand. Each build compares its database with the one that is live, writes the step between the two and carries over the earlier ones, up to 24. So a phone that skipped releases has a way forward, also after a change was undone or when two pull requests merged in any order. A phone without a way takes the whole file: that happens when two builds ran at the same time and one replaced the other, and when the tables themselves changed.
+
+If the live files cannot be read, or do not match their checksums, the build stops instead of publishing without the deltas. If they are damaged for good, one build without `YOIBI_PUBLISHED_URL` starts again, and phones take the whole file once.
+
+`src/lib/delta.ts` is the reference for the Swift version. Things the user saves belong in another file.
 
 ## Search
 
@@ -103,29 +127,41 @@ SQLite's own tokenizers do not split Japanese, and iOS does not let an app count
 
 ## Measurements
 
-Node 22 on a cloud Linux container, median time. **The 8,500 and 28,000 rows are synthetic copies** at random town positions, each with about 3 KB of Japanese and English text put together from real sentences. They are not real festivals. An iPhone has not been measured.
+Synthetic festivals with about 3 KB of text each, spread over all Japan; a release changes 500 dates. `npm run bench:history` and `npm run bench` repeat it. Results are in `bench/`; the time to apply an update file is only printed.
 
-| | Full edition, 436 | Synthetic 8,500 | Synthetic 28,000 |
-| --- | --- | --- | --- |
-| Database | 0.6 MB | 23.4 MB | 76.2 MB |
-| Download, gzip | 0.1 MB | 16.6 MB | 54.4 MB |
-| Database with search in long texts | | 51.8 MB | 168.7 MB |
-| One month of events | 0.6 ms | 3.1 ms | 10.8 ms |
-| Near Akashi, 20 km | 2.4 ms | 0.7 ms | 2.3 ms |
-| Map of all Japan | 0.7 ms | 18 ms | 69 ms |
-| Map of Kansai | 0.7 ms | 2.9 ms | 11 ms |
-| Search 祭 | 0.5 ms | 2.5 ms | 7.6 ms |
-| Event page | 0.7 ms | 1.0 ms | 1.2 ms |
-| Delta with 500 changed dates | | 3.9 KB | 3.9 KB |
-| Apply and check that delta | | 0.4 s | 1.1 s |
+| | 8,500 festivals | 28,000 festivals |
+| --- | --- | --- |
+| Database, and as a download | 21.2 MB, 13.7 MB | 69.0 MB, 45.2 MB |
+| Building it | 3 s | 8 s |
+| Update file for 500 changed dates | 4 KB | 4 KB |
+| Update file for 200 new festivals | 0.31 MB | 0.31 MB |
+| History, database and download committed: growth per release | 13.6 MB | 44.6 MB |
+| History, readable files: growth per release | 0.3 MB | 0.5 MB |
+| Largest readable file, of 3,482 | 17 KB | 57 KB |
 
-Without long texts, 28,000 rows take 21.8 MB. The texts are compressed one by one. The raw numbers are in `bench/results.json` and `bench/delta-results.json`.
+Almost all of the growth comes from the compressed download. An earlier run showed that git packs successive uncompressed databases well, about 40 KB per release. They stay out because nobody can review one, two branches that change one cannot be merged, and GitHub refuses files over 100 MB.
+
+Typical times (median) on the machine that ran the bench, Node 22:
+
+| Query | 8,500 | 28,000 |
+| --- | --- | --- |
+| List of a month | 2 ms | 6 ms |
+| Best match within 20 km | 1 ms | 2 ms |
+| Everything from today, best match for three places | 56 ms | 197 ms |
+| Festivals per day, one month | 2 ms | 12 ms |
+| Festivals per day, a whole year | 38 ms | 149 ms |
+| Map of all Japan, everything from today | 37 ms | 175 ms |
+| Map of a region, one month | 6 ms | 25 ms |
+| Search field | 6 ms | 21 ms |
+| Page of a festival | 2 ms | 3 ms |
+| Applying an update file and checking every row | 0.2 s | 0.8 s |
 
 ## Not verified
 
 - The pages were tested over HTTP, not looked at in a browser.
-- The photos were matched through Wikidata and their licences read from Commons. Nobody has looked at them one by one.
+- Three of the four photos in this repository wait for somebody to look at them, so they are not shown.
 - Query times and the update steps have not run on an iPhone.
+- The build has not run on the hosting service, and the first request to a cold function was not measured there.
 - Ads have not been tested with real ids.
 - Most positions are the middle of a town, not the shrine. See [data/README.md](data/README.md).
 

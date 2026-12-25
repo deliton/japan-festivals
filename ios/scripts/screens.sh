@@ -27,23 +27,24 @@ start() {
 }
 
 shoot() {
-    local name="$1" look="$2" size="$3" pause="$4" running
+    local name="$1" look="$2" size="$3" pause="$4"
     shift 4
     sim 60 ui "$device" appearance "$look" || return 1
     sim 60 ui "$device" content_size "$size" || return 1
     sim 120 launch --terminate-running-process "$device" "$bundle" "${common[@]}" "$@" >/dev/null || return 1
     sleep "$((pause * ${SCREENS_PATIENCE:-1}))"
     sim 60 io "$device" screenshot --type=png "$out/$name.png" >/dev/null 2>&1 || return 1
-    running="$(sim 60 spawn "$device" launchctl list)" || return 1
-    if [[ "$running" != *"$bundle"* ]]; then
+    sim 60 spawn "$device" launchctl list >"$jobs" || return 1
+    if ! grep -qF "$bundle" "$jobs"; then
         echo "error: the app is not running after $name" >&2
         exit 1
     fi
     echo "$name"
 }
 
+jobs="$(mktemp)"
 device="$(xcrun simctl create yoibi-screens "$device_type")"
-trap 'sim 60 shutdown "$device" >/dev/null 2>&1; sim 60 delete "$device"' EXIT
+trap 'sim 60 shutdown "$device" >/dev/null 2>&1 || true; sim 60 delete "$device" || true; rm -f "$jobs"' EXIT
 start
 sim 300 install "$device" "$app"
 
@@ -54,6 +55,8 @@ while IFS='|' read -r name look size pause arguments; do
     if ! shoot "${picture[@]}" </dev/null; then
         echo "The simulator did not answer at $name, it starts again." >&2
         start </dev/null
+        sim 120 launch "$device" "$bundle" "${common[@]}" </dev/null >/dev/null
+        sleep 40
         shoot "${picture[@]}" </dev/null
     fi
 done <"$list"

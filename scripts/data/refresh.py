@@ -84,6 +84,7 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "held": outcome.held,
         "quiet": outcome.quiet,
         "failed": guards.failed_urls(given["observations"]),
+        "nothing": sorted({item["event"] for item in open_ones if item["reason"] in {"name", "date", "other_year"}}),
         "unproven": sorted({item["event"] for item in open_ones if item["reason"] == "unproven"}),
         "without_address": given["without_address"],
         "waiting": given["waiting"],
@@ -105,13 +106,15 @@ def look_command(
     given = look(calendar, sources, pages, today, everything=options.edition == "full") | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     items = told(report)
+    broken = {item["event"] for item in given["observations"] if item["status"] == "failed"}
+    whole = [item for item in items if item["event"] not in broken]
     quiet = {str(number) for number in report["quiet"]}
     kept = tree.read_json(options.cache / DOUBTS, {})
     doubts = {number: doubt for number, doubt in kept.items() if number not in quiet}
     answered = answered_doubts(doubts, items, checked_days(Calendar(calendar.data), today))
     looked = given["looked"] | {str(number): given["today"] for number in [*quiet, *answered]}
     tree.write_json(options.cache / LOOKED, looked)
-    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, given["today"]))
+    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, whole, given["today"]))
     tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 

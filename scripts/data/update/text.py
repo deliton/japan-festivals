@@ -14,6 +14,7 @@ BLOCKS = {
     "blockquote",
     "body",
     "br",
+    "caption",
     "dd",
     "div",
     "dl",
@@ -58,7 +59,7 @@ class Table:
     cells: list[Cell] = field(default_factory=list)
     above: dict[int, tuple[int, str]] = field(default_factory=dict)
 
-    def end_row(self) -> str:
+    def end_row(self) -> tuple[str, bool]:
         texts, below, column = [], {}, 0
         while self.cells or column in self.above:
             if column in self.above:
@@ -72,7 +73,7 @@ class Table:
             texts.append(text)
             column += width
         self.above = below
-        return " | ".join(text for text in texts if text)
+        return " | ".join(text for text in texts if text), bool(texts) and not texts[0]
 
 
 def plain(text: str) -> str:
@@ -157,12 +158,12 @@ class Reader(HTMLParser):
     def end_row(self) -> None:
         if not self.tables or not self.tables[-1].cells:
             return
-        text = self.tables[-1].end_row()
+        text, goes_on = self.tables[-1].end_row()
         cell = self.outer_cell()
         if cell:
             cell.parts.append(f" {text} ")
         elif text:
-            self.lines.append(Line(text, "row"))
+            self.lines.append(Line(text, "row", int(goes_on)))
 
     def outer_cell(self) -> Cell | None:
         return next((table.cells[-1] for table in reversed(self.tables[:-1]) if table.cells), None)

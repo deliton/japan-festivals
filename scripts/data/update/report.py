@@ -94,6 +94,7 @@ def open_lines(report: dict, names: dict[int, str]) -> list[str]:
         for number in report["unproven"]
     ]
     counts = {
+        "Read, with no date of this edition on the page": len(report["nothing"]),
         "Due, with no page that may be read here": len(report["without_address"]),
         "Due, left for the next run because the time was up": len(report["waiting"]),
     }

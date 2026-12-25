@@ -4,6 +4,7 @@ import hashlib
 import re
 from dataclasses import dataclass, replace
 from datetime import date
+from itertools import takewhile
 
 from update.dates import FIRST, Found, Span, dates_in, spelled, years_in
 from update.names import places_of
@@ -18,6 +19,8 @@ WHEN = re.compile(
 )
 ABOUT = re.compile(BULLET + r"(?:(?:開催|実施|イベント)?概要|詳細|基本情報|(?:開催|イベント)情報)[】\]>)]?")
 NAMED = re.compile(BULLET + r"(?:名称|行事名|祭り名|祭礼名|イベント名|催事名|催し名|大会名)(?=[\s:】\]>|]|$)")
+NOW = re.compile(r"本年|今年|今回")
+FOR_ALL = re.compile(r"す?べて|全て|全行事|^(?:備考|お知らせ|注意?)")
 DATED = re.compile(r"現在|時点|更新|掲載|公開")
 
 
@@ -47,6 +50,10 @@ def below(lines: list[Line], at: int) -> list[Line]:
     return part
 
 
+def goes_on(line: Line) -> bool:
+    return line.kind == "row" and line.level == 1
+
+
 def rest_of_sheet(lines: list[Line], at: int) -> list[Line]:
     rest = lines[at + 1 : at + 1 + BELOW]
     ends = (step for step, line in enumerate(rest) if line.kind == "heading" or NAMED.match(line.text))
@@ -59,6 +66,8 @@ def passage(lines: list[Line], at: int) -> list[Line]:
         return [own, *below(lines, at)]
     if NAMED.match(own.text) or (at and NAMED.fullmatch(lines[at - 1].text)):
         return [own, *rest_of_sheet(lines, at)]
+    if own.kind == "row":
+        return [own, *takewhile(goes_on, lines[at + 1 :])]
     following = lines[at + 1 : at + 2]
     if own.kind not in ALONE and following and following[0].kind == "text" and says_when(following[0].text):
         return [own, *following]
@@ -93,7 +102,7 @@ def found_in(lines: list[Line], on_page: set[int], today: date) -> Found:
 
 
 def dates_of(part: list[Line], on_page: set[int], today: date) -> Found:
-    own = found_in(part[:1], on_page, today)
+    own = found_in([line for line in part if line == part[0] or goes_on(line)], on_page, today)
     if own.spans or own.unsure:
         return own
     labelled = found_in(when_lines(part), on_page, today)
@@ -130,7 +139,7 @@ def dated_reading(found: Found, year: int) -> Reading:
 
 def of_year(text: str, year: int) -> bool:
     years = years_in(text)
-    return not years or max(years) >= year - 1 or bool(DATED.search(text))
+    return not years or max(years) >= year - 1 or bool(DATED.search(text) or NOW.search(text))
 
 
 def says_something(text: str, year: int) -> bool:
@@ -138,6 +147,8 @@ def says_something(text: str, year: int) -> bool:
 
 
 def is_about_another(line: Line) -> bool:
+    if FOR_ALL.search(line.text):
+        return False
     if line.kind == "row":
         return " | " in line.text
     return line.kind == "item" and bool(FIRST.search(spelled(line.text)))

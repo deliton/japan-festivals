@@ -1,0 +1,48 @@
+.cards > li {
+  position: relative;
+}
+
+.row {
+  grid-column: 1 / -1;
+}
+
+.fold {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.625rem 0.875rem;
+  border: 1.5px solid var(--line);
+  border-radius: 1rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fold:hover {
+  border-color: var(--muted);
+  text-decoration: underline;
+}
+
+main:has([data-pending="true"]) .cards > li:not(.row)::after {
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+  background:
+    linear-gradient(var(--sunk) 0 0) 0.75rem 0.75rem / 5.5rem 5.5rem,
+    linear-gradient(var(--sunk) 0 0) 7rem 0.75rem / calc((100% - 7.75rem) * 0.85) 1.0625rem,
+    linear-gradient(var(--sunk) 0 0) 7rem 2.4375rem / calc((100% - 7.75rem) * 0.7) 0.875rem,
+    linear-gradient(var(--sunk) 0 0) 7rem 3.9375rem / calc((100% - 7.75rem) * 0.4) 1.375rem,
+    linear-gradient(var(--sunk) 0 0) 7rem 5.9375rem / calc((100% - 7.75rem) * 0.55) 0.75rem,
+    var(--surface);
+  background-repeat: no-repeat;
+  content: "";
+  animation: arrive 0.2s 0.25s both;
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+  }
+}

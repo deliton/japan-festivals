@@ -1,0 +1,93 @@
+import unittest
+
+import projection
+from evidence import announced_next, evidence_of
+
+from tests.samples import ARTICLE, BLOG, CITY, HOSTS, festival, held
+
+
+def next_year(**more):
+    event = festival(**more)
+    found = projection.forecast(event, evidence_of(event, HOSTS), announced_next(event, HOSTS))
+    return projection.next_occurrence(found, "2026-12-25"), found
+
+
+def reason(**more):
+    event = festival(**more)
+    evidence = evidence_of(event, HOSTS)
+    return projection.reason_to_hold(event, evidence, projection.forecast(event, evidence, None), {"終わった祭り"})
+
+
+class StateTests(unittest.TestCase):
+    def test_only_an_official_page_confirms_a_date(self):
+        for url, state in ((CITY, "confirmed"), (BLOG, "expected")):
+            row, _ = next_year(date_2027={"start": "2027-01-09", "end": "2027-01-11", "url": url})
+            self.assertEqual((row["start"], row["end"], row["state"]), ("2027-01-09", "2027-01-11", state))
+
+    def test_two_years_that_agree_make_a_date_expected(self):
+        row, found = next_year(rule="S:10:2", dates=[held("2025-10-12"), held("2026-10-11")])
+        self.assertEqual((row["start"], row["state"], found.basis), ("2027-10-10", "expected", "past_dates"))
+
+    def test_a_rule_known_from_an_article_alone_stays_uncertain(self):
+        row, _ = next_year(rule="F:10:15:2", sources=[{"url": ARTICLE, "from": "encyclopedia", "gives": ["date"]}])
+        self.assertEqual((row["start"], row["end"], row["state"]), ("2027-10-15", "2027-10-16", "uncertain"))
+
+    def test_an_article_and_a_year_that_agree_are_two_sources(self):
+        sources = [{"url": ARTICLE, "from": "encyclopedia", "gives": ["date"]}]
+        row, found = next_year(rule="F:10:15:2", sources=sources, dates=[held("2026-10-15", "2026-10-16")])
+        self.assertEqual((row["state"], found.basis), ("expected", "two_sources"))
+
+    def test_the_organiser_stating_the_rule_is_enough(self):
+        row, found = next_year(rule="F:5:18", rule_text="毎年5月18日", rule_url=CITY)
+        self.assertEqual((row["state"], found.basis), ("expected", "ward_office"))
+
+    def test_an_older_year_off_the_rule_makes_the_date_uncertain(self):
+        dates = [held("2018-04-21"), held("2025-04-26"), held("2026-04-25")]
+        self.assertEqual(next_year(rule="SAT:4:4", dates=dates)[0]["state"], "uncertain")
+
+    def test_no_day_is_shown_when_the_newest_year_left_the_rule(self):
+        dates = [held("2024-08-10"), held("2025-08-09"), held("2026-08-14")]
+        row, _ = next_year(rule="SAT:8:2", dates=dates)
+        self.assertEqual((row["start"], row["month"], row["state"]), (None, 8, "month_only"))
+
+    def test_fourth_or_last_saturday_gives_both_days_and_no_certainty(self):
+        row, _ = next_year(rule="SAT:7:4", dates=[held("2025-07-26"), held("2026-07-25")])
+        self.assertEqual((row["start"], row["alternative_start"]), ("2027-07-24", "2027-07-31"))
+        self.assertEqual(row["state"], "uncertain")
+
+    def test_one_year_gives_a_month_and_near_its_edge_not_even_that(self):
+        self.assertEqual(next_year(dates=[held("2026-08-15")])[0]["month"], 8)
+        self.assertIsNone(next_year(dates=[held("2026-08-01")])[0]["month"])
+
+
+class YearTests(unittest.TestCase):
+    def test_an_announced_day_is_not_called_held(self):
+        event = festival(dates=[held("2025-10-12"), held("2026-10-11", state="announced")])
+        evidence = evidence_of(event, HOSTS)
+        self.assertEqual(projection.past(evidence), [{"year": 2025, "day": "2025-10-12", "state": "held"}])
+        self.assertEqual([row["state"] for row in projection.this_year(evidence, "2026-12-25")], ["confirmed"])
+
+    def test_a_cancelled_year_stays_with_its_day(self):
+        event = festival(dates=[held("2026-10-11", state="announced"), held("2026-10-11", state="cancelled")])
+        rows = projection.this_year(evidence_of(event, HOSTS), "2026-12-25")
+        self.assertEqual([(row["start"], row["state"]) for row in rows], [("2026-10-11", "cancelled")])
+
+
+class HoldTests(unittest.TestCase):
+    def test_what_stays_private(self):
+        dates = [held("2026-10-11")]
+        self.assertIsNone(reason(dates=dates))
+        self.assertEqual(reason(dates=dates, visit="doubtful"), "doubtful")
+        self.assertEqual(reason(dates=dates, name_ja="終わった祭り"), "ended")
+        self.assertEqual(reason(dates=[held("2014-08-02")]), "last seen before 2024")
+        self.assertEqual(reason(), "no date, rule or month")
+
+    def test_a_listing_gives_no_page_and_no_date(self):
+        listing = "https://listing.example/1"
+        event = festival(dates=[held("2026-10-11", url=listing)], sources=[{"url": listing}])
+        self.assertEqual(evidence_of(event, HOSTS).dated, [])
+        self.assertEqual(reason(**event), "no page that may be used")
+
+
+if __name__ == "__main__":
+    unittest.main()

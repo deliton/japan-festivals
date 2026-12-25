@@ -13,6 +13,8 @@
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
+| `geo/27/` | The same three files for Osaka Prefecture. `wikidata.json` also says the municipality, by the nearest town point | `scripts/collect/geography.py` |
+| `links/<prefecture>/<municipality>.json` | Pages worth opening again for each municipality: `id`, `url`, `source`, `events`, `kind`, whether they give days or rules (`dates`), and `newest_year` | `scripts/collect/compile.py` |
 | `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
 
 New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. What may not be here stays in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
@@ -39,7 +41,26 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 
 `python3 scripts/quality/run.py repository` checks all the rest of this.
 
-The numbers below are for both editions together, on 25 December 2026.
+## How a prefecture is collected
+
+1. Somebody reads the pages of each municipality and writes one file for each, outside this repository: every page, and every festival with its dates, quotes, doubts and own words. `ledger.json` beside them keeps the ids, and it only grows.
+2. `npm run collect:check -- <folder>/found` compares weekdays in the quotes with the calendar and the rule with every known year.
+3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here.
+
+What the last step decides for the next year:
+
+| State | When |
+| --- | --- |
+| `confirmed` | An organiser or a city hall published that day |
+| `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
+| `uncertain` | Only an encyclopedia or a registry gives it, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
+| `month_only` | One year is known, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
+
+A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
+
+Kept private: festivals marked doubtful, those with no date, rule or month, those last seen before 2024 without a page that states the rule, and those known only from sites in `scripts/collect/hosts.json`, whose terms nobody has read or which refuse copies. For a site that asks for links to its front page only, the link is the front page.
+
+The numbers below are for Akashi and Kobe, both editions together, on 25 December 2026.
 
 ## Date states
 

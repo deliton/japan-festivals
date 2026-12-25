@@ -1,0 +1,96 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from datetime import date
+
+from hosts import Hosts
+
+HAPPENED = ("held", "announced")
+OWN_VOICE = ("organiser", "city")
+
+
+@dataclass(frozen=True)
+class Edition:
+    year: int
+    start: date
+    end: date
+    state: str
+    url: str
+    official: bool
+
+
+@dataclass(frozen=True)
+class Evidence:
+    editions: list[Edition] = field(default_factory=list)
+    urls: list[str] = field(default_factory=list)
+    stated_by: str | None = None
+    listed: bool = False
+
+    @property
+    def dated(self) -> list[Edition]:
+        return [edition for edition in self.editions if edition.state in HAPPENED]
+
+    @property
+    def last_year(self) -> int | None:
+        return max((edition.year for edition in self.editions), default=None)
+
+
+def as_date(text: str | None) -> date | None:
+    try:
+        return date.fromisoformat(text or "")
+    except ValueError:
+        return None
+
+
+def edition_of(item: dict, hosts: Hosts) -> Edition | None:
+    start = as_date(item.get("start"))
+    if start is None or hosts.source_of(item.get("url")) is None:
+        return None
+    end = as_date(item.get("end")) or start
+    state, url = item.get("state") or "announced", item["url"]
+    return Edition(start.year, start, max(start, end), state, url, hosts.is_official(url))
+
+
+def announced_next(event: dict, hosts: Hosts) -> Edition | None:
+    return edition_of(event.get("date_2027") or {}, hosts)
+
+
+def editions_of(event: dict, hosts: Hosts) -> list[Edition]:
+    found = [edition_of(item, hosts) for item in event.get("dates") or []]
+    return sorted((item for item in found if item), key=lambda item: (item.start, item.end))
+
+
+def stated_by(event: dict, hosts: Hosts) -> str | None:
+    if event.get("rule_text") and hosts.is_official(event.get("rule_url")):
+        return event["rule_url"]
+    for source in event.get("sources") or []:
+        if (
+            "rule" in (source.get("gives") or [])
+            and source.get("from") in OWN_VOICE
+            and hosts.is_official(source["url"])
+        ):
+            return source["url"]
+    return None
+
+
+def is_listed(event: dict, editions: list[Edition], hosts: Hosts) -> bool:
+    dated = {edition.url for edition in editions}
+    written = bool(event.get("rule_text")) and event.get("rule_url") not in dated
+    known = [source["url"] for source in event.get("sources") or [] if source.get("from") == "encyclopedia"]
+    pages = [*known, *([event.get("rule_url")] if written else [])]
+    return any(hosts.source_of(page) for page in pages)
+
+
+def pages_of(event: dict, editions: list[Edition], hosts: Hosts) -> list[str]:
+    named = [source.get("url") for source in event.get("sources") or []]
+    extra = [event.get("rule_url"), *(edition.url for edition in editions[-1:])]
+    upcoming = announced_next(event, hosts)
+    pages = [*named, *extra, *([upcoming.url] if upcoming else [])]
+    return list(dict.fromkeys(page for page in pages if page and hosts.source_of(page)))
+
+
+def evidence_of(event: dict, hosts: Hosts) -> Evidence:
+    editions = editions_of(event, hosts)
+    return Evidence(
+        editions, pages_of(event, editions, hosts), stated_by(event, hosts), is_listed(event, editions, hosts)
+    )

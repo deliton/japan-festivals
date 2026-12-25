@@ -1,0 +1,35 @@
+from __future__ import annotations
+
+import re
+
+from ledger import lasting_name, plain
+
+COMMON = re.compile(
+    r"(春|夏|秋|冬)?(季|の)?(例|大|例大|宮)?(祭|祭り|まつり|祭礼|フェスタ)"
+    r"|(ふれあい|お火焚|えびす|戎|節分|とんど|七夕|初午)?(祭|祭り|まつり)"
+    r"|だんじり(祭り?|まつり)?|(納涼)?盆(踊り|おどり)(大会)?|(納涼)?夏(祭り|まつり)大会|星祭会?|花祭り?"
+)
+
+
+def is_common(name: str) -> bool:
+    return COMMON.fullmatch(plain(name).replace("ダンジリ", "だんじり")) is not None
+
+
+def name_of(event: dict, twice: set[str]) -> tuple[str, str | None]:
+    name, place = lasting_name(event["name_ja"]), event["place"]["name_ja"]
+    if plain(name).startswith(plain(place)):
+        rest = name[len(place) :].strip() if name.startswith(place) else ""
+        return name, rest or None
+    if is_common(name) or name in twice:
+        return f"{place} {name}", name
+    return name, None
+
+
+def place_name(name: str) -> str:
+    first, *others = re.split(r"[、,]", name)
+    return f"{first.removesuffix('ほか').strip()}ほか" if others else name
+
+
+def readable(event: dict) -> str | None:
+    source = event.get("reading_source") or ""
+    return event.get("name_reading") if source.startswith("http") else None

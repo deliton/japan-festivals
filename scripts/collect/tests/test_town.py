@@ -1,0 +1,94 @@
+import csv
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from festival import Setting
+from geography import COLUMNS
+from ledger import Ledger
+from positions import Positions, Town
+from town import compile_town
+
+from tests.samples import BLOG, CITY, HOSTS, festival, held
+
+TOWN = Town("27126", "例市", "大阪府")
+SEED = {"places": [{"name": "例神社", "qid": "Q1"}]}
+SETTING = Setting(HOSTS, {"秋祭り": "Autumn Festival"}, "2026-12-25")
+ITEMS = [
+    {"qid": "Q1", "label": "例神社", "kana": "れいじんじゃ", "en": "Rei Shrine", "lat": 34.6, "lon": 135.5},
+    {"qid": "Q2", "label": "例市立東小学校", "kana": None, "en": None, "lat": 34.7, "lon": 135.6},
+]
+
+
+def geography(folder):
+    with (folder / "towns.csv").open("w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, list(COLUMNS))
+        writer.writeheader()
+        writer.writerow(
+            {"city_code": "27126", "city_ja": "例市", "town_ja": "本町三丁目", "town_romaji": "HOMMACHI 3"}
+            | {"lat": "34.61", "lon": "135.51"}
+        )
+    items = [item | {"municipality": "27126"} for item in ITEMS]
+    (folder / "wikidata.json").write_text(json.dumps(items), "utf-8")
+    (folder / "venues.json").write_text("{}", "utf-8")
+
+
+class TownTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        geography(Path(folder.name))
+        self.tools = (Ledger(Path(folder.name) / "ledger.json"), Positions(Path(folder.name)), SETTING)
+
+    def compiled(self, events, links=()):
+        found = {"municipality": "27126", "checked_on": "2026-12-25", "events": events, "links": list(links)}
+        return compile_town(found, SEED, TOWN, self.tools)
+
+    def test_words_of_a_page_stay_in_the_private_notes(self):
+        done = self.compiled([festival(dates=[held("2026-10-11", quote="10月11日（日）")])])
+        public = json.dumps([done.events, done.places, done.links], ensure_ascii=False)
+        self.assertNotIn("だんじりが町内", public)
+        self.assertNotIn("10月11日", public)
+        self.assertEqual(done.notes["271260001"]["happens_ja"], "だんじりが町内を回る。")
+
+    def test_a_common_name_gets_the_name_of_its_place(self):
+        event = self.compiled([festival(name_ja="秋祭り", dates=[held("2026-10-11")])]).events[0]
+        self.assertEqual((event["name_ja"], event["title_en"]), ("例神社 秋祭り", "Autumn Festival"))
+
+    def test_a_guessed_reading_and_its_english_name_stay_private(self):
+        for source, reading, english in (("mine", None, None), (CITY, "れいまつり", "Rei Festival")):
+            names = {"name_reading": "れいまつり", "name_en": "Rei Festival", "reading_source": source}
+            event = self.compiled([festival(dates=[held("2026-10-11")], **names)]).events[0]
+            self.assertEqual((event["name_reading"], event["name_en"]), (reading, english))
+
+    def test_a_place_is_put_on_the_map_by_what_is_known_of_it(self):
+        cases = {
+            "例神社": ("shrine", None, "point", 34.6),
+            "東小学校": ("venue", None, "venue", 34.7),
+            "広場": ("venue", "大阪府例市本町3-4-5", "town", 34.61),
+            "どこか": ("venue", None, "unknown", None),
+        }
+        for name, (kind, address, precision, lat) in cases.items():
+            place = {"name_ja": name, "kind": kind, "address_ja": address, "town_ja": None}
+            done = self.compiled([festival(name_ja=f"{name}まつり", place=place, dates=[held("2026-10-11")])])
+            row = next(iter(done.places.values()))
+            self.assertEqual((row["precision"], row["lat"]), (precision, lat), name)
+
+    def test_a_list_of_places_is_named_by_the_first(self):
+        place = {"name_ja": "本町通り、駅前広場", "kind": "venue", "address_ja": None, "town_ja": None}
+        done = self.compiled([festival(name_ja="市まつり", place=place, dates=[held("2026-10-11")])])
+        self.assertEqual([row["name_ja"] for row in done.places.values()], ["本町通りほか"])
+
+    def test_a_link_knows_its_festivals_and_a_listing_is_no_link(self):
+        page = {"kind": "city_events", "status": "ok", "dates": "year", "newest_year": 2026}
+        links = [page | {"url": url} for url in (CITY, "https://listing.example/1", "https://front.example/deep/page")]
+        done = self.compiled([festival(dates=[held("2026-10-11")])], [*links, page | {"url": BLOG, "status": "unread"}])
+        self.assertEqual(
+            [(link["url"], link["source"], link["events"]) for link in done.links],
+            [("https://front.example/", "other", []), (CITY, "example-city", [271260001])],
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

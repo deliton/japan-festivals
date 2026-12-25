@@ -1,4 +1,4 @@
-css='''
+css='''.m{display:none}@media(max-width:47rem){.m{display:inline}}
 .sky{position:relative;height:300svh}.stick{position:sticky;top:0;height:100svh;min-height:38rem;overflow:hidden;background:linear-gradient(#8db4ee,#cfe0f8 45%,#fdf3ea 62%,#f2f5f9)}
 [data-theme=dark] .stick{background:linear-gradient(#070b18,#101a3a 40%,#3a2140 60%,#0c1120 72%)}
 canvas{position:absolute;inset:0;width:100%;height:100%}
@@ -25,7 +25,7 @@ css+='''
 @media(max-width:47rem){.list{padding:3rem 0}.list h2{font-size:1.8rem}.hang{grid-template-columns:1fr;padding:.5rem 1.25rem 0;gap:0}.hang::before{display:none}.hang a{display:grid;grid-template-columns:8.6rem 1fr;column-gap:.4rem;text-align:left;align-content:center;border-bottom:1px solid var(--line)}.hang canvas,.hang a:nth-child(n) canvas{grid-row:1/6;margin:-.6rem 0;translate:0}.hang a:nth-child(n){margin:0}.hang h3{grid-row:2;align-self:end;font-size:1.1rem}.hang p{grid-row:3}.hang .state{grid-row:4}}
 '''
 body=f'''<section class="sky"><div class="stick"><svg class="town" viewBox="0 0 1440 54" preserveAspectRatio="none"><path fill="currentColor" d="M0 54V30l40-12 40 12v-8h60v-10h50v14l34-12 34 12V14h70v18l30-10 30 10V20h44v-14h36v24l44-14 44 14v-8h50v-8h40v16l30-10 30 10v-4h90v-16h40v18l36-12 36 12v-12h64v8l40-14 40 14v-6h50v-14h46v20l36-12 36 12V22h70v10l32-12 32 12V16h84v38z"/></svg><div class="floor"></div><canvas id="sky"></canvas>{TOP}
-<div class="in"><h1>歩いて行ける祭りを、一年ぶん。</h1><p class="lead">ちょうちん一つが、一日。明るい日ほど、祭りの多い日です。</p>{FIND}</div>
+<div class="in"><h1>歩いて行ける祭りを、一年ぶん。</h1><p class="lead">ちょうちん一つが、一日。<br class="m">明るい日ほど、祭りの多い日です。</p>{FIND}</div>
 <div class="month"><p class="num"><span></span><small>月</small></p><ul></ul></div></div></section>
 <section class="list"><h2>つぎに灯る祭り</h2><div class="hang">{h(4,1,9,"柳原蛭子神社 十日えびす","神戸市兵庫区","日程確定","ok")}{h(2,1,17,"伊弉冊神社 左義長","明石市","例年の見込み")}{h(3,1,29,"神戸ルミナリエ","神戸市中央区","日程確定","ok")}{h(4,2,3,"長田神社 古式追儺式","神戸市長田区","例年の見込み")}{h(1,3,3,"岸和田天神宮 人形供養祭","岸和田市","例年の見込み")}</div></section>'''
 js='''<script src="hanabi.js"></script><script src="lanterns.js"></script><script>

@@ -11,7 +11,7 @@ h1{font-size:clamp(2.7rem,5.4vw,5rem);line-height:1.18}.kick{font-weight:800;mar
 .feat .side{background-size:cover;background-position:center;display:grid;place-items:center;padding:4rem 1rem}
 .feat .txt{display:flex;flex-direction:column;justify-content:center;padding:4rem clamp(1.5rem,6vw,6rem)}
 .feat h2{font-size:clamp(2rem,3.8vw,3.4rem)}.feat p{margin-top:1.3rem;max-width:28rem;color:var(--muted)}.feat .phone{--pw:19rem}
-@media(max-width:47rem){.hero .in{grid-template-columns:1fr;padding:5.5rem 1.25rem 4rem;gap:2.5rem;justify-items:start}.hero .phone{--pw:16rem;justify-self:center}.hero::after{background:linear-gradient(#0a1025cc,#0a102580)}h1{font-size:2.5rem}.feat{grid-template-columns:1fr}.feat .txt{padding:3.5rem 1.25rem 2.5rem;order:-1}.feat .phone{--pw:15.5rem}}
+@media(max-width:47rem){.hero .in{grid-template-columns:minmax(0,1fr);padding:5.5rem 1.25rem 4rem;gap:2.5rem;justify-items:start}.hero .phone{--pw:16rem;justify-self:center}.hero::after{background:linear-gradient(#0a1025cc,#0a102580)}h1{font-size:2.5rem}.feat{grid-template-columns:1fr}.feat .txt{padding:3.5rem 1.25rem 2.5rem;order:-1}.feat .phone{--pw:15.5rem}}
 '''
 body=f'''<section class="hero">{TOP}<div class="shot l" data-pic="120725 Osaka Tenjinmatsuri Japan08bs.jpg" data-w="1920"></div><div class="shot d" data-pic="Kishiwada-Danjiri-Matsuri in the night Osaka Japan.jpg" data-w="1920"></div>
 <div class="in"><div><p class="kick">iPhoneアプリ「よいび」</p><h1>祭りを、<br>ポケットに。</h1><p class="lead">家のまわりの小さな祭りも、全国の花火も。圏外でも開けて、アカウントもいりません。</p><span class="soon">App Storeで公開準備中</span><a>サイトで探す</a></div>

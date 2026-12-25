@@ -23,6 +23,7 @@ function Operator({ lang }: { lang: Lang }) {
       </p>
       <p>{words.address}</p>
       <p>{words.requests}</p>
+      <p>{words.changes}</p>
       <p>
         {words.since}
         {rangeText(IN_FORCE.since, IN_FORCE.since, lang)}

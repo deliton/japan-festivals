@@ -9,6 +9,7 @@ h1{font-size:clamp(2.6rem,6.1vw,5.6rem);line-height:1.16;letter-spacing:.005em;t
 .lead{margin:1rem 0 1.6rem;font-weight:600;max-width:34rem;text-shadow:0 1px 12px #0009}
 .next{text-align:right;text-shadow:0 2px 24px #0008}.next .num{font-size:clamp(7rem,15vw,14.5rem)}
 .next h2{font-size:1.5rem;margin-top:1.1rem}.next p{font-weight:600}
+.next .kick{font-weight:800;margin-bottom:1rem;color:#ffb59c}
 .credit{position:absolute;right:clamp(1.25rem,4vw,3.5rem);top:5rem;z-index:2;text-align:right}
 .rail{padding:6rem 0 5rem}.rail h2.t{font-size:clamp(1.9rem,3.6vw,3.1rem)}
 .head{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:2rem}.head a{font-weight:800;border-bottom:3px solid var(--matsuri)}
@@ -32,7 +33,7 @@ body=f'''<section class="hero">{TOP}
 <div class="shot l" data-pic="岸和田城とだんじり祭り.jpg" data-w="1920"></div><div class="shot d" data-pic="{YG}" data-w="1920"></div>
 <p class="credit l">写真：岸和田だんじり祭（岸和田市）<br>Wikimedia Commons・CC BY-SA 4.0</p><p class="credit d">写真：淀川の花火（大阪市淀川区）<br>jetsun・CC BY-SA 3.0</p>
 <div class="in"><div><h1>祭りの日を、<br>見のがさない。</h1><p class="lead">近所の秋祭りから、町じゅうが見上げる花火まで。いつ、どこであるかを、日にちと地図で探せます。</p>{FIND}</div>
-<div class="next"><p class="num">1.9</p><h2>十日えびす</h2><p>柳原蛭子神社・神戸市兵庫区</p><p><span class="state ok">日程確定</span>　あと15日</p></div></div></section>
+<div class="next l"><p class="num">9.18</p><h2>岸和田だんじり祭</h2><p>岸和田市　<span class="state">例年の見込み</span></p></div><div class="next d"><p class="kick">いちばん近い祭り</p><p class="num">1.9</p><h2>十日えびす</h2><p>神戸市兵庫区　<span class="state ok">日程確定</span></p></div></div></section>
 <section class="rail"><div class="wrap"><div class="head"><h2 class="t">つぎに会える、大きな祭り</h2><a>カレンダーで見る</a></div>
 <div class="cards">{card("9.18","岸和田だんじり祭","岸和田市","例年の見込み","Kishiwada-Danjiri-Matsuri in the night Osaka Japan.jpg")}{card("1.29","神戸ルミナリエ","神戸市中央区","日程確定","第30回神戸ルミナリエ(2).jpg","ok")}{card("7.11","平野郷夏まつり","大阪市平野区","例年の見込み","平野郷夏祭り野堂東組宮入り.jpg")}{card("7.30","住吉祭","大阪市住吉区","日程未確認","Sumiyoshi Matsuri (02) IMG 3123-2 20140801.JPG")}{card("1.9","十日えびす","神戸市兵庫区","日程確定","Imamiyaebisu Fukuzasa DSCN8625 20100110.JPG","ok")}</div>
 <div class="near">{row("1.9","岩屋神社 初戎祭","明石市","例年の見込み")}{row("1.15","神明神社 左義長祭","堺市堺区","日程未確認")}{row("1.17","伊弉冊神社 左義長","明石市","例年の見込み")}{row("2.3","長田神社 古式追儺式","神戸市長田区","例年の見込み")}</div></div></section>'''

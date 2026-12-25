@@ -1,4 +1,4 @@
-import { motifOf } from "../art/covers";
+import { motifOf } from "../art/motifs";
 import styles from "./cover.module.css";
 import type { CardEvent } from "./types";
 

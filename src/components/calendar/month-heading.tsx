@@ -1,5 +1,5 @@
 import type { Lang } from "@/lib/dates";
-import type { Motif } from "../art/covers";
+import type { Motif } from "../art/motifs";
 import { Cover } from "../event/cover";
 import ui from "../ui/ui.module.css";
 import styles from "./calendar.module.css";

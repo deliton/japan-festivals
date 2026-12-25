@@ -2,7 +2,7 @@ import type { ImageResponse } from "next/og";
 import type { Lang } from "@/lib/dates";
 import { eventName, STATE_LABEL } from "@/lib/text";
 import type { EventSummary, State } from "@/lib/types";
-import { motifOf } from "../art/covers";
+import { motifOf } from "../art/motifs";
 import { schemeOf } from "../event/cover";
 import { PlatinumMark } from "../event/platinum";
 import { TypeIcon } from "../event/type-icon";

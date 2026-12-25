@@ -1,4 +1,5 @@
-import { COVER_ART, type Motif } from "../art/covers";
+import { COVER_ART } from "../art/covers";
+import type { Motif } from "../art/motifs";
 
 type Scheme = "night" | "tint" | "sparks";
 

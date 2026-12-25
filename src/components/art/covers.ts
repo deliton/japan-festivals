@@ -1,21 +1,4 @@
-import type { EventSummary } from "@/lib/types";
-
-export type Motif =
-  | "mikoshi"
-  | "danjiri"
-  | "futon_daiko"
-  | "lion_dance"
-  | "bon_dance"
-  | "sea_procession"
-  | "fire"
-  | "lantern"
-  | "tanabata"
-  | "summer_night"
-  | "kagura"
-  | "ebisu"
-  | "setsubun"
-  | "fireworks"
-  | "general";
+import type { Motif } from "./motifs";
 
 export const COVER_ART: Record<Motif, string> = {
   mikoshi:
@@ -48,6 +31,3 @@ export const COVER_ART: Record<Motif, string> = {
   general:
     '<path d="M116 200 84 286M284 200 316 286" fill="none" stroke="var(--c2)" stroke-width="18" stroke-linecap="round"/><rect x="92" y="244" width="216" height="14" fill="var(--c2)"/><circle cx="200" cy="136" r="116" fill="var(--c1)"/><circle cx="303" cy="136" r="5" fill="var(--c0)"/><circle cx="297" cy="171" r="5" fill="var(--c0)"/><circle cx="279" cy="202" r="5" fill="var(--c0)"/><circle cx="252" cy="225" r="5" fill="var(--c0)"/><circle cx="218" cy="237" r="5" fill="var(--c0)"/><circle cx="182" cy="237" r="5" fill="var(--c0)"/><circle cx="149" cy="225" r="5" fill="var(--c0)"/><circle cx="121" cy="202" r="5" fill="var(--c0)"/><circle cx="103" cy="171" r="5" fill="var(--c0)"/><circle cx="97" cy="136" r="5" fill="var(--c0)"/><circle cx="103" cy="101" r="5" fill="var(--c0)"/><circle cx="121" cy="70" r="5" fill="var(--c0)"/><circle cx="148" cy="47" r="5" fill="var(--c0)"/><circle cx="182" cy="35" r="5" fill="var(--c0)"/><circle cx="218" cy="35" r="5" fill="var(--c0)"/><circle cx="251" cy="47" r="5" fill="var(--c0)"/><circle cx="279" cy="70" r="5" fill="var(--c0)"/><circle cx="297" cy="101" r="5" fill="var(--c0)"/><circle cx="200" cy="136" r="88" fill="var(--c2)"/><path d="M22-34A22 22 0 1 1-10-54Q-34-66-58-40Q-52-82-8-80Q24-74 22-34Z" fill="var(--c1)" transform="translate(200 136) rotate(0)"/><path d="M22-34A22 22 0 1 1-10-54Q-34-66-58-40Q-52-82-8-80Q24-74 22-34Z" fill="var(--c1)" transform="translate(200 136) rotate(120)"/><path d="M22-34A22 22 0 1 1-10-54Q-34-66-58-40Q-52-82-8-80Q24-74 22-34Z" fill="var(--c1)" transform="translate(200 136) rotate(240)"/><path d="M36 62 92 146M364 62 308 146" fill="none" stroke="var(--c2)" stroke-width="14" stroke-linecap="round"/><circle cx="94" cy="149" r="12" fill="var(--c2)"/><circle cx="306" cy="149" r="12" fill="var(--c2)"/>',
 };
-
-export const motifOf = (event: Pick<EventSummary, "motif" | "type">): Motif =>
-  event.motif in COVER_ART ? (event.motif as Motif) : event.type === "fireworks" ? "fireworks" : "general";

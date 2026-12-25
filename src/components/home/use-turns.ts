@@ -1,13 +1,7 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 const TURN = 7000;
 const SLOW = /2g|3g/;
-
-interface Turns {
-  count: number;
-  start: number;
-  ready: ReadonlySet<number>;
-}
 
 function mayPlay(): boolean {
   const { connection } = navigator as { connection?: { saveData?: boolean; effectiveType?: string } };
@@ -15,14 +9,17 @@ function mayPlay(): boolean {
   return !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-export function useTurns({ count, start, ready }: Turns) {
-  const [active, setActive] = useState(start);
+function usePlaying(count: number) {
   const [playing, setPlaying] = useState(false);
-  const next = (active + 1) % count;
-  const waiting = playing && ready.has(next);
+  const touched = useRef(false);
+
+  const play = useCallback((wanted: boolean) => {
+    touched.current = true;
+    setPlaying(wanted);
+  }, []);
 
   useEffect(() => {
-    const begin = () => setPlaying(count > 1 && mayPlay());
+    const begin = () => setPlaying(!touched.current && count > 1 && mayPlay());
     if (document.readyState === "complete") begin();
     else window.addEventListener("load", begin, { once: true });
     return () => window.removeEventListener("load", begin);
@@ -30,11 +27,22 @@ export function useTurns({ count, start, ready }: Turns) {
 
   useEffect(() => {
     const stop = (event: Event) => {
-      if (event.target instanceof HTMLInputElement) setPlaying(false);
+      if (event.target instanceof HTMLInputElement) play(false);
     };
     document.addEventListener("focusin", stop);
     return () => document.removeEventListener("focusin", stop);
-  }, []);
+  }, [play]);
+
+  return { playing, play };
+}
+
+export function useTurns({ count, start }: { count: number; start: number }) {
+  const [active, setActive] = useState(start);
+  const [held, setHeld] = useState(false);
+  const [ready, setReady] = useState<ReadonlySet<number>>(() => new Set());
+  const { playing, play } = usePlaying(count);
+  const next = (active + 1) % count;
+  const waiting = playing && !held && ready.has(next);
 
   useEffect(() => {
     if (!waiting) return undefined;
@@ -47,10 +55,17 @@ export function useTurns({ count, start, ready }: Turns) {
     playing,
     waiting,
     isMounted: (index: number) => [start, active, playing ? next : active].includes(index) || ready.has(index),
+    loaded: (index: number) => setReady((old) => (old.has(index) ? old : new Set(old).add(index))),
     choose: (index: number) => {
-      setPlaying(false);
+      play(false);
       setActive(index);
     },
-    toggle: () => setPlaying((old) => !old),
+    toggle: () => play(!playing),
+    hold: {
+      onFocus: () => setHeld(true),
+      onBlur: () => setHeld(false),
+      onPointerEnter: () => setHeld(true),
+      onPointerLeave: () => setHeld(false),
+    },
   };
 }

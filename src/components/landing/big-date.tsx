@@ -28,7 +28,7 @@ export function dateParts({ start_date: start, month, state }: Dated, lang: Lang
 
 export function BigDate({ parts: { before, day, after } }: { parts: DateParts }) {
   return (
-    <span className={styles.date}>
+    <span className={styles.date} aria-hidden="true">
       {before && <small className={styles.before}>{before} </small>}
       {day}
       {after && <small>{after}</small>}

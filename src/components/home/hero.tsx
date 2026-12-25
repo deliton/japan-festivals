@@ -1,5 +1,6 @@
 import { ahead } from "@/app/_data/landing";
 import type { Lang } from "@/lib/dates";
+import { DayNight } from "../landing/day-night";
 import type { ShotName } from "../landing/shots";
 import { Icon } from "../ui/icon";
 import { HOME } from "./copy";
@@ -44,6 +45,14 @@ function Find({ lang }: { lang: Lang }) {
   );
 }
 
+function Plain({ today }: { today: string }) {
+  return (
+    <div className={styles.plain}>
+      <DayNight day="horikawa" night="yodogawa" today={today} fills="screen" first />
+    </div>
+  );
+}
+
 export function Hero({ lang, today }: { lang: Lang; today: string }) {
   const day = ahead(DAY, today);
   const night = ahead(NIGHT, today);
@@ -52,6 +61,7 @@ export function Hero({ lang, today }: { lang: Lang; today: string }) {
     <div className={styles.hero} data-night="">
       <div className={styles.shade} />
       <Find lang={lang} />
+      {(day.length === 0 || night.length === 0) && <Plain today={today} />}
       <Stage lang={lang} theme="day" slides={slides(day)} start={opening(day, undefined, today)} />
       <Stage lang={lang} theme="night" slides={slides(night)} start={opening(night, "yodogawa", today)} />
     </div>

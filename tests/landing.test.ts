@@ -1,12 +1,27 @@
-import { existsSync } from "node:fs";
+import { existsSync, globSync, readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 import { ahead, type Shown, shown } from "@/app/_data/landing";
+import { BAND } from "@/components/home/app-band";
+import { HERO_SHOTS } from "@/components/home/hero";
+import { APP_HERO } from "@/components/app-page/hero";
 import { opening } from "@/components/home/slides";
 import { dateParts } from "@/components/landing/big-date";
 import { pageOf, type ShotName, SHOTS } from "@/components/landing/shots";
 import { photoAt, photoSet } from "@/components/landing/sizes";
 
 const at = (name: ShotName, start_date: string) => ({ name, event: { start_date } }) as unknown as Shown;
+
+interface Row {
+  id: number;
+  events: number[];
+  author: string | null;
+  licence: string;
+  page_url: string | null;
+}
+
+const rows = globSync("data/media/images/*/*.json").flatMap((path) =>
+  (JSON.parse(readFileSync(path, "utf8")) as Row[]).map((row) => ({ ...row, folder: path.split("/").at(-2) })),
+);
 
 const names = Object.keys(SHOTS) as ShotName[];
 
@@ -36,11 +51,21 @@ test("the page of a photo is written as Wikimedia Commons writes it", () => {
   expect(new Set(names.map(pageOf)).size).toBe(names.length);
 });
 
-test("a photo is shown only from the copies in the repository", () => {
-  const photos = shown(names, "2027-01-01");
-  const copies = photos.flatMap(({ image: { url } }) => [photoAt(url, 640), photoAt(url, 1280)]);
-  expect(copies.filter((path) => !existsSync(`public${path}`))).toEqual([]);
-  expect(photos.every(({ image }) => image.author && image.licence && image.page_url)).toBe(true);
+test("every photo has its credit and its copies in the repository", () => {
+  const large = new Set([...HERO_SHOTS, ...Object.values(BAND), ...Object.values(APP_HERO)]);
+  const gaps = names.filter((name) => {
+    const row = rows.find(
+      ({ page_url }) => page_url && decodeURIComponent(page_url) === decodeURIComponent(pageOf(name)),
+    );
+    const widths = large.has(name) ? ([640, 1280, 1920] as const) : ([640, 1280] as const);
+    const copies = widths.map((width) => `public/photos/${row?.folder}/${row?.id}-${width}.webp`);
+    return !(row?.author && row.licence && row.events.includes(SHOTS[name].event) && copies.every(existsSync));
+  });
+  expect(gaps).toEqual([]);
+});
+
+test("a photo without a row in the data is left out", () => {
+  expect(shown(names, "2027-01-01").every(({ name }) => name in SHOTS)).toBe(true);
   expect(ahead(names, "2099-01-01")).toEqual([]);
 });
 

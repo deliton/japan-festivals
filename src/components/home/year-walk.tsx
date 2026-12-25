@@ -4,6 +4,7 @@ import type { Lang } from "@/lib/dates";
 import { eventPath } from "@/lib/site";
 import { eventName } from "@/lib/text";
 import { StateBadge } from "../event/state-badge";
+import { shortWhen } from "../event/when";
 import { BigDate, dateParts } from "../landing/big-date";
 import { Photo } from "../landing/photo";
 import { LandingSection } from "../landing/section";
@@ -27,6 +28,7 @@ export function YearWalk({ lang, today }: { lang: Lang; today: string }) {
               <span className={styles.text}>
                 <BigDate parts={dateParts(event, lang)} />
                 <strong>{eventName(event, lang)}</strong>
+                <span>{shortWhen(event, lang, today)}</span>
                 <span>
                   {lang === "ja" ? event.city_ja : event.city_en}
                   <StateBadge state={event.state} lang={lang} />

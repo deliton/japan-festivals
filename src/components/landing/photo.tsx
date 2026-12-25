@@ -6,7 +6,7 @@ const BLANK = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAI
 const OTHER = { day: "(prefers-color-scheme: dark)", night: "(prefers-color-scheme: light)" };
 
 const FILLS = {
-  screen: { sizes: "(min-width: 60rem) 100vw, 26.5rem", least: 1280, most: 1280 },
+  screen: { sizes: "(min-width: 60rem) 100vw, 26.5rem", least: 1280, most: 1920 },
   half: { sizes: "(min-width: 60rem) 55vw, 100vw", least: 640, most: 1280 },
 } as const;
 
@@ -21,6 +21,10 @@ interface Props {
   first?: boolean | undefined;
   onLoad?: (() => void) | undefined;
 }
+
+const markLoaded = (onLoad: () => void) => (element: HTMLImageElement | null) => {
+  if (element?.complete) onLoad();
+};
 
 export function Photo({ image, focus, fills, alt = "", only, first = false, onLoad }: Props) {
   const { sizes, least, most } = FILLS[fills];
@@ -37,7 +41,9 @@ export function Photo({ image, focus, fills, alt = "", only, first = false, onLo
         decoding="async"
         loading={first ? "eager" : "lazy"}
         fetchPriority={first ? "high" : undefined}
+        ref={onLoad && markLoaded(onLoad)}
         onLoad={onLoad}
+        onError={onLoad}
       />
     </picture>
   );

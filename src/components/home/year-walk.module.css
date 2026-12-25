@@ -50,6 +50,12 @@
   line-height: 1.35;
 }
 
+.text > strong + span {
+  margin-top: 0.125rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
 .text > span:last-child {
   display: flex;
   flex-wrap: wrap;

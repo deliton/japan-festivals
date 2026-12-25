@@ -1,6 +1,6 @@
 import type { EventImage } from "@/lib/types";
 
-const WIDTHS = [640, 1280] as const;
+const WIDTHS = [640, 1280, 1920] as const;
 
 export type PhotoWidth = (typeof WIDTHS)[number];
 

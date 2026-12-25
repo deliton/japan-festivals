@@ -69,6 +69,21 @@
   font-weight: 700;
 }
 
+.when {
+  margin-top: 0.25rem;
+  font-weight: 600;
+}
+
+.day {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.day svg {
+  flex: none;
+}
+
 .where {
   display: flex;
   flex-wrap: wrap;

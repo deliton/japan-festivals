@@ -38,7 +38,7 @@ export const APP: Record<Lang, AppCopy> = {
     site: "いまはサイトで探す",
     near: {
       title: "家と、あと2つの場所から近い順に。",
-      text: "自宅のほかに、職場や実家など、よく行く場所を2つまで登録できます。どこからでも行きやすい祭りから並びます。",
+      text: "自宅のほかに、職場や実家など、よく行く場所を2つまで登録できます。登録した場所のどれかに近い順に、祭りを並べられます。",
     },
     map: {
       title: "知らない道の先にも、祭りがある。",
@@ -76,7 +76,7 @@ export const APP: Record<Lang, AppCopy> = {
     site: "Use the website now",
     near: {
       title: "Sorted from home and two more places.",
-      text: "Besides home, save up to two places you often go to, like work or your family’s town. The festivals easiest to reach come first.",
+      text: "Besides home, save up to two places you often go to, like work or your family’s town. Sort festivals by how close they are to any of them.",
     },
     map: {
       title: "There is a festival down a street you don’t know.",

@@ -36,7 +36,7 @@ export function slideOf({ name, image, event }: Shown, lang: Lang, today: string
     href: eventPath(event, lang),
     title: eventName(event, lang),
     city: lang === "ja" ? event.city_ja : event.city_en,
-    when: event.start_date ? shortWhen(event, lang, today) : "",
+    when: shortWhen(event, lang, today),
     kick: soon ? `${kind} · ${soon}` : kind,
     parts: dateParts(event, lang),
     state: event.state,

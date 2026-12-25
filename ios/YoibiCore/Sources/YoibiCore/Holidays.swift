@@ -1,7 +1,7 @@
 import Foundation
 
-public enum Holidays {
-    public static func days(in year: Int) -> Set<Day> {
+enum Holidays {
+    static func days(in year: Int) -> Set<Day> {
         var days = Set(fixed.map { Day(year: year, month: $0.month, day: $0.day) })
         days.formUnion(mondays.map { nthMonday($0.nth, month: $0.month, year: year) })
         days.insert(Day(year: year, month: 3, day: equinox(year, base: 20.8431)))

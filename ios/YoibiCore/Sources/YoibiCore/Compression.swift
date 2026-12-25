@@ -6,16 +6,16 @@ import Foundation
     import CZlib
 #endif
 
-public enum CompressionError: Error {
+enum CompressionError: Error {
     case damaged
 }
 
-public enum Inflate {
-    public static func raw(_ data: Data) throws -> Data {
+enum Inflate {
+    static func raw(_ data: Data) throws -> Data {
         try unpack(data, windowBits: -15)
     }
 
-    public static func gzip(_ data: Data) throws -> Data {
+    static func gzip(_ data: Data) throws -> Data {
         try unpack(data, windowBits: 31)
     }
 

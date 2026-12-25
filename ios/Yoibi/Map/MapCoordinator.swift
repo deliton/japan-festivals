@@ -23,10 +23,11 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     let report = MapReport()
     var lastMove: UUID?
     private var grouping: MapGrouping?
-    private var content: MapContent?
+    private var content: [String?] = []
     private var levels: [Int: [MapGroup]] = [:]
     private var shown: [String: EventAnnotation] = [:]
     private var placePins: [PlaceAnnotation] = []
+    private var edges = MapEdges()
     private var isAnimated: Bool { !UIAccessibility.isReduceMotionEnabled }
 
     func start(_ map: MKMapView, places: [SavedPlace]) {
@@ -38,7 +39,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         deselectAll(map)
     }
 
-    func show(_ grouping: MapGrouping?, as content: MapContent, on map: MKMapView) {
+    func show(_ grouping: MapGrouping?, as content: [String?], on map: MKMapView) {
         guard content != self.content else { return }
         self.content = content
         self.grouping = grouping
@@ -92,14 +93,43 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         if let annotation { map.selectAnnotation(annotation, animated: false) }
     }
 
+    func keep(_ edges: MapEdges, on map: MKMapView) {
+        guard edges != self.edges else { return }
+        self.edges = edges
+        map.layoutMargins = edges.margins
+        refresh(map)
+        clear(map)
+    }
+
     func mapView(_ map: MKMapView, regionDidChangeAnimated animated: Bool) {
         refresh(map)
+        clear(map)
+    }
+
+    func mapViewDidChangeVisibleRegion(_ map: MKMapView) { clear(map) }
+
+    func mapView(_ map: MKMapView, didAdd views: [MKAnnotationView]) { clear(map) }
+
+    private func clear(_ map: MKMapView) {
+        let window = MapWindow(map, edges: edges)
+        for annotation in map.annotations where !(annotation is MKUserLocation) {
+            guard let view = map.view(for: annotation) else { continue }
+            Self.show(view, view.isSelected || window.shows(MapWindow.mark(of: view)))
+        }
+    }
+
+    private static func show(_ view: MKAnnotationView, _ isShown: Bool) {
+        guard view.isEnabled != isShown else { return }
+        view.isEnabled = isShown
+        view.isAccessibilityElement = isShown
+        view.layer.mask = isShown ? nil : CALayer()
     }
 
     func mapView(_ map: MKMapView, viewFor annotation: any MKAnnotation) -> MKAnnotationView? {
         if annotation is MKUserLocation { return nil }
         let view = map.dequeueReusableAnnotationView(withIdentifier: Self.identifier(for: annotation), for: annotation)
         look?.dress(view, isSelected: false)
+        Self.show(view, true)
         return view
     }
 
@@ -134,6 +164,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         guard let event = view.annotation as? EventAnnotation, event.isSpot else { return }
         look?.dress(view, isSelected: false)
         report.tell(picked: [])
+        clear(map)
     }
 
     private func refresh(_ map: MKMapView) {
@@ -149,14 +180,8 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         let important = Self.mostImportant(near)
         let missing = near.filter { selected.contains($0.id) && !important.contains($0) }
         replace(important + missing, on: map)
-        let seen = Self.uncovered(visible, of: map)
-        report.tell(isEmpty: !groups.contains { seen.contains($0.mapPoint) })
-    }
-
-    private static func uncovered(_ rect: MKMapRect, of map: MKMapView) -> MKMapRect {
-        var seen = rect
-        seen.size.height *= 1 - Double(map.safeAreaInsets.bottom / max(map.bounds.height, 1))
-        return seen
+        let window = MapWindow(map, edges: edges)
+        report.tell(isEmpty: !near.contains { window.shows(MapWindow.mark(of: $0, on: map)) })
     }
 
     private func replace(_ groups: [MapGroup], on map: MKMapView) {

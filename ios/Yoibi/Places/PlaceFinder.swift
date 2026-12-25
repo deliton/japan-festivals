@@ -17,9 +17,41 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
     }
 
     func places(matching query: String, language: Language) async throws -> [PlaceResult] {
+        try await Self.answer(within: .seconds(12)) { try await Self.search(query, language) }
+    }
+
+    func currentPlace(language: Language) async throws -> PlaceResult {
+        let found = try await currentLocation()
+        return try await Self.answer(within: .seconds(12)) { try await Self.place(at: found, language) }
+    }
+
+    func currentLocation() async throws -> Coordinate {
+        let session = CLServiceSession(authorization: .whenInUse)
+        defer { session.invalidate() }
+        return try await Self.answer(within: .seconds(20), after: Self.answerToThePrompt, Self.location)
+    }
+
+    private static func answer<Answer: Sendable>(
+        within limit: Duration, after start: @escaping @Sendable () async throws -> Void = {},
+        _ work: @escaping @Sendable () async throws -> Answer
+    ) async throws -> Answer {
+        do {
+            return try await Deadline.within(limit, after: start, work)
+        } catch is Deadline.Passed {
+            throw PlaceError.unavailable
+        }
+    }
+
+    private static func answerToThePrompt() async throws {
+        while CLLocationManager().authorizationStatus == .notDetermined {
+            try await Task.sleep(for: .milliseconds(200))
+        }
+    }
+
+    private static func search(_ query: String, _ language: Language) async throws -> [PlaceResult] {
         let request = MKLocalSearch.Request()
         request.naturalLanguageQuery = query
-        request.region = Self.japan
+        request.region = japan
         request.regionPriority = .required
         request.resultTypes = [.address, .pointOfInterest]
         request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.publicTransport])
@@ -27,7 +59,7 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         return try await withCheckedThrowingContinuation { waiting in
             search.start { answer, error in
                 if let answer {
-                    waiting.resume(returning: answer.mapItems.compactMap { Self.result($0, language) })
+                    waiting.resume(returning: answer.mapItems.compactMap { result($0, language) })
                 } else if (error as? MKError)?.code == .placemarkNotFound {
                     waiting.resume(returning: [])
                 } else {
@@ -37,8 +69,8 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         }
     }
 
-    func currentPlace(language: Language) async throws -> PlaceResult {
-        let location = try await currentLocation()
+    private static func place(at found: Coordinate, _ language: Language) async throws -> PlaceResult {
+        let location = CLLocation(latitude: found.latitude, longitude: found.longitude)
         let locale = Locale(identifier: language == .japanese ? "ja_JP" : "en_US")
         let marks = try? await CLGeocoder().reverseGeocodeLocation(location, preferredLocale: locale)
         guard let mark = marks?.first, let name = mark.locality ?? mark.administrativeArea else {
@@ -46,19 +78,19 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         }
         return PlaceResult(
             name: name, area: mark.administrativeArea ?? "",
-            latitude: Self.rounded(location.coordinate.latitude), longitude: Self.rounded(location.coordinate.longitude)
+            latitude: rounded(found.latitude), longitude: rounded(found.longitude)
         )
     }
 
-    func currentLocation() async throws -> CLLocation {
-        let session = CLServiceSession(authorization: .whenInUse)
-        defer { session.invalidate() }
+    private nonisolated static func location() async throws -> Coordinate {
         do {
             for try await update in CLLocationUpdate.liveUpdates() {
                 if update.authorizationDenied || update.authorizationDeniedGlobally || update.authorizationRestricted {
                     throw PlaceError.denied
                 }
-                if let location = update.location { return location }
+                if let found = update.location?.coordinate {
+                    return Coordinate(latitude: found.latitude, longitude: found.longitude)
+                }
                 if update.locationUnavailable { throw PlaceError.unavailable }
             }
         } catch let error as PlaceError {

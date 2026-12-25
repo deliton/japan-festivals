@@ -71,9 +71,9 @@ enum SampleDatabase {
         INSERT INTO event_source (id, event_id, source_id, url, checked_on)
           VALUES (1, 1, 'sample', 'https://example.invalid/a', '2026-12-25');
         INSERT INTO image (id, kind, url, width, height, taken_on, changes, focus_x, focus_y, author, source_name,
-            licence, clearance, cleared_on, looked_on)
+            licence, clearance, cleared_on, looked_on, credit_line)
           VALUES (1, 'place', 'https://example.invalid/a.jpg', 4, 3, '2024-10-13', '切り抜き', 0.5, 0.25, '見本', '見本',
-            'CC0', 'permission', '2026-12-25', '2026-12-25');
+            'CC0', 'permission', '2026-12-25', '2026-12-25', '写真提供：見本');
         INSERT INTO event_image (id, event_id, image_id) VALUES (1, 1, 1);
         """
 

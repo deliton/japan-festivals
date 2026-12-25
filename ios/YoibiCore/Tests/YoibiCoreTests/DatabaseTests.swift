@@ -18,6 +18,7 @@ struct DatabaseTests {
         let first = try #require(summaries.first)
         #expect(first.place.coordinate == Coordinate(latitude: 34.65, longitude: 135))
         #expect(first.photo?.kind == .place)
+        #expect(first.photo?.creditLine == "写真提供：見本")
         #expect(first.end?.text == "2027-10-10")
         #expect(try database.version().updatedOn?.text == "2026-12-25")
         let detail = try #require(try database.detail(of: 11))

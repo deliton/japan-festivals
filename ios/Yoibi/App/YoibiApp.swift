@@ -8,6 +8,7 @@ struct YoibiApp: App {
 
     init() {
         TabBarLook.apply()
+        URLCache.shared = URLCache(memoryCapacity: 32_000_000, diskCapacity: 300_000_000)
     }
 
     var body: some Scene {

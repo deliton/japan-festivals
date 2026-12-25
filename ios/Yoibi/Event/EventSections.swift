@@ -142,7 +142,8 @@ struct PhotoCreditRow: View {
             Button {
                 show?()
             } label: {
-                RemotePhoto(url: photo.url, focus: photo.focus) { Color.sunk }.frame(width: 64, height: 48)
+                RemotePhoto(url: photo.url, size: .small, focus: photo.focus) { Color.sunk }
+                    .frame(width: 64, height: 48)
                     .clipShape(.rect(cornerRadius: 8))
             }
             .buttonStyle(PressableStyle()).disabled(show == nil)

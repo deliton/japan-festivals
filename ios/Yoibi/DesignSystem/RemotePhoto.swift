@@ -3,13 +3,22 @@ import YoibiCore
 
 struct RemotePhoto<Placeholder: View>: View {
     let url: URL
+    var size = PhotoSize.large
     var focus: FocusPoint?
     var fills = true
     @ViewBuilder let placeholder: Placeholder
     @State private var attempt = 0
 
-    var body: some View {
-        AsyncImage(url: url) { phase in
+    @ViewBuilder var body: some View {
+        if let address = PhotoAddress.address(of: url, size: size, on: AppConfiguration.photos) {
+            loaded(address)
+        } else {
+            PhotoUnavailable()
+        }
+    }
+
+    private func loaded(_ address: URL) -> some View {
+        AsyncImage(url: address) { phase in
             switch phase {
             case .success(let image):
                 Color.sunk.overlay { framed(image.resizable()).allowsHitTesting(false) }.clipped()

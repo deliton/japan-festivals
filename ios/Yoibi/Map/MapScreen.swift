@@ -135,10 +135,10 @@ struct MapScreen: View {
         Task {
             defer { isLocating = false }
             do {
-                let found = try await model.finder.currentLocation().coordinate
+                let found = try await model.finder.currentLocation()
                 model.isLocationDenied = false
                 showsUser = true
-                move = MapMove(target: .user(Coordinate(latitude: found.latitude, longitude: found.longitude)))
+                move = MapMove(target: .user(found))
             } catch {
                 model.isLocationDenied = error as? PlaceError == .denied
                 isLocationMissing = !model.isLocationDenied

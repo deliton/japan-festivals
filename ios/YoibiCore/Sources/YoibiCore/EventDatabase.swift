@@ -98,7 +98,7 @@ public final class EventDatabase {
         var found: [Int: CardPhoto] = [:]
         try connection.forEach(
             """
-            SELECT event_id, url, kind, focus_x, focus_y FROM event_image JOIN image ON image.id = image_id
+            SELECT event_id, url, kind, focus_x, focus_y, credit_line FROM event_image JOIN image ON image.id = image_id
             WHERE kind <> 'illustration' \(event == nil ? "" : "AND event_id = ?")
             ORDER BY instr('event organiser visitor place', kind), image.id
             """,
@@ -107,7 +107,9 @@ public final class EventDatabase {
             let id = row.integer(0)
             guard found[id] == nil, let url = URL(string: row.text(1)), let kind = PhotoKind(rawValue: row.text(2))
             else { return }
-            found[id] = CardPhoto(url: url, kind: kind, focus: Self.focus(from: row, at: 3))
+            found[id] = CardPhoto(
+                url: url, kind: kind, focus: Self.focus(from: row, at: 3), creditLine: row.optionalText(5)
+            )
         }
         return found
     }

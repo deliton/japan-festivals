@@ -3,7 +3,7 @@ import unittest
 from check import problems_of
 from reduce import reduce_town
 
-from tests.samples import CITY, HOSTS, festival, held
+from tests.samples import ARTICLE, CITY, HOSTS, festival, held
 
 
 def problems(**more):
@@ -27,26 +27,51 @@ class CheckTests(unittest.TestCase):
         self.assertIn("unknown", problems(rule="LUNAR:1")[0])
 
 
+def row(number, urls, **more):
+    names = {CITY: "example-city", ARTICLE: "wikipedia"}
+    sources = [{"source": names.get(url, "banned"), "url": url, "checked_on": "2026-12-25"} for url in urls]
+    event = {"id": number, "place": 5, "name_ja": "第54回 秋祭り", "highlight_ja": "屋台が並ぶ", "note": "x"}
+    years = [{"year": 2027, "start": "2027-10-10", "state": "expected"}]
+    past = [{"year": 2026, "day": "2026-10-11", "state": "held"}]
+    return event | {"basis": "registry", "occurrences": years, "past": past, "sources": sources} | more
+
+
+BANNED = "https://banned.example/"
+PLACES = [
+    {"id": 5, "registry": "77", "name_ja": "例神社", "kind": "shrine", "address_ja": "本町1", "town_ja": "本町"},
+    {"id": 9, "registry": None, "name_ja": "例神社", "kind": "shrine", "address_ja": "本町1", "town_ja": "本町"},
+]
+
+
+def reduced(events, known=()):
+    return reduce_town({"places": PLACES, "events": events}, {"places": [], "events": list(known)}, HOSTS)
+
+
 class ReduceTests(unittest.TestCase):
     def test_only_name_date_and_place_leave_the_private_catalogue(self):
-        source = {"source": "example-city", "url": CITY, "checked_on": "2026-12-25"}
-        event = {
-            "id": 1,
-            "place": 5,
-            "name_ja": "秋祭り",
-            "highlight_ja": "屋台が並ぶ",
-            "note": "x",
-            "sources": [source],
-        }
-        banned = event | {"id": 2, "sources": [{"source": "banned", "url": "https://banned.example/"}]}
-        place = {"id": 5, "registry": "77", "name_ja": "例神社", "address_ja": "本町1", "town_ja": "本町"}
-        full = {"places": [place], "events": [event, banned]}
-        town, left_out = reduce_town(full, {"places": [], "events": []}, HOSTS)
-        self.assertEqual([row["id"] for row in town["events"]], [1])
-        self.assertEqual(left_out, ["秋祭り"])
-        self.assertIsNone(town["events"][0]["highlight_ja"])
-        self.assertNotIn("note", town["events"][0])
+        town, left_out = reduced([row(1, [CITY]), row(2, [BANNED])])
+        event = town["events"][0]
+        self.assertEqual((event["id"], event["name_ja"], event["highlight_ja"]), (1, "秋祭り", None))
+        self.assertNotIn("note", event)
+        self.assertEqual(left_out, ["第54回 秋祭り"])
         self.assertEqual((town["places"][0]["address_ja"], town["places"][0]["town_ja"]), (None, "本町"))
+
+    def test_nothing_known_from_a_closed_guide_stays(self):
+        dated = row(2, [CITY, BANNED], basis="past_dates")
+        town, left_out = reduced([row(1, [CITY, BANNED]), dated], [row(1, [CITY, BANNED])])
+        event = town["events"][0]
+        self.assertEqual((event["past"], event["occurrences"][0]["state"]), ([], "uncertain"))
+        self.assertEqual([item["url"] for item in event["sources"]], [CITY])
+        self.assertEqual(len(left_out), 1)
+
+    def test_one_shrine_is_one_place_and_the_address_of_the_registry_stays_out(self):
+        town, _ = reduced([row(1, [CITY]), row(2, [CITY], place=9)])
+        self.assertEqual([event["place"] for event in town["events"]], [5, 5])
+        self.assertEqual([(place["id"], place["address_ja"]) for place in town["places"]], [(5, None)])
+
+    def test_an_open_festival_stays_as_it_is(self):
+        mine = row(1, [ARTICLE], name_ja="手で直した名")
+        self.assertEqual(reduced([row(1, [ARTICLE])], [mine])[0]["events"], [mine])
 
 
 if __name__ == "__main__":

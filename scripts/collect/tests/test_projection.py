@@ -8,7 +8,7 @@ from tests.samples import ARTICLE, BLOG, CITY, HOSTS, festival, held
 
 def next_year(**more):
     event = festival(**more)
-    found = projection.forecast(event, evidence_of(event, HOSTS), announced_next(event, HOSTS))
+    found = projection.forecast(event, evidence_of(event, HOSTS), announced_next(event, HOSTS, 2027))
     return projection.next_occurrence(found, "2026-12-25"), found
 
 
@@ -54,6 +54,18 @@ class StateTests(unittest.TestCase):
         day = {"start": "2027-01-09", "end": "2027-01-11", "url": CITY, "state": "cancelled"}
         self.assertEqual(next_year(date_2027=day)[0]["state"], "cancelled")
 
+    def test_a_blog_cannot_call_an_edition_off_and_the_city_can_anywhere(self):
+        dates = [held("2025-10-12"), held("2026-10-11")]
+        blog = {"start": "2027-10-10", "end": "2027-10-10", "url": BLOG, "state": "cancelled"}
+        self.assertEqual(next_year(rule="S:10:2", dates=dates, date_2027=blog)[0]["state"], "expected")
+        city = held("2027-10-10", state="cancelled")
+        self.assertEqual(next_year(rule="S:10:2", dates=[*dates, city])[0]["state"], "cancelled")
+
+    def test_an_anchor_does_not_make_another_article(self):
+        sources = [{"url": f"{ARTICLE}#祭事", "from": "encyclopedia", "gives": ["date"]}]
+        row, _ = next_year(rule="F:10:15", sources=sources, dates=[held("2026-10-15", url=ARTICLE)])
+        self.assertEqual(row["state"], "uncertain")
+
     def test_the_organiser_stating_the_rule_is_enough(self):
         row, found = next_year(rule="F:5:18", rule_text="毎年5月18日", rule_url=CITY)
         self.assertEqual((row["state"], found.basis), ("expected", "ward_office"))
@@ -96,6 +108,9 @@ class YearTests(unittest.TestCase):
         )
         rows = projection.this_year(evidence_of(event, HOSTS), "2026-12-25")
         self.assertEqual([row["state"] for row in rows], ["cancelled"])
+        event = festival(dates=[held("2026-10-10", state="announced"), held("2026-10-10", state="not_held")])
+        rows = projection.this_year(evidence_of(event, HOSTS), "2026-12-25")
+        self.assertEqual([row["state"] for row in rows], ["cancelled"])
 
 
 class HoldTests(unittest.TestCase):
@@ -103,6 +118,8 @@ class HoldTests(unittest.TestCase):
         dates = [held("2026-10-11")]
         self.assertIsNone(reason(dates=dates))
         self.assertEqual(reason(dates=dates, visit="doubtful"), "doubtful")
+        self.assertEqual(reason(dates=dates, once=True), "it happened once")
+        self.assertEqual(reason(dates=dates, place={"name_ja": "会場不明"}), "its place is not known")
         self.assertEqual(reason(dates=dates, name_ja="終わった祭り"), "ended")
         self.assertEqual(reason(dates=[held("2014-08-02")]), "last seen before 2024")
         self.assertEqual(reason(), "no date, rule or month")

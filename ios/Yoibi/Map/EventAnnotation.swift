@@ -1,6 +1,12 @@
 import MapKit
 import YoibiCore
 
+extension MapGroup {
+    var mapPoint: MKMapPoint {
+        MKMapPoint(CLLocationCoordinate2D(latitude: coordinate.latitude, longitude: coordinate.longitude))
+    }
+}
+
 final class EventAnnotation: NSObject, MKAnnotation {
     let group: MapGroup
     let coordinate: CLLocationCoordinate2D

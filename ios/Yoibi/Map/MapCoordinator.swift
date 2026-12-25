@@ -128,9 +128,9 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         levels[level] = groups
         let visible = map.visibleMapRect
         let wide = visible.insetBy(dx: -0.3 * visible.width, dy: -0.3 * visible.height)
-        let near = groups.filter { wide.contains(MKMapPoint(EventAnnotation($0).coordinate)) }
+        let near = groups.filter { wide.contains($0.mapPoint) }
         replace(Self.mostImportant(near), on: map)
-        report.tell(isEmpty: !groups.contains { visible.contains(MKMapPoint(EventAnnotation($0).coordinate)) })
+        report.tell(isEmpty: !groups.contains { visible.contains($0.mapPoint) })
     }
 
     private func replace(_ groups: [MapGroup], on map: MKMapView) {

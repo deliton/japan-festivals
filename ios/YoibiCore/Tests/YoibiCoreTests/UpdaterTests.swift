@@ -121,13 +121,13 @@ struct DeltaTests {
         func apply(_ delta: Delta) throws { try DeltaApplier.apply(delta, to: file) }
         let removal = #"{"occurrence": {"columns": [], "upsert": [], "delete": [21]}}"#
         #expect(throws: DeltaError.otherColumns("occurrence")) {
-            try apply(delta(from: start, schema: 2, tables: removal))
+            try apply(delta(from: start, schema: 3, tables: removal))
         }
-        #expect(throws: DeltaError.mismatch) { try apply(delta(from: start, schema: 2, tables: "{}")) }
-        #expect(throws: DeltaError.otherSchema) { try apply(delta(from: start, schema: 1, tables: "{}")) }
-        #expect(throws: DeltaError.otherVersion) { try apply(delta(from: "x", schema: 2, tables: "{}")) }
+        #expect(throws: DeltaError.mismatch) { try apply(delta(from: start, schema: 3, tables: "{}")) }
+        #expect(throws: DeltaError.otherSchema) { try apply(delta(from: start, schema: 2, tables: "{}")) }
+        #expect(throws: DeltaError.otherVersion) { try apply(delta(from: "x", schema: 3, tables: "{}")) }
         let unknown = #"{"secret": {"columns": [], "upsert": [], "delete": []}}"#
-        #expect(throws: DeltaError.unknownTable("secret")) { try apply(delta(from: start, schema: 2, tables: unknown)) }
+        #expect(throws: DeltaError.unknownTable("secret")) { try apply(delta(from: start, schema: 3, tables: unknown)) }
         #expect(throws: DeltaError.damaged) { try Delta(packed: Data([1]), sha256: "00") }
         #expect(try ContentHash.of(file) == start)
         #expect(try EventDatabase(url: file).summaries().count == 2)

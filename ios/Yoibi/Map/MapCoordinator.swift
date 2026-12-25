@@ -121,7 +121,8 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     }
 
     private func uncover(_ annotation: EventAnnotation, on map: MKMapView) {
-        let covered: CGFloat = annotation.group.events.count == 1 ? 320 : 460
+        let count = CGFloat(annotation.group.events.count)
+        let covered = count == 1 ? 380 : min(142 + 106 * count, 0.75 * map.bounds.height)
         let place = map.convert(annotation.coordinate, toPointTo: map)
         let hidden = place.y - (map.bounds.height - covered)
         guard hidden > 0 else { return }
@@ -144,8 +145,18 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         let visible = map.visibleMapRect
         let wide = visible.insetBy(dx: -0.3 * visible.width, dy: -0.3 * visible.height)
         let near = groups.filter { wide.contains($0.mapPoint) }
-        replace(Self.mostImportant(near), on: map)
-        report.tell(isEmpty: !groups.contains { visible.contains($0.mapPoint) })
+        let selected = map.selectedAnnotations.compactMap { ($0 as? EventAnnotation)?.group.id }
+        let important = Self.mostImportant(near)
+        let missing = near.filter { selected.contains($0.id) && !important.contains($0) }
+        replace(important + missing, on: map)
+        let seen = Self.uncovered(visible, of: map)
+        report.tell(isEmpty: !groups.contains { seen.contains($0.mapPoint) })
+    }
+
+    private static func uncovered(_ rect: MKMapRect, of map: MKMapView) -> MKMapRect {
+        var seen = rect
+        seen.size.height *= 1 - Double(map.safeAreaInsets.bottom / max(map.bounds.height, 1))
+        return seen
     }
 
     private func replace(_ groups: [MapGroup], on map: MKMapView) {
@@ -171,7 +182,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
             MKMapPoint(CLLocationCoordinate2D(latitude: $0.latitude, longitude: $0.longitude))
         }
         let area = points.reduce(MKMapRect.null) { $0.union(MKMapRect(origin: $1, size: MKMapSize())) }
-        let inset = UIEdgeInsets(top: 110, left: 50, bottom: 130, right: 50)
+        let inset = UIEdgeInsets(top: 110, left: 50, bottom: 130 + map.safeAreaInsets.bottom, right: 50)
         map.setVisibleMapRect(area, edgePadding: inset, animated: isAnimated)
     }
 

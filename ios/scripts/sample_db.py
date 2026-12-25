@@ -64,6 +64,8 @@ class Sample:
             "title_en": "Autumn Festival",
             "name_ja": f"{name[0]} 秋祭り",
             "name_en": f"{name[1]} Autumn Festival",
+            "slug_ja": f"sample-{number}",
+            "slug_en": f"sample-{number}",
         }
         self.add("event", id=number, place_id=number, **(event | facts))
         self.add("occurrence", id=number, event_id=number, year=2027, checked_on=CHECKED, **when)

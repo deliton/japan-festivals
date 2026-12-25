@@ -43,6 +43,7 @@ struct ListHeader: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(text.longWeekday(model.today)).font(.body.weight(.bold))
                 Text(language("\(year)年\(month)月", "\(EventText.months[month - 1]) \(year)"))
+                    .lineLimit(1).minimumScaleFactor(0.6)
                     .font(.footnote).foregroundStyle(Color.inkSecondary)
             }
             .padding(.bottom, 4)

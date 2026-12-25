@@ -174,7 +174,7 @@ struct CalendarHeader: View {
                     .fixedSize(horizontal: !isLargeText, vertical: true)
                 Text("月").font(.zenBlack(24))
             } else {
-                Text(EventText.months[month.month - 1]).font(.poster(56)).lineLimit(1).minimumScaleFactor(0.6)
+                Text(EventText.months[month.month - 1]).font(.poster(56)).lineLimit(1).minimumScaleFactor(0.5)
             }
             yearChoice.padding(.leading, 4)
         }

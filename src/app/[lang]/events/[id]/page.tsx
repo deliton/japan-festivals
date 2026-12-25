@@ -98,7 +98,7 @@ export default async function Page({ params }: PageProps<"/[lang]/events/[id]">)
       <Facts detail={detail} lang={lang} />
       {text?.about && <section><h2>{words.about}</h2><p>{text.about}</p></section>}
       {text?.history && <section><h2>{text.history_subject === "festival" ? words.festival : words.shrine}</h2><p>{text.history}</p></section>}
-      <AdSlot lang={lang} slot="event" />
+      <AdSlot lang={lang} slot="event" shape="box" />
       <h2>{words.sources}</h2>
       <ul>
         {sources.map((source) => (

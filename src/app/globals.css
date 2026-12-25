@@ -1,21 +1,153 @@
-:root { color-scheme: light dark; --ink: light-dark(#141b2e, #f2f5fa); --ground: light-dark(#f2f5f9, #0c1120); --muted: light-dark(#4a5369, #aeb8cc); --surface: light-dark(#fff, #161d30); --warn-ink: light-dark(#5a3a00, #ffd27a); --warn: light-dark(#ffe8b3, #3b2c08); }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--ground); color: var(--ink); font: 1rem/1.6 system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif; }
-a { color: inherit; }
-header, main, footer { max-width: 46rem; margin: 0 auto; padding: 1rem; }
-header { display: flex; justify-content: space-between; gap: 1rem; }
-h1 { line-height: 1.3; }
-form { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; margin: 1rem 0; }
-label { display: grid; gap: .25rem; font-size: .875rem; }
-input, select, button { font: inherit; padding: .5rem; min-height: 2.75rem; border-radius: .6rem; border: 1px solid var(--muted); background: var(--surface); color: inherit; }
-ul.events { list-style: none; padding: 0; display: grid; gap: .75rem; }
-ul.events li { background: var(--surface); border-radius: 1rem; padding: 1rem; }
-ul.events a { font-weight: 700; }
-.muted { color: var(--muted); }
-.state { display: inline-block; font-size: .8125rem; border: 1px solid currentColor; border-radius: .5rem; padding: 0 .5rem; }
-.warning { background: var(--warn); color: var(--warn-ink); border-radius: .6rem; padding: .75rem 1rem; }
-dt { font-weight: 700; }
-dd { margin: 0 0 .75rem; overflow-wrap: anywhere; }
-.images { display: grid; gap: 1rem; margin: 1rem 0; }
-figure { margin: 0; }
-figure img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+:root {
+  color-scheme: light dark;
+  --ground: light-dark(#f2f5f9, #0c1120);
+  --surface: light-dark(#ffffff, #161d30);
+  --sunk: light-dark(#e4e9f1, #222b44);
+  --line: light-dark(#d3dae6, #2e3854);
+  --ink: light-dark(#141b2e, #f2f5fa);
+  --on-ink: light-dark(#f2f5f9, #141b2e);
+  --muted: light-dark(#4a5369, #aeb8cc);
+  --matsuri: light-dark(#b4320f, #ff8a63);
+  --matsuri-tint: light-dark(#fbe5dd, #3d2018);
+  --fireworks: light-dark(#2746c7, #9db1ff);
+  --fireworks-tint: light-dark(#e2e8fd, #1c2750);
+  --confirmed: light-dark(#0b6654, #62d6b6);
+  --cancelled: light-dark(#5b6275, #a3adc2);
+  --warning: light-dark(#ffe8b3, #3b2c08);
+  --warning-ink: light-dark(#5a3a00, #ffd27a);
+  --warning-line: light-dark(#8a5a00, #ffd27a);
+  --night: light-dark(#141b2e, #222b44);
+  --calendar: light-dark(#141b2e, #161d30);
+  --on-night: #f2f5fa;
+  --night-muted: #aeb8cc;
+  --lantern: #ff8a63;
+  --platinum: #e6ebf1;
+  --platinum-line: #7c8a9c;
+  --platinum-ink: #141b2e;
+  --font-ui: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  --font-heading: var(--font-zen), "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-date: var(--font-poster), var(--font-zen), "Hiragino Sans", sans-serif;
+  --page: 75rem;
+  --gutter: 1rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 1rem/1.6 var(--font-ui);
+  font-size: 1.0625rem;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+figure,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.45;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.0625rem;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+svg,
+img {
+  display: block;
+  flex: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+[popover] {
+  color: inherit;
+}
+
+@media (min-width: 60rem) {
+  html {
+    scroll-padding-top: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

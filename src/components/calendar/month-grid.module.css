@@ -1,0 +1,135 @@
+.panel {
+  --fireworks: #9db1ff;
+  padding: 0.625rem 0.375rem;
+  border-radius: 1rem;
+  background: var(--calendar);
+  color: var(--on-night);
+}
+
+.heads,
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px 4px;
+}
+
+.heads {
+  margin-bottom: 2px;
+  color: var(--night-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.heads span:first-child {
+  color: #ffa0a0;
+}
+
+.grid {
+  grid-auto-rows: 4.875rem;
+  min-height: calc(5 * 4.875rem + 4 * 2px);
+}
+
+.grid li {
+  display: flex;
+}
+
+.grid a,
+.grid li > span {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  border-radius: 0.625rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.grid a:hover {
+  background: rgb(255 255 255 / 8%);
+}
+
+.grid a[aria-current] {
+  background: #232d47;
+  box-shadow: 0 0 0 2px var(--on-night);
+}
+
+.fireworks {
+  display: flex;
+  justify-content: center;
+  height: 0.8125rem;
+}
+
+.day,
+.restDay {
+  font-family: var(--font-date);
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.375rem;
+}
+
+.restDay,
+.holiday {
+  color: #ffa0a0;
+}
+
+.holiday {
+  position: absolute;
+  top: 0;
+  left: 1px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 0.875rem;
+}
+
+.platinum {
+  position: absolute;
+  top: 0;
+  right: -1px;
+}
+
+.dot,
+.confirmed {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.confirmed {
+  background: #62d6b6;
+}
+
+.lantern {
+  margin-top: 2px;
+  animation: light 0.18s calc(var(--order) * 10ms) both;
+}
+
+.caps {
+  fill: #7c8aa8;
+}
+
+.paper {
+  fill: #2b3552;
+}
+
+.light {
+  fill: var(--lantern);
+}
+
+.outline {
+  fill: none;
+  stroke: var(--lantern);
+  stroke-width: 2;
+}
+
+.ribs {
+  stroke: var(--calendar);
+}
+
+@keyframes light {
+  from {
+    opacity: 0.2;
+  }
+}

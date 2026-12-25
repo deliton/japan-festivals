@@ -1,0 +1,30 @@
+.caption {
+  min-height: 2.75rem;
+}
+
+.cards ul {
+  grid-auto-rows: 12.25rem;
+}
+
+.cards li:nth-child(n + 7) {
+  display: none;
+}
+
+.cards[aria-busy="true"] {
+  opacity: 0.45;
+}
+
+@media (min-width: 48rem) {
+  .caption {
+    min-height: 1.375rem;
+  }
+
+  .cards li:nth-child(n + 7) {
+    display: list-item;
+  }
+
+  .cards ul {
+    grid-auto-rows: 12rem;
+    grid-auto-flow: dense;
+  }
+}

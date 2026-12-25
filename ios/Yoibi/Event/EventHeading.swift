@@ -24,14 +24,17 @@ struct EventTitle: View {
             }
         }
         VStack(alignment: .leading, spacing: 2) {
-            Text(reading).font(.caption).foregroundStyle(Color.inkSecondary)
+            if language == .japanese { readingLine }
             Text(text.name(event)).font(.zenBlack(28)).fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
             if let second = text.secondName(event) {
                 Text(second).font(.subheadline).foregroundStyle(Color.inkSecondary)
             }
+            if language == .english { readingLine }
         }
     }
+
+    private var readingLine: some View { Text(reading).font(.caption).foregroundStyle(Color.inkSecondary) }
 
     private var reading: String {
         if event.category == "shrine", let reading = event.place.reading { return reading }

@@ -13,6 +13,7 @@ struct EventPage: View {
     @State private var isMissing = false
     @State private var sheet: EventSheet?
     @State private var picture = 0
+    @State private var statusBarHeight: CGFloat = 0
 
     var body: some View {
         ScreenScroll(jumps: jumps) {
@@ -25,9 +26,15 @@ struct EventPage: View {
                 Color.sunk.aspectRatio(4 / 3, contentMode: .fit)
             }
         }
+        .environment(\.statusBarHeight, statusBarHeight)
         .ignoresSafeArea(edges: .top)
         .background(Color.ground)
         .background(SwipeBack())
+        .onGeometryChange(for: CGFloat.self) {
+            $0.safeAreaInsets.top
+        } action: {
+            statusBarHeight = $0
+        }
         .overlay(alignment: .top) { StatusBarScrim() }
         .overlay(alignment: .topLeading) {
             RoundIconButton(icon: .chevronLeft, title: language("戻る", "Back")) { dismiss() }

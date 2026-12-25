@@ -33,7 +33,7 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run data:build` | Builds the database and the files for the app. `dev`, `build` and `test` run it first |
-| `npm test` | Unit tests for queries, search, texts and updates, on the fixed festivals of `tests/sample`, and a check of every page of the current data |
+| `npm test` | Unit tests for queries, search, texts and updates, on the fixed festivals of `tests/sample`, and a check of what every page of the current data says |
 | `npm run test:http` | Builds the site, starts it and tests pages and API over HTTP |
 | `npm run test:data` | Python tests for rules, catalogue, database and update files |
 | `npm run typecheck` | Type check |

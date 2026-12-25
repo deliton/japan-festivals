@@ -1,0 +1,2816 @@
+{
+ "places": [
+  {
+   "id": 282100002,
+   "registry": null,
+   "name_ja": "加古川市役所前広場 ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町北在家",
+   "town_en": "Kakogawacho Kitazaike",
+   "lat": 34.754575,
+   "lon": 134.832175,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100003,
+   "registry": null,
+   "name_ja": "鶴林寺",
+   "name_reading": "かくりんじ",
+   "name_en": "Kakurin-ji Temple",
+   "kind": "temple",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町北在家",
+   "town_en": "Kakogawacho Kitazaike",
+   "lat": 34.7523,
+   "lon": 134.833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3192056"
+  },
+  {
+   "id": 282100004,
+   "registry": null,
+   "name_ja": "教信寺",
+   "name_reading": "きょうしんじ",
+   "name_en": "Kyoushinji Kakogawa City",
+   "kind": "temple",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "野口町野口",
+   "town_en": "Noguchicho Noguchi",
+   "lat": 34.753315,
+   "lon": 134.856201,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17212944"
+  },
+  {
+   "id": 282100005,
+   "registry": null,
+   "name_ja": "宗佐厄神八幡神社",
+   "name_reading": "そうさやくじんはちまんじんじゃ",
+   "name_en": "Sōsayakujin-hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "八幡町野村",
+   "town_en": "Yahatacho Nomura",
+   "lat": 34.784361,
+   "lon": 134.923694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11451841"
+  },
+  {
+   "id": 282100006,
+   "registry": null,
+   "name_ja": "日岡神社",
+   "name_reading": "ひおかじんじゃ",
+   "name_en": "Hioka Shrine",
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町大野",
+   "town_en": "Kakogawacho Ono",
+   "lat": 34.780464,
+   "lon": 134.86028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11505275"
+  },
+  {
+   "id": 282100007,
+   "registry": null,
+   "name_ja": "泊神社",
+   "name_reading": "とまりじんじゃ",
+   "name_en": "Tomari Shrine",
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町木村",
+   "town_en": "Kakogawacho Kimura",
+   "lat": 34.764144,
+   "lon": 134.824239,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11554977"
+  },
+  {
+   "id": 282100008,
+   "registry": null,
+   "name_ja": "埼宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "尾上町養田",
+   "town_en": "Onoecho Yota",
+   "lat": 34.744531,
+   "lon": 134.815891,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100009,
+   "registry": null,
+   "name_ja": "野口神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "野口町野口",
+   "town_en": "Noguchicho Noguchi",
+   "lat": 34.75449,
+   "lon": 134.854572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100010,
+   "registry": null,
+   "name_ja": "浜宮天神社",
+   "name_reading": "はまのみやてんじんしゃ",
+   "name_en": "Hama Nomiya Tenjin Sha",
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "尾上町口里",
+   "town_en": "Onoecho Kuchiri",
+   "lat": 34.738333,
+   "lon": 134.834583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85881967"
+  },
+  {
+   "id": 282100011,
+   "registry": null,
+   "name_ja": "上之庄神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "上荘町井ノ口",
+   "town_en": "Kamisocho Inokuchi",
+   "lat": 34.807329,
+   "lon": 134.911137,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100012,
+   "registry": null,
+   "name_ja": "平之荘神社",
+   "name_reading": "へいのそうじんじゃ",
+   "name_en": "Heinosō Shrine",
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "平荘町山角",
+   "town_en": "Heisocho Yamakado",
+   "lat": 34.802722,
+   "lon": 134.874861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120257"
+  },
+  {
+   "id": 282100013,
+   "registry": null,
+   "name_ja": "上中西条八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "八幡町上西条",
+   "town_en": "Yahatacho Kamisaijo",
+   "lat": 34.783747,
+   "lon": 134.90109,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100014,
+   "registry": null,
+   "name_ja": "神吉八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "西神吉町宮前",
+   "town_en": "Nishikankicho Miyamae",
+   "lat": 34.804161,
+   "lon": 134.828975,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100015,
+   "registry": null,
+   "name_ja": "備後天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町備後",
+   "town_en": "Kakogawacho Bingo",
+   "lat": 34.759676,
+   "lon": 134.823548,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100016,
+   "registry": null,
+   "name_ja": "粟津神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町粟津",
+   "town_en": "Kakogawacho Awazu",
+   "lat": 34.760826,
+   "lon": 134.834572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100017,
+   "registry": null,
+   "name_ja": "尾上神社",
+   "name_reading": "おのえじんじゃ",
+   "name_en": "Onoe Shrine",
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "尾上町長田",
+   "town_en": "Onoecho Nagata",
+   "lat": 34.743778,
+   "lon": 134.824,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11465080"
+  },
+  {
+   "id": 282100018,
+   "registry": null,
+   "name_ja": "志方八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282100019,
+   "registry": null,
+   "name_ja": "上西条八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.773643,
+   "lon": 134.87715,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100020,
+   "registry": null,
+   "name_ja": "稲根神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "神野町神野",
+   "town_en": "Kannocho Kanno",
+   "lat": 34.778238,
+   "lon": 134.87932,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100021,
+   "registry": null,
+   "name_ja": "福留日岡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "神野町福留",
+   "town_en": "Kannocho Fukudome",
+   "lat": 34.767471,
+   "lon": 134.887591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100022,
+   "registry": null,
+   "name_ja": "福沢天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "神野町石守",
+   "town_en": "Kannocho Ishimori",
+   "lat": 34.770812,
+   "lon": 134.87867,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100023,
+   "registry": null,
+   "name_ja": "長砂八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "野口町長砂",
+   "town_en": "Noguchicho Nagasuna",
+   "lat": 34.745662,
+   "lon": 134.844728,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100024,
+   "registry": null,
+   "name_ja": "五社大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "平岡町新在家",
+   "town_en": "Hiraokacho Shinzaike",
+   "lat": 34.747826,
+   "lon": 134.877074,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100025,
+   "registry": null,
+   "name_ja": "五社大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "平岡町高畑",
+   "town_en": "Hiraokacho Takahata",
+   "lat": 34.736947,
+   "lon": 134.878346,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100026,
+   "registry": null,
+   "name_ja": "五社大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "平岡町土山",
+   "town_en": "Hiraokacho Tsuchiyama",
+   "lat": 34.729367,
+   "lon": 134.889374,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100027,
+   "registry": null,
+   "name_ja": "今福厄除八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "尾上町今福",
+   "town_en": "Onoecho Imafuku",
+   "lat": 34.750726,
+   "lon": 134.825017,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100028,
+   "registry": null,
+   "name_ja": "別府住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "別府町東町",
+   "town_en": "Befucho Higashimachi",
+   "lat": 34.723433,
+   "lon": 134.845172,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100029,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "別府町新野辺",
+   "town_en": "Befucho Shinobe",
+   "lat": 34.732657,
+   "lon": 134.838271,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100030,
+   "registry": null,
+   "name_ja": "益気神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "東神吉町升田",
+   "town_en": "Higashikankicho Masuda",
+   "lat": 34.789139,
+   "lon": 134.842519,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100031,
+   "registry": null,
+   "name_ja": "益気神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "東神吉町出河原",
+   "town_en": "Higashikankicho Degahara",
+   "lat": 34.781188,
+   "lon": 134.837948,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282100032,
+   "registry": null,
+   "name_ja": "常楽寺",
+   "name_reading": "じょうらくじ",
+   "name_en": "Jōraku-ji Temple",
+   "kind": "temple",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "上荘町井ノ口",
+   "town_en": "Kamisocho Inokuchi",
+   "lat": 34.8075,
+   "lon": 134.914361,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17216058"
+  },
+  {
+   "id": 282100033,
+   "registry": null,
+   "name_ja": "福田寺",
+   "name_reading": null,
+   "name_en": "Fukuden-ji Temple",
+   "kind": "temple",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町南備後",
+   "town_en": "Kakogawacho Minamibingo",
+   "lat": 34.758972,
+   "lon": 134.817694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11594132"
+  },
+  {
+   "id": 282100034,
+   "registry": null,
+   "name_ja": "常光寺",
+   "name_reading": "じょうこうじ",
+   "name_en": "Jōkō-ji Temple",
+   "kind": "temple",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "神野町神野",
+   "town_en": "Kannocho Kanno",
+   "lat": 34.776694,
+   "lon": 134.87825,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17215442"
+  },
+  {
+   "id": 282100035,
+   "registry": null,
+   "name_ja": "称名寺",
+   "name_reading": "しょうみょうじ",
+   "name_en": "Shōmyō-ji Temple",
+   "kind": "temple",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "加古川町本町",
+   "town_en": "Kakogawacho Hommachi",
+   "lat": 34.768833,
+   "lon": 134.83028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17216006"
+  },
+  {
+   "id": 282100036,
+   "registry": null,
+   "name_ja": "高御位神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28210",
+   "address_ja": null,
+   "town_ja": "志方町成井",
+   "town_en": "Shikatacho Narui",
+   "lat": 34.812151,
+   "lon": 134.800693,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 282100002,
+   "place": 282100002,
+   "name_ja": "踊っこまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://odokko.com/index.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odokko",
+     "url": "http://odokko.com/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/踊っこまつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100003,
+   "place": 282100003,
+   "name_ja": "鶴林寺 修正会（鬼追い）",
+   "name_reading": "かくりんじ しゅしょうえ（おにおい）",
+   "name_en": null,
+   "title_ja": "修正会（鬼追い）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kakurinji.or.jp/event/shuseikai/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100004,
+   "place": 282100003,
+   "name_ja": "太子会式",
+   "name_reading": "たいしえしき",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kakurinji.or.jp/event/taishieshiki/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "NEAR:3:21:5:-1:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-03-22",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-03-19",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/post-1869/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/post-1709/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100005,
+   "place": 282100003,
+   "name_ja": "鶴林寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kakurinji.or.jp/event/hanamatsuri/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100006,
+   "place": 282100003,
+   "name_ja": "鶴林寺 七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kakurinji.or.jp/event/tanabata/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:7:7:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-07",
+     "end": "2026-07-07",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/news/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100007,
+   "place": 282100003,
+   "name_ja": "鶴林寺 観月会",
+   "name_reading": "かくりんじ かんげつえ",
+   "name_en": null,
+   "title_ja": "観月会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kakurinji.or.jp/event/kangetsue/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-23",
+     "end": "2026-10-23",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/news/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100008,
+   "place": 282100003,
+   "name_ja": "鶴林寺 除夜の鐘",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "除夜の鐘",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kakurinji.or.jp/event/joyanokane/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:31:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2027-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakurinji",
+     "url": "https://www.kakurinji.or.jp/news/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100009,
+   "place": 282100004,
+   "name_ja": "野口大念仏会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:13:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-13",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100011,
+   "place": 282100005,
+   "name_ja": "宗佐厄神八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宗佐厄神八幡神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100012,
+   "place": 282100005,
+   "name_ja": "宗佐厄神八幡神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宗佐厄神八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100013,
+   "place": 282100006,
+   "name_ja": "日岡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日岡神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6314001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100014,
+   "place": 282100006,
+   "name_ja": "日岡神社 とんど祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日岡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100015,
+   "place": 282100006,
+   "name_ja": "日岡神社 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:6:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-26",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日岡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100016,
+   "place": 282100007,
+   "name_ja": "泊神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6314002.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100017,
+   "place": 282100008,
+   "name_ja": "埼宮神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100018,
+   "place": 282100009,
+   "name_ja": "野口神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6314031.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100019,
+   "place": 282100009,
+   "name_ja": "野口神社 厄神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:18:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-18",
+     "end": "2027-01-19",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6314031.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100020,
+   "place": 282100010,
+   "name_ja": "浜宮天神社 秋例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6314067.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100021,
+   "place": 282100010,
+   "name_ja": "浜宮天神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100022,
+   "place": 282100011,
+   "name_ja": "上之庄神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100023,
+   "place": 282100012,
+   "name_ja": "平之荘神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平之荘神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100024,
+   "place": 282100012,
+   "name_ja": "平之荘神社 夏季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:3:0:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平之荘神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100025,
+   "place": 282100013,
+   "name_ja": "上中西条八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100026,
+   "place": 282100014,
+   "name_ja": "神吉八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神吉八幡神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100027,
+   "place": 282100015,
+   "name_ja": "備後天満神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100028,
+   "place": 282100016,
+   "name_ja": "粟津神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kirari-kakogawa",
+     "url": "https://kirakako.net/phau.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100029,
+   "place": 282100017,
+   "name_ja": "尾上神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": "https://onoejinja.com/festival/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "NW:10:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "onoe-shrine",
+     "url": "https://onoejinja.com/festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100030,
+   "place": 282100017,
+   "name_ja": "尾上神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": "https://onoejinja.com/festival/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "onoe-shrine",
+     "url": "https://onoejinja.com/festival/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100031,
+   "place": 282100017,
+   "name_ja": "ワーワーの頭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://onoejinja.com/festival/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:13:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-13",
+     "end": "2027-01-13",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "onoe-shrine",
+     "url": "https://onoejinja.com/festival/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100032,
+   "place": 282100017,
+   "name_ja": "尾上神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": "https://onoejinja.com/festival/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:30:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-30",
+     "end": "2027-09-30",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "onoe-shrine",
+     "url": "https://onoejinja.com/festival/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100033,
+   "place": 282100018,
+   "name_ja": "志方八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100034,
+   "place": 282100019,
+   "name_ja": "上西条八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100035,
+   "place": 282100020,
+   "name_ja": "稲根神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100036,
+   "place": 282100021,
+   "name_ja": "福留日岡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100037,
+   "place": 282100022,
+   "name_ja": "福沢天満神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100038,
+   "place": 282100023,
+   "name_ja": "長砂八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100039,
+   "place": 282100024,
+   "name_ja": "五社大神社 秋祭り（平岡町新在家）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（平岡町新在家）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100040,
+   "place": 282100025,
+   "name_ja": "五社大神社 秋祭り（平岡町高畑）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（平岡町高畑）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100041,
+   "place": 282100026,
+   "name_ja": "五社大神社 秋祭り（平岡町土山）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（平岡町土山）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100042,
+   "place": 282100027,
+   "name_ja": "今福厄除八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100043,
+   "place": 282100028,
+   "name_ja": "別府住吉神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:10:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100044,
+   "place": 282100029,
+   "name_ja": "新野辺住吉神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "MON:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100045,
+   "place": 282100030,
+   "name_ja": "益気神社 秋祭り（東神吉町升田）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（東神吉町升田）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100046,
+   "place": 282100031,
+   "name_ja": "益気神社 秋祭り（東神吉町出河原）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（東神吉町出河原）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100047,
+   "place": 282100032,
+   "name_ja": "鬼追いまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-01",
+     "end": "2027-04-01",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/常楽寺_(加古川市上荘町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100048,
+   "place": 282100033,
+   "name_ja": "福田寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/福田寺_(加古川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100049,
+   "place": 282100034,
+   "name_ja": "常光寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/常光寺_(加古川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100051,
+   "place": 282100035,
+   "name_ja": "称名寺 毘沙門天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "毘沙門天祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/称名寺_(加古川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282100052,
+   "place": 282100036,
+   "name_ja": "高御位神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kakogawa-tourism",
+     "url": "https://kako-navi.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

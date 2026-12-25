@@ -1,0 +1,48 @@
+name: Proof
+on:
+  push:
+    branches: [feature/scratch-swift-proof]
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-24.04
+    container: swift:6.1-noble
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: apt-get update && apt-get install --yes --no-install-recommends libsqlite3-dev zlib1g-dev python3
+      - run: time ios/scripts/test_core.sh --enable-code-coverage
+      - run: |
+          file="$(cd ios/build/core && swift test --show-codecov-path)"
+          python3 -c "
+          import json,sys
+          d=json.load(open('$file'))['data'][0]
+          own=[(f['filename'].split('/')[-1],f['summary']['lines']) for f in d['files'] if '/Sources/' in f['filename']]
+          for n,l in sorted(own,key=lambda x:x[1]['percent']): print(n,l['covered'],l['count'],round(l['percent'],1))
+          print('total',sum(l['covered'] for _,l in own)/sum(l['count'] for _,l in own))"
+  dead:
+    runs-on: macos-15
+    timeout-minutes: 40
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      VERSION: "3.8.0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: python3 ios/scripts/sample_db.py --source db/yoibi.sqlite --out ios/build/sample.sqlite
+      - name: Build without index
+        run: time ios/scripts/build_simulator.sh "$PWD/ios/build/sample.sqlite"
+      - name: Build with index
+        run: |
+          rm -rf ios/build/simulator
+          sed -i '' 's/COMPILER_INDEX_STORE_ENABLE=NO/COMPILER_INDEX_STORE_ENABLE=YES/' ios/scripts/build_simulator.sh
+          time ios/scripts/build_simulator.sh "$PWD/ios/build/sample.sqlite"
+      - name: Periphery
+        run: |
+          curl -fsSLo p.zip "https://github.com/peripheryapp/periphery/releases/download/$VERSION/periphery-$VERSION.zip"
+          shasum -a 256 p.zip
+          unzip -q p.zip -d pp
+          bin="$(find pp -name periphery -type f | head -1)"
+          "$bin" version
+          cd ios
+          time "../$bin" scan --project Yoibi.xcodeproj --schemes Yoibi --retain-swift-ui-previews --strict --skip-build --index-store-path build/simulator/Index.noindex/DataStore

@@ -6,7 +6,7 @@ export interface Part {
   links?: readonly { label: string; href: string }[];
 }
 
-interface PrivacyCopy {
+export interface PrivacyCopy {
   title: string;
   description: string;
   draft: string;

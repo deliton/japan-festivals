@@ -20,6 +20,6 @@ export default async function Page({ params, searchParams }: Props) {
   const event = formEvent(asked.event, lang);
   const photo = formPhoto(asked.event, asked.photo, lang);
   const form = <ReportForm lang={lang} event={event?.id ?? null} photo={photo?.id ?? null} />;
-  const after = photo && <Removal lang={lang} photo={photo.id} />;
+  const after = <Removal lang={lang} photo={photo?.id} />;
   return <FormPage lang={lang} kind="report" event={event} photo={photo} form={form} after={after} />;
 }

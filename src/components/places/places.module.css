@@ -48,6 +48,14 @@
   outline-offset: 2px;
 }
 
+.visit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.625rem;
+  font-size: 0.875rem;
+}
+
 .clear {
   min-width: 2.75rem;
   min-height: 2.75rem;

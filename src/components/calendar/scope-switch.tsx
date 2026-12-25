@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef } from "react";
 import type { Lang } from "@/lib/dates";
-import { nearParameter, usePlaces } from "../places/store";
+import { nearParameter, useOrigins } from "../places/store";
 import styles from "./calendar.module.css";
 import { CALENDAR } from "./copy";
 import { Pending } from "./pending";
@@ -35,7 +35,7 @@ function useFollowing(near: string, path: string) {
 }
 
 export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
-  const near = nearParameter(usePlaces());
+  const near = nearParameter(useOrigins());
   const { follow, stop } = useFollowing(near, path);
   const words = CALENDAR[lang];
   const target = near ? `${path}?near=${near}` : nearHref;
@@ -66,7 +66,7 @@ export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
 }
 
 export function ScopeNote({ lang }: { lang: Lang }) {
-  const near = nearParameter(usePlaces());
+  const near = nearParameter(useOrigins());
   const words = CALENDAR[lang];
   return <p className={styles.note}>{near ? words.everywhere : words.noPlaces}</p>;
 }

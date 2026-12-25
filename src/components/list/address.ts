@@ -161,7 +161,7 @@ const flag = (text: string) => (text === "1" ? true : text === "0" ? false : und
 
 export function showsUndated({ from, to, undated }: ListAddress, today: string): boolean {
   const start = from ?? (to && to >= today ? today : undefined);
-  return undated ?? coversMonth({ from: start, to });
+  return undated ?? coversMonth({ from: start, to }, today);
 }
 
 export function readAddress(raw: RawAddress, today: string): ReadAddress {

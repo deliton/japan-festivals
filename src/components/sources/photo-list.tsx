@@ -42,7 +42,7 @@ function Credit({ photo, lang }: { photo: Photo; lang: Lang }) {
           photo.licence
         )}
         {lang === "ja" ? "・" : " · "}
-        {photo.is_cropped === 1 ? words.cropped : words.uncropped}
+        {photo.changes ?? (photo.is_cropped === 1 ? words.cropped : words.uncropped)}
       </span>
       {photo.page_url && (
         <a href={photo.page_url} rel="noopener">

@@ -32,6 +32,8 @@ export function TextList({ texts, lang }: { texts: readonly TextCredit[]; lang: 
             </a>
             {lang === "ja" ? "・" : " · "}
             {text.origin === "adapted" ? words.adapted : words.copied}
+            {lang === "ja" ? "・" : " · "}
+            {words.languages[text.lang]}
           </span>
         </li>
       ))}

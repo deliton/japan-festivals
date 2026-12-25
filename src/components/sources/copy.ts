@@ -23,6 +23,7 @@ interface Words {
   textsNote: string;
   adapted: string;
   copied: string;
+  languages: Record<Lang, string>;
   photoPages: string;
   pageTitle: (page: number, pages: number) => string;
   previous: string;
@@ -100,6 +101,7 @@ export const SOURCES: Record<Lang, Words> = {
     textsNote: "祭りの紹介や由来のうち、ほかの方の文章を使ったものです。",
     adapted: "内容を編集しています",
     copied: "原文のまま",
+    languages: { ja: "日本語の文章", en: "英語の文章" },
     noPhotos: "写真はまだありません。",
     used: "使った内容",
     terms: "利用条件",
@@ -160,6 +162,7 @@ export const SOURCES: Record<Lang, Words> = {
     textsNote: "Descriptions and histories of festivals that use the writing of others.",
     adapted: "Edited by us",
     copied: "Unchanged",
+    languages: { ja: "Japanese text", en: "English text" },
     noPhotos: "There are no photos yet.",
     used: "Used for",
     terms: "Terms",

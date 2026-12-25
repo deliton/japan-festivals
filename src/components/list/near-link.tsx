@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Lang } from "@/lib/dates";
-import { nearParameter, usePlaces } from "../places/store";
+import { nearParameter, useOrigins } from "../places/store";
 import { changed, hrefOf, type ListAddress } from "./address";
 import { Pending } from "./pending";
 
@@ -17,7 +17,7 @@ interface Props {
 }
 
 export function NearLink({ lang, address, patch, current, className, children }: Props) {
-  const saved = nearParameter(usePlaces());
+  const saved = nearParameter(useOrigins());
   const near = address.near.length > 0 ? address.near : saved.split(";").filter(Boolean);
   if (near.length === 0) {
     return (

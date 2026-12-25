@@ -12,7 +12,7 @@ const MOST = 20_000;
 function filtersOf({ period, type, area }: MapQuery, today: string): Filters {
   const range = rangeOf(period, today);
   const place = area?.length === 2 ? { prefecture: area } : { city: area };
-  return { ...range, ...place, type, states: SHOWN, undated: coversMonth(range) };
+  return { ...range, ...place, type, states: SHOWN, undated: coversMonth(range, today) };
 }
 
 function nextEditions(query: MapQuery, today: string): EventSummary[] {

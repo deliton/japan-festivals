@@ -7,7 +7,7 @@ import ui from "../ui/ui.module.css";
 import { PLACES } from "./copy";
 import { PlaceField } from "./place-field";
 import styles from "./places.module.css";
-import { type Place, usePlaces } from "./store";
+import { type Place, usePlaces, useVisit, visitFrom } from "./store";
 import { useMunicipalities } from "./use-municipalities";
 
 const SUGGESTIONS = "municipalities";
@@ -40,6 +40,19 @@ function Suggestions({ all }: { all: readonly Place[] }) {
   );
 }
 
+function Visit({ lang }: { lang: Lang }) {
+  const words = PLACES[lang];
+  if (!useVisit()) return null;
+  return (
+    <p className={styles.visit}>
+      {words.visiting}
+      <button type="button" className={styles.clear} onClick={() => visitFrom(null)}>
+        {words.stop}
+      </button>
+    </p>
+  );
+}
+
 export function PlacesDialog({ lang }: { lang: Lang }) {
   const places = usePlaces();
   const { all, state, load } = useMunicipalities(lang);
@@ -56,6 +69,7 @@ export function PlacesDialog({ lang }: { lang: Lang }) {
       }}
     >
       <Head lang={lang} />
+      <Visit lang={lang} />
       {places.map((place, slot) => (
         <PlaceField
           key={words.slots[slot]}

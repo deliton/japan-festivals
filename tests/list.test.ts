@@ -105,17 +105,22 @@ describe("changing the address", () => {
 });
 
 describe("events with only a month", () => {
+  it("stay in the rest of the running month, but not in a weekend of it", () => {
+    const today = "2027-10-02";
+    expect(coversMonth({ from: today, to: "2027-10-31" }, today)).toBe(true);
+    expect(coversMonth({ from: today, to: "2027-10-03" }, today)).toBe(false);
+    expect(coversMonth({ from: "2027-10-03", to: "2027-10-31" }, today)).toBe(false);
+  });
+
   it("belong to ranges with a whole month in them", () => {
-    expect(coversMonth({ from: "2027-10-01", to: "2027-10-31" })).toBe(true);
-    expect(coversMonth({ from: "2027-01-15", to: "2027-02-28" })).toBe(true);
-    expect(coversMonth({ from: "2027-01-15", to: "2027-02-27" })).toBe(false);
-    expect(coversMonth({ from: "2027-10-01", to: "2027-10-30" })).toBe(false);
+    expect(coversMonth({ from: "2027-10-01", to: "2027-10-31" }, "2027-01-10")).toBe(true);
+    expect(coversMonth({ from: "2027-01-15", to: "2027-02-28" }, "2027-01-10")).toBe(true);
+    expect(coversMonth({ from: "2027-01-15", to: "2027-02-27" }, "2027-01-10")).toBe(false);
+    expect(coversMonth({ from: "2027-10-01", to: "2027-10-30" }, "2027-01-10")).toBe(false);
     expect([{}, { from: "2027-10-09" }, { to: "2027-01-31" }].map(withUndated)).toEqual([true, true, true]);
-    expect([{ when: "today" }, { when: "weekend" }, { to: "2027-01-30" }].map(withUndated)).toEqual([
-      false,
-      false,
-      false,
-    ]);
+    expect([{ when: "today" }, { when: "weekend" }, { from: "2027-01-02", to: "2027-01-30" }].map(withUndated)).toEqual(
+      [false, false, false],
+    );
   });
 
   it("come back when the address asks for them, until the dates change", () => {

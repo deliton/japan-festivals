@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
-import { nearParameter, usePlaces } from "../places/store";
+import { nearParameter, useOrigins } from "../places/store";
 import { Icon } from "../ui/icon";
 import { changed, hrefOf, type ListAddress } from "./address";
 import { LIST } from "./copy";
@@ -11,7 +11,7 @@ import styles from "./places-bar.module.css";
 
 export function PlacesLine({ lang, address }: { lang: Lang; address: ListAddress }) {
   const words = LIST[lang];
-  const places = usePlaces();
+  const places = useOrigins();
   const saved = nearParameter(places).split(";").filter(Boolean);
   const isOther = saved.length > 0 && address.near.some((point) => !saved.includes(point));
   const names = originsOf(address.near, places, lang).map((origin) => origin.name);

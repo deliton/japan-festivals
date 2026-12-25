@@ -1,6 +1,7 @@
 import { SUMMARY } from "@/lib/clauses";
 import { all, database, first } from "@/lib/db";
 import { must } from "@/lib/must";
+import type { Lang } from "@/lib/dates";
 import type { EventImage, EventSummary } from "@/lib/types";
 
 const PHOTO = "SELECT 1 FROM event_image JOIN image ON image.id = image_id WHERE event_id = event.id";
@@ -50,7 +51,7 @@ function eventsById(ids: readonly number[]): Map<number, EventSummary> {
 export function photoCredits(page = 1, size = 60): PhotoPage {
   const rows = all<Omit<Photo, "events"> & { total: number }>(
     database(),
-    `SELECT id, kind, url, width, height, is_cropped, author, source_name, page_url, licence, licence_url, credit_line,
+    `SELECT id, kind, url, width, height, is_cropped, changes, author, source_name, page_url, licence, licence_url, credit_line,
        count(*) OVER () AS total
      FROM image WHERE kind <> 'illustration' AND EXISTS (SELECT 1 FROM event_image WHERE image_id = image.id)
      ORDER BY id LIMIT ? OFFSET ?`,
@@ -70,6 +71,7 @@ export function photoCredits(page = 1, size = 60): PhotoPage {
 
 interface TextRow {
   id: number;
+  lang: Lang;
   event_id: number;
   origin: "adapted" | "copied";
   source_name: string;
@@ -83,7 +85,7 @@ export type TextCredit = TextRow & { event: EventSummary };
 export function textCredits(page = 1, size = 60): { texts: TextCredit[]; pages: number } {
   const rows = all<TextRow & { total: number }>(
     database(),
-    `SELECT id, event_id, origin, source_name, source_url, licence, licence_url, count(*) OVER () AS total
+    `SELECT id, event_id, lang, origin, source_name, source_url, licence, licence_url, count(*) OVER () AS total
      FROM event_text WHERE origin <> 'own' ORDER BY event_id, lang LIMIT ? OFFSET ?`,
     [size, (page - 1) * size],
   );

@@ -63,9 +63,11 @@ export const readPlaces = saved.read;
 
 export const usePlaces = (): Places => useSyncExternalStore(saved.subscribe, readPlaces, () => EMPTY);
 
+export const useVisit = (): Place | null => useSyncExternalStore(visit.subscribe, visit.read, () => null);
+
 export function useOrigins(): readonly Origin[] {
   const places = usePlaces();
-  const here = useSyncExternalStore(visit.subscribe, visit.read, () => null);
+  const here = useVisit();
   if (here) return [{ slot: HERE_SLOT, ...here }];
   return places.flatMap((place, slot) => (place ? [{ slot, ...place }] : []));
 }

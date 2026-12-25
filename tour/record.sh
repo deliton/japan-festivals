@@ -20,6 +20,7 @@ ready() {
 
 film() {
     local device="$1" name="$2" test="$3" access="$4"
+    [ -z "${TOUR:-}" ] || [ "$TOUR" = "$name" ] || return 0
     xcrun simctl uninstall "$device" "$bundle" || true
     xcrun simctl install "$device" "$app"
     xcrun simctl privacy "$device" "$access" location "$bundle"

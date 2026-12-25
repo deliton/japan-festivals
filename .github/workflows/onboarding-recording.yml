@@ -9,6 +9,9 @@ on:
       mac:
         description: The Mac that records
         default: macos-26
+      tour:
+        description: One tour, such as denied, or empty for all seven
+        default: ""
 
 permissions:
   contents: read
@@ -23,6 +26,8 @@ jobs:
         with:
           persist-credentials: false
       - run: bash tour/on_mac.sh
+        env:
+          TOUR: ${{ inputs.tour }}
       - uses: actions/upload-artifact@v7
         if: always()
         with:

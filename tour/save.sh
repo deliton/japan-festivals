@@ -2,7 +2,6 @@ set -euo pipefail
 raw="$1" store="$2"
 swiftc -O tour/shrink.swift -o shrink
 mkdir -p "$store/build/out"
-rm -f "$store"/build/out/*
 find "$raw" -name '*.mp4' | while read -r video; do
     name="$(basename "$video")"
     rate=1500000

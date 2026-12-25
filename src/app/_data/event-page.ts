@@ -3,16 +3,17 @@ import { isOver } from "@/components/event-page/dates";
 import type { CardEvent } from "@/components/event/types";
 import { todayInJapan } from "@/lib/dates";
 import { database } from "@/lib/db";
-import { eventDetail } from "@/lib/queries";
+import { eventAt, eventDetail } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
 import type { EventDetail, EventSummary } from "@/lib/types";
 
 const LIMIT = 4;
 const RADIUS_KM = 15;
 
-export const loadEvent = cache((id: string): EventDetail | null =>
-  /^\d{1,12}$/.test(id) ? eventDetail(database(), Number(id), todayInJapan()) : null,
-);
+export const loadEvent = cache((address: string): EventDetail | null => {
+  const id = eventAt(database(), address);
+  return id === null ? null : eventDetail(database(), id, todayInJapan());
+});
 
 const around = ({ lat, lon, city_code }: EventSummary) =>
   lat === null || lon === null ? { city: city_code } : { near: { places: [{ lat, lon }], radiusKm: RADIUS_KM } };

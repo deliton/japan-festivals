@@ -157,12 +157,14 @@ export function whenText(event: EventSummary, lang: Lang): string {
   return lang === "ja" ? "日程不明" : "Date unknown";
 }
 
+const isNamedAfterPlace = ({ name_ja, place_ja, title_ja }: EventSummary): boolean => !title_ja && name_ja === place_ja;
+
 export function eventName(event: EventSummary, lang: Lang): string {
-  if (lang === "ja") return event.title_ja || event.category !== "shrine" ? event.name_ja : `${event.name_ja}の祭り`;
+  if (lang === "ja") return isNamedAfterPlace(event) ? `${event.name_ja}の祭り` : event.name_ja;
   if (event.name_en) return event.name_en;
   const place = event.place_en ?? event.place_ja;
   if (event.title_en) return `${place} ${event.title_en}`;
-  return event.category === "shrine" && !event.title_ja ? `Festival at ${place}` : event.name_ja;
+  return isNamedAfterPlace(event) ? `Festival at ${place}` : event.name_ja;
 }
 
 export function placeText(event: EventSummary, lang: Lang): string {

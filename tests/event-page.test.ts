@@ -7,9 +7,10 @@ import { needsCover, photoText, showsEvent, sourceSet } from "@/components/event
 import type { EventDetail } from "@/lib/types";
 import { openDatabase } from "@/lib/db";
 import { eventDetail } from "@/lib/queries";
+import { SAMPLE } from "./expectations";
 
 const TODAY = "2027-01-01";
-const db = openDatabase("db/yoibi.sqlite");
+const db = openDatabase(SAMPLE);
 
 function detail(id: number): EventDetail {
   const found = eventDetail(db, id, TODAY);

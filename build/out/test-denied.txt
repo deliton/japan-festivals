@@ -1,44 +1,96 @@
 Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=689215F5-4C04-4B00-8032-650E14C0660A -derivedDataPath build/tour -only-testing Tour/Tour/testDenied
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=EB592C74-51E1-4BC0-8C7C-95BF4FB08476 -derivedDataPath build/tour -only-testing Tour/Tour/testDenied
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:689215F5-4C04-4B00-8032-650E14C0660A, OS:26.5, name:yoibi-tour }
-{ platform:iOS Simulator, arch:x86_64, id:689215F5-4C04-4B00-8032-650E14C0660A, OS:26.5, name:yoibi-tour }
-2026-12-25 14:08:31.449751+0000 Tour-Runner[14410:48638] [Default] Running tests...
-2026-12-25 14:08:31.618323+0000 Tour-Runner[14410:49187] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-2026-12-25 14:08:31.663894+0000 Tour-Runner[14410:49187] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+{ platform:iOS Simulator, arch:arm64, id:EB592C74-51E1-4BC0-8C7C-95BF4FB08476, OS:26.5, name:yoibi-tour }
+{ platform:iOS Simulator, arch:x86_64, id:EB592C74-51E1-4BC0-8C7C-95BF4FB08476, OS:26.5, name:yoibi-tour }
+2026-12-25 15:14:27.268405+0000 Tour-Runner[13346:43506] [Default] Running tests...
+2026-12-25 15:14:27.342390+0000 Tour-Runner[13346:44873] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 15:14:27.386250+0000 Tour-Runner[13346:44869] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[13346]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10abbc310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10ac64398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 14:08:42.598.
-Test Suite 'Tour.xctest' started at 2026-12-25 14:08:42.737.
-Test Suite 'Tour' started at 2026-12-25 14:08:42.737.
+Test Suite 'Selected tests' started at 2026-12-25 15:14:52.762.
+Test Suite 'Tour.xctest' started at 2026-12-25 15:14:52.763.
+Test Suite 'Tour' started at 2026-12-25 15:14:52.763.
     t =      nans Suite Set Up
-2026-12-25 14:08:42.742556+0000 Tour-Runner[14410:48638] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 15:14:52.858078+0000 Tour-Runner[13346:43506] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
 Test Case '-[Tour.Tour testDenied]' started.
-    t =     0.00s Start Test at 2026-12-25 14:08:42.744
-    t =     0.21s Set Up
-    t =     0.23s Open com.delitonjunior.Yoibi
-    t =     0.23s     Launch com.delitonjunior.Yoibi
-objc[14410]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10aba0310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10ac48398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-/Users/runner/work/japan-festivals/japan-festivals/tour/Tour/Tour.swift:93: error: -[Tour.Tour testDenied] : Application 'com.delitonjunior.Yoibi' does not have a process ID
-    t =    81.15s Tear Down
-Test Case '-[Tour.Tour testDenied]' failed (86.792 seconds).
-Test Suite 'Tour' failed at 2026-12-25 14:10:09.546.
-	 Executed 1 test, with 1 failure (0 unexpected) in 86.792 (86.809) seconds
-Test Suite 'Tour.xctest' failed at 2026-12-25 14:10:09.550.
-	 Executed 1 test, with 1 failure (0 unexpected) in 86.792 (86.814) seconds
-Test Suite 'Selected tests' failed at 2026-12-25 14:10:09.551.
-	 Executed 1 test, with 1 failure (0 unexpected) in 86.792 (86.952) seconds
-2026-12-25 14:10:28.526306+0000 Tour-Runner[14410:49748] [Default] Xcode took 18.43 seconds to acknowledge that testing finished.
-2026-12-25 14:14:05.192 xcodebuild[13485:46164] [MT] IDETestOperationsObserverDebug: 354.147 elapsed -- Testing started completed.
-2026-12-25 14:14:05.194 xcodebuild[13485:46164] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-25 14:14:05.194 xcodebuild[13485:46164] [MT] IDETestOperationsObserverDebug: 354.147 sec, +354.147 sec -- end
+    t =     0.00s Start Test at 2026-12-25 15:14:52.859
+    t =     0.49s Set Up
+    t =     0.68s Open com.delitonjunior.Yoibi
+    t =     0.68s     Launch com.delitonjunior.Yoibi
+    t =    11.95s         Setting up automation session
+    t =    17.70s Waiting 12.0s for "Get started" Button to exist
+    t =    18.78s     Checking `Expect predicate `existsNoRetry == 1` for object "Get started" Button`
+    t =    18.78s         Checking existence of `"Get started" Button`
+    t =    18.90s Tap "Get started" Button[0.50, 0.50]
+    t =    18.90s     Find the "Get started" Button
+    t =    18.96s     Check for interrupting elements affecting "Get started" Button
+    t =    19.24s     Synthesize event
+    t =    19.25s         Find the "Get started" Button
+    t =    19.33s         Find the "Get started" Button
+    t =    19.41s         Find the "Get started" Button
+    t =    23.57s Waiting 12.0s for "Use current location" Button to exist
+    t =    24.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Use current location" Button`
+    t =    24.65s         Checking existence of `"Use current location" Button`
+    t =    24.72s Tap "Use current location" Button[0.50, 0.50]
+    t =    24.72s     Find the "Use current location" Button
+    t =    24.74s     Check for interrupting elements affecting "Use current location" Button
+    t =    24.94s     Synthesize event
+    t =    24.94s         Find the "Use current location" Button
+    t =    25.00s         Find the "Use current location" Button
+    t =    25.12s         Find the "Use current location" Button
+    t =    31.72s Waiting 12.0s for "place-1" Button to exist
+    t =    32.83s     Checking `Expect predicate `existsNoRetry == 1` for object "place-1" Button`
+    t =    32.83s         Checking existence of `"place-1" Button`
+    t =    32.89s Tap "place-1" Button[0.50, 0.50]
+    t =    32.89s     Find the "place-1" Button
+    t =    32.92s     Check for interrupting elements affecting "place-1" Button
+    t =    33.04s     Synthesize event
+    t =    33.05s         Find the "place-1" Button
+    t =    33.25s         Find the "place-1" Button
+    t =    33.37s         Find the "place-1" Button
+    t =    34.77s Type 'zzzzqqqq' into Application 'com.delitonjunior.Yoibi'
+    t =    34.77s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    35.16s     Check for interrupting elements affecting "Yoibi" Application
+    t =    35.37s     Synthesize event
+    t =    35.37s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    39.77s Waiting 12.0s for "Cancel" Button to exist
+    t =    40.81s     Checking `Expect predicate `existsNoRetry == 1` for object "Cancel" Button`
+    t =    40.81s         Checking existence of `"Cancel" Button`
+    t =    40.86s Tap "Cancel" Button[0.50, 0.50]
+    t =    40.86s     Find the "Cancel" Button
+    t =    40.89s     Check for interrupting elements affecting "Cancel" Button
+    t =    40.96s     Synthesize event
+    t =    40.96s         Find the "Cancel" Button
+    t =    41.01s         Find the "Cancel" Button
+    t =    41.06s         Find the "Cancel" Button
+    t =    43.42s Waiting 12.0s for "Later" Button to exist
+    t =    44.44s     Checking `Expect predicate `existsNoRetry == 1` for object "Later" Button`
+    t =    44.45s         Checking existence of `"Later" Button`
+    t =    48.05s Tap "Later" Button[0.50, 0.50]
+    t =    48.05s     Find the "Later" Button
+    t =    48.20s     Check for interrupting elements affecting "Later" Button
+    t =    48.69s     Synthesize event
+    t =    48.84s         Find the "Later" Button
+    t =    49.05s         Find the "Later" Button
+    t =    49.84s         Find the "Later" Button
+    t =    53.27s Tear Down
+Test Case '-[Tour.Tour testDenied]' passed (61.822 seconds).
+Test Suite 'Tour' passed at 2026-12-25 15:15:54.686.
+	 Executed 1 test, with 0 failures (0 unexpected) in 61.822 (61.922) seconds
+Test Suite 'Tour.xctest' passed at 2026-12-25 15:15:54.693.
+	 Executed 1 test, with 0 failures (0 unexpected) in 61.822 (61.930) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 15:15:54.695.
+	 Executed 1 test, with 0 failures (0 unexpected) in 61.822 (61.933) seconds
+2026-12-25 15:16:11.922132+0000 Tour-Runner[13346:46149] [Default] Xcode took 16.42 seconds to acknowledge that testing finished.
+2026-12-25 15:16:15.603 xcodebuild[9637:33417] [MT] IDETestOperationsObserverDebug: 248.252 elapsed -- Testing started completed.
+2026-12-25 15:16:15.604 xcodebuild[9637:33417] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 15:16:15.604 xcodebuild[9637:33417] [MT] IDETestOperationsObserverDebug: 248.252 sec, +248.252 sec -- end
 
 Test session results, code coverage, and logs:
-	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_14-08-03-+0000.xcresult
+	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_15-11-41-+0000.xcresult
 
-Failing tests:
-	Tour.testDenied()
-
-** TEST EXECUTE FAILED **
+** TEST EXECUTE SUCCEEDED **
 
 Testing started

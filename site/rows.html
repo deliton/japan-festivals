@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>wait</title><style>body{margin:6px;background:#222;color:#fff;font:10px/1.2 system-ui}.r{display:grid;grid-template-columns:repeat(var(--c),1fr);gap:4px;margin-bottom:4px}.f{position:relative;height:var(--h);background-size:cover;background-position:center}.f::after{content:attr(data-n);position:absolute;left:0;bottom:0;right:0;background:#000b;padding:1px 3px;word-break:break-all}</style><div id=g></div>
+<script>
+const p=new URLSearchParams(location.search),g=document.getElementById('g');
+const c=+(p.get('c')||8);g.style.setProperty('--c',c);g.style.setProperty('--h',(p.get('h')||138)+'px');
+const base='https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth='+(p.get('w')||330)+'&iiextmetadatafilter=LicenseShortName&';
+(async()=>{let k=0;for(const q of p.get('q').split('|')){const row=document.createElement('div');row.className='r';g.append(row);
+const src=q.startsWith('cat:')?'generator=categorymembers&gcmtype=file&gcmlimit='+(p.get('n')||c)+'&gcmtitle='+encodeURIComponent('Category:'+q.slice(4)):q.startsWith('t:')?'titles='+encodeURIComponent(q.slice(2).split(';').map(x=>'File:'+x).join('|')):'generator=search&gsrnamespace=6&gsroffset='+(p.get('o')||0)+'&gsrlimit='+(p.get('n')||c)+'&gsrsearch='+encodeURIComponent(q+' filetype:bitmap fileres:>'+(p.get('r')||1900));
+try{const d=await(await fetch(base+src)).json();for(const x of Object.values(d.query?.pages||{}).sort((a,b)=>(a.index||0)-(b.index||0))){const i=x.imageinfo?.[0];if(!i)continue;const f=document.createElement('div');f.className='f';f.style.backgroundImage='url("'+i.thumburl+'")';f.dataset.n=x.title.slice(5)+' '+i.width+'x'+i.height+' '+(i.extmetadata.LicenseShortName?.value||'?');row.append(f);k++}}catch(e){row.textContent=e}}document.title='ok '+k})()
+</script>

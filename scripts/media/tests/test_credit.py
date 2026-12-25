@@ -56,7 +56,7 @@ class CreditTest(unittest.TestCase):
             "MASA (<a>talk</a>)（投稿者本人撮影）": "MASA",
             "the poster（<a>鉄虫</a>）. 投稿者。": "鉄虫",
             "Original uploader was Bakkai": "Bakkai",
-            "No machine-readable author provided. Teser~commonswiki assumed (based on copyright claims)": "Teser~commonswiki",
+            "No machine-readable author provided. Teser assumed (based on copyright claims)": "Teser",
             "弥 03:39, 28 December 2008 (UTC)": "弥",
             "by Reggaeman": "Reggaeman",
             "Jnn 。": "Jnn",

@@ -57,7 +57,6 @@ class NoticeTests(unittest.TestCase):
             "今年は行われません",
             "今年の開催予定はありません",
             "開催を見合せます",
-            "キャンセルとなりました",
             "1985年から続く港の花火大会ですが、本年は台風のため中止となりました。",
             "2020年、2021年に続き、本年も中止となりました。",
             "台風接近時の安全を考え中止とします",
@@ -74,6 +73,21 @@ class NoticeTests(unittest.TestCase):
             self.assertEqual(reading(page)[0], "unclear", cell)
         page = "<h1>2027年</h1><ul><li>港の花火大会 8月1日(日) 荒天(中止)</li></ul>"
         self.assertEqual(reading(page)[0], "unclear")
+
+    def test_words_for_paused_and_called_off(self):
+        for text in (
+            "花火大会（現在休止中）",
+            "本年度の花火大会（現在休止中）",
+            "開催はキャンセルされました",
+            "出店募集 開催中止のお知らせ",
+            "チケット販売・開催は行いません",
+            "秋季例大祭（休止中）",
+            "キャンセルとなりました",
+            "開催をキャンセルしました",
+            "港の花火大会は現在休止中です",
+            "現在休止中です",
+        ):
+            self.assertEqual(reading(f"{PORT}<p>{text}</p>")[0], "unclear", text)
 
     def test_a_notice_in_a_table_or_a_list_about_the_festival(self):
         when = "<tr><th>日時</th><td>2027年8月1日(日)</td></tr>"
@@ -113,6 +127,24 @@ class NoticeTests(unittest.TestCase):
         page = "<table><caption>港の花火大会</caption><tr><td>会場<td>港公園</table><p>2027年8月8日(日) 浜の盆踊り</p>"
         self.assertEqual(reading(page)[0], "not_found")
 
+    def test_another_festival_that_is_paused(self):
+        rows = table(row("港の花火大会", "8月1日(日)"), row("浜の盆踊り", "休止中"))
+        paused = "<h2>山の秋祭り ー現在休止中ー</h2><p>感染症の影響により休止中です。</p><h2>交通</h2><p>電車で5分</p>"
+        self.assertEqual(reading(f"{rows}<p>浜の盆踊り（現在休止中）</p>{paused}")[0], "found")
+        self.assertEqual(reading(f"{rows}{paused}<p>本年は中止となりました</p>")[0], "unclear")
+        for page in (
+            f"{rows}<h2>山の秋祭り【休止中】</h2><p>本年の行事はすべて中止となりました</p>",
+            "<h1>【キャンセル】港の花火大会</h1><p>2027年8月1日(日)</p>",
+            "<h1>港の花火大会 2027年度【休止中】</h1><p>2027年8月1日(日)</p>",
+            table(row("港の花火大会", "8月1日(日)", "港公園（休止中）")),
+            f"{PORT}<p>第50回大会（現在休止中）</p>",
+            f"{PORT}<h2>開催概要（現在休止中）</h2>",
+            f"{PORT}<p>開催キャンセル・払い戻しのお知らせ</p>",
+            "<h1>2027年</h1><h2>山の秋祭り【休止中】</h2><ul><li>港の花火大会 8月1日(日) 本年は休止</li></ul>",
+            "<h2>山の秋祭り【休止中】</h2><h3>港の花火大会</h3><p>2027年8月1日(日)</p><p>現在休止中です</p>",
+        ):
+            self.assertEqual(reading(page)[0], "unclear", page)
+
     def test_last_year_does_not_hide_this_year(self):
         page = "<h1>港の花火大会</h1><p>2026年8月2日(日)に開催しました。</p><p>2027年は中止となりました。</p>"
         self.assertEqual(reading(page)[0], "unclear")
@@ -136,6 +168,8 @@ class NoticeTests(unittest.TestCase):
             "雨天順延(予備日8月2日)",
             "文字サイズ・色合い変更",
             "文字色を変更",
+            "購入後のキャンセル・払戻しはできません。",
+            "当日券の販売を行わない場合があります",
             "背景の色を変更",
             "表示設定の変更",
             "文字サイズ・行間の変更",

@@ -8,7 +8,7 @@ from itertools import takewhile
 
 from update.dates import FIRST, Found, Span, dates_in, spelled, years_in
 from update.names import places_of
-from update.notices import is_called_off, mentioned, without_harmless
+from update.notices import is_called_off, mentioned, without_harmless, without_paused
 from update.text import Line
 
 BELOW = 12
@@ -152,6 +152,16 @@ def says_something(text: str, year: int) -> bool:
     return of_year(text, year) and bool(mentioned([text]))
 
 
+def without_others_paused(lines: list[Line], keys: list[str], ours: dict[int, list[tuple[int, int]]]) -> list[Line]:
+    heard, paused = [], 0
+    for at, line in enumerate(lines):
+        text = line.text if at in ours else without_paused(line.text, keys)
+        if at in ours or (line.kind == "heading" and (not paused or line.level <= paused)):
+            paused = line.level if text != line.text else 0
+        heard.append(replace(line, text=text.replace("休止", "") if paused else text))
+    return heard
+
+
 def is_about_another(line: Line) -> bool:
     if FOR_ALL.search(line.text):
         return False
@@ -182,7 +192,7 @@ def read(lines: list[Line], keys: list[str], year: int, today: date) -> Reading:
         found.unsure = found.unsure or date_above(lines, at, on_page, today)
     dated = dated_reading(found, year)
     facts = [lines[at].text for at in blocks] + sorted(map(str, [*dated.seen, *found.loose, found.unsure]))
-    return with_notices(dated, lines, blocks, year, facts)
+    return with_notices(dated, without_others_paused(lines, keys, blocks), blocks, year, facts)
 
 
 def is_long_gone(dated: Reading, year: int) -> bool:

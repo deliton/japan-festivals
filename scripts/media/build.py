@@ -183,8 +183,10 @@ def write_stories(folders: tuple[Path, Path], stories: dict[str, dict], links: L
             if rows := texts_of(story):
                 texts[links.towns[name]][str(event)] = rows
                 count += 1
-    replace_files(folders[0], texts)
-    replace_files(folders[1], facts)
+    for folder, towns in zip(folders, (texts, facts), strict=True):
+        replace_files(
+            folder, {town: dict(sorted(rows.items(), key=lambda row: int(row[0]))) for town, rows in towns.items()}
+        )
     return count
 
 

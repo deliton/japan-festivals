@@ -86,24 +86,31 @@ def place_only(place: dict, registered: set[str]) -> dict:
     return {key: place.get(key) for key in PLACE} | hidden
 
 
+def one_place_each(places: list[dict]) -> dict[int, int]:
+    first = {spot(place): place["id"] for place in reversed(tree.by_id(places))}
+    return {place["id"]: first[spot(place)] for place in places}
+
+
+def places_of(full: list[dict], known: list[dict], held: set[int]) -> list[dict]:
+    registered = {place["address_ja"] for place in full if place["registry"]}
+    rows = {place["id"]: place_only(place, registered) for place in full}
+    rows |= {place["id"]: place for place in known}
+    return tree.by_id([row for number, row in rows.items() if number in held])
+
+
 def reduce_town(full: dict, known: dict, hosts: Hosts) -> tuple[dict, list[str]]:
     events = {event["id"]: event for event in known["events"] if is_open(event, hosts)}
+    same = one_place_each(full["places"])
     left_out = []
-    first = {spot(place): place["id"] for place in reversed(tree.by_id(full["places"]))}
-    same = {place["id"]: first[spot(place)] for place in full["places"]}
-    for event in full["events"]:
+    for event in [event for event in full["events"] if event["id"] not in events]:
         sources = allowed(event, hosts)
-        if event["id"] in events:
-            continue
         if may_enter(event, sources):
             events[event["id"]] = facts_only(event, sources) | {"place": same[event["place"]]}
         else:
             left_out.append(event["name_ja"])
     held = {event["place"] for event in events.values()}
-    registered = {place["address_ja"] for place in full["places"] if place["registry"]}
-    places = {place["id"]: place_only(place, registered) for place in full["places"] if place["id"] in held}
-    places |= {place["id"]: place for place in known["places"] if place["id"] in held}
-    return {"places": tree.by_id(list(places.values())), "events": tree.by_id(list(events.values()))}, left_out
+    places = places_of(full["places"], known["places"], held)
+    return {"places": places, "events": tree.by_id(list(events.values()))}, left_out
 
 
 def main() -> None:

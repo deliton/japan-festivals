@@ -1,3 +1,4 @@
+import { thumb } from "./thumb";
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { eventName, placeText, TYPE_LABEL } from "@/lib/text";
@@ -40,13 +41,20 @@ const WORDS = {
   },
 } as const;
 
-type Pictured = Pick<CardEvent, "id" | "motif" | "type" | "is_platinum" | "image_url" | "image_kind">;
+type Pictured = Pick<CardEvent, "id" | "motif" | "type" | "is_platinum"> &
+  Partial<Pick<CardEvent, "image_url" | "image_kind" | "image_focus_x" | "image_focus_y">>;
+
+function Photo({ event: { image_url, image_focus_x: x, image_focus_y: y } }: { event: Pictured }) {
+  if (!image_url) return null;
+  const focus = typeof x === "number" && typeof y === "number" ? `${x * 100}% ${y * 100}%` : undefined;
+  return <img src={thumb(image_url, 330)} alt="" loading="lazy" decoding="async" style={{ objectPosition: focus }} />;
+}
 
 export function Picture({ event, lang }: { event: Pictured; lang: Lang }) {
   const kind = event.image_url ? (event.image_kind ?? "illustration") : "illustration";
   return (
     <div className={event.is_platinum ? styles.pictureLarge : styles.picture}>
-      {event.image_url ? <img src={event.image_url} alt="" loading="lazy" decoding="async" /> : <Cover event={event} />}
+      {event.image_url ? <Photo event={event} /> : <Cover event={event} />}
       {kind !== "event" && <span className={styles.label}>{WORDS[lang][kind]}</span>}
     </div>
   );
@@ -76,7 +84,8 @@ function reason(event: CardEvent, lang: Lang, today: string): string {
 }
 
 export function EventCard({ event, lang, today, origins = [], withReason = false }: Props) {
-  const origin = event.near_index === undefined ? undefined : origins[event.near_index];
+  const origin = typeof event.near_index === "number" ? origins[event.near_index] : undefined;
+  const why = withReason ? reason(event, lang, today) : "";
   return (
     <Link href={`/${lang}/events/${event.id}`} className={styles.card} prefetch={false}>
       <div className={styles.body}>
@@ -88,13 +97,13 @@ export function EventCard({ event, lang, today, origins = [], withReason = false
           <StateBadge state={event.state} lang={lang} />
           <div className={styles.where}>
             <span>{placeText(event, lang)}</span>
-            {origin && event.distance_km !== undefined && (
+            {origin && typeof event.distance_km === "number" && (
               <Distance km={event.distance_km} slot={origin.slot} name={origin.name} lang={lang} />
             )}
           </div>
         </div>
       </div>
-      {withReason && <div className={styles.reason}>{reason(event, lang, today)}</div>}
+      {why && <div className={styles.reason}>{why}</div>}
     </Link>
   );
 }

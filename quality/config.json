@@ -24,7 +24,8 @@
   "complexity": {
     "maxCyclomaticComplexity": 10,
     "maxFunctionLines": 40,
-    "maxParameters": 5
+    "maxParameters": 5,
+    "maxFileLines": 300
   },
   "images": {
     "extensions": [

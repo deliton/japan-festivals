@@ -1,11 +1,11 @@
+import type { CardEvent } from "@/components/event/types";
 import type { CalendarMonth, ChosenDay, DayCount, RankedEvents } from "@/components/calendar/types";
 import { isDate } from "@/lib/dates";
 import { database } from "@/lib/db";
 import { type Filters, listEvents } from "@/lib/queries";
 import { score } from "@/lib/ranking";
-import { type EventSummary, type State, STATES } from "@/lib/types";
+import { type State, STATES } from "@/lib/types";
 import { type Chosen, type SearchParams, single } from "./calendar-scope";
-import { withImages } from "./cards";
 import { everySpan } from "./days";
 import {
   addMonths,
@@ -39,15 +39,13 @@ function eventRows(filters: Filters, scope: Scope, day: string): RankedEvents {
   const ranked = inside
     .map((event) => {
       const km = nearest(event, points);
-      return { event, km, value: score(event, day, km ?? 0) };
+      return { event, km, value: score(event, day, km === null ? [] : [km]) };
     })
     .toSorted((a, b) => b.value - a.value || a.event.id - b.event.id)
     .slice(0, ROWS)
-    .map(({ event, km }): EventSummary & { distance_km?: number } =>
-      km === null ? event : { ...event, distance_km: km },
-    );
+    .map(({ event, km }): CardEvent => ({ ...event, distance_km: km }));
   const cancelled = inside.filter((event) => event.state === "cancelled").length;
-  return { events: withImages(ranked), total: inside.length - cancelled, cancelled };
+  return { events: ranked, total: inside.length - cancelled, cancelled };
 }
 
 function openDay(spans: readonly Span[], day: string, scope: Scope, today: string): ChosenDay {

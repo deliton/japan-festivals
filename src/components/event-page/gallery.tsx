@@ -5,11 +5,11 @@ import { Carousel, type Slide } from "./carousel";
 import { EVENT_PAGE } from "./copy";
 import styles from "./gallery.module.css";
 import { needsCover, photoText, sourceSet } from "./photos";
-import type { PageDetail, PageEvent, PageImage } from "./types";
+import type { EventDetail, EventSummary, EventImage } from "@/lib/types";
 
 const SIZES = "(min-width: 60rem) 760px, calc(100vw - 2rem)";
 
-function Illustration({ event, lang }: { event: PageEvent; lang: Lang }) {
+function Illustration({ event, lang }: { event: EventSummary; lang: Lang }) {
   return (
     <figure className={styles.slide}>
       <div className={styles.frame}>
@@ -21,7 +21,7 @@ function Illustration({ event, lang }: { event: PageEvent; lang: Lang }) {
 }
 
 interface PhotoProps {
-  image: PageImage;
+  image: EventImage;
   text: string;
   isFirst: boolean;
 }
@@ -47,7 +47,7 @@ function Photo({ image, text, isFirst }: PhotoProps) {
   );
 }
 
-function slidesOf({ event, images, ...rest }: PageDetail, lang: Lang): Slide[] {
+function slidesOf({ event, images, ...rest }: EventDetail, lang: Lang): Slide[] {
   const words = EVENT_PAGE[lang];
   const withCover = needsCover({ event, images, ...rest });
   const total = images.length + Number(withCover);
@@ -71,7 +71,7 @@ function slidesOf({ event, images, ...rest }: PageDetail, lang: Lang): Slide[] {
   return [...photos, cover];
 }
 
-export function Gallery({ detail, lang }: { detail: PageDetail; lang: Lang }) {
+export function Gallery({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   const slides = slidesOf(detail, lang);
   const words = EVENT_PAGE[lang];
   const [first] = slides;

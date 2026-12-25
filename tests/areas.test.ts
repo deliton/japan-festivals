@@ -1,22 +1,25 @@
 import { describe, expect, it } from "vitest";
-import { buildAreas, type Municipality, parentCode, slugOf } from "@/app/_data/area-tree";
+import { buildAreas, type Municipality, slugOf } from "@/app/_data/area-tree";
 import { dataYear, eventsIn } from "@/app/_data/area-events";
-import { busiestPrefectures, findArea, nearbyAreas, prefectureCounts } from "@/app/_data/areas";
+import { areaSteps, coveredPrefectures, findArea, nearbyAreas, prefectures } from "@/app/_data/areas";
 import { PREFECTURES } from "@/app/_data/prefectures";
 import { sitePages } from "@/app/_data/site-pages";
 import { photoCredits, usedSources } from "@/app/_data/sources";
 import { busiestMonth, planYear } from "@/components/areas/year";
 
-const row = (code: string, name_ja: string, name_en: string, events = 1): Municipality => ({
+const row = (code: string, name_ja: string, name_en: string, held = 1, parent: string | null = null): Municipality => ({
   code,
+  parent,
   name_ja,
   name_en,
-  events,
-  located: 0,
+  states: { confirmed: held, expected: 0, uncertain: 0, month_only: 0, cancelled: 0 },
   lat: null,
   lon: null,
 });
 const osaka = { code: "27", name_ja: "大阪府", name_en: "Osaka" };
+
+const stepsTo = (city_code: string, city_parent: string | null) =>
+  areaSteps({ prefecture_code: "28", city_code, city_parent }).map(({ name_ja, path }) => [name_ja, path]);
 
 describe("the area tree", () => {
   it("knows the 47 prefectures in order", () => {
@@ -35,45 +38,24 @@ describe("the area tree", () => {
   ])("turns %s into %s", (name, slug) => {
     expect(slugOf(name)).toBe(slug);
   });
-
-  it.each([
-    ["28108", "28100"],
-    ["27128", "27100"],
-    ["27141", "27140"],
-    ["27140", null],
-    ["28203", null],
-    ["13104", null],
-    ["40133", "40130"],
-  ])("finds the city of %s", (code, city) => {
-    expect(parentCode(code)).toBe(city);
-  });
 });
 
 describe("cities and their wards", () => {
   it("groups wards under their city and keeps addresses unique", () => {
     const areas = buildAreas(osaka, [
-      row("27127", "大阪市北区", "Kita-ku, Osaka", 3),
-      row("27146", "堺市北区", "Kita-ku, Sakai", 2),
+      row("27100", "大阪市", "Osaka", 5),
+      row("27127", "大阪市北区", "Kita-ku, Osaka", 3, "27100"),
       row("27301", "太子町", "Taishi-cho"),
       row("27399", "大志町", "Taishi-cho"),
-      row("28203", "明石市", "Akashi"),
     ]);
     expect(areas.map(({ path, events, name_ja }) => [path, events, name_ja])).toEqual([
-      ["/areas/osaka/osaka", 3, "大阪市"],
-      ["/areas/osaka/sakai", 2, "堺市"],
+      ["/areas/osaka/osaka", 5, "大阪市"],
       ["/areas/osaka/taishi", 1, "太子町"],
       ["/areas/osaka/taishi-27399", 1, "大志町"],
     ]);
-    expect(areas[0]?.wards).toMatchObject([{ path: "/areas/osaka/osaka/kita", name_ja: "北区", name_en: "Kita-ku" }]);
-  });
-
-  it("uses the city's own row when there is one", () => {
-    const [city] = buildAreas(osaka, [
-      row("27100", "大阪市", "Osaka", 2),
-      row("27127", "大阪市北区", "Kita-ku, Osaka", 3),
+    expect(areas[0]?.wards).toMatchObject([
+      { path: "/areas/osaka/osaka/kita", name_ja: "北区", name_en: "Kita-ku", events: 3 },
     ]);
-    expect(city).toMatchObject({ code: "27100", events: 5, codes: ["27100", "27127"] });
-    expect(city?.wards).toHaveLength(1);
   });
 });
 
@@ -81,15 +63,23 @@ describe("areas in the open data", () => {
   it("counts the same events in the city, its wards and the prefecture", () => {
     const kobe = findArea({ prefecture: "hyogo", city: "kobe" })?.city;
     expect(kobe?.wards.reduce((sum, ward) => sum + ward.events, 0)).toBe(kobe?.events);
-    expect(busiestPrefectures(1)).toMatchObject([{ name_en: "Hyogo", events: kobe?.events }]);
-    expect(prefectureCounts()).toHaveLength(47);
+    expect(coveredPrefectures()).toMatchObject([{ name_en: "Hyogo", events: kobe?.events }]);
+    expect(prefectures()).toHaveLength(47);
   });
 
   it("knows an area without events and rejects unknown ones", () => {
     expect(findArea({ prefecture: "hyogo", city: "akashi" })?.city.events).toBe(0);
     expect(findArea({ prefecture: "hyogo", city: "nowhere" })).toBeNull();
     expect(findArea({ prefecture: "hyogo", city: "kobe", ward: "nowhere" })).toBeNull();
-    expect(eventsIn("")).toEqual([]);
+  });
+
+  it("leads from the prefecture through the city to the ward", () => {
+    expect(stepsTo("28108", "28100")).toEqual([
+      ["兵庫県", "/areas/hyogo"],
+      ["神戸市", "/areas/hyogo/kobe"],
+      ["垂水区", "/areas/hyogo/kobe/tarumi"],
+    ]);
+    expect(stepsTo("28203", null).at(-1)).toEqual(["明石市", "/areas/hyogo/akashi"]);
   });
 
   it("offers only covered neighbours, not the area itself", () => {

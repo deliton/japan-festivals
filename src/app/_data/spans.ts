@@ -1,6 +1,6 @@
 import type { DayCount } from "@/components/calendar/types";
 import { addDays } from "@/lib/dates";
-import { distanceKm } from "@/lib/ranking";
+import { distanceKm, type Point } from "@/lib/geo";
 import type { EventSummary } from "@/lib/types";
 
 export type Span = Pick<
@@ -9,11 +9,6 @@ export type Span = Pick<
 >;
 
 type Dated = Span & { start_date: string; end_date: string };
-
-export interface Point {
-  lat: number;
-  lon: number;
-}
 
 export type Scope =
   | { kind: "all" }
@@ -41,7 +36,7 @@ export function addMonths(month: string, count: number): string {
 export function nearest(place: Pick<Span, "lat" | "lon">, points: readonly Point[]): number | null {
   const { lat, lon } = place;
   if (lat === null || lon === null || points.length === 0) return null;
-  return Math.min(...points.map((point) => distanceKm(point.lat, point.lon, lat, lon)));
+  return Math.min(...points.map((point) => distanceKm(point, { lat, lon })));
 }
 
 export function inScope(span: Span, scope: Scope): boolean {

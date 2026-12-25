@@ -5,11 +5,11 @@ import ui from "../ui/ui.module.css";
 import { CRITERIA, EVENT_PAGE } from "./copy";
 import { Sheet } from "./sheet";
 import styles from "./sheet.module.css";
-import type { PageDetail } from "./types";
+import type { EventDetail } from "@/lib/types";
 
 export const PLATINUM_ID = "about-platinum";
 
-export function PlatinumNote({ platinum, lang }: { platinum: PageDetail["platinum"]; lang: Lang }) {
+export function PlatinumNote({ platinum, lang }: { platinum: EventDetail["platinum"]; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const met = new Map(platinum.map((item) => [item.criterion, item]));
   return (

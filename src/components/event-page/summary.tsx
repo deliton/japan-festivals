@@ -10,9 +10,9 @@ import { directionsUrl, factRows, isExact, isUnread } from "./facts";
 import { FactsList } from "./facts-list";
 import styles from "./page.module.css";
 import { PLATINUM_ID } from "./platinum-note";
-import type { PageDetail, PageEvent } from "./types";
+import type { EventDetail, EventSummary } from "@/lib/types";
 
-function Reading({ event, lang }: { event: PageEvent; lang: Lang }) {
+function Reading({ event, lang }: { event: EventSummary; lang: Lang }) {
   if (event.reading) {
     return (
       <p className={ui.muted} lang="ja">
@@ -24,7 +24,7 @@ function Reading({ event, lang }: { event: PageEvent; lang: Lang }) {
   return <p className={ui.muted}>{EVENT_PAGE[lang].unread}</p>;
 }
 
-function Name({ event, lang }: { event: PageEvent; lang: Lang }) {
+function Name({ event, lang }: { event: EventSummary; lang: Lang }) {
   const name = eventName(event, lang);
   const other = eventName(event, lang === "ja" ? "en" : "ja");
   return (
@@ -40,7 +40,7 @@ function Name({ event, lang }: { event: PageEvent; lang: Lang }) {
   );
 }
 
-function Directions({ event, lang }: { event: PageEvent; lang: Lang }) {
+function Directions({ event, lang }: { event: EventSummary; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const url = event.state === "cancelled" ? null : directionsUrl(event);
   if (!url) return null;
@@ -54,7 +54,7 @@ function Directions({ event, lang }: { event: PageEvent; lang: Lang }) {
   );
 }
 
-export function Summary({ detail, lang, today }: { detail: PageDetail; lang: Lang; today: string }) {
+export function Summary({ detail, lang, today }: { detail: EventDetail; lang: Lang; today: string }) {
   const { event } = detail;
   return (
     <div className={styles.summary}>

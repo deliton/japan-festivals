@@ -1,89 +1,76 @@
 import { cache } from "react";
+import { areas } from "@/lib/areas";
 import { todayInJapan } from "@/lib/dates";
-import { all, database } from "@/lib/db";
-import { distanceKm } from "@/lib/ranking";
+import { database } from "@/lib/db";
+import { distanceKm } from "@/lib/geo";
+import type { EventSummary } from "@/lib/types";
 import { dataYear } from "./area-events";
-import { type Area, buildAreas, type Municipality, prefectureSlug } from "./area-tree";
-import { type Prefecture, PREFECTURES } from "./prefectures";
+import { type Area, buildAreas, prefecturePath } from "./area-tree";
+import type { Prefecture } from "./prefectures";
 
 const NEARBY_KM = 60;
 const NEARBY_LIMIT = 8;
 
-interface PrefectureCount extends Prefecture {
+export interface PrefectureAreas extends Prefecture {
+  path: string;
   events: number;
+  cities: Area[];
 }
 
-const municipalities = cache((): Municipality[] =>
-  all<Municipality>(
-    database(),
-    `SELECT code, municipality.name_ja, municipality.name_en, count(event_id) AS events, count(lat) AS located,
-       avg(lat) AS lat, avg(lon) AS lon
-     FROM municipality LEFT JOIN (
-       SELECT event_id, municipality_code, lat, lon FROM occurrence
-       JOIN event ON event.id = event_id JOIN place ON place.id = place_id WHERE year = ?
-     ) ON municipality_code = code
-     GROUP BY code ORDER BY code`,
-    [dataYear(todayInJapan())],
-  ),
+export const prefectures = cache((): PrefectureAreas[] =>
+  areas(database(), dataYear(todayInJapan())).prefectures.map((prefecture) => {
+    const { code, name_ja, name_en, states, municipalities } = prefecture;
+    const events = Object.values(states).reduce((sum, count) => sum + count, 0);
+    const cities = buildAreas(prefecture, municipalities);
+    return { code, name_ja, name_en, path: prefecturePath(prefecture), events, cities };
+  }),
 );
 
-export function prefectureCounts(): PrefectureCount[] {
-  const counts = new Map<string, number>();
-  for (const { code, events } of municipalities()) {
-    const prefecture = code.slice(0, 2);
-    counts.set(prefecture, (counts.get(prefecture) ?? 0) + events);
-  }
-  return PREFECTURES.map((prefecture) => ({ ...prefecture, events: counts.get(prefecture.code) ?? 0 }));
+export function byEvents<Counted extends { events: number; code: string }>(counted: readonly Counted[]): Counted[] {
+  return counted.toSorted((a, b) => b.events - a.events || a.code.localeCompare(b.code));
 }
 
-export function busiestPrefectures(limit: number): PrefectureCount[] {
-  return prefectureCounts()
-    .filter(({ events }) => events > 0)
-    .toSorted((a, b) => b.events - a.events || a.code.localeCompare(b.code))
-    .slice(0, limit);
-}
+export const coveredPrefectures = (): PrefectureAreas[] => byEvents(prefectures().filter(({ events }) => events > 0));
 
-export function areasOf(prefecture: Prefecture): Area[] {
-  return buildAreas(prefecture, municipalities());
-}
+export const everyCity = (): Area[] => prefectures().flatMap(({ cities }) => cities);
 
-export const byEvents = (areas: readonly Area[]): Area[] =>
-  areas.toSorted((a, b) => b.events - a.events || a.code.localeCompare(b.code));
+export const coveredCities = (): Area[] => everyCity().filter(({ events }) => events > 0);
 
-export function findPrefecture(slug: string): Prefecture | undefined {
-  return PREFECTURES.find((prefecture) => prefectureSlug(prefecture) === slug);
-}
+export const findPrefecture = (slug: string): PrefectureAreas | undefined =>
+  prefectures().find(({ path }) => path === `/areas/${slug}`);
 
 export interface FoundArea {
-  prefecture: Prefecture;
+  prefecture: PrefectureAreas;
   city: Area;
   ward?: Area | undefined;
 }
 
 export function findArea(slugs: { prefecture: string; city: string; ward?: string }): FoundArea | null {
   const prefecture = findPrefecture(slugs.prefecture);
-  if (!prefecture) return null;
-  const path = `/areas/${slugs.prefecture}/${slugs.city}`;
-  const city = areasOf(prefecture).find((area) => area.path === path);
-  if (!city) return null;
+  const city = prefecture?.cities.find((area) => area.path === `${prefecture.path}/${slugs.city}`);
+  if (!prefecture || !city) return null;
   if (slugs.ward === undefined) return { prefecture, city };
-  const ward = city.wards.find((area) => area.path === `${path}/${slugs.ward}`);
+  const ward = city.wards.find((area) => area.path === `${city.path}/${slugs.ward}`);
   return ward ? { prefecture, city, ward } : null;
 }
 
-export const everyArea = cache((): Area[] => PREFECTURES.flatMap((prefecture) => areasOf(prefecture)));
+type Placed = Pick<EventSummary, "prefecture_code" | "city_code" | "city_parent">;
+type Step = Pick<Area, "name_ja" | "name_en" | "path">;
 
-export const coveredAreas = (): Area[] => everyArea().filter(({ events }) => events > 0);
+export function areaSteps({ prefecture_code, city_code, city_parent }: Placed): Step[] {
+  const prefecture = prefectures().find(({ code }) => code === prefecture_code);
+  const city = prefecture?.cities.find(({ code }) => code === (city_parent ?? city_code));
+  const ward = city?.wards.find(({ code }) => code === city_code);
+  return [prefecture, city, ward].filter((step) => step !== undefined);
+}
 
 export function nearbyAreas({ city, ward }: FoundArea): Area[] {
   const from = (ward ?? city).point;
   if (!from) return [];
-  const others = coveredAreas().filter(({ code }) => code !== city.code);
+  const others = coveredCities().filter(({ code }) => code !== city.code);
   const siblings = ward ? city.wards.filter(({ code, events }) => code !== ward.code && events > 0) : [];
   return [...siblings, ...others]
-    .flatMap((area) =>
-      area.point ? [{ area, km: distanceKm(from.lat, from.lon, area.point.lat, area.point.lon) }] : [],
-    )
+    .flatMap((area) => (area.point ? [{ area, km: distanceKm(from, area.point) }] : []))
     .filter(({ km }) => km <= NEARBY_KM)
     .toSorted((a, b) => a.km - b.km)
     .slice(0, NEARBY_LIMIT)

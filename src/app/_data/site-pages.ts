@@ -1,7 +1,6 @@
 import { all, database } from "@/lib/db";
 import { indexableEvents } from "@/lib/queries";
-import { prefectureSlug } from "./area-tree";
-import { coveredAreas, prefectureCounts } from "./areas";
+import { coveredCities, coveredPrefectures } from "./areas";
 
 interface SitePage {
   path: string;
@@ -28,25 +27,20 @@ function monthsWithEvents(): string[] {
 }
 
 function areaPages(): SitePage[] {
-  const rows = all<{ code: string; checked: string }>(
+  const rows = all<{ code: string; parent: string | null; checked: string }>(
     database(),
-    `SELECT municipality_code AS code, max(checked_on) AS checked
-     FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id GROUP BY 1`,
+    `SELECT municipality_code AS code, parent_code AS parent, max(checked_on) AS checked
+     FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id
+     JOIN municipality ON code = municipality_code GROUP BY 1`,
   );
-  const latest = (matches: (code: string) => boolean) =>
-    rows.reduce<string | undefined>(
-      (max, row) => (matches(row.code) && (!max || row.checked > max) ? row.checked : max),
-      undefined,
-    );
-  const prefectures = prefectureCounts().filter(({ events }) => events > 0);
-  const areas = coveredAreas().flatMap((city) => [city, ...city.wards.filter(({ events }) => events > 0)]);
-  return [
-    ...prefectures.map((item) => ({
-      path: `/areas/${prefectureSlug(item)}`,
-      checked: latest((code) => code.startsWith(item.code)),
-    })),
-    ...areas.map(({ path, codes }) => ({ path, checked: latest((code) => codes.includes(code)) })),
-  ];
+  const checked = new Map<string, string>();
+  for (const row of rows) {
+    for (const code of [row.code, row.parent, row.code.slice(0, 2)]) {
+      if (code && row.checked > (checked.get(code) ?? "")) checked.set(code, row.checked);
+    }
+  }
+  const cities = coveredCities().flatMap((city) => [city, ...city.wards.filter(({ events }) => events > 0)]);
+  return [...coveredPrefectures(), ...cities].map(({ path, code }) => ({ path, checked: checked.get(code) }));
 }
 
 export function sitePages(): SitePage[] {

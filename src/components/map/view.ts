@@ -1,5 +1,5 @@
 import type { Places } from "@/components/places/store";
-import { distanceKm } from "@/lib/ranking";
+import { distanceKm } from "@/lib/geo";
 import type { MapPoint } from "./points";
 
 export type Box = readonly [west: number, south: number, east: number, north: number];
@@ -27,7 +27,7 @@ export function boxOf(spots: readonly Spot[]): Box {
 export function startBox(points: readonly MapPoint[], places: Places): Box {
   for (const place of places) {
     if (!place) continue;
-    const near = points.filter(({ lat, lon }) => distanceKm(place.lat, place.lon, lat, lon) <= AROUND_KM);
+    const near = points.filter(({ lat, lon }) => distanceKm(place, { lat, lon }) <= AROUND_KM);
     if (near.length > 0) return boxOf([place, ...near]);
   }
   return boxOf(points);
@@ -46,7 +46,7 @@ export function nearestPlace(spot: { lat: number | null; lon: number | null }, p
   const { lat, lon } = spot;
   if (lat === null || lon === null) return null;
   const all = places.flatMap((place, slot) =>
-    place ? [{ slot, name: place.name, km: distanceKm(place.lat, place.lon, lat, lon) }] : [],
+    place ? [{ slot, name: place.name, km: distanceKm(place, { lat, lon }) }] : [],
   );
   return all.toSorted((a, b) => a.km - b.km)[0] ?? null;
 }

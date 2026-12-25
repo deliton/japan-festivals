@@ -10,7 +10,7 @@ import styles from "./page.module.css";
 import { pastRows } from "./past";
 import { showsEvent } from "./photos";
 import { SourceList } from "./sources";
-import type { PageDetail, PageEvent } from "./types";
+import type { EventDetail, EventSummary } from "@/lib/types";
 
 function Part({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -28,13 +28,13 @@ function Paragraphs({ text }: { text: string }) {
     .map((paragraph) => <p key={paragraph}>{paragraph}</p>);
 }
 
-function placeTitle({ place_kind }: PageEvent, lang: Lang): string {
+function placeTitle({ place_kind }: EventSummary, lang: Lang): string {
   const { shrine, temple, venue } = EVENT_PAGE[lang].shrine;
   if (place_kind === "shrine") return shrine;
   return place_kind === "temple" ? temple : venue;
 }
 
-function Texts({ detail: { event, texts }, lang }: { detail: PageDetail; lang: Lang }) {
+function Texts({ detail: { event, texts }, lang }: { detail: EventDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const text = texts.find((item) => item.lang === lang);
   if (!text) return null;
@@ -56,7 +56,7 @@ function Texts({ detail: { event, texts }, lang }: { detail: PageDetail; lang: L
   );
 }
 
-function PhotoAsk({ detail, lang }: { detail: PageDetail; lang: Lang }) {
+function PhotoAsk({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const link = (
     <Link
@@ -77,7 +77,7 @@ function PhotoAsk({ detail, lang }: { detail: PageDetail; lang: Lang }) {
   );
 }
 
-export function Story({ detail, lang, today }: { detail: PageDetail; lang: Lang; today: string }) {
+export function Story({ detail, lang, today }: { detail: EventDetail; lang: Lang; today: string }) {
   const words = EVENT_PAGE[lang];
   const past = pastRows(detail, lang);
   const unknown = unknownText(detail, lang, today);

@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/dates";
 import { EVENT_PAGE } from "./copy";
 import { plainRange } from "./dates";
-import type { PageDetail } from "./types";
+import type { EventDetail } from "@/lib/types";
 
 export interface PastRow {
   year: number;
@@ -13,7 +13,7 @@ interface Edition {
   year: number;
   start: string | null;
   end: string | null;
-  state: PageDetail["past"][number]["state"];
+  state: EventDetail["past"][number]["state"];
 }
 
 function editionText({ start, end, state }: Edition, lang: Lang): string {
@@ -24,7 +24,7 @@ function editionText({ start, end, state }: Edition, lang: Lang): string {
   return lang === "ja" ? `${days}（${note}）` : `${days} (${note})`;
 }
 
-function earlier({ event, occurrences, past }: PageDetail): Edition[] {
+function earlier({ event, occurrences, past }: EventDetail): Edition[] {
   const listed = new Set(past.map((item) => item.year));
   return occurrences.flatMap(({ year, start_date: start, end_date: end, state }): Edition[] => {
     if (year >= event.year || listed.has(year)) return [];
@@ -33,7 +33,7 @@ function earlier({ event, occurrences, past }: PageDetail): Edition[] {
   });
 }
 
-export function pastRows(detail: PageDetail, lang: Lang): PastRow[] {
+export function pastRows(detail: EventDetail, lang: Lang): PastRow[] {
   const listed = detail.past.map(({ year, main_day, state }): Edition => ({
     year,
     start: main_day,

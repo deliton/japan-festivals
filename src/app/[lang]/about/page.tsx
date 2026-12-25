@@ -11,7 +11,7 @@ import { TitledPage } from "@/components/ui/titled-page";
 import { isLang, type Lang, rangeText, todayInJapan } from "@/lib/dates";
 import { STATES } from "@/lib/types";
 import { dataYear, stateTotals } from "../../_data/area-events";
-import { busiestPrefectures } from "../../_data/areas";
+import { coveredPrefectures } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
 import { dataFacts } from "../../_data/sources";
 
@@ -73,7 +73,7 @@ function Coverage({ lang }: { lang: Lang }) {
     <Section title={words.coverage}>
       <p className={styles.text}>{words.coverageText}</p>
       <div className={styles.areas}>
-        <AreaList areas={busiestPrefectures(47)} lang={lang} />
+        <AreaList areas={coveredPrefectures()} lang={lang} />
       </div>
       <p>
         <Link href={`/${lang}/areas`} className={styles.link}>

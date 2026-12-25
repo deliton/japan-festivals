@@ -14,7 +14,7 @@ import ui from "@/components/ui/ui.module.css";
 import { isLang, todayInJapan } from "@/lib/dates";
 import { alternates } from "@/lib/site";
 import { kobeVenues, liveliestMonth, nearExamples, pickedInKobe, stateExamples } from "../../_data/app-page";
-import { countDays } from "../../_data/days";
+import { dayCounts } from "../../_data/days";
 
 export const revalidate = 3600;
 
@@ -43,7 +43,7 @@ export default async function Page({ params }: PageProps<"/[lang]/app">) {
           <p className={styles.plan}>{APP[lang].plan}</p>
           <NearStop lang={lang} today={today} events={nearExamples(today, 4)} />
           <SureStop lang={lang} examples={stateExamples(today)} />
-          <CalendarStop lang={lang} month={month} days={countDays(`${month}-01`, daysOf(month).at(-1) ?? month)} />
+          <CalendarStop lang={lang} month={month} days={dayCounts(`${month}-01`, daysOf(month).at(-1) ?? month)} />
           <MapStop lang={lang} today={today} venues={kobeVenues()} picked={pickedInKobe(today)} />
         </div>
       </div>

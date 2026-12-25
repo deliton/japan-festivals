@@ -15,10 +15,9 @@ interface TableChange {
 export interface Delta {
   format: number;
   schema_version: number;
-  from: number;
-  to: number;
-  from_content_sha256: string;
-  to_content_sha256: string;
+  from: string;
+  to: string;
+  updated_on: string;
   tables: Record<string, TableChange>;
 }
 
@@ -28,6 +27,7 @@ const TABLES = [
   "place",
   "event",
   "event_text",
+  "event_fact",
   "rule",
   "occurrence",
   "past_date",
@@ -38,7 +38,7 @@ const TABLES = [
 ] as const;
 
 const SEARCH_ROW = `
-  SELECT event.id, event.name_ja, event.name_en, title_ja, title_en, highlight_ja, place.name_ja, name_reading,
+  SELECT event.id, event.name_ja, event.name_reading, event.name_en, title_ja, title_en, highlight_ja, place.name_ja, place.name_reading,
     place.name_en, town_ja, town_en, municipality.name_ja, municipality.name_en, lat, lon
   FROM event JOIN place ON place.id = place_id JOIN municipality ON code = municipality_code WHERE event.id = ?`;
 
@@ -48,10 +48,15 @@ export function readDelta(content: Uint8Array, sha256: string): Delta {
   return JSON.parse(gunzipSync(content).toString("utf8")) as Delta;
 }
 
+const columnsOf = (db: DatabaseSync, table: string) =>
+  all<{ name: string; type: string }>(db, `PRAGMA table_info(${table})`);
+
 export function contentHash(db: DatabaseSync): string {
   const digest = createHash("sha256");
   for (const table of TABLES) {
-    const columns = all<{ name: string }>(db, `PRAGMA table_info(${table})`).map(({ name }) => name);
+    const columns = columnsOf(db, table)
+      .filter(({ type }) => type !== "BLOB")
+      .map(({ name }) => name);
     digest.update(`${table}\n`);
     const fields = columns
       .map((name) => `CASE typeof(${name}) WHEN 'real' THEN printf('%.6f', ${name}) ELSE quote(${name}) END`)
@@ -94,10 +99,10 @@ function indexRow(db: DatabaseSync, id: number, action: "add" | "remove"): void 
   statement.setReturnArrays(true);
   const row = statement.get(id) as unknown as (string | number | null)[] | undefined;
   if (!row) return;
-  const texts = row.slice(1, 13) as (string | null)[];
-  const name = indexed(...texts.slice(0, 5));
-  const place = indexed(...texts.slice(5));
-  const [lat, lon] = row.slice(13) as (number | null)[];
+  const texts = row.slice(1, 14) as (string | null)[];
+  const name = indexed(...texts.slice(0, 6));
+  const place = indexed(...texts.slice(6));
+  const [lat, lon] = row.slice(14) as (number | null)[];
   if (action === "remove") {
     db.prepare("INSERT INTO event_search (event_search, rowid, name, place, body) VALUES ('delete', ?, ?, ?, '')").run(
       id,
@@ -117,7 +122,7 @@ function cell(value: Cell): SQLInputValue {
 }
 
 function changeTable(db: DatabaseSync, table: string, change: TableChange): void {
-  const columns = all<{ name: string }>(db, `PRAGMA table_info(${table})`).map(({ name }) => name);
+  const columns = columnsOf(db, table).map(({ name }) => name);
   if (columns.join() !== change.columns.join()) throw new Error(`The delta does not fit table ${table}`);
   const remove = db.prepare(`DELETE FROM ${table} WHERE ${columns[0]} = ?`);
   for (const key of change.delete) remove.run(key);
@@ -128,12 +133,10 @@ function changeTable(db: DatabaseSync, table: string, change: TableChange): void
 }
 
 function refuseMismatch(before: Map<string, string>, delta: Delta): void {
-  if (delta.format !== 1 || Number(before.get("schema_version")) !== delta.schema_version) {
+  if (delta.format !== 2 || Number(before.get("schema_version")) !== delta.schema_version) {
     throw new Error("The delta needs another schema");
   }
-  if (Number(before.get("data_version")) !== delta.from || before.get("content_sha256") !== delta.from_content_sha256) {
-    throw new Error("The delta starts from another version");
-  }
+  if (before.get("content_sha256") !== delta.from) throw new Error("The delta starts from another version");
   const unknown = Object.keys(delta.tables).filter((name) => !(TABLES as readonly string[]).includes(name));
   if (unknown.length > 0) throw new Error(`Unknown tables: ${unknown.join(", ")}`);
 }
@@ -146,10 +149,10 @@ function changeContent(db: DatabaseSync, delta: Delta): void {
     if (change) changeTable(db, table, change);
   }
   for (const id of new Set([...old, ...touched(db, delta)])) indexRow(db, id, "add");
-  if (contentHash(db) !== delta.to_content_sha256) throw new Error("The result does not match the published version");
+  if (contentHash(db) !== delta.to) throw new Error("The result does not match the published version");
   const save = db.prepare("UPDATE meta SET value = ? WHERE key = ?");
-  save.run(String(delta.to), "data_version");
-  save.run(delta.to_content_sha256, "content_sha256");
+  save.run(delta.to, "content_sha256");
+  save.run(delta.updated_on, "updated_on");
 }
 
 export function applyDelta(db: DatabaseSync, delta: Delta): void {

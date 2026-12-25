@@ -5,10 +5,8 @@ import { eventName, placeText } from "@/lib/text";
 
 export const ROWS = 60;
 
-type Kept = Pick<
-  CardEvent,
-  "id" | "type" | "state" | "motif" | "is_platinum" | "position_precision" | "image_url" | "image_kind"
->;
+type Kept = Pick<CardEvent, "id" | "type" | "state" | "motif" | "is_platinum" | "position_precision"> &
+  Partial<Pick<CardEvent, "image_url" | "image_kind">>;
 
 export interface MapEvent extends Kept {
   name: string;

@@ -1,17 +1,19 @@
 import { type ChildProcess, spawn } from "node:child_process";
 import { createHash } from "node:crypto";
 import { afterAll, beforeAll, expect, it } from "vitest";
+import type { Areas } from "@/lib/areas";
+import type { listCredits, Source } from "@/lib/credits";
+import type { Days } from "@/lib/days";
+import type { MapView } from "@/lib/map";
+import type { RankedPage } from "@/lib/ranked";
+import type { suggest } from "@/lib/suggest";
+import type { EventDetail } from "@/lib/types";
+import type { Manifest } from "@/lib/updates";
 import { must } from "../../src/lib/must";
-import type { Cluster, NearItem, Page } from "@/lib/queries";
-import type { EventDetail, EventSummary } from "@/lib/types";
-import type { Plan } from "@/lib/updates";
 
-interface MapAnswer {
-  clusters: Cluster[];
-  pins: EventSummary[];
+interface Problem {
+  error: { code: string; parameter: string | null; message: string };
 }
-
-type FullUpdate = Extract<Plan, { action: "full" }> & { base_path: string };
 
 const PORT = 3917;
 const base = `http://127.0.0.1:${PORT}`;
@@ -24,14 +26,16 @@ let shioya: number;
 beforeAll(async () => {
   server = spawn("node", ["node_modules/next/dist/bin/next", "start", "-p", String(PORT)], { stdio: "ignore" });
   for (let attempt = 0; attempt < 100; attempt += 1) {
-    const ready = await get("/robots.txt").then(
-      (answer) => answer.ok,
-      () => false,
-    );
-    if (ready) break;
+    if (
+      await get("/robots.txt").then(
+        (answer) => answer.ok,
+        () => false,
+      )
+    )
+      break;
     await new Promise((done) => setTimeout(done, 200));
   }
-  shioya = must((await json<Page>("/api/v1/events?from=2027-01-01&q=塩屋+盆踊り")).items[0]).id;
+  shioya = must((await json<RankedPage>("/api/v1/events?from=2027-01-01&q=塩屋+盆踊り")).items[0]).id;
 });
 
 afterAll(() => {
@@ -39,59 +43,97 @@ afterAll(() => {
 });
 
 it("serves a date range", async () => {
-  const { items, next } = await json<Page>("/api/v1/events?from=2027-08-28&to=2027-08-28&undated=0&limit=2");
+  const { items, next, total } = await json<RankedPage>(
+    "/api/v1/events?from=2027-08-28&to=2027-08-28&undated=0&limit=2",
+  );
   expect(items).toHaveLength(2);
-  expect(next).toBe(2);
+  expect([next, total]).toEqual([2, 3]);
   expect(items.every((item) => must(item.start_date) <= "2027-08-28" && must(item.end_date) >= "2027-08-28")).toBe(
     true,
   );
 });
 
-it("serves what is near a point", async () => {
-  const { items } = await json<{ items: NearItem[] }>(
-    "/api/v1/near?lat=34.633&lon=135.077&radius_km=3&from=2027-01-01&sort=distance",
+it("serves what is near up to three places", async () => {
+  const { items } = await json<RankedPage>(
+    "/api/v1/events?near=34.63,135.08;34.66,135.15&radius_km=3&from=2027-01-01&sort=distance",
   );
   expect(items.length).toBeGreaterThan(0);
-  expect(items.every((item) => item.distance_km <= 3)).toBe(true);
+  expect(items.every((item) => must(item.distance_km) <= 3 && [0, 1].includes(must(item.near_index)))).toBe(true);
+});
+
+it("serves the days of a month", async () => {
+  const { days, undated } = await json<Days>("/api/v1/days?from=2027-08-01&to=2027-08-31");
+  expect(days.find((day) => day.date === "2027-08-28")).toMatchObject({ total: 3, confirmed: 0 });
+  expect(undated).toEqual([{ month: "2027-08", total: 1 }]);
 });
 
 it("serves the map area", async () => {
-  const country = await json<MapAnswer>("/api/v1/map?bbox=122,24,154,46&zoom=5&from=2027-07-01&to=2027-08-31");
+  const country = await json<MapView>("/api/v1/map?bbox=122,24,154,46&zoom=5&from=2027-07-01&to=2027-08-31");
   expect(country.clusters.length).toBeLessThanOrEqual(60);
   expect(country.clusters[0]?.total).toBeGreaterThan(5);
-  const street = await json<MapAnswer>("/api/v1/map?bbox=135.05,34.61,135.1,34.65&zoom=15&from=2027-01-01");
+  expect((await get("/api/v1/map?bbox=122,24,154,46&zoom=14")).status).toBe(400);
+  const street = await json<MapView>("/api/v1/map?bbox=135.05,34.61,135.1,34.65&zoom=15&from=2027-01-01");
   expect(street.pins.length).toBeGreaterThan(0);
 });
 
 it("serves one event and answers 404 for an unknown one", async () => {
   expect((await json<EventDetail>(`/api/v1/events/${shioya}`)).event.name_ja).toBe("塩屋 盆踊り");
-  expect((await get("/api/v1/events/1")).status).toBe(404);
-  expect((await get("/api/v1/events/abc")).status).toBe(404);
+  for (const id of ["1", "abc"]) {
+    const missing = await get(`/api/v1/events/${id}`);
+    expect(missing.status).toBe(404);
+    expect(((await missing.json()) as Problem).error.code).toBe("not_found");
+  }
 });
 
-it("plans updates and serves the file it names", async () => {
-  const current = await json<FullUpdate>("/api/v1/updates?version=0&schema=1");
-  expect(current).toMatchObject({ action: "full", reason: "too_old" });
-  const file = Buffer.from(await (await get(`${current.base_path}${current.file.file}`)).arrayBuffer());
-  expect(file.length).toBe(current.file.bytes);
-  expect(createHash("sha256").update(file).digest("hex")).toBe(current.file.sha256);
-  expect(await json(`/api/v1/updates?version=${current.data_version}&schema=1`)).toMatchObject({ action: "none" });
+it("serves the search field, the areas, the sources and the credits", async () => {
+  const found = await json<ReturnType<typeof suggest>>("/api/v1/search?q=長田");
+  expect(found.areas.map((area) => area.code)).toEqual(["28106"]);
+  expect((await json<Areas>("/api/v1/areas")).prefectures).toHaveLength(47);
+  expect((await json<{ items: Source[] }>("/api/v1/sources")).items[0]?.id).toBe("kobe-city");
+  expect((await json<ReturnType<typeof listCredits>>("/api/v1/credits?q=saigen")).total).toBe(1);
+});
+
+it("publishes a manifest and the file it names", async () => {
+  const manifest = await json<Manifest>("/data/manifest.json");
+  const answer = await get(`${manifest.base_url}${manifest.full.file}`);
+  const file = Buffer.from(await answer.arrayBuffer());
+  expect(answer.headers.get("cache-control")).toContain("immutable");
+  expect(file.length).toBe(manifest.full.bytes);
+  expect(createHash("sha256").update(file).digest("hex")).toBe(manifest.full.sha256);
+});
+
+it("lets the network keep an answer until midnight in Japan at most", async () => {
+  const cache = (await get("/api/v1/events")).headers.get("cache-control");
+  const seconds = Number(/s-maxage=(\d+)/.exec(cache ?? "")?.[1]);
+  expect(seconds).toBeGreaterThan(0);
+  expect(seconds).toBeLessThanOrEqual(86_400);
 });
 
 it.each([
-  "/api/v1/events?from=2027-13-01",
-  "/api/v1/events?limit=0",
-  "/api/v1/events?state=maybe",
-  "/api/v1/events?from=2027-02-01&to=2027-01-01",
-  "/api/v1/near",
-  "/api/v1/near?lat=0&lon=0",
-  "/api/v1/map?bbox=1,2,3&zoom=5",
-  "/api/v1/map?bbox=135,34,134,35&zoom=5",
-  "/api/v1/updates",
-])("answers 400 to %s", async (path) => {
+  ["/api/v1/events?from=2027-13-01", "from"],
+  ["/api/v1/events?limit=0", "limit"],
+  ["/api/v1/events?limit=101", "limit"],
+  ["/api/v1/events?state=maybe", "state"],
+  ["/api/v1/events?from=2027-02-01&to=2027-01-01", "from"],
+  ["/api/v1/events?form=2027-01-01", "form"],
+  ["/api/v1/events?from=2027-01-01&from=2027-01-02", "from"],
+  ["/api/v1/events?near=0,0", "near"],
+  ["/api/v1/events?near=34,135;34,135;34,135;34,135", "near"],
+  ["/api/v1/events?radius_km=5", "radius_km"],
+  ["/api/v1/events?city=1", "city"],
+  ["/api/v1/days?from=2027-01-01", "to"],
+  ["/api/v1/days?from=2027-01-01&to=2029-01-01", "to"],
+  ["/api/v1/map?bbox=1,2,3&zoom=5", "bbox"],
+  ["/api/v1/map?bbox=135,34,134,35&zoom=5", "bbox"],
+  ["/api/v1/map?bbox=134,34,135,35", "zoom"],
+  ["/api/v1/search", "q"],
+  ["/api/v1/credits?ids=a", "ids"],
+])("answers 400 to %s", async (path, parameter) => {
   const answer = await get(path);
   expect(answer.status).toBe(400);
-  expect(((await answer.json()) as { error: string }).error).toBeTruthy();
+  const { error } = (await answer.json()) as Problem;
+  expect(error).toMatchObject({ code: "bad_parameter", parameter });
+  expect(error.message).toBeTruthy();
 });
 
 it("sends the visitor to a language", async () => {
@@ -100,20 +142,20 @@ it("sends the visitor to a language", async () => {
 });
 
 it("renders the list in both languages", async () => {
-  const ja = await html("/ja?from=2027-08-28&to=2027-08-28");
+  const ja = await html("/ja/list?from=2027-08-28&to=2027-08-28");
   expect(ja).toContain('<html lang="ja"');
   expect(ja).toContain("例年の見込み");
   expect(ja).toContain('name="robots" content="noindex, follow"');
   const en = await html("/en");
   expect(en).toContain("<title>Yoibi: Matsuri &amp; Fireworks</title>");
   expect(en).toContain('hrefLang="ja"');
-  expect((await get("/ja?from=nonsense")).status).toBe(200);
+  expect((await get("/ja/list?from=nonsense")).status).toBe(200);
   expect((await get("/fr")).status).toBe(404);
 });
 
 it("renders an event with its warning, links and metadata", async () => {
   const ja = await html(`/ja/events/${shioya}`);
-  expect(ja).toContain("<title>塩屋 盆踊り 2027 | よいび</title>");
+  expect(ja).toContain("<title>塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み｜よいび</title>");
   expect(ja).toContain("主催者の発表はまだありません");
   expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${shioya}"`));
   expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${shioya}"`));
@@ -126,20 +168,20 @@ it("renders an event with its warning, links and metadata", async () => {
 });
 
 it("shows the photo with its label and puts the credit at the end", async () => {
-  const [umi] = (await json<Page>("/api/v1/events?from=2027-01-01&q=海神社+盆踊り")).items;
-  const ja = await html(`/ja/events/${must(umi).id}`);
+  const [umi] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=海神社+盆踊り")).items;
+  const ja = await html(`/ja/events/${umi?.id}`);
   expect(ja).toContain("神社の写真");
   expect(ja.indexOf("写真クレジット")).toBeGreaterThan(ja.indexOf("出典"));
   expect(ja.indexOf("Saigen Jiro")).toBeGreaterThan(ja.indexOf("写真クレジット"));
-  const en = await html(`/en/events/${must(umi).id}`);
+  const en = await html(`/en/events/${umi?.id}`);
   expect(en).toContain("Photo of the shrine");
   expect(en).toContain("Photo credits");
   expect(await html(`/ja/events/${shioya}`)).not.toContain("写真クレジット");
 });
 
 it("marks announced dates for search engines and hides weak pages", async () => {
-  const [luminarie] = (await json<Page>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
-  expect(await html(`/en/events/${must(luminarie).id}`)).toContain('"startDate":"2027-01-29"');
+  const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
+  expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
   const sitemap = await html("/sitemap/ja.xml");
   expect(sitemap).toContain(`/ja/events/${shioya}<`);
   expect(await html("/robots.txt")).toContain("Disallow: /api/");

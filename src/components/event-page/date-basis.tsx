@@ -9,11 +9,11 @@ import styles from "./page.module.css";
 import { pastRows } from "./past";
 import { Sheet } from "./sheet";
 import { SourceList } from "./sources";
-import type { PageDetail } from "./types";
+import type { EventDetail } from "@/lib/types";
 
 export const BASIS_ID = "date-basis";
 
-function reasons(detail: PageDetail, lang: Lang): Fact[] {
+function reasons(detail: EventDetail, lang: Lang): Fact[] {
   const { event, rule } = detail;
   const words = EVENT_PAGE[lang];
   const usual = rule && ruleText(rule, lang);
@@ -32,13 +32,13 @@ function reasons(detail: PageDetail, lang: Lang): Fact[] {
   ];
 }
 
-function lastChecked({ event, occurrences }: PageDetail, lang: Lang): Fact[] {
+function lastChecked({ event, occurrences }: EventDetail, lang: Lang): Fact[] {
   const edition = occurrences.find((item) => item.year === event.year && item.start_date === event.start_date);
   if (!edition) return [];
   return [{ key: "checked", label: EVENT_PAGE[lang].lastChecked, value: calendarDay(edition.checked_on, lang) }];
 }
 
-export function DateBasis({ detail, lang }: { detail: PageDetail; lang: Lang }) {
+export function DateBasis({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const past = pastRows(detail, lang);
   return (

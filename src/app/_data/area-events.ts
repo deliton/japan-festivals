@@ -1,11 +1,10 @@
 import { cache } from "react";
+import { fillCells } from "@/components/event/fill";
 import type { CardEvent } from "@/components/event/types";
 import { all, database, first } from "@/lib/db";
 import { listEvents } from "@/lib/queries";
 import { score } from "@/lib/ranking";
 import type { EventSummary, State } from "@/lib/types";
-import { withImages } from "./cards";
-import { fillCells } from "./upcoming";
 
 const ALL = 100_000;
 
@@ -20,13 +19,10 @@ export function dataYear(today: string): number {
 const sortDay = ({ start_date, year, month }: EventSummary): string =>
   start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
 
-export const eventsIn = cache((codes: string): EventSummary[] =>
-  codes
-    .split(",")
-    .filter(Boolean)
-    .flatMap((city) => listEvents(database(), { city }, ALL).items)
-    .map((event) => ({ ...event }))
-    .toSorted((a, b) => sortDay(a).localeCompare(sortDay(b)) || b.is_platinum - a.is_platinum || a.id - b.id),
+export const eventsIn = cache((code: string): EventSummary[] =>
+  listEvents(database(), code.length === 2 ? { prefecture: code } : { city: code }, ALL).items.map((event) => ({
+    ...event,
+  })),
 );
 
 export function isAhead(event: EventSummary, today: string): boolean {
@@ -37,9 +33,11 @@ export function isAhead(event: EventSummary, today: string): boolean {
 
 export function nextCards(events: readonly EventSummary[], today: string, order: "date" | "best"): CardEvent[] {
   const ahead = events.filter((event) => isAhead(event, today));
-  if (order === "date") return withImages(fillCells(ahead));
-  const ranked = ahead.map((event) => ({ event, value: score(event, today, 0) })).toSorted((a, b) => b.value - a.value);
-  return withImages(fillCells(ranked.map(({ event }) => event)));
+  if (order === "date") return fillCells(ahead);
+  const ranked = ahead
+    .map((event) => ({ event, value: score(event, today, []) }))
+    .toSorted((a, b) => b.value - a.value);
+  return fillCells(ranked.map(({ event }) => event));
 }
 
 export function stateTotals(year: number): Partial<Record<State, number>> {

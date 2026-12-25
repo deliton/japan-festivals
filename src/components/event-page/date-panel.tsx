@@ -6,14 +6,14 @@ import { EVENT_PAGE } from "./copy";
 import { BASIS_ID } from "./date-basis";
 import { isOver, posterParts, posterYear } from "./dates";
 import styles from "./date-panel.module.css";
-import type { PageDetail, PageEvent } from "./types";
+import type { EventDetail, EventSummary } from "@/lib/types";
 
 const AROUND: Record<Lang, { text: string; isFirst: boolean }> = {
   ja: { text: "ごろ", isFirst: false },
   en: { text: "around", isFirst: true },
 };
 
-function Poster({ event, lang }: { event: PageEvent; lang: Lang }) {
+function Poster({ event, lang }: { event: EventSummary; lang: Lang }) {
   const parts = posterParts(event, lang);
   if (parts.length === 0) return <p className={styles.unknown}>{whenText(event, lang)}</p>;
   const around = event.state === "uncertain" ? AROUND[lang] : null;
@@ -45,7 +45,7 @@ function BasisLink({ lang }: { lang: Lang }) {
   );
 }
 
-function StateTitle({ event, lang }: { event: PageEvent; lang: Lang }) {
+function StateTitle({ event, lang }: { event: EventSummary; lang: Lang }) {
   return (
     <span className={styles.title}>
       <Icon name={event.state} size={20} weight={2} />
@@ -55,7 +55,7 @@ function StateTitle({ event, lang }: { event: PageEvent; lang: Lang }) {
 }
 
 interface Props {
-  detail: PageDetail;
+  detail: EventDetail;
   lang: Lang;
   today: string;
 }

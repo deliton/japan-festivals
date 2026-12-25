@@ -4,7 +4,6 @@ import type { Lang } from "@/lib/dates";
 import { database } from "@/lib/db";
 import { countEvents, type Filters, listEvents } from "@/lib/queries";
 import type { EventSummary, EventType, State } from "@/lib/types";
-import { withImages } from "./cards";
 
 const SHOWN: State[] = ["confirmed", "expected", "uncertain", "month_only"];
 const MOST = 20_000;
@@ -38,7 +37,7 @@ interface MapEvents {
 export function mapEventsFor(query: MapQuery, lang: Lang, today: string, limit = MOST): MapEvents {
   const all = nextEditions(query, today);
   return {
-    events: withImages(all.slice(0, limit)).map((event) => mapEvent(event, lang, today)),
+    events: all.slice(0, limit).map((event) => mapEvent(event, lang, today)),
     total: all.length,
     unmapped: all.filter(({ lat }) => lat === null).length,
   };

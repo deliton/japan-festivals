@@ -13,8 +13,8 @@ import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { alternates, SITE } from "@/lib/site";
-import { busiestPrefectures } from "../_data/areas";
-import { countDays, nextMonthWithEvents } from "../_data/days";
+import { coveredPrefectures } from "../_data/areas";
+import { dayCounts, nextMonthWithEvents } from "../_data/days";
 import { upcoming } from "../_data/upcoming";
 
 export const revalidate = 3600;
@@ -43,7 +43,7 @@ function Calendar({ lang, today }: { lang: Lang; today: string }) {
       <MonthGrid
         lang={lang}
         month={month}
-        days={countDays(`${month}-01`, every.at(-1) ?? month)}
+        days={dayCounts(`${month}-01`, every.at(-1) ?? month)}
         hrefOf={(day) => `${path}?day=${day}`}
       />
     </Section>
@@ -70,7 +70,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
           <div>
             <Calendar lang={lang} today={today} />
             <Section title={words.areas} more={{ href: `/${lang}/areas`, label: words.allAreas }}>
-              <AreaList areas={busiestPrefectures(7)} lang={lang} />
+              <AreaList areas={coveredPrefectures().slice(0, 7)} lang={lang} />
             </Section>
           </div>
         </div>

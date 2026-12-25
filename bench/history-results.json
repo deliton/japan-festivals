@@ -1,0 +1,113 @@
+{
+  "sqlite": "3.45.1",
+  "results": [
+    {
+      "events": 8500,
+      "changed_dates": 500,
+      "added_events": 200,
+      "readable_files": 3482,
+      "largest_readable_file_bytes": 16722,
+      "steps": [
+        {
+          "change": "first",
+          "database_bytes": 21217280,
+          "download_bytes": 13730061,
+          "delta_bytes": null,
+          "build_seconds": 3.0,
+          "git_with_database_bytes": 27359941,
+          "git_with_readable_files_bytes": 10985390
+        },
+        {
+          "change": "dates",
+          "database_bytes": 21217280,
+          "download_bytes": 13735390,
+          "delta_bytes": 4295,
+          "build_seconds": 2.7,
+          "git_with_database_bytes": 40965792,
+          "git_with_readable_files_bytes": 11322582
+        },
+        {
+          "change": "dates",
+          "database_bytes": 21217280,
+          "download_bytes": 13738736,
+          "delta_bytes": 4258,
+          "build_seconds": 2.5,
+          "git_with_database_bytes": 54579299,
+          "git_with_readable_files_bytes": 11639603
+        },
+        {
+          "change": "dates",
+          "database_bytes": 21217280,
+          "download_bytes": 13740758,
+          "delta_bytes": 4312,
+          "build_seconds": 2.2,
+          "git_with_database_bytes": 68201393,
+          "git_with_readable_files_bytes": 11956977
+        },
+        {
+          "change": "new festivals",
+          "database_bytes": 21708800,
+          "download_bytes": 14072394,
+          "delta_bytes": 306325,
+          "build_seconds": 2.2,
+          "git_with_database_bytes": 82606760,
+          "git_with_readable_files_bytes": 12313972
+        }
+      ]
+    },
+    {
+      "events": 28000,
+      "changed_dates": 500,
+      "added_events": 200,
+      "readable_files": 3482,
+      "largest_readable_file_bytes": 56693,
+      "steps": [
+        {
+          "change": "first",
+          "database_bytes": 68952064,
+          "download_bytes": 45157209,
+          "delta_bytes": null,
+          "build_seconds": 7.3,
+          "git_with_database_bytes": 89827424,
+          "git_with_readable_files_bytes": 27703891
+        },
+        {
+          "change": "dates",
+          "database_bytes": 68952064,
+          "download_bytes": 45165971,
+          "delta_bytes": 4405,
+          "build_seconds": 9.3,
+          "git_with_database_bytes": 134438141,
+          "git_with_readable_files_bytes": 28254581
+        },
+        {
+          "change": "dates",
+          "database_bytes": 68952064,
+          "download_bytes": 45170412,
+          "delta_bytes": 4337,
+          "build_seconds": 7.7,
+          "git_with_database_bytes": 179060612,
+          "git_with_readable_files_bytes": 28763919
+        },
+        {
+          "change": "dates",
+          "database_bytes": 68952064,
+          "download_bytes": 45175932,
+          "delta_bytes": 4353,
+          "build_seconds": 8.4,
+          "git_with_database_bytes": 223698343,
+          "git_with_readable_files_bytes": 29253994
+        },
+        {
+          "change": "new festivals",
+          "database_bytes": 69492736,
+          "download_bytes": 45510504,
+          "delta_bytes": 305916,
+          "build_seconds": 8.5,
+          "git_with_database_bytes": 269429581,
+          "git_with_readable_files_bytes": 29677616
+        }
+      ]
+    }
+  ]
+}

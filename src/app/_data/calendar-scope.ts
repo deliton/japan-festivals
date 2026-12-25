@@ -1,6 +1,7 @@
 import type { Query } from "@/components/calendar/links";
 import { all, database } from "@/lib/db";
-import type { Point, Scope } from "./spans";
+import type { Point } from "@/lib/geo";
+import type { Scope } from "./spans";
 
 export type SearchParams = Record<string, string | string[] | undefined>;
 
@@ -11,6 +12,7 @@ export interface Chosen {
 
 interface Municipality {
   code: string;
+  parent: string | null;
   name_ja: string;
   name_en: string;
   prefecture_ja: string;
@@ -23,34 +25,14 @@ const RADIUS_KM = 25;
 const MOST_POINTS = 3;
 const ALL: Chosen = { scope: { kind: "all" }, query: [] };
 
-const cityOfWard = (name: string) => /^(.+市).+区$/.exec(name)?.[1];
-
-function familyOf(rows: readonly Municipality[], code: string): string | undefined {
-  const following = rows.find((row) => row.code > code);
-  return following?.code.startsWith(code.slice(0, 3)) && code.endsWith("0") ? cityOfWard(following.name_ja) : undefined;
-}
-
-const codesOf = (rows: readonly Municipality[]) => new Set(rows.map((row) => row.code));
-
-function prefectureOf(rows: readonly Municipality[], code: string): Area | null {
-  const inside = rows.filter((row) => row.code.startsWith(code));
+export function areaOf(rows: readonly Municipality[], code: string): Area | null {
+  const inside = rows.filter((row) => row.code.startsWith(code) || row.parent === code);
   const [first] = inside;
   if (!first) return null;
-  return { kind: "area", codes: codesOf(inside), name_ja: first.prefecture_ja, name_en: first.prefecture_en };
+  const { name_ja, name_en, prefecture_ja, prefecture_en } = first;
+  const names = code.length === 2 ? { name_ja: prefecture_ja, name_en: prefecture_en } : { name_ja, name_en };
+  return { kind: "area", codes: new Set(inside.map((row) => row.code)), ...names };
 }
-
-function cityOf(rows: readonly Municipality[], code: string): Area | null {
-  const exact = rows.find((row) => row.code === code);
-  const family = exact?.name_ja ?? familyOf(rows, code);
-  if (!family) return null;
-  const wards = rows.filter((row) => row.code.startsWith(code.slice(0, 2)) && cityOfWard(row.name_ja) === family);
-  const name = exact?.name_en ?? wards[0]?.name_en.split(", ").at(-1);
-  if (!name) return null;
-  return { kind: "area", codes: codesOf(exact ? [exact, ...wards] : wards), name_ja: family, name_en: name };
-}
-
-export const areaOf = (rows: readonly Municipality[], code: string): Area | null =>
-  code.length === 2 ? prefectureOf(rows, code) : cityOf(rows, code);
 
 function pointOf(text: string): Point | null {
   const match = /^(-?\d{1,3}(?:\.\d+)?),(-?\d{1,3}(?:\.\d+)?)$/.exec(text);
@@ -79,7 +61,7 @@ function near(text: string, radius: string | undefined): Chosen {
 const municipalities = () =>
   all<Municipality>(
     database(),
-    "SELECT code, name_ja, name_en, prefecture_ja, prefecture_en FROM municipality ORDER BY code",
+    "SELECT code, parent_code AS parent, name_ja, name_en, prefecture_ja, prefecture_en FROM municipality ORDER BY code",
   );
 
 export const single = (value: string | string[] | undefined): string | undefined =>

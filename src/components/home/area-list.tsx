@@ -7,6 +7,7 @@ interface Area {
   name_ja: string;
   name_en: string;
   events: number;
+  path: string;
 }
 
 export function countText(count: number, lang: Lang): string {
@@ -19,7 +20,7 @@ export function AreaList({ areas, lang }: { areas: readonly Area[]; lang: Lang }
     <ul className={ui.rows}>
       {areas.map((area) => (
         <li key={area.code}>
-          <Link href={`/${lang}/areas/${area.name_en.toLowerCase()}`} prefetch={false}>
+          <Link href={`/${lang}${area.path}`} prefetch={false}>
             <span>{lang === "ja" ? area.name_ja : area.name_en}</span>
             <span className={ui.number}>{countText(area.events, lang)}</span>
           </Link>

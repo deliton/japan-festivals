@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLang } from "@/lib/dates";
-import { everyArea, findArea } from "../../../../_data/areas";
+import { everyCity, findArea } from "../../../../_data/areas";
 import { AreaView, areaMetadata } from "../../area-view";
 
 export const revalidate = 3600;
@@ -9,7 +9,7 @@ export const revalidate = 3600;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return everyArea().map(({ path }) => {
+  return everyCity().map(({ path }) => {
     const [, , prefecture = "", city = ""] = path.split("/");
     return { prefecture, city };
   });

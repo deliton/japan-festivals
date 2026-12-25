@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import type { Lang } from "@/lib/dates";
 import type { OriginPlace } from "../event/event-card";
+import { fillCells } from "../event/fill";
 import { EventGrid } from "../event/event-grid";
 import type { CardEvent } from "../event/types";
 import { nearParameter, type Places, usePlaces } from "../places/store";
@@ -38,16 +39,6 @@ function originsOf(places: Places): OriginPlace[] {
   return places.flatMap((place, slot) => (place ? [{ slot, name: place.name }] : []));
 }
 
-function fill(events: readonly CardEvent[]): CardEvent[] {
-  let cells = 0;
-  return events.filter((event) => {
-    const size = event.is_platinum ? 2 : 1;
-    const fits = cells + size <= 8;
-    if (fits) cells += size;
-    return fits;
-  });
-}
-
 function captionOf(answer: Answer | null, origins: readonly OriginPlace[], lang: Lang): string {
   const words = HOME[lang];
   if (!answer) return words.nationwide;
@@ -61,7 +52,7 @@ export function Upcoming({ lang, today, events }: { lang: Lang; today: string; e
   const near = nearParameter(places);
   const answer = useNearby(near);
   const origins = originsOf(places);
-  const nearby = near && answer?.events?.length ? fill(answer.events) : null;
+  const nearby = near && answer?.events?.length ? fillCells(answer.events) : null;
   return (
     <>
       <p className={`${ui.muted} ${styles.caption}`} aria-live="polite">

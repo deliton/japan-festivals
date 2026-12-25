@@ -29,8 +29,9 @@ const span = (start: string | null, end = start, rest: Partial<Span> = {}): Span
   ...rest,
 });
 
-const row = (code: string, name_ja: string, name_en: string) => ({
+const row = (code: string, name_ja: string, name_en: string, parent: string | null = null) => ({
   code,
+  parent,
   name_ja,
   name_en,
   prefecture_ja: "兵庫県",
@@ -66,14 +67,7 @@ describe("counting days", () => {
   });
 });
 
-describe("the area shown", () => {
-  test("near counts what is inside the radius, and Platinum anywhere", () => {
-    expect(inScope(span("2027-10-09"), near(25))).toBe(true);
-    expect(inScope(span("2027-10-09", undefined, TAKAYAMA), near(25))).toBe(false);
-    expect(inScope(span("2027-10-09", undefined, { ...TAKAYAMA, is_platinum: 1 }), near(25))).toBe(true);
-    expect(inScope(span("2027-10-09", undefined, { lat: null, lon: null }), near(300))).toBe(false);
-  });
-
+describe("the points of an address", () => {
   test("points are rounded, and a broken list counts as none", () => {
     expect(pointsOf("34.64912,134.99321;35.01,135.77")).toEqual([
       { lat: 34.65, lon: 134.99 },
@@ -84,21 +78,34 @@ describe("the area shown", () => {
     expect(pointsOf("1,1;2,2;3,3;4,4")).toEqual([]);
     expect(pointsOf("99,134.99")).toEqual([]);
   });
+});
+
+describe("the area shown", () => {
+  test("near counts what is inside the radius, and Platinum anywhere", () => {
+    expect(inScope(span("2027-10-09"), near(25))).toBe(true);
+    expect(inScope(span("2027-10-09", undefined, TAKAYAMA), near(25))).toBe(false);
+    expect(inScope(span("2027-10-09", undefined, { ...TAKAYAMA, is_platinum: 1 }), near(25))).toBe(true);
+    expect(inScope(span("2027-10-09", undefined, { lat: null, lon: null }), near(300))).toBe(false);
+  });
 
   test("a city with wards includes them, a ward stands alone, an unknown code is nothing", () => {
     const rows = [
-      row("28101", "神戸市東灘区", "Higashinada-ku, Kobe"),
-      row("28108", "神戸市垂水区", "Tarumi-ku, Kobe"),
+      row("28100", "神戸市", "Kobe"),
+      row("28101", "神戸市東灘区", "Higashinada-ku, Kobe", "28100"),
+      row("28108", "神戸市垂水区", "Tarumi-ku, Kobe", "28100"),
       row("28203", "明石市", "Akashi"),
     ];
     expect(areaOf(rows, "28100")).toMatchObject({
-      codes: new Set(["28101", "28108"]),
+      codes: new Set(["28100", "28101", "28108"]),
       name_ja: "神戸市",
       name_en: "Kobe",
     });
     expect(areaOf(rows, "28108")).toMatchObject({ codes: new Set(["28108"]), name_ja: "神戸市垂水区" });
     expect(areaOf(rows, "28203")).toMatchObject({ codes: new Set(["28203"]), name_en: "Akashi" });
-    expect(areaOf(rows, "28")).toMatchObject({ name_ja: "兵庫県", codes: new Set(["28101", "28108", "28203"]) });
+    expect(areaOf(rows, "28")).toMatchObject({
+      name_ja: "兵庫県",
+      codes: new Set(["28100", "28101", "28108", "28203"]),
+    });
     expect(areaOf(rows, "28000")).toBeNull();
     expect(areaOf(rows, "13")).toBeNull();
     expect(areaOf(rows, "28999")).toBeNull();

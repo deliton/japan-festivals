@@ -1,32 +1,29 @@
 import { cache } from "react";
 import { isOver } from "@/components/event-page/dates";
-import type { PageDetail } from "@/components/event-page/types";
 import type { CardEvent } from "@/components/event/types";
 import { todayInJapan } from "@/lib/dates";
 import { database } from "@/lib/db";
-import { eventDetail, listEvents, nearEvents } from "@/lib/queries";
-import type { EventSummary, State } from "@/lib/types";
-import { withImages } from "./cards";
+import { eventDetail } from "@/lib/queries";
+import { rankEvents } from "@/lib/ranked";
+import type { EventDetail, EventSummary } from "@/lib/types";
 
 const LIMIT = 4;
 const RADIUS_KM = 15;
-const STATES: State[] = ["confirmed", "expected", "uncertain"];
 
-export const loadEvent = cache((id: string): PageDetail | null =>
+export const loadEvent = cache((id: string): EventDetail | null =>
   /^\d{1,12}$/.test(id) ? eventDetail(database(), Number(id), todayInJapan()) : null,
 );
 
-function around(event: EventSummary, from: string, to: string, today: string): EventSummary[] {
-  const filters = { from, to, states: STATES, undated: false };
-  if (event.lat === null || event.lon === null)
-    return listEvents(database(), { ...filters, city: event.city_code }, LIMIT + 1).items;
-  const point = { lat: event.lat, lon: event.lon, radiusKm: RADIUS_KM };
-  return nearEvents(database(), { ...filters, ...point, today, sort: "distance", limit: LIMIT + 1 });
-}
+const around = ({ lat, lon, city_code }: EventSummary) =>
+  lat === null || lon === null ? { city: city_code } : { near: { places: [{ lat, lon }], radiusKm: RADIUS_KM } };
 
 export function sameDaysNearby(event: EventSummary, today: string): CardEvent[] {
-  const { start_date, end_date, state } = event;
-  if (!start_date || !end_date || state === "cancelled" || isOver(event, today)) return [];
-  const others = around(event, start_date, end_date, today).filter((other) => other.id !== event.id);
-  return withImages(others.slice(0, LIMIT));
+  const { start_date: from, end_date: to, state } = event;
+  if (!from || !to || state === "cancelled" || isOver(event, today)) return [];
+  const { items } = rankEvents(
+    database(),
+    { from, to, states: ["confirmed", "expected", "uncertain"], undated: false, ...around(event) },
+    { sort: "distance", today, limit: LIMIT + 1 },
+  );
+  return items.filter((other) => other.id !== event.id).slice(0, LIMIT);
 }

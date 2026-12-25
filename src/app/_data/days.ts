@@ -1,6 +1,7 @@
 import type { DayCount } from "@/components/calendar/types";
+import { countDays } from "@/lib/days";
 import { all, database } from "@/lib/db";
-import { countSpans, openingMonth, type Span } from "./spans";
+import { openingMonth, type Span } from "./spans";
 
 let known: readonly Span[] | undefined;
 
@@ -13,13 +14,8 @@ export function everySpan(): readonly Span[] {
   return known;
 }
 
-export function countDays(from: string, to: string, area = ""): Map<string, DayCount> {
-  return countSpans(
-    everySpan().filter((span) => span.city_code.startsWith(area)),
-    from,
-    to,
-  );
-}
+export const dayCounts = (from: string, to: string): Map<string, DayCount> =>
+  new Map(countDays(database(), { from, to }).days.map((day) => [day.date, day]));
 
 export const nextMonthWithEvents = (today: string): string =>
   openingMonth(

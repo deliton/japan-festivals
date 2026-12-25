@@ -8,8 +8,7 @@ import { AppNote } from "@/components/home/app-note";
 import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
 import { isLang } from "@/lib/dates";
-import { prefectureSlug } from "../../_data/area-tree";
-import { prefectureCounts } from "../../_data/areas";
+import { coveredPrefectures, prefectures } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
 import { REGIONS } from "../../_data/prefectures";
 
@@ -20,7 +19,7 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: PageProps<"/[lang]/areas">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
-  const covered = prefectureCounts().filter(({ events }) => events > 0);
+  const covered = coveredPrefectures();
   const events = covered.reduce((sum, prefecture) => sum + prefecture.events, 0);
   const words = AREAS[lang];
   return pageMetadata(lang, "/areas", {
@@ -36,7 +35,7 @@ export default async function Page({ params }: PageProps<"/[lang]/areas">) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const words = AREAS[lang];
-  const events = new Map(prefectureCounts().map((prefecture) => [prefecture.code, prefecture.events]));
+  const known = new Map(prefectures().map((prefecture) => [prefecture.code, prefecture]));
   return (
     <div className={ui.page}>
       <Trail lang={lang} trail={[{ label: words.index }]} path="/areas" />
@@ -44,15 +43,7 @@ export default async function Page({ params }: PageProps<"/[lang]/areas">) {
       <p className={styles.lead}>{words.indexLead}</p>
       {REGIONS.map((region) => (
         <Section key={region.name_en} title={localName(region, lang)}>
-          <AreaRows
-            columns={4}
-            lang={lang}
-            items={region.prefectures.map((prefecture) => ({
-              ...prefecture,
-              events: events.get(prefecture.code) ?? 0,
-              path: `/areas/${prefectureSlug(prefecture)}`,
-            }))}
-          />
+          <AreaRows columns={4} lang={lang} items={region.prefectures.flatMap(({ code }) => known.get(code) ?? [])} />
         </Section>
       ))}
       <AppNote lang={lang} />

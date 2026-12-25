@@ -3,9 +3,9 @@ import { TERMS } from "../sources/copy";
 import { EVENT_PAGE } from "./copy";
 import { calendarDay } from "./dates";
 import styles from "./page.module.css";
-import type { PageDetail } from "./types";
+import type { EventDetail } from "@/lib/types";
 
-function Credit({ attribution, terms }: Pick<PageDetail["sources"][number], "attribution" | "terms">) {
+function Credit({ attribution, terms }: Pick<EventDetail["sources"][number], "attribution" | "terms">) {
   const licence = TERMS[terms];
   if (!licence) return null;
   return (
@@ -19,7 +19,7 @@ function Credit({ attribution, terms }: Pick<PageDetail["sources"][number], "att
   );
 }
 
-export function SourceList({ sources, lang }: { sources: PageDetail["sources"]; lang: Lang }) {
+export function SourceList({ sources, lang }: { sources: EventDetail["sources"]; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   return (
     <ul className={styles.sources}>

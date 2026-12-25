@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const config: NextConfig = {
   poweredByHeader: false,
   experimental: { globalNotFound: true },
-  outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite", "./public/data/manifest.json"] },
+  outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite"] },
   async headers() {
     return [
       ...(process.env.YOIBI_NOINDEX

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AppNote } from "@/components/home/app-note";
-import { areaCrumbs } from "@/components/event-page/area";
 import { Credits } from "@/components/event-page/credits";
 import { DateBasis } from "@/components/event-page/date-basis";
 import { Gallery } from "@/components/event-page/gallery";
@@ -11,7 +10,7 @@ import styles from "@/components/event-page/page.module.css";
 import { PlatinumNote } from "@/components/event-page/platinum-note";
 import { Story } from "@/components/event-page/story";
 import { Summary } from "@/components/event-page/summary";
-import type { PageDetail } from "@/components/event-page/types";
+import type { EventDetail } from "@/lib/types";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
@@ -19,6 +18,7 @@ import { isIndexable } from "@/lib/queries";
 import { alternates } from "@/lib/site";
 import { structuredData } from "@/lib/structured";
 import { eventName } from "@/lib/text";
+import { areaSteps } from "../../../_data/areas";
 import { loadEvent, sameDaysNearby } from "../../../_data/event-page";
 
 export const revalidate = 3600;
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[id
   };
 }
 
-function StructuredData({ detail, lang }: { detail: PageDetail; lang: Lang }) {
+function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   return structuredData(detail, lang).map((data) => {
     const text = JSON.stringify(data).replace(/</g, "\\u003c");
     return <script key={text} type="application/ld+json" dangerouslySetInnerHTML={{ __html: text }} />;
@@ -55,10 +55,14 @@ export default async function Page({ params }: PageProps<"/[lang]/events/[id]">)
   if (!detail) notFound();
   const { event } = detail;
   const today = todayInJapan();
+  const areas = areaSteps(event).map((step) => ({
+    label: lang === "ja" ? step.name_ja : step.name_en,
+    href: `/${lang}${step.path}`,
+  }));
   return (
     <div className={ui.page}>
       <StructuredData detail={detail} lang={lang} />
-      <Breadcrumb lang={lang} trail={[...areaCrumbs(event, lang), { label: eventName(event, lang) }]} />
+      <Breadcrumb lang={lang} trail={[...areas, { label: eventName(event, lang) }]} />
       <article className={styles.columns}>
         <Gallery detail={detail} lang={lang} />
         <div className={styles.side}>
@@ -66,7 +70,13 @@ export default async function Page({ params }: PageProps<"/[lang]/events/[id]">)
         </div>
         <Story detail={detail} lang={lang} today={today} />
       </article>
-      <Nearby event={event} others={sameDaysNearby(event, today)} lang={lang} today={today} />
+      <Nearby
+        event={event}
+        areaHref={areas.at(-1)?.href}
+        others={sameDaysNearby(event, today)}
+        lang={lang}
+        today={today}
+      />
       <AppNote lang={lang} />
       <Credits detail={detail} lang={lang} />
       {event.state !== "cancelled" && <DateBasis detail={detail} lang={lang} />}

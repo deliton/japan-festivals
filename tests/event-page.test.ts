@@ -1,18 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { areaCrumbs } from "@/components/event-page/area";
 import { isOver, plainWhen, posterParts, posterYear } from "@/components/event-page/dates";
 import { directionsUrl, factRows, isUnread, unknownKeys, unknownText } from "@/components/event-page/facts";
 import { pageDescription, pageTitle } from "@/components/event-page/meta";
 import { pastRows } from "@/components/event-page/past";
 import { needsCover, photoText, showsEvent, sourceSet } from "@/components/event-page/photos";
-import type { PageDetail } from "@/components/event-page/types";
+import type { EventDetail } from "@/lib/types";
 import { openDatabase } from "@/lib/db";
 import { eventDetail } from "@/lib/queries";
 
 const TODAY = "2027-01-01";
 const db = openDatabase("db/yoibi.sqlite");
 
-function detail(id: number): PageDetail {
+function detail(id: number): EventDetail {
   const found = eventDetail(db, id, TODAY);
   if (!found) throw new Error(`No event ${id}`);
   return found;
@@ -78,14 +77,15 @@ describe("the facts", () => {
   });
 
   it("take what a source states, in order, and mark Japanese on an English page", () => {
+    const city = { source_ja: "市", source_en: "City" };
     const facts = [
-      { key: "access", value_ja: "駅から徒歩5分", value_en: null, source_ja: "市", source_en: "City" },
-      { key: "hours", value_ja: "18時から", value_en: "From 18:00" },
-      { key: "secret", value_ja: "?", value_en: "?" },
+      { key: "access", value_ja: "駅から徒歩5分", value_en: null, ...city },
+      { key: "hours", value_ja: "18時から", value_en: "From 18:00", ...city },
+      { key: "secret", value_ja: "?", value_en: "?", ...city },
     ];
     const rows = factRows({ ...detail(SHIOYA), facts }, "en").slice(-2);
     expect(rows).toEqual([
-      { key: "hours", label: "Hours", value: "From 18:00", lang: undefined, notes: [] },
+      { key: "hours", label: "Hours", value: "From 18:00", lang: undefined, notes: ["Source: City"] },
       { key: "access", label: "Getting there", value: "駅から徒歩5分", lang: "ja", notes: ["Source: City"] },
     ]);
   });
@@ -97,7 +97,7 @@ describe("what is not known", () => {
     expect(unknownKeys(bare, TODAY)).toEqual(["announcement", "hours", "content", "stalls", "access", "official"]);
     const known = {
       ...bare,
-      facts: [{ key: "stalls", value_ja: "あり", value_en: "Yes" }],
+      facts: [{ key: "stalls", value_ja: "あり", value_en: "Yes", source_ja: "市", source_en: "City" }],
       event: { ...bare.event, official_url: "https://example.org" },
     };
     expect(unknownKeys(known, TODAY)).toEqual(["announcement", "hours", "content", "access"]);
@@ -119,7 +119,7 @@ describe("what is not known", () => {
 describe("the past dates", () => {
   it("are listed once, newest first, with what became of them", () => {
     const base = detail(SHIOYA);
-    const past: PageDetail["past"] = [
+    const past: EventDetail["past"] = [
       { year: 2024, main_day: "2024-08-24", state: "held" },
       { year: 2025, main_day: null, state: "cancelled" },
     ];
@@ -131,7 +131,7 @@ describe("the past dates", () => {
       start_date: "2026-08-22",
       end_date: "2026-08-23",
     };
-    const occurrences: PageDetail["occurrences"] = [
+    const occurrences: EventDetail["occurrences"] = [
       ...base.occurrences,
       { ...edition, year: 2026, state: "confirmed" },
       { ...edition, year: 2023, state: "expected" },
@@ -160,17 +160,5 @@ describe("the photos", () => {
     const url = "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/800px-X.jpg";
     expect(sourceSet({ url, width: 800 })).toBe(`${url.replace("800px", "500px")} 500w, ${url} 800w`);
     expect(sourceSet({ url: "https://example.org/x.jpg", width: 2000 })).toBeUndefined();
-  });
-});
-
-describe("the areas", () => {
-  it("lead from the prefecture through the city to the ward", () => {
-    expect(areaCrumbs(detail(WATATSUMI).event, "ja")).toEqual([
-      { label: "兵庫県", href: "/ja/areas/hyogo" },
-      { label: "神戸市", href: "/ja/areas/hyogo/kobe" },
-      { label: "垂水区", href: "/ja/areas/hyogo/kobe/tarumi" },
-    ]);
-    const akashi = { prefecture_ja: "兵庫県", prefecture_en: "Hyogo", city_ja: "明石市", city_en: "Akashi" };
-    expect(areaCrumbs(akashi, "en").at(-1)).toEqual({ label: "Akashi", href: "/en/areas/hyogo/akashi" });
   });
 });

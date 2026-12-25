@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLang } from "@/lib/dates";
-import { everyArea, findArea } from "../../../../../_data/areas";
+import { everyCity, findArea } from "../../../../../_data/areas";
 import { AreaView, areaMetadata } from "../../../area-view";
 
 export const revalidate = 3600;
@@ -9,7 +9,7 @@ export const revalidate = 3600;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  const wards = everyArea().flatMap((city) => city.wards);
+  const wards = everyCity().flatMap((city) => city.wards);
   return wards.map(({ path }) => {
     const [, , prefecture = "", city = "", ward = ""] = path.split("/");
     return { prefecture, city, ward };

@@ -15,7 +15,7 @@ import styles from "./event-rows.module.css";
 const PLATINUM: Record<Lang, string> = { ja: "プラチナ", en: "Platinum" };
 
 function Where({ event, lang }: { event: CardEvent; lang: Lang }) {
-  if (event.distance_km === undefined) return <span>{placeText(event, lang)}</span>;
+  if (typeof event.distance_km !== "number") return <span>{placeText(event, lang)}</span>;
   return (
     <span className={styles.distance}>
       <Icon name="place" size={14} />

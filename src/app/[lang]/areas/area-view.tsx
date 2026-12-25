@@ -22,9 +22,7 @@ import ui from "@/components/ui/ui.module.css";
 import { type Lang, todayInJapan } from "@/lib/dates";
 import type { EventSummary } from "@/lib/types";
 import { dataYear, eventsIn, isAhead, nextCards } from "../../_data/area-events";
-import { prefectureSlug } from "../../_data/area-tree";
 import { byEvents, type FoundArea, nearbyAreas } from "../../_data/areas";
-import { withImages } from "../../_data/cards";
 import { pageMetadata } from "../../_data/metadata";
 import { monthHref } from "./month-href";
 import { NotCovered } from "./not-covered";
@@ -37,7 +35,7 @@ interface ViewProps {
 function load({ city, ward }: FoundArea) {
   const today = todayInJapan();
   const year = dataYear(today);
-  const all = eventsIn((ward ?? city).codes.join(","));
+  const all = eventsIn((ward ?? city).code);
   return { today, year, all, events: all.filter((event) => event.year === year) };
 }
 
@@ -71,7 +69,7 @@ function Coming({ found, lang, events, list }: EventsProps) {
   const { all, today } = load(found);
   const ahead = all.filter((event) => isAhead(event, today)).length;
   const only = events.length === 1;
-  const cards = only ? withImages(events) : nextCards(all, today, "date");
+  const cards = only ? events : nextCards(all, today, "date");
   const map = { href: `/${lang}/map?city=${(found.ward ?? found.city).code}`, label: words.map };
   return (
     <Section title={only && ahead === 0 ? words.only : words.coming} more={map}>
@@ -127,7 +125,7 @@ function Covered({ found, lang }: ViewProps) {
 }
 
 function trailOf({ prefecture, city, ward }: FoundArea, lang: Lang) {
-  const top = { label: localName(prefecture, lang), href: `/${lang}/areas/${prefectureSlug(prefecture)}` };
+  const top = { label: localName(prefecture, lang), href: `/${lang}${prefecture.path}` };
   if (!ward) return [top, { label: localName(city, lang) }];
   return [top, { label: localName(city, lang), href: `/${lang}${city.path}` }, { label: localName(ward, lang) }];
 }

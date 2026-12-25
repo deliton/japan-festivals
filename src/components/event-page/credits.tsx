@@ -5,18 +5,18 @@ import { thumb } from "../event/thumb";
 import { EVENT_PAGE } from "./copy";
 import styles from "./credits.module.css";
 import { photoName } from "./photos";
-import type { PageDetail, PageEvent, PageImage, PageText } from "./types";
+import type { EventDetail, EventSummary, EventImage, EventText } from "@/lib/types";
 
 const SHOWN = 5;
 
 interface CreditProps {
-  image: PageImage;
+  image: EventImage;
   number: number;
-  event: PageEvent;
+  event: EventSummary;
   lang: Lang;
 }
 
-function Rights({ image, lang }: { image: PageImage; lang: Lang }) {
+function Rights({ image, lang }: { image: EventImage; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const changes = image.changes ?? (image.is_cropped === 1 ? words.cropped : null);
   return (
@@ -71,7 +71,7 @@ function Credit({ image, number, event, lang }: CreditProps) {
   );
 }
 
-function PhotoCredits({ detail: { event, images }, lang }: { detail: PageDetail; lang: Lang }) {
+function PhotoCredits({ detail: { event, images }, lang }: { detail: EventDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const items = images.map((image, index) => (
     <Credit key={image.id} image={image} number={index + 1} event={event} lang={lang} />
@@ -91,7 +91,7 @@ function PhotoCredits({ detail: { event, images }, lang }: { detail: PageDetail;
   );
 }
 
-function TextCredits({ texts, lang }: { texts: readonly PageText[]; lang: Lang }) {
+function TextCredits({ texts, lang }: { texts: readonly EventText[]; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const borrowed = texts.filter((text) => text.lang === lang && text.source_name && text.source_url);
   if (borrowed.length === 0) return null;
@@ -115,7 +115,7 @@ function TextCredits({ texts, lang }: { texts: readonly PageText[]; lang: Lang }
   );
 }
 
-export function Credits({ detail, lang }: { detail: PageDetail; lang: Lang }) {
+export function Credits({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   return (
     <div className={styles.column}>
       <TextCredits texts={detail.texts} lang={lang} />

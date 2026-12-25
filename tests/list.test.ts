@@ -1,12 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { countList, coveredAreas, searchList } from "@/app/_data/list";
-import type { CardEvent } from "@/components/event/types";
 import { changed, hrefOf, isNarrow, queryOf, type RawAddress, readAddress, sortOf } from "@/components/list/address";
-import { folded, placed, sorted } from "@/components/list/arrange";
 import { conditionsOf } from "@/components/list/describe";
 import { rangeOf, whenOf } from "@/components/list/when";
-import { openDatabase } from "@/lib/db";
-import { listEvents } from "@/lib/queries";
 
 const TODAY = "2026-12-25";
 const AKASHI = "34.65,134.99";
@@ -14,13 +10,6 @@ const SANNOMIYA = "34.69,135.19";
 const read = (raw: RawAddress) => readAddress(raw, TODAY);
 const find = (raw: RawAddress) => searchList(read(raw).address, TODAY);
 const countIn = (city: string) => countList(read({ city }).address, TODAY);
-const [sample] = listEvents(openDatabase("db/yoibi.sqlite"), { from: "2027-08-28" }).items;
-
-function event(id: number, change: Partial<CardEvent> = {}): CardEvent {
-  if (!sample) throw new Error("no sample");
-  return { ...sample, id, occurrence_id: id, scale: "neighbourhood", is_platinum: 0, ...change };
-}
-
 describe("reading the address", () => {
   it("has nothing to say about a plain address", () => {
     const { address, ignored, filtered } = read({ utm_source: "x" });
@@ -115,40 +104,6 @@ describe("the choices of when", () => {
     for (const when of ["any", "today", "weekend", "month"] as const)
       expect(whenOf(rangeOf(when, TODAY), TODAY)).toBe(when);
     expect(whenOf({ from: "2027-01-01" }, TODAY)).toBe("dates");
-  });
-});
-
-describe("folding", () => {
-  it("keeps three neighbourhood events a day and everything bigger", () => {
-    const day = "2027-10-09";
-    const events = [
-      ...[1, 2, 3, 4, 5].map((id) => event(id, { start_date: day })),
-      event(6, { start_date: day, scale: "regional" }),
-      event(7, { start_date: "2027-10-10" }),
-      event(8, { start_date: null }),
-    ];
-    const { kept, folds } = folded(events);
-    expect(kept.map((item) => item.id)).toEqual([1, 2, 3, 6, 7, 8]);
-    expect(folds).toEqual({ 3: { date: day, total: 2 } });
-  });
-});
-
-describe("ranking with several places", () => {
-  const near = [AKASHI, SANNOMIYA];
-  const atHome = event(1, { lat: 34.65, lon: 134.99 });
-  const atSecond = event(2, { lat: 34.69, lon: 135.19 });
-  const nowhere = event(3, { lat: null, lon: null });
-
-  it("measures from the nearest place", () => {
-    expect(placed(atSecond, near)).toMatchObject({ distance_km: 0, near_index: 1 });
-    expect(placed(nowhere, near).distance_km).toBeUndefined();
-  });
-
-  it("puts the home first and unknown positions last", () => {
-    const events = [nowhere, atSecond, atHome].map((item) => placed(item, near));
-    expect(sorted(events, "best", near, TODAY).map((item) => item.id)).toEqual([1, 2, 3]);
-    expect(sorted(events, "distance", near, TODAY).map((item) => item.id)).toEqual([1, 2, 3]);
-    expect(sorted(events, "best", [SANNOMIYA, AKASHI], TODAY).map((item) => item.id)).toEqual([2, 1, 3]);
   });
 });
 

@@ -5,9 +5,8 @@ import type { CardEvent } from "@/components/event/types";
 import { addDays } from "@/lib/dates";
 import { all, database } from "@/lib/db";
 import { eventDetail, listEvents } from "@/lib/queries";
-import { distanceKm, score } from "@/lib/ranking";
+import { rankEvents } from "@/lib/ranked";
 import type { EventSummary, State } from "@/lib/types";
-import { withImages } from "./cards";
 
 const POOL = 200;
 const SHOWN_STATES: readonly State[] = ["confirmed", "expected", "uncertain", "month_only"];
@@ -15,21 +14,9 @@ const SHOWN_STATES: readonly State[] = ["confirmed", "expected", "uncertain", "m
 const pool = (today: string): EventSummary[] =>
   listEvents(database(), { from: today, to: addDays(today, 365) }, POOL).items;
 
-function nearest({ lat, lon }: EventSummary): { near_index: number; distance_km: number } | null {
-  if (lat === null || lon === null) return null;
-  const distances = EXAMPLE_PLACES.map((place) => distanceKm(place.lat, place.lon, lat, lon));
-  const distance_km = Math.min(...distances);
-  return { near_index: distances.indexOf(distance_km), distance_km };
-}
-
 export function nearExamples(today: string, limit: number): CardEvent[] {
-  const ranked = pool(today)
-    .flatMap((event) => {
-      const near = event.start_date ? nearest(event) : null;
-      return near ? [{ ...event, ...near }] : [];
-    })
-    .toSorted((a, b) => score(b, today, b.distance_km) - score(a, today, a.distance_km) || a.id - b.id);
-  return withImages(ranked.slice(0, limit));
+  const filters = { from: today, to: addDays(today, 365), undated: false, near: { places: [...EXAMPLE_PLACES] } };
+  return rankEvents(database(), filters, { sort: "best", today, limit }).items;
 }
 
 export function stateExamples(today: string): StateExample[] {
@@ -65,5 +52,5 @@ export function pickedInKobe(today: string): CardEvent | null {
   const found = pool(today).find(
     (event) => event.state === "confirmed" && event.lat !== null && event.city_code.startsWith("281"),
   );
-  return found ? (withImages([found])[0] ?? null) : null;
+  return found ? { ...found } : null;
 }

@@ -21,10 +21,8 @@ import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { dataYear, eventsIn, nextCards } from "../../../_data/area-events";
-import { prefectureSlug } from "../../../_data/area-tree";
-import { areasOf, byEvents, findPrefecture } from "../../../_data/areas";
+import { byEvents, findPrefecture, type PrefectureAreas, prefectures } from "../../../_data/areas";
 import { pageMetadata } from "../../../_data/metadata";
-import { type Prefecture, PREFECTURES } from "../../../_data/prefectures";
 import { monthHref } from "../month-href";
 import { NotCovered } from "../not-covered";
 
@@ -32,13 +30,14 @@ export const revalidate = 3600;
 
 export const dynamicParams = false;
 
-export const generateStaticParams = () => PREFECTURES.map((prefecture) => ({ prefecture: prefectureSlug(prefecture) }));
+export const generateStaticParams = () =>
+  prefectures().map(({ path }) => ({ prefecture: path.replace("/areas/", "") }));
 
-function load(prefecture: Prefecture) {
+function load(prefecture: PrefectureAreas) {
   const today = todayInJapan();
   const year = dataYear(today);
-  const areas = byEvents(areasOf(prefecture));
-  const all = eventsIn(areas.flatMap(({ codes }) => codes).join(","));
+  const areas = byEvents(prefecture.cities);
+  const all = eventsIn(prefecture.code);
   return { today, year, areas, all, events: all.filter((event) => event.year === year) };
 }
 
@@ -60,7 +59,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[pre
   );
 }
 
-function Covered({ prefecture, lang }: { prefecture: Prefecture; lang: Lang }) {
+function Covered({ prefecture, lang }: { prefecture: PrefectureAreas; lang: Lang }) {
   const words = AREAS[lang];
   const { today, year, areas, all, events } = load(prefecture);
   const cards = nextCards(all, today, "best");

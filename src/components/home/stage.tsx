@@ -78,7 +78,7 @@ function Rail({ lang, slides, turns: { active, playing, waiting, choose, toggle,
               aria-current={index === active || undefined}
               aria-label={[title, when, STATE_LABEL[state][lang]].join(lang === "ja" ? "、" : ", ")}
             >
-              <span className={styles.day}>
+              <span className={styles.short}>
                 <BigDate parts={parts} />
                 <Icon name={state} size={16} weight={2} />
               </span>

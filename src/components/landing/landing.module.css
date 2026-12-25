@@ -66,6 +66,7 @@ body:has(.landing) > header {
 
 body:has(.landing) > header > div:first-of-type {
   --ink: #fff;
+  --muted: #dce2ec;
   --surface: #0c1120;
   --sunk: rgb(255 255 255 / 18%);
   --line: rgb(255 255 255 / 50%);

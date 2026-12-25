@@ -29,11 +29,10 @@ export function DateRow({ event, lang, today, origins }: Props) {
       <Link href={eventPath(event, lang)} prefetch={false}>
         <BigDate parts={dateParts(event, lang)} />
         <span className={styles.name}>
-          <strong>
-            <TypeIcon type={event.type} size={18} /> {name}
-          </strong>
+          <strong>{name}</strong>
           {name !== original && <span lang="ja">{original}</span>}
           <span>
+            <TypeIcon type={event.type} size={16} />
             {lang === "ja" ? event.city_ja : event.city_en}
             {origin && typeof km === "number" && <Distance km={km} slot={origin.slot} name={origin.name} lang={lang} />}
           </span>

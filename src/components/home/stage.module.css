@@ -74,13 +74,13 @@
   font-weight: 600;
 }
 
-.day {
+.short {
   display: flex;
   align-items: flex-end;
   gap: 0.25rem;
 }
 
-.day svg {
+.short svg {
   flex: none;
 }
 

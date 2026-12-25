@@ -21,7 +21,7 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | 7 | 一般社団法人東北観光推進機構 · Tohoku Tourism Promotion Organization | Tourism promotion only, nothing said of apps | not counted | Not contacted |
 | 8 | 公益社団法人新潟県観光協会 · Niigata Prefectural Tourist Association | Tourism promotion only, by application | not counted | Not contacted |
 | 9 | 福井市 · City of Fukui | Not for sites that gather tourist information | not counted | Not contacted |
-| 10 | 青森ねぶた祭実行委員会事務局（公益社団法人青森観光コンベンション協会） · Aomori Nebuta Festival office (Aomori Tourism and Convention Association) | Rights in the floats belong to their makers | 1 | Not contacted |
+| 10 | 青森ねぶた祭実行委員会事務局（公益社団法人青森観光コンベンション協会） · Aomori Nebuta Festival office (Aomori Tourism and Convention Association) | Its page reserves the rights in the floats to their makers | not counted | Not contacted |
 | 11 | 兵庫県神社庁 · Hyogo Shrine Association | No licence stated | 383 | Not contacted |
 | 12 | 山車・だんじり悉皆調査（個人サイト） · Survey of floats and danjiri (personal site) | No licence stated | 8 | Not contacted |
 | 13 | ローカログ · Localog | No licence stated | 175 | Not contacted |
@@ -360,7 +360,7 @@ Photos are what most festivals lack, so these come first.
 
 - **What we would like:** A yes to show a few photos of the big floats of the Aomori Nebuta Festival, from Wikimedia Commons or from the office.
 - **Pages:** [photos on Commons](https://commons.wikimedia.org/wiki/Category:Aomori_Nebuta_Festival)
-- **Why not now:** Photos on Commons have an open licence from their photographers, but the office says that all rights in a float, copyright included, belong to the group that runs and makes it, and that a commercial use needs the yes of that group. The office lends its own photos only to promote the festival. We leave out the photos whose subject is a float, and show the dancers, the drums and the street, taken by visitors who gave an open licence. ([page read](https://www.nebuta.jp/download/input.php) on 25 December 2026)
+- **Why not now:** Photos on Commons have an open licence from their photographers, but the office says that all rights in a float, copyright included, belong to the group that runs and makes it, and that a commercial use needs the yes of that group. The office lends its own photos only to promote the festival. Its page says that the photos are for media such as travel magazines, not for commercial purposes. Until an answer comes, photos whose subject is a float stay out; only photos of the dancers, the drums and the street with an open licence may be used. ([page read](https://www.nebuta.jp/download/input.php) on 25 December 2026)
 - **Where to ask:** Office of the festival, by the contact on its page ([page](https://www.nebuta.jp/qa/))
 - **What we show:** Nothing.
 - **State:** Not contacted

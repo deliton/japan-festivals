@@ -1,0 +1,38 @@
+# Working in this repository
+
+These rules apply to every agent and person who changes this repository. The checks are described in [docs/quality-pipeline.md](docs/quality-pipeline.md).
+
+## Before every push
+
+```sh
+git commit ...
+scripts/verify.sh
+```
+
+It runs the same static checks as GitHub, on what your branch changed since `origin/main`, and prints one line per check. It installs its own pinned tools in `build/quality/` the first time. `scripts/verify.sh duplication` runs only one check; the names are in the docs.
+
+- Exit code 0 means every check your change needs ran and passed. Anything else means the branch is not ready.
+- `NOT RUN` appears only for Swift format and SwiftLint on a machine without a Mac or Docker. Push, and read the result on GitHub.
+- Run the tests of what you changed too: `npm run typecheck`, `npm test`, `npm run test:http`, `npm run test:data`.
+
+## Branches and pull requests
+
+- Branch names start with `feature/`, `bug/` or `hotfix/` (lowercase, digits, `.`, `_`, `-`). Nothing else, `claude/` included.
+- Every change goes through a pull request to `main`. Fill in every section of the template: Before, After, How, Verification, Not verified.
+- A pull request is ready only when **Quality gate** and **Branch name and PR description** are green on its newest commit.
+- Do not wait for a run to finish before you push the next change. A new push cancels the older run.
+
+## Code
+
+- No code comments, in any language, scripts and workflows included. Explanations go in the pull request or in `docs/`. This also means a rule cannot be switched off from inside a file.
+- A function stays at or under cyclomatic complexity 10, 40 lines and 5 parameters.
+- No duplicated block of 60 tokens and 6 lines.
+- No photo or video files. Keep a link with its author, page and licence. Vector drawings of our own are fine, and so are the app icons listed in `quality/config.json`.
+- Nothing private: no `private/` folder, no secret, no path of someone's own computer.
+- The `sources` and `facts` of a festival in `data/` name only sources with an open licence. Every photo and text says where it comes from and under which licence.
+
+## What never happens
+
+- Raising a limit, disabling a rule, adding an exception or `continue-on-error`, skipping or deleting a test, to make a check green. Fix the cause.
+- Merging with a red check and an explanation. If a check cannot pass for a reason outside the code, stop and ask, with the exact error.
+- Changing `quality/config.json`, the configuration files of the checks or the workflows unless the task asks for it. Such a change is named in the pull request's "How" section.

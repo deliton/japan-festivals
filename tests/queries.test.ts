@@ -3,8 +3,9 @@ import { describe, expect, it } from "vitest";
 import { openDatabase } from "@/lib/db";
 import { countEvents, eventDetail, indexableEvents, isIndexable, listEvents, mapEvents, nearEvents } from "@/lib/queries";
 import { distanceKm, score } from "@/lib/ranking";
-import { matchExpression, tokens } from "@/lib/search";
+import { tokens } from "@/lib/search";
 import type { EventSummary } from "@/lib/types";
+import { expectFound, expectSearchLikeScan } from "./expectations";
 
 const db = openDatabase("db/yoibi.sqlite");
 const TARUMI = { lat: 34.63, lon: 135.054 };
@@ -23,17 +24,11 @@ describe("search", () => {
     ["watatsumi", "海神社 盆踊り"],
     ["垂水 塩屋", "塩屋 盆踊り"],
   ])("finds %s", (query, name) => {
-    expect(named(query).map((event) => event.name_ja)).toContain(name);
+    expectFound(db, query, name);
   });
 
   it("agrees with a plain substring scan of the names", () => {
-    for (const word of ["祭", "盆", "だんじり", "夏祭り", "春日神社"]) {
-      const scan = db.prepare("SELECT id FROM event WHERE name_ja LIKE '%' || ? || '%'").all(word).map((row) => row.id);
-      const index = db.prepare("SELECT rowid AS id FROM event_search WHERE event_search MATCH ?");
-      const hits = index.all(`name : (${matchExpression(word)})`).map((row) => row.id);
-      expect(scan.length, word).toBeGreaterThan(0);
-      expect(hits, word).toEqual(expect.arrayContaining(scan));
-    }
+    expectSearchLikeScan(db, ["祭", "盆", "だんじり", "夏祭り", "春日神社"]);
   });
 
   it("does not break on odd input", () => {

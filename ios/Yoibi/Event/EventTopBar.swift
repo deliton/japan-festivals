@@ -1,7 +1,8 @@
 import SwiftUI
 
 struct EventTopBar: View {
-    static let height: CGFloat = 52
+    nonisolated static let height: CGFloat = 52
+    nonisolated static let pictureLabel: CGFloat = 24
     @Environment(\.language) private var language
     @Environment(\.accessibilityReduceMotion) private var reducesMotion
     let name: String

@@ -22,7 +22,8 @@ struct EventPage: View {
                 EventContent(detail: detail, picture: $picture, sheet: $sheet, show: show)
                     .onGeometryChange(for: Bool.self) { [statusBarHeight] area in
                         let page = area.frame(in: .global)
-                        return page.minY + page.width * 3 / 4 < statusBarHeight + EventTopBar.height
+                        let edge = statusBarHeight + EventTopBar.height + EventTopBar.pictureLabel
+                        return page.minY + page.width * 3 / 4 < edge
                     } action: {
                         isPastCover = $0
                     }
@@ -43,7 +44,7 @@ struct EventPage: View {
             statusBarHeight = $0
         }
         .overlay(alignment: .top) {
-            EventTopBar(name: name, isSolid: isPastCover) { dismiss() }
+            EventTopBar(name: name, isSolid: isPastCover && detail != nil) { dismiss() }
         }
         .task(id: model.snapshot, load)
         .onAppear { model.setNight(isNight, page: page) }

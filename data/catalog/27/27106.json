@@ -1308,10 +1308,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:11:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1325,10 +1325,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-11-27",
+     "end": "2027-11-27",
+     "month": 11,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1339,6 +1339,11 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/nishi/page/0000688656.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/nishi/cmsfiles/contents/0000652/652722/nishiku_kaze_202511.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1421,19 +1426,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -1447,6 +1452,11 @@
     {
      "source": "other",
      "url": "https://kirarakujo.com/info/%E3%81%84%E3%82%88%E3%81%84%E3%82%882026%E4%B9%9D%E6%9D%A1%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kirarakujo.com/info/2025%E5%B9%B4%E5%A4%8F%E6%9C%AC%E7%95%AA%E3%80%80%E4%B9%9D%E6%9D%A1%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1513,17 +1523,27 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "SATSUN:5:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-05-16",
+     "end": "2026-05-17",
      "month": 5,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1532,8 +1552,13 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "osaka-rose-festa",
      "url": "https://rosefesta.com/rosefesta/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-rose-festa",
+     "url": "https://rosefesta.com/2024test/rosefesta/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1560,6 +1585,16 @@
    "stability": "single_year",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": null,
      "end": null,
@@ -1573,7 +1608,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "osaka-rose-festa",
      "url": "https://rosefesta.com/news/vondance-festa2026/",
      "checked_on": "2026-12-25"
     }

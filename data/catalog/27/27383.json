@@ -179,7 +179,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-04-25",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "takemikumari-shrine",
@@ -189,6 +195,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/建水分神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/0529.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -209,10 +220,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "F:4:25:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -226,16 +237,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2024,
+     "day": "2024-04-25",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-04-25",
@@ -246,6 +262,11 @@
     {
      "source": "chihayaakasaka-village",
      "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1649.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/0529.pdf",
      "checked_on": "2026-12-25"
     }
    ]

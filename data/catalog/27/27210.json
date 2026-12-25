@@ -479,6 +479,16 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%83%BD%E3%81%8F%E3%82%89%E3%82%8F%E3%82%93%E3%81%8B%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirakata-city",
+     "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000048/48615/html/02.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirakata-city",
+     "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000050/50706/2407html/2408html/2409html/2409html/14.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -491,7 +501,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.city.hirakata.osaka.jp/0000050932.html",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -503,6 +513,16 @@
    "basis": "last_known_date",
    "stability": "unstable",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": null,
@@ -535,6 +555,16 @@
      "source": "hirakata-city",
      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000054/54237/260819.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirakata-city",
+     "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000050/50706/2407html/2408html/2409html/2409html/02.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirakata-city",
+     "url": "https://www.city.hirakata.osaka.jp/0000050932.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -547,17 +577,17 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.city.hirakata.osaka.jp/0000050233.html",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "city",
    "scale": "regional",
    "motif": "tanabata",
-   "rule": "M:7",
+   "rule": "F:7:4:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -571,10 +601,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-04",
+     "end": "2027-07-07",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -601,6 +631,11 @@
      "source": "localog",
      "url": "https://local-media.heteml.net/?p=51234",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirakata-city",
+     "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000051/51870/250704.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -620,7 +655,7 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "unstable",
@@ -629,14 +664,20 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 10,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-29",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hirakata-city",
@@ -646,6 +687,11 @@
     {
      "source": "hirakata-city",
      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000050/50897/5.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirakata-city",
+     "url": "https://www.city.hirakata.osaka.jp/0000052734.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1324,7 +1370,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -1347,6 +1393,11 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/?p=51235",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "mypl",
+     "url": "https://hirakata.mypl.net/event/00000474364/",
      "checked_on": "2026-12-25"
     }
    ]

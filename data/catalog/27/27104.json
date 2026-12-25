@@ -205,6 +205,23 @@
    "wikidata": null
   },
   {
+   "id": 271040028,
+   "registry": null,
+   "name_ja": "此花区民一休ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 271040029,
    "registry": null,
    "name_ja": "梅香東公園",
@@ -1097,6 +1114,62 @@
    ]
   },
   {
+   "id": 271040016,
+   "place": 271040028,
+   "name_ja": "おもいっきり四貫島",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/konohana/page/0000654633.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/konohana/cmsfiles/contents/0000658/658408/05.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 271040017,
    "place": 271040029,
    "name_ja": "梅香秋まつり",
@@ -1352,12 +1425,23 @@
      "end": "2027-10-24",
      "month": 10,
      "state": "uncertain",
-     "alternative_start": "2027-10-31",
-     "alternative_end": "2027-10-31",
+     "alternative_start": null,
+     "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-10-22",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-10-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
@@ -1367,6 +1451,16 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7matsuri.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R5kuminmaturi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
      "checked_on": "2026-12-25"
     }
    ]

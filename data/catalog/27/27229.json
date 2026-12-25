@@ -271,6 +271,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 272290019,
+   "registry": null,
+   "name_ja": "小楠公御墓所・参道・四條畷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27229",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -429,19 +446,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -450,6 +467,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30266649.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -470,19 +492,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -491,6 +513,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30352185.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -511,16 +538,16 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 7,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -532,6 +559,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30390471.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -552,19 +584,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -573,6 +605,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30352174.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -593,19 +630,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -614,6 +651,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30352197.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -634,17 +676,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -655,6 +697,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30390452.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -737,17 +784,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -758,6 +805,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28057048.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -778,17 +830,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -799,6 +851,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30390483.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -860,17 +917,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -881,6 +938,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30390511.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -901,17 +963,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -922,6 +984,11 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/483/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/30390468.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -974,6 +1041,62 @@
     {
      "source": "shonan-dayori",
      "url": "https://doi-kazuyoshi.com/news/686/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272290019,
+   "place": 272290019,
+   "name_ja": "四條畷楠公まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-29",
+     "end": "2026-03-29",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/68703",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shijonawate-city",
+     "url": "https://www.city.shijonawate.lg.jp/page/108473.html",
      "checked_on": "2026-12-25"
     }
    ]

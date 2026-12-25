@@ -475,6 +475,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/桜井神社_(堺市)",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/minzoku/koodori.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -596,10 +601,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -613,10 +618,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -643,6 +648,11 @@
     {
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r810/081030_04.files/1030_04.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/minami/kusei_kukoho/kouhouminami/index.files/2511minami.pdf",
      "checked_on": "2026-12-25"
     }
    ]

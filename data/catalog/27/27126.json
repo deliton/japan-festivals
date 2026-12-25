@@ -2458,11 +2458,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-12-12",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_12_01_12web.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/hirano/page/0000694902.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2483,23 +2494,39 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
      "month": 10,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-04",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
@@ -2509,6 +2536,11 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000660/660863/tirasi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/hirano/page/0000688561.html",
      "checked_on": "2026-12-25"
     }
    ]

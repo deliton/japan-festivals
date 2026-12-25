@@ -762,6 +762,16 @@
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/kanko/kohosakaievent/yoichi20250726.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -774,7 +784,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://sumiyoshitaisha.net/news/detail.php?seq=149",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -1176,17 +1186,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "ebisu",
-   "rule": "M:1",
+   "rule": "F:1:9:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-09",
+     "end": "2027-01-10",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1425,7 +1435,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://aguchi.jp/event/index.html",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -1434,7 +1444,7 @@
    "motif": "setsubun",
    "rule": "SETSU",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1442,7 +1452,7 @@
      "start": "2027-02-03",
      "end": "2027-02-03",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1453,6 +1463,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/開口神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aguchi-shrine",
+     "url": "https://aguchi.jp/event/index.html",
      "checked_on": "2026-12-25"
     }
    ]

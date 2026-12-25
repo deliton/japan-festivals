@@ -460,6 +460,40 @@
    "wikidata": null
   },
   {
+   "id": 272030038,
+   "registry": null,
+   "name_ja": "刀根山小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27203",
+   "address_ja": null,
+   "town_ja": "刀根山五丁目",
+   "town_en": "Toneyama 5",
+   "lat": 34.794694,
+   "lon": 135.452559,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272030039,
+   "registry": null,
+   "name_ja": "旧野田小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27203",
+   "address_ja": null,
+   "town_ja": "野田町",
+   "town_en": "Nodacho",
+   "lat": 34.754576,
+   "lon": 135.471365,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 272030040,
    "registry": null,
    "name_ja": "北条小学校",
@@ -1590,6 +1624,120 @@
    ]
   },
   {
+   "id": 272030016,
+   "place": 272030038,
+   "name_ja": "刀根山 夏フェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-20",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "toyonaka-city",
+     "url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272030017,
+   "place": 272030039,
+   "name_ja": "野田フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "toyonaka-city",
+     "url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 272030018,
    "place": 272030040,
    "name_ja": "北条小学校 ふれあい祭り",
@@ -2638,6 +2786,11 @@
     {
      "source": "other",
      "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000117764&page=ref_view",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyonaka-city",
+     "url": "https://www.city.toyonaka.osaka.jp/joho/kouhou/news_release/r7_04-09.files/250930haradayasakasinnji.pdf",
      "checked_on": "2026-12-25"
     }
    ]

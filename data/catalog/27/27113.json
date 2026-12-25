@@ -1751,6 +1751,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E9%87%8C%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-jinjacho",
+     "url": "https://www.osaka-jinjacho.jp/osaka_matsuri/osakashinai/06ichiyakanjosai.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2001,7 +2006,18 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-09-16",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-10-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
@@ -2026,6 +2042,16 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/nishiyodogawa/page/0000654441.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R5kuminmaturi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
      "checked_on": "2026-12-25"
     }
    ]

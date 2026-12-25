@@ -26,10 +26,11 @@ class Evidence:
     urls: list[str] = field(default_factory=list)
     stated_by: str | None = None
     listed: bool = False
+    since: int = 0
 
     @property
     def dated(self) -> list[Edition]:
-        return [edition for edition in self.editions if edition.state in HAPPENED]
+        return [edition for edition in self.editions if edition.state in HAPPENED and edition.year >= self.since]
 
     @property
     def last_year(self) -> int | None:
@@ -124,5 +125,9 @@ def pages_of(event: dict, editions: list[Edition], hosts: Hosts) -> list[str]:
 def evidence_of(event: dict, hosts: Hosts) -> Evidence:
     editions = editions_of(event, hosts)
     return Evidence(
-        editions, pages_of(event, editions, hosts), stated_by(event, hosts), is_listed(event, editions, hosts)
+        editions,
+        pages_of(event, editions, hosts),
+        stated_by(event, hosts),
+        is_listed(event, editions, hosts),
+        int(event.get("rule_since") or 0),
     )

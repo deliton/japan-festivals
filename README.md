@@ -17,7 +17,7 @@ The source of truth is a readable JSON file per municipality, in `data/`. The SQ
 
 There are two editions. The open one is this repository: festivals known only from openly licensed pages. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
 
-Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 41 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
+Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 45 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
 
 ## Getting started
 
@@ -125,7 +125,33 @@ SQLite's own tokenizers do not split Japanese, and iOS does not let an app count
 
 ## Measurements
 
-MEASUREMENTS
+Synthetic festivals with about 3 KB of text each, spread over all Japan; a release changes 500 dates. `npm run bench:history` and `npm run bench` repeat it, results in `bench/`.
+
+| | 8,500 festivals | 28,000 festivals |
+| --- | --- | --- |
+| Database, and as a download | 21.2 MB, 13.7 MB | 69.0 MB, 45.2 MB |
+| Building it | 3 s | 8 s |
+| Update file for 500 changed dates | 4 KB | 4 KB |
+| Update file for 200 new festivals | 0.31 MB | 0.31 MB |
+| History, database and download committed: growth per release | 13.6 MB | 44.6 MB |
+| History, readable files: growth per release | 0.3 MB | 0.5 MB |
+| Largest readable file, of 3,482 | 17 KB | 57 KB |
+
+Almost all of the growth comes from the compressed download. An earlier run showed that git packs successive uncompressed databases well, about 40 KB per release. They stay out because nobody can review one, two branches that change one cannot be merged, and GitHub refuses files over 100 MB.
+
+Typical times (median) on the machine that ran the bench, Node 22:
+
+| Query | 8,500 | 28,000 |
+| --- | --- | --- |
+| List of a month | 1.8 ms | 5.1 ms |
+| Best match within 20 km | 0.8 ms | 1.8 ms |
+| Best match, three places, all Japan | 3.3 ms | 13 ms |
+| Festivals per day of a month | 2.4 ms | 8.4 ms |
+| Map of all Japan | 22 ms | 93 ms |
+| Map of a region | 5.6 ms | 27 ms |
+| Search field | 5.9 ms | 20 ms |
+| Page of a festival | 1.6 ms | 2.9 ms |
+| Applying an update file and checking every row | 0.2 s | 0.8 s |
 
 ## Not verified
 

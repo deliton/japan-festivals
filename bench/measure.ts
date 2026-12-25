@@ -6,6 +6,7 @@ import { countDays } from "@/lib/days";
 import { mapEvents } from "@/lib/map";
 import { eventDetail, listEvents, metaValue } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
+import { suggest } from "@/lib/suggest";
 
 const FILES = [
   "private/db/yoibi.sqlite",
@@ -26,8 +27,9 @@ const QUERIES: Record<string, (db: DatabaseSync) => unknown> = {
   "map, Kansai, zoom 9": (db) => mapEvents(db, { west: 134.2, south: 34, east: 136.3, north: 35.4 }, 9, OCTOBER),
   "map, streets, zoom 15": (db) => mapEvents(db, { west: 134.96, south: 34.64, east: 135, north: 34.68 }, 15, {}),
   "search 祭, 30 rows": (db) => listEvents(db, { query: "祭" }, 30),
-  "search 三社神社": (db) => listEvents(db, { query: "三社神社" }, 30),
-  "event page": (db) => eventDetail(db, listEvents(db, { query: "三社神社" }, 1).items[0]!.id, "2027-10-05"),
+  "search 春日神社": (db) => listEvents(db, { query: "春日神社" }, 30),
+  "search field 神戸": (db) => suggest(db, "神戸", "2027-10-05"),
+  "event page": (db) => eventDetail(db, listEvents(db, { query: "春日神社" }, 1).items[0]!.id, "2027-10-05"),
 };
 
 function measure(db: DatabaseSync, run: (db: DatabaseSync) => unknown) {

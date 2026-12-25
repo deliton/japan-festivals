@@ -80,7 +80,7 @@ class OpenEditionTests(unittest.TestCase):
 
     def test_the_files_are_written_the_way_the_scripts_write_them(self):
         with tempfile.TemporaryDirectory() as folder:
-            tree.write_events(Path(folder), self.catalog)
+            tree.write_events(Path(folder), tree.read_tree(edition("open").data))
             for path in tree.town_files(edition("open").data, "catalog"):
                 self.assertEqual(
                     path.read_text("utf-8"), tree.town_file(Path(folder), "catalog", path.stem).read_text("utf-8")
@@ -174,6 +174,20 @@ class TreeTests(unittest.TestCase):
             tree.with_copy(picture | {"changes": "明るく"}, "27", size)["changes"], "明るく, 縮小 / Resized"
         )
         self.assertEqual(tree.with_copy(picture, "27", None), picture)
+
+    def test_an_english_name_fills_only_what_is_empty(self):
+        with tempfile.TemporaryDirectory() as folder:
+            names = {"1": {"name_en": "Tenjin Matsuri", "wikidata": "Q5"}}
+            tree.write_json(Path(folder) / "names_en.json", names)
+            events = [{"id": 1, "name_en": None}, {"id": 1, "name_en": "Of the page"}, {"id": 2, "name_en": None}]
+            named = tree.with_names(Path(folder), events)
+        self.assertEqual([event["name_en"] for event in named], ["Tenjin Matsuri", "Of the page", None])
+        self.assertEqual([event.get("wikidata") for event in named], ["Q5", "Q5", None])
+
+    def test_every_english_name_belongs_to_a_festival_of_the_catalogue(self):
+        data = edition("open").data
+        names = tree.read_json(data / "names_en.json")
+        self.assertLessEqual(set(names), {str(event["id"]) for event in tree.read_rows(data)["events"]})
 
     def test_one_changed_date_is_one_changed_line(self):
         catalog = tree.read_tree(edition("open", SAMPLE).data)

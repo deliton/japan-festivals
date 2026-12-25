@@ -801,9 +801,9 @@ Owners whose rules already allow the use with a credit.
 
 #### 80. 岸和田市 · City of Kishiwada
 
-- **What we would like:** Danjiri photos of its photo bank, from 2018 to 2026.
+- **What we would like:** More photos of its photo bank: danjiri from 2018 to 2026.
 - **Pages:** [danjiri, October 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0810danjiri.html), [danjiri, September 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0809danjiri.html)
-- **What its rule allows:** No request is needed for a use that promotes the city, by companies too, with the credit 「写真提供：岸和田市」. The photos may not be sold, passed on or rented to others, and no person may be cut out of them. Downloading one accepts the rules. We do not use them yet. ([page read](https://www.city.kishiwada.lg.jp/site/photo-bank/) on 25 December 2026)
+- **What its rule allows:** No request is needed for a use that promotes the city, by companies too, with the credit 「写真提供：岸和田市」. The photos may not be sold, passed on or rented to others, and no person may be cut out of them. Whoever downloads one accepts the rules, and the project did on 25 December 2026. We show 18 photos of the 8 danjiri festivals from the page of the city. Because they may not be passed on, no copy is in this repository. ([page read](https://www.city.kishiwada.lg.jp/site/photo-bank/) on 25 December 2026)
 - **Where to ask:** To confirm that an app with ads and a paid version fits: Public Relations Division ([page](https://www.city.kishiwada.lg.jp/form/detail.php?sec_sec1=3&lif_id=60166))
-- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **What we show:** Photos, with the credit the owner asks for.
 - **State:** No request needed

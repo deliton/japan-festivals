@@ -7,6 +7,7 @@ The [PolyForm Strict License](LICENSE) covers the code, the design and the parts
 | Where | What | Source | Terms |
 | --- | --- | --- | --- |
 | `data/geo/towns.csv` and `data/geo/27/towns.csv`; in the database, `place.town_ja`, `place.town_en`, and `lat` and `lon` where `position_source` is `geolonia` | Representative points and romanised names of towns in Kobe, Akashi and Osaka Prefecture, cut from the national file | [Geolonia 住所データ](https://github.com/geolonia/japanese-addresses), made from 位置参照情報 (国土交通省) and 郵便番号データ (日本郵便) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `data/names_en.json`; in the database, `event.name_en` and `wikidata_id` of those festivals | English names of festivals | [Wikidata](https://www.wikidata.org/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `data/geo/wikidata.json` and `data/geo/27/wikidata.json`; in the database, `place.name_reading`, `place.name_en`, `wikidata_id`, and `lat` and `lon` where `position_source` is `wikidata` | Positions, readings and English names of shrines and venues | [Wikidata](https://www.wikidata.org/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Festivals with the source `kobe-city` in `data/catalog/28/`, their copy in `tests/sample/` and the same rows in the database built from them | Names, places, dates and rules, read from City of Kobe pages and processed | [神戸市ウェブサイト](https://www.city.kobe.lg.jp/), the page linked in each event | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under the [site's terms](https://www.city.kobe.lg.jp/documents/19135/20170630041802-1.pdf) |
 | Festivals with the source `osaka-city` in `data/catalog/27/` and the same rows in the database | Names, places, dates and rules, read from City of Osaka pages and processed | [大阪市ホームページ](https://www.city.osaka.lg.jp/), the page linked in each event | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under the [site's terms](https://www.city.osaka.lg.jp/main/site_policy/0000000124.html) |
@@ -23,6 +24,8 @@ The other festivals rest on sources that reserve their rights or state no terms.
 `public/photos/` holds copies of photos and prints from Wikimedia Commons, made smaller and saved as WebP. Each belongs to its author and keeps its own licence, a Creative Commons one or the public domain. The licence of the code does not cover them.
 
 A copy is called `<prefecture>/<id>-<width>.webp`. The row with that `id` in `data/media/images/<prefecture>/` names the author, the licence with its link and the page on Commons, and the website shows the same credit on the page of each festival and in the list of photos.
+
+The photos of [フォトバンクきしわだ](https://www.city.kishiwada.lg.jp/site/photo-bank/) belong to the city of Kishiwada, which allows their use to promote the city, with the credit 写真提供：岸和田市. They may not be sold or passed on, and no person may be cut out of them. This repository holds only their addresses, and the pages load them from the city's website.
 
 ## Packages
 

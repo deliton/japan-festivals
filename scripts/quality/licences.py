@@ -32,12 +32,22 @@ def missing(item: dict, fields: tuple[str, ...]) -> list[str]:
     return [field for field in fields if not item.get(field)]
 
 
+def follows_terms(image: dict, terms: dict | None) -> bool:
+    if not terms or image.get("clearance") != "site_terms":
+        return False
+    return (
+        image["page_url"].startswith(terms["pages"])
+        and image["url"].startswith(terms["files"])
+        and image.get("credit_line") == terms["credit"]
+    )
+
+
 def site_errors(image: dict, sources: dict[str, dict]) -> list[str]:
     owners = {owner_of(image.get(field), sources) for field in ("page_url", "url")}
     return [
         f"it comes from {owner}, where only the name, the date and the place may be used"
         for owner in sorted(owners - {None})
-        if use_of(owner, sources) == "facts_only"
+        if use_of(owner, sources) == "facts_only" and not follows_terms(image, sources[owner].get("photos"))
     ]
 
 

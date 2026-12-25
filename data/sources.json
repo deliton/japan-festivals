@@ -14,7 +14,7 @@
   "wikipedia": {"match": "wikipedia.org", "name_ja": "ウィキペディア", "name_en": "Wikipedia", "terms": "CC-BY-SA-4.0", "use": "open", "attribution": "Wikipedia"},
   "osaka-city": {"official": true, "match": "www.city.osaka.lg.jp", "name_ja": "大阪市ホームページ", "name_en": "City of Osaka website", "terms": "CC-BY-4.0", "use": "open", "attribution": "大阪市ホームページ（大阪市）を加工して作成"},
   "sakai-city": {"official": true, "match": "www.city.sakai.lg.jp", "name_ja": "堺市ホームページ", "name_en": "City of Sakai website", "terms": "reserved", "use": "facts_only", "attribution": null},
-  "kishiwada-city": {"official": true, "match": "city.kishiwada.lg.jp", "name_ja": "岸和田市ホームページ", "name_en": "City of Kishiwada website", "terms": "reserved", "use": "facts_only", "attribution": null},
+  "kishiwada-city": {"official": true, "match": "city.kishiwada.lg.jp", "name_ja": "岸和田市ホームページ", "name_en": "City of Kishiwada website", "terms": "reserved", "use": "facts_only", "attribution": null, "photos": {"pages": "https://www.city.kishiwada.lg.jp/site/photo-bank/", "files": "https://www.city.kishiwada.lg.jp/uploaded/image/", "credit": "写真提供：岸和田市", "accepted_on": "2026-12-25"}},
   "minoh-city": {"official": true, "match": "city.minoh.lg.jp", "name_ja": "箕面市ホームページ", "name_en": "City of Minoh website", "terms": "reserved", "use": "facts_only", "attribution": null},
   "yao-city": {"official": true, "match": "city.yao.osaka.jp", "name_ja": "八尾市ホームページ", "name_en": "City of Yao website", "terms": "reserved", "use": "facts_only", "attribution": null},
   "kashiwara-city": {"official": true, "match": "city.kashiwara.lg.jp", "name_ja": "柏原市ホームページ", "name_en": "City of Kashiwara website", "terms": "reserved", "use": "facts_only", "attribution": null},

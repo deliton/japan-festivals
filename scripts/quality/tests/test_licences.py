@@ -157,6 +157,25 @@ class FestivalTests(unittest.TestCase):
 
 
 class PhotoAndTextTests(unittest.TestCase):
+    def test_a_photo_bank_opens_only_for_its_own_photos_with_its_credit(self):
+        terms = {"pages": "https://shrine.jp/bank/", "files": "https://shrine.jp/image/", "credit": "写真提供：神社"}
+        sources = SOURCES | {"shrine": SHRINE | {"photos": terms | {"accepted_on": "2026-12-25"}}}
+        photo = PHOTO | {"clearance": "site_terms", "note": "seen", "credit_line": terms["credit"]}
+        photo |= {"page_url": "https://shrine.jp/bank/a.html#1", "url": "https://shrine.jp/image/1.jpg"}
+        self.assertEqual(source_errors(sources, CONFIG), [])
+        self.assertEqual(image_errors([photo], sources, CONFIG), [])
+        self.assertEqual(len(image_errors([photo], SOURCES, CONFIG)), 1)
+        for change in (
+            {"credit_line": None},
+            {"page_url": "https://shrine.jp/news/a.html"},
+            {"url": "https://shrine.jp/news/1.jpg"},
+            {"clearance": "licence"},
+        ):
+            self.assertEqual(len(image_errors([photo | change], sources, CONFIG)), 1, change)
+        for change in ({"credit": ""}, {"pages": "https://city.jp/bank/"}, {"files": "https://shrine.jp/image"}):
+            broken = {"shrine": SHRINE | {"photos": sources["shrine"]["photos"] | change}}
+            self.assertEqual(len(source_errors(broken, CONFIG)), 1, change)
+
     def test_photos(self):
         waiting = {"id": 2, "clearance": None, "note": "no author"}
         self.assertEqual(image_errors([PHOTO, waiting], SOURCES, CONFIG), [])

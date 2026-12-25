@@ -7,6 +7,7 @@ They are not covered by the [licence of the code](../../LICENSE). Each belongs t
 - `27/271270001-640.webp` is for cards and phones, `27/271270001-1280.webp` for the gallery: prefecture, `id` of the row, width. A photo that was smaller keeps its own size, under the same names.
 - They were made smaller and saved as WebP. Nothing was cropped.
 - `python3 scripts/media/copies.py 27` makes them, and `scripts/quality/photos.py` refuses a file with no row, with no open licence, made from another page than its row credits, of another size than the list says, damaged, or over 300 KB. A picture too heavy for that limit is made narrower than its name says. Do not save a file here by hand.
+- One photo weighs about 230 KB in its two sizes. At 300 MB in all, photos of places keep only the small size.
 - A photo whose terms do not let us pass on a copy never comes here. Its row keeps the address on the site of its owner.
 
 ## When an owner asks us to take one out

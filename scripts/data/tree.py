@@ -1,0 +1,80 @@
+from __future__ import annotations
+
+import json
+from collections import defaultdict
+from pathlib import Path
+
+TOWN_TABLES = ("places", "events")
+
+
+def read_json(path: Path, default=None):
+    if default is not None and not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path: Path, content) -> bool:
+    text = json.dumps(content, ensure_ascii=False, indent=1) + "\n"
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+    return True
+
+
+def town_file(data: Path, kind: str, code: str) -> Path:
+    return data / kind / code[:2] / f"{code}.json"
+
+
+def town_files(data: Path, kind: str) -> list[Path]:
+    return sorted((data / kind).glob("[0-9][0-9]/[0-9]*.json"))
+
+
+def by_id(rows: list[dict]) -> list[dict]:
+    return sorted(rows, key=lambda row: row["id"])
+
+
+def read_rows(data: Path) -> dict[str, list[dict]]:
+    towns = [read_json(path) for path in town_files(data, "catalog")]
+    tables = {table: [row for town in towns for row in town[table]] for table in TOWN_TABLES}
+    tables["images"] = [image for path in town_files(data, "media/images") for image in read_json(path)]
+    for table, rows in tables.items():
+        if len(rows) != len({row["id"] for row in rows}):
+            raise ValueError(f"an id is used twice in {table}")
+    return tables
+
+
+def read_texts(data: Path) -> dict[str, list[dict]]:
+    texts: dict[str, list[dict]] = {}
+    for path in town_files(data, "media/texts"):
+        town = read_json(path)
+        if twice := sorted(texts.keys() & town.keys()):
+            raise ValueError(f"texts of an event are in two files: {twice[:5]}")
+        texts |= town
+    return texts
+
+
+def read_tree(*folders: Path) -> dict:
+    found: dict[str, dict[int, dict]] = {table: {} for table in (*TOWN_TABLES, "images")}
+    texts: dict[str, list[dict]] = {}
+    for data in folders:
+        for table, rows in read_rows(data).items():
+            found[table] |= {row["id"]: row for row in rows}
+        texts |= read_texts(data)
+    catalog = {table: by_id(list(rows.values())) for table, rows in found.items()}
+    for event in catalog["events"]:
+        if str(event["id"]) in texts:
+            event["texts"] = texts.pop(str(event["id"]))
+    if texts:
+        raise ValueError(f"texts for unknown events: {sorted(texts)[:5]}")
+    return catalog
+
+
+def write_events(data: Path, catalog: dict) -> list[Path]:
+    town_of = {place["id"]: place["municipality"] for place in catalog["places"]}
+    towns: dict[str, dict] = defaultdict(lambda: {table: [] for table in TOWN_TABLES})
+    for place in by_id(catalog["places"]):
+        towns[place["municipality"]]["places"].append(place)
+    for event in by_id(catalog["events"]):
+        towns[town_of[event["place"]]]["events"].append({key: value for key, value in event.items() if key != "texts"})
+    return [path for code, town in sorted(towns.items()) if write_json(path := town_file(data, "catalog", code), town)]

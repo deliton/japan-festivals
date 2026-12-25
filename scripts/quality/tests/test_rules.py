@@ -8,12 +8,12 @@ from comments import (
     hash_comments,
     python_comments,
     sql_comments,
-    swift_switches,
+    switches,
     yaml_comments,
 )
 from licences import data_errors, event_errors, image_errors, source_errors, text_errors
+from repository import ignored_errors, path_errors, private_errors, swift_errors, switch_errors
 from repository import image_errors as image_file_errors
-from repository import path_errors, private_errors, swift_errors, switch_errors
 from settings import load
 
 CONFIG = load()
@@ -46,13 +46,22 @@ class CommentTests(unittest.TestCase):
         self.assertEqual(sql_comments("SELECT '--no';\n-- yes\n/* yes */"), [2, 3])
         self.assertEqual(css_comments('a { content: "/*"; }\n/* yes */'), [2])
 
-    def test_swift_rules_cannot_be_switched_off(self):
-        self.assertEqual(swift_switches("let a = 1\n" + "//" + " swiftlint:disable all\n"), [2])
+    def test_rules_cannot_be_switched_off(self):
+        for mark in (
+            "swiftlint:disable all",
+            "oxlint-disable",
+            "eslint-disable-next-line",
+            "@ts-ignore",
+            "prettier-ignore",
+        ):
+            self.assertEqual(switches(f"let a = 1\n// {mark}\n"), [2], mark)
 
     def test_names_the_file_and_the_line(self):
         with tempfile.TemporaryDirectory() as folder:
             Path(folder, "a.py").write_text("a = 1\n# b\n", encoding="utf-8")
-            self.assertEqual(comment_errors(["a.py"], Path(folder)), ["a.py:2: code comment"])
+            self.assertEqual(
+                comment_errors(["a.py"], Path(folder)), ["a.py:2: code comment, or a mark that switches a check off"]
+            )
 
 
 class RepositoryTests(unittest.TestCase):
@@ -75,6 +84,10 @@ class RepositoryTests(unittest.TestCase):
             "ios/.swift-format",
         ]
         self.assertEqual(len(switch_errors([*wrong, ".swiftlint.yml", "ruff.toml"])), len(wrong))
+
+    def test_a_tracked_file_is_not_ignored(self):
+        self.assertEqual(ignored_errors(""), [])
+        self.assertEqual(len(ignored_errors("scripts/data/x.py\0src/a.ts\0")), 2)
 
     def test_swift_lives_where_the_checks_look(self):
         self.assertEqual(len(swift_errors(["ios/A.swift", "tools/B.swift"])), 1)

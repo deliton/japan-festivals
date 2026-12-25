@@ -78,6 +78,26 @@ jobs:
           persist-credentials: false
       - run: scripts/verify.sh duplication
 
+  website:
+    name: Website lint
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Node 22
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: "22"
+          cache: npm
+      - run: scripts/verify.sh website
+
   swift-format:
     name: Swift format
     needs: changes
@@ -157,7 +177,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm ci
-      - run: npm run typecheck
       - run: npm test
       - run: npm run test:http
 
@@ -170,6 +189,7 @@ jobs:
       - repository
       - secrets
       - duplication
+      - website
       - swift-format
       - swift-lint
       - swift-complexity

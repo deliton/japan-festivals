@@ -3,13 +3,23 @@ import sys
 from fnmatch import fnmatchcase
 from pathlib import Path
 
-from settings import ROOT, load, tracked_files
+from settings import ROOT, git, load, tracked_files
 
 PRIVATE_NAMES = re.compile(r"(^|/)(private|\.env(?!\.example$)[^/]*)(/|$)|\.(p12|p8|mobileprovision|pem|key)$")
 LOCAL_PATHS = re.compile(
     r"(?:file://|(?<![\w.~/:@-]))/(?:(?:Users|home)/[A-Za-z0-9._-]+/|root/)|(?<![\w.~/:@-])/mnt/project-files"
 )
-CHECK_SETTINGS = (".swiftlint.yml", ".swift-format", ".shellcheckrc", "ruff.toml", ".jscpd.json")
+CHECK_SETTINGS = (
+    ".swiftlint.yml",
+    ".swift-format",
+    ".shellcheckrc",
+    "ruff.toml",
+    ".jscpd.json",
+    ".oxlintrc.json",
+    ".prettierrc.json",
+    ".prettierignore",
+    "knip.json",
+)
 SWITCHES = (
     *CHECK_SETTINGS,
     ".ruff.toml",
@@ -17,6 +27,8 @@ SWITCHES = (
     ".gitleaks.toml",
     ".gitleaksignore",
     ".swift-format-ignore",
+    ".ignore",
+    ".eslintignore",
 )
 SWIFT_FOLDER = "ios/"
 
@@ -41,6 +53,11 @@ def switch_errors(files: list[str]) -> list[str]:
         for name in files
         if Path(name).name in SWITCHES and name not in CHECK_SETTINGS
     ]
+
+
+def ignored_errors(ignored: str) -> list[str]:
+    names = [name for name in ignored.split("\0") if name]
+    return [f"{name}: in the repository and in a .gitignore, so some checks would skip it" for name in names]
 
 
 def swift_errors(files: list[str]) -> list[str]:
@@ -68,6 +85,7 @@ def main() -> int:
     readable = [name for name in files if not name.startswith("scripts/quality/")]
     errors = private_errors(files) + image_errors(files, load()) + path_errors(readable)
     errors += switch_errors(files) + swift_errors(files)
+    errors += ignored_errors(git("ls-files", "--cached", "--ignored", "--exclude-standard", "-z"))
     for error in errors:
         print(f"error: {error}", file=sys.stderr)
     if not errors:

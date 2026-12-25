@@ -3,9 +3,9 @@ from __future__ import annotations
 import copy
 import json
 import sys
+from itertools import pairwise
 from pathlib import Path
 
-import context
 import build_db
 import delta
 
@@ -18,9 +18,16 @@ def second(catalog: dict) -> dict:
     changed = copy.deepcopy(catalog)
     confirmed = event_named(changed, "塩屋 盆踊り")
     confirmed["occurrences"][0]["state"] = "confirmed"
-    confirmed["texts"] = [{
-        "lang": "ja", "about": "試験用の文章です。", "history": None, "history_subject": None, "licence": "test",
-    }]
+    confirmed["texts"] = [
+        {
+            "lang": "ja",
+            "about": "試験用の文章です。",
+            "history": None,
+            "history_subject": None,
+            "origin": "own",
+            "licence": "own",
+        }
+    ]
     event_named(changed, "真陽盆おどり大会")["occurrences"][0]["state"] = "cancelled"
     return changed
 
@@ -37,14 +44,14 @@ def third(catalog: dict) -> dict:
 
 
 def make(folder: Path) -> None:
-    catalog, reference = build_db.load(context.ROOT, "open")
+    catalog, reference = build_db.load("open")
     databases = []
     for version, content in enumerate((catalog, second(catalog), third(catalog)), start=1):
         databases.append(folder / f"v{version}.sqlite")
-        build_db.build(content, reference, databases[-1], version)
-    for index, database in enumerate(databases):
-        manifest = delta.publish(database, folder / "data", databases[index - 1] if index else None)
-    print(json.dumps(manifest))
+        build_db.build(content, reference, databases[-1])
+    steps = [delta.write_delta(old, new, folder / "deltas") for old, new in pairwise(databases)]
+    manifest = delta.manifest_of(databases[-1], steps, folder / "data") | {"base_url": "/data/"}
+    (folder / "data" / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
 
 
 if __name__ == "__main__":

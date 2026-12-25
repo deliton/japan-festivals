@@ -7,7 +7,7 @@ app="$PWD/build/app/Build/Products/Release-iphonesimulator/Yoibi.app"
 find_device() {
     xcrun simctl list devices available --json | python3 -c 'import json,sys
 d=json.load(sys.stdin)["devices"]
-c=[(k,x["udid"]) for k,v in d.items() for x in v if x["name"]==sys.argv[1] and "iOS-18" in k]
+c=[(k,x["udid"]) for k,v in d.items() for x in v if x["name"] in sys.argv[1].split("|") and "iOS" in k]
 print(sorted(c)[-1][1] if c else "")' "$1"
 }
 
@@ -34,7 +34,7 @@ film() {
     kill "$log" || true
 }
 
-pro="$(find_device "iPhone 16 Pro")"
+pro="$(find_device "iPhone 16 Pro|iPhone 17 Pro")"
 ready "$pro"
 film "$pro" warm testEnglish grant
 film "$pro" full testFull grant

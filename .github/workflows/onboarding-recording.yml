@@ -2,27 +2,33 @@ name: Onboarding recording
 
 on:
   push:
-    branches: [feature/onboarding-recording]
+    branches: [feature/onboarding-recording-b]
 
 permissions:
   contents: read
 
 concurrency:
-  group: onboarding-recording
+  group: onboarding-recording-b
   cancel-in-progress: true
-
-env:
-  DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
 
 jobs:
   record:
-    runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { image: macos-26, xcode: "" }
+          - { image: macos-14, xcode: /Applications/Xcode_16.2.app/Contents/Developer }
+    runs-on: ${{ matrix.image }}
     timeout-minutes: 45
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - if: matrix.xcode
+        run: echo "DEVELOPER_DIR=${{ matrix.xcode }}" >> "$GITHUB_ENV"
+      - run: xcodebuild -version && xcrun simctl list devices available
       - name: Lint
         run: |
           swift format --version
@@ -35,10 +41,10 @@ jobs:
         run: |
           mkdir -p build
           xcodebuild build-for-testing -project tour/Tour.xcodeproj -scheme Tour -destination "generic/platform=iOS Simulator" \
-            -derivedDataPath build/tour ARCHS=x86_64 >build/tour.log 2>&1 &
+            -derivedDataPath build/tour ARCHS=arm64 >build/tour.log 2>&1 &
           tour=$!
           xcodebuild build -project ios/Yoibi.xcodeproj -scheme Yoibi -configuration Release \
-            -destination "generic/platform=iOS Simulator" -derivedDataPath build/app ARCHS=x86_64 CODE_SIGNING_ALLOWED=NO \
+            -destination "generic/platform=iOS Simulator" -derivedDataPath build/app ARCHS=arm64 CODE_SIGNING_ALLOWED=NO \
             YOIBI_DATABASE="$PWD/ios/build/sample.sqlite" >build/app.log 2>&1 || { grep -E "error: " build/app.log | sort -u | head -80; exit 1; }
           wait "$tour" || { grep -E "error: " build/tour.log | sort -u | head; tail -20 build/tour.log; exit 1; }
       - name: Record
@@ -46,6 +52,6 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: recording
+          name: recording-${{ matrix.image }}
           path: build/out
           retention-days: 7

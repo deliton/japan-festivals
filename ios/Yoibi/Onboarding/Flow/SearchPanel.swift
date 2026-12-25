@@ -27,10 +27,17 @@ struct SearchPanel: View {
         .background(Color.ground.ignoresSafeArea())
         .onAppear { isTyping = true }
         .task(id: text) {
+            expect()
             let found = await model.matches(text, in: language)
             guard !Task.isCancelled else { return }
             answer = found
         }
+    }
+
+    private func expect() {
+        guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
+        if case .found(let places) = answer, !places.isEmpty { return }
+        answer = .searching
     }
 
     private var title: String {
@@ -45,6 +52,9 @@ struct SearchPanel: View {
         switch answer {
         case .none:
             Text(language("駅・市区町村・郵便番号", "Station, city or postcode"))
+                .font(.subheadline).foregroundStyle(Color.inkSecondary)
+        case .searching:
+            Text(language("探しています", "Searching"))
                 .font(.subheadline).foregroundStyle(Color.inkSecondary)
         case .failed:
             Text(language("検索できませんでした。接続を確認してください。", "Search is not available. Check your connection."))

@@ -7,6 +7,7 @@ import YoibiCore
 final class OnboardingModel {
     enum Answer {
         case none
+        case searching
         case failed
         case found([PlaceResult])
     }
@@ -19,6 +20,8 @@ final class OnboardingModel {
 
     private static let crossing = 1.1
     private static let pause = Duration.milliseconds(300)
+    private static let searchLimit = Duration.seconds(8)
+    private static let locationLimit = 12.0
 
     private(set) var hasCrossed = false
     private(set) var places: [PlaceSlot: PlaceResult] = [:]
@@ -33,6 +36,7 @@ final class OnboardingModel {
 
     @ObservationIgnored var clock = SceneClock()
     @ObservationIgnored var scale = 1.0
+    @ObservationIgnored var townDrop = 0.0
     @ObservationIgnored var wasAway = false
     @ObservationIgnored var isStill = false
     @ObservationIgnored var startCentre = CGPoint(x: 195, y: 768)
@@ -56,7 +60,7 @@ final class OnboardingModel {
         guard !hasCrossed else { return }
         crossed = clock.now
         townState.arrival = crossed + Self.crossing
-        town = TownState.show(arrival: townState.arrival, origin: onStage(startCentre))
+        town = TownState.show(arrival: townState.arrival, origin: inTown(startCentre))
         animate(.timingCurve(0.5, 0, 0.15, 1, duration: 0.62)) {
             fly(for: 2.2)
             hasCrossed = true
@@ -73,7 +77,12 @@ final class OnboardingModel {
         }
         locating = Task {
             do {
-                let found = try await services.locator.currentPlace(language: language)
+                let started = clock.now
+                let found = try await Deadline.answer {
+                    try await self.services.locator.currentPlace(language: language)
+                } until: {
+                    await self.waitOnStage(from: started)
+                }
                 guard !Task.isCancelled else { return }
                 choose(found, for: .home)
             } catch {
@@ -103,7 +112,12 @@ final class OnboardingModel {
         guard !query.isEmpty else { return .none }
         do {
             try await Task.sleep(for: Self.pause)
-            return .found(try await services.places.places(matching: query, language: language))
+            let found = try await Deadline.answer {
+                try await self.services.places.places(matching: query, language: language)
+            } until: {
+                try? await Task.sleep(for: Self.searchLimit)
+            }
+            return .found(found)
         } catch {
             return .failed
         }
@@ -171,8 +185,14 @@ final class OnboardingModel {
         }
     }
 
-    private func onStage(_ point: CGPoint) -> CGPoint {
-        CGPoint(x: point.x / scale, y: point.y / scale)
+    private func waitOnStage(from start: Double) async {
+        while !Task.isCancelled, clock.now - start < Self.locationLimit {
+            try? await Task.sleep(for: .milliseconds(500))
+        }
+    }
+
+    private func inTown(_ point: CGPoint) -> CGPoint {
+        CGPoint(x: point.x / scale, y: point.y / scale - townDrop)
     }
 
     private func celebrate(_ slot: PlaceSlot) {
@@ -185,7 +205,7 @@ final class OnboardingModel {
             .init(start: now + TownState.spark + 0.12, origin: origin, goal: TownState.foxStops[index])
         )
         fly(for: TownState.spark * 1.4 + 0.1)
-        let row = rowCentres[slot].map(onStage) ?? CGPoint(x: 42, y: 300)
+        let row = rowCentres[slot].map(inTown) ?? CGPoint(x: 42, y: 300)
         comets = comets.suffix(3) + [Comet(start: now, place: index, origin: row)]
         let colours: [ShellColours] = [.coral, .sky, .gold]
         let spot = Spot(TownState.sky.x, TownState.sky.y, 27)

@@ -55,6 +55,7 @@ final class Tour: XCTestCase {
         rest(3.5)
         let hit = app.scrollViews.buttons.firstMatch
         guard hit.waitForExistence(timeout: 10) else {
+            NSLog("METER search gave up %d", app.staticTexts["検索できませんでした。接続を確認してください。"].exists ? 1 : 0)
             XCTFail("no result for \(text)\n\(app.debugDescription)")
             press("キャンセル")
             return
@@ -71,7 +72,11 @@ final class Tour: XCTestCase {
         press("はじめる")
         rest(4)
         press("現在地を使う")
-        rest(7)
+        rest(1)
+        let asking = app.buttons["現在地を確認しています"].firstMatch
+        let isAnswered = asking.waitForNonExistence(timeout: 16)
+        NSLog("METER location %@", isAnswered ? "answered or gave up" : "silent")
+        rest(4)
         find(2, "三ノ宮駅")
         press("場所2の名前を変更")
         rest(1.5)

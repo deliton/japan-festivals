@@ -23,9 +23,9 @@ film() {
     xcrun simctl uninstall "$device" "$bundle" || true
     xcrun simctl install "$device" "$app"
     xcrun simctl privacy "$device" "$access" location "$bundle"
-    xcrun simctl spawn "$device" log stream --style compact --predicate 'eventMessage CONTAINS "METER"' >"$out/log-$name.txt" 2>/dev/null &
+    xcrun simctl spawn "$device" log stream --style compact --predicate 'eventMessage BEGINSWITH "METER "' >"$out/log-$name.txt" 2>/dev/null &
     local log=$!
-    xcrun simctl io "$device" recordVideo --codec h264 --force "$out/$name.mp4" 2>/dev/null &
+    xcrun simctl io "$device" recordVideo --codec hevc --force "$out/$name.mp4" 2>/dev/null &
     local video=$!
     xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination "id=$device" \
         -derivedDataPath build/tour -only-testing "Tour/Tour/$test" >"$out/test-$name.txt" 2>&1

@@ -34,7 +34,7 @@ struct HeroView: View {
 
     private func ignite(at location: CGPoint) {
         guard !isStill else { return }
-        let hidden = model.hasCrossed ? 0 : model.festivalCrop
+        let hidden = model.hasCrossed ? -model.townDrop : model.festivalCrop
         model.ignite(at: CGPoint(x: location.x / scale, y: location.y / scale + hidden))
     }
 
@@ -53,9 +53,9 @@ struct HeroView: View {
     }
 
     private func stillScene(hasCrossed: Bool) -> some View {
-        let crop = model.festivalCrop
+        let drop = hasCrossed ? model.townDrop : -model.festivalCrop
         return Canvas(opaque: true) { context, size in
-            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: crop, in: stage(context, size))
+            HeroPainter.drawStill(hasCrossed: hasCrossed, lowered: drop, in: stage(context, size))
         }
     }
 

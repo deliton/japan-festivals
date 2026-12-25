@@ -1,21 +1,21 @@
 import type { Lang } from "@/lib/dates";
-import type { Motif } from "../art/motifs";
-import { Cover } from "../event/cover";
+import type { Art } from "../art/covers";
+import { Picture } from "../event/cover";
 import ui from "../ui/ui.module.css";
 import styles from "./calendar.module.css";
 import { CALENDAR, fullMonth, MONTH_SIGN } from "./copy";
 
-const MOTIFS: readonly Motif[] = [
+const PICTURES: readonly Art[] = [
   "fire",
   "setsubun",
-  "kagura",
+  "shide",
   "lion_dance",
   "mikoshi",
   "summer_night",
   "fireworks",
   "bon_dance",
   "lantern",
-  "danjiri",
+  "lattice",
   "ebisu",
   "general",
 ];
@@ -25,7 +25,6 @@ const ILLUSTRATION: Record<Lang, string> = { ja: "イラスト", en: "Illustrati
 export function MonthHeading({ lang, month, area = null }: { lang: Lang; month: string; area?: string | null }) {
   const number = Number(month.slice(5));
   const { name, unit } = MONTH_SIGN[lang](month);
-  const motif = MOTIFS[number - 1] ?? "general";
   return (
     <div className={styles.heading}>
       <h1>
@@ -40,7 +39,7 @@ export function MonthHeading({ lang, month, area = null }: { lang: Lang; month: 
         </span>
       </h1>
       <div className={styles.picture}>
-        <Cover event={{ id: number, motif, type: "matsuri" }} />
+        <Picture art={PICTURES[number - 1] ?? "general"} scheme="night" />
         <span>{ILLUSTRATION[lang]}</span>
       </div>
     </div>

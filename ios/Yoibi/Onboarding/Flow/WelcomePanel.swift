@@ -9,7 +9,7 @@ struct WelcomePanel: View {
     var body: some View {
         PanelScaffold(margins: EdgeInsets(top: 18, leading: 24, bottom: 34, trailing: 24)) {
             BrandMark()
-            Text(language("近くの祭りと花火が\n見つかる", "Find matsuri and fireworks near you"))
+            Text(language("近くの祭りと花\u{2060}火が\n見つかる", "Find matsuri and fireworks near you"))
                 .font(.zenBlack(26))
                 .lineSpacing(4)
                 .multilineTextAlignment(.center)

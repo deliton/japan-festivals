@@ -17,6 +17,6 @@ export default async function Page({ params, searchParams }: Props) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const event = formEvent((await searchParams).event, lang);
-  const form = <OrganiserForm lang={lang} event={event?.id ?? null} name={event?.name ?? ""} />;
+  const form = <OrganiserForm lang={lang} event={event} name={event?.name ?? ""} />;
   return <FormPage lang={lang} kind="organiser" event={event} form={form} after={<Removal lang={lang} />} />;
 }

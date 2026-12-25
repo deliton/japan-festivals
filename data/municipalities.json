@@ -1,5 +1,671 @@
 [
  {
+  "code": "27100",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市",
+  "name_en": "Osaka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27102",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市都島区",
+  "name_en": "Miyakojima-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27103",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市福島区",
+  "name_en": "Fukushima-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27104",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市此花区",
+  "name_en": "Konohana-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27106",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市西区",
+  "name_en": "Nishi-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27107",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市港区",
+  "name_en": "Minato-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27108",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市大正区",
+  "name_en": "Taisho-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27109",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市天王寺区",
+  "name_en": "Tennoji-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27111",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市浪速区",
+  "name_en": "Naniwa-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27113",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市西淀川区",
+  "name_en": "Nishiyodogawa-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27114",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市東淀川区",
+  "name_en": "Higashiyodogawa-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27115",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市東成区",
+  "name_en": "Higashinari-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27116",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市生野区",
+  "name_en": "Ikuno-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27117",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市旭区",
+  "name_en": "Asahi-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27118",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市城東区",
+  "name_en": "Joto-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27119",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市阿倍野区",
+  "name_en": "Abeno-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27120",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市住吉区",
+  "name_en": "Sumiyoshi-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27121",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市東住吉区",
+  "name_en": "Higashisumiyoshi-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27122",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市西成区",
+  "name_en": "Nishinari-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27123",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市淀川区",
+  "name_en": "Yodogawa-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27124",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市鶴見区",
+  "name_en": "Tsurumi-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27125",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市住之江区",
+  "name_en": "Suminoe-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": null
+ },
+ {
+  "code": "27126",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市平野区",
+  "name_en": "Hirano-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27127",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市北区",
+  "name_en": "Kita-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27128",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪市中央区",
+  "name_en": "Chuo-ku, Osaka",
+  "parent": "27100",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27140",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市",
+  "name_en": "Sakai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27141",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市堺区",
+  "name_en": "Sakai-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27142",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市中区",
+  "name_en": "Naka-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": null
+ },
+ {
+  "code": "27143",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市東区",
+  "name_en": "Higashi-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": null
+ },
+ {
+  "code": "27144",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市西区",
+  "name_en": "Nishi-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27145",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市南区",
+  "name_en": "Minami-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27146",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市北区",
+  "name_en": "Kita-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27147",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "堺市美原区",
+  "name_en": "Mihara-ku, Sakai",
+  "parent": "27140",
+  "surveyed_on": null
+ },
+ {
+  "code": "27202",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "岸和田市",
+  "name_en": "Kishiwada",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27203",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "豊中市",
+  "name_en": "Toyonaka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27204",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "池田市",
+  "name_en": "Ikeda",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27205",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "吹田市",
+  "name_en": "Suita",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27206",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "泉大津市",
+  "name_en": "Izumiotsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27207",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "高槻市",
+  "name_en": "Takatsuki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27208",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "貝塚市",
+  "name_en": "Kaizuka",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27209",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "守口市",
+  "name_en": "Moriguchi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27210",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "枚方市",
+  "name_en": "Hirakata",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27211",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "茨木市",
+  "name_en": "Ibaraki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27212",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "八尾市",
+  "name_en": "Yao",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27213",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "泉佐野市",
+  "name_en": "Izumisano",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27214",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "富田林市",
+  "name_en": "Tondabayashi",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27215",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "寝屋川市",
+  "name_en": "Neyagawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27216",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "河内長野市",
+  "name_en": "Kawachinagano",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27217",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "松原市",
+  "name_en": "Matsubara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27218",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大東市",
+  "name_en": "Daito",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27219",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "和泉市",
+  "name_en": "Izumi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27220",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "箕面市",
+  "name_en": "Minoh",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27221",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "柏原市",
+  "name_en": "Kashiwara",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27222",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "羽曳野市",
+  "name_en": "Habikino",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27223",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "門真市",
+  "name_en": "Kadoma",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27224",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "摂津市",
+  "name_en": "Settsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27225",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "高石市",
+  "name_en": "Takaishi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27226",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "藤井寺市",
+  "name_en": "Fujiidera",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27227",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "東大阪市",
+  "name_en": "Higashiosaka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27228",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "泉南市",
+  "name_en": "Sennan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27229",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "四條畷市",
+  "name_en": "Shijonawate",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27230",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "交野市",
+  "name_en": "Katano",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27231",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "大阪狭山市",
+  "name_en": "Osakasayama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27232",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "阪南市",
+  "name_en": "Hannan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27301",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "島本町",
+  "name_en": "Shimamoto",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27321",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "豊能町",
+  "name_en": "Toyono",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27322",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "能勢町",
+  "name_en": "Nose",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27341",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "忠岡町",
+  "name_en": "Tadaoka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27361",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "熊取町",
+  "name_en": "Kumatori",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27362",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "田尻町",
+  "name_en": "Tajiri",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27366",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "岬町",
+  "name_en": "Misaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "27381",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "太子町",
+  "name_en": "Taishi",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27382",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "河南町",
+  "name_en": "Kanan",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
+  "code": "27383",
+  "prefecture_ja": "大阪府",
+  "prefecture_en": "Osaka",
+  "name_ja": "千早赤阪村",
+  "name_en": "Chihayaakasaka",
+  "parent": null,
+  "surveyed_on": "2026-12-25"
+ },
+ {
   "code": "28100",
   "prefecture_ja": "兵庫県",
   "prefecture_en": "Hyogo",

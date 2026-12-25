@@ -5,8 +5,10 @@ struct OnboardingView: View {
     private struct Frame: Equatable {
         let scale: Double
         let tall: Double
+        let drop: Double
 
         var festival: Double { min(FestivalStage.size.height * scale, tall * 0.52) }
+        var town: Double { TownState.size.height * scale + drop }
     }
 
     nonisolated static let space = "onboarding"
@@ -32,7 +34,8 @@ struct OnboardingView: View {
         GeometryReader { proxy in
             let scale = Self.scale(of: proxy.size.width)
             let tall = proxy.size.height + proxy.safeAreaInsets.top + proxy.safeAreaInsets.bottom
-            layers(Frame(scale: scale, tall: tall), insets: proxy.safeAreaInsets)
+            let drop = min(14, max(0, proxy.safeAreaInsets.top - 48))
+            layers(Frame(scale: scale, tall: tall, drop: drop), insets: proxy.safeAreaInsets)
         }
         .background(Color.ground.ignoresSafeArea())
         .foregroundStyle(Color.ink)
@@ -77,6 +80,7 @@ struct OnboardingView: View {
         .ignoresSafeArea()
         .onChange(of: frame, initial: true) { _, frame in
             model.scale = frame.scale
+            model.townDrop = frame.drop / frame.scale
             model.festivalCrop = max(0, FestivalStage.size.height - frame.festival / frame.scale)
         }
     }
@@ -84,7 +88,7 @@ struct OnboardingView: View {
     private var isRunning: Bool { scenePhase == .active && model.searched == nil }
 
     private func page(_ frame: Frame) -> some View {
-        let height = model.hasCrossed ? TownState.size.height * frame.scale : frame.festival
+        let height = model.hasCrossed ? frame.town : frame.festival
         return VStack(spacing: 0) {
             HeroView(model: model, scale: frame.scale, height: height, isRunning: isRunning)
                 .overlay(alignment: .top) { languageSwitch.padding(.top, frame.tall > 700 ? 62 : 28) }

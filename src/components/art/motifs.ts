@@ -1,5 +1,7 @@
 import type { EventSummary } from "@/lib/types";
 
+export const COVERS = "/art/covers.svg?v=2";
+
 const MOTIFS = [
   "mikoshi",
   "danjiri",

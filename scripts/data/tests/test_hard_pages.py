@@ -45,6 +45,13 @@ class NeighbourTests(unittest.TestCase):
         page = table('<tr><td rowspan="2">東まつり大会</td><td>7月24日(土)</td></tr>', row("7月25日(日)"))
         self.assertEqual(reading(page, "東まつり大会")[0], "unclear")
 
+    def test_a_row_that_goes_on_after_a_number(self):
+        page = table(
+            row("1", "東まつり大会", "7月24日(土)"), row("", "", "7月25日(日)"), row("2", "西まつり大会", "未定")
+        )
+        self.assertEqual(reading(page, "東まつり大会")[0], "unclear")
+        self.assertEqual(reading(page, "西まつり大会")[0], "not_found")
+
     def test_a_row_with_an_empty_first_cell(self):
         page = table(row("", "港の花火大会", "未定"), row("", "浜の盆踊り", "8月8日(日)"))
         self.assertEqual(reading(page)[0], "not_found")

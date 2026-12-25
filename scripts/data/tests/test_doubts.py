@@ -109,6 +109,29 @@ class DoubtTests(RefreshCase):
         self.assertEqual(self.held("2027-07-12"), {})
         self.assertEqual(self.held("2027-07-19"), {})
 
+    def test_a_merge_while_a_page_failed_is_no_answer(self):
+        self.listed("/city", TAISHOSUJI)
+        self.listed("/guide", TAISHOSUJI, source="guide")
+        plain = "<h1>大正筋縁日</h1><p>2027年7月24日(土)</p>"
+        self.site.pages |= {"/city": plain, "/guide": f"{plain}<p>中止を検討中</p>"}
+        self.assertEqual(self.held("2027-07-05"), {TAISHOSUJI: "cancelled"})
+        self.site.pages["/guide"] = 503
+        self.assertEqual(self.kinds(self.run_update("2027-07-08")), {TAISHOSUJI: "confirmed"})
+        self.site.pages["/guide"] = f"{plain}<p>中止を検討中</p>"
+        self.assertEqual(self.held("2027-07-15"), {TAISHOSUJI: "cancelled"})
+
+    def test_a_quiet_run_with_a_failed_page_keeps_the_answer(self):
+        self.listed("/city", TAISHOSUJI)
+        self.listed("/guide", TAISHOSUJI, source="guide")
+        doubtful = "<h1>大正筋縁日</h1><p>2027年7月24日(土)</p><p>中止を検討中</p>"
+        self.site.pages |= {"/city": "<h1>別の祭り</h1>", "/guide": doubtful}
+        self.assertEqual(self.held("2027-06-14"), {TAISHOSUJI: "cancelled"})
+        self.look_at(TAISHOSUJI, "2027-06-15")
+        self.site.pages["/guide"] = 503
+        self.assertEqual(self.held("2027-07-05"), {})
+        self.site.pages["/guide"] = doubtful
+        self.assertEqual(self.held("2027-07-12"), {})
+
     def test_a_date_without_a_proven_year_is_told(self):
         self.listed("/summer", TAISHOSUJI)
         self.site.pages["/summer"] = "<h1>大正筋縁日</h1><p>7月31日</p>"

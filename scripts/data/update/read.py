@@ -51,7 +51,7 @@ def below(lines: list[Line], at: int) -> list[Line]:
 
 
 def goes_on(line: Line) -> bool:
-    return line.kind == "row" and line.level == 1
+    return line.kind == "row" and line.level > 0
 
 
 def rest_of_sheet(lines: list[Line], at: int) -> list[Line]:
@@ -61,8 +61,8 @@ def rest_of_sheet(lines: list[Line], at: int) -> list[Line]:
 
 
 def rest_of_row(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Line]:
-    in_first_cell = lines[at].level == 0 and " | " not in lines[at].text[: spots[0][0]]
-    return list(takewhile(goes_on, lines[at + 1 :])) if in_first_cell else []
+    column = lines[at].level + lines[at].text[: spots[0][0]].count(" | ")
+    return list(takewhile(lambda line: line.kind == "row" and line.level > column, lines[at + 1 :]))
 
 
 def passage(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Line]:

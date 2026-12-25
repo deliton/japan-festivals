@@ -51,23 +51,40 @@ def is_known(doubt: dict, item: dict) -> bool:
     return same_year and item["pages"].items() <= doubt["pages"].items()
 
 
+def is_answered(doubt: dict, event: int, checked: dict[int, str]) -> bool:
+    return bool(doubt) and checked.get(event, "") >= doubt["since"]
+
+
 def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str]) -> list[int]:
     known = [(item["event"], doubts.get(str(item["event"]), {}), item) for item in items]
-    return [
-        number for number, doubt, item in known if is_known(doubt, item) and checked.get(number, "") >= doubt["since"]
-    ]
+    return [number for number, doubt, item in known if is_known(doubt, item) and is_answered(doubt, number, checked)]
 
 
-def kept_doubts(doubts: dict[str, dict], items: list[dict], today: str) -> dict[str, dict]:
+def renewed(doubt: dict, item: dict, answered: bool, today: str) -> dict:
+    if is_known(doubt, item) and (answered or doubt["pages"] == item["pages"]):
+        return doubt
+    year = item["before"]["year"]
+    earlier = doubt["pages"] if answered and doubt["year"] == year else {}
+    return {"year": year, "pages": earlier | item["pages"], "since": today}
+
+
+def kept_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str], today: str) -> dict[str, dict]:
     asked = {}
     for item in items:
-        number, year = str(item["event"]), item["before"]["year"]
-        before = doubts.get(number, {})
-        earlier = before["pages"] if before.get("year") == year else {}
-        asked[number] = (
-            before if is_known(before, item) else {"year": year, "pages": earlier | item["pages"], "since": today}
-        )
+        number = item["event"]
+        doubt = doubts.get(str(number), {})
+        asked[str(number)] = renewed(doubt, item, is_answered(doubt, number, checked), today)
     return doubts | asked
+
+
+def still_open(doubts: dict[str, dict], report: dict, given: dict, checked: dict[int, str]) -> dict[str, dict]:
+    broken = {item["event"] for item in given["observations"] if item["status"] == "failed"}
+    settled = {
+        str(number)
+        for number in report["quiet"]
+        if number not in broken or not is_answered(doubts.get(str(number), {}), number, checked)
+    }
+    return {number: doubt for number, doubt in doubts.items() if number not in settled}
 
 
 def without_date(given: list[dict]) -> list[int]:
@@ -111,14 +128,12 @@ def look_command(
     add_following(calendar.events, today)
     given = look(calendar, sources, pages, today) | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
-    items = told(report)
-    quiet = {str(number) for number in report["quiet"]}
-    kept = tree.read_json(options.cache / DOUBTS, {})
-    doubts = {number: doubt for number, doubt in kept.items() if number not in quiet}
-    answered = answered_doubts(doubts, items, checked_days(Calendar(calendar.data), today))
-    looked = given["looked"] | {str(number): given["today"] for number in [*quiet, *answered]}
+    items, checked = told(report), checked_days(Calendar(calendar.data), today)
+    doubts = still_open(tree.read_json(options.cache / DOUBTS, {}), report, given, checked)
+    answered = answered_doubts(doubts, items, checked)
+    looked = given["looked"] | {str(number): given["today"] for number in [*report["quiet"], *answered]}
     tree.write_json(options.cache / LOOKED, looked)
-    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, given["today"]))
+    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, checked, given["today"]))
     tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 

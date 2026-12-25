@@ -103,6 +103,8 @@ class Pages:
 
     def fetch(self, url: str, may_keep: bool) -> str:
         path = self.kept(url)
+        if not may_keep:
+            path.unlink(missing_ok=True)
         known = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         validators = {"If-None-Match": known.get("etag"), "If-Modified-Since": known.get("modified")}
         try:
@@ -113,7 +115,6 @@ class Pages:
             raise PageError(f"http_{error.code}") from None
         html = html_of(content, headers)
         if not may_keep:
-            path.unlink(missing_ok=True)
             return html
         kept = {"url": url, "etag": headers.get("ETag"), "modified": headers.get("Last-Modified"), "html": html}
         path.write_text(json.dumps(kept, ensure_ascii=False), encoding="utf-8")

@@ -118,8 +118,7 @@ def read(lines: list[str], keys: list[str], year: int, today: date) -> Reading:
         return Reading("not_found", reason="name")
     dated = set().union(*(first_dates(part, on_page, today) for part in parts))
     fitting = sorted(span for span in dated if span.start.year == year)
-    if fitting or (not dated and max(on_page, default=0) == year):
-        told = noticed(parts, fitting[0] if len(fitting) == 1 else None)
-        if told:
-            return told
-    return dated_reading(fitting, dated)
+    only = fitting[0] if len(fitting) == 1 else None
+    speaks_of_year = fitting or (not dated and max(on_page, default=0) == year)
+    told = noticed(parts, only) if speaks_of_year else None
+    return told or dated_reading(fitting, dated)

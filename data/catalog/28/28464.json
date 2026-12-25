@@ -1,0 +1,574 @@
+{
+ "places": [
+  {
+   "id": 284640001,
+   "registry": null,
+   "name_ja": "斑鳩寺",
+   "name_reading": null,
+   "name_en": "Ikaruga-dera Temple",
+   "kind": "temple",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": "鵤",
+   "town_en": "Ikaruga",
+   "lat": 34.837235,
+   "lon": 134.575657,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11500736"
+  },
+  {
+   "id": 284640002,
+   "registry": null,
+   "name_ja": "丸尾建築総合公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284640003,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": "原",
+   "town_en": "Hara",
+   "lat": 34.824683,
+   "lon": 134.618644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284640004,
+   "registry": null,
+   "name_ja": "南総合センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284640006,
+   "registry": null,
+   "name_ja": "稗田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": "鵤",
+   "town_en": "Ikaruga",
+   "lat": 34.837145,
+   "lon": 134.576707,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284640007,
+   "registry": null,
+   "name_ja": "黒岡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": "太田",
+   "town_en": "Ota",
+   "lat": 34.83635,
+   "lon": 134.605872,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284640008,
+   "registry": null,
+   "name_ja": "石海神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28464",
+   "address_ja": null,
+   "town_ja": "宮本",
+   "town_en": "Miyamoto",
+   "lat": 34.823174,
+   "lon": 134.561417,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 284640001,
+   "place": 284640001,
+   "name_ja": "太子春会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:22:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-22",
+     "end": "2027-02-23",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/kikakuseisaku/taishicho_profile/ikarugadera/1425888664517.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/kids/1421228146818.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640002,
+   "place": 284640001,
+   "name_ja": "太子夏会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:21:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-21",
+     "end": "2026-08-21",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/2/gyoujiyotei_r808.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/kikakuseisaku/taishicho_profile/ikarugadera/1425888664517.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/kids/1421228146818.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640003,
+   "place": 284640001,
+   "name_ja": "斑鳩寺 勝軍会（御頭会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "勝軍会（御頭会）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/kids/1421228146818.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640004,
+   "place": 284640002,
+   "name_ja": "太子あすかふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/2/gyoujiyotei_r811.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/kids/1421228146818.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640005,
+   "place": 284640003,
+   "name_ja": "原のたいまつ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/rekisisiryo/furusato/1472964341218.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640006,
+   "place": 284640004,
+   "name_ja": "交流盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/2/gyoujiyotei_r808.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640008,
+   "place": 284640006,
+   "name_ja": "稗田神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatsuno-tourism",
+     "url": "https://tatsuno-tourism.jp/15196/r8akimatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tatsuno-tourism",
+     "url": "https://tatsuno-tourism.jp/13771/%E4%BB%A4%E5%92%8C7%E5%B9%B4-%E7%A7%8B%E7%A5%AD%E5%82%AC%E4%BA%8B-%E4%B8%80%E8%A6%A7/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://harimarche.com/topics/90330_90330/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640009,
+   "place": 284640007,
+   "name_ja": "黒岡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatsuno-tourism",
+     "url": "https://tatsuno-tourism.jp/15196/r8akimatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tatsuno-tourism",
+     "url": "https://tatsuno-tourism.jp/13771/%E4%BB%A4%E5%92%8C7%E5%B9%B4-%E7%A7%8B%E7%A5%AD%E5%82%AC%E4%BA%8B-%E4%B8%80%E8%A6%A7/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/rekisisiryo/observation/1439534096809.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284640010,
+   "place": 284640008,
+   "name_ja": "石海神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatsuno-tourism",
+     "url": "https://tatsuno-tourism.jp/15196/r8akimatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tatsuno-tourism",
+     "url": "https://tatsuno-tourism.jp/13771/%E4%BB%A4%E5%92%8C7%E5%B9%B4-%E7%A7%8B%E7%A5%AD%E5%82%AC%E4%BA%8B-%E4%B8%80%E8%A6%A7/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town-hyogo",
+     "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/rekisisiryo/furusato/1482910083134.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

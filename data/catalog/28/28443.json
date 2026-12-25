@@ -1,0 +1,499 @@
+{
+ "places": [
+  {
+   "id": 284430001,
+   "registry": null,
+   "name_ja": "福崎東中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284430002,
+   "registry": null,
+   "name_ja": "鍛治屋地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": "八千種",
+   "town_en": "Yachikusa",
+   "lat": 34.929729,
+   "lon": 134.781122,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284430003,
+   "registry": null,
+   "name_ja": "神積寺",
+   "name_reading": "じんしゃくじ",
+   "name_en": "Jinshaku-ji Temple",
+   "kind": "temple",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": "東田原",
+   "town_en": "Higashitawara",
+   "lat": 34.960139,
+   "lon": 134.771528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11590721"
+  },
+  {
+   "id": 284430004,
+   "registry": null,
+   "name_ja": "應聖寺",
+   "name_reading": "おうしょうじ",
+   "name_en": "Ōshō-ji Temple",
+   "kind": "temple",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": "高岡",
+   "town_en": "Takaoka",
+   "lat": 34.980414,
+   "lon": 134.721947,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17220839"
+  },
+  {
+   "id": 284430005,
+   "registry": null,
+   "name_ja": "恵美須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284430006,
+   "registry": null,
+   "name_ja": "二之宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": "山崎",
+   "town_en": "Yamasaki",
+   "lat": 34.969872,
+   "lon": 134.75614,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284430007,
+   "registry": null,
+   "name_ja": "福崎町文化センター・エルデホール周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28443",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 284430001,
+   "place": 284430001,
+   "name_ja": "福崎夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:9:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/0000000065.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-tourism",
+     "url": "https://fukusakikankou.jp/autumn/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430002,
+   "place": 284430002,
+   "name_ja": "かくしほちょじ",
+   "name_reading": "かくしほちょじ",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "WD:1:2:0:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukusaki-tourism",
+     "url": "https://fukusakikankou.jp/winter/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/0000000065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430003,
+   "place": 284430003,
+   "name_ja": "神積寺の鬼追い式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼追い式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "MON:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukusaki-tourism",
+     "url": "https://fukusakikankou.jp/winter/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/0000000065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430004,
+   "place": 284430004,
+   "name_ja": "彩燈大護摩鬼舞法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukusaki-tourism",
+     "url": "https://fukusakikankou.jp/winter/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%87%89%E8%81%96%E5%AF%BA",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430005,
+   "place": 284430005,
+   "name_ja": "恵美須神社 えびすさん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "えびすさん",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:2:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-10",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/0000000065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430007,
+   "place": 284430006,
+   "name_ja": "二之宮神社秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yamasakidaisuki.wordpress.com/%E4%BA%8C%E4%B9%8B%E5%AE%AE%E7%A5%9E%E7%A4%BE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%AD%E3%81%A8%E3%81%AF/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-tourism",
+     "url": "https://fukusakikankou.jp/autumn/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430008,
+   "place": 284430007,
+   "name_ja": "福崎秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2014,
+     "day": "2014-11-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "fukusaki-tourism",
+     "url": "https://fukusakikankou.jp/autumn/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/0000000065.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/0000001575.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukusaki-town",
+     "url": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000006/6049/202511.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284430009,
+   "place": 284430004,
+   "name_ja": "應聖寺 花まつり会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%87%89%E8%81%96%E5%AF%BA",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

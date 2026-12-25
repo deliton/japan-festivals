@@ -9,6 +9,8 @@ app="$root/build/simulator/Build/Products/Debug-iphonesimulator/Yoibi.app"
 bundle="$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$app/Info.plist")"
 common=(-today 2027-10-05 -samplePlaces YES -AppleLanguages "(ja)" -AppleLocale ja_JP)
 mkdir -p "$out"
+DEVELOPER_DIR="$("$root/scripts/find_xcode.sh")"
+export DEVELOPER_DIR
 
 device="$(xcrun simctl create yoibi-screens "$device_type")"
 trap 'xcrun simctl shutdown "$device" >/dev/null 2>&1; xcrun simctl delete "$device"' EXIT

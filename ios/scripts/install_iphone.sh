@@ -13,8 +13,8 @@ stop() {
     exit 1
 }
 
-xcodebuild -version >/dev/null 2>&1 ||
-    stop "Xcode is not ready. Install it, or run: sudo xcode-select -s /Applications/Xcode.app"
+DEVELOPER_DIR="$(scripts/find_xcode.sh)"
+export DEVELOPER_DIR
 xcrun devicectl list devices --json-output build/devices.json >/dev/null || stop "Xcode could not list the devices"
 phone="$(python3 scripts/pick_iphone.py build/devices.json)" || exit 1
 

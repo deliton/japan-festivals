@@ -13,7 +13,7 @@ import build_db
 import delta
 import synthetic
 import tree
-from editions import ROOT
+from editions import ROOT, SAMPLE
 
 CHANGED = 500
 ADDED = 200
@@ -119,7 +119,7 @@ class History:
 
 
 def measure(count: int, work: Path) -> dict:
-    original, reference = build_db.load("open")
+    original, reference = build_db.load("open", SAMPLE)
     writer = synthetic.Writer(20261225)
     catalog = synthetic.multiply(original, count, 3000, writer)
     history = History(work, reference)

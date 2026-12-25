@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { openDatabase } from "@/lib/db";
+import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { must } from "@/lib/must";
 import { eventDetail, listEvents } from "@/lib/queries";
 import { structuredData } from "@/lib/structured";
 import { eventName, warningText, whenText } from "@/lib/text";
-import { expectRuleSentences } from "./expectations";
+import { expectRuleSentences, SAMPLE } from "./expectations";
 
-const db = openDatabase("db/yoibi.sqlite");
+const db = openDatabase(SAMPLE);
 const detail = (query: string) => must(eventDetail(db, must(listEvents(db, { query }).items[0]).id, "2027-01-01"));
 
 describe("text", () => {

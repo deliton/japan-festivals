@@ -8,11 +8,12 @@ import { rankEvents } from "@/lib/ranked";
 import { warningText, whenText } from "@/lib/text";
 import { expectFound, expectRuleSentences, expectSearchLikeScan } from "../expectations";
 
+const HYOGO = { prefecture: "28" };
 const FILE = "private/db/yoibi.sqlite";
 
 const db = existsSync(FILE) ? openDatabase(FILE) : openDatabase("db/yoibi.sqlite");
 const named = (query: string) => listEvents(db, { query }).items;
-const day = (date: string) => countEvents(db, { from: date, to: date, undated: false });
+const day = (date: string) => countEvents(db, { from: date, to: date, undated: false, ...HYOGO });
 const absent = !existsSync(FILE);
 
 describe.skipIf(absent)("search in the full edition", () => {
@@ -33,7 +34,7 @@ describe.skipIf(absent)("search in the full edition", () => {
       40, 53, 23, 2, 0,
     ]);
     expect(day("2027-03-09")).toBe(1);
-    expect(listEvents(db, {}, 1000).items).toHaveLength(437);
+    expect(listEvents(db, HYOGO, 1000).items).toHaveLength(437);
   });
 });
 
@@ -41,7 +42,7 @@ describe.skipIf(absent)("lists of the full edition", () => {
   it("folds the crowded weekend", () => {
     const { items, folded, total } = rankEvents(
       db,
-      { from: "2027-10-09", to: "2027-10-09", undated: false },
+      { from: "2027-10-09", to: "2027-10-09", undated: false, ...HYOGO },
       { today: "2027-10-05", sort: "best", fold: true, limit: 100 },
     );
     expect(total).toBe(40);
@@ -61,7 +62,7 @@ describe.skipIf(absent)("lists of the full edition", () => {
       { today: "2027-01-01", sort: "distance", limit: 1000 },
     );
     expect(near.total).toBeGreaterThan(50);
-    const { clusters, pins } = mapEvents(db, { west: 122, south: 24, east: 154, north: 46 }, 5, {});
+    const { clusters, pins } = mapEvents(db, { west: 122, south: 24, east: 154, north: 46 }, 5, HYOGO);
     expect(clusters.reduce((sum, cluster) => sum + cluster.total, 0) + pins.length).toBe(422);
   });
 });

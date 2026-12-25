@@ -31,12 +31,12 @@ final class OnboardingModel {
     private(set) var searched: PlaceSlot?
     private(set) var landings = 0
     var festivalCrop = 0.0
+    var townDrop = 0.0
     private(set) var isFlying = false
     private(set) var flightEnd = 0.0
 
     @ObservationIgnored var clock = SceneClock()
     @ObservationIgnored var scale = 1.0
-    @ObservationIgnored var townDrop = 0.0
     @ObservationIgnored var wasAway = false
     @ObservationIgnored var isStill = false
     @ObservationIgnored var startCentre = CGPoint(x: 195, y: 768)

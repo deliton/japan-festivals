@@ -14,6 +14,7 @@ struct WelcomePanel: View {
                 .lineSpacing(4)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
+                .accessibilityLabel(language("近くの祭りと花火が見つかる", "Find matsuri and fireworks near you"))
                 .accessibilityAddTraits(.isHeader)
             VStack(alignment: .leading, spacing: 10) {
                 point(0, "torii", language("近所の祭りから全国の行事まで", "From neighbourhood festivals to national ones"))

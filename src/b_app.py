@@ -12,6 +12,6 @@ h1{font-size:clamp(2.6rem,4.7vw,4.4rem);line-height:1.2;align-self:end}.r{align-
 '''
 body=f'''<section class="stick"><canvas id="sky"></canvas>{TOP}<div class="in"><h1>祭りの灯りを、手のひらに。</h1><div class="phone"><img class="l" src="p/calendar.jpg"><img class="d" src="p/calendar-dark.jpg"></div><div class="r"><p class="lead">iPhoneアプリ「よいび」は、近くの祭りと花火を、一年のちょうちんで見わたせるカレンダー。圏外でも開けます。</p><span class="soon">App Storeで公開準備中</span></div></div></section>
 <section class="wrap feat"><div class="phone"><img src="p/map.jpg"></div><div><h2>明るい日を選んで、地図で会いにいく。</h2><p>灯りの強さは、その日にある祭りの数。気になる日を開けば、家からの近さの順にならびます。</p><div class="lamp" id="lamp"></div></div></section>'''
-js='''<script src="hanabi.js"></script><script src="lanterns.js"></script><script>Lanterns(document.getElementById('sky'),{vy:.82,top:.1,still:Q.get('still')==='1'})
+js='''<script src="hanabi.js"></script><script src="lanterns.js"></script><script>Lanterns(document.getElementById('sky'),{vy:innerWidth<760?.8:.82,top:innerWidth<760?.27:.1,still:Q.get('still')==='1'})
 for(const[l,t]of[[0,'なし'],[1,'1〜2件'],[2,'3〜6件'],[4,'15件〜']]){const d=document.createElement('div'),c=document.createElement('canvas');d.append(c,t);document.getElementById('lamp').append(d);lamp(c,l)}</script>'''
 page("b-app","B app",css,body,js)

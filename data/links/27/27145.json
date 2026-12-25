@@ -10,6 +10,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/多治速比売神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -22,6 +23,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/来迎寺_(堺市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +36,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/桜井神社_(堺市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -46,6 +49,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/美多彌神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -61,6 +65,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/観音院_(堺市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -71,6 +76,7 @@
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -81,10 +87,35 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27145-008",
+  "url": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-009",
+  "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/minzoku/koodori.html",
+  "source": "sakai-city",
+  "events": [
+   271450001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/minzoku/koodori.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-010",
   "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "source": "sakai-city",
   "events": [
@@ -96,10 +127,35 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-009",
+  "id": "27145-011",
+  "url": "https://www.city.sakai.lg.jp/minami/kusei_kukoho/kouhouminami/index.files/2511minami.pdf",
+  "source": "sakai-city",
+  "events": [
+   271450004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/minami/kusei_kukoho/kouhouminami/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-012",
+  "url": "https://www.city.sakai.lg.jp/minami/kusei_kukoho/kouhouminami/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/minami/kusei_kukoho/kouhouminami/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-013",
   "url": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
   "source": "sakai-city",
   "events": [
@@ -126,10 +182,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/minami/shokaimiryoku/chiiki/event.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-010",
+  "id": "27145-014",
   "url": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/75912220230809095810194.html",
   "source": "sakai-city",
   "events": [
@@ -138,10 +195,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-011",
+  "id": "27145-015",
   "url": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/df_.html",
   "source": "sakai-city",
   "events": [
@@ -150,20 +208,55 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-012",
+  "id": "27145-016",
+  "url": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/minami/torikumi/minami_machizukuri/fureai_matsuri/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-017",
   "url": "https://www.city.sakai.lg.jp/shievent/calendar/list_calendar202610.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/shievent/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-013",
+  "id": "27145-018",
+  "url": "https://www.city.sakai.lg.jp/shievent/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/shievent/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-019",
+  "url": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-020",
   "url": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r810/081030_04.files/1030_04.pdf",
   "source": "sakai-city",
   "events": [
@@ -172,20 +265,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-014",
+  "id": "27145-021",
+  "url": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27145-022",
   "url": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/text2025/202510text.files/202510_1-21.txt",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27145-015",
+  "id": "27145-023",
   "url": "https://www.sakai-tcb.or.jp/",
   "source": "sakai-tourism",
   "events": [
@@ -200,6 +306,7 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.sakai-tcb.or.jp/",
   "checked_on": "2026-12-25"
  }
 ]

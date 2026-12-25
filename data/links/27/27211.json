@@ -7,6 +7,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -32,10 +33,22 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ibaraki-kankou.or.jp/event/list/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27211-003",
+  "url": "https://ibarakijinja.or.jp/blog/?cat=3",
+  "source": "ibaraki-shrine",
+  "events": [],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ibarakijinja.or.jp/blog/?cat=3",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-004",
   "url": "https://ibarakijinja.or.jp/blog/?p=747",
   "source": "ibaraki-shrine",
   "events": [
@@ -44,10 +57,11 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ibarakijinja.or.jp/blog/?cat=3",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-004",
+  "id": "27211-005",
   "url": "https://ibarakijinja.or.jp/event/",
   "source": "ibaraki-shrine",
   "events": [
@@ -63,20 +77,291 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ibarakijinja.or.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-005",
+  "id": "27211-006",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%96%BC%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110082
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%96%BC%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-007",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%92%8C%E8%89%AF%E7%BE%A9%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110078
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%92%8C%E8%89%AF%E7%BE%A9%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-008",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%A5%88%E9%83%A8%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110079,
+   272110080
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%A5%88%E9%83%A8%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-009",
+  "url": "https://ja.wikipedia.org/wiki/%E5%80%8D%E8%B3%80%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110081
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%80%8D%E8%B3%80%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-010",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B2%A9%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110054
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B2%A9%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-011",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%96%80%E5%AF%BA",
+  "source": "wikipedia",
+  "events": [
+   272110055,
+   272110056
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%96%80%E5%AF%BA",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-012",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272110070
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-013",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E4%B9%9D%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110076
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E4%B9%9D%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-014",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B9%A3%E4%B9%85%E8%89%AF%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110077
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B9%A3%E4%B9%85%E8%89%AF%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-015",
+  "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%8B%E5%9D%90%E5%A4%A9%E7%85%A7%E5%BE%A1%E9%AD%82%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110057,
+   272110058
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%8B%E5%9D%90%E5%A4%A9%E7%85%A7%E5%BE%A1%E9%AD%82%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-016",
+  "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%E6%B8%85%E6%B0%B4%29",
+  "source": "wikipedia",
+  "events": [
+   272110059
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%E6%B8%85%E6%B0%B4%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-017",
+  "url": "https://ja.wikipedia.org/wiki/%E6%BA%9D%E5%92%8B%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110060,
+   272110061,
+   272110062,
+   272110063
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%BA%9D%E5%92%8B%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-018",
+  "url": "https://ja.wikipedia.org/wiki/%E7%89%9F%E7%A6%AE%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110064
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%89%9F%E7%A6%AE%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-019",
+  "url": "https://ja.wikipedia.org/wiki/%E7%A3%AF%E8%89%AF%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272110071,
+   272110072
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%A3%AF%E8%89%AF%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-020",
+  "url": "https://ja.wikipedia.org/wiki/%E8%93%AE%E8%8A%B1%E5%AF%BA_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272110065,
+   272110066,
+   272110067
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%93%AE%E8%8A%B1%E5%AF%BA_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-021",
+  "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272110068,
+   272110069
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%83%A1%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-022",
+  "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E7%82%BA%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%98%BF%E7%82%BA%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-023",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%B9%85%E4%B9%85%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272110073
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%B9%85%E4%B9%85%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-024",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%B3%80%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272110074,
+   272110075
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%B3%80%E7%A5%9E%E7%A4%BE_%28%E8%8C%A8%E6%9C%A8%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-025",
   "url": "https://www.city.ibaraki.osaka.jp/event/index.html",
   "source": "ibaraki-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.ibaraki.osaka.jp/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-006",
+  "id": "27211-026",
+  "url": "https://www.city.ibaraki.osaka.jp/ibarakinikki/index.html",
+  "source": "ibaraki-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/ibarakinikki/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-027",
   "url": "https://www.city.ibaraki.osaka.jp/ibarakinikki/reiwahachinenn/4gatu/index.html",
   "source": "ibaraki-city",
   "events": [
@@ -85,10 +370,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/ibarakinikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-007",
+  "id": "27211-028",
   "url": "https://www.city.ibaraki.osaka.jp/ibarakinikki/reiwahachinenn/7gatu/69823.html",
   "source": "ibaraki-city",
   "events": [
@@ -97,10 +383,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/ibarakinikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-008",
+  "id": "27211-029",
   "url": "https://www.city.ibaraki.osaka.jp/kikou/kensetsu/koen/menu/event/sakura.html",
   "source": "ibaraki-city",
   "events": [
@@ -109,10 +396,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kensetsu/koen/menu/event/sakura.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-009",
+  "id": "27211-030",
   "url": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinoaki.html",
   "source": "ibaraki-city",
   "events": [
@@ -123,10 +411,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2021,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinoaki.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-010",
+  "id": "27211-031",
   "url": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinoharu.html",
   "source": "ibaraki-city",
   "events": [
@@ -136,10 +425,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2021,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinoharu.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-011",
+  "id": "27211-032",
   "url": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinohuyu.html",
   "source": "ibaraki-city",
   "events": [
@@ -148,10 +438,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2021,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinohuyu.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-012",
+  "id": "27211-033",
   "url": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinonatsu.html",
   "source": "ibaraki-city",
   "events": [
@@ -162,30 +453,44 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2022,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/ibarakicity/shikioriori/ibarakinonatsu.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-013",
+  "id": "27211-034",
+  "url": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/index.html",
+  "source": "ibaraki-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-035",
   "url": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/kohoibaraki_pdf/2026/69497.html",
   "source": "ibaraki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-014",
+  "id": "27211-036",
   "url": "https://www.city.ibaraki.osaka.jp/material/files/group/1/ibaraki2607_22-35.pdf",
   "source": "ibaraki-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-015",
+  "id": "27211-037",
   "url": "https://www.city.ibaraki.osaka.jp/material/files/group/1/ibaraki2607_40.pdf",
   "source": "ibaraki-city",
   "events": [
@@ -194,10 +499,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-016",
+  "id": "27211-038",
   "url": "https://www.city.ibaraki.osaka.jp/material/files/group/1/ibaraki2608_20-31.pdf",
   "source": "ibaraki-city",
   "events": [
@@ -206,10 +512,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ibaraki.osaka.jp/kikou/kikaku/machimiryoku/menu/kohoibaraki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-017",
+  "id": "27211-039",
   "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
   "source": "ibaraki-city",
   "events": [
@@ -245,10 +552,73 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27211-018",
+  "id": "27211-040",
+  "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
+  "source": "ibaraki-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-041",
+  "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
+  "source": "ibaraki-city",
+  "events": [
+   272110025,
+   272110029,
+   272110030,
+   272110031,
+   272110037,
+   272110044,
+   272110047
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-042",
+  "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62275.html",
+  "source": "ibaraki-city",
+  "events": [
+   272110045,
+   272110048
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-043",
+  "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
+  "source": "ibaraki-city",
+  "events": [
+   272110024,
+   272110026,
+   272110027,
+   272110028,
+   272110038,
+   272110043
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-044",
   "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65769.html",
   "source": "ibaraki-city",
   "events": [
@@ -264,6 +634,20 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27211-045",
+  "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/66149.html",
+  "source": "ibaraki-city",
+  "events": [
+   272110023
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/index.html",
   "checked_on": "2026-12-25"
  }
 ]

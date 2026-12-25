@@ -1,6 +1,34 @@
 [
  {
   "id": "28220-001",
+  "url": "https://ja.wikipedia.org/wiki/住吉神社_(加西市)",
+  "source": "wikipedia",
+  "events": [
+   282200001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/住吉神社_(加西市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28220-002",
+  "url": "https://ja.wikipedia.org/wiki/酒見寺",
+  "source": "wikipedia",
+  "events": [
+   282200015,
+   282200016,
+   282200017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/酒見寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28220-003",
   "url": "https://kanko-kasai.com/261225/",
   "source": "kasai-tourism",
   "events": [
@@ -9,10 +37,22 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2014,
+  "index": "https://kanko-kasai.com/category/news_topics/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-002",
+  "id": "28220-004",
+  "url": "https://kanko-kasai.com/category/news_topics/",
+  "source": "kasai-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kanko-kasai.com/category/news_topics/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28220-005",
   "url": "https://kanko-kasai.com/genre/fes/",
   "source": "kasai-tourism",
   "events": [
@@ -30,10 +70,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kanko-kasai.com/genre/fes/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-003",
+  "id": "28220-006",
   "url": "https://kanko-kasai.com/sekku-2026/",
   "source": "kasai-tourism",
   "events": [
@@ -42,10 +83,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://kanko-kasai.com/category/news_topics/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-004",
+  "id": "28220-007",
   "url": "https://kanko-kasai.com/sesekku-2025/",
   "source": "kasai-tourism",
   "events": [
@@ -54,10 +96,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://kanko-kasai.com/category/news_topics/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-005",
+  "id": "28220-008",
   "url": "https://kanko-kasai.com/spot/fes/furuhokke/",
   "source": "kasai-tourism",
   "events": [
@@ -66,10 +109,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kanko-kasai.com/spot/fes/furuhokke/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-006",
+  "id": "28220-009",
   "url": "https://kanko-kasai.com/spot/fes/gohyakurakan/",
   "source": "kasai-tourism",
   "events": [
@@ -78,10 +122,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kanko-kasai.com/spot/fes/gohyakurakan/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-007",
+  "id": "28220-010",
   "url": "https://kanko-kasai.com/spot/fes/hiyoshi/",
   "source": "kasai-tourism",
   "events": [
@@ -91,10 +136,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kanko-kasai.com/spot/fes/hiyoshi/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-008",
+  "id": "28220-011",
   "url": "https://kanko-kasai.com/spot/fes/kasai_saisai/",
   "source": "kasai-tourism",
   "events": [
@@ -103,10 +149,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kanko-kasai.com/spot/fes/kasai_saisai/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-009",
+  "id": "28220-012",
   "url": "https://kanko-kasai.com/spot/fes/yahata/",
   "source": "kasai-tourism",
   "events": [
@@ -115,10 +162,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kanko-kasai.com/spot/fes/yahata/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-010",
+  "id": "28220-013",
   "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/5kasaisi.pdf",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -131,10 +179,22 @@
   "kind": "other",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-011",
+  "id": "28220-014",
+  "url": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "source": "hyogo-prefecture-site",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28220-015",
   "url": "https://www.city.kasai.hyogo.jp/site/bunka03/",
   "source": "kasai-city",
   "events": [
@@ -143,30 +203,44 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kasai.hyogo.jp/site/bunka03/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-012",
+  "id": "28220-016",
+  "url": "https://www.city.kasai.hyogo.jp/site/koho/list182.html",
+  "source": "kasai-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kasai.hyogo.jp/site/koho/list182.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28220-017",
   "url": "https://www.city.kasai.hyogo.jp/site/kouminkan/64032.html",
   "source": "kasai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-013",
+  "id": "28220-018",
   "url": "https://www.city.kasai.hyogo.jp/site/mayorsroom/20622.html",
   "source": "kasai-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kasai.hyogo.jp/site/mayorsroom/20622.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-014",
+  "id": "28220-019",
   "url": "https://www.city.kasai.hyogo.jp/soshiki/22/63531.html",
   "source": "kasai-city",
   "events": [
@@ -175,10 +249,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-015",
+  "id": "28220-020",
   "url": "https://www.city.kasai.hyogo.jp/uploaded/attachment/28060.pdf",
   "source": "kasai-city",
   "events": [
@@ -187,10 +262,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kasai.hyogo.jp/site/koho/list182.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28220-016",
+  "id": "28220-021",
   "url": "https://www.city.kasai.hyogo.jp/uploaded/attachment/30284.pdf",
   "source": "kasai-city",
   "events": [
@@ -199,6 +275,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kasai.hyogo.jp/site/koho/list182.html",
   "checked_on": "2026-12-25"
  }
 ]

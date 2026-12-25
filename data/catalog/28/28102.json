@@ -758,14 +758,14 @@
    "rule": "S:5:3",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-16",
      "end": "2027-05-16",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -776,6 +776,11 @@
     {
      "source": "kobe-city",
      "url": "https://www.city.kobe.lg.jp/c63604/kuyakusho/nadaku/shokai/miryoku/hyakusen/hyakusennokaimatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-nada.htm",
      "checked_on": "2026-12-25"
     }
    ],

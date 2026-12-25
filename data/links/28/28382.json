@@ -7,6 +7,7 @@
   "kind": "other",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.town.harima.lg.jp/chosejoho/chochoshitsu/katsudohokoku/kodokiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -20,6 +21,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%96%87%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -32,20 +34,66 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6314163.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28382-004",
+  "url": "https://www.town.harima.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
+  "source": "harima-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.harima.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28382-005",
+  "url": "https://www.town.harima.lg.jp/chosejoho/chochoshitsu/katsudohokoku/kodokiroku/index.html",
+  "source": "harima-town",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.harima.lg.jp/chosejoho/chochoshitsu/katsudohokoku/kodokiroku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28382-006",
+  "url": "https://www.town.harima.lg.jp/chosejoho/koho/kohoharima/back/index.html",
+  "source": "harima-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.harima.lg.jp/chosejoho/koho/kohoharima/back/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28382-007",
+  "url": "https://www.town.harima.lg.jp/kanko/bunkajigyo/index.html",
+  "source": "harima-town",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.harima.lg.jp/kanko/bunkajigyo/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28382-008",
   "url": "https://www.town.harima.lg.jp/kikaku/chosejoho/chochoshitsu/katsudohokoku/kodokiroku/r2/r051015.html",
   "source": "harima-town",
   "events": [],
   "kind": "other",
   "dates": "none",
   "newest_year": 2023,
+  "index": "https://www.town.harima.lg.jp/chosejoho/chochoshitsu/katsudohokoku/kodokiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28382-005",
+  "id": "28382-009",
   "url": "https://www.town.harima.lg.jp/kikaku/chosejoho/koho/kohoharima/back/2012/documents/201209_34.pdf",
   "source": "harima-town",
   "events": [
@@ -54,10 +102,11 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2012,
+  "index": "https://www.town.harima.lg.jp/chosejoho/koho/kohoharima/back/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28382-006",
+  "id": "28382-010",
   "url": "https://www.town.harima.lg.jp/kyodo/kanko/event/34isekimatsuri.html",
   "source": "harima-town",
   "events": [
@@ -66,10 +115,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.harima.lg.jp/kanko/bunkajigyo/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28382-007",
+  "id": "28382-011",
   "url": "https://www.town.harima.lg.jp/kyodo/kanko/event/harukazefes.html",
   "source": "harima-town",
   "events": [
@@ -78,10 +128,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.harima.lg.jp/kanko/bunkajigyo/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28382-008",
+  "id": "28382-012",
   "url": "https://www.town.harima.lg.jp/kyodo/komisen/nozoe/fes0801.html",
   "source": "harima-town",
   "events": [
@@ -90,10 +141,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.harima.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28382-009",
+  "id": "28382-013",
   "url": "https://www.town.harima.lg.jp/mobile/event/index.html",
   "source": "harima-town",
   "events": [
@@ -103,10 +155,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.harima.lg.jp/mobile/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28382-010",
+  "id": "28382-014",
   "url": "https://www.town.harima.lg.jp/mobile/kyodo/event/hanabi1114.html",
   "source": "harima-town",
   "events": [
@@ -115,6 +168,7 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.harima.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
   "checked_on": "2026-12-25"
  }
 ]

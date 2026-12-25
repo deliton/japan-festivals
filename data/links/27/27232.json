@@ -10,6 +10,7 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/?p=68736",
   "checked_on": "2026-12-25"
  },
  {
@@ -20,6 +21,7 @@
   "kind": "local_news",
   "dates": "none",
   "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/68738",
   "checked_on": "2026-12-25"
  },
  {
@@ -30,6 +32,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -40,6 +43,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -50,6 +54,7 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
@@ -60,20 +65,44 @@
   "kind": "other",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.hannan.lg.jp/about.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27232-007",
+  "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/houdouteikyou/index.html",
+  "source": "hannan-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/houdouteikyou/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27232-008",
   "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/10164.html",
   "source": "hannan-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-008",
+  "id": "27232-009",
+  "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/index.html",
+  "source": "hannan-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27232-010",
   "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/9815.html",
   "source": "hannan-city",
   "events": [
@@ -82,10 +111,11 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/9815.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-009",
+  "id": "27232-011",
   "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/akimatsuri.html",
   "source": "hannan-city",
   "events": [
@@ -95,10 +125,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/akimatsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-010",
+  "id": "27232-012",
   "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/yamanakadani/8906.html",
   "source": "hannan-city",
   "events": [
@@ -108,20 +139,22 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/yamanakadani/8906.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-011",
+  "id": "27232-013",
   "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/shitei/hannnannshishitei/1432623809257.html",
   "source": "hannan-city",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/shitei/hannnannshishitei/1432623809257.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-012",
+  "id": "27232-014",
   "url": "https://www.city.hannan.lg.jp/material/files/group/38/press20240712.pdf",
   "source": "hannan-city",
   "events": [
@@ -130,10 +163,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/houdouteikyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-013",
+  "id": "27232-015",
   "url": "https://www.city.hannan.lg.jp/material/files/group/42/zenpage202607.pdf",
   "source": "hannan-city",
   "events": [
@@ -142,20 +176,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-014",
+  "id": "27232-016",
   "url": "https://www.city.hannan.lg.jp/material/files/group/42/zenpage202608.pdf",
   "source": "hannan-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-015",
+  "id": "27232-017",
   "url": "https://www.city.hannan.lg.jp/material/files/group/42/zenpage202610.pdf",
   "source": "hannan-city",
   "events": [
@@ -164,30 +200,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/baitai/kouhou_top/kouhou_ichiran/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-016",
+  "id": "27232-018",
   "url": "https://www.city.hannan.lg.jp/mayor/mayor_diary/index.html",
   "source": "hannan-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.hannan.lg.jp/mayor/mayor_diary/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-017",
+  "id": "27232-019",
   "url": "https://yagura.main.jp/",
   "source": "hannan-yagura",
   "events": [],
   "kind": "danjiri",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://yagura.main.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-018",
+  "id": "27232-020",
   "url": "https://yagura.main.jp/jinja/index/jinja.htm",
   "source": "hannan-yagura",
   "events": [
@@ -196,10 +235,11 @@
   "kind": "danjiri",
   "dates": "none",
   "newest_year": null,
+  "index": "https://yagura.main.jp/jinja/index/jinja.htm",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-019",
+  "id": "27232-021",
   "url": "https://yagura.main.jp/news.htm",
   "source": "hannan-yagura",
   "events": [
@@ -209,10 +249,11 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://yagura.main.jp/news.htm",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-020",
+  "id": "27232-022",
   "url": "https://yagura.main.jp/yagura-introduce/02/yagura.htm",
   "source": "hannan-yagura",
   "events": [
@@ -221,10 +262,11 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://yagura.main.jp/yagura-introduce/02/yagura.htm",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-021",
+  "id": "27232-023",
   "url": "https://yagura.main.jp/year/index.htm",
   "source": "hannan-yagura",
   "events": [
@@ -234,10 +276,11 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://yagura.main.jp/year/index.htm",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27232-022",
+  "id": "27232-024",
   "url": "https://yagura.main.jp/year/r08/index.htm",
   "source": "hannan-yagura",
   "events": [
@@ -247,6 +290,7 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://yagura.main.jp/year/index.htm",
   "checked_on": "2026-12-25"
  }
 ]

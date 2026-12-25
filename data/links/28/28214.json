@@ -12,20 +12,188 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "http://takarazuka-jinja.org/event.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28214-002",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%AF%BA%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%AF%BA%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-003",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%92%8C%E5%BF%97%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282140008,
+   282140048,
+   282140049,
+   282140050,
+   282140051
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%92%8C%E5%BF%97%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-004",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-005",
+  "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140058
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-006",
+  "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-007",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A3%B2%E5%B8%83%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A3%B2%E5%B8%83%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-008",
+  "url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E5%A1%9A%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282140002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E5%A1%9A%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-009",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E7%9A%87%E5%A4%A7%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282140011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E7%9A%87%E5%A4%A7%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-010",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%9D%A2%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282140005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%9D%A2%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-011",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140006,
+   282140052,
+   282140053,
+   282140054
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-012",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%A4%AA%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140005,
+   282140059
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%A4%AA%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-013",
+  "url": "https://ja.wikipedia.org/wiki/%E7%B4%A0%E7%9B%9E%E5%97%9A%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282140055,
+   282140056,
+   282140057
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%B4%A0%E7%9B%9E%E5%97%9A%E7%A5%9E%E7%A4%BE%20%28%E5%AE%9D%E5%A1%9A%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-014",
   "url": "https://kanko-takarazuka.jp/event/",
   "source": "takarazuka-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://kanko-takarazuka.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-003",
+  "id": "28214-015",
   "url": "https://kanko-takarazuka.jp/event/___tmp_detail_43.php",
   "source": "takarazuka-tourism",
   "events": [
@@ -34,10 +202,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://kanko-takarazuka.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-004",
+  "id": "28214-016",
   "url": "https://local-media.heteml.net/archives/54885",
   "source": "localog",
   "events": [
@@ -47,10 +216,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-005",
+  "id": "28214-017",
   "url": "https://local-media.heteml.net/archives/54890",
   "source": "localog",
   "events": [
@@ -63,10 +233,11 @@
   "kind": "listing",
   "dates": "rule",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-006",
+  "id": "28214-018",
   "url": "https://ndps.stars.ne.jp/event/",
   "source": "nakayamadera-danjiri",
   "events": [
@@ -76,10 +247,11 @@
   "kind": "preservation",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ndps.stars.ne.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-007",
+  "id": "28214-019",
   "url": "https://ndps.stars.ne.jp/event/festival2019/neighbor.html",
   "source": "nakayamadera-danjiri",
   "events": [
@@ -91,10 +263,11 @@
   "kind": "preservation",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://ndps.stars.ne.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-008",
+  "id": "28214-020",
   "url": "https://ndps.stars.ne.jp/event/festival2023/neighbor.html",
   "source": "nakayamadera-danjiri",
   "events": [
@@ -111,10 +284,24 @@
   "kind": "preservation",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://ndps.stars.ne.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-009",
+  "id": "28214-021",
+  "url": "https://takarazuka-jinja.org/event.html",
+  "source": "takarazuka-shrine",
+  "events": [
+   282140002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://takarazuka-jinja.org/event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-022",
   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1028490/1045930/1049727.html",
   "source": "takarazuka-city",
   "events": [
@@ -123,10 +310,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2018,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-010",
+  "id": "28214-023",
   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1062145/1057626/1057627.html",
   "source": "takarazuka-city",
   "events": [
@@ -144,20 +332,22 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1062145/1057626/1057627.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-011",
+  "id": "28214-024",
   "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1062145/1057626/index.html",
   "source": "takarazuka-city",
   "events": [],
   "kind": "danjiri",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1062145/1057626/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-012",
+  "id": "28214-025",
   "url": "https://www.city.takarazuka.hyogo.jp/1060684/1060712/1060438/index.html",
   "source": "takarazuka-city",
   "events": [
@@ -166,40 +356,66 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060684/1060712/1060438/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-013",
+  "id": "28214-026",
   "url": "https://www.city.takarazuka.hyogo.jp/1060687/1060723/1000130/1059837/index.html",
   "source": "takarazuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060687/1060723/1000130/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-014",
+  "id": "28214-027",
+  "url": "https://www.city.takarazuka.hyogo.jp/1060687/1060723/1000130/index.html",
+  "source": "takarazuka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060687/1060723/1000130/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-028",
   "url": "https://www.city.takarazuka.hyogo.jp/1060687/mayor/1060590/1061177.html",
   "source": "takarazuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060687/mayor/1060590/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-015",
+  "id": "28214-029",
   "url": "https://www.city.takarazuka.hyogo.jp/1060687/mayor/1060590/1062165.html",
   "source": "takarazuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060687/mayor/1060590/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-016",
+  "id": "28214-030",
+  "url": "https://www.city.takarazuka.hyogo.jp/1060687/mayor/1060590/index.html",
+  "source": "takarazuka-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060687/mayor/1060590/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-031",
   "url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/627/2025kawamo.pdf",
   "source": "takarazuka-city",
   "events": [
@@ -208,10 +424,11 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060683/1060708/1062145/1057626/1057627.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-017",
+  "id": "28214-032",
   "url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/059/837/202509all.pdf",
   "source": "takarazuka-city",
   "events": [
@@ -220,10 +437,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/1060687/1060723/1000130/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-018",
+  "id": "28214-033",
   "url": "https://www.city.takarazuka.hyogo.jp/event/1000040/1057893/1057900/1060071.html",
   "source": "takarazuka-city",
   "events": [
@@ -232,20 +450,44 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/event/1000040/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-019",
+  "id": "28214-034",
+  "url": "https://www.city.takarazuka.hyogo.jp/event/1000040/index.html",
+  "source": "takarazuka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.takarazuka.hyogo.jp/event/1000040/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-035",
   "url": "https://www.city.takarazuka.hyogo.jp/event/1000041/1061700/1061827/index.html",
   "source": "takarazuka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.takarazuka.hyogo.jp/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-020",
+  "id": "28214-036",
+  "url": "https://www.city.takarazuka.hyogo.jp/event/index.html",
+  "source": "takarazuka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.takarazuka.hyogo.jp/event/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28214-037",
   "url": "https://www.city.takarazuka.hyogo.jp/faq/5000002/5000004/5000024/5000238.html",
   "source": "takarazuka-city",
   "events": [
@@ -262,20 +504,22 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://www.city.takarazuka.hyogo.jp/faq/5000002/5000004/5000024/5000238.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-021",
+  "id": "28214-038",
   "url": "https://www.city.takarazuka.hyogo.jp/faq/5000002/5000004/5000024/5000240.html",
   "source": "takarazuka-city",
   "events": [],
   "kind": "fireworks",
   "dates": "none",
   "newest_year": 2023,
+  "index": "https://www.city.takarazuka.hyogo.jp/faq/5000002/5000004/5000024/5000240.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-022",
+  "id": "28214-039",
   "url": "https://www.kiyoshikojin.or.jp/event/",
   "source": "kiyoshikojin",
   "events": [
@@ -290,10 +534,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.kiyoshikojin.or.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28214-023",
+  "id": "28214-040",
   "url": "https://www.nakayamadera.or.jp/event/",
   "source": "nakayamadera",
   "events": [
@@ -311,6 +556,7 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.nakayamadera.or.jp/event/",
   "checked_on": "2026-12-25"
  }
 ]

@@ -9,6 +9,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://www.yabu-kankou.jp/sightseeing/maisoumaturi",
   "checked_on": "2026-12-25"
  },
  {
@@ -23,6 +24,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%90%8D%E8%8D%89%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -35,6 +37,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%B0%B7%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -49,6 +52,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E7%88%B6%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -61,6 +65,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%85%A7%E5%AF%BA%20%28%E9%A4%8A%E7%88%B6%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -73,10 +78,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.yabu.hyogo.jp/soshiki/kiki/joho/gyosei/1/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28222-007",
+  "url": "https://www.city.yabu.hyogo.jp/soshiki/kiki/joho/gyosei/1/index.html",
+  "source": "yabu-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.yabu.hyogo.jp/soshiki/kiki/joho/gyosei/1/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28222-008",
+  "url": "https://www.tajima.or.jp/category/event/",
+  "source": "tajima-region",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/category/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28222-009",
   "url": "https://www.tajima.or.jp/category/event/traditional-event/",
   "source": "tajima-region",
   "events": [
@@ -87,10 +115,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/category/event/traditional-event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-008",
+  "id": "28222-010",
   "url": "https://www.tajima.or.jp/event/203307/",
   "source": "tajima-region",
   "events": [
@@ -102,10 +131,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-009",
+  "id": "28222-011",
   "url": "https://www.tajima.or.jp/event/218693/",
   "source": "tajima-region",
   "events": [
@@ -119,10 +149,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-010",
+  "id": "28222-012",
   "url": "https://www.tajima.or.jp/event/222330/",
   "source": "tajima-region",
   "events": [
@@ -132,10 +163,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-011",
+  "id": "28222-013",
   "url": "https://www.tajima.or.jp/event/222831/",
   "source": "tajima-region",
   "events": [
@@ -144,10 +176,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-012",
+  "id": "28222-014",
   "url": "https://www.tajima.or.jp/event/227320/",
   "source": "tajima-region",
   "events": [
@@ -160,10 +193,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-013",
+  "id": "28222-015",
   "url": "https://www.tajima.or.jp/event/230077/",
   "source": "tajima-region",
   "events": [
@@ -172,10 +206,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.tajima.or.jp/category/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-014",
+  "id": "28222-016",
   "url": "https://www.tajima.or.jp/event/230131/",
   "source": "tajima-region",
   "events": [
@@ -184,20 +219,44 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-015",
+  "id": "28222-017",
+  "url": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
+  "source": "tajima-region",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28222-018",
+  "url": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
+  "source": "tajima-region",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28222-019",
   "url": "https://www.yabu-kankou.jp/228%E5%9C%9F%EF%BC%89%EF%BD%9E31%EF%BC%88%E6%97%A5%EF%BC%89%E9%89%A2%E4%BC%8F%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A-%E9%96%8B%E5%82%AC%EF%BC%81%EF%BC%81.html",
   "source": "yabu-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2015,
+  "index": "https://www.yabu-kankou.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-016",
+  "id": "28222-020",
   "url": "https://www.yabu-kankou.jp/category/eventtopics",
   "source": "yabu-tourism",
   "events": [
@@ -207,10 +266,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://www.yabu-kankou.jp/category/eventtopics",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-017",
+  "id": "28222-021",
   "url": "https://www.yabu-kankou.jp/event",
   "source": "yabu-tourism",
   "events": [
@@ -236,10 +296,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.yabu-kankou.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-018",
+  "id": "28222-022",
   "url": "https://www.yabu-kankou.jp/sightseeing/yaginisinomiyaebisumaturi",
   "source": "yabu-tourism",
   "events": [
@@ -248,10 +309,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.yabu-kankou.jp/sightseeing/yaginisinomiyaebisumaturi",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28222-019",
+  "id": "28222-023",
   "url": "https://www.yabu-kankou.jp/sightseeingcategory/%e7%a5%ad%e3%82%8a",
   "source": "yabu-tourism",
   "events": [
@@ -262,6 +324,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.yabu-kankou.jp/sightseeingcategory/%e7%a5%ad%e3%82%8a",
   "checked_on": "2026-12-25"
  }
 ]

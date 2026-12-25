@@ -7,6 +7,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/ふとん太鼓",
   "checked_on": "2026-12-25"
  },
  {
@@ -19,6 +20,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/南花田町だんじり",
   "checked_on": "2026-12-25"
  },
  {
@@ -31,6 +33,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/百舌鳥八幡宮",
   "checked_on": "2026-12-25"
  },
  {
@@ -44,6 +47,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金岡神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -54,6 +58,7 @@
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -66,6 +71,7 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -78,10 +84,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "27146-008",
+  "url": "https://www.city.sakai.lg.jp/kita/kusei_kukoho/kohoshi/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kita/kusei_kukoho/kohoshi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27146-009",
   "url": "https://www.city.sakai.lg.jp/kita/kusei_kukoho/kohoshi/kitakkukouhou2026.files/kita2608all.pdf",
   "source": "sakai-city",
   "events": [
@@ -90,10 +108,11 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/kita/kusei_kukoho/kohoshi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27146-009",
+  "id": "27146-010",
   "url": "https://www.city.sakai.lg.jp/kita/miryoku/akimaturi.html",
   "source": "sakai-city",
   "events": [
@@ -102,10 +121,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/kita/miryoku/akimaturi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27146-010",
+  "id": "27146-011",
   "url": "https://www.city.sakai.lg.jp/kita/miryoku/kanaokabonodori.html",
   "source": "sakai-city",
   "events": [
@@ -114,10 +134,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/kita/miryoku/kanaokabonodori.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27146-011",
+  "id": "27146-012",
   "url": "https://www.city.sakai.lg.jp/kita/miryoku/matsuri.html",
   "source": "sakai-city",
   "events": [
@@ -128,10 +149,11 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kita/miryoku/matsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27146-012",
+  "id": "27146-013",
   "url": "https://www.city.sakai.lg.jp/kita/torikumi/machidukuritorikumi/machi/koryu-matsuri.html",
   "source": "sakai-city",
   "events": [
@@ -140,20 +162,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/kita/torikumi/machidukuritorikumi/machi/koryu-matsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27146-013",
+  "id": "27146-014",
   "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/event_dentosangyo/sakaihamonomaturi.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/event_dentosangyo/sakaihamonomaturi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27146-014",
+  "id": "27146-015",
   "url": "https://www.sakai-tcb.or.jp/",
   "source": "sakai-tourism",
   "events": [
@@ -168,6 +192,33 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.sakai-tcb.or.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27146-016",
+  "url": "https://www.sakaihamono.or.jp/matsuri/index.html",
+  "source": "sakai-hamono",
+  "events": [
+   271460012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.sakaihamono.or.jp/matsuri/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27146-017",
+  "url": "https://www.sakaihamono.or.jp/matsuri/matsuri_2023.html",
+  "source": "sakai-hamono",
+  "events": [
+   271460012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.sakaihamono.or.jp/matsuri/index.html",
   "checked_on": "2026-12-25"
  }
 ]

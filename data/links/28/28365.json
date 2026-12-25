@@ -1,6 +1,19 @@
 [
  {
   "id": "28365-001",
+  "url": "https://ja.wikipedia.org/wiki/大歳金刀比羅神社",
+  "source": "wikipedia",
+  "events": [
+   283650009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大歳金刀比羅神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28365-002",
   "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/7takatyou.pdf",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -13,20 +26,33 @@
   "kind": "other",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-002",
+  "id": "28365-003",
+  "url": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "source": "hyogo-prefecture-site",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28365-004",
   "url": "https://www.town.taka.lg.jp/category_guide/contents_type=602",
   "source": "taka-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.taka.lg.jp/category_guide/contents_type=602",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-003",
+  "id": "28365-005",
   "url": "https://www.town.taka.lg.jp/category_guide/detail/id=40267",
   "source": "taka-town",
   "events": [
@@ -35,20 +61,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.taka.lg.jp/category_guide/contents_type=602",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-004",
+  "id": "28365-006",
   "url": "https://www.town.taka.lg.jp/category_guide/detail/id=41649",
   "source": "taka-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.taka.lg.jp/category_guide/contents_type=602",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-005",
+  "id": "28365-007",
   "url": "https://www.town.taka.lg.jp/files/user/241216%E3%80%80%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89.pdf",
   "source": "taka-town",
   "events": [
@@ -58,10 +86,11 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-006",
+  "id": "28365-008",
   "url": "https://www.town.taka.lg.jp/information/detail/id=33465",
   "source": "taka-town",
   "events": [
@@ -70,10 +99,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2022,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-007",
+  "id": "28365-009",
   "url": "https://www.town.taka.lg.jp/information/detail/id=35787",
   "source": "taka-town",
   "events": [
@@ -82,10 +112,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-008",
+  "id": "28365-010",
   "url": "https://www.town.taka.lg.jp/information/detail/id=37810",
   "source": "taka-town",
   "events": [
@@ -94,10 +125,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28365-009",
+  "id": "28365-011",
   "url": "https://www.town.taka.lg.jp/information/detail/id=40147",
   "source": "taka-town",
   "events": [
@@ -106,6 +138,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

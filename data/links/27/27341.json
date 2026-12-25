@@ -7,6 +7,7 @@
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.tadaoka.osaka.jp/about_tadaoka.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -19,6 +20,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/kankou_bunka/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -29,6 +31,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/kankou_bunka/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -39,6 +42,7 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2016,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -51,6 +55,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2020,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -63,6 +68,7 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -75,6 +81,7 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -91,6 +98,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -101,6 +109,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -111,6 +120,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -127,6 +137,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -140,6 +151,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -152,6 +164,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -164,6 +177,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -174,6 +188,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -184,10 +199,22 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27341-017",
+  "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
+  "source": "tadaoka-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/2/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27341-018",
   "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/pict/5468.html",
   "source": "tadaoka-town",
   "events": [
@@ -196,10 +223,11 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27341-018",
+  "id": "27341-019",
   "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/3/3769.html",
   "source": "tadaoka-town",
   "events": [
@@ -208,10 +236,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/3/3769.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27341-019",
+  "id": "27341-020",
   "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/3/4632.html",
   "source": "tadaoka-town",
   "events": [
@@ -220,10 +249,11 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27341-020",
+  "id": "27341-021",
   "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/gaiyou/36.html",
   "source": "tadaoka-town",
   "events": [
@@ -233,6 +263,7 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/gaiyou/36.html",
   "checked_on": "2026-12-25"
  }
 ]

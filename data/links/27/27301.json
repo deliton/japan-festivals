@@ -9,6 +9,7 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2022,
+  "index": "http://seinenbu.shimamoto-sci.com/blog/category/natsumatsuri",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,20 +22,75 @@
   "kind": "organiser",
   "dates": "both",
   "newest_year": 2026,
+  "index": "http://seinenbu.shimamoto-sci.com/event",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27301-003",
+  "url": "https://ja.wikipedia.org/wiki/椎尾神社_(島本町)",
+  "source": "wikipedia",
+  "events": [
+   273010009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/椎尾神社_(島本町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27301-004",
+  "url": "https://ja.wikipedia.org/wiki/水無瀬神宮",
+  "source": "wikipedia",
+  "events": [
+   273010005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/水無瀬神宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27301-005",
+  "url": "https://ja.wikipedia.org/wiki/若山神社",
+  "source": "wikipedia",
+  "events": [
+   273010008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/若山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27301-006",
+  "url": "https://ja.wikipedia.org/wiki/諏訪神社_(島本町)",
+  "source": "wikipedia",
+  "events": [
+   273010006,
+   273010007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/諏訪神社_(島本町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27301-007",
   "url": "https://oyamazaki.info/archives/4039",
   "source": "other",
   "events": [],
   "kind": "listing",
   "dates": "rule",
   "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-004",
+  "id": "27301-008",
   "url": "https://shimamotonavi.jp/minase-jingu-furin/",
   "source": "other",
   "events": [
@@ -43,20 +99,22 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://shimamotonavi.jp/minase-jingu-furin/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-005",
+  "id": "27301-009",
   "url": "https://www.minasejingu.jp/",
   "source": "minase-shrine",
   "events": [],
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.minasejingu.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-006",
+  "id": "27301-010",
   "url": "https://www.minasejingu.jp/event.html",
   "source": "minase-shrine",
   "events": [
@@ -67,110 +125,132 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.minasejingu.jp/event.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-007",
+  "id": "27301-011",
   "url": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/36366.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-008",
+  "id": "27301-012",
   "url": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/36834.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-009",
+  "id": "27301-013",
   "url": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/37216.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-010",
+  "id": "27301-014",
   "url": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/37602.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-011",
+  "id": "27301-015",
   "url": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77-613.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-012",
+  "id": "27301-016",
+  "url": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
+  "source": "shimamoto-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27301-017",
   "url": "https://www.town.shimamoto.lg.jp/site/userguide/1984.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.shimamoto.lg.jp/site/userguide/1984.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-013",
+  "id": "27301-018",
   "url": "https://www.town.shimamoto.lg.jp/soshiki/16/1384.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.shimamoto.lg.jp/soshiki/16/1384.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-014",
+  "id": "27301-019",
   "url": "https://www.town.shimamoto.lg.jp/soshiki/17/37314.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-015",
+  "id": "27301-020",
   "url": "https://www.town.shimamoto.lg.jp/soshiki/2/16936.html",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-016",
+  "id": "27301-021",
   "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/16364.pdf",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-017",
+  "id": "27301-022",
   "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/16548.pdf",
   "source": "shimamoto-town",
   "events": [
@@ -180,20 +260,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-018",
+  "id": "27301-023",
   "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/16747.pdf",
   "source": "shimamoto-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-019",
+  "id": "27301-024",
   "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/17062.pdf",
   "source": "shimamoto-town",
   "events": [
@@ -202,16 +284,18 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.shimamoto.lg.jp/site/kouhoushimamoto/list77.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27301-020",
+  "id": "27301-025",
   "url": "https://zyoseibu.shimamoto-sci.com/blog/315",
   "source": "other",
   "events": [],
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

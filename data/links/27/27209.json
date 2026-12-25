@@ -10,6 +10,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://osakadai3shibu.kilo.jp/jinja/moriguti/jinja/morii.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -22,6 +23,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://osakadai3shibu.kilo.jp/jinja/moriguti/jinja/ooeda.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +36,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://osakadai3shibu.kilo.jp/jinja/moriguti/jinja/tusimabe.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -46,10 +49,40 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://osakadai3shibu.kilo.jp/jinja/moriguti/jinja/yagumo.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27209-005",
+  "url": "https://ja.wikipedia.org/wiki/佐太天神宮",
+  "source": "wikipedia",
+  "events": [
+   272090010,
+   272090011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/佐太天神宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-006",
+  "url": "https://ja.wikipedia.org/wiki/高瀬神社_(守口市)",
+  "source": "wikipedia",
+  "events": [
+   272090005,
+   272090006,
+   272090007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高瀬神社_(守口市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-007",
   "url": "https://komei.news/kudo/activity_report/11446/",
   "source": "other",
   "events": [
@@ -58,10 +91,11 @@
   "kind": "danjiri",
   "dates": "none",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-006",
+  "id": "27209-008",
   "url": "https://local-media.heteml.net/archives/59621",
   "source": "localog",
   "events": [
@@ -77,10 +111,11 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e5%ae%88%e5%8f%a3%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-007",
+  "id": "27209-009",
   "url": "https://local-media.heteml.net/archives/59622",
   "source": "localog",
   "events": [
@@ -93,10 +128,22 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e5%ae%88%e5%8f%a3%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-008",
+  "id": "27209-010",
+  "url": "https://local-media.heteml.net/archives/category/osaka/%e5%ae%88%e5%8f%a3%e5%b8%82",
+  "source": "localog",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e5%ae%88%e5%8f%a3%e5%b8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-011",
   "url": "https://matsurisyaraku.com/2026/06/11/20260510moriguchi/",
   "source": "matsuri-sharaku",
   "events": [
@@ -105,10 +152,22 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://matsurisyaraku.com/category/%e3%83%96%e3%83%ad%e3%82%b0/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-009",
+  "id": "27209-012",
+  "url": "https://matsurisyaraku.com/category/%e3%83%96%e3%83%ad%e3%82%b0/",
+  "source": "matsuri-sharaku",
+  "events": [],
+  "kind": "danjiri",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://matsurisyaraku.com/category/%e3%83%96%e3%83%ad%e3%82%b0/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-013",
   "url": "https://mydoi5.jp/news/2535/",
   "source": "other",
   "events": [
@@ -117,10 +176,33 @@
   "kind": "shopping_street",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://mydoi5.jp/news_cat/mydoi5/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-010",
+  "id": "27209-014",
+  "url": "https://mydoi5.jp/news_cat/mydoi5/",
+  "source": "other",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://mydoi5.jp/news_cat/mydoi5/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-015",
+  "url": "https://osaka-shotengai-info.com/event",
+  "source": "other",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://osaka-shotengai-info.com/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-016",
   "url": "https://osaka-shotengai-info.com/event/doichiku_r0707/",
   "source": "other",
   "events": [
@@ -129,10 +211,11 @@
   "kind": "shopping_street",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://osaka-shotengai-info.com/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-011",
+  "id": "27209-017",
   "url": "https://osakadai3shibu.kilo.jp/jinja/moriguti/jinja/takase.html",
   "source": "osaka-jinjacho-3",
   "events": [
@@ -143,20 +226,22 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://osakadai3shibu.kilo.jp/jinja/moriguti/jinja/takase.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-012",
+  "id": "27209-018",
   "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kikakuzaiseibu/miryokusouzouhasshin/cityp/morikichi/14702.html",
   "source": "moriguchi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kikakuzaiseibu/miryokusouzouhasshin/cityp/morikichi/14702.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-013",
+  "id": "27209-019",
   "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/chiikishinkoka/eventjoho/19006.html",
   "source": "moriguchi-city",
   "events": [
@@ -165,10 +250,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/chiikishinkoka/eventjoho/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-014",
+  "id": "27209-020",
+  "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/chiikishinkoka/eventjoho/index.html",
+  "source": "moriguchi-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/chiikishinkoka/eventjoho/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-021",
   "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/shogaigakushuka/rekishibunkazai/shishitei_bunkazai/722.html",
   "source": "moriguchi-city",
   "events": [
@@ -177,10 +274,35 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/shogaigakushuka/rekishibunkazai/shishitei_bunkazai/722.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-015",
+  "id": "27209-022",
+  "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/shogaigakushuka/syakaidantai/news/terakata/1031.html",
+  "source": "moriguchi-city",
+  "events": [
+   272090003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/shogaigakushuka/syakaidantai/news/terakata/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-023",
+  "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/shogaigakushuka/syakaidantai/news/terakata/index.html",
+  "source": "moriguchi-city",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/kakukanoannai/shiminseikatsubu/shogaigakushuka/syakaidantai/news/terakata/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-024",
   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/202607kouhou.pdf",
   "source": "moriguchi-city",
   "events": [
@@ -189,56 +311,97 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-016",
+  "id": "27209-025",
   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/202608kouhou.pdf",
   "source": "moriguchi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-017",
+  "id": "27209-026",
   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/25-7-moriguchi_K_w_08-09.pdf",
   "source": "moriguchi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-018",
+  "id": "27209-027",
   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/26-8-mrg_w_34-35.pdf",
   "source": "moriguchi-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-019",
+  "id": "27209-028",
+  "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/51924807.pdf",
+  "source": "moriguchi-city",
+  "events": [
+   272090003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-029",
   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/mrg_202605.pdf",
   "source": "moriguchi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27209-020",
+  "id": "27209-030",
   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/79/mrg_26_09_w_22-23.pdf",
   "source": "moriguchi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-031",
+  "url": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/backnumber/index.html",
+  "source": "moriguchi-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27209-032",
+  "url": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
+  "source": "moriguchi-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.moriguchi.osaka.jp/miryokuhasshinsite/kohomoriguchi/index.html",
   "checked_on": "2026-12-25"
  }
 ]

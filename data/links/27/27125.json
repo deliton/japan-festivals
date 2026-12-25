@@ -10,10 +10,37 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大阪護國神社",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27125-002",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+  "source": "osaka-city",
+  "events": [
+   271250001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27125-003",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
+  "source": "osaka-city",
+  "events": [
+   271250001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27125-004",
   "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "source": "osaka-city",
   "events": [
@@ -22,10 +49,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-003",
+  "id": "27125-005",
   "url": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "source": "osaka-city",
   "events": [
@@ -35,10 +63,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-004",
+  "id": "27125-006",
+  "url": "https://www.city.osaka.lg.jp/suminoe/category/3887-2-5-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3887-2-5-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27125-007",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525311/2025_02_shikitu.pdf",
   "source": "osaka-city",
   "events": [
@@ -47,10 +87,11 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-005",
+  "id": "27125-008",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525312/03_2024suminoe.pdf",
   "source": "osaka-city",
   "events": [
@@ -59,10 +100,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-006",
+  "id": "27125-009",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525313/04_2024sumiyoshi.pdf",
   "source": "osaka-city",
   "events": [
@@ -72,10 +114,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-007",
+  "id": "27125-010",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525314/2025_05_kagaya.pdf",
   "source": "osaka-city",
   "events": [
@@ -84,10 +127,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-008",
+  "id": "27125-011",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525320/2026hananomachigyouji.pdf",
   "source": "osaka-city",
   "events": [
@@ -96,10 +140,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-009",
+  "id": "27125-012",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525323/14_kiyoe2026.pdf",
   "source": "osaka-city",
   "events": [
@@ -109,10 +154,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-010",
+  "id": "27125-013",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525323/2025_14_kiyoe.pdf",
   "source": "osaka-city",
   "events": [
@@ -122,10 +168,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-011",
+  "id": "27125-014",
   "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000670/670247/2608.pdf",
   "source": "osaka-city",
   "events": [
@@ -136,10 +183,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3887-2-5-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-012",
+  "id": "27125-015",
+  "url": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/suminoe/page/0000525324.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27125-016",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000665284.html",
   "source": "osaka-city",
   "events": [
@@ -148,10 +207,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-013",
+  "id": "27125-017",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000666385.html",
   "source": "osaka-city",
   "events": [
@@ -160,10 +220,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-014",
+  "id": "27125-018",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000670247.html",
   "source": "osaka-city",
   "events": [
@@ -177,10 +238,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3887-2-5-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-015",
+  "id": "27125-019",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686228.html",
   "source": "osaka-city",
   "events": [
@@ -189,10 +251,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-016",
+  "id": "27125-020",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686231.html",
   "source": "osaka-city",
   "events": [
@@ -201,10 +264,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-017",
+  "id": "27125-021",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686233.html",
   "source": "osaka-city",
   "events": [
@@ -213,20 +277,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-018",
+  "id": "27125-022",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686238.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-019",
+  "id": "27125-023",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686631.html",
   "source": "osaka-city",
   "events": [
@@ -235,10 +301,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27125-020",
+  "id": "27125-024",
   "url": "https://www.city.osaka.lg.jp/suminoe/page/0000690486.html",
   "source": "osaka-city",
   "events": [
@@ -247,6 +314,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  }
 ]

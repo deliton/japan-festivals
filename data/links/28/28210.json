@@ -9,10 +9,132 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2027,
+  "index": "http://odokko.com/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28210-002",
+  "url": "https://ja.wikipedia.org/wiki/宗佐厄神八幡神社",
+  "source": "wikipedia",
+  "events": [
+   282100011,
+   282100012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宗佐厄神八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-003",
+  "url": "https://ja.wikipedia.org/wiki/常光寺_(加古川市)",
+  "source": "wikipedia",
+  "events": [
+   282100049
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/常光寺_(加古川市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-004",
+  "url": "https://ja.wikipedia.org/wiki/常楽寺_(加古川市上荘町)",
+  "source": "wikipedia",
+  "events": [
+   282100047
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/常楽寺_(加古川市上荘町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-005",
+  "url": "https://ja.wikipedia.org/wiki/平之荘神社",
+  "source": "wikipedia",
+  "events": [
+   282100023,
+   282100024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/平之荘神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-006",
+  "url": "https://ja.wikipedia.org/wiki/日岡神社",
+  "source": "wikipedia",
+  "events": [
+   282100013,
+   282100014,
+   282100015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日岡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-007",
+  "url": "https://ja.wikipedia.org/wiki/神吉八幡神社",
+  "source": "wikipedia",
+  "events": [
+   282100026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神吉八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-008",
+  "url": "https://ja.wikipedia.org/wiki/福田寺_(加古川市)",
+  "source": "wikipedia",
+  "events": [
+   282100048
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/福田寺_(加古川市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-009",
+  "url": "https://ja.wikipedia.org/wiki/称名寺_(加古川市)",
+  "source": "wikipedia",
+  "events": [
+   282100051
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/称名寺_(加古川市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-010",
+  "url": "https://ja.wikipedia.org/wiki/踊っこまつり",
+  "source": "wikipedia",
+  "events": [
+   282100002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/踊っこまつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-011",
   "url": "https://kako-navi.jp/event.html",
   "source": "kakogawa-tourism",
   "events": [
@@ -28,10 +150,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://kako-navi.jp/event.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-003",
+  "id": "28210-012",
   "url": "https://kirakako.net/phau.html",
   "source": "kirari-kakogawa",
   "events": [
@@ -51,30 +174,33 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://kirakako.net/phau.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-004",
+  "id": "28210-013",
   "url": "https://odokko.com/info28.html",
   "source": "odokko",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "http://odokko.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-005",
+  "id": "28210-014",
   "url": "https://odokko.com/info29.html",
   "source": "odokko",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2027,
+  "index": "http://odokko.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-006",
+  "id": "28210-015",
   "url": "https://onoejinja.com/festival/",
   "source": "onoe-shrine",
   "events": [
@@ -86,110 +212,154 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://onoejinja.com/festival/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-007",
+  "id": "28210-016",
   "url": "https://web.pref.hyogo.lg.jp/ehk01/press/20250724-8.html",
   "source": "hyogo-prefecture-site",
   "events": [],
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-008",
+  "id": "28210-017",
   "url": "https://web.pref.hyogo.lg.jp/ehk01/press/20260624-4.html",
   "source": "hyogo-prefecture-site",
   "events": [],
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-009",
+  "id": "28210-018",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/kanko_ibento/1563153427655.html",
   "source": "other",
   "events": [],
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/kanko_ibento/1563153427655.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-010",
+  "id": "28210-019",
+  "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/kanko_ibento/index.html",
+  "source": "other",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/kanko_ibento/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-020",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/oshirase/1418979408305.html",
   "source": "other",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/oshirase/1418979408305.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-011",
+  "id": "28210-021",
+  "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/oshirase/index.html",
+  "source": "other",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/chiikishinkobu/sangyou_kankou/oshirase/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-022",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/37256.html",
   "source": "other",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2022,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-012",
+  "id": "28210-023",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/40966.html",
   "source": "other",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2023,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-013",
+  "id": "28210-024",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/44332.html",
   "source": "other",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-014",
+  "id": "28210-025",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/45101.html",
   "source": "other",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-015",
+  "id": "28210-026",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/index.html",
   "source": "other",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/hisyo/hisyoshitsu/diary/kako-hisyonikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-016",
+  "id": "28210-027",
+  "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/kikakubukohoka/kouhou/kohokakogawa/kohokakogawabakkunanba/index.html",
+  "source": "other",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/kikakubukohoka/kouhou/kohokakogawa/kohokakogawabakkunanba/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28210-028",
   "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/kikakubukohoka/kouhou/kohokakogawa/kohokakogawabakkunanba/reiwa7nen/tekisutoban/48492.html",
   "source": "other",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/kikakubukohoka/kouhou/kohokakogawa/kohokakogawabakkunanba/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-017",
+  "id": "28210-029",
   "url": "https://www.hyogo-jinjacho.com/data/6314001.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -198,10 +368,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6314001.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-018",
+  "id": "28210-030",
   "url": "https://www.hyogo-jinjacho.com/data/6314002.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -210,10 +381,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6314002.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-019",
+  "id": "28210-031",
   "url": "https://www.hyogo-jinjacho.com/data/6314031.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -223,10 +395,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6314031.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-020",
+  "id": "28210-032",
   "url": "https://www.hyogo-jinjacho.com/data/6314067.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -235,10 +408,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6314067.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-021",
+  "id": "28210-033",
   "url": "https://www.kakurinji.or.jp/event/",
   "source": "kakurinji",
   "events": [
@@ -252,10 +426,11 @@
   "kind": "temple",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.kakurinji.or.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-022",
+  "id": "28210-034",
   "url": "https://www.kakurinji.or.jp/news/",
   "source": "kakurinji",
   "events": [
@@ -266,10 +441,11 @@
   "kind": "temple",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.kakurinji.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-023",
+  "id": "28210-035",
   "url": "https://www.kakurinji.or.jp/post-1709/",
   "source": "kakurinji",
   "events": [
@@ -278,10 +454,11 @@
   "kind": "temple",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.kakurinji.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-024",
+  "id": "28210-036",
   "url": "https://www.kakurinji.or.jp/post-1869/",
   "source": "kakurinji",
   "events": [
@@ -290,10 +467,11 @@
   "kind": "temple",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.kakurinji.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28210-025",
+  "id": "28210-037",
   "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
   "source": "iwanee",
   "events": [
@@ -327,6 +505,7 @@
   "kind": "listing",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
   "checked_on": "2026-12-25"
  }
 ]

@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/屯倉神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/布忍神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -38,6 +40,7 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%be%e5%8e%9f%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
@@ -63,20 +66,44 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%be%e5%8e%9f%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27217-005",
+  "url": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%be%e5%8e%9f%e5%b8%82",
+  "source": "localog",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e6%9d%be%e5%8e%9f%e5%b8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27217-006",
   "url": "https://matsubara-city.note.jp/m/m18316b0bd1fe",
   "source": "other",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://matsubara-city.note.jp/m/m18316b0bd1fe",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-006",
+  "id": "27217-007",
+  "url": "https://matsubara-city.note.jp/m/maa27761c7cfc",
+  "source": "other",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://matsubara-city.note.jp/m/maa27761c7cfc",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27217-008",
   "url": "https://matsubara-city.note.jp/n/n017796d786f8",
   "source": "other",
   "events": [
@@ -85,10 +112,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://matsubara-city.note.jp/m/maa27761c7cfc",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-007",
+  "id": "27217-009",
   "url": "https://matsubara-city.note.jp/n/n3295a5acfb66",
   "source": "other",
   "events": [
@@ -97,40 +125,57 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://matsubara-city.note.jp/m/maa27761c7cfc",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-008",
+  "id": "27217-010",
+  "url": "https://matsubara-city.note.jp/n/n7ab7975670f6?gs=850f16fb5ac8",
+  "source": "other",
+  "events": [
+   272170002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://matsubara-city.note.jp/m/maa27761c7cfc",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27217-011",
   "url": "https://odottar.com/en/area/osaka",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-009",
+  "id": "27217-012",
   "url": "https://odottar.com/event/4684e59ad8",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-010",
+  "id": "27217-013",
   "url": "https://odottar.com/event/ce5e764adc",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-011",
+  "id": "27217-014",
   "url": "https://www.city.matsubara.lg.jp/docs/1661023.html",
   "source": "matsubara-city",
   "events": [
@@ -139,30 +184,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-012",
+  "id": "27217-015",
   "url": "https://www.city.matsubara.lg.jp/docs/2019681.html",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-013",
+  "id": "27217-016",
   "url": "https://www.city.matsubara.lg.jp/docs/2454394.html",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/album/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-014",
+  "id": "27217-017",
   "url": "https://www.city.matsubara.lg.jp/docs/2615393.html",
   "source": "matsubara-city",
   "events": [
@@ -171,40 +219,44 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-015",
+  "id": "27217-018",
   "url": "https://www.city.matsubara.lg.jp/docs/2968577.html",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/album/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-016",
+  "id": "27217-019",
   "url": "https://www.city.matsubara.lg.jp/docs/3089643.html",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-017",
+  "id": "27217-020",
   "url": "https://www.city.matsubara.lg.jp/docs/page4236.html",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/docs/page4236.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-018",
+  "id": "27217-021",
   "url": "https://www.city.matsubara.lg.jp/docs/page4544.html",
   "source": "matsubara-city",
   "events": [
@@ -213,20 +265,22 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2018,
+  "index": "https://www.city.matsubara.lg.jp/docs/page4544.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-019",
+  "id": "27217-022",
   "url": "https://www.city.matsubara.lg.jp/fs/2/9/4/2/5/6/_/202508moyoosi.pdf",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-020",
+  "id": "27217-023",
   "url": "https://www.city.matsubara.lg.jp/fs/2/9/4/2/5/8/_/202508page.pdf",
   "source": "matsubara-city",
   "events": [
@@ -235,10 +289,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-021",
+  "id": "27217-024",
   "url": "https://www.city.matsubara.lg.jp/fs/3/0/8/6/1/5/_/202510mihiraki.pdf",
   "source": "matsubara-city",
   "events": [
@@ -247,96 +302,106 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-022",
+  "id": "27217-025",
   "url": "https://www.city.matsubara.lg.jp/fs/3/2/1/4/0/0/_/____________R7_10___.pdf",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/album/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-023",
+  "id": "27217-026",
   "url": "https://www.city.matsubara.lg.jp/fs/3/4/0/3/1/3/_/2026.5_page.pdf",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-024",
+  "id": "27217-027",
   "url": "https://www.city.matsubara.lg.jp/fs/3/4/0/3/1/4/_/2026.5_tokusyuu1.pdf",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-025",
+  "id": "27217-028",
   "url": "https://www.city.matsubara.lg.jp/news/event/",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/news/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-026",
+  "id": "27217-029",
   "url": "https://www.city.matsubara.lg.jp/section/matsubara-70th/",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-027",
+  "id": "27217-030",
   "url": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-028",
+  "id": "27217-031",
   "url": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/kouhou2026/",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/koho_kocho/koho_matsubara/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-029",
+  "id": "27217-032",
   "url": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27217-030",
+  "id": "27217-033",
   "url": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/album/",
   "source": "matsubara-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.matsubara.lg.jp/shisei/shisei/mayor/album/",
   "checked_on": "2026-12-25"
  }
 ]

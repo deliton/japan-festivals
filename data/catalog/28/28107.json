@@ -1108,6 +1108,50 @@
      "checked_on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": 281070001,
+   "place": 1079,
+   "name_ja": "多井畑厄除八幡宮 厄除大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄除大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:18:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-18",
+     "end": "2027-01-20",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301185.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.feel-kobe.jp/event/17547/",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

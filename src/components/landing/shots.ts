@@ -1,11 +1,14 @@
-interface Shot {
+export interface PhotoFile {
   event: number;
   file: string;
+}
+
+interface Shot extends PhotoFile {
   wide: string;
   tall: string;
 }
 
-const commons = (file: string) =>
+export const commons = (file: string): string =>
   `https://commons.wikimedia.org/wiki/File:${encodeURI(file.replaceAll(" ", "_")).replaceAll("'", "%27")}`;
 
 export const SHOTS = {

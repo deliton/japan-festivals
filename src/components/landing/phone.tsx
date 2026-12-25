@@ -10,12 +10,12 @@ const NAMES: Record<Screen, Record<Lang, string>> = {
   event: { ja: "アプリの行事の画面", en: "A festival in the app" },
 };
 
-export const CAPTURED: readonly Screen[] = [];
+export const CAPTURED: readonly Screen[] = ["calendar", "list", "map", "event"];
 
 export const captureOf = (screen: Screen, lang: Lang, mode: "light" | "dark"): string =>
   `/app/${screen}-${lang}-${mode}.webp`;
 
-const SIZE = { width: 600, height: 1301 };
+const SIZE = { width: 720, height: 1561 };
 
 export function Phone({ screen, lang, first = false }: { screen: Screen; lang: Lang; first?: boolean | undefined }) {
   if (!CAPTURED.includes(screen)) return null;

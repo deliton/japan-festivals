@@ -5,6 +5,10 @@ on:
     types: [opened, synchronize, reopened, labeled]
     paths:
       - ios/**
+      - .periphery.yml
+      - scripts/quality/settings.py
+      - scripts/quality/tools.py
+      - scripts/quality/unused_swift.py
       - .github/workflows/ios.yml
   workflow_dispatch:
     inputs:
@@ -27,6 +31,7 @@ jobs:
       cancel-in-progress: true
     env:
       DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      INDEX_STORE: "YES"
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -34,6 +39,7 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/data/build.py
       - run: ios/scripts/build_app.sh simulator db/yoibi.sqlite
+      - run: python3 scripts/quality/unused_swift.py
       - run: ios/scripts/build_app.sh device db/yoibi.sqlite
       - name: Without an iPhone the installer asks for one
         run: |

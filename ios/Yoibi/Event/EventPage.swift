@@ -14,11 +14,18 @@ struct EventPage: View {
     @State private var sheet: EventSheet?
     @State private var picture = 0
     @State private var statusBarHeight: CGFloat = 0
+    @State private var isPastCover = false
 
     var body: some View {
-        ScreenScroll(jumps: jumps) {
+        ScreenScroll(jumps: jumps, hidesUnderStatusBar: false) {
             if let detail {
                 EventContent(detail: detail, picture: $picture, sheet: $sheet, show: show)
+                    .onGeometryChange(for: Bool.self) { [statusBarHeight] area in
+                        let page = area.frame(in: .global)
+                        return page.minY + page.width * 3 / 4 < statusBarHeight
+                    } action: {
+                        isPastCover = $0
+                    }
             } else if isMissing {
                 Text(language("この行事は見つかりませんでした。", "This event could not be found."))
                     .foregroundStyle(Color.ink).padding(16).padding(.top, 140)
@@ -35,7 +42,7 @@ struct EventPage: View {
         } action: {
             statusBarHeight = $0
         }
-        .overlay(alignment: .top) { StatusBarScrim() }
+        .overlay(alignment: .top) { StatusBarScrim(isSolid: isPastCover) }
         .overlay(alignment: .topLeading) {
             RoundIconButton(icon: .chevronLeft, title: language("戻る", "Back")) { dismiss() }
                 .padding(.leading, 16).padding(.top, 4)
@@ -74,16 +81,20 @@ struct EventPage: View {
 }
 
 struct StatusBarScrim: View {
+    let isSolid: Bool
+
     var body: some View {
         GeometryReader { area in
-            LinearGradient(colors: [.ground.opacity(0.92), .ground.opacity(0)], startPoint: .top, endPoint: .bottom)
-                .frame(height: area.safeAreaInsets.top + 8)
+            LinearGradient(colors: colors, startPoint: .top, endPoint: .bottom)
+                .frame(height: area.safeAreaInsets.top + (isSolid ? 0 : 8))
                 .ignoresSafeArea(edges: .top)
         }
         .frame(height: 0)
         .allowsHitTesting(false)
         .accessibilityHidden(true)
     }
+
+    private var colors: [Color] { isSolid ? [.ground, .ground] : [.ground.opacity(0.92), .ground.opacity(0)] }
 }
 
 enum EventSheet: Identifiable {

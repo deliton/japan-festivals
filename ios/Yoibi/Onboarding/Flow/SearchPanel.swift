@@ -2,11 +2,6 @@ import SwiftUI
 import YoibiCore
 
 struct SearchPanel: View {
-    private struct Query: Equatable {
-        let text: String
-        let attempt: Int
-    }
-
     let model: OnboardingModel
     let slot: PlaceSlot
 
@@ -33,7 +28,7 @@ struct SearchPanel: View {
         .padding(.top, 10)
         .background(Color.ground.ignoresSafeArea())
         .onAppear { isTyping = true }
-        .task(id: Query(text: text, attempt: attempt)) {
+        .task(id: "\(attempt) \(text)") {
             expect()
             let found = await model.matches(text, in: language)
             guard !Task.isCancelled else { return }

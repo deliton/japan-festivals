@@ -101,6 +101,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 271460022,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": "中村町",
+   "town_en": "Nakamuracho",
+   "lat": 34.56341,
+   "lon": 135.532426,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271460023,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": "野遠町",
+   "town_en": "Notocho",
+   "lat": 34.562726,
+   "lon": 135.543062,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -393,7 +427,7 @@
   },
   {
    "id": 271460007,
-   "place": 271460013,
+   "place": 271460022,
    "name_ja": "八坂神社（中村町）秋祭り",
    "name_reading": null,
    "name_en": null,
@@ -434,7 +468,7 @@
   },
   {
    "id": 271460008,
-   "place": 271460013,
+   "place": 271460023,
    "name_ja": "八坂神社（野遠町）秋祭り",
    "name_reading": null,
    "name_en": null,

@@ -1,9 +1,8 @@
 import Foundation
 
 struct Spark: Sendable {
-    var x: Double
-    var y: Double
-    var z: Double
+    var heading: CGPoint
+    var depth: Double
     var life: Double
     var delay = 0.0
     var width = 1.0
@@ -12,8 +11,8 @@ struct Spark: Sendable {
 
 struct Shell: Sendable {
     struct Fade: Sendable {
-        let from: Ink
-        let to: Ink
+        let start: Ink
+        let end: Ink
     }
 
     var sparks: [Spark]
@@ -37,8 +36,8 @@ struct Shell: Sendable {
         let progress = age / life
         return fades.map { fade in
             progress < 0.09
-                ? Ink.cream.mixed(with: fade.from, Motion.smooth(0.02, 0.09, progress))
-                : fade.from.mixed(with: fade.to, Motion.smooth(0.42, 0.95, progress))
+                ? Ink.cream.mixed(with: fade.start, Motion.smooth(0.02, 0.09, progress))
+                : fade.start.mixed(with: fade.end, Motion.smooth(0.42, 0.95, progress))
         }
     }
 }
@@ -74,9 +73,11 @@ struct ShellFactory {
             let speed = 1 - jitter * Motion.hash(seed, index * 7 + 12)
             let depth = sin(angle) * ring
             return Spark(
-                x: (cos(angle) * ring * cos(tilt) - height * sin(tilt)) * speed,
-                y: (cos(angle) * ring * sin(tilt) + height * cos(tilt)) * speed,
-                z: depth,
+                heading: CGPoint(
+                    x: (cos(angle) * ring * cos(tilt) - height * sin(tilt)) * speed,
+                    y: (cos(angle) * ring * sin(tilt) + height * cos(tilt)) * speed
+                ),
+                depth: depth,
                 life: 1 - 0.34 * Motion.hash(seed, index * 7 + 13),
                 width: 1 + 0.22 * depth
             )
@@ -86,8 +87,8 @@ struct ShellFactory {
     private func heart(_ count: Int, jitter: Double, size: Double, life: Double) -> [Spark] {
         sphere(count, seed: seed + 5, jitter: jitter).map { spark in
             var spark = spark
-            spark.x *= size
-            spark.y *= size
+            spark.heading.x *= size
+            spark.heading.y *= size
             spark.width *= 0.8
             spark.life *= life
             spark.group = 1
@@ -100,8 +101,8 @@ struct ShellFactory {
             sparks: sphere(count(96), seed: seed, jitter: 0.36) + heart(count(26), jitter: 0.3, size: 0.44, life: 0.82),
             drag: 3.1, gravity: 26, trail: 0.42, life: 2.1,
             fades: [
-                .init(from: colours.outer, to: colours.outer.mixed(with: .ember, 0.55)),
-                .init(from: colours.core, to: colours.core),
+                .init(start: colours.outer, end: colours.outer.mixed(with: .ember, 0.55)),
+                .init(start: colours.core, end: colours.core),
             ]
         )
     }
@@ -111,8 +112,8 @@ struct ShellFactory {
             sparks: sphere(count(76), seed: seed, jitter: 0.1) + heart(count(22), jitter: 0.24, size: 0.42, life: 0.86),
             drag: 3.6, gravity: 20, trail: 0.11, life: 1.8,
             fades: [
-                .init(from: colours.outer, to: colours.outer.mixed(with: .cream, 0.35)),
-                .init(from: colours.core, to: colours.core),
+                .init(start: colours.outer, end: colours.outer.mixed(with: .cream, 0.35)),
+                .init(start: colours.core, end: colours.core),
             ]
         )
     }
@@ -120,14 +121,14 @@ struct ShellFactory {
     private var yanagi: Shell {
         let sparks = sphere(count(58), seed: seed, jitter: 0.34).enumerated().map { index, spark in
             var spark = spark
-            spark.y = spark.y * 0.82 - 0.16
+            spark.heading.y = spark.heading.y * 0.82 - 0.16
             spark.life = 1 - 0.28 * Motion.hash(seed, index + 900)
             spark.width *= 0.82
             return spark
         }
         return Shell(
             sparks: sparks, drag: 1.75, gravity: 50, trail: 0.95, life: 3.5,
-            fades: [.init(from: colours.outer, to: colours.outer.mixed(with: .ember, 0.62))]
+            fades: [.init(start: colours.outer, end: colours.outer.mixed(with: .ember, 0.62))]
         )
     }
 
@@ -137,15 +138,16 @@ struct ShellFactory {
             let angle = (Double(index) + spread) * (Motion.turn / 19) + Motion.hash(seed, 3) * Motion.turn
             let speed = 0.4 + 0.66 * Motion.hash(seed, index + 60)
             return Spark(
-                x: cos(angle) * speed, y: sin(angle) * speed * 0.86 - 0.3, z: Motion.hash(seed, index + 80) - 0.3,
+                heading: CGPoint(x: cos(angle) * speed, y: sin(angle) * speed * 0.86 - 0.3),
+                depth: Motion.hash(seed, index + 80) - 0.3,
                 life: 1 - 0.25 * Motion.hash(seed, index + 90), width: 0.62 + 0.5 * Motion.hash(seed, index + 95)
             )
         }
         return Shell(
             sparks: sparks, drag: 1.9, gravity: 74, trail: 1.25, life: 2.6,
             fades: [
-                .init(from: colours.outer, to: colours.outer.mixed(with: .ember, 0.4)),
-                .init(from: colours.core, to: colours.core),
+                .init(start: colours.outer, end: colours.outer.mixed(with: .ember, 0.4)),
+                .init(start: colours.core, end: colours.core),
             ]
         )
     }
@@ -161,9 +163,9 @@ struct ShellFactory {
         return Shell(
             sparks: sparks, drag: 2.9, gravity: 16, trail: 0.2, life: 2.2,
             fades: [
-                .init(from: colours.outer, to: colours.outer),
-                .init(from: colours.core, to: colours.core),
-                .init(from: .cream, to: .sky),
+                .init(start: colours.outer, end: colours.outer),
+                .init(start: colours.core, end: colours.core),
+                .init(start: .cream, end: .sky),
             ]
         )
     }
@@ -171,9 +173,11 @@ struct ShellFactory {
     private var kitsune: Shell {
         let sparks = FoxShell.points.enumerated().map { index, point in
             Spark(
-                x: point.x * (0.985 + 0.03 * Motion.hash(seed, index)),
-                y: point.y * (0.985 + 0.03 * Motion.hash(seed, index + 200)),
-                z: 0.1,
+                heading: CGPoint(
+                    x: point.place.x * (0.985 + 0.03 * Motion.hash(seed, index)),
+                    y: point.place.y * (0.985 + 0.03 * Motion.hash(seed, index + 200))
+                ),
+                depth: 0.1,
                 life: 1 - 0.24 * Motion.hash(seed, index + 400),
                 width: point.group == 3 ? 1.15 : 1,
                 group: point.group
@@ -182,10 +186,10 @@ struct ShellFactory {
         return Shell(
             sparks: sparks, drag: 3.4, gravity: 8, trail: 0.12, life: 3.5,
             fades: [
-                .init(from: .cream, to: .sky),
-                .init(from: colours.outer, to: colours.outer.mixed(with: .ember, 0.4)),
-                .init(from: colours.core, to: colours.core),
-                .init(from: .cream, to: .cream),
+                .init(start: .cream, end: .sky),
+                .init(start: colours.outer, end: colours.outer.mixed(with: .ember, 0.4)),
+                .init(start: colours.core, end: colours.core),
+                .init(start: .cream, end: .cream),
             ]
         )
     }

@@ -29,8 +29,8 @@ struct Bloom {
     private func position(_ spark: Spark, _ age: Double) -> CGPoint {
         let reach = launch.radius * shell.reach(age)
         return CGPoint(
-            x: launch.centre.x + spark.x * reach + Self.wind * age * age * 0.5,
-            y: launch.centre.y + spark.y * reach + shell.fall(age, scale: scale)
+            x: launch.centre.x + spark.heading.x * reach + Self.wind * age * age * 0.5,
+            y: launch.centre.y + spark.heading.y * reach + shell.fall(age, scale: scale)
         )
     }
 
@@ -45,7 +45,7 @@ struct Bloom {
         let progress = age / (spark.life * shell.life)
         guard progress <= 1 else { return }
         let isFlickering = progress > 0.55 && Motion.hash(seed + index, Int(age * 11)) < 0.36
-        let depth = 0.74 + 0.26 * (spark.z * 0.5 + 0.5)
+        let depth = 0.74 + 0.26 * (spark.depth * 0.5 + 0.5)
         let alpha = (1 - Motion.smooth(0.52, 1, progress)) * (isFlickering ? 0.35 : 1) * depth
         let length = tail(index, progress)
         let steps = shell.steps

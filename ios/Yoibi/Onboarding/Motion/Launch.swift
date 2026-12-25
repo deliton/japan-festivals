@@ -64,8 +64,8 @@ struct Spot: Sendable {
     let centre: CGPoint
     let radius: Double
 
-    init(_ x: Double, _ y: Double, _ radius: Double) {
-        centre = CGPoint(x: x, y: y)
+    init(_ across: Double, _ down: Double, _ radius: Double) {
+        centre = CGPoint(x: across, y: down)
         self.radius = radius
     }
 }

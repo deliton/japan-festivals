@@ -66,7 +66,7 @@ struct VectorScene {
     static func compile(_ shape: SceneSpec.Shape, _ order: [String: Int]) -> Shape {
         let bone = shape.bone ?? ""
         return Shape(
-            path: shape.d.map(SVGPath.parse),
+            path: shape.outline.map(SVGPath.parse),
             bone: order[bone] ?? 0,
             fill: shape.fill.flatMap(Ink.init(text:)),
             stroke: shape.stroke.flatMap(Ink.init(text:)),

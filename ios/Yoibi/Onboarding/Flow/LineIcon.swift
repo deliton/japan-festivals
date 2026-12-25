@@ -16,22 +16,27 @@ struct ArtShape: Shape {
 struct LineIcon: View {
     let name: String
     var size = 24.0
-    var progress = 1.0
+    var isDrawn = true
+    var delay: Double?
 
     private var strokes: [Path] { OnboardingArt.shared.icons[name] ?? [] }
 
     var body: some View {
         ZStack {
             ForEach(strokes.indices, id: \.self) { index in
-                let share = Motion.clamp(progress * Double(strokes.count) - Double(index))
                 ArtShape(source: strokes[index], canvas: CGRect(x: 0, y: 0, width: 24, height: 24))
-                    .trim(from: 0, to: share)
+                    .trim(from: 0, to: isDrawn ? 1 : 0)
                     .stroke(style: StrokeStyle(lineWidth: 1.75 * size / 24, lineCap: .round, lineJoin: .round))
-                    .opacity(share > 0.02 ? 1 : 0)
+                    .opacity(isDrawn ? 1 : 0)
+                    .animation(drawing(index), value: isDrawn)
             }
         }
         .frame(width: size, height: size)
         .accessibilityHidden(true)
+    }
+
+    private func drawing(_ index: Int) -> Animation? {
+        delay.map { .timingCurve(0.5, 0, 0.2, 1, duration: 0.52).delay($0 + Double(index) * 0.1) }
     }
 }
 
@@ -41,32 +46,11 @@ struct DrawnIcon: View {
     let delay: Double
 
     @Environment(\.accessibilityReduceMotion) private var isStill
-    @State private var progress = 0.0
+    @State private var hasArrived = false
 
     var body: some View {
-        Color.clear
-            .frame(width: size, height: size)
-            .modifier(DrawnStrokes(name: name, size: size, progress: isStill ? 1 : progress))
-            .onAppear {
-                withAnimation(.timingCurve(0.5, 0, 0.2, 1, duration: 0.8).delay(delay)) {
-                    progress = 1
-                }
-            }
-    }
-}
-
-private struct DrawnStrokes: ViewModifier, Animatable {
-    let name: String
-    let size: Double
-    var progress: Double
-
-    var animatableData: Double {
-        get { progress }
-        set { progress = newValue }
-    }
-
-    func body(content: Content) -> some View {
-        content.overlay(LineIcon(name: name, size: size, progress: progress))
+        LineIcon(name: name, size: size, isDrawn: isStill || hasArrived, delay: isStill ? nil : delay)
+            .onAppear { hasArrived = true }
     }
 }
 

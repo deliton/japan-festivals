@@ -23,7 +23,11 @@ struct OnboardingCopy {
 
     private static let japanese = Self(
         title: "近くの祭りと花火が\n見つかる",
-        points: ["近所の祭りから全国の行事まで", "日程が未確認のものは、はっきり分かります", "アカウントは要りません"],
+        points: [
+            "近所の祭りから全国の行事まで",
+            "日程が未確認のものは、はっきり分かります",
+            "アカウントは要りません",
+        ],
         start: "はじめる",
         question: "よく行く場所を\n教えてください",
         names: ["自宅", "場所2（任意）", "場所3（任意）"],
@@ -44,7 +48,9 @@ struct OnboardingCopy {
     private static let english = Self(
         title: "Find matsuri and fireworks near you",
         points: [
-            "From neighbourhood festivals to national ones", "Unconfirmed dates are clearly marked", "No account needed",
+            "From neighbourhood festivals to national ones",
+            "Unconfirmed dates are clearly marked",
+            "No account needed",
         ],
         start: "Get started",
         question: "Which places matter to you?",

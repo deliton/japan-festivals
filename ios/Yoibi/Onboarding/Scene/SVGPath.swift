@@ -43,7 +43,8 @@ struct SVGPath {
         switch points.count {
         case 3: path.addCurve(to: end, control1: points[0], control2: points[1])
         case 2: path.addQuadCurve(to: end, control: points[0])
-        default: command == "M" ? path.move(to: end) : path.addLine(to: end)
+        case 1 where command == "M": path.move(to: end)
+        default: path.addLine(to: end)
         }
         current = end
         return true
@@ -62,8 +63,8 @@ struct SVGPath {
     private func pairs(_ count: Int) -> [CGPoint]? {
         var points: [CGPoint] = []
         for _ in 0..<count {
-            guard let x = scanner.scanDouble(), let y = scanner.scanDouble() else { return nil }
-            points.append(CGPoint(x: x, y: y))
+            guard let across = scanner.scanDouble(), let down = scanner.scanDouble() else { return nil }
+            points.append(CGPoint(x: across, y: down))
         }
         return points
     }

@@ -45,9 +45,10 @@ struct PlacesPanel: View {
         }
     }
 
+    private var isShown: Bool { isStill || hasArrived }
+
     private func arriving(_ order: Int, _ content: some View) -> some View {
-        let isShown = isStill || hasArrived
-        return content
+        content
             .offset(y: isShown ? 0 : 46 + Double(order) * 12)
             .opacity(isShown ? 1 : 0)
             .animation(

@@ -45,9 +45,9 @@ struct FestivalRig {
 
     private var places: Poses {
         [
-            "hills": Pose(y: shift(0.12)), "steps": Pose(y: shift(0.3)), "torii": Pose(y: shift(0.32) / 0.95),
-            "stallL": Pose(y: shift(0.62)), "stallR": Pose(y: shift(0.62)), "ground": Pose(y: shift(0.8)),
-            "ember": Pose(y: shift(0.8), sx: 1 + wave(2.1, 0, 0.03), sy: 1 + wave(2.1, 0, 0.03)),
+            "hills": Pose(down: shift(0.12)), "steps": Pose(down: shift(0.3)), "torii": Pose(down: shift(0.32) / 0.95),
+            "stallL": Pose(down: shift(0.62)), "stallR": Pose(down: shift(0.62)), "ground": Pose(down: shift(0.8)),
+            "ember": Pose(down: shift(0.8), wide: 1 + wave(2.1, 0, 0.03), tall: 1 + wave(2.1, 0, 0.03)),
         ]
     }
 
@@ -67,7 +67,7 @@ struct FestivalRig {
         for index in 0..<7 {
             let phase = Double(index) * 0.75
             let pose = Pose(
-                sy: 1 + wave(2.4, -phase, 0.06) + 0.13 * mood.gust * cos(Double(index) * 0.6),
+                tall: 1 + wave(2.4, -phase, 0.06) + 0.13 * mood.gust * cos(Double(index) * 0.6),
                 lean: wave(2.4, 0.8 - phase, 3) + mood.gust * 7
             )
             poses["awningL\(index)"] = pose
@@ -86,7 +86,7 @@ struct FestivalRig {
                 return max(best, sin(age * .pi) * Motion.clamp(launch.radius / 55))
             }
             poses["crowd\(index)"] = Pose(
-                y: shift(0.9) + wave(1.4 + 0.3 * place, place * 2.1, 0.8) - (isStill ? 0 : 5 * cheer),
+                down: shift(0.9) + wave(1.4 + 0.3 * place, place * 2.1, 0.8) - (isStill ? 0 : 5 * cheer),
                 turn: wave(0.9, place, 1.1)
             )
         }
@@ -97,18 +97,19 @@ struct FestivalRig {
         let wonder = mood.wonder
         let bounce = isStill ? 0 : pow(abs(sin(time * 3.3)), 0.7)
         return [
-            "woman": Pose(y: shift(1), turn: wave(0.8, 0.4, 0.35), sy: 1 + wave(1.7, 0, 0.004)),
-            "womanHead": Pose(y: -1.2 * wonder, turn: 4.5 * wonder + wave(0.9, 1, 0.8)),
+            "woman": Pose(down: shift(1), turn: wave(0.8, 0.4, 0.35), tall: 1 + wave(1.7, 0, 0.004)),
+            "womanHead": Pose(down: -1.2 * wonder, turn: 4.5 * wonder + wave(0.9, 1, 0.8)),
             "kanzashi": Pose(turn: wave(2.6, 0, 3) + mood.gust * 10),
             "womanArm": Pose(turn: wave(1.1, 0, 0.8) - 1.5 * wonder),
             "child": Pose(
-                y: shift(1) - (isStill ? 0 : 6.5 * wonder) + wave(2.2, 1, 0.7), turn: wave(1.6, 0, 0.8) - 1.6 * wonder
+                down: shift(1) - (isStill ? 0 : 6.5 * wonder) + wave(2.2, 1, 0.7),
+                turn: wave(1.6, 0, 0.8) - 1.6 * wonder
             ),
             "childHead": Pose(turn: 8 * wonder + wave(1.3, 2, 1.6)),
             "childArm": Pose(turn: wave(2.2, 0.2, 2) - 9 * wonder),
             "yoyo": Pose(
-                x: wave(2.2, 0.2, 0.4) - 3 * wonder, y: 6 * bounce - 2 - 6.4 * wonder,
-                turn: wave(3.3, 0.8, 7), sy: 1 + 0.05 * (bounce - 0.5)
+                across: wave(2.2, 0.2, 0.4) - 3 * wonder, down: 6 * bounce - 2 - 6.4 * wonder,
+                turn: wave(3.3, 0.8, 7), tall: 1 + 0.05 * (bounce - 0.5)
             ),
         ]
     }
@@ -117,17 +118,18 @@ struct FestivalRig {
         for side in strings.indices {
             let curve = curve(side)
             for (index, lantern) in strings[side].lanterns.enumerated() {
-                let left = 1 - lantern.u
-                let (first, second, third) = (left * left, 2 * lantern.u * left, lantern.u * lantern.u)
-                let x = first * curve[0].x + second * curve[1].x + third * curve[2].x
-                let y = first * curve[0].y + second * curve[1].y + third * curve[2].y
+                let spot = Self.point(on: curve, at: lantern.share)
                 look.poses[lantern.bone] = Pose(
-                    x: (x - lantern.x) / 0.85, y: (y - lantern.y) / 0.85,
+                    across: (spot.x - lantern.across) / 0.85, down: (spot.y - lantern.down) / 0.85,
                     turn: wave(1.9, Double(index) * 0.9 + Double(side), 4.5) + mood.gust * 13
                 )
                 light(lantern.bone, index, side, on: &look)
             }
         }
+    }
+
+    private static func point(on curve: [CGPoint], at share: Double) -> CGPoint {
+        Motion.lerp(Motion.lerp(curve[0], curve[1], share), Motion.lerp(curve[1], curve[2], share), share)
     }
 
     private func light(_ bone: String, _ index: Int, _ side: Int, on look: inout SceneLook) {

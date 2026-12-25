@@ -4,8 +4,8 @@ import Foundation
 struct TownState {
     struct Walk {
         let start: Double
-        let from: Double
-        let to: Double
+        let origin: Double
+        let goal: Double
     }
 
     static let spark = 0.3
@@ -67,19 +67,19 @@ struct TownState {
 }
 
 struct FoxWalk {
-    private(set) var x = 0.0
+    private(set) var place = 0.0
     private(set) var lift = 0.0
     private(set) var jumps: [Double] = []
 
     init(_ walks: [TownState.Walk], at time: Double) {
         for walk in walks {
-            let steps = max(1, Int((abs(walk.to - walk.from) / 42).rounded()))
+            let steps = max(1, Int((abs(walk.goal - walk.origin) / 42).rounded()))
             for step in 0..<steps {
                 let start = walk.start + Double(step) * 0.56
                 jumps.append(start)
                 if time >= start {
                     let part = Double(step) + Motion.smooth(0.15, 0.55, time - start)
-                    x = Motion.lerp(walk.from, walk.to, part / Double(steps))
+                    place = Motion.lerp(walk.origin, walk.goal, part / Double(steps))
                 }
                 lift = max(lift, Hop(age: time - start).lift)
             }

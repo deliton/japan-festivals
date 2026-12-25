@@ -17,7 +17,7 @@ struct SceneSpec: Decodable {
     }
 
     struct Shape: Decodable {
-        let d: String?
+        let outline: String?
         let bone: String?
         let fill: String?
         let stroke: String?
@@ -26,13 +26,25 @@ struct SceneSpec: Decodable {
         let glow: String?
         let figure: String?
         let marker: String?
+
+        private enum CodingKeys: String, CodingKey {
+            case outline = "d"
+            case bone, fill, stroke, width, alpha, glow, figure, marker
+        }
     }
 
     struct Lantern: Decodable {
         let bone: String
-        let u: Double
-        let x: Double
-        let y: Double
+        let share: Double
+        let across: Double
+        let down: Double
+
+        private enum CodingKeys: String, CodingKey {
+            case bone
+            case share = "u"
+            case across = "x"
+            case down = "y"
+        }
     }
 
     struct LanternString: Decodable {

@@ -55,7 +55,8 @@ struct Rocket {
             guard own >= 0, own <= 0.6 else { continue }
             var spot = point(born)
             spot.x += index.isMultiple(of: 2) ? -7 : 7
-            Miniature(centre: spot, radius: 7, seed: seed + index * 31, ink: .cream).draw(into: &strokes, progress: own / 0.6)
+            Miniature(centre: spot, radius: 7, seed: seed + index * 31, ink: .cream)
+                .draw(into: &strokes, progress: own / 0.6)
         }
     }
 }

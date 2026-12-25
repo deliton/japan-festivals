@@ -24,7 +24,7 @@ struct TownRig {
         look.glows["stationWindow"] = stationWindow
         for index in 0..<2 {
             let level = 1 - 0.55 * gloom + wave(2.6, Double(index) * 2, 0.06) + 0.3 * light.strength
-            look.poses["lantern\(index)"] = Pose(y: drop(0.7) / 0.8, turn: wave(1.8, Double(index) * 1.6, 6))
+            look.poses["lantern\(index)"] = Pose(down: drop(0.7) / 0.8, turn: wave(1.8, Double(index) * 1.6, 6))
             look.glows["lantern:lantern\(index)"] = GlowLevel(level: level)
             look.glows["halo:lantern\(index)"] = GlowLevel(level: level * (1 + 0.8 * light.strength))
         }
@@ -46,13 +46,13 @@ struct TownRig {
     }
 
     private var land: Poses {
-        ["hillFar": Pose(y: drop(0.2)), "hillNear": Pose(y: drop(0.6)), "torii": Pose(y: drop(0.7) / 0.62)]
+        ["hillFar": Pose(down: drop(0.2)), "hillNear": Pose(down: drop(0.6)), "torii": Pose(down: drop(0.7) / 0.62)]
     }
 
     private func building(_ index: Int) -> Pose {
         let age = age(index)
         let bump = age < 0 ? 0 : exp(-6 * age) * sin(age * 22)
-        return Pose(y: drop(0.7), sx: 1 - 0.05 * bump, sy: 1 + 0.09 * bump)
+        return Pose(down: drop(0.7), wide: 1 - 0.05 * bump, tall: 1 + 0.09 * bump)
     }
 
     private func window(_ index: Int) -> GlowLevel {
@@ -70,7 +70,8 @@ struct TownRig {
     private func pin(_ index: Int) -> Pose {
         let born = isStill ? 1 : time - (state.arrival + 0.62 + Double(index) * 0.13)
         let size = born <= 0 ? 0 : isStill ? 1 : Motion.spring(born, frequency: 2.1, damping: 7)
-        var pose = Pose(y: wave(1.7, Double(index) * 1.4, 1.3), sx: size, sy: size, alpha: Motion.clamp(born * 12))
+        var pose = Pose(down: wave(1.7, Double(index) * 1.4, 1.3), wide: size, tall: size)
+        pose.alpha = Motion.clamp(born * 12)
         let age = age(index)
         if age >= 0 {
             land(&pose, age)
@@ -78,7 +79,7 @@ struct TownRig {
         if index == 0, !isStill {
             worry(&pose)
         }
-        pose.y += drop(0.7)
+        pose.down += drop(0.7)
         return pose
     }
 
@@ -86,14 +87,14 @@ struct TownRig {
         let height = age < 0.2 ? Motion.smooth(0, 0.2, age) : age < 0.36 ? 1 - pow((age - 0.2) / 0.16, 2) : 0
         let landed = age - 0.36
         let squash = landed > 0 ? exp(-7 * landed) * cos(landed * 24) : 0
-        pose.y = pose.y * Motion.smooth(0.8, 1.6, age) - 15 * height
-        pose.sy *= 1 - 0.28 * squash
-        pose.sx *= 1 + 0.2 * squash
+        pose.down = pose.down * Motion.smooth(0.8, 1.6, age) - 15 * height
+        pose.tall *= 1 - 0.28 * squash
+        pose.wide *= 1 + 0.2 * squash
     }
 
     private func worry(_ pose: inout Pose) {
         if let locating = state.locating {
-            pose.y -= 2.6 * abs(sin((time - locating) * 2.6))
+            pose.down -= 2.6 * abs(sin((time - locating) * 2.6))
         }
         if let denied = state.denied {
             let age = time - denied
@@ -105,6 +106,6 @@ struct TownRig {
     private func mark(_ index: Int) -> Pose {
         let age = age(index)
         let pop = age > 0.3 ? 1 + 0.35 * exp(-5 * (age - 0.3)) : 1
-        return Pose(sx: pop, sy: pop)
+        return Pose(wide: pop, tall: pop)
     }
 }

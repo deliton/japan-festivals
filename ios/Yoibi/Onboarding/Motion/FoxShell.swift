@@ -1,12 +1,13 @@
+import CoreGraphics
+
 enum FoxShell {
     struct Point: Sendable {
-        let x: Double
-        let y: Double
+        let place: CGPoint
         let group: Int
     }
 
     static let points: [Point] = stride(from: 0, to: packed.count, by: 3).map { index in
-        Point(x: packed[index], y: packed[index + 1], group: Int(packed[index + 2]))
+        Point(place: CGPoint(x: packed[index], y: packed[index + 1]), group: Int(packed[index + 2]))
     }
 
     private static let packed: [Double] = [

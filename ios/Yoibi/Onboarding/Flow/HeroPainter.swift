@@ -39,7 +39,8 @@ struct HeroPainter {
         } else {
             let camera = pow(1 - Motion.clamp((age - Self.horizon) / 0.72), 3)
             let frame = TownFrame(
-                state: state, time: time, launches: town.launches(around: time), camera: camera, hasFox: age >= Self.leap
+                state: state, time: time, launches: town.launches(around: time), camera: camera,
+                hasFox: age >= Self.leap
             )
             TownPainter(art: art, frame: frame).draw(in: context)
         }
@@ -84,10 +85,9 @@ struct HeroPainter {
 
     private func somersault(_ progress: Double) -> CGAffineTransform {
         let scale = Motion.lerp(art.foxInFestival.a, art.foxInTown.a, Motion.smooth(0.1, 0.95, progress))
-        let x = Motion.lerp(69.6, 112.9, progress)
         let ground = Motion.lerp(418.7, 177.1, pow(progress, 0.62))
-        let y = ground - 104 * sin(.pi * pow(progress, 0.8)) - 260 * scale
-        return CGAffineTransform(translationX: x, y: y)
+        let down = ground - 104 * sin(.pi * pow(progress, 0.8)) - 260 * scale
+        return CGAffineTransform(translationX: Motion.lerp(69.6, 112.9, progress), y: down)
             .rotated(by: Motion.turn * Motion.smooth(0.12, 0.86, progress))
             .scaledBy(x: scale, y: scale)
             .translatedBy(x: -512, y: -700)

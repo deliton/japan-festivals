@@ -55,7 +55,7 @@ struct TownPainter {
         )
         var poses = frame.isStill ? ["foxMarks": Pose(alpha: 0)] : FoxRig(time: time, cue: cue).poses
         poses["foxShadow"] = Pose(alpha: 0)
-        let root = art.foxInTown.concatenating(CGAffineTransform(translationX: walk.x, y: rig.drop(1)))
+        let root = art.foxInTown.concatenating(CGAffineTransform(translationX: walk.place, y: rig.drop(1)))
         FoxPainter(art: art).draw(poses, light: rig.light, root: root, in: context)
     }
 
@@ -112,12 +112,13 @@ struct FallingSparks {
             guard part >= 0, part <= 1 else { continue }
             let fall = part * part * (2.2 - 1.2 * part)
             let arch = 16 * sin(.pi * part) * (1 - 0.35 * Double(index))
-            let x = Motion.lerp(TownState.sky.x, pin.x, 1 - pow(1 - part, 1.35))
-            let y = Motion.lerp(TownState.sky.y, pin.y + 14, fall) - arch
+            let across = Motion.lerp(TownState.sky.x, pin.x, 1 - pow(1 - part, 1.35))
+            let down = Motion.lerp(TownState.sky.y, pin.y + 14, fall) - arch
             let radius = 2.4 * (1 - Double(step) / 30)
             let ink = step < 5 ? Ink.cream : index == 1 ? .sky : .gold
+            let box = CGRect(x: across - radius, y: down - radius, width: radius * 2, height: radius * 2)
             context.fill(
-                Path(ellipseIn: CGRect(x: x - radius, y: y - radius, width: radius * 2, height: radius * 2)),
+                Path(ellipseIn: box),
                 with: .color(ink.color(pow(1 - Double(step) / 27, 1.4)))
             )
         }

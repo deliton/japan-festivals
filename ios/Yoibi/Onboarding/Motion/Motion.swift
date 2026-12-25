@@ -8,12 +8,12 @@ enum Motion {
         min(max(value, low), high)
     }
 
-    static func lerp(_ from: Double, _ to: Double, _ amount: Double) -> Double {
-        from + (to - from) * amount
+    static func lerp(_ start: Double, _ end: Double, _ amount: Double) -> Double {
+        start + (end - start) * amount
     }
 
-    static func smooth(_ from: Double, _ to: Double, _ value: Double) -> Double {
-        let amount = clamp((value - from) / (to - from))
+    static func smooth(_ start: Double, _ end: Double, _ value: Double) -> Double {
+        let amount = clamp((value - start) / (end - start))
         return amount * amount * (3 - 2 * amount)
     }
 
@@ -34,7 +34,7 @@ enum Motion {
         return Double(mixed ^ (mixed >> 15)) / 4_294_967_296
     }
 
-    static func lerp(_ from: CGPoint, _ to: CGPoint, _ amount: Double) -> CGPoint {
-        CGPoint(x: lerp(from.x, to.x, amount), y: lerp(from.y, to.y, amount))
+    static func lerp(_ start: CGPoint, _ end: CGPoint, _ amount: Double) -> CGPoint {
+        CGPoint(x: lerp(start.x, end.x, amount), y: lerp(start.y, end.y, amount))
     }
 }

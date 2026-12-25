@@ -68,14 +68,14 @@ struct FoxRig {
         let lift = Motion.clamp(hop.lift)
         let flash = 0.86 + 0.16 * hop.air
         return [
-            "foxShadow": Pose(sx: 1 - 0.34 * lift, alpha: 1 - 0.5 * lift),
-            "fox": Pose(y: -cue.height * hop.lift, sx: 1 + 0.11 * hop.squash, sy: 1 - 0.15 * hop.squash),
-            "foxBody": Pose(turn: -1.6 * mood + 1.2 * swing(1.15), sy: 1 + 0.008 * breath),
+            "foxShadow": Pose(wide: 1 - 0.34 * lift, alpha: 1 - 0.5 * lift),
+            "fox": Pose(down: -cue.height * hop.lift, wide: 1 + 0.11 * hop.squash, tall: 1 - 0.15 * hop.squash),
+            "foxBody": Pose(turn: -1.6 * mood + 1.2 * swing(1.15), tall: 1 + 0.008 * breath),
             "foxTail": Pose(
                 turn: 5.5 * swing(2.1) * (0.6 + mood) + 15 * echo - 10 * hop.air, lean: 3 * swing(2.1, -0.9)
             ),
             "foxSash": Pose(turn: 4 * swing(2.6, 0.7) - 20 * echo, lean: 3 * swing(3.1)),
-            "foxMarks": Pose(sx: flash, sy: flash, alpha: Motion.clamp(hop.air * 1.6)),
+            "foxMarks": Pose(wide: flash, tall: flash, alpha: Motion.clamp(hop.air * 1.6)),
         ]
     }
 
@@ -96,12 +96,12 @@ struct FoxRig {
         let droop = cue.droop
         let turn = cue.look + cue.tilt + 1.8 * swing(1.15, -0.6) + 4.5 * echo
         return [
-            "foxHead": Pose(y: 5 * breath + 12 * hop.squash, turn: turn),
+            "foxHead": Pose(down: 5 * breath + 12 * hop.squash, turn: turn),
             "foxEarL": Pose(turn: -droop * 26 + 8 * echo + twitch - 6 * hop.air),
             "foxEarR": Pose(turn: droop * 26 - 8 * echo + 6 * hop.air),
-            "foxKnot": Pose(turn: 7 * swing(4.1) - 24 * echo, sx: 1 + 0.07 * swing(5.3)),
-            "foxEye": Pose(sy: 0.08 + 0.92 * blink),
-            "foxMouth": Pose(sx: 1 - 0.2 * droop, sy: 1 + 0.16 * mood + 0.12 * hop.air - 0.3 * droop),
+            "foxKnot": Pose(turn: 7 * swing(4.1) - 24 * echo, wide: 1 + 0.07 * swing(5.3)),
+            "foxEye": Pose(tall: 0.08 + 0.92 * blink),
+            "foxMouth": Pose(wide: 1 - 0.2 * droop, tall: 1 + 0.16 * mood + 0.12 * hop.air - 0.3 * droop),
         ]
     }
 

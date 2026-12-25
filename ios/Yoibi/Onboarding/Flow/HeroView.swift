@@ -26,13 +26,16 @@ struct HeroView: View {
         .frame(height: height)
         .clipShape(.rect(bottomLeadingRadius: 28, bottomTrailingRadius: 28))
         .contentShape(.rect)
-        .onTapGesture { location in
-            guard !isStill else { return }
-            model.ignite(at: CGPoint(x: location.x / scale, y: location.y / scale + crop(CGSize(width: 0, height: height))))
-        }
+        .gesture(SpatialTapGesture().onEnded { ignite(at: $0.location) })
         .overlay(alignment: .bottomTrailing) { label }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(model.copy.illustration))
+    }
+
+    private func ignite(at location: CGPoint) {
+        guard !isStill else { return }
+        let hidden = crop(CGSize(width: 0, height: height))
+        model.ignite(at: CGPoint(x: location.x / scale, y: location.y / scale + hidden))
     }
 
     static var interval: Double? {

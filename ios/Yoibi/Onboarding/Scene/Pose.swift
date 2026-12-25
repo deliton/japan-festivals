@@ -2,11 +2,11 @@ import CoreGraphics
 import Foundation
 
 struct Pose {
-    var x = 0.0
-    var y = 0.0
+    var across = 0.0
+    var down = 0.0
     var turn = 0.0
-    var sx = 1.0
-    var sy = 1.0
+    var wide = 1.0
+    var tall = 1.0
     var lean = 0.0
     var alpha = 1.0
 
@@ -14,15 +14,15 @@ struct Pose {
         let angle = turn * .pi / 180
         let slope = tan(lean * .pi / 180)
         let (cosine, sine) = (cos(angle), sin(angle))
-        let a = cosine * sx
-        let b = sine * sx
-        let c = (cosine * slope - sine) * sy
-        let d = (sine * slope + cosine) * sy
-        return CGAffineTransform(
-            a: a, b: b, c: c, d: d,
-            tx: pivot.x + x - a * pivot.x - c * pivot.y,
-            ty: pivot.y + y - b * pivot.x - d * pivot.y
+        var result = CGAffineTransform(
+            a: cosine * wide, b: sine * wide,
+            c: (cosine * slope - sine) * tall, d: (sine * slope + cosine) * tall,
+            tx: 0, ty: 0
         )
+        let moved = pivot.applying(result)
+        result.tx = pivot.x + across - moved.x
+        result.ty = pivot.y + down - moved.y
+        return result
     }
 }
 

@@ -1,3 +1,9 @@
+included:
+  - ios
+
+excluded:
+  - "ios/**/build"
+  - "ios/**/.build"
 
 disabled_rules:
   - trailing_comma

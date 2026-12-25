@@ -122,9 +122,9 @@ final class OnboardingModel {
         townState.locating = nil
         townState.denied = index == 0 ? nil : townState.denied
         townState.placed[index] = now
-        let from = townState.walks.last?.to ?? 0
+        let origin = townState.walks.last?.goal ?? 0
         townState.walks.append(
-            .init(start: now + TownState.spark + 0.12, from: from, to: TownState.foxStops[index])
+            .init(start: now + TownState.spark + 0.12, origin: origin, goal: TownState.foxStops[index])
         )
         comets = comets.suffix(3) + [Comet(start: now, place: index, origin: rowCentres[index])]
         let colours: [ShellColours] = [.coral, .sky, .gold]

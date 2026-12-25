@@ -9,9 +9,12 @@ from take_down import take_down
 SIZE = {"width": 1280, "height": 853}
 
 
-def row(number, kind="place", clearance="licence"):
-    page = f"https://commons.wikimedia.org/wiki/File:{number}.jpg"
-    return {"id": number, "kind": kind, "clearance": clearance, "page_url": page}
+def page(name):
+    return f"https://commons.wikimedia.org/wiki/File:{name}.jpg"
+
+
+def row(number, kind="place", clearance="licence", name=None):
+    return {"id": number, "kind": kind, "clearance": clearance, "page_url": page(name or number)}
 
 
 class CopyTest(unittest.TestCase):
@@ -19,13 +22,15 @@ class CopyTest(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
-        self.made = []
+        self.made, self.broken = [], []
         self.rows(row(1), row(2, "event"), row(3, clearance="site_terms"), row(4, clearance=None))
 
     def rows(self, *rows):
         write(self.root / "data" / "media" / "images" / "27" / "27127.json", list(rows))
 
     def make(self, root, code, image):
+        if image["page_url"] in self.broken:
+            raise OSError("no answer")
         self.made.append(image["id"])
         for width in (640, 1280):
             path = copy_path(root, code, image["id"], width)
@@ -36,15 +41,18 @@ class CopyTest(unittest.TestCase):
     def copy(self, most=None):
         return copy_all("27", self.make, self.root, most)
 
+    def listed(self):
+        return read(self.root / "data" / "media" / "copies" / "27.json")
+
     def files(self):
         return sorted(path.name for path in (self.root / "public" / "photos" / "27").glob("*"))
 
     def test_only_open_licences_are_copied_and_festivals_come_first(self):
         self.assertEqual(self.copy(most=1)["left"], 1)
         self.assertEqual(self.made, [2])
-        self.assertEqual(self.copy(), {"copied": 2, "left": 0, "removed files": 0, "bytes": 4})
+        self.assertEqual(self.copy(), {"copied": 2, "left": 0, "failed": {}, "removed files": 0, "bytes": 4})
         self.assertEqual(self.made, [2, 1])
-        self.assertEqual(read(self.root / "data" / "media" / "copies" / "27.json"), {"1": SIZE, "2": SIZE})
+        self.assertEqual(self.listed(), {str(number): {"page_url": page(number), **SIZE} for number in (1, 2)})
 
     def test_a_photo_that_lost_its_row_loses_its_copies(self):
         self.copy()
@@ -56,5 +64,23 @@ class CopyTest(unittest.TestCase):
         self.copy()
         found = take_down(2, "2026-12-25", self.root)
         self.assertEqual(self.files(), ["1-1280.webp", "1-640.webp"])
-        self.assertEqual(list(read(self.root / "data" / "media" / "copies" / "27.json")), ["1"])
+        self.assertEqual(list(self.listed()), ["1"])
         self.assertIn("public/photos/27/2-640.webp", found["files"])
+
+    def test_two_pictures_that_swap_numbers_are_copied_again(self):
+        self.copy()
+        self.made.clear()
+        self.rows(row(1, name="2"), row(2, name="1"))
+        self.assertEqual((self.copy()["left"], sorted(self.made)), (0, [1, 2]))
+        self.assertEqual(self.listed()["1"]["page_url"], page(2))
+
+    def test_a_picture_that_fails_does_not_stop_the_others(self):
+        self.broken = [page(2)]
+        report = self.copy()
+        self.assertEqual((report["copied"], report["left"], list(report["failed"])), (1, 1, ["2"]))
+
+    def test_copies_missing_from_the_list_are_deleted_too(self):
+        self.copy()
+        write(self.root / "data" / "media" / "copies" / "27.json", {})
+        take_down(2, "2026-12-25", self.root)
+        self.assertEqual(self.files(), ["1-1280.webp", "1-640.webp"])

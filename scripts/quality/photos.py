@@ -39,6 +39,22 @@ def credit_errors(name: str, image: dict | None, config: dict) -> list[str]:
     ]
 
 
+def size_of(content: bytes) -> dict[str, int]:
+    width, height = (int.from_bytes(content[start : start + 2], "little") & 0x3FFF for start in (26, 28))
+    return {"width": width, "height": height}
+
+
+def copy_errors(name: str, content: bytes, copy: dict | None, image: dict | None) -> list[str]:
+    if copy is None or image is None:
+        return []
+    errors = []
+    if copy.get("page_url") != image.get("page_url"):
+        errors.append(f"{name}: made from another page than the one its row credits, make the copy again")
+    if name.endswith("-1280.webp") and size_of(content) != {side: copy.get(side) for side in ("width", "height")}:
+        errors.append(f"{name}: data/media/copies gives another size")
+    return errors
+
+
 def list_errors(listed: set[tuple[str, str]], found: set[tuple[str, str, int]], rules: dict) -> list[str]:
     wanted = {(code, number, width) for code, number in listed for width in rules["widths"]}
     missing = [
@@ -61,23 +77,29 @@ def rows_of(data: Path) -> dict[tuple[str, str], dict]:
     }
 
 
-def listed_in(data: Path) -> set[tuple[str, str]]:
+def listed_in(data: Path) -> dict[tuple[str, str], dict]:
     paths = sorted((data / "media" / "copies").glob("*.json"))
-    return {(path.stem, number) for path in paths for number in json.loads(path.read_text(encoding="utf-8"))}
+    return {
+        (path.stem, number): copy
+        for path in paths
+        for number, copy in json.loads(path.read_text(encoding="utf-8")).items()
+    }
 
 
 def errors_in(root: Path, files: list[str], config: dict) -> list[str]:
     rules = config["images"]["copies"]
-    rows, found, errors = rows_of(root / "data"), set(), []
+    rows, listed = rows_of(root / "data"), listed_in(root / "data")
+    found, errors = set(), []
     for name in photo_files(files, rules):
         parts = parts_of(name, rules)
         if parts is None:
             errors.append(f"{name}: a copy is called <prefecture>/<id>-<{'|'.join(map(str, rules['widths']))}>.webp")
             continue
         found.add(parts)
-        errors += file_errors(name, (root / name).read_bytes(), rules)
-        errors += credit_errors(name, rows.get(parts[:2]), config)
-    return errors + list_errors(listed_in(root / "data"), found, rules)
+        content, image = (root / name).read_bytes(), rows.get(parts[:2])
+        errors += file_errors(name, content, rules) + credit_errors(name, image, config)
+        errors += copy_errors(name, content, listed.get(parts[:2]), image)
+    return errors + list_errors(set(listed), found, rules)
 
 
 def main() -> int:

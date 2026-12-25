@@ -90,7 +90,7 @@ def main() -> int:
     for error in errors:
         print(f"error: {error}", file=sys.stderr)
     if not errors:
-        print(f"{len(files)} tracked files, nothing private, no photo files, no local paths")
+        print(f"{len(files)} tracked files, nothing private, no photo files out of place, no local paths")
     return 1 if errors else 0
 
 

@@ -11,7 +11,7 @@ They are not covered by the [licence of the code](../../LICENSE). Each belongs t
 
 ## When an owner asks us to take one out
 
-`python3 scripts/media/take_down.py <id>` deletes the row and both files, and the photo does not come back. Push that, and the website stops showing it.
+`python3 scripts/media/take_down.py <id>` deletes the row and both files, and the photo does not come back. Push that, and the website stops showing it. A browser that opened it before may keep it for up to 7 days.
 
 The history of the repository still holds the old files. When the owner wants them gone from there as well:
 

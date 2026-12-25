@@ -126,7 +126,7 @@ Search engines get the page of all Japan, of each prefecture with festivals and 
 
 Each image carries author, source, licence, link to the original page and `clearance`, the reason it may be used. An image enters the database only when it has a clearance and somebody looked at it (`looked_on`), so neither the site nor the app can show another one. Credits are the last block of the page.
 
-No image file is in this repository: the pages load them from Wikimedia Commons. Before launch they should be copied to our own storage.
+Light copies of the photos with an open licence are in [public/photos](public/photos/README.md), so the pages do not wait for another server. For those, `url` and `image_url` are addresses on this website, such as `/photos/27/271270001-1280.webp`: an app puts the address of the website in front. A photo with no copy keeps the address on the server of its source.
 
 ## Keeping the dates right
 
@@ -204,7 +204,6 @@ Typical times (median) on the machine that ran the bench, Node 22:
 ## Not verified
 
 - The pages were tested over HTTP, not looked at in a browser.
-- Three of the four photos in this repository wait for somebody to look at them, so they are not shown.
 - Query times and the update steps have not run on an iPhone.
 - The build has not run on the hosting service, and the first request to a cold function was not measured there.
 - Ads have not been tested with real ids.

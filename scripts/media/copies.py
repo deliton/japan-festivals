@@ -16,20 +16,22 @@ LARGEST = 300_000
 QUALITIES = (60, 50, 40, 30)
 
 
-def packed(picture: Image.Image) -> bytes:
+def packed(picture: Image.Image) -> tuple[bytes, Image.Image]:
     for quality in QUALITIES:
         content = io.BytesIO()
         picture.save(content, "webp", quality=quality, method=6)
         if content.tell() <= LARGEST:
-            return content.getvalue()
-    raise ValueError(f"no quality keeps a picture of {picture.size} under {LARGEST} bytes")
+            return content.getvalue(), picture
+    return packed(resized_to(picture, round(picture.width * 0.8)))
+
+
+def resized_to(picture: Image.Image, width: int) -> Image.Image:
+    return picture.resize((width, round(picture.height * width / picture.width)), Image.Resampling.LANCZOS)
 
 
 def resized(original: bytes, width: int) -> Image.Image:
     picture = ImageOps.exif_transpose(Image.open(io.BytesIO(original))).convert("RGB")
-    if picture.width <= width:
-        return picture
-    return picture.resize((width, round(picture.height * width / picture.width)), Image.Resampling.LANCZOS)
+    return picture if picture.width <= width else resized_to(picture, width)
 
 
 def fetched(image: dict) -> bytes:
@@ -42,10 +44,10 @@ def make(root: Path, code: str, image: dict) -> dict[str, int]:
     original = fetched(image)
     size = {}
     for width in WIDTHS:
-        picture = resized(original, width)
+        content, picture = packed(resized(original, width))
         path = copy_path(root, code, image["id"], width)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(packed(picture))
+        path.write_bytes(content)
         size = {"width": picture.width, "height": picture.height}
     return size
 

@@ -98,6 +98,8 @@ A Wikidata item is used only when its name equals the shrine's, it lies within 1
 
 ## Photos
 
+In the public edition:
+
 | Entries of the calendar | Photos |
 | --- | --- |
 | 1 | Photo of the festival itself: 長田神社 節分祭・古式追儺式 |

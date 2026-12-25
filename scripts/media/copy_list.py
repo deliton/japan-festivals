@@ -31,26 +31,40 @@ def list_path(root: Path, code: str) -> Path:
 
 def forget(root: Path, code: str, number: int) -> list[str]:
     path = list_path(root, code)
-    listed = read(path) if path.exists() else {}
-    if str(number) not in listed:
-        return []
-    write(path, {other: size for other, size in listed.items() if other != str(number)})
-    copies = sorted((root / FOLDER / code).glob(f"{number}-*.webp"))
-    for copy in copies:
+    changed = sorted((root / FOLDER / code).glob(f"{number}-*.webp"))
+    for copy in changed:
         copy.unlink()
-    return [file.relative_to(root).as_posix() for file in (path, *copies)]
+    listed = read(path) if path.exists() else {}
+    if listed.pop(str(number), None):
+        write(path, listed)
+        changed.append(path)
+    return [file.relative_to(root).as_posix() for file in changed]
 
 
-def copy_all(code: str, make: Maker, root: Path = ROOT, most: int | None = None) -> dict[str, int]:
+def still_right(listed: dict[str, dict], images: dict[str, dict]) -> dict[str, dict]:
+    return {
+        number: copy
+        for number, copy in listed.items()
+        if number in images and copy["page_url"] == images[number]["page_url"]
+    }
+
+
+def copy_all(code: str, make: Maker, root: Path = ROOT, most: int | None = None) -> dict[str, object]:
     listed_at = list_path(root, code)
     images = images_of(root, code)
-    listed = read(listed_at) if listed_at.exists() else {}
-    listed = {number: size for number, size in listed.items() if number in images}
+    listed = still_right(read(listed_at) if listed_at.exists() else {}, images)
     removed = remove_others(root, code, set(listed))
     waiting = sorted((number for number in images if number not in listed), key=lambda number: images[number]["kind"])
+    failed = {}
     for number in waiting[:most]:
-        listed[number] = make(root, code, images[number])
+        try:
+            size = make(root, code, images[number])
+        except OSError as error:
+            failed[number] = str(error)
+            continue
+        listed[number] = {"page_url": images[number]["page_url"], **size}
         write(listed_at, listed)
     write(listed_at, dict(sorted(listed.items(), key=lambda row: int(row[0]))))
     size = sum(path.stat().st_size for path in (root / FOLDER / code).glob("*.webp"))
-    return {"copied": len(listed), "left": len(images) - len(listed), "removed files": removed, "bytes": size}
+    left = len(images) - len(listed)
+    return {"copied": len(listed), "left": left, "failed": failed, "removed files": removed, "bytes": size}

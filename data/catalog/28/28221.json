@@ -1987,19 +1987,19 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "SD:-3:6",
+   "rule": "WD:10:2:4:0:9",
    "every_years": 1,
    "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-08",
      "end": "2027-10-17",
      "month": 10,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-10-15",
+     "alternative_end": "2027-10-24",
      "checked_on": "2026-12-25"
     }
    ],

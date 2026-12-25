@@ -1,5 +1,6 @@
 import { addDays, daysBetween, type Lang, monthText, rangeText } from "@/lib/dates";
 import type { EventSummary } from "@/lib/types";
+import { type Days, weekendsAt } from "../weekend/days";
 
 const MONTHS_WITHOUT_YEAR = 300;
 
@@ -22,16 +23,7 @@ export function shortWhen(event: Dated, lang: Lang, today: string): string {
   return lang === "ja" ? `${text}ごろ` : `Around ${text}`;
 }
 
-function weekendOf(today: string): { from: string; to: string } {
-  const weekday = new Date(`${today}T00:00:00Z`).getUTCDay();
-  const saturday = weekday === 0 ? addDays(today, -1) : addDays(today, 6 - weekday);
-  return { from: saturday, to: addDays(saturday, 1) };
-}
-
-export function thisWeekend(today: string): { from: string; to: string } {
-  const weekend = weekendOf(today);
-  return { from: weekend.from < today ? today : weekend.from, to: weekend.to };
-}
+export const thisWeekend = (today: string): Days => weekendsAt(today).now;
 
 interface SoonWords {
   now: string;

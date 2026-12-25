@@ -86,6 +86,23 @@
    "wikidata": null
   },
   {
+   "id": 1134,
+   "registry": null,
+   "name_ja": "皇大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "平磯四丁目",
+   "town_en": "Hiraiso 4",
+   "lat": 34.628851,
+   "lon": 135.056174,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 1199,
    "registry": null,
    "name_ja": "海神社",
@@ -120,6 +137,91 @@
    "wikidata": null
   },
   {
+   "id": 1259,
+   "registry": null,
+   "name_ja": "東名荒神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "名谷町",
+   "town_en": "Myodanicho",
+   "lat": 34.662028,
+   "lon": 135.068106,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1316,
+   "registry": null,
+   "name_ja": "舞子六神社",
+   "name_reading": "まいころくじんじゃ",
+   "name_en": "Maikoroku Shrine",
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "西舞子一丁目",
+   "town_en": "Nishimaiko 1",
+   "lat": 34.637222,
+   "lon": 135.028889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11613612"
+  },
+  {
+   "id": 1323,
+   "registry": null,
+   "name_ja": "下畑大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "下畑町",
+   "town_en": "Shimohatacho",
+   "lat": 34.650689,
+   "lon": 135.084777,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1328,
+   "registry": null,
+   "name_ja": "塩屋若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "塩屋町四丁目",
+   "town_en": "Shioyacho 4",
+   "lat": 34.63539,
+   "lon": 135.081304,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1331,
+   "registry": null,
+   "name_ja": "宮野尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": "名谷町梨原2349-8",
+   "town_ja": "名谷町",
+   "town_en": "Myodanicho",
+   "lat": 34.662028,
+   "lon": 135.068106,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 1344,
    "registry": null,
    "name_ja": "平磯3丁目7 垂水漁港",
@@ -134,6 +236,40 @@
    "lon": 135.05277778,
    "precision": "venue",
    "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1351,
+   "registry": null,
+   "name_ja": "瑞丘八幡神社",
+   "name_reading": "みずおかはちまんじんじゃ",
+   "name_en": "Mizuoka Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "高丸一丁目",
+   "town_en": "Takamaru 1",
+   "lat": 34.635167,
+   "lon": 135.055944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11573858"
+  },
+  {
+   "id": 1391,
+   "registry": null,
+   "name_ja": "舞子若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28108",
+   "address_ja": null,
+   "town_ja": "東舞子町",
+   "town_en": "Higashimaikocho",
+   "lat": 34.632261,
+   "lon": 135.036231,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -329,6 +465,45 @@
    "motif": "general"
   },
   {
+   "id": 1135,
+   "place": 1134,
+   "name_ja": "皇大神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:1:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-01",
+     "end": "2027-06-01",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301191.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 1205,
    "place": 1199,
    "name_ja": "海神社 盆踊り",
@@ -405,6 +580,304 @@
    "motif": "bon_dance"
   },
   {
+   "id": 1269,
+   "place": 1259,
+   "name_ja": "東名荒神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:4",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301194.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1329,
+   "place": 1316,
+   "name_ja": "舞子六神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301193.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1336,
+   "place": 1323,
+   "name_ja": "下畑大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301197.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1341,
+   "place": 1328,
+   "name_ja": "塩屋若宮神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301192.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1342,
+   "place": 1026,
+   "name_ja": "奥畑大歳神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301195.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1345,
+   "place": 1331,
+   "name_ja": "宮野尾神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-tarumi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1349,
+   "place": 1199,
+   "name_ja": "海神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:10:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301189.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 1359,
    "place": 1344,
    "name_ja": "垂水4地区 布団太鼓練り合わせ",
@@ -441,6 +914,89 @@
     }
    ],
    "motif": "futon_daiko"
+  },
+  {
+   "id": 1366,
+   "place": 1351,
+   "name_ja": "瑞丘八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301190.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1409,
+   "place": 1391,
+   "name_ja": "舞子若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301199.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

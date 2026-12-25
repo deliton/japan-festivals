@@ -4,18 +4,24 @@ import type { EventSummary } from "./types";
 
 export type Addressed = Pick<EventSummary, "slug_ja" | "slug_en">;
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const hosted = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || (hosted ? `https://${hosted}` : "http://localhost:3000");
 
 export const SITE = {
   ja: {
     name: "よいび",
-    title: "よいび - 祭りと花火",
+    title: "よいび｜日本の祭り・花火の日程と地図",
     description: "近くの祭りと花火を、日程の確かさとあわせて探せます。",
+    summary:
+      "祭りと花火を、地域、日付、地図、カレンダーから探せます。日程が発表されたものか、例年の見込みか、まだ確認できていないかを一件ごとに示します。",
   },
   en: {
     name: "Yoibi",
-    title: "Yoibi: Matsuri & Fireworks",
+    title: "Yoibi: matsuri and fireworks in Japan, dates and map",
     description: "Find matsuri and fireworks in Japan, and see how certain each date is.",
+    summary:
+      "Find matsuri and fireworks in Japan by area, date, map and calendar. Each one says whether its date is announced, expected from other years or not confirmed yet.",
   },
 } as const;
 

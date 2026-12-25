@@ -1,4 +1,5 @@
-import { motifOf } from "../art/motifs";
+import type { Art } from "../art/covers";
+import { COVERS, motifOf } from "../art/motifs";
 import styles from "./cover.module.css";
 import type { CardEvent } from "./types";
 
@@ -9,15 +10,19 @@ export function schemeOf(event: Pick<CardEvent, "id" | "motif" | "type">): Schem
   return event.id % 2 === 0 ? "night" : "tint";
 }
 
-export function Cover({ event }: { event: Pick<CardEvent, "id" | "motif" | "type"> }) {
+export function Picture({ art, scheme }: { art: Art; scheme: Scheme }) {
   return (
     <svg
-      className={`${styles.art} ${styles[schemeOf(event)]}`}
+      className={`${styles.art} ${styles[scheme]}`}
       viewBox="0 0 400 300"
       preserveAspectRatio="xMidYMid slice"
       aria-hidden="true"
     >
-      <use href={`/art/covers.svg#${motifOf(event)}`} width="400" height="300" />
+      <use href={`${COVERS}#${art}`} width="400" height="300" />
     </svg>
   );
+}
+
+export function Cover({ event }: { event: Pick<CardEvent, "id" | "motif" | "type"> }) {
+  return <Picture art={motifOf(event)} scheme={schemeOf(event)} />;
 }

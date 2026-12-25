@@ -1,0 +1,1764 @@
+{
+  "introduction": [
+    "Owners whose photos or words the project leaves out, or uses only as facts, with the reason and the place to ask. An owner has been contacted only if its state says so.",
+    "",
+    "What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. The link lets a reader check the date.",
+    "",
+    "The count of festivals says how many entries were read on pages of that owner, or how many a single picture would serve. It covers Kobe and Akashi (436 festivals) and 26 of the 72 towns, villages and wards of Osaka Prefecture (833 festivals), as of 25 December 2026. A festival can count for several owners. New owners are added as the catalogue grows, and those with fewer than five festivals only when there is a reason to write to them.",
+    "",
+    "The states are: not contacted, asked, granted, refused, and no request needed. This page is made from `permissions.json` by `python3 scripts/media/permissions.py`. Change the state and its day there, and run it again."
+  ],
+  "groups": {
+    "photos": {
+      "title": "Photos",
+      "note": "Photos are what most festivals lack, so these come first."
+    },
+    "guides": {
+      "title": "Registers and local guides",
+      "note": "The pages that know the most small festivals. A yes would let us show their words and photos, not only the date and the place."
+    },
+    "towns": {
+      "title": "Towns",
+      "note": "Official websites whose words or photos are closed."
+    },
+    "organisers": {
+      "title": "Shrines, temples and organisers",
+      "note": "The first of them. Small shrines are asked in the same way: a photo of the festival and a line on its history. They are not listed one by one until there is a reason to write to them."
+    },
+    "authors": {
+      "title": "Pictures to confirm",
+      "note": "Pictures on Wikimedia Commons that say they have an open licence, where it is not clear who gave it."
+    },
+    "listings": {
+      "title": "Listing sites",
+      "note": "Commercial guides whose terms close their content."
+    },
+    "ready": {
+      "title": "Already possible, no request needed",
+      "note": "Owners whose rules already allow the use with a credit."
+    }
+  },
+  "owners": [
+    {
+      "name_ja": "公益財団法人大阪観光局",
+      "name_en": "Osaka Convention & Tourism Bureau",
+      "group": "photos",
+      "reason": "Tourism promotion only, one application per photo",
+      "sources": [],
+      "want": "Photos of festivals from PHOTO LIBRARY OSAKA, for the whole prefecture. Its search shows 111 items under festivals and annual events.",
+      "examples": [
+        {
+          "name": "festivals in the library",
+          "url": "https://photo.osaka-info.jp/?search_param&sydo=_sy&junr=102_ju&sesn=_se&area=_ar&frwd=_fr&sort=_sr"
+        },
+        {
+          "name": "杭全神社",
+          "url": "https://osaka-info.jp/spot/kumatajinja/"
+        },
+        {
+          "name": "日根神社",
+          "url": "https://osaka-info.jp/spot/hinejinja/"
+        }
+      ],
+      "why": "Photos are free only to promote tourism to Osaka, and each use needs its own application. The rules speak of brochures, news, advertising and websites, not of apps. Passing a photo on, selling it and linking straight to the file are not allowed, so it is not clear whether an app with ads and a paid version fits.",
+      "rule_url": "https://photo.osaka-info.jp/guide/",
+      "read_on": "2026-12-25",
+      "ask": "Ask first whether an app with ads and a paid version counts, then one application per photo",
+      "ask_url": "https://photo.osaka-info.jp/guide/",
+      "shown": "facts",
+      "festivals": 9,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "東大阪市",
+      "name_en": "City of Higashiosaka",
+      "group": "photos",
+      "reason": "Photos lent on application, commercial use possible",
+      "sources": ["higashiosaka-city"],
+      "want": "Photos taken by its public relations division, and photos on its festival pages.",
+      "examples": [
+        {
+          "name": "events of Higashiosaka",
+          "url": "https://www.city.higashiosaka.lg.jp/pr/0000019107.html"
+        },
+        {
+          "name": "rule for the whole site",
+          "url": "https://www.city.higashiosaka.lg.jp/site_policy/0000000029.html"
+        }
+      ],
+      "why": "The division lends its photos on application, also for a commercial use, with the credit 「東大阪市提供」. It has to be told which photo and how it will look, photos with people may be refused, and passing them on is not allowed. The rest of the site may not be copied without permission, and it asks that links go to its first page, and to be told of them.",
+      "rule_url": "https://www.city.higashiosaka.lg.jp/0000043080.html",
+      "read_on": "2026-12-25",
+      "ask": "Public Relations Division, with the application sheet of the same page",
+      "ask_url": "https://www.city.higashiosaka.lg.jp/0000043080.html",
+      "shown": "facts",
+      "festivals": 15,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "公益社団法人堺観光コンベンション協会",
+      "name_en": "Sakai Tourism & Convention Bureau",
+      "group": "photos",
+      "reason": "One application per use",
+      "sources": ["sakai-tourism"],
+      "want": "Photos of futon-daiko and danjiri from its photo library, and its pages on the festivals of Sakai.",
+      "examples": [
+        {
+          "name": "ふとん太鼓",
+          "url": "https://www.sakai-tcb.or.jp/sakai-hyakucho/futon-daiko/"
+        },
+        {
+          "name": "開口神社 八朔祭",
+          "url": "https://www.sakai-tcb.or.jp/event/detail/712"
+        }
+      ],
+      "why": "Photos are lent free to promote Sakai, one use for each application. They may be part of a website or a program, but not of a service that hands the data on, nor of a site with a login. Linking straight to a photo file is not allowed.",
+      "rule_url": "https://www.sakai-tcb.or.jp/photo/form",
+      "read_on": "2026-12-25",
+      "ask": "Application form of the photo library",
+      "ask_url": "https://www.sakai-tcb.or.jp/photo/form",
+      "shown": "facts",
+      "festivals": 23,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "堺市",
+      "name_en": "City of Sakai",
+      "group": "photos",
+      "reason": "All rights reserved, photos lent on a written application",
+      "sources": ["sakai-city"],
+      "want": "Photos held by its public relations division, and photos on its festival pages.",
+      "examples": [
+        {
+          "name": "events of Sakai",
+          "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html"
+        },
+        {
+          "name": "rule for the whole site",
+          "url": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html"
+        }
+      ],
+      "why": "The site may not be copied without permission. The division lends its photos free to promote the city, after a written application and for one month as a rule. It refuses a use for the profit of one organisation unless its head allows it.",
+      "rule_url": "https://www.city.sakai.lg.jp/shisei/sonota/jyorei/youkou/bunsyo/010310-1-6.html",
+      "read_on": "2026-12-25",
+      "ask": "Public Relations Division, form at the end of the rule",
+      "ask_url": "https://www.city.sakai.lg.jp/cgi-bin/formmail/formmail.cgi?d=010310_1",
+      "shown": "facts",
+      "festivals": 48,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "箕面市観光協会",
+      "name_en": "Minoh Tourism Association",
+      "group": "photos",
+      "reason": "Photos lent on application",
+      "sources": ["minoh-tourism"],
+      "want": "Photos of the festivals of Minoh.",
+      "examples": [
+        {
+          "name": "箕面まつり",
+          "url": "https://minohkankou.net/sights/382/"
+        },
+        {
+          "name": "まんどろ火祭り",
+          "url": "https://minohkankou.net/sights/379/"
+        }
+      ],
+      "why": "The association provides photos on application. Photos of 勝尾寺 have a policy of their own and are asked of the temple.",
+      "rule_url": "https://minohkankou.net/forbusiness-draft/",
+      "read_on": "2026-12-25",
+      "ask": "Application sheet on the same page",
+      "ask_url": "https://minohkankou.net/forbusiness-draft/",
+      "shown": "facts",
+      "festivals": 10,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "神戸ルミナリエ組織委員会",
+      "name_en": "Kobe Luminarie Organising Committee",
+      "group": "photos",
+      "reason": "Rights in the light work shown",
+      "sources": [],
+      "want": "A yes to show one photo of the Kobe Luminarie from Wikimedia Commons, or one of the four that the committee lends.",
+      "examples": [
+        {
+          "name": "photo on Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC30%E5%9B%9E%E7%A5%9E%E6%88%B8%E3%83%AB%E3%83%9F%E3%83%8A%E3%83%AA%E3%82%A8%281%29.jpg"
+        }
+      ],
+      "why": "The photo has an open licence from its photographer, but it shows a light work that someone else may hold rights in. The committee lends its own photos by application, one use each, to promote the event and Kobe, uncropped and with its credit, and sees the result before it is published. The name is its registered trademark, and its dates in the catalogue come from the City of Kobe. No rule was found on photos taken by visitors.",
+      "rule_url": "https://kobe-luminarie.jp/apply/",
+      "read_on": "2026-12-25",
+      "ask": "Application form of the committee",
+      "ask_url": "https://kobe-luminarie.jp/apply/apply_form/",
+      "shown": "nothing",
+      "festivals": 1,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "一般社団法人東北観光推進機構",
+      "name_en": "Tohoku Tourism Promotion Organization",
+      "group": "photos",
+      "reason": "Tourism promotion only, nothing said of apps",
+      "sources": [],
+      "want": "Photos of the festivals of Tohoku, for when the catalogue reaches it.",
+      "examples": [],
+      "why": "Photos are free to promote tourism to Tohoku, with no application and no credit. The page of each photo forbids reproduction without permission, and nothing is said of apps, ads or paid versions, so the use has to be confirmed.",
+      "rule_url": "https://www.tohokukanko.jp/photos/index_1________2.html",
+      "read_on": "2026-12-25",
+      "ask": "The organisation, by the contacts on its page",
+      "ask_url": "https://www.tohokukanko.jp/business/about-us/index.html",
+      "shown": "nothing",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "公益社団法人新潟県観光協会",
+      "name_en": "Niigata Prefectural Tourist Association",
+      "group": "photos",
+      "reason": "Tourism promotion only, by application",
+      "sources": [],
+      "want": "Photos of festivals and fireworks of Niigata, for when the catalogue reaches it.",
+      "examples": [],
+      "why": "Photos are lent free to promote tourism to Niigata, after an application that states the use. The files may not be passed on, and nothing is said of apps, ads or paid versions.",
+      "rule_url": "https://niigata-kankou.or.jp/photo/guide.html",
+      "read_on": "2026-12-25",
+      "ask": "Contact form for businesses",
+      "ask_url": "https://niigata-kankou.or.jp/business/form/contact/",
+      "shown": "nothing",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "福井市",
+      "name_en": "City of Fukui",
+      "group": "photos",
+      "reason": "Not for sites that gather tourist information",
+      "sources": [],
+      "want": "Photos of the festivals of Fukui, for when the catalogue reaches it.",
+      "examples": [],
+      "why": "Photos are lent only to promote tourism to the city. Websites that gather tourist information widely, such as portals, are excluded by name, so only a special permission would do. Linking straight to a photo is not allowed.",
+      "rule_url": "https://fuku-iro.jp/photo/terms.html",
+      "read_on": "2026-12-25",
+      "ask": "Contact form of the site",
+      "ask_url": "https://fuku-iro.jp/form/contact/",
+      "shown": "nothing",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "兵庫県神社庁",
+      "name_en": "Hyogo Shrine Association",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["hyogo-jinjacho"],
+      "want": "The page of each shrine in its register: history, deities and festival days.",
+      "examples": [
+        {
+          "name": "弓弦羽神社",
+          "url": "https://www.hyogo-jinjacho.com/data/6301002.html"
+        },
+        {
+          "name": "保久良神社",
+          "url": "https://www.hyogo-jinjacho.com/data/6301007.html"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.hyogo-jinjacho.com/",
+      "read_on": "2026-12-25",
+      "ask": "By phone or fax, on its contact page",
+      "ask_url": "https://www.hyogo-jinjacho.com/contact/",
+      "shown": "facts",
+      "festivals": 383,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "山車・だんじり悉皆調査（個人サイト）",
+      "name_en": "Survey of floats and danjiri (personal site)",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["iwanee"],
+      "want": "Its notes on the floats of each district, and its photos.",
+      "examples": [
+        {
+          "name": "明石",
+          "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm"
+        },
+        {
+          "name": "摂津",
+          "url": "http://www5a.biglobe.ne.jp/~iwanee/osaka-settsu.htm"
+        }
+      ],
+      "why": "No rule on reuse was found. Links are free, and the site asks to be told of them.",
+      "rule_url": "http://www5a.biglobe.ne.jp/~iwanee/",
+      "read_on": "2026-12-25",
+      "ask": "By the contact on its top page",
+      "ask_url": "http://www5a.biglobe.ne.jp/~iwanee/",
+      "shown": "facts",
+      "festivals": 123,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "ローカログ",
+      "name_en": "Localog",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["localog"],
+      "want": "Its descriptions of small neighbourhood festivals.",
+      "examples": [
+        {
+          "name": "枚方の夏祭り",
+          "url": "https://local-media.heteml.net/?p=51234"
+        }
+      ],
+      "why": "No rule on reuse was found. Without a licence, words and photos need a yes.",
+      "rule_url": "https://local-media.heteml.net/",
+      "read_on": "2026-12-25",
+      "ask": "Contact page",
+      "ask_url": "https://local-media.heteml.net/contact",
+      "shown": "facts",
+      "festivals": 65,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "さあ 明石",
+      "name_en": "Saa Akashi",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["akashi-ganbaro"],
+      "want": "Its photos and descriptions of the summer festivals of the neighbourhoods of Akashi.",
+      "examples": [
+        {
+          "name": "夏祭り",
+          "url": "https://akashi.ganbaro.org/natumaturi2024.php"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://akashi.ganbaro.org/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://akashi.ganbaro.org/mail/",
+      "shown": "facts",
+      "festivals": 44,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "明石じゃーなる",
+      "name_en": "Akashi Journal",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["akashi-journal"],
+      "want": "Its photos and reports of the autumn festivals of Akashi.",
+      "examples": [
+        {
+          "name": "秋祭り",
+          "url": "https://akashi-journal.com/matome/akimaturi/"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://akashi-journal.com/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://akashi-journal.com/contact/",
+      "shown": "facts",
+      "festivals": 40,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "明石たうんず",
+      "name_en": "Akashi Towns",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["akashi-towns"],
+      "want": "Its photos and reports of the festivals of Akashi.",
+      "examples": [
+        {
+          "name": "岩屋神社 おしゃたか舟神事",
+          "url": "https://akashitowns.com/event/18289/"
+        },
+        {
+          "name": "秋祭り",
+          "url": "https://akashitowns.com/event/27000/"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://akashitowns.com/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://akashitowns.com/contact/",
+      "shown": "facts",
+      "festivals": 37,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "号外NET（本氣メディア株式会社）",
+      "name_en": "Gogai NET",
+      "group": "guides",
+      "reason": "Permission in advance, commercial use is paid",
+      "sources": [],
+      "want": "Its photos and reports of danjiri and Bon dances, town by town.",
+      "examples": [
+        {
+          "name": "八木地区だんじり祭",
+          "url": "https://kishiwada-kaizuka.goguynet.jp/2026/10/10/danjiri-26/"
+        }
+      ],
+      "why": "Reuse needs permission in advance. A commercial use is paid: the page gives 4,000 yen a month for one photo in one medium as an example.",
+      "rule_url": "https://kishiwada-kaizuka.goguynet.jp/about/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://kishiwada-kaizuka.goguynet.jp/contact/",
+      "shown": "nothing",
+      "festivals": 18,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "そらいろ",
+      "name_en": "Sorairo",
+      "group": "guides",
+      "reason": "Reproduction needs permission",
+      "sources": [],
+      "want": "Its photos and route notes on the danjiri of Higashinada, Kobe.",
+      "examples": [
+        {
+          "name": "東灘のだんじり",
+          "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/"
+        }
+      ],
+      "why": "Its articles and pictures may not be reproduced without permission. Its pictures may belong to others.",
+      "rule_url": "https://forestpost-jp.com/privacypolicy/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://forestpost-jp.com/contact/",
+      "shown": "nothing",
+      "festivals": 12,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "ニッポン旅マガジン",
+      "name_en": "Nippon Tabi Magazine",
+      "group": "guides",
+      "reason": "Rule not read, the site did not open",
+      "sources": [],
+      "want": "Its photos and descriptions of festivals.",
+      "examples": [
+        {
+          "name": "住吉祭",
+          "url": "https://tabi-mag.jp/os0076/"
+        }
+      ],
+      "why": "Its rule could not be read: the site did not open from our tools. Read it before asking.",
+      "rule_url": "https://tabi-mag.jp/aboutus/",
+      "read_on": null,
+      "ask": "Its page about the editors, not opened",
+      "ask_url": "https://tabi-mag.jp/aboutus/",
+      "shown": "nothing",
+      "festivals": 9,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "公益社団法人高槻市観光協会",
+      "name_en": "Takatsuki Tourism Association",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["takatsuki-tourism"],
+      "want": "Photos and descriptions of the festivals of Takatsuki.",
+      "examples": [],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.takatsuki-kankou.org/about/",
+      "read_on": "2026-12-25",
+      "ask": "By the contacts on the same page",
+      "ask_url": "https://www.takatsuki-kankou.org/about/",
+      "shown": "facts",
+      "festivals": 7,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "うえまちweb（NPO法人まち・すまいづくり）",
+      "name_en": "Uemachi web",
+      "group": "guides",
+      "reason": "No licence stated",
+      "sources": ["uemachiweb"],
+      "want": "Its list of the summer festivals and Bon dances of the Uemachi area of Osaka.",
+      "examples": [],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://uemachiweb.com/privacy-policy/",
+      "read_on": "2026-12-25",
+      "ask": "Contact page, not opened",
+      "ask_url": "https://uemachiweb.com/contact/",
+      "shown": "facts",
+      "festivals": 6,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "はりまっぷ",
+      "name_en": "Harimap",
+      "group": "guides",
+      "reason": "Reproduction needs permission",
+      "sources": [],
+      "want": "Its notes on the autumn festivals of Tarumi, Kobe.",
+      "examples": [
+        {
+          "name": "垂水の秋祭り",
+          "url": "https://harimap.com/tarumi-autumn-festivals-20261010/"
+        }
+      ],
+      "why": "Reproduction and changes are not allowed without permission.",
+      "rule_url": "https://harimap.com/privacy-policy/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form, which has a topic for copyright",
+      "ask_url": "https://harimap.com/contact/",
+      "shown": "nothing",
+      "festivals": 5,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "八尾市",
+      "name_en": "City of Yao",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["yao-city"],
+      "want": "Photos and descriptions on its festival pages, and its map of the danjiri festivals.",
+      "examples": [
+        {
+          "name": "高安まつり",
+          "url": "https://www.city.yao.osaka.jp/shisei/kouhou/1007738/1024870.html"
+        },
+        {
+          "name": "恩智まつり",
+          "url": "https://www.city.yao.osaka.jp/shisei/kouhou/1007738/1025083.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. It asks that links go to its first page.",
+      "rule_url": "https://www.city.yao.osaka.jp/about/site/1013507.html",
+      "read_on": "2026-12-25",
+      "ask": "Public Relations Division, which has to be asked before any reuse",
+      "ask_url": "https://www.city.yao.osaka.jp/cgi-bin/contacts/G110130",
+      "shown": "facts",
+      "festivals": 67,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "箕面市",
+      "name_en": "City of Minoh",
+      "group": "towns",
+      "reason": "Words free with the source named, photos need permission",
+      "sources": ["minoh-city"],
+      "want": "Photos on its festival pages.",
+      "examples": [
+        {
+          "name": "箕面まつり",
+          "url": "https://www.city.minoh.lg.jp/syoukou/maturi/r8minohmatsuri.html"
+        },
+        {
+          "name": "もみじまつり",
+          "url": "https://www.city.minoh.lg.jp/brandsenryaku/event/momijimatsuri2026.html"
+        }
+      ],
+      "why": "Its words may be quoted, reproduced and copied with the source named. A photo has to be asked of the division that made its page. A link to a page other than the first one has to be asked of the division that made it.",
+      "rule_url": "https://www.city.minoh.lg.jp/about.html",
+      "read_on": "2026-12-25",
+      "ask": "The division named on the page of each photo",
+      "ask_url": "https://www.city.minoh.lg.jp/otoiawase/index.html",
+      "shown": "facts",
+      "festivals": 42,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "柏原市",
+      "name_en": "City of Kashiwara",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["kashiwara-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "夏祭り",
+          "url": "https://www.city.kashiwara.lg.jp/docs/2025061100016/"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation.",
+      "rule_url": "https://www.city.kashiwara.lg.jp/docs/2014062300013/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://www.city.kashiwara.lg.jp/inquiry/10/",
+      "shown": "facts",
+      "festivals": 39,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "池田市",
+      "name_en": "City of Ikeda",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["ikeda-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "events of Ikeda",
+          "url": "https://www.city.ikeda.osaka.jp/soshiki/siminseikatsu/citypro/event/17018.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation.",
+      "rule_url": "https://www.city.ikeda.osaka.jp/homepage/copyright.html",
+      "read_on": "2026-12-25",
+      "ask": "General form for opinions, since the rule names no division",
+      "ask_url": "https://www.city.ikeda.osaka.jp/shisei_info/comment/goiken/index.html",
+      "shown": "facts",
+      "festivals": 25,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "泉佐野市",
+      "name_en": "City of Izumisano",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["izumisano-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "イベント",
+          "url": "https://www.city.izumisano.lg.jp/izumisano/ikitai/event.html"
+        }
+      ],
+      "why": "Words and photos may not be used or reproduced without permission.",
+      "rule_url": "https://www.city.izumisano.lg.jp/policy.html",
+      "read_on": "2026-12-25",
+      "ask": "No page for requests was found, so by the city hall contacts on the same page",
+      "ask_url": "https://www.city.izumisano.lg.jp/policy.html",
+      "shown": "facts",
+      "festivals": 23,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大阪市中央区「大阪中心」",
+      "name_en": "Osaka Chuo Ward, The Heart of Osaka",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["osaka-chushin"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "event page",
+          "url": "https://osaka-chushin.jp/event/62339"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. Some pictures belong to others. This site is stricter than the website of the city.",
+      "rule_url": "https://osaka-chushin.jp/copyright",
+      "read_on": "2026-12-25",
+      "ask": "The ward office group named on this page, which passes it to the person in charge of each page",
+      "ask_url": "https://osaka-chushin.jp/about-this-site",
+      "shown": "facts",
+      "festivals": 22,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大阪府",
+      "name_en": "Osaka Prefecture",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["osaka-prefecture"],
+      "want": "Photos and records of folk traditions, and its event pages.",
+      "examples": [
+        {
+          "name": "白島の太鼓念仏",
+          "url": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/kiroku.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. The division that made a page asks to be told of a link to it.",
+      "rule_url": "https://www.pref.osaka.lg.jp/o070050/koho/information/use.html",
+      "read_on": "2026-12-25",
+      "ask": "The division named at the foot of each page",
+      "ask_url": "https://www.pref.osaka.lg.jp/o070050/koho/information/index.html",
+      "shown": "facts",
+      "festivals": 18,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "能勢町",
+      "name_en": "Town of Nose",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["nose-town"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "folk traditions of Nose",
+          "url": "https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/895.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation.",
+      "rule_url": "https://www.town.nose.osaka.jp/soshiki/soumuka/seisakusuishin/homepage/989.html",
+      "read_on": "2026-12-25",
+      "ask": "Contact form of the division in charge of the site",
+      "ask_url": "https://www.town.nose.osaka.jp/cgi-bin/inquiry.php/3?page_no=989",
+      "shown": "facts",
+      "festivals": 11,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "千早赤阪村",
+      "name_en": "Village of Chihayaakasaka",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["chihayaakasaka-village"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "小吹台夏祭り",
+          "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/6924.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. It asks that links go to its first page, and to be told of them.",
+      "rule_url": "https://www.vill.chihayaakasaka.osaka.jp/homepage/copyright.html",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://www.vill.chihayaakasaka.osaka.jp/cgi-bin/inquiry.php/33",
+      "shown": "facts",
+      "festivals": 11,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大東市",
+      "name_en": "City of Daito",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["daito-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "rule on links",
+          "url": "https://www.city.daito.lg.jp/site/userguide/1007.html"
+        },
+        {
+          "name": "danjiri of Suminodo",
+          "url": "https://www.city.daito.lg.jp/site/shicyounoheya/73528.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it.",
+      "rule_url": "https://www.city.daito.lg.jp/site/userguide/1014.html",
+      "read_on": "2026-12-25",
+      "ask": "Form of the public relations division",
+      "ask_url": "https://www.city.daito.lg.jp/form/detail.php?sec_sec1=55",
+      "shown": "facts",
+      "festivals": 10,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "田尻町",
+      "name_en": "Town of Tajiri",
+      "group": "towns",
+      "reason": "No licence stated",
+      "sources": ["tajiri-town"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "秋祭り",
+          "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/2/1214.html"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.town.tajiri.osaka.jp/toppusita/about_site.html",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://www.town.tajiri.osaka.jp/cgi-bin/inquiry.php/1?page_no=2960",
+      "shown": "facts",
+      "festivals": 9,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "貝塚市",
+      "name_en": "City of Kaizuka",
+      "group": "towns",
+      "reason": "Private use and quotation only",
+      "sources": ["kaizuka-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "太鼓台祭り",
+          "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html"
+        },
+        {
+          "name": "だんじり祭",
+          "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html"
+        }
+      ],
+      "why": "Its words and photos may be reproduced, with the source named, only as far as the law already allows, such as private use and quotation. Changes are not allowed.",
+      "rule_url": "https://www.city.kaizuka.lg.jp/faq/kakuka_faq/somu_faq/digital_faq/hp_link.html",
+      "read_on": "2026-12-25",
+      "ask": "Digital division, form of the same page",
+      "ask_url": "https://www.city.kaizuka.lg.jp/cgi-bin/inquiry.php/38?page_no=9142",
+      "shown": "facts",
+      "festivals": 9,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "河南町",
+      "name_en": "Town of Kanan",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["kanan-town"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "だんじり祭り",
+          "url": "https://www.town.kanan.osaka.jp/soshiki/machisozobu/norinshokokankoka/gyomuannai/2/6/348.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it.",
+      "rule_url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/3/1541.html",
+      "read_on": "2026-12-25",
+      "ask": "Contact form of the division in charge of the site",
+      "ask_url": "https://www.town.kanan.osaka.jp/cgi-bin/inquiry.php/1?page_no=1541",
+      "shown": "facts",
+      "festivals": 7,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "熊取町",
+      "name_en": "Town of Kumatori",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["kumatori-town"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "だんじり祭",
+          "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. It asks that links go to its first page and open in a new window.",
+      "rule_url": "https://www.town.kumatori.lg.jp/gyosei_joho/gaiyo/homepage/copyright.html",
+      "read_on": "2026-12-25",
+      "ask": "Form of the public relations division",
+      "ask_url": "https://www.town.kumatori.lg.jp/cgi-bin/inquiry.php/15?page_no=4980",
+      "shown": "facts",
+      "festivals": 7,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "高槻市",
+      "name_en": "City of Takatsuki",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["takatsuki-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [
+        {
+          "name": "高槻まつり",
+          "url": "https://www.city.takatsuki.osaka.jp/soshiki/6/181904.html"
+        }
+      ],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. It prefers links to its first page.",
+      "rule_url": "https://www.city.takatsuki.osaka.jp/soshiki/6/38436.html",
+      "read_on": "2026-12-25",
+      "ask": "Suggestion form linked from the same page",
+      "ask_url": "https://www.city.takatsuki.osaka.jp/soshiki/6/38436.html",
+      "shown": "facts",
+      "festivals": 5,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "枚方市",
+      "name_en": "City of Hirakata",
+      "group": "towns",
+      "reason": "Reproduction needs permission",
+      "sources": ["hirakata-city"],
+      "want": "Photos and descriptions on its festival pages.",
+      "examples": [],
+      "why": "Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it.",
+      "rule_url": "https://www.city.hirakata.osaka.jp/0000010379.html",
+      "read_on": "2026-12-25",
+      "ask": "Public relations division, form linked from the rule",
+      "ask_url": "https://www.city.hirakata.osaka.jp/0000010379.html",
+      "shown": "facts",
+      "festivals": 4,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大阪天満宮",
+      "name_en": "Osaka Temmangu Shrine",
+      "group": "organisers",
+      "reason": "Reproduction needs permission",
+      "sources": ["osaka-temmangu"],
+      "want": "Photos of the Tenjin Matsuri and its other festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "year of events",
+          "url": "https://osakatemmangu.or.jp/saijireki"
+        }
+      ],
+      "why": "Its articles and photos may not be used without permission. It also has rules of its own for taking photos in its grounds.",
+      "rule_url": "https://osakatemmangu.or.jp/",
+      "read_on": "2026-12-25",
+      "ask": "By the contacts at the foot of its pages",
+      "ask_url": "https://osakatemmangu.or.jp/",
+      "shown": "facts",
+      "festivals": 14,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "能勢妙見山",
+      "name_en": "Nose Myoken-san",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["nose-myoken"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "year of events",
+          "url": "https://www.myoken.org/year_event/"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.myoken.org/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://www.myoken.org/contact/",
+      "shown": "facts",
+      "festivals": 9,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "岸城神社",
+      "name_en": "Kishiki Shrine",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["kishiki-shrine"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "year of events",
+          "url": "https://www.kishikijinja.jp/events.html"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.kishikijinja.jp/",
+      "read_on": "2026-12-25",
+      "ask": "No page for requests, by the contacts on its home page",
+      "ask_url": "https://www.kishikijinja.jp/",
+      "shown": "facts",
+      "festivals": 8,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "岸和田天神宮",
+      "name_en": "Kishiwada Tenjingu",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["kishiwada-tenjingu"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "year of events",
+          "url": "https://www.kishiwadatenjingu.jp/event"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.kishiwadatenjingu.jp/",
+      "read_on": "2026-12-25",
+      "ask": "No page for requests, by the contacts on this page",
+      "ask_url": "https://www.kishiwadatenjingu.jp/access",
+      "shown": "facts",
+      "festivals": 6,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "杭全神社",
+      "name_en": "Kumata Shrine",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["kumata-shrine"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "平野郷夏まつり",
+          "url": "https://kumata.jp/natsumatsuri"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://kumata.jp/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://kumata.jp/contact",
+      "shown": "facts",
+      "festivals": 5,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "日根神社",
+      "name_en": "Hine Shrine",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["hine-shrine"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "まくら祭り",
+          "url": "https://hine-jinja.jp/"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://hine-jinja.jp/",
+      "read_on": "2026-12-25",
+      "ask": "By phone or mail, on its contact page",
+      "ask_url": "https://hine-jinja.jp/contact.html",
+      "shown": "facts",
+      "festivals": 5,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "長田神社",
+      "name_en": "Nagata Shrine",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["nagata-shrine"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "year of events",
+          "url": "https://nagatajinja.jp/gyouji/ichiran.php"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://nagatajinja.jp/",
+      "read_on": "2026-12-25",
+      "ask": "No page for requests, by the contacts on its home page",
+      "ask_url": "https://nagatajinja.jp/",
+      "shown": "facts",
+      "festivals": 3,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "柳原蛭子神社",
+      "name_en": "Yanagihara Ebisu Shrine",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["yanagihara-ebisu"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.hyogo-ebisu.com/",
+      "read_on": "2026-12-25",
+      "ask": "By phone or mail, on its contact page",
+      "ask_url": "https://www.hyogo-ebisu.com/inquiry/",
+      "shown": "facts",
+      "festivals": 1,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "神戸市民祭協会",
+      "name_en": "Kobe Festival association",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["kobe-matsuri"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "神戸まつり",
+          "url": "https://kobe-matsuri.com/"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://kobe-matsuri.com/",
+      "read_on": "2026-12-25",
+      "ask": "Contact form",
+      "ask_url": "https://kobe-matsuri.com/contact",
+      "shown": "facts",
+      "festivals": 1,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "南京町商店街振興組合",
+      "name_en": "Nankinmachi Shopping Street association",
+      "group": "organisers",
+      "reason": "No licence stated",
+      "sources": ["nankinmachi"],
+      "want": "Photos of its own festivals, and a line of its own words on their history.",
+      "examples": [
+        {
+          "name": "春節祭",
+          "url": "https://www.nankinmachi.or.jp/news/detail/171"
+        }
+      ],
+      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "rule_url": "https://www.nankinmachi.or.jp/about",
+      "read_on": "2026-12-25",
+      "ask": "Form linked from the same page. The name 南京町 is its registered trademark",
+      "ask_url": "https://www.nankinmachi.or.jp/about",
+      "shown": "facts",
+      "festivals": 1,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "今津比枝神社のだんじりの写真",
+      "name_en": "A picture of the danjiri of Imazu, Osaka",
+      "group": "authors",
+      "reason": "Photographer and uploader differ",
+      "sources": [],
+      "want": "The only picture found of this festival.",
+      "examples": [
+        {
+          "name": "picture",
+          "url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg"
+        }
+      ],
+      "why": "The page of the file names a photographer other than the account that put it there, so the licence has to be confirmed.",
+      "rule_url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg",
+      "read_on": "2026-12-25",
+      "ask": "Ask on the talk page of the file",
+      "ask_url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg",
+      "shown": "nothing",
+      "festivals": 1,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "るるぶ&more.（株式会社JTBパブリッシング）",
+      "name_en": "Rurubu & more, JTB Publishing",
+      "group": "listings",
+      "reason": "Private use only",
+      "sources": [],
+      "want": "Festival pages.",
+      "examples": [
+        {
+          "name": "住吉祭",
+          "url": "https://rurubu.jp/andmore/spot/20002696"
+        }
+      ],
+      "why": "Its content may be used only for private copies.",
+      "rule_url": "https://member.rurubu.jp/terms",
+      "read_on": "2026-12-25",
+      "ask": "Page for business proposals",
+      "ask_url": "https://jtbpublishing.co.jp/contact/business/",
+      "shown": "nothing",
+      "festivals": 10,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "いこーよ（アクトインディ株式会社）",
+      "name_en": "Iko-yo",
+      "group": "listings",
+      "reason": "Reproduction needs permission",
+      "sources": [],
+      "want": "Event pages.",
+      "examples": [
+        {
+          "name": "だいがく祭り",
+          "url": "https://iko-yo.net/events/581893"
+        }
+      ],
+      "why": "Every reuse needs permission, copying and publishing included, and the service may not be used for profit.",
+      "rule_url": "https://iko-yo.net/terms/service",
+      "read_on": "2026-12-25",
+      "ask": "By the contact in article 14 of its terms",
+      "ask_url": "https://iko-yo.net/terms/service",
+      "shown": "nothing",
+      "festivals": 5,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "じゃらんnet 観光ガイド（株式会社リクルート）",
+      "name_en": "Jalan tourist guide, Recruit",
+      "group": "listings",
+      "reason": "Reproduction needs permission",
+      "sources": [],
+      "want": "Event pages.",
+      "examples": [
+        {
+          "name": "八朔祭",
+          "url": "https://www.jalan.net/event/evt_312626/event/"
+        }
+      ],
+      "why": "What is read there may not be copied or published without permission. Photos sent by visitors belong to them.",
+      "rule_url": "https://cdn.p.recruit.co.jp/terms/jln-t-1005/index.html",
+      "read_on": "2026-12-25",
+      "ask": "Help page with a mail form",
+      "ask_url": "https://recruit-help.jp/jkg/s/article/000009701",
+      "shown": "nothing",
+      "festivals": 3,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "ウォーカープラス（株式会社KADOKAWA）",
+      "name_en": "Walkerplus, KADOKAWA",
+      "group": "listings",
+      "reason": "Private use only, a link needs approval",
+      "sources": ["walkerplus"],
+      "want": "Its national lists of fireworks and festivals, as facts to check dates against.",
+      "examples": [],
+      "why": "Only private use is allowed. Copying, changing and publishing need permission and may cost a fee, and a link needs approval.",
+      "rule_url": "https://www.walkerplus.com/info/rules.html",
+      "read_on": "2026-12-25",
+      "ask": "Its support page",
+      "ask_url": "https://wwws.kadokawa.co.jp/support/walker/",
+      "shown": "nothing",
+      "festivals": 2,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "ジョルダン株式会社",
+      "name_en": "Jorudan",
+      "group": "listings",
+      "reason": "Reproduction forbidden",
+      "sources": ["jorudan"],
+      "want": "Its national list of fireworks, as facts to check dates against.",
+      "examples": [],
+      "why": "Reproducing, copying or changing its content is forbidden. Part of the data comes from another company, MAPPLE.",
+      "rule_url": "https://sp.jorudan.co.jp/hanabi/about.html",
+      "read_on": "2026-12-25",
+      "ask": "By the contact on the same page",
+      "ask_url": "https://sp.jorudan.co.jp/hanabi/about.html",
+      "shown": "nothing",
+      "festivals": 0,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大阪市",
+      "name_en": "City of Osaka",
+      "group": "ready",
+      "reason": "Words free to use with the source named",
+      "sources": [],
+      "want": "Words and figures of its website, and files marked CC BY.",
+      "examples": [],
+      "why": "Words and figures may be copied and changed, also for profit, with the source named and any change said. A file without a licence mark may belong to someone else and has to be asked of the division that made its page. Its festival news come mostly from ward newsletters.",
+      "rule_url": "https://www.city.osaka.lg.jp/main/site_policy/0000000160.html",
+      "read_on": "2026-12-25",
+      "ask": "For a photo without a mark, the division that made its page",
+      "ask_url": "https://www.city.osaka.lg.jp/main/site_policy/0000000139.html",
+      "shown": "facts",
+      "festivals": 111,
+      "state": "not_needed",
+      "state_on": null
+    },
+    {
+      "name_ja": "神戸市",
+      "name_en": "City of Kobe",
+      "group": "ready",
+      "reason": "Free to use with its credit",
+      "sources": ["kobe-city"],
+      "want": "Photos of KOBE PHOTO PORT.",
+      "examples": [],
+      "why": "No request is needed, with the credit 「提供：神戸市」 or 「©Kobe City」. Goods whose value is the photo itself, such as postcards and calendars, may not be sold. How many photos show a festival was not counted. We do not use them yet. The words of the city website have the licence CC BY 4.0.",
+      "rule_url": "https://www.city.kobe.lg.jp/a57337/homepage/photoportform.html",
+      "read_on": "2026-12-25",
+      "ask": "Only for something the rules leave open: form on the same page",
+      "ask_url": "https://www.city.kobe.lg.jp/a57337/homepage/photoportform.html",
+      "shown": "text",
+      "festivals": 34,
+      "state": "not_needed",
+      "state_on": null
+    },
+    {
+      "name_ja": "岸和田市",
+      "name_en": "City of Kishiwada",
+      "group": "ready",
+      "reason": "Free to promote the city, with its credit",
+      "sources": ["kishiwada-city"],
+      "want": "Danjiri photos of its photo bank, from 2018 to 2026.",
+      "examples": [
+        {
+          "name": "danjiri, October 2026",
+          "url": "https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0810danjiri.html"
+        },
+        {
+          "name": "danjiri, September 2026",
+          "url": "https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0809danjiri.html"
+        }
+      ],
+      "why": "No request is needed for a use that promotes the city, by companies too, with the credit 「写真提供：岸和田市」. The photos may not be sold, passed on or rented to others, and no person may be cut out of them. Downloading one accepts the rules. We do not use them yet.",
+      "rule_url": "https://www.city.kishiwada.lg.jp/site/photo-bank/",
+      "read_on": "2026-12-25",
+      "ask": "To confirm that an app with ads and a paid version fits: Public Relations Division",
+      "ask_url": "https://www.city.kishiwada.lg.jp/form/detail.php?sec_sec1=3&lif_id=60166",
+      "shown": "facts",
+      "festivals": 22,
+      "state": "not_needed",
+      "state_on": null
+    },
+    {
+      "name_ja": "吹田市ホームページ",
+      "name_en": "City of Suita website",
+      "group": "towns",
+      "reason": "Rule not read",
+      "sources": ["suita-city"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大阪府警察",
+      "name_en": "Osaka Prefectural Police",
+      "group": "towns",
+      "reason": "Rule not read",
+      "sources": ["osaka-police"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大阪府神社庁",
+      "name_en": "Osaka Shrine Association registry",
+      "group": "guides",
+      "reason": "Rule not read",
+      "sources": ["osaka-jinjacho"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "岸和田商工会議所 きし旅",
+      "name_en": "Kishiwada Chamber of Commerce travel guide",
+      "group": "guides",
+      "reason": "Rule not read",
+      "sources": ["kishiwada-tourism"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "箕面まつり推進協議会",
+      "name_en": "Minoh Festival Council",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["minoh-matsuri"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大念佛寺",
+      "name_en": "Dainenbutsu-ji Temple",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["dainenbutsuji"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "夜疑神社",
+      "name_en": "Yagi Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["yagi-shrine"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "兵主神社",
+      "name_en": "Hyozu Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["hyozu-shrine"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "建水分神社",
+      "name_en": "Takemikumari Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["takemikumari-shrine"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "帝釈寺",
+      "name_en": "Taishaku-ji Temple, Minoh",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["taishakuji-minoh"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "KCP",
+      "name_en": "KCP (organiser)",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["kcp"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "淨るりシアター",
+      "name_en": "Joruri Theatre, Nose",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["nose-joruri"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "富田林市ホームページ",
+      "name_en": "City of Tondabayashi website",
+      "group": "towns",
+      "reason": "Rule not read",
+      "sources": ["tondabayashi-city"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "太子町ホームページ",
+      "name_en": "Town of Taishi website",
+      "group": "towns",
+      "reason": "Rule not read",
+      "sources": ["taishi-town"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "島本町ホームページ",
+      "name_en": "Town of Shimamoto website",
+      "group": "towns",
+      "reason": "Rule not read",
+      "sources": ["shimamoto-town"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "奥河内から情報発信",
+      "name_en": "Okukawachi News",
+      "group": "guides",
+      "reason": "Rule not read",
+      "sources": ["okukawachi-news"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "瀧谷不動明王寺",
+      "name_en": "Takidani Fudo Myo-o-ji Temple",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["takidani-fudo"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "清見原神社",
+      "name_en": "Kiyomihara Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["kiyomihara-shrine"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "大鳥大社",
+      "name_en": "Otori Taisha",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["otori-taisha"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "今宮戎神社",
+      "name_en": "Imamiya Ebisu Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["imamiya-ebisu"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "難波八阪神社",
+      "name_en": "Namba Yasaka Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["namba-yasaka"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "御幸森天神宮",
+      "name_en": "Miyukimori Tenjingu",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["miyukimori-shrine"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "四天王寺",
+      "name_en": "Shitennoji Temple",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["shitennoji"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "田島神社",
+      "name_en": "Tajima Shrine",
+      "group": "organisers",
+      "reason": "Rule not read",
+      "sources": ["tajima-shrine"],
+      "want": "Photos of the festivals on its pages, and a line of its own words on their history.",
+      "examples": [],
+      "why": "Its rule on reuse has not been read yet. Until then its words and photos stay out.",
+      "rule_url": null,
+      "read_on": null,
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    }
+  ]
+}

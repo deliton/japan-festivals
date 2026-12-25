@@ -1,0 +1,356 @@
+{
+ "places": [
+  {
+   "id": 273830001,
+   "registry": null,
+   "name_ja": "建水分神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27383",
+   "address_ja": null,
+   "town_ja": "大字水分",
+   "town_en": null,
+   "lat": 34.447798,
+   "lon": 135.651934,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273830002,
+   "registry": null,
+   "name_ja": "千早神社",
+   "name_reading": "ちはやじんじゃ",
+   "name_en": "Chihaya Shrine",
+   "kind": "shrine",
+   "municipality": "27383",
+   "address_ja": null,
+   "town_ja": "大字千早",
+   "town_en": null,
+   "lat": 34.416917,
+   "lon": 135.648667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11405547"
+  },
+  {
+   "id": 273830003,
+   "registry": null,
+   "name_ja": "楠公誕生地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27383",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273830006,
+   "registry": null,
+   "name_ja": "千早小吹台小学校運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27383",
+   "address_ja": null,
+   "town_ja": "大字小吹",
+   "town_en": null,
+   "lat": 34.437739,
+   "lon": 135.611804,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273830001,
+   "place": 273830001,
+   "name_ja": "建水分神社 秋祭（御神輿渡御祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭（御神輿渡御祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://takemikumari.com/festival",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SAT:10:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-17",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-10-21",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takemikumari-shrine",
+     "url": "https://takemikumari.com/festival",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takemikumari-shrine",
+     "url": "https://takemikumari.com/blog/article/index.php?entry_id=12697",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1327.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/202312.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273830002,
+   "place": 273830001,
+   "name_ja": "建水分神社 春祭（くすのきさん）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭（くすのきさん）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://takemikumari.com/festival",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takemikumari-shrine",
+     "url": "https://takemikumari.com/festival",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/建水分神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273830003,
+   "place": 273830003,
+   "name_ja": "楠公祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-25",
+     "end": "2026-04-25",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1649.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273830004,
+   "place": 273830002,
+   "name_ja": "千早神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:5:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/千早神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273830007,
+   "place": 273830006,
+   "name_ja": "小吹台夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1722.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/6924.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chihayaakasaka-village",
+     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/9271.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

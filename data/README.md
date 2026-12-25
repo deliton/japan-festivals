@@ -11,10 +11,11 @@
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
 | `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
-| `links/<prefecture>/<municipality>.json` | Pages where a date can be checked: `id`, `url`, `source`, `events` | collectors and by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
+| `geo/27/` | The same three files for Osaka Prefecture. `wikidata.json` also says the municipality, by the nearest town point | `scripts/collect/geography.py` |
+| `links/<prefecture>/<municipality>.json` | Pages worth opening again for each municipality: `id`, `url`, `source`, `events`, `kind`, whether they give days or rules (`dates`), and `newest_year` | `scripts/collect/compile.py` |
 | `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
 
 New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. After adding festivals, run `python3 scripts/data/addresses.py`: the build stops when one has no address. What may not be here stays in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
@@ -41,7 +42,29 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 
 `python3 scripts/quality/run.py repository` checks all the rest of this.
 
-The numbers below are for both editions together, on 25 December 2026.
+## How a prefecture is collected
+
+1. Somebody reads the pages of each municipality and writes one file for each, outside this repository: every page, and every festival with its dates, quotes, doubts and own words. `ledger.json` beside them keeps the ids, and it only grows. The first compile writes the id into that file too, so a festival or a place can be renamed there and keep it.
+2. `npm run collect:check -- <folder>/found` compares weekdays in the quotes with the calendar and the rule with every known year.
+3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here. An edition that the scheduled update looked at later than the collected file stays as the update left it.
+
+What the last step decides for the next year:
+
+| State | When |
+| --- | --- |
+| `confirmed` | An organiser or a city hall published that day |
+| `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
+| `uncertain` | Only an encyclopedia or a registry gives it, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
+| `month_only` | One year is known, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
+| `cancelled` | An organiser or a city hall called the edition off |
+
+A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
+
+Kept private: festivals marked doubtful, those that happened once, those whose place is not known, those with no date, rule or month, those last seen before 2024 without a page that states the rule, and those known only from sites in `scripts/collect/hosts.json`, whose terms nobody has read or which refuse copies. For a site that asks for links to its front page only, the link is the front page.
+
+`python3 scripts/collect/reduce.py 28 <private data>` brought the older study of Akashi and Kobe here. It is run once: a second run writes the festivals again as the study had them, without what the scheduled update changed since. When one of the sources of a festival may not be used, its past days leave with it, because the study does not say which page gave which day, and the state goes down to `uncertain` unless the city states the rule. A festival whose date rests on past days alone is then left out.
+
+The numbers below are for Akashi and Kobe, both editions together, on 25 December 2026.
 
 ## Date states
 

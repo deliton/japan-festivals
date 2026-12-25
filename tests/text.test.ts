@@ -108,12 +108,12 @@ describe("a rule of several days around a weekday", () => {
   it.each([
     [null, 1, "8月の第4土曜", DAY],
     [null, 2, "8月の第4土曜とその翌日", `${DAY} and the day after`],
-    [null, 3, "8月の第4土曜から3日間", `3 days from ${DAY}`],
+    [null, 3, "8月の第4土曜から3日間", `the 3 days from ${DAY}`],
     [-1, 1, "8月の第4土曜の1日前", `the day before ${DAY}`],
     [-1, 2, "8月の第4土曜とその前日", `${DAY} and the day before`],
     [-2, 3, "8月の第4土曜までの3日間", `the 3 days up to ${DAY}`],
-    [-1, 3, "8月の第4土曜の1日前から3日間", `3 days from the day before ${DAY}`],
-    [-3, 2, "8月の第4土曜の3日前から2日間", `2 days from 3 days before ${DAY}`],
+    [-1, 3, "8月の第4土曜の1日前から3日間", `the 3 days from the day before ${DAY}`],
+    [-3, 2, "8月の第4土曜の3日前から2日間", `the 2 days from 3 days before ${DAY}`],
   ])("reads %s and %s as %s", (first, length, ja, en) => {
     expect(span(first, length)).toEqual([ja, en]);
   });

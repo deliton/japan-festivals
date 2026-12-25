@@ -74,7 +74,8 @@ def weekend_of_nth_sunday(rule: Rule, year: int) -> date | None:
 
 def nearest_sunday(rule: Rule, year: int) -> date:
     weekday = SUNDAY if rule.weekday is None else rule.weekday
-    return nearest_weekday(date(year, rule.month, rule.day), weekday) + timedelta(days=rule.first_offset or 0)
+    anchor = date(year, rule.month, 1) + timedelta(days=rule.day - 1)
+    return nearest_weekday(anchor, weekday) + timedelta(days=rule.first_offset or 0)
 
 
 def around_sports_day(rule: Rule, year: int) -> date | None:

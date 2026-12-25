@@ -61,9 +61,9 @@ function spanJa(rule: Rule, day: string): string {
 function spanEn(rule: Rule, day: string): string {
   const [before, days] = [-(rule.first_offset ?? 0), rule.length];
   const back = before === 1 ? "the day before" : `${before} days before`;
-  if (before === 0) return days === 1 ? day : days === 2 ? `${day} and the day after` : `${days} days from ${day}`;
+  if (before === 0) return days === 1 ? day : days === 2 ? `${day} and the day after` : `the ${days} days from ${day}`;
   if (before === days - 1) return days === 2 ? `${day} and the day before` : `the ${days} days up to ${day}`;
-  return days === 1 ? `${back} ${day}` : `${days} days from ${back} ${day}`;
+  return days === 1 ? `${back} ${day}` : `the ${days} days from ${back} ${day}`;
 }
 
 const OFFSET_JA: Record<string, string> = {

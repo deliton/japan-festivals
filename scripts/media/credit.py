@@ -93,9 +93,9 @@ def served(info: dict) -> dict:
     return {"url": address, "width": width, "height": round(info["height"] * width / info["width"])}
 
 
-def described(title: str, info: dict) -> dict:
+def described(title: str, info: dict, author_on_page: str | None = None) -> dict:
     fields = {name: cell.get("value") for name, cell in info["extmetadata"].items()}
-    author = author_of(fields.get("Attribution")) or author_of(fields.get("Artist"))
+    author = author_on_page or author_of(fields.get("Attribution")) or author_of(fields.get("Artist"))
     licence = fields.get("LicenseShortName") or ""
     address = licence_address(licence, fields.get("LicenseUrl"))
     taken = plain(fields.get("DateTimeOriginal"))

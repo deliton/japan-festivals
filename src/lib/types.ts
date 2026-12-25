@@ -57,6 +57,7 @@ export interface EventSummary {
   image_height: number | null;
   image_focus_x: number | null;
   image_focus_y: number | null;
+  image_credit: string | null;
 }
 
 export type NearSummary = EventSummary & { distance_km: number | null; near_index: number | null };

@@ -64,7 +64,7 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       {
         title: "写真と、ほかのサイト",
         text: [
-          "写真は、ウィキメディアのサーバーから直接読み込みます。写真のあるページを開くと、IPアドレスがウィキメディアに伝わります。",
+          "写真の多くは、このサイト自身から読み込みます。一部は、ウィキメディアなど、写真の出典元のサーバーから直接読み込みます。そのページを開くと、IPアドレスがそのサーバーに伝わります。",
           "「経路」か「地図で探す」を押すと Google マップが開き、会場の位置、または会場の名前と所在地が渡されます。押すまで、お使いのブラウザから Google には何も送りません。",
           "主催者などのサイトへのリンクを開いた先では、そのサイトの決まりが適用されます。",
         ],
@@ -128,7 +128,7 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       {
         title: "Photos and other sites",
         text: [
-          "Photos are loaded straight from Wikimedia’s servers. When you open a page with one, Wikimedia sees your IP address.",
+          "Most photos come from this website itself. Some are loaded straight from the server of their source, such as Wikimedia. When you open a page with one of those, that server sees your IP address.",
           "“Directions” and “Find it on a map” open Google Maps with the position of the venue, or its name and address. Your browser sends nothing to Google before you tap.",
           "Links to organisers and other sites take you to pages with their own rules.",
         ],

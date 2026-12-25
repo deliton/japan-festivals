@@ -41,6 +41,18 @@ def load_region(code: str, path: Path = MEDIA / "regions.json") -> Region:
     )
 
 
+def catalogue(region: Region, tree: Path) -> dict[str, list[dict]]:
+    towns = [read(path) for path in sorted((tree / "catalog" / region.code).glob("*.json"))]
+    return {table: [row for town in towns for row in town[table]] for table in ("events", "places")}
+
+
+def items_of_places(region: Region, places: list[dict], media: Path = MEDIA) -> dict[int, str]:
+    path = media / "places" / f"{region.code}.json"
+    by_hand = {int(place): item for place, item in read(path).items()} if path.exists() else {}
+    known = {place["id"]: place["wikidata"] or by_hand.get(place["id"]) for place in places}
+    return {place: item for place, item in known.items() if item}
+
+
 def read(path: Path) -> object:
     return json.loads(path.read_text("utf-8"))
 

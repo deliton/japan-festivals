@@ -3,7 +3,7 @@ import type { Lang } from "@/lib/dates";
 import { eventName, placeText, TYPE_LABEL } from "@/lib/text";
 import { eventPath } from "@/lib/site";
 import { kmText } from "../event/distance";
-import { Picture } from "../event/event-card";
+import { PhotoCredit, Picture } from "../event/event-card";
 import { PlatinumMark } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
 import { TypeIcon } from "../event/type-icon";
@@ -43,6 +43,7 @@ function Row({ event, lang }: { event: CardEvent; lang: Lang }) {
           <StateBadge state={event.state} lang={lang} />
           <Where event={event} lang={lang} />
         </span>
+        <PhotoCredit event={event} />
       </span>
       {event.is_platinum === 1 && (
         <span>

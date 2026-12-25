@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from credit import described, page_address
-from region import MEDIA, ROOT, TREES, Region, load_region, read, write
+from region import MEDIA, ROOT, TREES, Region, catalogue, items_of_places, load_region, read, write
 
 MOST_PER_FESTIVAL = 12
 SHOWN = ("event", "place")
@@ -30,21 +30,16 @@ class Sources:
     gone: set[str]
 
 
-def catalogue(region: Region, tree: Path) -> dict[str, list[dict]]:
-    towns = [read(path) for path in sorted((tree / "catalog" / region.code).glob("*.json"))]
-    return {table: [row for town in towns for row in town[table]] for table in ("events", "places")}
-
-
-def links_of(subjects: dict[str, dict], known: dict[str, list[dict]]) -> Links:
+def links_of(subjects: dict[str, dict], known: dict[str, list[dict]], items: dict[int, str]) -> Links:
     links = Links()
     ids = {event["id"] for event in known["events"]}
     for name, subject in subjects.items():
         links.events[name] = [event for event in subject["events"] if event in ids]
         links.towns[name] = subject["municipality"]
     for place in known["places"]:
-        if place["wikidata"]:
-            links.places.setdefault(place["wikidata"], []).append(place["id"])
-            links.towns[place["wikidata"]] = place["municipality"]
+        if item := items.get(place["id"]):
+            links.places.setdefault(item, []).append(place["id"])
+            links.towns[item] = place["municipality"]
     return links
 
 
@@ -66,7 +61,7 @@ def chosen(reviews: list[dict], links: Links) -> dict[str, list[dict]]:
 
 
 def image_of(row: dict, sources: Sources) -> dict:
-    image = described(row["file"], sources.details[row["file"]])
+    image = described(row["file"], sources.details[row["file"]], row.get("author"))
     image |= {name: row[name] for name in ("taken_year", "taken_on") if name in row}
     note = image.pop("note")
     is_event = row["use"] == "event"
@@ -198,7 +193,8 @@ def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) ->
     for tree in TREES:
         if not (root / tree / "catalog" / region.code).exists():
             continue
-        links = links_of(subjects, catalogue(region, root / tree))
+        known = catalogue(region, root / tree)
+        links = links_of(subjects, known, items_of_places(region, known["places"], media))
         out = root / tree / "media"
         counts["images"] += write_images(out / "images" / region.code, chosen(reviews, links), sources)
         counts["stories"] += write_stories(

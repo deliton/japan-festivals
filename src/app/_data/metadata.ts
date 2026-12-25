@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/dates";
-import { alternates } from "@/lib/site";
+import { alternates, pageGraph } from "@/lib/site";
 
 interface PageText {
   title: string;
@@ -12,7 +12,7 @@ export function pageMetadata(lang: Lang, path: string, { title, description }: P
     title,
     description,
     alternates: alternates(lang, path),
-    openGraph: { title, description, url: `/${lang}${path}` },
+    openGraph: pageGraph(lang, { title, description }, `/${lang}${path}`),
     ...(listed ? {} : { robots: { index: false, follow: true } }),
   };
 }

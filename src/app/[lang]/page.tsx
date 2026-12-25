@@ -10,9 +10,11 @@ import styles from "@/components/home/home.module.css";
 import { StateLegend } from "@/components/home/state-legend";
 import { Upcoming } from "@/components/home/upcoming";
 import { Section } from "@/components/ui/section";
+import { JsonLd } from "@/components/ui/json-ld";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
-import { alternates, SITE } from "@/lib/site";
+import { alternates, openGraph, SITE } from "@/lib/site";
+import { siteData } from "@/lib/structured";
 import { coveredPrefectures } from "../_data/areas";
 import { dayCounts, nextMonthWithEvents } from "../_data/days";
 import { upcoming } from "../_data/upcoming";
@@ -29,7 +31,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
     title: { absolute: title },
     description,
     alternates: alternates(lang, ""),
-    openGraph: { title, description, url: `/${lang}` },
+    openGraph: openGraph(lang, { title, description }, `/${lang}`),
   };
 }
 
@@ -58,6 +60,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
   const events = upcoming(today);
   return (
     <>
+      <JsonLd data={siteData(lang)} />
       <Hero lang={lang} />
       <div className={ui.page}>
         <div className={styles.columns}>

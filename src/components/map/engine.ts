@@ -14,8 +14,9 @@ import type { MapPoint } from "./points";
 import { type MapTrouble, type Signal, signalOf } from "./status";
 import { BASE, CLOSEST, dataFor, HERE, layersOf, mapStyle, PLATINUM, POINT_SOURCES } from "./style";
 import { type Box, boxOf } from "./view";
+import { WORKER } from "./worker";
 
-setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).href);
+setWorkerUrl(WORKER);
 if (process.env.NEXT_PUBLIC_PREVIEW === "1") addProtocol("never", () => new Promise(() => undefined));
 
 const CLOSE_ENOUGH = 14;

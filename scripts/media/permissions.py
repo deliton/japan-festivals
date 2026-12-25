@@ -119,12 +119,16 @@ def source_errors(register: dict, sources: dict) -> list[str]:
     ]
 
 
+def allowed(source: dict) -> tuple[str, ...]:
+    return (*ALLOWED[source["use"]], "photos") if source.get("photos") else ALLOWED[source["use"]]
+
+
 def use_errors(register: dict, sources: dict) -> list[str]:
     return [
         f"{owner['name_en']}: {name} is {sources[name]['use']}, so shown cannot be {owner['shown']}"
         for owner in register["owners"]
         for name in owner["sources"]
-        if name in sources and owner["state"] != "granted" and owner["shown"] not in ALLOWED[sources[name]["use"]]
+        if name in sources and owner["state"] != "granted" and owner["shown"] not in allowed(sources[name])
     ]
 
 

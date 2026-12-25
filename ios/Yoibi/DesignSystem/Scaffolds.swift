@@ -93,7 +93,8 @@ struct SheetScaffold<Content: View>: View {
 
     private var detents: Set<PresentationDetent> {
         guard fitsContent else { return [.large] }
-        return [height.map { .height($0) } ?? .medium]
+        guard let height else { return [.medium] }
+        return [.height(height)]
     }
 }
 

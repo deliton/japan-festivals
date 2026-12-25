@@ -185,7 +185,8 @@ struct CalendarHeader: View {
     }
 
     @ViewBuilder private var yearChoice: some View {
-        let label = Text(String(month.year)).font(.footnote).lineLimit(1).fixedSize().foregroundStyle(Color.inkSecondary)
+        let label = Text(String(month.year)).font(.footnote).lineLimit(1).fixedSize().foregroundStyle(
+            Color.inkSecondary)
         if let years, years.count > 1 {
             Menu {
                 ForEach(years, id: \.self) { year in

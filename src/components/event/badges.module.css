@@ -1,0 +1,55 @@
+.state {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 1px 0.5rem 1px 0.375rem;
+  border: 1.5px solid;
+  border-radius: 99px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.confirmed {
+  padding: 1px 0;
+  border-color: transparent;
+  color: var(--confirmed);
+}
+
+.expected {
+  border-color: var(--warning-line);
+  color: var(--warning-ink);
+}
+
+.uncertain {
+  border-color: var(--warning);
+  background: var(--warning);
+  color: var(--warning-ink);
+}
+
+.month_only {
+  border-color: var(--warning-line);
+  border-style: dashed;
+  color: var(--warning-ink);
+}
+
+.cancelled {
+  border-color: var(--cancelled);
+  color: var(--cancelled);
+}
+
+.platinum {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 1.6875rem;
+  padding: 0 0.625rem 0 0.25rem;
+  border: 1px solid var(--platinum-line);
+  border-radius: 99px;
+  background: var(--platinum);
+  color: var(--platinum-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+}

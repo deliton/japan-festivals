@@ -4,7 +4,7 @@ import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { must } from "@/lib/must";
 import { eventDetail, listEvents } from "@/lib/queries";
 import { structuredData } from "@/lib/structured";
-import { eventName, warningText, whenText } from "@/lib/text";
+import { eventName, ruleText, warningText, whenText } from "@/lib/text";
 import { expectRuleSentences, SAMPLE } from "./expectations";
 
 const db = openDatabase(SAMPLE);
@@ -38,6 +38,19 @@ describe("text", () => {
     expect(structuredData(detail("神戸ルミナリエ"), "en")).toMatchObject([
       { startDate: "2027-01-29", endDate: "2027-02-07", name: "32nd Kobe Luminarie" },
     ]);
+  });
+});
+
+describe("the rule of a festival", () => {
+  it("never calls a festival of every third year yearly", () => {
+    const { event, rule } = detail("塩屋 盆踊り");
+    const rare = { ...must(rule), every_years: 3 };
+    expect(ruleText(rare, "ja")).toBe("3年に一度、8月の第4土曜とその翌日");
+    expect(ruleText({ ...rare, kind: "fixed_date", day: 1, length: 1 }, "ja")).toBe("3年に一度、8月1日");
+    expect(ruleText({ ...rare, kind: "fixed_date", day: 1, length: 1 }, "en")).toBe("August 1, every 3 years");
+    expect(ruleText({ ...rare, kind: "fixed_date", day: 1, length: 1, every_years: 1 }, "ja")).toBe("毎年8月1日");
+    expect(warningText(event, rare, "ja")).toContain("3年に一度、8月の第4土曜とその翌日の開催です。");
+    expect(warningText(event, rare, "en")).toContain("the day after, every 3 years.");
   });
 });
 

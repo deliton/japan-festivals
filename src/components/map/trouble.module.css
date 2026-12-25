@@ -1,0 +1,23 @@
+.art {
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+}
+
+.glow {
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+.lantern:nth-of-type(even) .glow {
+  animation-delay: -1.5s;
+}
+
+@keyframes glow {
+  from {
+    opacity: 0.12;
+  }
+
+  to {
+    opacity: 0.3;
+  }
+}

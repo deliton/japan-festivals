@@ -77,10 +77,11 @@ class PhotoTests(unittest.TestCase):
         self.assertEqual(len(self.errors(files | {wide: picture(1279, 1920)}, copy=copy)), 1)
 
     def test_a_photo_with_only_the_small_size_has_no_big_one(self):
-        copy = COPY | {"width": 640, "height": 427, "small": True}
-        self.assertEqual(self.errors({PAIR[0]: SMALL}, copy=copy), [])
-        self.assertEqual(len(self.errors({PAIR[0]: picture(640, 400)}, copy=copy)), 1)
-        self.assertEqual(len(self.errors(dict(zip(PAIR, (SMALL, BIG), strict=True)), copy=copy)), 2)
+        copy, place = COPY | {"width": 640, "height": 427, "small": True}, ROW | {"kind": "place"}
+        self.assertEqual(self.errors({PAIR[0]: SMALL}, place, copy=copy), [])
+        self.assertEqual(len(self.errors({PAIR[0]: SMALL}, ROW | {"kind": "event"}, copy=copy)), 1)
+        self.assertEqual(len(self.errors({PAIR[0]: picture(640, 400)}, place, copy=copy)), 1)
+        self.assertEqual(len(self.errors(dict(zip(PAIR, (SMALL, BIG), strict=True)), place, copy=copy)), 2)
 
     def test_the_folder_and_the_list_agree(self):
         self.assertEqual(len(self.errors({PAIR[0]: SMALL})), 1)

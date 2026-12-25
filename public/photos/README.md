@@ -8,7 +8,7 @@ They are not covered by the [licence of the code](../../LICENSE). Each belongs t
 - `27/271270001-1920.webp` exists only for the photos that fill a computer screen on the landing pages: `python3 scripts/media/copies.py 27 --wide 271270001`.
 - They were made smaller and saved as WebP. Nothing was cropped.
 - `python3 scripts/media/copies.py 27` makes them, and `scripts/quality/photos.py` refuses a file with no row, with no open licence, made from another page than its row credits, of another size than the list says, damaged, or over 300 KB. A picture too heavy for that limit is made narrower than its name says. Do not save a file here by hand.
-- A photo of a festival weighs about 230 KB in its two sizes. A photo of a shrine, a temple or a park gets only the small one, about 50 KB, and `data/media/copies` marks it `small`. Those of Osaka and Hyogo were made before that rule and keep both.
+- A photo of a festival weighs about 195 KB in its two sizes. A photo of a shrine, a temple or a park gets only the small one, about 50 KB, and `data/media/copies` marks it `small`. The ones made before that rule, in Osaka and Hyogo, keep both until they are made again.
 - A photo whose terms do not let us pass on a copy never comes here. Its row keeps the address on the site of its owner.
 
 ## When an owner asks us to take one out

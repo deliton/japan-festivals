@@ -69,6 +69,8 @@ def copy_errors(name: str, content: bytes, copy: dict | None, image: dict | None
     errors = []
     if copy.get("page_url") != image.get("page_url"):
         errors.append(f"{name}: made from another page than the one its row credits, make the copy again")
+    if copy.get("small") and image.get("kind") != "place":
+        errors.append(f"{name}: only a photo of a place may have the small size alone, make the copy again")
     if not fits(size_of(content), copy, int(name.rsplit("-", 1)[1].removesuffix(".webp"))):
         errors.append(f"{name}: data/media/copies gives another size")
     return errors

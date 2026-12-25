@@ -1,6 +1,6 @@
 import Foundation
 
-public enum DeltaError: Error, Equatable {
+enum DeltaError: Error, Equatable {
     case damaged
     case otherSchema
     case otherVersion
@@ -13,7 +13,7 @@ private enum BlobKey: String, CodingKey {
     case base64
 }
 
-public struct Delta: Decodable, Sendable {
+struct Delta: Decodable, Sendable {
     struct Change: Decodable, Sendable {
         let columns: [String]
         let upsert: [[Cell]]
@@ -66,20 +66,21 @@ public struct Delta: Decodable, Sendable {
     let updatedOn: String?
     let tables: [String: Change]
 
-    public init(packed data: Data, sha256: String) throws {
+    init(packed data: Data, sha256: String) throws {
         guard Digest.hex(of: data) == sha256 else { throw DeltaError.damaged }
         self = try JSONDecoder().decode(Delta.self, from: Inflate.gzip(data))
     }
 }
 
-public enum ContentHash {
+enum ContentHash {
     static let tables = [
         "municipality", "source", "place", "event", "old_address", "event_text", "event_fact", "rule", "occurrence",
         "past_date", "event_source",
         "image", "event_image", "platinum_criterion",
     ]
+    static let changeable = tables + ["place_text", "kind_text"]
 
-    public static func of(_ url: URL) throws -> String {
+    static func of(_ url: URL) throws -> String {
         try of(SQLiteDatabase(url: url))
     }
 
@@ -109,15 +110,15 @@ public enum ContentHash {
     }
 }
 
-public enum DeltaApplier {
-    public static func apply(_ delta: Delta, to url: URL) throws {
+enum DeltaApplier {
+    static func apply(_ delta: Delta, to url: URL) throws {
         let connection = try SQLiteDatabase(url: url, writable: true)
         try check(delta, connection)
         try connection.execute("BEGIN IMMEDIATE; PRAGMA defer_foreign_keys = ON;")
         do {
             let old = try touched(by: delta, connection)
             for id in old { try SearchIndex.remove(id, connection) }
-            for table in ContentHash.tables {
+            for table in ContentHash.changeable {
                 if let change = delta.tables[table] { try write(change, to: table, connection) }
             }
             for id in old.union(try touched(by: delta, connection)) { try SearchIndex.add(id, connection) }
@@ -139,7 +140,7 @@ public enum DeltaApplier {
             throw DeltaError.otherSchema
         }
         guard meta["content_sha256"] == delta.fromHash else { throw DeltaError.otherVersion }
-        if let unknown = delta.tables.keys.sorted().first(where: { !ContentHash.tables.contains($0) }) {
+        if let unknown = delta.tables.keys.sorted().first(where: { !ContentHash.changeable.contains($0) }) {
             throw DeltaError.unknownTable(unknown)
         }
     }

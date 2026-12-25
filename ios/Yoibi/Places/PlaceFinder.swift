@@ -1,5 +1,6 @@
 import CoreLocation
 import MapKit
+import UIKit
 import YoibiCore
 
 @MainActor
@@ -43,8 +44,10 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
     }
 
     private static func answerToThePrompt() async throws {
-        while CLLocationManager().authorizationStatus == .notDetermined {
+        var unasked = 0
+        while CLLocationManager().authorizationStatus == .notDetermined, unasked < 25 {
             try await Task.sleep(for: .milliseconds(200))
+            unasked = UIApplication.shared.applicationState == .active ? unasked + 1 : 0
         }
     }
 

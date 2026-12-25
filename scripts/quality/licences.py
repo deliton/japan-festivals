@@ -6,6 +6,7 @@ from urllib.parse import unquote, urlsplit
 
 from settings import ROOT, load
 from sources import (
+    NO_SITE,
     banned_errors,
     event_errors,
     has_closed_source,
@@ -90,12 +91,34 @@ def text_errors(texts: dict[str, list[dict]], sources: dict[str, dict], config: 
     return errors
 
 
-def history_errors(histories: list[tuple[str, list[dict]]], sources: dict[str, dict]) -> list[str]:
+def gives_facts(url: str | None, sources: dict[str, dict], unlisted: set[str]) -> bool:
+    owner = owner_of(url, sources)
+    return url in unlisted if owner is None else use_of(owner, sources) in ("open", "facts_only")
+
+
+def history_errors(
+    histories: list[tuple[str, list[dict]]], sources: dict[str, dict], unlisted: set[str] = frozenset()
+) -> list[str]:
     return [
-        f"history of {name}: {fact.get('key')} does not come from a source with an open licence"
+        f"history of {name}: {fact.get('key')} does not come from a source that allows facts"
         for name, facts in histories
         for fact in facts
-        if use_of(owner_of(fact.get("source_url"), sources), sources) != "open"
+        if not gives_facts(fact.get("source_url"), sources, unlisted)
+    ]
+
+
+def story_errors(name: str, story: dict, sources: dict[str, dict], unlisted: set[str] = frozenset()) -> list[str]:
+    ja, en, pages = story.get("ja") or {}, story.get("en") or {}, story.get("sources") or []
+    checks = {
+        "no about in ja": ja.get("about"),
+        "no about in en": en.get("about"),
+        "its history is in one language only": bool(ja.get("history")) == bool(en.get("history")),
+        "no source": pages,
+    }
+    return [f"{name}: {error}" for error, is_right in checks.items() if not is_right] + [
+        f"{name}: {page.get('url')} is not a page of a source that allows facts"
+        for page in pages
+        if not page.get("name") or not gives_facts(page.get("url"), sources, unlisted)
     ]
 
 
@@ -134,6 +157,29 @@ def histories(data: Path) -> list[tuple[str, list[dict]]]:
     return ready + [(name, story["facts"]) for town in stories for name, story in town]
 
 
+def stories(data: Path) -> list[tuple[str, dict]]:
+    places = [row for _, town in documents(data / "media" / "place_texts") for row in town.items()]
+    kinds = documents(data / "media" / "kinds")
+    return [(f"text of place {number}", story) for number, story in places] + [
+        (f"text of kind {name.removesuffix('.json')}", story) for name, story in kinds
+    ]
+
+
+def written_errors(data: Path, events: list[dict], sources: dict[str, dict], config: dict) -> tuple[list[str], int]:
+    texts = [town for _, town in documents(data / "media" / "texts")]
+    unlisted, facts, general = unlisted_pages(events), histories(data), stories(data)
+    written_from = {name for name, rows in facts if rows}
+    errors = history_errors(facts, sources, unlisted)
+    errors += [error for name, story in general for error in story_errors(name, story, sources, unlisted)]
+    for town in texts:
+        errors += text_errors(town, sources, config) + unfounded_errors(town, events, written_from, sources)
+    return errors, sum(map(len, texts)) + len(general)
+
+
+def unlisted_pages(events: list[dict]) -> set[str]:
+    return {item["url"] for event in events for item in event.get("sources") or [] if item["source"] == NO_SITE}
+
+
 def banned_everywhere(data: Path, sources: dict[str, dict]) -> list[str]:
     return [
         error
@@ -149,20 +195,17 @@ def data_errors(data: Path, config: dict) -> tuple[list[str], str]:
     sources = json.loads((data / "sources.json").read_text(encoding="utf-8"))
     events, images = catalogue_rows(data, "events"), catalogue_images(data)
     places = {place["id"]: place for place in catalogue_rows(data, "places")}
-    texts = [town for _, town in documents(data / "media" / "texts")]
-    written_from = {name for name, facts in histories(data) if facts}
+    found, texts = written_errors(data, events, sources, config)
     errors = source_errors(sources, config) + event_errors(events, places, sources)
     errors += unused_place_errors(events, places)
-    errors += image_errors(images, sources, config) + history_errors(histories(data), sources)
-    for town in texts:
-        errors += text_errors(town, sources, config) + unfounded_errors(town, events, written_from, sources)
+    errors += image_errors(images, sources, config) + found
     errors += [error for _, rows in documents(data / "links") for row in rows for error in lookup_errors(row, sources)]
     errors += banned_everywhere(data, sources)
     if not events:
         errors.append("no festival found in data/catalog, so nothing was checked")
     return (
         errors,
-        f"{len(sources)} sources, {len(events)} festivals, {len(images)} photos, {sum(map(len, texts))} texts",
+        f"{len(sources)} sources, {len(events)} festivals, {len(images)} photos, {texts} texts",
     )
 
 

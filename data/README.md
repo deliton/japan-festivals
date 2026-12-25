@@ -6,6 +6,9 @@
 | `addresses/<prefecture>/<municipality>.json` | Address of each festival's page in both languages, and its old ones | `scripts/data/addresses.py` |
 | `media/images/<prefecture>/<municipality>.json` | Photos: links, authors, licences | collectors, looked at by a person |
 | `media/texts/<prefecture>/<municipality>.json` | Descriptions and histories, by festival | by hand |
+| `media/place_texts/<prefecture>/<municipality>.json` | What a shrine, temple or venue is, by the id of the place | by hand |
+| `media/kinds/<kind>.json` | What festivals of one kind are like in general | by hand |
+| `kind_fixes.json` | The kind of a festival whose name misleads the rules, by its id | by hand |
 | `media/subjects/`, `media/reviews/`, `media/stories/` | What the photos and texts are made from, described in [media/README.md](media/README.md) | `scripts/media` and whoever looked at the photos |
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
@@ -28,7 +31,7 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 | `use` | When | What may be here |
 | --- | --- | --- |
 | `open` | Its terms are an open licence, listed in `quality/config.json` | Everything, with its credit |
-| `facts_only` | It has no open licence: all rights reserved, or nothing said | The name of the festival, its date with the rule, and its place, with a link to the page |
+| `facts_only` | It has no open licence: all rights reserved, or nothing said | The name of the festival, its date with the rule, and its place, with a link to the page. Facts behind a text of our own, in our own wording, with the page named |
 | `not_allowed` | Its terms forbid reproduction, as in Walkerplus and Jorudan | Nothing, not even a fact or a link |
 
 - `terms` is the licence, or `reserved` or `unstated`. Read the terms of a site before adding it. When they forbid reproduction, it is `not_allowed`.
@@ -36,12 +39,25 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 - When a festival has one `facts_only` source, `highlight_ja` and any other field with words of the page stay empty, even with an open source beside it. Put what the open source says in `facts`, with its name.
 - A name, title or address of such a festival is a name: up to 40 characters in Japanese and 80 in Latin letters or kana reading, with no `。`, no `、` and no hour. A description that is short enough to look like a name still passes, so do not write one.
 - `type`, `has_fireworks`, `category`, `scale` and `motif` are our own sorting. Take them from the name, the kind of place or an open source, never from the words of a `facts_only` page. The check cannot see where they came from.
-- A text on such a festival needs its facts in `media/facts/`, with their open source.
+- A text on such a festival needs its facts in `media/facts/`, each with its page.
 - A row of `links/` to a `facts_only` page holds no words, only the address and codes.
-- `facts`, the statements of `platinum` and the facts our own texts are written from come from `open` sources only.
+- `facts` and the statements of `platinum` come from `open` sources only.
+- Our own texts, in `media/texts/`, `media/place_texts/` and `media/kinds/`, may be written from `open` and `facts_only` pages: a fact belongs to nobody, its wording does. Read, put the page away, and write it anew. The page is named in `media/facts/` or in `sources` of the text, and the reader sees it under the text. A page of a site not listed here counts only when a festival names it as `other`. Nothing comes from a `not_allowed` page.
 - A photo from a `facts_only` site needs the written permission of its owner. The exception is a photo bank whose rules allow the use with a credit: `photos` of that source names its pages, the folder of its files, the credit line and the day the project accepted the rules, and the check holds each photo to them. Such a photo has `clearance` `site_terms`.
 
 `python3 scripts/quality/run.py repository` checks all the rest of this.
+
+## The three levels of text
+
+The page of a festival shows up to three texts, and says of each what it is about:
+
+1. This festival: `media/texts/`.
+2. Its shrine, temple or venue: `media/place_texts/`, one text for all the festivals held there. When it exists, a history in `media/texts/` with `history_subject` `place` is not shown.
+3. Its kind of festival: `media/kinds/`, for example what a bon dance is. The page says that this is general and that this festival may differ.
+
+Without a text of the first level the page says so. Never write in the first what is only true of the third.
+
+The kind is worked out at build by `scripts/data/kinds.py`: an ordered list of patterns over the name and the title of the festival without the name of its place, then `motif`, then the season and the kind of place. The first match wins, so the special comes before the general. When a kind is wrong, correct a pattern and add the name to `scripts/data/tests/test_kinds.py`. `kind_fixes.json` is for a name that says nothing true about the festival. Every kind has one file in `media/kinds/`, and every file there its kind: a test compares them.
 
 ## How a prefecture is collected
 

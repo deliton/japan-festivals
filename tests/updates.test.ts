@@ -102,6 +102,28 @@ describe("delta", () => {
   });
 });
 
+const texts = (db: ReturnType<typeof versions.open>, name: string) => {
+  const [event] = listEvents(db, { query: name }).items;
+  const { kind, place_texts } = must(eventDetail(db, must(event).id, "2027-01-01"));
+  return { kind: kind?.texts[0]?.about, place: place_texts[0]?.about };
+};
+
+describe("texts of places and kinds", () => {
+  it("change with the update, and change the hash of the festivals that show them", () => {
+    const db = versions.copy(1);
+    const before = db.prepare("SELECT id, texts_sha256 FROM event WHERE festival_kind = 'bon_dance'").all();
+    expect(texts(db, "海神社 盆踊り").place).toBe("見本：海の神をまつる神社です。");
+    expect(load(0).tables).toHaveProperty("kind_text");
+    applyDelta(db, load(0));
+    const after = db.prepare("SELECT id, texts_sha256 FROM event WHERE festival_kind = 'bon_dance'").all();
+    expect(texts(db, "海神社 盆踊り").kind).toBe("見本：新しい説明です。");
+    expect(after.filter((row, index) => row.texts_sha256 === before[index]?.texts_sha256)).toEqual([]);
+    applyDelta(db, load(1));
+    expect(texts(db, "海神社 盆踊り")).toEqual({ kind: "見本：新しい説明です。", place: undefined });
+    expect(texts(db, "みなとHANABI").kind).toBeUndefined();
+  });
+});
+
 describe("delta content", () => {
   it("brings the new state and the text", () => {
     const db = versions.copy(1);

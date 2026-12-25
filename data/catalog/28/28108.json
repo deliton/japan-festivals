@@ -635,7 +635,7 @@
    "rule": "SD:-2:-1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -648,13 +648,7 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-10-11",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -664,11 +658,6 @@
     {
      "source": "kobe-city",
      "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://harimap.com/tarumi-autumn-festivals-20261010/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -729,7 +718,7 @@
    "rule": "F:10:10:1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -742,13 +731,7 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-10-10",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -758,11 +741,6 @@
     {
      "source": "kobe-city",
      "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://harimap.com/tarumi-autumn-festivals-20261010/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -784,7 +762,7 @@
    "rule": "S:10:2",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -797,13 +775,7 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-10-11",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -813,11 +785,6 @@
     {
      "source": "kobe-city",
      "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://harimap.com/tarumi-autumn-festivals-20261010/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -883,7 +850,7 @@
    "rule": "F:10:10:3",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -896,13 +863,7 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-10-12",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -912,11 +873,6 @@
     {
      "source": "kobe-city",
      "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://harimap.com/tarumi-autumn-festivals-20261010/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -976,7 +932,7 @@
    "rule": "F:10:11:1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -989,13 +945,7 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-10-11",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -1005,11 +955,6 @@
     {
      "source": "kobe-city",
      "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://harimap.com/tarumi-autumn-festivals-20261010/",
      "checked_on": "2026-12-25"
     }
    ]

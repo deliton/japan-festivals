@@ -120,23 +120,6 @@
    "wikidata": null
   },
   {
-   "id": 1168,
-   "registry": null,
-   "name_ja": "六間道5丁目商店街",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "28106",
-   "address_ja": "六間道5丁目商店街",
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 1169,
    "registry": null,
    "name_ja": "大正筋商店街",
@@ -824,51 +807,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe.htm",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 1173,
-   "place": 1168,
-   "name_ja": "六間道縁日",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "summer_night",
-   "rule": "SAT:7:4",
-   "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-07-24",
-     "end": "2027-07-24",
-     "month": 7,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-07-25",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "kobe-city",
-     "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
      "checked_on": "2026-12-25"
     }
    ]

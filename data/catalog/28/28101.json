@@ -52,23 +52,6 @@
    "wikidata": "Q11487097"
   },
   {
-   "id": 1091,
-   "registry": null,
-   "name_ja": "御影クラッセ南側",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "28101",
-   "address_ja": "御影クラッセ南側",
-   "town_ja": null,
-   "town_en": null,
-   "lat": 34.7148377,
-   "lon": 135.2556252,
-   "precision": "nearby",
-   "position_source": "wikidata",
-   "wikidata": null
-  },
-  {
    "id": 1093,
    "registry": null,
    "name_ja": "稲荷神社",
@@ -188,23 +171,6 @@
    "wikidata": "Q11519847"
   },
   {
-   "id": 1101,
-   "registry": null,
-   "name_ja": "JR摂津本山駅北側",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "28101",
-   "address_ja": "JR摂津本山駅北側",
-   "town_ja": null,
-   "town_en": null,
-   "lat": 34.72668056,
-   "lon": 135.27645,
-   "precision": "nearby",
-   "position_source": "wikidata",
-   "wikidata": null
-  },
-  {
    "id": 1102,
    "registry": null,
    "name_ja": "横屋八幡神社",
@@ -268,23 +234,6 @@
    "town_en": "Mikage 3",
    "lat": 34.721931,
    "lon": 135.247407,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
-   "id": 1123,
-   "registry": null,
-   "name_ja": "東明八幡神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "28101",
-   "address_ja": null,
-   "town_ja": "御影塚町二丁目",
-   "town_en": "Mikagetsukamachi 2",
-   "lat": 34.71232,
-   "lon": 135.248452,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -449,35 +398,24 @@
    "rule": "F:5:3:1",
    "every_years": 1,
    "basis": "registry",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-03",
      "end": "2027-05-03",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-03",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301021.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -499,26 +437,20 @@
    "rule": "F:5:3:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-03",
      "end": "2027-05-04",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-03",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -528,56 +460,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 1092,
-   "place": 1091,
-   "name_ja": "御影だんじりパレード",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "danjiri",
-   "rule": "F:5:3:1",
-   "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-05-03",
-     "end": "2027-05-03",
-     "month": 5,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-03",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -687,26 +569,20 @@
    "rule": "F:5:4:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-04",
      "end": "2027-05-05",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-04",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -716,11 +592,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -742,35 +613,24 @@
    "rule": "F:5:4:1",
    "every_years": 1,
    "basis": "registry",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-04",
      "end": "2027-05-04",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-03",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301020.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -836,26 +696,20 @@
    "rule": "F:5:4:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-04",
      "end": "2027-05-05",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-04",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -865,11 +719,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -891,26 +740,20 @@
    "rule": "F:5:4:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-04",
      "end": "2027-05-05",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-04",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -920,56 +763,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 1102,
-   "place": 1101,
-   "name_ja": "本山だんじりパレード",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "danjiri",
-   "rule": "F:5:4:1",
-   "every_years": 1,
-   "basis": "past_dates",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-05-04",
-     "end": "2027-05-04",
-     "month": 5,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-04",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -991,26 +784,20 @@
    "rule": "F:5:4:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-04",
      "end": "2027-05-05",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-04",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -1020,11 +807,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1090,26 +872,20 @@
    "rule": "F:5:4:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-04",
      "end": "2027-05-05",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-04",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -1119,11 +895,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1173,61 +944,6 @@
    ]
   },
   {
-   "id": 1124,
-   "place": 1123,
-   "name_ja": "東明八幡神社 だんじり",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "だんじり",
-   "title_en": "Danjiri Floats",
-   "highlight_ja": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "danjiri",
-   "rule": "W:5:3",
-   "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-05-15",
-     "end": "2027-05-16",
-     "month": 5,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2023,
-     "day": "2023-05-21",
-     "state": "held"
-    },
-    {
-     "year": 2026,
-     "day": "2026-05-17",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "hyogo-jinjacho",
-     "url": "https://www.hyogo-jinjacho.com/data/6301004.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
    "id": 1129,
    "place": 1128,
    "name_ja": "綱敷天満神社 だんじり",
@@ -1244,26 +960,20 @@
    "rule": "W:5:4",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-05-22",
      "end": "2027-05-23",
      "month": 5,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-05-24",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "hyogo-jinjacho",
@@ -1273,11 +983,6 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/",
      "checked_on": "2026-12-25"
     }
    ]

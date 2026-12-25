@@ -54,6 +54,8 @@ class CreditTest(unittest.TestCase):
             "Hound at ja.wikipedia": "Hound",
             "MASA (<a>talk</a>)（投稿者本人撮影）": "MASA",
             "the poster（<a>鉄虫</a>）. 投稿者。": "鉄虫",
+            "Original uploader was Bakkai": "Bakkai",
+            "User:Kansai explorer": "Kansai explorer",
             "Martin Jr.": "Martin Jr.",
             hidden: "Unknown author",
             "投稿者が撮影": None,

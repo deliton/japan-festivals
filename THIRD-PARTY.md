@@ -42,5 +42,25 @@ Subsets inside the iPhone app, in `ios/Yoibi/Resources/Fonts`, each beside its l
 | --- | --- |
 | Next.js, React, Vitest | MIT |
 | TypeScript | Apache License 2.0 |
+| [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js), Copyright (c) 2023, MapLibre contributors | BSD-3-Clause, with the notices of the code it includes |
 
-npm downloads these. Their code is not in this repository.
+npm downloads these. Their code is not in this repository. The site sends MapLibre GL JS to the browser on the map page, so it also serves the whole notice at `/licences/maplibre-gl.txt` (`public/licences/maplibre-gl.txt`, a copy of the `LICENSE.txt` in the package).
+
+## Fonts
+
+The build downloads these from Google Fonts and the site serves them. The files are not in this repository.
+
+| Font | Copyright line inside the font file | License |
+| --- | --- | --- |
+| [Zen Kaku Gothic New](https://fonts.google.com/specimen/Zen+Kaku+Gothic+New) | Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic) | [SIL Open Font License 1.1](https://openfontlicense.org) |
+| [Big Shoulders](https://fonts.google.com/specimen/Big+Shoulders) | Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders) | [SIL Open Font License 1.1](https://openfontlicense.org) |
+
+## Map
+
+The browser loads the background of the map page straight from OpenFreeMap. Nothing of it is in this repository. The map shows the credit "OpenFreeMap © OpenMapTiles Data from OpenStreetMap".
+
+| What | Source | Terms |
+| --- | --- | --- |
+| Tiles and the letters on the map | [OpenFreeMap](https://openfreemap.org/) | [MIT](https://github.com/hyperknot/openfreemap/blob/main/LICENSE.md) for the project, the terms below for what the tiles hold |
+| Format of the tiles | [OpenMapTiles](https://www.openmaptiles.org/) | [BSD-3-Clause for the code, CC BY 4.0 for the design](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) |
+| Map data | [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |

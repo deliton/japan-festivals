@@ -13,7 +13,7 @@ Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedi
 | `kinds/` | Our own text on a kind of festival, one file for each kind of `scripts/data/kinds.py` |
 | `numbers/` | The id given to each picture page, by municipality. An id is never given again, so this file only grows |
 | `copies/` | The pictures that have a copy in `public/photos`, with the page each was made from and the size of the big one, and of the `wide` one where a page fills the screen with it. Written by `copies.py` |
-| `images/`, `texts/`, `facts/` | Written by `build.py` from the others, for the festivals and places the catalogue knows. It keeps the rows of `images/` that were written by hand, such as those of the photo bank of Kishiwada. Those of the private catalogue go to `private/data/media/` |
+| `images/`, `texts/`, `facts/` | Written by `build.py` from the others, for the festivals and places the catalogue knows. It keeps the rows of `images/` that were written by hand, such as those of the photo bank of Kishiwada. It keeps the rows of `texts/` and `facts/` of every festival that has no story in `stories/`: those were written from the pages the catalogue names and checked against them. So the text of a story taken out of `stories/` has to be taken out of those two by hand. Those of the private catalogue go to `private/data/media/` |
 
 A picture of a shrine is never a picture of its festival: it has the use `place` and is linked to the place alone. A picture with no named author or no open licence keeps an empty clearance and stays out of the database.
 

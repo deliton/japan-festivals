@@ -133,6 +133,14 @@ class FilesTest(unittest.TestCase):
         self.assertEqual(read(path)[1]["cleared_on"], "2026-01-01")
         self.assertEqual(sorted(read(self.media / "texts" / "27" / "27127.json")), ["271270001", "5"])
 
+    def test_a_text_of_a_festival_without_a_story_stays(self):
+        write(self.media / "stories" / "27" / "27127.json", {})
+        for folder in ("texts", "facts"):
+            write(self.media / folder / "27" / "27127.json", {"271270001": ["by hand"]})
+        self.build(review("File:A.jpg"))
+        for folder in ("texts", "facts"):
+            self.assertEqual(read(self.media / folder / "27" / "27127.json"), {"271270001": ["by hand"]})
+
     def test_a_picture_taken_down_never_comes_back(self):
         rows = [review("File:祭 A.jpg"), review("File:B.jpg", rank=1)]
         self.build(*rows)

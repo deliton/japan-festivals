@@ -183,8 +183,10 @@ def write_stories(folders: tuple[Path, Path], stories: dict[str, dict], links: L
             if rows := texts_of(story):
                 texts[links.towns[name]][str(event)] = rows
                 count += 1
-    replace_files(folders[0], texts)
-    replace_files(folders[1], facts)
+    for folder, towns in zip(folders, (texts, facts), strict=True):
+        replace_files(
+            folder, {town: dict(sorted(rows.items(), key=lambda row: int(row[0]))) for town, rows in towns.items()}
+        )
     return count
 
 
@@ -199,7 +201,7 @@ def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) ->
     numbers_at = media / "numbers" / f"{region.code}.json"
     numbers = read(numbers_at) if numbers_at.exists() else {}
     sources = Sources(read(region.work / "details.json"), numbers, today, gone)
-    covered = {str(event) for subject in subjects.values() for event in subject["events"]}
+    covered = {str(event) for name in subjects.keys() & stories.keys() for event in subjects[name]["events"]}
     counts = {"images": 0, "stories": 0}
     for tree in TREES:
         if not (root / tree / "catalog" / region.code).exists():

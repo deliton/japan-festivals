@@ -1,30 +1,4 @@
 {
- "282230005": [
-  {
-   "lang": "ja",
-   "about": "丹波市市島町市島の竹田川のほとりで、7月の下旬に行われる夏祭りです。川に明かりを流す万燈流しがあり、約750発の花火も上がります。",
-   "history": "川裾祭は、川の合流点や河口の近くで行われる祭りです。福井県から兵庫県北部にかけての各地にあり、神事として行うところもあります。丹波市では市島町のほか、氷上町でも川裾祭が行われます。",
-   "history_subject": "festival",
-   "origin": "own",
-   "source_name": null,
-   "source_url": null,
-   "source_revision": null,
-   "licence": "own",
-   "licence_url": null
-  },
-  {
-   "lang": "en",
-   "about": "This summer festival is held by the Takeda River in Ichijima, Ichijima-cho, Tamba City, in late July. Lanterns are floated on the river in an event called mando nagashi, and about 750 fireworks go up.",
-   "history": "Kawasuso festivals are held near the place where rivers meet or near the mouth of a river. They are found in many places from Fukui Prefecture to the north of Hyogo Prefecture, and some are shrine rites. In Tamba City there are also kawasuso festivals in Hikami-cho.",
-   "history_subject": "festival",
-   "origin": "own",
-   "source_name": null,
-   "source_url": null,
-   "source_revision": null,
-   "licence": "own",
-   "licence_url": null
-  }
- ],
  "282230001": [
   {
    "lang": "ja",
@@ -43,6 +17,32 @@
    "about": "This festival against bad luck is held at Kaibara Hachimangu Shrine in Kaibara-cho, Tamba City, on 17 and 18 February. The shrine and its three-storey pagoda are lit up. Late at night on 17 February there is a rite that keeps the form of old festivals for the deities of sickness.",
    "history": "The shrine began in 1024, when springs came up and the deity of Iwashimizu Hachimangu in Kyoto was brought here. It burned down in 1579 in an attack by Akechi Mitsuhide and was rebuilt in 1585 by order of Hashiba Hideyoshi. People know the festival as Yakujin-san of Tamba Kaibara.",
    "history_subject": "place",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282230002": [
+  {
+   "lang": "ja",
+   "about": "丹波市氷上町成松で8月23日と24日に行われる愛宕神社の祭りです。金属や陶器、日用品で作った「造り物」が町の数十か所に展示され、打ち上げ花火もあります。",
+   "history": "江戸時代の中ごろ、豊作と火よけを願って京都の愛宕神社の神を迎えたのが始まりです。造り物は町内会ごとに作られ、その時々の世の中を映します。花火は大正時代（1912から1926年）から続いています。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This festival of Atago Shrine is held in Narimatsu, Hikami-cho, Tamba City, on 23 and 24 August. Works called tsukurimono, made of metal, pottery and everyday things, are shown at dozens of places in the town. There are also fireworks.",
+   "history": "It goes back to the middle of the Edo period (1603 to 1868), when people brought the deity of Atago Shrine in Kyoto and prayed for good crops and safety from fire. Each neighbourhood association makes its own figures, which reflect the events of the day. The fireworks have been a tradition since the Taisho era (1912 to 1926).",
+   "history_subject": "festival",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -77,11 +77,11 @@
    "licence_url": null
   }
  ],
- "282230002": [
+ "282230005": [
   {
    "lang": "ja",
-   "about": "丹波市氷上町成松で8月23日と24日に行われる愛宕神社の祭りです。金属や陶器、日用品で作った「造り物」が町の数十か所に展示され、打ち上げ花火もあります。",
-   "history": "江戸時代の中ごろ、豊作と火よけを願って京都の愛宕神社の神を迎えたのが始まりです。造り物は町内会ごとに作られ、その時々の世の中を映します。花火は大正時代（1912から1926年）から続いています。",
+   "about": "丹波市市島町市島の竹田川のほとりで、7月の下旬に行われる夏祭りです。川に明かりを流す万燈流しがあり、約750発の花火も上がります。",
+   "history": "川裾祭は、川の合流点や河口の近くで行われる祭りです。福井県から兵庫県北部にかけての各地にあり、神事として行うところもあります。丹波市では市島町のほか、氷上町でも川裾祭が行われます。",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -92,9 +92,139 @@
   },
   {
    "lang": "en",
-   "about": "This festival of Atago Shrine is held in Narimatsu, Hikami-cho, Tamba City, on 23 and 24 August. Works called tsukurimono, made of metal, pottery and everyday things, are shown at dozens of places in the town. There are also fireworks.",
-   "history": "It goes back to the middle of the Edo period (1603 to 1868), when people brought the deity of Atago Shrine in Kyoto and prayed for good crops and safety from fire. Each neighbourhood association makes its own figures, which reflect the events of the day. The fireworks have been a tradition since the Taisho era (1912 to 1926).",
+   "about": "This summer festival is held by the Takeda River in Ichijima, Ichijima-cho, Tamba City, in late July. Lanterns are floated on the river in an event called mando nagashi, and about 750 fireworks go up.",
+   "history": "Kawasuso festivals are held near the place where rivers meet or near the mouth of a river. They are found in many places from Fukui Prefecture to the north of Hyogo Prefecture, and some are shrine rites. In Tamba City there are also kawasuso festivals in Hikami-cho.",
    "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282230006": [
+  {
+   "lang": "ja",
+   "about": "生郷地区の夏祭りです。2026年に第40回を迎えました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This district summer festival was held for the 40th time in 2026.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282230008": [
+  {
+   "lang": "ja",
+   "about": "沼貫地区の夏祭りです。2026年に第51回を迎えました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This district summer festival was held for the 51st time in 2026.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282230009": [
+  {
+   "lang": "ja",
+   "about": "青垣でお盆に開かれる夏祭りです。舞台では踊りや太鼓などの演芸があり、最後に佐治川の河川敷から花火が上がります。2026年は第19回で、食べ物や遊びの屋台が27店並びました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This summer festival is held at Obon, when families welcome back the spirits of their ancestors. Dancers and drummers perform on a stage, and the evening ends with fireworks from the banks of the Saji River. The 2026 festival was the 19th, with 27 stalls for food and games.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282230011": [
+  {
+   "lang": "ja",
+   "about": "もとの小学校のグラウンドで開かれる夏祭りです。2026年は第42回で、8月9日から続いた「案山子祭り」の最終日にあたりました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "The ground of a former primary school is the setting for this summer festival. In 2026 it was held for the 42nd time, on the last day of a scarecrow festival that had run for two weeks.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282230012": [
+  {
+   "lang": "ja",
+   "about": "田んぼの真ん中から上がる、冬の花火です。2025年は1,000発でした。この年は夕方から温かい食べ物のバザーが開かれ、イルミネーションがともったあとに花火が始まりました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "These winter fireworks go up from the middle of the rice fields. In 2025 there were 1,000 of them. That year a bazaar with hot food opened in the late afternoon and illuminations were switched on before the display began.",
+   "history": null,
+   "history_subject": null,
    "origin": "own",
    "source_name": null,
    "source_url": null,

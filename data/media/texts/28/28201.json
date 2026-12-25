@@ -1,10 +1,10 @@
 {
- "282010006": [
+ "282010001": [
   {
    "lang": "ja",
-   "about": "姫路市飾磨区の英賀神社で10月17日と18日に行われる秋祭りです。氏子の各地区から屋台が集まり、床の高い拝殿の中で練ります。はしごの上で舞う梯子獅子でも知られています。",
-   "history": "地名のもとになった二神の名が『播磨国風土記』に見え、神社の創建は奈良時代以前と考えられています。1443年に菅原道真などが合わせて祀られ、そのころは英賀天満宮と呼ばれていました。",
-   "history_subject": "place",
+   "about": "姫路市白浜町の松原八幡神社で、10月14日と15日に行われる秋祭りです。3基の神輿を互いにぶつけ合う神事で知られ、旧7か村の屋台が神社の前や御旅山のふもとで練り合います。",
+   "history": "生き物を放す放生会が原型で、京都から伝わったと考えられています。1870年に八正寺が神社から切り離されると、屋台が祭りの中心になっていきました。神輿をぶつけ始めた時期ははっきりしませんが、神功皇后の船どうしの衝突をまねたという伝承があります。",
+   "history_subject": "festival",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -14,9 +14,9 @@
   },
   {
    "lang": "en",
-   "about": "This is the autumn festival of Aga Shrine in Shikama, Himeji, held on October 17 and 18. Floats from the districts gather and are carried into a worship hall with a raised floor. The festival is also known for a lion dance performed on a ladder.",
-   "history": "Two gods who gave the place its name appear in the old record Harima no Kuni Fudoki, and the shrine is thought to date from the Nara period (8th century) or before. Sugawara no Michizane and other gods were added in 1443, and at that time it was called Aga Tenmangu.",
-   "history_subject": "place",
+   "about": "This is the autumn festival of Matsubara Hachiman Shrine in Shirahama, Himeji, held on October 14 and 15. Three mikoshi are knocked against each other in a rite. The floats of seven former villages are paraded in front of the shrine and at the foot of the hill Otabiyama.",
+   "history": "The festival is thought to have grown from hojoe, a rite of setting living creatures free, which came here from Kyoto. After the temple Hasshoji was separated from the shrine in 1870, the floats became the centre of the event. Nobody knows when the mikoshi were first knocked together. One legend links it to the ships of Empress Jingu striking each other.",
+   "history_subject": "festival",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -25,12 +25,12 @@
    "licence_url": null
   }
  ],
- "282010007": [
+ "282010002": [
   {
    "lang": "ja",
-   "about": "姫路市の荒川神社で10月の土日に行われる秋祭りです。拝殿から見ると、練る屋台がすり鉢で洗う小芋のように見えることが名の由来です。屋台は階段を登って拝殿に入り、山も登り下りします。",
-   "history": "昔から水害の多い土地で、水を治める神が祀られました。社殿は何度も流され、約300年前に現在の場所へ建てられています。2004年には、7月の田休みの祭りから秋祭りまでの行事が市の重要無形民俗文化財に指定されました。",
-   "history_subject": "place",
+   "about": "姫路市網干区の魚吹八幡神社で10月21日と22日に行われる秋祭りです。初日の夕方から、青竹の先の提灯をぶつけ合って壊す提灯練りがあります。翌日は屋台が高く差し上げられ、獅子舞なども奉納されます。",
+   "history": "3基の神輿が夜に御旅所へ渡るとき、その道を照らすために人々が提灯を差し出したのが始まりとされます。提灯を激しくぶつけ合う形になったのは戦後のことといわれています。2007年には兵庫県の無形民俗文化財に指定されました。",
+   "history_subject": "festival",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -40,9 +40,35 @@
   },
   {
    "lang": "en",
-   "about": "This is the autumn festival of Arakawa Shrine in Himeji, held on a weekend in October. Seen from the worship hall, the floats look like small taro (koimo) being washed in a bowl, which gave the festival its name. The floats climb the steps, enter the hall and move up and down the hill.",
-   "history": "The land often flooded, so a god of flood control was honoured here. The buildings were carried away many times and were set up at the present site about 300 years ago. In 2004 Himeji listed the yearly festivals of the shrine, from the July field rest to autumn, as an important intangible folk cultural property.",
-   "history_subject": "place",
+   "about": "This is the autumn festival of Usuki Hachiman Shrine in Aboshi, Himeji, held on October 21 and 22. From the first evening, people smash together lanterns hung from green bamboo poles. On the second day floats are lifted high, and lion dances are offered at the shrine.",
+   "history": "The festival is said to have begun when people held out lanterns to light the way of three mikoshi, which cross at night to a resting place west of the shrine. The rough contest of today is said to have developed after the war. Hyogo Prefecture listed the festival as an intangible folk cultural property in 2007.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010003": [
+  {
+   "lang": "ja",
+   "about": "姫路市大塩町の大塩天満宮で10月14日と15日に行われる秋祭りです。胴が毛で覆われた毛獅子が8頭登場し、鳥居から拝殿まで担ぎ上げられて舞います。6地区の屋台の練りも見られます。",
+   "history": "毛獅子の起こりは鎌倉時代や室町時代ともいわれ、別所の方面から大塩へ伝わったとされています。獅子舞は1988年に姫路市、翌1989年に兵庫県の重要無形民俗文化財に指定されました。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This is the autumn festival of Oshio Tenmangu Shrine in Oshio, Himeji, held on October 14 and 15. Eight lions with bodies covered in hair dance for the shrine, some of the time carried on shoulders from the torii gate to the worship hall. Floats from six districts are also paraded.",
+   "history": "The hairy lions are popularly said to go back to the Kamakura or Muromachi period, roughly the 12th to 16th centuries, and to have reached Oshio from the Bessho area. The lion dance was listed as an important intangible folk cultural property by Himeji in 1988 and by Hyogo Prefecture in 1989.",
+   "history_subject": "festival",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -103,37 +129,11 @@
    "licence_url": null
   }
  ],
- "282010075": [
+ "282010006": [
   {
    "lang": "ja",
-   "about": "姫路市の姫路港で開かれる花火大会です。打ち上げ場所は港の台船と埠頭で、街なかの花火大会としては比較的近くから見られます。",
-   "history": "2020年と2021年は新型コロナウイルスの流行で中止となりました。続く2022年と2023年も、打ち上げ場所に近い旅客ターミナルの工事のため開かれていません。2024年になって、5年ぶりの開催が発表されました。",
-   "history_subject": "festival",
-   "origin": "own",
-   "source_name": null,
-   "source_url": null,
-   "source_revision": null,
-   "licence": "own",
-   "licence_url": null
-  },
-  {
-   "lang": "en",
-   "about": "This is a fireworks show at Himeji Port in Himeji. The fireworks go up from barges floating in the harbour and from the piers, so people can watch from fairly close compared with other city fireworks.",
-   "history": "The show was cancelled in 2020 and 2021 because of COVID-19. It was not held in 2022 and 2023 either, because of building work at the passenger terminal near the launch site. In 2024 it was announced that the fireworks would return for the first time in five years.",
-   "history_subject": "festival",
-   "origin": "own",
-   "source_name": null,
-   "source_url": null,
-   "source_revision": null,
-   "licence": "own",
-   "licence_url": null
-  }
- ],
- "282010072": [
-  {
-   "lang": "ja",
-   "about": "姫路市で開かれる、姫路城を中心とした祭りです。城と姫路駅を結ぶ大手前通りで「お城の女王」などのパレードが行われ、通りにはたくさんの露店が並びます。",
-   "history": "会場の大手前通りは、戦災からの復興事業として造られました。1949年に工事が始まり、1955年に完成しています。建設中は「五十米道路」と呼ばれていましたが、公募によって今の名前に決まりました。",
+   "about": "姫路市飾磨区の英賀神社で10月17日と18日に行われる秋祭りです。氏子の各地区から屋台が集まり、床の高い拝殿の中で練ります。はしごの上で舞う梯子獅子でも知られています。",
+   "history": "地名のもとになった二神の名が『播磨国風土記』に見え、神社の創建は奈良時代以前と考えられています。1443年に菅原道真などが合わせて祀られ、そのころは英賀天満宮と呼ばれていました。",
    "history_subject": "place",
    "origin": "own",
    "source_name": null,
@@ -144,8 +144,8 @@
   },
   {
    "lang": "en",
-   "about": "This festival in Himeji centres on Himeji Castle. A parade with the \"Castle Queens\" and others goes along Otemae Street, which links the castle and Himeji Station. Many stalls line the street.",
-   "history": "Otemae Street, where the parade takes place, was built as part of the work to rebuild the city after the war. Work began in 1949 and was finished in 1955. While it was being built it was called the Fifty Metre Road. The present name was chosen from entries sent in by the public.",
+   "about": "This is the autumn festival of Aga Shrine in Shikama, Himeji, held on October 17 and 18. Floats from the districts gather and are carried into a worship hall with a raised floor. The festival is also known for a lion dance performed on a ladder.",
+   "history": "Two gods who gave the place its name appear in the old record Harima no Kuni Fudoki, and the shrine is thought to date from the Nara period (8th century) or before. Sugawara no Michizane and other gods were added in 1443, and at that time it was called Aga Tenmangu.",
    "history_subject": "place",
    "origin": "own",
    "source_name": null,
@@ -155,12 +155,12 @@
    "licence_url": null
   }
  ],
- "282010074": [
+ "282010007": [
   {
    "lang": "ja",
-   "about": "姫路市の中心部で6月に開かれる、長壁神社の例祭にちなむ夏祭りです。走馬灯を手にした子どもたちのゆかたパレードがあり、大手前公園などの会場には舞台や夜店が並びます。",
-   "history": "1742年、城内にあった長壁神社が城下へ移されたとき、藩主の榊原政岑が浴衣での参加を町人に許したのが起源とされます。政岑はそれ以前に高田へ移っていたため、後世の作り話とする説もあります。途絶えた後、1952年に地元の呉服屋の組合が中心となって再開しました。",
-   "history_subject": "festival",
+   "about": "姫路市の荒川神社で10月の土日に行われる秋祭りです。拝殿から見ると、練る屋台がすり鉢で洗う小芋のように見えることが名の由来です。屋台は階段を登って拝殿に入り、山も登り下りします。",
+   "history": "昔から水害の多い土地で、水を治める神が祀られました。社殿は何度も流され、約300年前に現在の場所へ建てられています。2004年には、7月の田休みの祭りから秋祭りまでの行事が市の重要無形民俗文化財に指定されました。",
+   "history_subject": "place",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -170,9 +170,9 @@
   },
   {
    "lang": "en",
-   "about": "This summer festival is held in central Himeji in June and is linked to the yearly rite of Osakabe Shrine. Children with revolving lanterns walk in a yukata parade. Stages and night stalls are set up at venues such as Otemae Park.",
-   "history": "The festival is said to have begun in 1742, when Osakabe Shrine was moved out of the castle grounds and the lord Sakakibara Masamine let townspeople attend in yukata. Some think this story was made up later, because he had already been sent to Takada. After a break, local kimono shops brought the festival back in 1952.",
-   "history_subject": "festival",
+   "about": "This is the autumn festival of Arakawa Shrine in Himeji, held on a weekend in October. Seen from the worship hall, the floats look like small taro (koimo) being washed in a bowl, which gave the festival its name. The floats climb the steps, enter the hall and move up and down the hill.",
+   "history": "The land often flooded, so a god of flood control was honoured here. The buildings were carried away many times and were set up at the present site about 300 years ago. In 2004 Himeji listed the yearly festivals of the shrine, from the July field rest to autumn, as an important intangible folk cultural property.",
+   "history_subject": "place",
    "origin": "own",
    "source_name": null,
    "source_url": null,
@@ -198,32 +198,6 @@
    "lang": "en",
    "about": "This is the autumn festival of Hirohata Tenmangu Shrine in Hirohata, Himeji, held on the third Sunday of October and the day before. Three mikoshi and floats of many sizes go round the parish. Floats are also carried into the worship hall, and a lion dances on a ladder.",
    "history": "The people of Hirohata village once belonged to the parish of Aga Shrine, but in 1869 they founded a shrine of their own. They carried earth and stone to raise the marshy ground. The spirit of Sugawara no Michizane was brought from Kitano Shrine in Kyoto and enshrined with the older village gods Ebisu and Kasuga.",
-   "history_subject": "place",
-   "origin": "own",
-   "source_name": null,
-   "source_url": null,
-   "source_revision": null,
-   "licence": "own",
-   "licence_url": null
-  }
- ],
- "282010027": [
-  {
-   "lang": "ja",
-   "about": "姫路市の沖に浮かぶ家島で行われる、家島神社の天神祭です。真浦地区に伝わる「真浦の獅子舞」が演じられます。この獅子舞は兵庫県の無形民俗文化財に指定されています。",
-   "history": "家島神社の名は古い法令集の『延喜式』に見え、同じ書物には島の牧場に30頭の馬が放されたことも書かれています。島の名については、人々が家を造って住んだから家島と呼ぶと『播磨国風土記』が記しています。",
-   "history_subject": "place",
-   "origin": "own",
-   "source_name": null,
-   "source_url": null,
-   "source_revision": null,
-   "licence": "own",
-   "licence_url": null
-  },
-  {
-   "lang": "en",
-   "about": "This is the Tenjin festival of Ieshima Shrine on Ieshima, an island off the coast of Himeji. A lion dance handed down in the Maura district is performed. The dance is listed as an intangible folk cultural property of Hyogo Prefecture.",
-   "history": "The name of Ieshima Shrine appears in the Engishiki, an old book of laws and rules. The same book says that 30 horses were released on a pasture on the island. Another old record, the Harima no Kuni Fudoki, explains the island's name: people built houses (ie) and lived there, so it was called Ieshima.",
    "history_subject": "place",
    "origin": "own",
    "source_name": null,
@@ -259,11 +233,11 @@
    "licence_url": null
   }
  ],
- "282010001": [
+ "282010012": [
   {
    "lang": "ja",
-   "about": "姫路市白浜町の松原八幡神社で、10月14日と15日に行われる秋祭りです。3基の神輿を互いにぶつけ合う神事で知られ、旧7か村の屋台が神社の前や御旅山のふもとで練り合います。",
-   "history": "生き物を放す放生会が原型で、京都から伝わったと考えられています。1870年に八正寺が神社から切り離されると、屋台が祭りの中心になっていきました。神輿をぶつけ始めた時期ははっきりしませんが、神功皇后の船どうしの衝突をまねたという伝承があります。",
+   "about": "秋祭りで「龍王舞」という舞が奉納されます。播州の祭りに伝わる古い芸能の一つです。",
+   "history": "播州では、天正年間（1573年から1592年）の記録に、神輿や獅子舞と並んで龍王舞の名が見えます。中世の祭りにさかのぼる芸能と考えられています。",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -274,8 +248,8 @@
   },
   {
    "lang": "en",
-   "about": "This is the autumn festival of Matsubara Hachiman Shrine in Shirahama, Himeji, held on October 14 and 15. Three mikoshi are knocked against each other in a rite. The floats of seven former villages are paraded in front of the shrine and at the foot of the hill Otabiyama.",
-   "history": "The festival is thought to have grown from hojoe, a rite of setting living creatures free, which came here from Kyoto. After the temple Hasshoji was separated from the shrine in 1870, the floats became the centre of the event. Nobody knows when the mikoshi were first knocked together. One legend links it to the ships of Empress Jingu striking each other.",
+   "about": "A 'dragon king dance' is offered to the deity at this autumn festival. It is one of the old performing arts that survive at festivals in the Harima region.",
+   "history": "Records from the late sixteenth century list the dragon king dance at festivals in this region, alongside portable shrines and lion dances. It is thought to go back to the festivals of the Middle Ages.",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -285,11 +259,11 @@
    "licence_url": null
   }
  ],
- "282010003": [
+ "282010014": [
   {
    "lang": "ja",
-   "about": "姫路市大塩町の大塩天満宮で10月14日と15日に行われる秋祭りです。胴が毛で覆われた毛獅子が8頭登場し、鳥居から拝殿まで担ぎ上げられて舞います。6地区の屋台の練りも見られます。",
-   "history": "毛獅子の起こりは鎌倉時代や室町時代ともいわれ、別所の方面から大塩へ伝わったとされています。獅子舞は1988年に姫路市、翌1989年に兵庫県の重要無形民俗文化財に指定されました。",
+   "about": "屋台を地面から一気に高く差し上げる「一気差し」で知られます。狭い拝殿の中へ屋台をかつぎ込む「拝殿練り」も見どころで、その最中にも一気差しが披露されます。大屋台を出すのは今在家、加茂、構、思案橋の四地区で、獅子とだんじりも加わります。",
+   "history": "神社の祭礼は戦後しばらく途絶えていましたが、昭和40年代（1965年から1974年）に復活しました。",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -300,8 +274,8 @@
   },
   {
    "lang": "en",
-   "about": "This is the autumn festival of Oshio Tenmangu Shrine in Oshio, Himeji, held on October 14 and 15. Eight lions with bodies covered in hair dance for the shrine, some of the time carried on shoulders from the torii gate to the worship hall. Floats from six districts are also paraded.",
-   "history": "The hairy lions are popularly said to go back to the Kamakura or Muromachi period, roughly the 12th to 16th centuries, and to have reached Oshio from the Bessho area. The lion dance was listed as an important intangible folk cultural property by Himeji in 1988 and by Hyogo Prefecture in 1989.",
+   "about": "The festival is known for the ikki-zashi, a single great heave that takes a yatai, a heavy drum float, from the ground to high above the bearers' heads. The bearers also carry the floats into the narrow worship hall and heave them up there too. Four neighbourhoods each bring a large float, and there is a lion and a danjiri, a wheeled wooden float.",
+   "history": "Festivals at the shrine stopped for a while after the war. They came back in the decade from 1965.",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -311,11 +285,11 @@
    "licence_url": null
   }
  ],
- "282010037": [
+ "282010019": [
   {
    "lang": "ja",
-   "about": "姫路市の書写山にある圓教寺で1月18日に行われる新年の法会です。寺を開いた性空を守った童子とされる赤鬼と青鬼が登場します。摩尼殿では、ふだん見られない秘仏も開帳されます。",
-   "history": "寺は966年に性空が開いたと伝わり、この行事は性空の死後に始められました。1921年の摩尼殿の火事で道具はすべて失われましたが、1923年に新しい鬼面が奉納されています。2002年に姫路市の無形民俗文化財に指定されました。",
+   "about": "太鼓をのせた3台の屋台が、山あいの神社に宮入りします。南山田の屋台は重さが約2トンあり、大正の初めから使われてきたものです。",
+   "history": "南山田の屋台は1914年に造られました。2008年、改修を終えたばかりの秋には、近くの地区の屋台も応援に駆けつけました。",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -326,8 +300,138 @@
   },
   {
    "lang": "en",
-   "about": "This New Year service is held on January 18 at Engyo-ji Temple on Mt. Shosha, Himeji. A red oni and a blue oni appear, held to be the two boy guardians of the founder, the monk Shoku. A Buddhist image that is normally hidden is shown in the Maniden hall.",
-   "history": "The temple is said to have been founded by the monk Shoku in 966, and this rite was started after his death. All the ritual tools were lost when the Maniden hall burned in 1921, and new oni masks were given to the temple in 1923. Himeji listed the rite as an intangible folk cultural property in 2002.",
+   "about": "Three yatai, floats that carry a drum, make their way into this shrine in the hills. The one from Minami-Yamada weighs about two tonnes and has been in use for more than a century.",
+   "history": "The Minami-Yamada float was built in 1914. In 2008, the autumn after it was repaired, floats from nearby districts came along to join in.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010027": [
+  {
+   "lang": "ja",
+   "about": "姫路市の沖に浮かぶ家島で行われる、家島神社の天神祭です。真浦地区に伝わる「真浦の獅子舞」が演じられます。この獅子舞は兵庫県の無形民俗文化財に指定されています。",
+   "history": "家島神社の名は古い法令集の『延喜式』に見え、同じ書物には島の牧場に30頭の馬が放されたことも書かれています。島の名については、人々が家を造って住んだから家島と呼ぶと『播磨国風土記』が記しています。",
+   "history_subject": "place",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This is the Tenjin festival of Ieshima Shrine on Ieshima, an island off the coast of Himeji. A lion dance handed down in the Maura district is performed. The dance is listed as an intangible folk cultural property of Hyogo Prefecture.",
+   "history": "The name of Ieshima Shrine appears in the Engishiki, an old book of laws and rules. The same book says that 30 horses were released on a pasture on the island. Another old record, the Harima no Kuni Fudoki, explains the island's name: people built houses (ie) and lived there, so it was called Ieshima.",
+   "history_subject": "place",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010028": [
+  {
+   "lang": "ja",
+   "about": "「姫路のえべっさん」と親しまれる、商売繁盛の祭りです。華やかな宝恵駕籠の行列が、その年の福を届けて市街の目抜き通りをめぐります。神門前の参道には露店や縁起物の店が並び、3日間とも、とんど焼きの火がたかれます。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Himeji knows this as its own festival of Ebisu, the god of good business. A procession with decorated palanquins goes along the main streets of the city to deliver the year's good luck. Stalls and shops selling lucky charms line the approach to the shrine gate, and there is a bonfire on each of the three days.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010030": [
+  {
+   "lang": "ja",
+   "about": "正月から続く厄除けの祈願が、いちばんの盛り上がりを見せる2日間の祭りです。夜の神楽のなかで「釜鳴神事」が行われ、これからの吉凶を占います。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Prayers against bad luck begin here on New Year's Day and reach their height at this two-day festival. In the evening, during a rite with sacred kagura music and dance, comes the kamanari, 'the sounding of the cauldron', which is used to tell good fortune from bad.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010031": [
+  {
+   "lang": "ja",
+   "about": "1年の前半にたまった穢れを祓い、残り半年の無事を祈る行事です。神門の前に立つ大きな茅の輪を、左、右、左と三度くぐり、それから本殿に参ります。",
+   "history": "スサノオの神話に由来する行事とされます。輪に使う茅（ちがや）には、邪気を祓う力があると信じられてきました。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This rite clears away the impurity of the first half of the year and asks for a safe second half. A large ring of grass stands in front of the shrine gate. Visitors walk through it three times, circling left, then right, then left again, before they pray at the main hall.",
+   "history": "The custom is traced to a myth of the god Susanoo. The grass itself, called chigaya, is believed to repel evil.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010032": [
+  {
+   "lang": "ja",
+   "about": "2日間の夏祭りで、「湯立祭」とも呼ばれます。2日目の湯立て神事では、太鼓が響くなか、白い装束の巫女が笹を手に、大釜の湯を四方へまきます。疫病や災いを追い払う神事です。",
+   "history": "祭神の兵主大神が、欽明天皇25年の6月11日にこの地に現れたと伝えられ、それにちなむ祭りとされます。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "The shrine's summer festival lasts two days. On the second comes yudate, a rite to drive away disease and disaster. To the beat of drums, shrine maidens in white dip bamboo leaves into a great cauldron and scatter the hot water in all four directions.",
+   "history": "The festival is said to recall the day in the sixth century when the shrine's god Hyozu appeared, on the 11th day of the sixth month.",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -363,11 +467,63 @@
    "licence_url": null
   }
  ],
- "282010002": [
+ "282010034": [
   {
    "lang": "ja",
-   "about": "姫路市網干区の魚吹八幡神社で10月21日と22日に行われる秋祭りです。初日の夕方から、青竹の先の提灯をぶつけ合って壊す提灯練りがあります。翌日は屋台が高く差し上げられ、獅子舞なども奉納されます。",
-   "history": "3基の神輿が夜に御旅所へ渡るとき、その道を照らすために人々が提灯を差し出したのが始まりとされます。提灯を激しくぶつけ合う形になったのは戦後のことといわれています。2007年には兵庫県の無形民俗文化財に指定されました。",
+   "about": "1年の終わりに、たまった穢れを祓う行事です。6月の輪ぬけ祭と同じように、大晦日にも茅（ち）の輪をくぐります。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "On the last day of the year, visitors step through a large ring of grass to leave the year's impurity behind. The shrine does the same at the end of June.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010036": [
+  {
+   "lang": "ja",
+   "about": "新年に行われる「鬼追い」の行事です。播州の寺で行われる鬼追いのうち、1年で最も早いものとして知られています。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This new year rite is an oni-oi, a 'chasing of demons'. It is known as the first one of the year in the Harima region.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010037": [
+  {
+   "lang": "ja",
+   "about": "姫路市の書写山にある圓教寺で1月18日に行われる新年の法会です。寺を開いた性空を守った童子とされる赤鬼と青鬼が登場します。摩尼殿では、ふだん見られない秘仏も開帳されます。",
+   "history": "寺は966年に性空が開いたと伝わり、この行事は性空の死後に始められました。1921年の摩尼殿の火事で道具はすべて失われましたが、1923年に新しい鬼面が奉納されています。2002年に姫路市の無形民俗文化財に指定されました。",
    "history_subject": "festival",
    "origin": "own",
    "source_name": null,
@@ -378,9 +534,607 @@
   },
   {
    "lang": "en",
-   "about": "This is the autumn festival of Usuki Hachiman Shrine in Aboshi, Himeji, held on October 21 and 22. From the first evening, people smash together lanterns hung from green bamboo poles. On the second day floats are lifted high, and lion dances are offered at the shrine.",
-   "history": "The festival is said to have begun when people held out lanterns to light the way of three mikoshi, which cross at night to a resting place west of the shrine. The rough contest of today is said to have developed after the war. Hyogo Prefecture listed the festival as an intangible folk cultural property in 2007.",
+   "about": "This New Year service is held on January 18 at Engyo-ji Temple on Mt. Shosha, Himeji. A red oni and a blue oni appear, held to be the two boy guardians of the founder, the monk Shoku. A Buddhist image that is normally hidden is shown in the Maniden hall.",
+   "history": "The temple is said to have been founded by the monk Shoku in 966, and this rite was started after his death. All the ritual tools were lost when the Maniden hall burned in 1921, and new oni masks were given to the temple in 1923. Himeji listed the rite as an intangible folk cultural property in 2002.",
    "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010038": [
+  {
+   "lang": "ja",
+   "about": "赤鬼と青鬼が松明や鉾をかざし、勇ましく踊る「鬼追い」です。新しい年に福を招くよう祈る行事で、増位山の本堂では、追儺会とあわせて大護摩も焚かれます。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Red and blue oni, or demons, dance with blazing torches and long-handled weapons at this mountain temple. The rite is a prayer for good fortune in the new year. A large goma, a sacred fire for prayers, is lit at the main hall on the same day.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010039": [
+  {
+   "lang": "ja",
+   "about": "崖に建つ摩尼殿で、星に祈る法要と護摩供が営まれます。そのあと、年男が袋に入った福豆をまきます。その数は約8,000袋です。厄除けの札も受けられます。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "The day begins with prayers to the stars and a goma fire ritual at the Maniden, the hall built against the cliff. Then men born in the current zodiac year throw beans for good luck. They come in small bags, about 8,000 of them. Visitors can also receive a charm against misfortune.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010041": [
+  {
+   "lang": "ja",
+   "about": "節分から立春にかけての厄除けの祭りです。「とんど納札祭」では、納められた古い札を焚き上げます。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "The shrine marks the turn from winter to spring with prayers against misfortune. Old paper charms brought back by worshippers are burned in a bonfire.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010042": [
+  {
+   "lang": "ja",
+   "about": "実際の田植えより先に、豊作を願って田植えのまねをする神事です。花笠に赤いたすきの早乙女、笛と太鼓の楽団、蓑笠姿の農夫、苗を運ぶ人が、天祖父神社から本殿まで歩きます。本殿の前には砂を盛った仮の田があり、鋤や鍬を入れたあと、早乙女が囃子に合わせてジャノヒゲを苗の代わりに植えます。",
+   "history": "昭和30年代までは多くの参拝者が集まりましたが、農業が衰え、囃子を演奏できる人もいなくなって途絶えました。1996年（平成8年）、地元の商工業者が会をつくって復活させています。市の無形民俗文化財です。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Before the real planting begins, the shrine acts it out to ask for a good rice harvest. A procession walks from a smaller shrine to the main hall: young women in flower-trimmed hats and red sashes, musicians with flutes and drums, men dressed as farmers in straw capes, and a bearer with the seedlings. In front of the hall is a make-believe paddy of heaped sand. The men till it, and the women plant tufts of mondo grass in place of rice, in time with the music.",
+   "history": "Until about the early 1960s the rite drew large crowds. Then farming declined, nobody was left who could play the music, and it lapsed. Local business people formed a society and brought it back in 1996. It is an intangible folk cultural property of the city.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010043": [
+  {
+   "lang": "ja",
+   "about": "御田植祭で植えた苗がもう実ったと見立て、稲穂を供えて豊作を祈ります。まず神職が、その年によく実る稲の品種を占って発表します。続く走馬式では、朝廷の武官の姿をした神職が馬に乗り、天祖父神社と本殿の間を三往復します。落馬しなければ豊作、落ちれば凶作といわれます。",
+   "history": "江戸時代には10頭の馬が走り、姫路藩主が代理の者を参拝させ、馬を献上することもありました。今は3頭です。戦前は10万人を超える参拝者が集まったともいわれます。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Two weeks after the planting rite, the shrine pretends that the rice is already ripe and offers ears of it to pray for a good harvest. A priest announces which kinds of rice the oracle favours this year. Then come the horses. Priests dressed as ancient court guards ride back and forth three times between a smaller shrine and the main hall. If nobody falls, the harvest will be good. A fall means a poor one.",
+   "history": "In the Edo period (1603 to 1868) ten horses ran, and the lord of Himeji sent a representative or gave horses. Today there are three. By one account, more than 100,000 people came in the years before the Second World War.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010049": [
+  {
+   "lang": "ja",
+   "about": "井原西鶴の『好色五人女』などで知られる恋人、お夏と清十郎をしのぶ祭りです。二人をともに弔う比翼塚が慶雲寺にあり、この日は慰霊祭が営まれます。野里商店街も会場になります。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This festival remembers Onatsu and Seijuro, a pair of lovers known from Ihara Saikaku's Five Women Who Loved Love, among other works. The temple of Keiun-ji has a memorial mound that the two share, and it holds a service for them on this day. The Nozato shopping street takes part as well.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010054": [
+  {
+   "lang": "ja",
+   "about": "正月飾りを焚く、とんどの行事です。同じ日に、年の初めの謡曲も行われます。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "New year decorations are burned in a bonfire. On the same day comes the first Noh chanting of the year.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010057": [
+  {
+   "lang": "ja",
+   "about": "春の初めに行われる神事です。姫路市の無形民俗文化財に指定されています。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This early spring rite is listed by the city of Himeji as an intangible folk cultural property.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010065": [
+  {
+   "lang": "ja",
+   "about": "「田休みの祭り」とも呼ばれます。田仕事がひと区切りつく夏の休みに行われる、湯立ての神事です。",
+   "history": "2004年、この祭りから秋祭りまでの一連の行事が「荒川神社例祭風流」の名で、市の重要無形民俗文化財になりました。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "The other name of this festival means 'rest from the rice fields', because it falls in the summer break in farm work. Its rite is yudate, performed with boiling water.",
+   "history": "In 2004 the city made the shrine's whole series of festivals, from this one to the autumn festival, an important intangible folk cultural property.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010066": [
+  {
+   "lang": "ja",
+   "about": "「播州皿屋敷」の物語で知られるお菊をしのぶ祭りです。お菊は境内のお菊神社に「菊姫命」としてまつられています。",
+   "history": "お菊がこの神社に参っていたという言い伝えから、まつられるようになったようです。菊は薬草でもあるため、もとは薬の神としての菊をまつる社で、そこにお菊の話が重なったとも考えられています。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "The festival is for Okiku, the heroine of the old tale Banshu Sarayashiki, 'the plate mansion of Harima'. She is worshipped as a goddess at a small shrine of her own in the grounds.",
+   "history": "Okiku seems to have been enshrined here because of a legend that she used to visit the shrine. There is another idea: kiku means chrysanthemum, which is also a medicinal plant, so the little shrine may first have honoured the flower as a god of medicine, and Okiku's story was added later.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010067": [
+  {
+   "lang": "ja",
+   "about": "紙を貼った「紙鳥居」が建つ祭りです。参拝者は鳥居の紙を破って持ち帰り、お守りにします。夏ばてを防ぎ、元気に過ごせるご利益があると信じられています。今は紙の代わりにビニールが使われています。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "A torii gate covered in paper goes up for this festival. People tear off a piece and take it home as a charm, believed to keep away summer fatigue and illness. These days the covering is plastic sheeting instead of paper.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010068": [
+  {
+   "lang": "ja",
+   "about": "津田地区に住む厄年の人たちが集まり、会をつくって開く祭りです。前の日に町ごとに券を配る福引と、自治会長や会の代表などが高い所から丸餅をまく餅まきがあり、秋祭りのようににぎわいます。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "In Japan certain ages are considered unlucky, and here the residents who have reached one get together to run this festival. There is a prize draw, with tickets taken round the neighbourhoods the day before. Local leaders and members of the group also throw round rice cakes from above for people to catch. It gets as lively as the autumn festival.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010072": [
+  {
+   "lang": "ja",
+   "about": "姫路市で開かれる、姫路城を中心とした祭りです。城と姫路駅を結ぶ大手前通りで「お城の女王」などのパレードが行われ、通りにはたくさんの露店が並びます。",
+   "history": "会場の大手前通りは、戦災からの復興事業として造られました。1949年に工事が始まり、1955年に完成しています。建設中は「五十米道路」と呼ばれていましたが、公募によって今の名前に決まりました。",
+   "history_subject": "place",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This festival in Himeji centres on Himeji Castle. A parade with the \"Castle Queens\" and others goes along Otemae Street, which links the castle and Himeji Station. Many stalls line the street.",
+   "history": "Otemae Street, where the parade takes place, was built as part of the work to rebuild the city after the war. Work began in 1949 and was finished in 1955. While it was being built it was called the Fifty Metre Road. The present name was chosen from entries sent in by the public.",
+   "history_subject": "place",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010073": [
+  {
+   "lang": "ja",
+   "about": "姫路お城まつりの日曜日に開かれる、よさこいの祭りです。この日のために練習を重ねた踊り手たちが、華やかな衣装で舞います。2026年は第25回で、大手前公園のほか、姫路城を背にした城見台公園でも演舞がありました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This dance festival takes place on the Sunday of the Himeji Castle Festival. Teams in colourful costumes perform yosakoi, an energetic group dance they have rehearsed for the day. The 25th edition, in 2026, was held in Otemae Park, and teams also danced in Shiromidai Park with the castle behind them.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010074": [
+  {
+   "lang": "ja",
+   "about": "姫路市の中心部で6月に開かれる、長壁神社の例祭にちなむ夏祭りです。走馬灯を手にした子どもたちのゆかたパレードがあり、大手前公園などの会場には舞台や夜店が並びます。",
+   "history": "1742年、城内にあった長壁神社が城下へ移されたとき、藩主の榊原政岑が浴衣での参加を町人に許したのが起源とされます。政岑はそれ以前に高田へ移っていたため、後世の作り話とする説もあります。途絶えた後、1952年に地元の呉服屋の組合が中心となって再開しました。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This summer festival is held in central Himeji in June and is linked to the yearly rite of Osakabe Shrine. Children with revolving lanterns walk in a yukata parade. Stages and night stalls are set up at venues such as Otemae Park.",
+   "history": "The festival is said to have begun in 1742, when Osakabe Shrine was moved out of the castle grounds and the lord Sakakibara Masamine let townspeople attend in yukata. Some think this story was made up later, because he had already been sent to Takada. After a break, local kimono shops brought the festival back in 1952.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010075": [
+  {
+   "lang": "ja",
+   "about": "姫路市の姫路港で開かれる花火大会です。打ち上げ場所は港の台船と埠頭で、街なかの花火大会としては比較的近くから見られます。",
+   "history": "2020年と2021年は新型コロナウイルスの流行で中止となりました。続く2022年と2023年も、打ち上げ場所に近い旅客ターミナルの工事のため開かれていません。2024年になって、5年ぶりの開催が発表されました。",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This is a fireworks show at Himeji Port in Himeji. The fireworks go up from barges floating in the harbour and from the piers, so people can watch from fairly close compared with other city fireworks.",
+   "history": "The show was cancelled in 2020 and 2021 because of COVID-19. It was not held in 2022 and 2023 either, because of building work at the passenger terminal near the launch site. In 2024 it was announced that the fireworks would return for the first time in five years.",
+   "history_subject": "festival",
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010076": [
+  {
+   "lang": "ja",
+   "about": "夢前川の河川公園で開かれる夏祭りです。呼び物は夜の花火で、「銀滝」という仕掛け花火は、ここでしか見られないとされています。2026年は、よさこいや和太鼓、盆踊りに加えて落語やサックスの演奏も舞台にのぼり、夜店が約40店並ぶ催しとして案内されました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "A summer festival in the park beside the Yumesaki River, with fireworks after dark. Its set piece, the Gintaki or 'silver waterfall', is said to be seen nowhere else. The 2026 programme listed yosakoi dance teams, Japanese drums and bon dancing, along with comic storytelling and a saxophone, and about 40 night stalls.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010077": [
+  {
+   "lang": "ja",
+   "about": "家島諸島の坊勢島で開かれる、ペーロン競漕の大会です。20人が1艘に乗り込み、力を合わせてこぎ、速さを競います。大人も子どもも、男性も女性も参加し、島の外からも多くの人が加わります。太鼓の音と声援が鳴りやまない、島をあげての一日です。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Crews of 20 race long boats called peron off Boze, one of the Ieshima Islands. Men and women, adults and children all take part, and many people come over from outside the island to join in. The drums and the cheering go on all day, and the whole island turns out.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010086": [
+  {
+   "lang": "ja",
+   "about": "夏の終わりに、姫路城の前の大手前公園で開かれる祭りで、縁日が出ます。2026年の催しには、昔ながらのお化け屋敷や、市内の中学生と吹奏楽の合同演奏、和太鼓、歌手のライブ、音楽オーディションが並びました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This festival closes the summer in Otemae Park, right in front of Himeji Castle, with fairground stalls. The 2026 programme had an old-style haunted house, a joint concert by local junior high school pupils and a wind band, Japanese drums, live singers and a music audition.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010088": [
+  {
+   "lang": "ja",
+   "about": "的形の海水浴場を会場に、2026年に始まった花火大会です。初回は「海の日」の開催で、西日本の花火師4社が音楽に合わせて約3,000発を打ち上げると案内されました。締めくくりは、姫路城にちなむ「白鷺色」の冠花火とされました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This fireworks show over the beach at Matogata was new in 2026, when it was set for Marine Day, a public holiday in July. The plan for that first year was about 3,000 fireworks timed to music by four firework makers from western Japan. The finale was to be a crown-shaped burst in 'egret white', after Himeji Castle.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010089": [
+  {
+   "lang": "ja",
+   "about": "網干の港で開かれ、2026年で第70回を数える祭りです。漁協の建物で神事と式典があり、そのあと防波堤の上から花火が打ち上げられます。例年は夏ですが、2026年は11月に日程が組まれました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This harbour festival at Aboshi reached its 70th edition in 2026. A Shinto rite and a ceremony come first, at the fishing cooperative, and then fireworks go up from the breakwater. It is normally held in summer, but the 2026 edition was scheduled for November.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010092": [
+  {
+   "lang": "ja",
+   "about": "白浜の海岸で踊る盆踊りです。夕方に飲食のブースやキッチンカーが店を開き、18時ごろから踊りが始まります。レゲエの歌手のライブや、英語で楽しむ催しが組まれた年もあります。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "This is a bon dance, the communal dance of Japanese summer nights, held on the seashore at Shirahama. Food stalls and trucks open in the late afternoon and the dancing starts at about six. One year's programme also had a reggae singer and an activity in English.",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  }
+ ],
+ "282010093": [
+  {
+   "lang": "ja",
+   "about": "公民館の前の芝生で踊る、莇野（あぞの）地区の盆踊りです。地区の外の人も歓迎されます。2026年は第37回で、盆踊りのほか、バザーやすくい遊び、焼き鳥の店、夜の福引が用意されました。",
+   "history": null,
+   "history_subject": null,
+   "origin": "own",
+   "source_name": null,
+   "source_url": null,
+   "source_revision": null,
+   "licence": "own",
+   "licence_url": null
+  },
+  {
+   "lang": "en",
+   "about": "Neighbours gather for a bon dance, a communal summer dance, on the lawn in front of the Azono community hall, and anyone is welcome to join. The 2026 edition was the 37th. Its programme had a bazaar, scooping games for children, grilled chicken and a prize draw in the evening.",
+   "history": null,
+   "history_subject": null,
    "origin": "own",
    "source_name": null,
    "source_url": null,

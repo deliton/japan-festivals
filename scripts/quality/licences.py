@@ -1,7 +1,8 @@
 import json
 import sys
 from collections.abc import Iterator
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+from urllib.parse import unquote, urlsplit
 
 from settings import ROOT, load
 from sources import (
@@ -32,12 +33,17 @@ def missing(item: dict, fields: tuple[str, ...]) -> list[str]:
     return [field for field in fields if not item.get(field)]
 
 
+def in_folder(address: str | None, folder: str) -> bool:
+    return bool(address) and address.startswith(folder) and ".." not in unquote(address)
+
+
 def follows_terms(image: dict, terms: dict | None) -> bool:
     if not terms or image.get("clearance") != "site_terms":
         return False
     return (
-        image["page_url"].startswith(terms["pages"])
-        and image["url"].startswith(terms["files"])
+        in_folder(image.get("page_url"), terms["pages"])
+        and in_folder(image.get("url"), terms["files"])
+        and PurePosixPath(image["url"]).stem == urlsplit(image["page_url"]).fragment
         and image.get("credit_line") == terms["credit"]
     )
 

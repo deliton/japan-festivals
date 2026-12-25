@@ -10,7 +10,7 @@
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
-| `names_en.json` | English names of festivals that have an item of their own in Wikidata, by festival id. They fill an empty `name_en` | Wikidata, CC0 1.0, chosen by hand |
+| `names_en.json` | English names of festivals that have an item of their own in Wikidata, by festival id. They fill an empty `name_en` and `wikidata` | Wikidata, CC0 1.0, chosen by hand |
 | `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |

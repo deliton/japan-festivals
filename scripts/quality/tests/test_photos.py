@@ -68,6 +68,14 @@ class PhotoTests(unittest.TestCase):
         self.assertEqual(len(self.errors({PAIR[0]: BIG, PAIR[1]: BIG})), 1)
         self.assertEqual(len(self.errors({PAIR[0]: picture(480, 640), PAIR[1]: BIG})), 1)
 
+    def test_a_wide_copy_is_in_the_list_with_its_size(self):
+        wide, copy = "27/271270001-1920.webp", COPY | {"wide": {"width": 1920, "height": 1279}}
+        files = dict(zip(PAIR, (SMALL, BIG), strict=True))
+        self.assertEqual(self.errors(files | {wide: picture(1920, 1279)}, copy=copy), [])
+        self.assertEqual(len(self.errors(files, copy=copy)), 1)
+        self.assertEqual(len(self.errors(files | {wide: picture(1920, 1279)})), 2)
+        self.assertEqual(len(self.errors(files | {wide: picture(1279, 1920)}, copy=copy)), 1)
+
     def test_the_folder_and_the_list_agree(self):
         self.assertEqual(len(self.errors({PAIR[0]: SMALL})), 1)
         self.assertEqual(len(self.errors(dict(zip(PAIR, (SMALL, BIG), strict=True)), listed=())), 2)

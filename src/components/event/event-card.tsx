@@ -62,6 +62,14 @@ export function Picture({ event, lang }: { event: Pictured; lang: Lang }) {
   );
 }
 
+export function PhotoCredit({ event }: { event: Pick<Partial<CardEvent>, "image_credit"> }) {
+  return event.image_credit ? (
+    <small lang="ja" className={styles.credit}>
+      {event.image_credit}
+    </small>
+  ) : null;
+}
+
 function Name({ event, lang }: { event: CardEvent; lang: Lang }) {
   const name = eventName(event, lang);
   const original = eventName(event, "ja");
@@ -101,6 +109,7 @@ export function EventCard({ event, lang, today, origins = [], withReason = false
               <Distance km={event.distance_km} slot={origin.slot} name={origin.name} lang={lang} />
             )}
           </div>
+          <PhotoCredit event={event} />
         </div>
       </div>
       {withReason && <CardReason event={event} lang={lang} />}

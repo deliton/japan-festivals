@@ -8,6 +8,7 @@ from region import ROOT, read, write
 
 FOLDER = Path("public") / "photos"
 WIDTHS = (640, 1280)
+WIDE = 1920
 Maker = Callable[[Path, str, dict], dict[str, int]]
 
 
@@ -43,6 +44,10 @@ def forget(root: Path, code: str, number: int) -> list[str]:
     return [file.relative_to(root).as_posix() for file in changed]
 
 
+def widths_of(copy: dict) -> tuple[int, ...]:
+    return (*WIDTHS, WIDE) if "wide" in copy else WIDTHS
+
+
 def still_right(root: Path, code: str, images: dict[str, dict]) -> dict[str, dict]:
     path = list_path(root, code)
     listed = read(path) if path.exists() else {}
@@ -52,8 +57,19 @@ def still_right(root: Path, code: str, images: dict[str, dict]) -> dict[str, dic
         for number, copy in listed.items()
         if number in images
         and copy.get("page_url") == images[number]["page_url"]
-        and {f"{number}-{width}.webp" for width in WIDTHS} <= in_folder
+        and {f"{number}-{width}.webp" for width in widths_of(copy)} <= in_folder
     }
+
+
+def widen(code: str, numbers: list[str], make_wide: Maker, root: Path = ROOT) -> dict[str, dict[str, int]]:
+    listed_at = list_path(root, code)
+    images, listed = images_of(root, code), read(listed_at)
+    if unknown := sorted(set(numbers) - images.keys() | set(numbers) - listed.keys()):
+        raise ValueError(f"no light copy to widen: {unknown}")
+    for number in numbers:
+        listed[number]["wide"] = make_wide(root, code, images[number])
+        write(listed_at, listed)
+    return {number: listed[number]["wide"] for number in numbers}
 
 
 def copy_all(code: str, make: Maker, root: Path = ROOT, most: int | None = None) -> dict[str, object]:

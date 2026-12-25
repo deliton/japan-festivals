@@ -25,7 +25,7 @@ The other festivals rest on sources that reserve their rights or state no terms.
 
 A copy is called `<prefecture>/<id>-<width>.webp`. The row with that `id` in `data/media/images/<prefecture>/` names the author, the licence with its link and the page on Commons, and the website shows the same credit on the page of each festival and in the list of photos.
 
-The photos of [フォトバンクきしわだ](https://www.city.kishiwada.lg.jp/site/photo-bank/) belong to the city of Kishiwada, which allows their use to promote the city, with the credit 写真提供：岸和田市. They may not be sold or passed on, and no person may be cut out of them. This repository holds only their addresses, and the pages load them from the city's website.
+The photos of [フォトバンクきしわだ](https://www.city.kishiwada.lg.jp/site/photo-bank/) belong to the city of Kishiwada, which allows their use to promote the city, with the credit 写真提供：岸和田市. They may not be sold, passed on or made into photo books, postcards and the like, no person may be cut out of them, and an edit may not spoil what they looked like. This repository holds only their addresses, and the pages load them from the city's website.
 
 ## Packages
 

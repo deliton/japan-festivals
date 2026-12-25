@@ -169,9 +169,13 @@ class PhotoAndTextTests(unittest.TestCase):
             {"credit_line": None},
             {"page_url": "https://shrine.jp/news/a.html"},
             {"url": "https://shrine.jp/news/1.jpg"},
+            {"url": "https://shrine.jp/image/2.jpg"},
+            {"page_url": "https://shrine.jp/bank/../news/a.html#1"},
+            {"page_url": "https://shrine.jp/bank/%2e%2e/news/a.html#1"},
             {"clearance": "licence"},
         ):
             self.assertEqual(len(image_errors([photo | change], sources, CONFIG)), 1, change)
+        self.assertEqual(len(image_errors([photo | {"page_url": None}], sources, CONFIG)), 2)
         for change in ({"credit": ""}, {"pages": "https://city.jp/bank/"}, {"files": "https://shrine.jp/image"}):
             broken = {"shrine": SHRINE | {"photos": sources["shrine"]["photos"] | change}}
             self.assertEqual(len(source_errors(broken, CONFIG)), 1, change)

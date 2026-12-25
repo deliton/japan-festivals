@@ -7,7 +7,8 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import client
-from copy_list import WIDTHS, copy_all, copy_path
+from copy_list import WIDE, WIDTHS, copy_all, copy_path, widen
+from details import details_of
 from PIL import Image, ImageOps
 from thumbnails import thumbnail_address
 
@@ -34,28 +35,43 @@ def resized(original: bytes, width: int) -> Image.Image:
 
 
 def fetched(image: dict) -> bytes:
-    title = unquote(image["page_url"].rsplit("/wiki/", 1)[1])
     narrower = image["width"] if image["width"] >= max(WIDTHS) else image["width"] - 1
-    return client.request_bytes(thumbnail_address(title, min(max(WIDTHS), narrower)))
+    return client.request_bytes(thumbnail_address(title_of(image), min(max(WIDTHS), narrower)))
+
+
+def title_of(image: dict) -> str:
+    return unquote(image["page_url"].rsplit("/wiki/", 1)[1]).replace("_", " ")
+
+
+def saved(root: Path, code: str, number: int, width: int, original: bytes) -> dict[str, int]:
+    content, picture = packed(resized(original, width))
+    path = copy_path(root, code, number, width)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(content)
+    return {"width": picture.width, "height": picture.height}
+
+
+def make_wide(root: Path, code: str, image: dict) -> dict[str, int]:
+    title = title_of(image)
+    width = details_of([title])[title]["width"]
+    original = client.request_bytes(thumbnail_address(title, WIDE if width > WIDE else width - 1))
+    return saved(root, code, image["id"], WIDE, original)
 
 
 def make(root: Path, code: str, image: dict) -> dict[str, int]:
     original = fetched(image)
-    size = {}
-    for width in WIDTHS:
-        content, picture = packed(resized(original, width))
-        path = copy_path(root, code, image["id"], width)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(content)
-        size = {"width": picture.width, "height": picture.height}
-    return size
+    return [saved(root, code, image["id"], width, original) for width in WIDTHS][-1]
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("region")
     parser.add_argument("--most", type=int)
+    parser.add_argument("--wide", nargs="+", metavar="id")
     options = parser.parse_args()
+    if options.wide:
+        print(json.dumps(widen(options.region, options.wide, make_wide)))
+        return
     report = copy_all(options.region, make, most=options.most)
     print(json.dumps(report))
     if report["failed"]:

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from calendar import monthrange
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 
 import rules
 from evidence import Edition, Evidence, overlap
@@ -63,8 +63,32 @@ def voice(evidence: Evidence) -> str:
     return "ward_office" if host.startswith(("www.city.", "www.town.", "www.vill.", "city.")) else "shrine"
 
 
+def other_anchors(month: int, weekday: int, first: int, last: int) -> list[str]:
+    moves = range(-last, -first + 1)
+    months = {(month + step - 1) % 12 + 1 for step in (-1, 0, 1)}
+    return [
+        f"WD:{around}:{nth}:{(weekday - move) % 7}:{first + move}:{last + move}"
+        for move in moves
+        for around in sorted(months)
+        for nth in (1, 2, 3, 4, 5, -1)
+    ]
+
+
+def other_centres(month: int, day: int, weekday: int, first: int, last: int) -> list[str]:
+    centre = date(NEXT_YEAR, month, day)
+    days = (centre + timedelta(days=step) for step in range(-6, 7))
+    return [f"NEAR:{day.month}:{day.day}:{weekday}:{first}:{last}" for day in days]
+
+
 def rivals(code: str) -> list[str]:
     name, *rest = code.split(":")
+    if name == "WD":
+        month, _, weekday, first, last = map(int, rest)
+        return other_anchors(month, weekday, first, last)
+    if name == "NEAR":
+        return other_centres(*map(int, rest))
+    if name == "NS":
+        return other_centres(*map(int, rest), 6, 0, 0)
     if name not in ("S", "SAT", "MON", "SATSUN", "W"):
         return []
     month, nth = rest

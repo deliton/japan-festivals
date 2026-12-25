@@ -97,6 +97,34 @@ describe("the rule of a festival", () => {
   });
 });
 
+const span = (first_offset: number | null, length: number, more = {}) => {
+  const rule = { ...must(detail("塩屋 盆踊り").rule), first_offset, length, ...more };
+  return [ruleText(rule, "ja"), ruleText(rule, "en")];
+};
+
+describe("a rule of several days around a weekday", () => {
+  const DAY = "the fourth Saturday of August";
+
+  it.each([
+    [null, 1, "8月の第4土曜", DAY],
+    [null, 2, "8月の第4土曜とその翌日", `${DAY} and the day after`],
+    [null, 3, "8月の第4土曜から3日間", `3 days from ${DAY}`],
+    [-1, 1, "8月の第4土曜の1日前", `the day before ${DAY}`],
+    [-1, 2, "8月の第4土曜とその前日", `${DAY} and the day before`],
+    [-2, 3, "8月の第4土曜までの3日間", `the 3 days up to ${DAY}`],
+    [-1, 3, "8月の第4土曜の1日前から3日間", `3 days from the day before ${DAY}`],
+    [-3, 2, "8月の第4土曜の3日前から2日間", `2 days from 3 days before ${DAY}`],
+  ])("reads %s and %s as %s", (first, length, ja, en) => {
+    expect(span(first, length)).toEqual([ja, en]);
+  });
+
+  it("names the weekday nearest a day", () => {
+    const near = { kind: "nearest_sunday", day: 20 };
+    expect(span(null, 1, { ...near, weekday: 5 })).toEqual(["8月20日に近い土曜", "the Saturday nearest August 20"]);
+    expect(span(null, 1, { ...near, weekday: null })).toEqual(["8月20日に近い日曜", "the Sunday nearest August 20"]);
+  });
+});
+
 describe("dates", () => {
   it("uses the day in Japan", () => {
     expect(todayInJapan(new Date("2026-12-31T15:00:00Z"))).toBe("2027-01-01");

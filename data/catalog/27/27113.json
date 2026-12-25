@@ -392,10 +392,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "NEAR:8:19:5:0:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -409,10 +409,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -753,9 +753,9 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "WD:8:4:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
+   "basis": "past_dates",
    "stability": "unstable",
    "occurrences": [
     {
@@ -770,10 +770,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
      "month": 8,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -875,9 +875,9 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "WD:8:4:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
+   "basis": "past_dates",
    "stability": "unstable",
    "occurrences": [
     {
@@ -892,10 +892,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
      "month": 8,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

@@ -786,10 +786,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "WD:8:1:4:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -803,10 +803,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1266,9 +1266,9 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "WD:10:1:1:0:0",
    "every_years": 1,
-   "basis": "last_known_date",
+   "basis": "past_dates",
    "stability": "unstable",
    "occurrences": [
     {
@@ -1283,10 +1283,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

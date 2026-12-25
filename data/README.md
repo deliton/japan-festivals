@@ -63,6 +63,8 @@ What the last step decides for the next year:
 
 A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
 
+A rule has to state the day, or to fit two known years. Two codes hold spans around a weekday: `WD:8:4:5:-1:0` is the fourth Saturday of August (weekday 5, counted from Monday as 0) and the day before, and `NEAR:8:20:5:0:0` the Saturday nearest 20 August. When another rule fits the same years and gives another day next year, the date is `uncertain` and both days are shown. Tried on the years already known, a rule that fitted two years gave the right day of the following edition 4 times in 5, one that fitted three 9 times in 10, and one guessed from a single year 6 times in 10. So nobody writes a rule from a single year.
+
 A festival held every second or third year has `every_years` in the collected file, and its next edition is counted from the last one known.
 
 Kept private: festivals marked doubtful, those that happened once, those whose place is not known, those with no date, rule or month, those last seen before 2024 without a page that states the rule, and those known only from sites in `scripts/collect/hosts.json`, whose terms nobody has read or which refuse copies. For a site that asks for links to its front page only, the link is the front page.

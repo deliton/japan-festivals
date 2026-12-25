@@ -62,13 +62,19 @@ def fixed_day(rule: Rule, year: int) -> date | None:
     return None if leap_day_missing else date(year, rule.month, rule.day)
 
 
+def around_nth_weekday(rule: Rule, year: int) -> date | None:
+    found = nth_weekday(year, rule.month, rule.weekday, rule.nth)
+    return found + timedelta(days=rule.first_offset or 0) if found else None
+
+
 def weekend_of_nth_sunday(rule: Rule, year: int) -> date | None:
     sunday = nth_weekday(year, rule.month, SUNDAY, rule.nth)
     return sunday - SPAN if sunday else None
 
 
 def nearest_sunday(rule: Rule, year: int) -> date:
-    return nearest_weekday(date(year, rule.month, rule.day), SUNDAY)
+    weekday = SUNDAY if rule.weekday is None else rule.weekday
+    return nearest_weekday(date(year, rule.month, rule.day), weekday) + timedelta(days=rule.first_offset or 0)
 
 
 def around_sports_day(rule: Rule, year: int) -> date | None:
@@ -78,7 +84,7 @@ def around_sports_day(rule: Rule, year: int) -> date | None:
 
 STARTS = {
     "fixed_date": fixed_day,
-    "nth_weekday": lambda rule, year: nth_weekday(year, rule.month, rule.weekday, rule.nth),
+    "nth_weekday": around_nth_weekday,
     "weekend_of_nth_sunday": weekend_of_nth_sunday,
     "nearest_sunday": nearest_sunday,
     "nearest_weekend": lambda rule, year: nearest_sunday(rule, year) - SPAN,
@@ -106,6 +112,16 @@ def weekday_rule(weekday: int, length: int = 1) -> Callable[[int, int], Rule]:
     return lambda month, nth: Rule("nth_weekday", month=month, nth=nth, weekday=weekday, length=length)
 
 
+def weekday_span(month: int, nth: int, weekday: int, first: int, last: int) -> Rule:
+    span = last - first + 1
+    return Rule("nth_weekday", month=month, nth=nth, weekday=weekday, first_offset=first or None, length=span)
+
+
+def nearest_span(month: int, day: int, weekday: int, first: int, last: int) -> Rule:
+    span = last - first + 1
+    return Rule("nearest_sunday", month=month, day=day, weekday=weekday, first_offset=first or None, length=span)
+
+
 CODES: dict[str, Callable[..., Rule]] = {
     "F": fixed_date,
     "S": weekday_rule(SUNDAY),
@@ -113,7 +129,9 @@ CODES: dict[str, Callable[..., Rule]] = {
     "MON": weekday_rule(MONDAY),
     "SATSUN": weekday_rule(SATURDAY, length=2),
     "W": lambda month, nth: Rule("weekend_of_nth_sunday", month=month, nth=nth, length=2),
+    "WD": weekday_span,
     "NS": lambda month, day: Rule("nearest_sunday", month=month, day=day),
+    "NEAR": nearest_span,
     "NW": lambda month, day: Rule("nearest_weekend", month=month, day=day, length=2),
     "SD": lambda first, last: Rule("sports_day", month=10, first_offset=first, length=last - first + 1),
     "UMA": lambda month: Rule("first_horse_day", month=month),

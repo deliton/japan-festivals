@@ -2,7 +2,7 @@
 
 Owners whose photos or words the project leaves out, or uses only as facts, with the reason and the place to ask. An owner has been contacted only if its state says so.
 
-What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. The link lets a reader check the date, and an owner who prefers another address, or no link, only has to say so.
+What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. The link lets a reader check the date.
 
 The count of festivals says how many entries were read on pages of that owner, or how many a single picture would serve. It covers Kobe and Akashi (436 festivals) and 26 of the 72 towns, villages and wards of Osaka Prefecture (833 festivals), as of 25 December 2026. A festival can count for several owners. New owners are added as the catalogue grows, and those with fewer than five festivals only when there is a reason to write to them.
 

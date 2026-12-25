@@ -24,7 +24,7 @@ export function rangeOf(when: (typeof PRESETS)[number], today: string): Range {
 
 export function coversMonth({ from, to }: Range, today: string): boolean {
   if (!from || !to) return true;
-  if (from === today && to > today && to >= monthEnd(today)) return true;
+  if (from === today && to > today && to === monthEnd(today)) return to !== thisWeekend(today).to;
   const first = from.endsWith("-01") ? from : addDays(monthEnd(from), 1);
   return monthEnd(first) <= to;
 }

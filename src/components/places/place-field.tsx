@@ -86,7 +86,7 @@ export function PlaceField({ lang, slot, place, all, suggestions, withLocation }
     const text = input.value.trim();
     const found = chosenBy(text, place, all);
     setTrouble(typeof found === "string" ? found : null);
-    if (typeof found !== "string" && (found || place)) savePlace(slot, found);
+    if (typeof found !== "string" && found !== place) savePlace(slot, found);
   };
   return (
     <form className={styles.field} onSubmit={choose}>

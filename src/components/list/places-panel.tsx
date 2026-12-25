@@ -12,13 +12,13 @@ import styles from "./places-bar.module.css";
 export function PlacesPanel({ lang, address }: { lang: Lang; address: ListAddress }) {
   const words = LIST[lang];
   const names = useOrigins().map((origin) => origin.name);
-  const isSaved = names.length > 0;
+  const isSet = names.length > 0;
   return (
     <div className={styles.panel}>
-      <p>{isSaved ? words.savedPlaces(names.join(lang === "ja" ? "、" : ", ")) : words.noPlaces}</p>
+      <p>{isSet ? words.origins(names.join(lang === "ja" ? "、" : ", ")) : words.noPlaces}</p>
       <NearLink lang={lang} address={address} patch={{ sort: "best" }} className={ui.primary}>
         <Icon name="place" size={20} />
-        {isSaved ? words.preferPlaces : words.addPlaces}
+        {isSet ? words.preferPlaces : words.addPlaces}
       </NearLink>
     </div>
   );

@@ -3,7 +3,7 @@
 import type { CoveredPrefecture } from "@/app/_data/list";
 import type { Lang } from "@/lib/dates";
 import { PLACES } from "../places/copy";
-import { nearParameter, useOrigins } from "../places/store";
+import { nearParameter, useKnown } from "../places/store";
 import { Icon } from "../ui/icon";
 import { RADII } from "./address";
 import { Choice, Group } from "./choice";
@@ -15,7 +15,7 @@ import { originsOf } from "./origins";
 const SLOTS = [0, 1, 2] as const;
 
 function useChoices(lang: Lang, near: readonly string[]) {
-  const places = useOrigins();
+  const places = useKnown();
   const saved = places.map((place) => nearParameter([place]));
   const points = [...new Set([...near, ...saved.filter(Boolean)])].slice(0, SLOTS.length);
   const origins = originsOf(points, places, lang);

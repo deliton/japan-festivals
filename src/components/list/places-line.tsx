@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
-import { nearParameter, useOrigins } from "../places/store";
+import { nearParameter, useKnown, useOrigins } from "../places/store";
 import { Icon } from "../ui/icon";
 import { changed, hrefOf, type ListAddress } from "./address";
 import { LIST } from "./copy";
@@ -14,7 +14,7 @@ export function PlacesLine({ lang, address }: { lang: Lang; address: ListAddress
   const places = useOrigins();
   const saved = nearParameter(places).split(";").filter(Boolean);
   const isOther = saved.length > 0 && address.near.some((point) => !saved.includes(point));
-  const names = originsOf(address.near, places, lang).map((origin) => origin.name);
+  const names = originsOf(address.near, useKnown(), lang).map((origin) => origin.name);
   return (
     <div className={styles.line}>
       <Icon name="place" size={18} />

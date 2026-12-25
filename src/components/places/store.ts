@@ -61,15 +61,21 @@ const visit = keep(() => window.sessionStorage, "yoibi.here", parseHere);
 
 export const readPlaces = saved.read;
 
+export const isInJapan = ({ lat, lon }: Point): boolean => lat >= 20 && lat <= 46.5 && lon >= 122 && lon <= 154;
+
 export const usePlaces = (): Places => useSyncExternalStore(saved.subscribe, readPlaces, () => EMPTY);
 
 export const useVisit = (): Place | null => useSyncExternalStore(visit.subscribe, visit.read, () => null);
 
-export function useOrigins(): readonly Origin[] {
-  const places = usePlaces();
+export function useKnown(): readonly Origin[] {
+  const set = usePlaces().flatMap((place, slot) => (place ? [{ slot, ...place }] : []));
   const here = useVisit();
-  if (here) return [{ slot: HERE_SLOT, ...here }];
-  return places.flatMap((place, slot) => (place ? [{ slot, ...place }] : []));
+  return here && isInJapan(here) ? [{ slot: HERE_SLOT, ...here }, ...set] : set;
+}
+
+export function useOrigins(): readonly Origin[] {
+  const known = useKnown();
+  return known[0]?.slot === HERE_SLOT ? known.slice(0, 1) : known;
 }
 
 export function visitFrom(point: Point | null) {
@@ -81,8 +87,6 @@ export function savePlace(slot: number, place: Place | null) {
   saved.write(places.some(Boolean) ? JSON.stringify(places) : null, places);
   visitFrom(null);
 }
-
-export const isInJapan = ({ lat, lon }: Point): boolean => lat >= 20 && lat <= 46.5 && lon >= 122 && lon <= 154;
 
 export const nearParameter = (places: Places): string =>
   places

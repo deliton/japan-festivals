@@ -34,7 +34,7 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
         title: "マイ場所と現在地",
         text: [
           "選んだ場所（最大3つ）は、名前とおおよその位置を、お使いのブラウザに保存します（保存名は yoibi.places）。「マイ場所」の「消す」か、ブラウザのサイトデータの削除で消せます。",
-          "現在地は、ボタンを押し、ブラウザで許可したときだけ使います。受け取った位置は、保存する前にブラウザの中で小数点以下2桁（約1km）に丸めます。トップページのボタンで使った現在地は、そのタブを閉じるまで残ります（保存名は yoibi.here）。「マイ場所」で自宅に設定した現在地は、消すまで残ります。",
+          "現在地は、ボタンを押し、ブラウザで許可したときだけ使います。受け取った位置は、保存する前にブラウザの中で小数点以下2桁（約1km）に丸めます。トップページのボタンで使った現在地は、そのタブを閉じるか、「マイ場所」で「現在地をやめる」を押すまで残ります（保存名は yoibi.here）。「マイ場所」で自宅に設定した現在地は、消すまで残ります。",
           "場所を選ぶか現在地を使うと、近くの予定を出すために、トップページを開くたびに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも同じ位置が入り、開くとサイトに送られます。日本から離れた場所の位置は送りません。韓国など日本に近い場所の位置は、送られることがあります。位置はアドレスに入るので、ブラウザの履歴や、下に書いた通信の記録に残ることがあります。場所の名前は送りません。",
         ],
       },
@@ -113,7 +113,7 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
         title: "Your places and your location",
         text: [
           "The places you choose, up to three, are saved in your browser with their name and rough position (under the name yoibi.places). Remove them with “Clear” in My places, or by deleting the site’s data in your browser.",
-          "Your current location is used only when you tap the button and allow it in your browser. Before it is saved, it is rounded inside your browser to two decimal places, about 1 km. A location used with the button on the home page is kept until you close the tab (under the name yoibi.here). One you set as Home in My places stays until you clear it.",
+          "Your current location is used only when you tap the button and allow it in your browser. Before it is saved, it is rounded inside your browser to two decimal places, about 1 km. A location used with the button on the home page is kept until you close the tab or press “Stop using it” in My places (under the name yoibi.here). One you set as Home in My places stays until you clear it.",
           "Once you choose a place or use your current location, the home page sends the rounded position to the site on every visit, to show what is near. The links to the list and the calendar carry it too, and it is sent when you open them. A position far from Japan is not sent. One close to Japan, such as in Korea, can be. Positions are part of the address, so they can stay in your browser history and in the connection records described below. The names of your places are not sent.",
         ],
       },

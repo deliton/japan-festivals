@@ -29,7 +29,7 @@ export const PLACES: Record<
     locating: "確認中…",
     here: "現在地",
     clear: "消す",
-    visiting: "いまは現在地の近くを表示しています。",
+    visiting: "マイ場所のかわりに、現在地を使っています。",
     stop: "現在地をやめる",
     saved:
       "場所はこのブラウザに保存されます。近くの予定を出すため、トップページを開くたびに、約1kmに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも、この位置が入ります。",
@@ -47,7 +47,7 @@ export const PLACES: Record<
     locating: "Checking…",
     here: "Current location",
     clear: "Clear",
-    visiting: "Showing what is near your current location.",
+    visiting: "Using your current location instead of your places.",
     stop: "Stop using it",
     saved:
       "Your places are saved in this browser. To show what is near, the home page sends them to the site on every visit, rounded to about 1 km, and the links to the list and the calendar carry them.",

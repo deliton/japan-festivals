@@ -47,7 +47,7 @@ interface Words {
   quoted: (query: string) => string;
   noPlaces: string;
   addPlaces: string;
-  savedPlaces: (names: string) => string;
+  origins: (names: string) => string;
   preferPlaces: string;
   changePlaces: string;
   updatePlaces: string;
@@ -117,7 +117,7 @@ export const LIST: Record<Lang, Words> = {
     quoted: (query) => `「${query}」`,
     noPlaces: "場所が未設定なので、掲載中の地域全体の予定を表示しています。",
     addPlaces: "場所を設定する",
-    savedPlaces: (names) => `保存した場所：${names}`,
+    origins: (names) => `探すときの基準：${names}`,
     preferPlaces: "この場所の近くを優先",
     changePlaces: "場所を変更",
     updatePlaces: "マイ場所に切り替え",
@@ -208,7 +208,7 @@ export const LIST: Record<Lang, Words> = {
     quoted: (query) => `“${query}”`,
     noPlaces: "No places are set, so this shows every area covered so far.",
     addPlaces: "Set a place",
-    savedPlaces: (names) => `Your saved places: ${names}`,
+    origins: (names) => `Searching from: ${names}`,
     preferPlaces: "Put these places first",
     changePlaces: "Change places",
     updatePlaces: "Use my places",

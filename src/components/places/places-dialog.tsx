@@ -16,7 +16,9 @@ function Head({ lang }: { lang: Lang }) {
   const words = PLACES[lang];
   return (
     <div className={sheet.head}>
-      <h2 id="places-title">{words.title}</h2>
+      <h2 id="places-title" tabIndex={-1}>
+        {words.title}
+      </h2>
       <button
         type="button"
         popoverTarget="places"
@@ -40,13 +42,18 @@ function Suggestions({ all }: { all: readonly Place[] }) {
   );
 }
 
+function stop() {
+  document.getElementById("places-title")?.focus();
+  visitFrom(null);
+}
+
 function Visit({ lang }: { lang: Lang }) {
   const words = PLACES[lang];
   if (!useVisit()) return null;
   return (
     <p className={styles.visit}>
       {words.visiting}
-      <button type="button" className={styles.clear} onClick={() => visitFrom(null)}>
+      <button type="button" className={styles.clear} onClick={stop}>
         {words.stop}
       </button>
     </p>

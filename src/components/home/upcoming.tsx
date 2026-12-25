@@ -5,7 +5,7 @@ import type { Lang } from "@/lib/dates";
 import { fillCells } from "../event/fill";
 import { EventGrid } from "../event/event-grid";
 import type { CardEvent } from "../event/types";
-import { isInJapan, nearParameter, type Origin, useOrigins } from "../places/store";
+import { isInJapan, nearParameter, type Origin, useOrigins, useVisit } from "../places/store";
 import ui from "../ui/ui.module.css";
 import { HOME } from "./copy";
 import styles from "./upcoming.module.css";
@@ -50,7 +50,8 @@ export function Upcoming({ lang, today, events }: { lang: Lang; today: string; e
   const places = useOrigins();
   const near = nearParameter(places);
   const loaded = useNearby(near);
-  const isAbroad = places.length > 0 && !near;
+  const visit = useVisit();
+  const isAbroad = visit ? !isInJapan(visit) : places.length > 0 && !near;
   const answer = isAbroad ? NOWHERE : loaded;
   const origins = places.filter(isInJapan);
   const nearby = answer?.events?.length ? fillCells(answer.events) : null;

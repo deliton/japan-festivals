@@ -117,7 +117,7 @@
 @media (min-width: 40rem) {
   .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(12.5rem, 30vw, 22.5rem);
+    grid-template-columns: minmax(0, 1fr) clamp(12.5rem, 30vw, 18rem);
     align-items: start;
     gap: 1.5rem 2.5rem;
   }
@@ -126,6 +126,12 @@
     order: 0;
     height: 10rem;
     aspect-ratio: auto;
+  }
+}
+
+@media (min-width: 60rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 22.5rem;
   }
 }
 

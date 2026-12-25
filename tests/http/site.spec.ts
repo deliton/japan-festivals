@@ -190,6 +190,7 @@ it("renders an event with its warning, links and metadata", async () => {
   expect(ja).toContain('"@type":"BreadcrumbList"');
   expect(ja).not.toContain('"@type":"Event"');
   expect(ja).toContain('property="og:site_name" content="よいび 祭りと花火"');
+  expect(ja).toMatch(/property="og:image" content="[^"]*\/events\/[^"]*\/opengraph-image\/expected-/);
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
   expect(en).toContain('<html lang="en"');

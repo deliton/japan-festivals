@@ -71,6 +71,11 @@ class StateTests(unittest.TestCase):
         row, _ = next_year(rule="NEAR:8:7:4:0:0", dates=[held("2025-08-08"), held("2026-08-07")])
         self.assertEqual(row["state"], "uncertain")
 
+    def test_a_rule_around_the_leap_day_has_a_date_in_a_common_year(self):
+        for rule in ("NEAR:2:29:6:0:0", "NS:2:29"):
+            row, _ = next_year(rule=rule, dates=[held("2025-03-02"), held("2026-03-01")])
+            self.assertEqual(row["start"], "2027-02-28")
+
     def test_an_edition_called_off_is_not_confirmed(self):
         day = {"start": "2027-01-09", "end": "2027-01-11", "url": CITY, "state": "cancelled"}
         self.assertEqual(next_year(date_2027=day)[0]["state"], "cancelled")

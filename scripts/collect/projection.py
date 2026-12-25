@@ -75,7 +75,7 @@ def other_anchors(month: int, weekday: int, first: int, last: int) -> list[str]:
 
 
 def other_centres(month: int, day: int, weekday: int, first: int, last: int) -> list[str]:
-    centre = date(NEXT_YEAR, month, day)
+    centre = date(NEXT_YEAR, month, 1) + timedelta(days=day - 1)
     days = (centre + timedelta(days=step) for step in range(-6, 7))
     return [f"NEAR:{day.month}:{day.day}:{weekday}:{first}:{last}" for day in days]
 

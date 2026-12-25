@@ -57,10 +57,14 @@ def inside(spot: tuple[int, int], blocks: list[tuple[int, int]]) -> bool:
     return any(start <= spot[0] and spot[1] <= end for start, end in blocks)
 
 
+def blocks_of(spots: list[list[tuple[int, int]]], text: str) -> list[tuple[int, int]]:
+    every = joined([spot for found in spots for spot in found])
+    return [block for block in every if stands_alone(text, *block)]
+
+
 def places_of(keys: list[str], text: str) -> list[tuple[int, int]]:
     spots = [[match.span() for match in pattern_of(key).finditer(text)] for key in keys]
     if not spots or not all(spots):
         return []
-    every = joined([spot for found in spots for spot in found])
-    blocks = [block for block in every if stands_alone(text, *block)]
+    blocks = blocks_of(spots, text)
     return blocks if all(any(inside(spot, blocks) for spot in found) for found in spots) else []

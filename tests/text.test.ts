@@ -3,7 +3,7 @@ import { openDatabase } from "@/lib/db";
 import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { must } from "@/lib/must";
 import { eventDetail, listEvents } from "@/lib/queries";
-import { structuredData } from "@/lib/structured";
+import { siteData, structuredData } from "@/lib/structured";
 import { eventName, ruleText, warningText, whenText } from "@/lib/text";
 import { expectRuleSentences, SAMPLE } from "./expectations";
 
@@ -69,6 +69,16 @@ describe("the data for search engines", () => {
       image: ["https://example.org/lights.jpg"],
     });
   });
+});
+
+it("tells this Yoibi from others of the same name", () => {
+  expect(siteData("ja")).toMatchObject({
+    "@type": "WebSite",
+    url: "http://localhost:3000/",
+    name: "よいび 祭りと花火",
+    alternateName: ["よいび", "Yoibi, festivals and fireworks in Japan", "Yoibi", "localhost:3000"],
+  });
+  expect(siteData("en")).toMatchObject({ name: "Yoibi, festivals and fireworks in Japan" });
 });
 
 describe("the rule of a festival", () => {

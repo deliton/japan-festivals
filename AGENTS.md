@@ -29,9 +29,9 @@ It runs the same static checks as GitHub, on what your branch changed since `ori
 - A function stays at or under cyclomatic complexity 10, 40 lines and 5 parameters, and a file at or under 300 lines.
 - Every text exists in Japanese and English, side by side in an object with `ja` and `en`, or in the app's string catalogue.
 - No duplicated block of 60 tokens and 6 lines.
-- No photo or video files. Keep a link with its author, page and licence. Vector drawings of our own are fine, and so are the app icons listed in `quality/config.json`.
+- No photo or video files outside `public/photos`. That folder holds the light copies that `scripts/media/copies.py` makes, each with its row in `data/media/images`: see [its README](public/photos/README.md). For any other photo keep a link with its author, page and licence. Vector drawings of our own are fine, and so are the app icons listed in `quality/config.json`.
 - Nothing private: no `private/` folder, no secret, no path of someone's own computer.
-- Each source in `data/sources.json` says its `use`: `open`, `facts_only` or `not_allowed`. From a `facts_only` source take the name, the date with its rule and the place of a festival, and link to its page; no words, no other fact, no photo. Take nothing from a `not_allowed` one. The details are in [data/README.md](data/README.md).
+- Each source in `data/sources.json` says its `use`: `open`, `facts_only` or `not_allowed`. From a `facts_only` source take the name, the date with its rule and the place of a festival, and link to its page; no words, no other fact, and no photo, except from a photo bank whose terms `photos` in that file records. Take nothing from a `not_allowed` one. The details are in [data/README.md](data/README.md).
 - Every photo and text says where it comes from and under which licence.
 
 ## What never happens

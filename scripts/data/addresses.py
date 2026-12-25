@@ -185,7 +185,7 @@ def home_of(folders: list[Path], number: str) -> tuple[Path, str]:
 
 
 def visible_from(folders: list[Path], data: Path) -> dict:
-    return tree.read_tree(*folders[: folders.index(data) + 1])
+    return tree.read_named(*folders[: folders.index(data) + 1])
 
 
 def rename_one(folders: list[Path], municipalities: list[dict], number: str) -> None:

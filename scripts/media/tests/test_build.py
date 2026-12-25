@@ -43,7 +43,7 @@ def story(about="祭り"):
 
 class ChoiceTest(unittest.TestCase):
     def setUp(self):
-        self.links = links_of(SUBJECTS, KNOWN)
+        self.links = links_of(SUBJECTS, KNOWN, {5: "Q1"})
 
     def test_a_festival_picture_and_a_place_picture_go_to_their_own_towns(self):
         towns = chosen([review("File:A.jpg"), review("File:B.jpg", "place", "Q1")], self.links)
@@ -100,6 +100,11 @@ class FilesTest(unittest.TestCase):
         image = self.images()["A.jpg"]
         self.assertEqual((image["clearance"], image["cleared_on"]), (None, None))
         self.assertIn("author", image["note"])
+
+    def test_an_author_read_on_the_page_clears_the_picture(self):
+        self.build(review("File:A.jpg", author="B"), picture=details(Artist=""))
+        image = self.images()["A.jpg"]
+        self.assertEqual((image["author"], image["clearance"]), ("B", "licence"))
 
     def test_a_number_is_never_used_again(self):
         self.build(review("File:A.jpg"), review("File:B.jpg", rank=1))

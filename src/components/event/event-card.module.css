@@ -106,6 +106,12 @@
   font-size: 0.8125rem;
 }
 
+.credit {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
 .distance {
   display: inline-flex;
   align-items: center;

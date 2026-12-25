@@ -1,6 +1,7 @@
 import type { Lang } from "@/lib/dates";
 import { SITE_URL } from "@/lib/site";
 import { Breadcrumb, type Crumb } from "../ui/breadcrumb";
+import { JsonLd } from "../ui/json-ld";
 
 const HOME = { ja: "トップ", en: "Home" };
 
@@ -19,10 +20,7 @@ export function Trail({ lang, trail, path }: { lang: Lang; trail: Crumb[]; path:
   };
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={data} />
       <Breadcrumb lang={lang} trail={trail} />
     </>
   );

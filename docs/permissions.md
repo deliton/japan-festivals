@@ -2,7 +2,7 @@
 
 Owners whose photos or words the project leaves out, or uses only as facts, with the reason and the place to ask. An owner has been contacted only if its state says so.
 
-What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. The link lets a reader check the date.
+What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. A photo comes in only from an owner whose terms allow it, with the credit they ask for. The link lets a reader check the date.
 
 The count of festivals says how many entries were read on pages of that owner, or how many a single picture would serve. It covers Kobe and Akashi (436 festivals) and 26 of the 72 towns, villages and wards of Osaka Prefecture (833 festivals), as of 25 December 2026. A festival can count for several owners. New owners are added as the catalogue grows, and those with fewer than five festivals only when there is a reason to write to them.
 
@@ -801,9 +801,9 @@ Owners whose rules already allow the use with a credit.
 
 #### 80. 岸和田市 · City of Kishiwada
 
-- **What we would like:** Danjiri photos of its photo bank, from 2018 to 2026.
+- **What we would like:** More photos of its photo bank: danjiri from 2018 to 2026.
 - **Pages:** [danjiri, October 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0810danjiri.html), [danjiri, September 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0809danjiri.html)
-- **What its rule allows:** No request is needed for a use that promotes the city, by companies too, with the credit 「写真提供：岸和田市」. The photos may not be sold, passed on or rented to others, and no person may be cut out of them. Downloading one accepts the rules. We do not use them yet. ([page read](https://www.city.kishiwada.lg.jp/site/photo-bank/) on 25 December 2026)
+- **What its rule allows:** No request is needed for a use that promotes the city, by companies too, with the credit 「写真提供：岸和田市」. The photos may not be sold, passed on or rented to others, nor made into goods whose value is the photo, such as photo books and postcards. No person may be cut out of them, and an edit may not spoil what they looked like. Whoever downloads one accepts the rules, and the project did on 25 December 2026. We show 17 photos of the 8 danjiri festivals from the page of the city. Because they may not be passed on, no copy is in this repository. ([page read](https://www.city.kishiwada.lg.jp/site/photo-bank/) on 25 December 2026)
 - **Where to ask:** To confirm that an app with ads and a paid version fits: Public Relations Division ([page](https://www.city.kishiwada.lg.jp/form/detail.php?sec_sec1=3&lif_id=60166))
-- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **What we show:** Photos, with the credit the owner asks for.
 - **State:** No request needed

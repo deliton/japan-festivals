@@ -1,5 +1,6 @@
 import type { Lang } from "@/lib/dates";
 import { Cover } from "../event/cover";
+import { PhotoCredit } from "../event/event-card";
 import { thumb } from "../event/thumb";
 import { Carousel, type Slide } from "./carousel";
 import { EVENT_PAGE } from "./copy";
@@ -42,7 +43,10 @@ function Photo({ image, text, isFirst }: PhotoProps) {
           decoding="async"
         />
       </div>
-      <figcaption>{text}</figcaption>
+      <figcaption>
+        {text}
+        <PhotoCredit event={{ image_credit: image.credit_line }} />
+      </figcaption>
     </figure>
   );
 }

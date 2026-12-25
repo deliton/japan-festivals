@@ -10,6 +10,7 @@
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
+| `names_en.json` | English names of festivals that have an item of their own in Wikidata, by festival id. They fill an empty `name_en` and `wikidata` | Wikidata, CC0 1.0, chosen by hand |
 | `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
@@ -38,7 +39,7 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 - A text on such a festival needs its facts in `media/facts/`, with their open source.
 - A row of `links/` to a `facts_only` page holds no words, only the address and codes.
 - `facts`, the statements of `platinum` and the facts our own texts are written from come from `open` sources only.
-- A photo from a `facts_only` site needs the written permission of its owner.
+- A photo from a `facts_only` site needs the written permission of its owner. The exception is a photo bank whose rules allow the use with a credit: `photos` of that source names its pages, the folder of its files, the credit line and the day the project accepted the rules, and the check holds each photo to them. Such a photo has `clearance` `site_terms`.
 
 `python3 scripts/quality/run.py repository` checks all the rest of this.
 
@@ -100,10 +101,12 @@ A Wikidata item is used only when its name equals the shrine's, it lies within 1
 
 ## Photos
 
+For Akashi and Kobe, in the public edition:
+
 | Entries of the calendar | Photos |
 | --- | --- |
 | 1 | Photo of the festival itself: 長田神社 節分祭・古式追儺式 |
-| 67 | Photo of the shrine or temple, the one above included |
-| 370 | None. They wait for an illustration |
+| 68 | Photo of the shrine or temple, the one above included |
+| 361 | None. They wait for an illustration |
 
-No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. Two photos found on Commons are held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in, and one of 湊川神社, because its page names no author.
+No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. One photo found on Commons is held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in.

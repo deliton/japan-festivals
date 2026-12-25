@@ -120,7 +120,10 @@ class TwoEditionTests(unittest.TestCase):
 
     def hold(self, folder: int, held: dict, *events: dict) -> None:
         full = {"type": "matsuri", "occurrences": []}
-        town = {"places": [place(event["place"]) for event in events], "events": [event | full for event in events]}
+        town = {
+            "places": [place(number) for number in sorted({event["place"] for event in events})],
+            "events": [event | full for event in events],
+        }
         tree.write_json(tree.town_file(self.folders[folder], "catalog", "28108"), town)
         tree.write_json(tree.town_file(self.folders[folder], "addresses", "28108"), held)
 

@@ -20,8 +20,6 @@ final class OnboardingModel {
 
     private static let crossing = 1.1
     private static let pause = Duration.milliseconds(300)
-    private static let searchLimit = Duration.seconds(8)
-    private static let locationLimit = 12.0
 
     private(set) var hasCrossed = false
     private(set) var places: [PlaceSlot: PlaceResult] = [:]
@@ -77,12 +75,7 @@ final class OnboardingModel {
         }
         locating = Task {
             do {
-                let started = clock.now
-                let found = try await Deadline.answer {
-                    try await self.services.locator.currentPlace(language: language)
-                } until: {
-                    await self.waitOnStage(from: started)
-                }
+                let found = try await services.locator.currentPlace(language: language)
                 guard !Task.isCancelled else { return }
                 choose(found, for: .home)
             } catch {
@@ -112,12 +105,7 @@ final class OnboardingModel {
         guard !query.isEmpty else { return .none }
         do {
             try await Task.sleep(for: Self.pause)
-            let found = try await Deadline.answer {
-                try await self.services.places.places(matching: query, language: language)
-            } until: {
-                try? await Task.sleep(for: Self.searchLimit)
-            }
-            return .found(found)
+            return .found(try await services.places.places(matching: query, language: language))
         } catch {
             return .failed
         }
@@ -182,12 +170,6 @@ final class OnboardingModel {
         animate(.snappy) {
             stopLocating()
             locationProblem = problem
-        }
-    }
-
-    private func waitOnStage(from start: Double) async {
-        while !Task.isCancelled, clock.now - start < Self.locationLimit {
-            try? await Task.sleep(for: .milliseconds(500))
         }
     }
 

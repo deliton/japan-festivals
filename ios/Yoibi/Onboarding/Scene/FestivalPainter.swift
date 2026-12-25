@@ -22,7 +22,7 @@ struct FestivalPainter {
         let look = rig.look
         StarField(stars: art.festivalStars, seed: 1).draw(
             in: context, size: FestivalStage.size, time: frame.isStill ? nil : time,
-            alpha: (1 - frame.camera) * (1 - 0.35 * look.light.strength), drop: 120 * frame.camera
+            alpha: (1 - frame.camera) * (1 - 0.35 * look.light.strength), drop: 120 * frame.camera + 4 * rig.intro
         )
         var sky = context
         sky.translateBy(x: 0, y: 300 * frame.camera)

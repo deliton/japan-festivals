@@ -10,10 +10,22 @@ struct RiverPainter {
         let seed: Int
     }
 
+    private struct Lamp {
+        let across: Double
+        let width: Double
+        let strength: Double
+
+        init(_ across: Double, _ width: Double, _ strength: Double) {
+            self.across = across
+            self.width = width
+            self.strength = strength
+        }
+    }
+
     private static let swell = Ink(0x35457F)
-    private static let lamps: [(across: Double, width: Double, strength: Double)] = [
-        (159.5, 9, 0.62), (189.5, 9, 0.62), (219.5, 9, 0.62), (249.5, 9, 0.62),
-        (56, 5, 0.3), (87, 4, 0.3), (133, 5, 0.3), (318, 5, 0.4),
+    private static let lamps = [
+        Lamp(159.5, 9, 0.62), Lamp(189.5, 9, 0.62), Lamp(219.5, 9, 0.62), Lamp(249.5, 9, 0.62),
+        Lamp(56, 5, 0.3), Lamp(87, 4, 0.3), Lamp(133, 5, 0.3), Lamp(318, 5, 0.4),
     ]
 
     let time: Double

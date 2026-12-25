@@ -37,7 +37,7 @@ struct FestivalRig {
         return [points[0], sag, points[2]].map { CGPoint(x: $0.x, y: $0.y + shift(0.85)) }
     }
 
-    private var intro: Double { isStill ? 0 : 1 - Motion.easeOut(time / 1.7, power: 4) }
+    var intro: Double { isStill ? 0 : 1 - Motion.easeOut(time / 1.7, power: 4) }
 
     private func shift(_ depth: Double) -> Double {
         34 * depth * intro + 520 * camera * (0.35 + 0.65 * depth)
@@ -82,11 +82,11 @@ struct FestivalRig {
     private func hangEaves(on look: inout SceneLook) {
         for index in 0..<eaves {
             let place = Double(index)
-            let on = isStill ? 1 : Motion.clamp((time - 0.5 - place * 0.07) / 0.14)
+            let glowing = isStill ? 1 : Motion.clamp((time - 0.5 - place * 0.07) / 0.14)
             let breath = wave(2.9, place)
             look.poses["eave\(index)"] = Pose(turn: wave(1.7, place * 0.6, 5) + 12 * mood.gust)
-            look.glows["lantern:eave\(index)"] = GlowLevel(level: on + 0.05 * breath + 0.2 * light.strength)
-            look.glows["halo:eave\(index)"] = GlowLevel(level: on * (1 + 0.2 * breath))
+            look.glows["lantern:eave\(index)"] = GlowLevel(level: glowing + 0.05 * breath + 0.2 * light.strength)
+            look.glows["halo:eave\(index)"] = GlowLevel(level: glowing * (1 + 0.2 * breath))
         }
     }
 
@@ -100,13 +100,13 @@ struct FestivalRig {
                 down: (spot.y + 3 - lantern.down) / Self.lanternSize,
                 turn: wave(1.9, place * 0.9, 4.5) + 13 * mood.gust
             )
-            let on = isStill ? 1 : Motion.clamp((time - 0.12 - abs(place - 4) * 0.1) / 0.16)
-            let spark = on > 0 && on < 1 ? Motion.hash(Int(time * 24), index) : 1
+            let glowing = isStill ? 1 : Motion.clamp((time - 0.12 - abs(place - 4) * 0.1) / 0.16)
+            let spark = glowing > 0 && glowing < 1 ? Motion.hash(Int(time * 24), index) : 1
             let breath = wave(2.7, place * 1.7)
             look.glows["lantern:\(lantern.bone)"] = GlowLevel(
-                level: on * (0.55 + 0.45 * spark) + 0.05 * breath + 0.25 * light.strength
+                level: glowing * (0.55 + 0.45 * spark) + 0.05 * breath + 0.25 * light.strength
             )
-            look.glows["halo:\(lantern.bone)"] = GlowLevel(level: on * (1 + 0.22 * breath + 0.8 * light.strength))
+            look.glows["halo:\(lantern.bone)"] = GlowLevel(level: glowing * (1 + 0.22 * breath + 0.8 * light.strength))
         }
     }
 

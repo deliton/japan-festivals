@@ -1,11 +1,13 @@
 import { existsSync, globSync, readFileSync } from "node:fs";
 import { expect, test } from "vitest";
+import { LANGS } from "@/lib/dates";
 import { ahead, type Shown, shown } from "@/app/_data/landing";
 import { BAND } from "@/components/home/app-band";
 import { HERO_SHOTS } from "@/components/home/hero";
 import { APP_HERO } from "@/components/app-page/hero";
 import { opening } from "@/components/home/slides";
 import { dateParts } from "@/components/landing/big-date";
+import { CAPTURED, captureOf } from "@/components/landing/phone";
 import { pageOf, type ShotName, SHOTS } from "@/components/landing/shots";
 import { photoAt, photoSet } from "@/components/landing/sizes";
 
@@ -67,6 +69,13 @@ test("every photo has its credit and its copies in the repository", () => {
 test("a photo without a row in the data is left out", () => {
   expect(shown(names, "2027-01-01").every(({ name }) => name in SHOTS)).toBe(true);
   expect(ahead(names, "2099-01-01")).toEqual([]);
+});
+
+test("a phone is shown only with captures that exist", () => {
+  const files = CAPTURED.flatMap((screen) =>
+    LANGS.flatMap((lang) => (["light", "dark"] as const).map((mode) => `public${captureOf(screen, lang, mode)}`)),
+  );
+  expect(files.filter((path) => !existsSync(path))).toEqual([]);
 });
 
 test("the page opens on the wanted festival unless another is close", () => {

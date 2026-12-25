@@ -4,8 +4,8 @@ import { openDatabase } from "@/lib/db";
 import { mapEvents } from "@/lib/map";
 import { countEvents, eventDetail, listEvents } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
-import { matchExpression } from "@/lib/search";
-import { ruleText, warningText, whenText } from "@/lib/text";
+import { warningText, whenText } from "@/lib/text";
+import { expectFound, expectRuleSentences, expectSearchLikeScan } from "../expectations";
 
 const FILE = "private/db/yoibi.sqlite";
 
@@ -18,17 +18,11 @@ describe.skipIf(!existsSync(FILE))("the full edition", () => {
     ["わたつみ", "海神社 秋祭り"],
     ["watatsumi", "海神社 秋祭り"],
   ])("finds %s", (query, name) => {
-    expect(named(query).map((event) => event.name_ja)).toContain(name);
+    expectFound(db, query, name);
   });
 
   it("agrees with a plain substring scan of the names", () => {
-    for (const word of ["祭", "盆", "だんじり", "秋祭り", "春日神社", "花火"]) {
-      const scan = db.prepare("SELECT id FROM event WHERE name_ja LIKE '%' || ? || '%'").all(word).map((row) => row.id);
-      const index = db.prepare("SELECT rowid AS id FROM event_search WHERE event_search MATCH ?");
-      const hits = index.all(`name : (${matchExpression(word)})`).map((row) => row.id);
-      expect(scan.length, word).toBeGreaterThan(0);
-      expect(hits, word).toEqual(expect.arrayContaining(scan));
-    }
+    expectSearchLikeScan(db, ["祭", "盆", "だんじり", "秋祭り", "春日神社", "花火"]);
   });
 
   it("counts the Sports Day weekend like the study", () => {
@@ -75,10 +69,6 @@ describe.skipIf(!existsSync(FILE))("the full edition", () => {
   });
 
   it("has a sentence for every rule", () => {
-    for (const { id } of listEvents(db, {}, 1000).items) {
-      const { rule } = eventDetail(db, id, "2027-01-01")!;
-      if (!rule || ["none", "month_only"].includes(rule.kind)) continue;
-      for (const lang of ["ja", "en"] as const) expect(ruleText(rule, lang), `${id} ${rule.kind}`).toMatch(/^\S.*[^ ]$/);
-    }
+    expectRuleSentences(db);
   });
 });

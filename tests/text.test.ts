@@ -3,7 +3,8 @@ import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { openDatabase } from "@/lib/db";
 import { eventDetail, listEvents } from "@/lib/queries";
 import { structuredData } from "@/lib/structured";
-import { eventName, ruleText, warningText, whenText } from "@/lib/text";
+import { eventName, warningText, whenText } from "@/lib/text";
+import { expectRuleSentences } from "./expectations";
 
 const db = openDatabase("db/yoibi.sqlite");
 const detail = (query: string) => eventDetail(db, listEvents(db, { query }).items[0]!.id, "2027-01-01")!;
@@ -26,11 +27,7 @@ describe("text", () => {
   });
 
   it("has a sentence for every rule in the database", () => {
-    for (const { id } of listEvents(db, {}, 1000).items) {
-      const { rule } = eventDetail(db, id, "2027-01-01")!;
-      if (!rule || ["none", "month_only"].includes(rule.kind)) continue;
-      for (const lang of ["ja", "en"] as const) expect(ruleText(rule, lang), `${id} ${rule.kind}`).toMatch(/^\S.*[^ ]$/);
-    }
+    expectRuleSentences(db);
   });
 
   it("offers event data to search engines only for announced dates", () => {

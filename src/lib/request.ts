@@ -63,8 +63,8 @@ export function filters(params: Params): Filters {
   return {
     from,
     to,
-    city: city(params),
     states: states(params),
+    city: city(params),
     type: choice<EventType>(params, "type", TYPES),
     query: params.get("q")?.slice(0, 100) || undefined,
     undated: params.get("undated") !== "0",

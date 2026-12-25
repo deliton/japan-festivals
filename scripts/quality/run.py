@@ -58,7 +58,13 @@ def duplication_commands(_base: str) -> Commands:
 
 def website_commands(_base: str) -> Commands:
     reporter = ["--format", "github"] if os.environ.get("GITHUB_ACTIONS") else []
-    return [["next", "typegen"], ["tsc", "--noEmit"], ["oxlint", *reporter], ["prettier", "--check", "."], ["knip"]]
+    return [
+        ["next", "typegen"],
+        ["tsc", "--noEmit"],
+        ["npm", "run", "--silent", "lint", "--", *reporter],
+        ["npm", "run", "--silent", "format:check"],
+        ["knip"],
+    ]
 
 
 def swift_format_commands(_base: str) -> Commands:

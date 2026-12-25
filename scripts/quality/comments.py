@@ -85,10 +85,7 @@ READERS = {
     ".sql": sql_comments,
     ".css": css_comments,
     ".swift": switches,
-    ".ts": switches,
-    ".tsx": switches,
-    ".mjs": switches,
-    ".js": switches,
+    **dict.fromkeys((".ts", ".tsx", ".mts", ".cts", ".js", ".jsx", ".mjs", ".cjs"), switches),
 }
 
 

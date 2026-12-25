@@ -14,6 +14,7 @@ It runs the same static checks as GitHub, on what your branch changed since `ori
 - Exit code 0 means every check your change needs ran and passed. Anything else means the branch is not ready.
 - `NOT RUN` appears only for Swift format and SwiftLint on a machine without a Mac or Docker. Push, and read the result on GitHub.
 - Run the tests of what you changed too: `npm test`, `npm run test:http`, `npm run test:data`.
+- knip fails on code that nothing uses yet. Push a module together with the first place that uses it.
 
 ## Branches and pull requests
 

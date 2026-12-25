@@ -42,13 +42,14 @@ flowchart LR
 
 ## The website's rules
 
-`.oxlintrc.json` turns on every rule that oxlint calls correctness or suspicious, for TypeScript with type information, React and its hooks, accessibility, Next.js, imports, promises and Vitest. On top of them come the limits of the stations app (complexity 10, 40 lines per function, 5 parameters, 300 lines per file), no `any`, no `!` after a value that may be missing (the same as no force unwrap in Swift), and three rules of our own in `quality/oxlint-plugin.mjs`:
+`.oxlintrc.json` turns on every rule that oxlint calls correctness or suspicious, for TypeScript with type information, React and its hooks, accessibility, Next.js, imports, promises and Vitest. On top of them come the limits of the stations app (complexity 10, 40 lines per function, 5 parameters, 300 lines per file), no `any`, no `!` after a value that may be missing (the same as no force unwrap in Swift), and four rules of our own in `quality/oxlint-plugin.mjs`:
 
 - `no-comments`: no code comments.
 - `same-languages`: an object with `ja` has `en` too, with the same keys inside.
-- `text-in-both-languages`: words on a page come from such an object, not from the markup.
+- `text-in-both-languages`: words on a page, and in `aria-label`, `alt`, `placeholder` and `title`, come from such an object, not from the markup.
+- `labelled-fields`: a field of a form sits in a label, or has an id or a name for screen readers.
 
-`npm run format` writes the format, and `npx oxlint --fix` repairs what can be repaired alone. For a value that cannot be missing, use `must(value)` from `src/lib/must.ts`, which stops with a message instead of going on with nothing.
+`npm run format` writes the format, and `npm run lint -- --fix` repairs what can be repaired alone. For a value that cannot be missing, use `must(value)` from `src/lib/must.ts`, which stops with a message instead of going on with nothing.
 
 Five rules are off, because they do not fit this project:
 

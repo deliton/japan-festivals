@@ -56,14 +56,23 @@ def overlap(one: Edition, other: Edition) -> bool:
     return one.start <= other.end and other.start <= one.end
 
 
-def announced_next(event: dict, hosts: Hosts, year: int) -> Edition | None:
+def in_year(event: dict, hosts: Hosts, year: int) -> list[Edition]:
     listed = [event.get("date_2027") or {}, *(event.get("dates") or [])]
-    found = [edition for item in listed if (edition := edition_of(item, hosts)) and edition.year == year]
-    off = [edition for edition in found if edition.official and edition.state not in HAPPENED]
+    found = [edition_of(item, hosts) for item in listed]
+    return [edition for edition in found if edition and edition.year == year]
+
+
+def is_off(edition: Edition) -> bool:
+    return edition.official and edition.state not in HAPPENED
+
+
+def announced_next(event: dict, hosts: Hosts, year: int) -> Edition | None:
+    found = in_year(event, hosts, year)
+    off = [edition for edition in found if is_off(edition)]
     on = [edition for edition in found if edition.state in HAPPENED]
     standing = [edition for edition in on if not any(overlap(edition, other) for other in off)]
-    ordered = [*(edition for edition in standing if edition.official), *off, *standing]
-    return ordered[0] if ordered else None
+    official = [edition for edition in standing if edition.official]
+    return next(iter([*official, *off, *standing]), None)
 
 
 def editions_of(event: dict, hosts: Hosts) -> list[Edition]:

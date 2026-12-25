@@ -27,6 +27,15 @@ The other festivals of the study rest on sources that reserve their rights or st
 | [Kobe Komagabayashi-jinja 01.JPG](https://commons.wikimedia.org/wiki/File:Kobe_Komagabayashi-jinja_01.JPG) | tokisaku | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Watatsumi-jinja (Tarumi, Kobe), haiden.jpg](https://commons.wikimedia.org/wiki/File:Watatsumi-jinja_%28Tarumi,_Kobe%29,_haiden.jpg) | Saigen Jiro | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 
+## Fonts
+
+Subsets inside the iPhone app, in `ios/Yoibi/Resources/Fonts`, each beside its licence.
+
+| Font | Copyright | License |
+| --- | --- | --- |
+| [Zen Kaku Gothic New Black](https://github.com/googlefonts/zen-kakugothic) | The Zen Kaku Gothic Project Authors | SIL Open Font License 1.1 |
+| [Big Shoulders ExtraBold](https://github.com/xotypeco/big_shoulders) | The Big Shoulders Project Authors | SIL Open Font License 1.1 |
+
 ## Packages
 
 | Package | License |

@@ -36,6 +36,9 @@ struct AboutDataPage: View {
             FilterSection(title: language("出典", "Sources")) {
                 ForEach(sources, id: \.self) { SourceLine(source: $0, text: text) }
             }
+            FilterSection(title: language("位置と書体", "Positions and fonts")) {
+                Text(credits).font(.subheadline).lineSpacing(4)
+            }
         }
         .task(id: model.snapshot) { sources = (try? await model.library.sources()) ?? [] }
     }
@@ -46,6 +49,16 @@ struct AboutDataPage: View {
                 + "見込みを出し、どのくらい確かかを一緒に表示します。",
             "Many festivals have not announced their dates yet. Yoibi works out an expected date from past dates and "
                 + "the usual rule (such as “the second Sunday of October”), and shows how sure each date is."
+        )
+    }
+
+    private var credits: String {
+        language(
+            "位置情報：「位置参照情報」（国土交通省）をもとに Geolonia が作成した住所データ（CC BY 4.0）と "
+                + "Wikidata（CC0）を加工して作成。書体：Zen Kaku Gothic New、Big Shoulders（SIL Open Font License 1.1）。",
+            "Positions: made from Geolonia address data (CC BY 4.0), based on location reference data of the Ministry "
+                + "of Land, Infrastructure, Transport and Tourism, and from Wikidata (CC0). "
+                + "Fonts: Zen Kaku Gothic New and Big Shoulders (SIL Open Font License 1.1)."
         )
     }
 

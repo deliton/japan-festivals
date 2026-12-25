@@ -19,10 +19,15 @@ sim() {
 }
 
 start() {
-    sim 60 shutdown "$device" 2>/dev/null || true
-    sim 120 boot "$device"
-    sim 600 bootstatus "$device" -b >/dev/null
-    sim 60 status_bar "$device" override --time 9:41 --batteryState discharging \
+    local code=0
+    sim 60 shutdown "$device" 2>/dev/null || code=$?
+    if [[ "$code" == 142 && -n "${CI:-}" ]]; then
+        killall -9 com.apple.CoreSimulator.CoreSimulatorService 2>/dev/null || true
+        sleep 5
+    fi
+    sim 300 boot "$device" || return 1
+    sim 600 bootstatus "$device" -b >/dev/null || return 1
+    sim 240 status_bar "$device" override --time 9:41 --batteryState discharging \
         --batteryLevel 100 --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4
 }
 
@@ -45,7 +50,7 @@ shoot() {
 jobs="$(mktemp)"
 device="$(xcrun simctl create yoibi-screens "$device_type")"
 trap 'sim 60 shutdown "$device" >/dev/null 2>&1 || true; sim 60 delete "$device" || true; rm -f "$jobs"' EXIT
-start
+start || start
 sim 300 install "$device" "$app"
 
 while IFS='|' read -r name look size pause arguments; do
@@ -54,8 +59,8 @@ while IFS='|' read -r name look size pause arguments; do
     picture=("$name" "$look" "$size" "$pause" ${extra[@]+"${extra[@]}"})
     if ! shoot "${picture[@]}" </dev/null; then
         echo "The simulator did not answer at $name, it starts again." >&2
-        start </dev/null
-        sim 120 launch "$device" "$bundle" "${common[@]}" </dev/null >/dev/null
+        start </dev/null || start </dev/null
+        sim 120 launch "$device" "$bundle" "${common[@]}" </dev/null >/dev/null || true
         sleep 40
         shoot "${picture[@]}" </dev/null
     fi

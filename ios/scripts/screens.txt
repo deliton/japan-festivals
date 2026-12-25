@@ -49,6 +49,7 @@ save-chip|light|large|5|-screen save -chips weekend,nearby
 settings|light|large|4|-screen settings
 settings-dark|dark|large|4|-screen settings
 settings-english|light|large|4|-screen settings -yoibiLanguage en
+settings-below|light|accessibility-extra-large|5|-screen settings -scroll 300
 places|light|large|4|-screen places
 places-denied|light|large|4|-screen places -locationDenied YES
 place-editor|light|large|5|-screen editPlace

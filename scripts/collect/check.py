@@ -40,15 +40,19 @@ def edition_problems(item: dict) -> Iterator[str]:
     yield from weekday_problems(item.get("quote"), start.year)
 
 
+def starts_under(event: dict) -> list[date]:
+    found = [as_date(item.get("start")) for item in event.get("dates") or []]
+    return [start for start in found if start and start.year >= int(event.get("rule_since") or 0)]
+
+
 def rule_problems(event: dict) -> Iterator[str]:
     try:
         rule = rules.parse(event.get("rule") or "")
     except (TypeError, ValueError):
         yield f"rule {event['rule']} is unknown"
         return
-    for item in event.get("dates") or [] if rule else []:
-        start: date | None = as_date(item.get("start"))
-        days = rules.dates_of(rule, start.year) if start else None
+    for start in starts_under(event) if rule else []:
+        days = rules.dates_of(rule, start.year)
         if days and not days[0] <= start <= days[1]:
             yield f"rule {event['rule']} gives {days[0]}, the page says {start}"
 

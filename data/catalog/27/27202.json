@@ -2331,17 +2331,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "F:11:23",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
      "month": 11,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2358,6 +2358,11 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20241117momijidaiitokuji.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kishiwada-city",
+     "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202511p9.html",
      "checked_on": "2026-12-25"
     }
    ]

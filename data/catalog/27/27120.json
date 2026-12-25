@@ -395,8 +395,18 @@
    "rule": "F:7:30:3",
    "every_years": 1,
    "basis": "shrine",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-30",
+     "end": "2026-08-01",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-07-30",
@@ -424,6 +434,11 @@
      "source": "sumiyoshi-taisha",
      "url": "https://sumiyoshitaisha.net/events/special.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumiyoshi-taisha",
+     "url": "https://sumiyoshitaisha.net/news/detail.php?seq=149",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -445,9 +460,19 @@
    "motif": "mikoshi",
    "rule": "M:7",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": null,
@@ -464,6 +489,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%AD",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumiyoshi-taisha",
+     "url": "https://sumiyoshitaisha.net/news/detail.php?seq=149",
      "checked_on": "2026-12-25"
     }
    ]

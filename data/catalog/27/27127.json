@@ -679,8 +679,18 @@
    "rule": "F:7:23",
    "every_years": 1,
    "basis": "shrine",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-23",
+     "end": "2026-07-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-07-23",
@@ -697,6 +707,11 @@
     {
      "source": "gal-mikoshi",
      "url": "https://galmikoshi.com/contents_2.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gal-mikoshi",
+     "url": "https://www.galmikoshi.com/contents_61.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2219,8 +2234,18 @@
    "rule": "WD:7:3:4:0:1",
    "every_years": 1,
    "basis": "shrine",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-17",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-07-16",
@@ -2237,6 +2262,11 @@
     {
      "source": "tsuyunoten-shrine",
      "url": "https://tuyutenjin.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tsuyunoten-shrine",
+     "url": "https://tuyutenjin.com/r8_daireisai/",
      "checked_on": "2026-12-25"
     }
    ]

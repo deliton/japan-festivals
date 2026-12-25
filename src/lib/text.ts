@@ -21,6 +21,8 @@ const ORDINAL_EN: Record<number, string> = {
 const WEEKDAY_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const WEEKDAY_JA = ["月曜", "火曜", "水曜", "木曜", "金曜", "土曜", "日曜"];
 
+const SUNDAY = 6;
+
 const nthJa = (nth: number) => (nth === -1 ? "最終" : `第${nth}`);
 
 type RuleField = "month" | "day" | "nth" | "weekday";
@@ -31,29 +33,44 @@ const monthEn = (rule: Rule) => MONTHS_EN[field(rule, "month") - 1];
 const nthEn = (rule: Rule) => ORDINAL_EN[field(rule, "nth")];
 
 function fixedJa(rule: Rule): string {
-  const start = `毎年${rule.month}月${rule.day}日`;
+  const start = `${rule.every_years > 1 ? "" : "毎年"}${rule.month}月${rule.day}日`;
   return rule.length === 1 ? start : `${start}から${rule.length}日間`;
 }
 
 function fixedEn(rule: Rule): string {
   const start = `${monthEn(rule)} ${rule.day}`;
-  return rule.length === 1 ? `${start} every year` : `${rule.length} days from ${start} every year`;
+  const days = rule.length === 1 ? start : `${rule.length} days from ${start}`;
+  return rule.every_years > 1 ? days : `${days} every year`;
 }
 
 function weekdayJa(rule: Rule): string {
-  const day = `${rule.month}月の${nthJa(field(rule, "nth"))}${WEEKDAY_JA[field(rule, "weekday")]}`;
-  return rule.length === 2 ? `${day}とその翌日` : day;
+  return spanJa(rule, `${rule.month}月の${nthJa(field(rule, "nth"))}${WEEKDAY_JA[field(rule, "weekday")]}`);
 }
 
 function weekdayEn(rule: Rule): string {
-  const base = `the ${nthEn(rule)} ${WEEKDAY_EN[field(rule, "weekday")]} of ${monthEn(rule)}`;
-  return rule.length === 2 ? `${base} and the day after` : base;
+  return spanEn(rule, `the ${nthEn(rule)} ${WEEKDAY_EN[field(rule, "weekday")]} of ${monthEn(rule)}`);
+}
+
+function spanJa(rule: Rule, day: string): string {
+  const [before, days] = [-(rule.first_offset ?? 0), rule.length];
+  if (before === 0) return days === 1 ? day : days === 2 ? `${day}とその翌日` : `${day}から${days}日間`;
+  if (before === days - 1) return days === 2 ? `${day}とその前日` : `${day}までの${days}日間`;
+  return days === 1 ? `${day}の${before}日前` : `${day}の${before}日前から${days}日間`;
+}
+
+function spanEn(rule: Rule, day: string): string {
+  const [before, days] = [-(rule.first_offset ?? 0), rule.length];
+  const back = before === 1 ? "the day before" : `${before} days before`;
+  if (before === 0) return days === 1 ? day : days === 2 ? `${day} and the day after` : `the ${days} days from ${day}`;
+  if (before === days - 1) return days === 2 ? `${day} and the day before` : `the ${days} days up to ${day}`;
+  return days === 1 ? `${back} ${day}` : `the ${days} days from ${back} ${day}`;
 }
 
 const OFFSET_JA: Record<string, string> = {
   "0:1": "スポーツの日",
   "-1:1": "スポーツの日の前日",
   "-2:1": "スポーツの日の前々日",
+  "-8:1": "スポーツの日の8日前の日曜",
   "-1:2": "スポーツの日とその前日",
   "-2:2": "スポーツの日の直前の土曜と日曜",
   "-2:3": "スポーツの日までの3連休",
@@ -62,6 +79,7 @@ const OFFSET_EN: Record<string, string> = {
   "0:1": "Sports Day (second Monday of October)",
   "-1:1": "the day before Sports Day",
   "-2:1": "the Saturday before Sports Day",
+  "-8:1": "the Sunday eight days before Sports Day",
   "-1:2": "Sports Day and the day before",
   "-2:2": "the Saturday and Sunday before Sports Day",
   "-2:3": "the three-day Sports Day weekend",
@@ -77,8 +95,8 @@ const RULE_WRITERS: Record<string, Record<Lang, RuleWriter>> = {
     en: (rule) => `the ${nthEn(rule)} Sunday of ${monthEn(rule)} and the day before`,
   },
   nearest_sunday: {
-    ja: (rule) => `${rule.month}月${rule.day}日に近い日曜`,
-    en: (rule) => `the Sunday nearest ${monthEn(rule)} ${rule.day}`,
+    ja: (rule) => spanJa(rule, `${rule.month}月${rule.day}日に近い${WEEKDAY_JA[rule.weekday ?? SUNDAY]}`),
+    en: (rule) => spanEn(rule, `the ${WEEKDAY_EN[rule.weekday ?? SUNDAY]} nearest ${monthEn(rule)} ${rule.day}`),
   },
   nearest_weekend: {
     ja: (rule) => `${rule.month}月${rule.day}日に近い日曜とその前日`,
@@ -96,7 +114,9 @@ const RULE_WRITERS: Record<string, Record<Lang, RuleWriter>> = {
 };
 
 export function ruleText(rule: Rule, lang: Lang): string | null {
-  return RULE_WRITERS[rule.kind]?.[lang](rule) ?? null;
+  const days = RULE_WRITERS[rule.kind]?.[lang](rule) ?? null;
+  if (!days || rule.every_years <= 1) return days;
+  return lang === "ja" ? `${rule.every_years}年に一度、${days}` : `${days}, every ${rule.every_years} years`;
 }
 
 export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
@@ -111,10 +131,13 @@ export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
   none: { ja: "根拠なし", en: "No basis found" },
 };
 
+const habitJa = (usual: string, rule: Rule | null): string =>
+  rule && rule.every_years > 1 ? `${usual}の開催です。` : `例年は${usual}です。`;
+
 function expectedWarning(rule: Rule | null, lang: Lang): string {
   const usual = rule ? ruleText(rule, lang) : null;
   if (lang === "ja") {
-    const habit = usual ? `例年は${usual}です。` : "";
+    const habit = usual ? habitJa(usual, rule) : "";
     return `主催者の発表はまだありません。${habit}出かける前に公式情報を確認してください。`;
   }
   const habit = usual ? `It is usually held on ${usual}. ` : "";
@@ -151,17 +174,24 @@ export function whenText(event: EventSummary, lang: Lang): string {
   return lang === "ja" ? "日程不明" : "Date unknown";
 }
 
+export const isNamedAfterPlace = ({ name_ja, place_ja, title_ja }: EventSummary): boolean =>
+  !title_ja && name_ja === place_ja;
+
 export function eventName(event: EventSummary, lang: Lang): string {
-  if (lang === "ja") return event.title_ja || event.category !== "shrine" ? event.name_ja : `${event.name_ja}の祭り`;
+  if (lang === "ja") return isNamedAfterPlace(event) ? `${event.name_ja}の祭り` : event.name_ja;
   if (event.name_en) return event.name_en;
   const place = event.place_en ?? event.place_ja;
   if (event.title_en) return `${place} ${event.title_en}`;
-  return event.category === "shrine" && !event.title_ja ? `Festival at ${place}` : event.name_ja;
+  return isNamedAfterPlace(event) ? `Festival at ${place}` : event.name_ja;
 }
 
+export const streetText = ({ address_ja, town_ja, town_en }: EventSummary, lang: Lang): string =>
+  (lang === "ja" ? (address_ja ?? town_ja) : town_en) ?? "";
+
 export function placeText(event: EventSummary, lang: Lang): string {
-  if (lang === "ja") return `${event.city_ja}${event.address_ja ?? ""}`;
-  return [event.town_en, event.city_en].filter(Boolean).join(", ");
+  const street = streetText(event, lang);
+  if (lang === "ja") return `${event.city_ja}${street}`;
+  return [street, event.city_en].filter(Boolean).join(", ");
 }
 
 export const TYPE_LABEL = {

@@ -48,10 +48,12 @@ public struct Manifest: Decodable, Sendable {
     public let deltas: [Step]
     public let maxChainShare: Double
 
-    public func plan(from held: DataVersion) -> UpdatePlan {
+    public func plan(from held: DataVersion, refusing refused: Set<String> = []) -> UpdatePlan {
         if held.contentHash == contentHash { return .none }
-        guard EventDatabase.supportedSchemas.contains(schema) else { return .unsupported }
-        guard held.schema == schema, let chain = chain(from: held.contentHash) else { return .full(full) }
+        guard schema == EventDatabase.schema, held.schema == schema else { return .unsupported }
+        guard let chain = chain(from: held.contentHash), refused.isDisjoint(with: chain.map(\.file)) else {
+            return .full(full)
+        }
         let bytes = chain.reduce(0) { $0 + $1.bytes }
         return Double(bytes) <= Double(full.bytes) * maxChainShare ? .deltas(chain) : .full(full)
     }
@@ -104,6 +106,7 @@ public struct DatabaseFiles: Sendable {
 
     public var live: URL { folder.appendingPathComponent("yoibi.sqlite") }
     var draft: URL { folder.appendingPathComponent("yoibi-draft.sqlite") }
+    private var refusals: URL { folder.appendingPathComponent("refused.txt") }
     private var origin: URL { folder.appendingPathComponent("bundled.txt") }
 
     public func prepare() throws -> URL {
@@ -124,6 +127,16 @@ public struct DatabaseFiles: Sendable {
         if copied == shipped.contentHash { return true }
         guard let mine = kept.updatedOn, let theirs = shipped.updatedOn else { return false }
         return mine > theirs
+    }
+
+    func refused() -> Set<String> {
+        let text = (try? Data(contentsOf: refusals)).flatMap { String(bytes: $0, encoding: .utf8) } ?? ""
+        return Set(text.split(separator: "\n").map(String.init))
+    }
+
+    func refuse(_ steps: [Manifest.Step]) {
+        let names = refused().union(steps.map(\.file)).sorted().suffix(100)
+        try? Data(names.joined(separator: "\n").utf8).write(to: refusals)
     }
 
     func startDraft(copyingLive: Bool) throws {
@@ -151,17 +164,26 @@ public struct Updater: Sendable {
         let address = server.appendingPathComponent("data/manifest.json")
         guard let answer = try await downloads.manifest(from: address) else { return .current }
         let manifest = try JSONDecoder().decode(Manifest.self, from: answer)
-        switch manifest.plan(from: try EventDatabase(url: files.live).version()) {
+        switch manifest.plan(from: try EventDatabase(url: files.live).version(), refusing: files.refused()) {
         case .none: return .current
         case .unsupported: return .needsNewerApp
-        case .deltas(let steps): try await apply(steps, manifest)
+        case .deltas(let steps):
+            if try await !follow(steps, manifest) { try await replaceAll(with: manifest.full, manifest) }
         case .full(let file): try await replaceAll(with: file, manifest)
-        }
-        guard try EventDatabase(url: files.draft).version().contentHash == manifest.contentHash else {
-            throw UpdateError.damaged
         }
         try files.keepDraft()
         return .updated
+    }
+
+    private func follow(_ steps: [Manifest.Step], _ manifest: Manifest) async throws -> Bool {
+        do {
+            try await apply(steps, manifest)
+            return true
+        } catch {
+            try Task.checkCancellation()
+            if !(error is URLError) { files.refuse(steps) }
+            return false
+        }
     }
 
     private func apply(_ steps: [Manifest.Step], _ manifest: Manifest) async throws {
@@ -170,6 +192,9 @@ public struct Updater: Sendable {
             let packed = try await download(step.file, manifest)
             try DeltaApplier.apply(try Delta(packed: packed, sha256: step.sha256), to: files.draft)
         }
+        guard try EventDatabase(url: files.draft).version().contentHash == manifest.contentHash else {
+            throw UpdateError.damaged
+        }
     }
 
     private func replaceAll(with file: Manifest.File, _ manifest: Manifest) async throws {
@@ -177,7 +202,9 @@ public struct Updater: Sendable {
         guard Digest.hex(of: packed) == file.sha256 else { throw UpdateError.damaged }
         try files.startDraft(copyingLive: false)
         try Inflate.gzip(packed).write(to: files.draft)
-        guard try ContentHash.of(files.draft) == manifest.contentHash else { throw UpdateError.damaged }
+        guard try ContentHash.of(files.draft) == manifest.contentHash,
+            try EventDatabase(url: files.draft).version().contentHash == manifest.contentHash
+        else { throw UpdateError.damaged }
     }
 
     private func download(_ name: String, _ manifest: Manifest) async throws -> Data {

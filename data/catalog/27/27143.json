@@ -1,0 +1,397 @@
+{
+ "places": [
+  {
+   "id": 271430001,
+   "registry": null,
+   "name_ja": "萩原神社",
+   "name_reading": "はぎわらじんじゃ",
+   "name_en": "Hagiwara Shrine",
+   "kind": "shrine",
+   "municipality": "27143",
+   "address_ja": null,
+   "town_ja": "日置荘原寺町",
+   "town_en": "Hikishoharaderamachi",
+   "lat": 34.537583,
+   "lon": 135.532583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620360"
+  },
+  {
+   "id": 271430002,
+   "registry": null,
+   "name_ja": "出雲大社大阪分祠",
+   "name_reading": "ずもおおやしろおおさかぶんし",
+   "name_en": "Izumo-Taisha-Osaka-bunshi",
+   "kind": "shrine",
+   "municipality": "27143",
+   "address_ja": null,
+   "town_ja": "日置荘西町七丁",
+   "town_en": "Hikishonishimachi 7",
+   "lat": 34.538611,
+   "lon": 135.521111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11395863"
+  },
+  {
+   "id": 271430003,
+   "registry": null,
+   "name_ja": "北野田駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27143",
+   "address_ja": null,
+   "town_ja": "北野田",
+   "town_en": "Kitanoda",
+   "lat": 34.527371,
+   "lon": 135.548834,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271430004,
+   "registry": null,
+   "name_ja": "初芝体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27143",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271430001,
+   "place": 271430001,
+   "name_ja": "萩原神社 だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "だんじり祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/higashi/shokaimiryoku/miryoku/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/萩原神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271430002,
+   "place": 271430003,
+   "name_ja": "登美丘だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/登美丘だんじり祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271430003,
+   "place": 271430001,
+   "name_ja": "泣きすもう",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/higashi/shokaimiryoku/miryoku/matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271430004,
+   "place": 271430002,
+   "name_ja": "大太鼓の盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/higashi/shokaimiryoku/miryoku/matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271430005,
+   "place": 271430002,
+   "name_ja": "出雲大社大阪分祠 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:14:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-14",
+     "end": "2027-04-16",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲大社大阪分祠",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271430006,
+   "place": 271430002,
+   "name_ja": "出雲大社大阪分祠 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲大社大阪分祠",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271430008,
+   "place": 271430004,
+   "name_ja": "東区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:5:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-10",
+     "end": "2026-05-10",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-11",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-05-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/higashi/torikumi/machitorikumi/machizukuri/r8/dainizyuikkaihigashikuminmaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/higashi/torikumi/machitorikumi/machizukuri/r7/dainizyukkaikuminmaturi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -24,6 +24,15 @@ public enum Period: Codable, Hashable, Sendable {
         case .range(let start, let end): return min(start, end)...max(start, end)
         }
     }
+
+    func isTooShort(for event: EventSummary) -> Bool {
+        guard event.start == nil else { return false }
+        switch self {
+        case .any, .month: return false
+        case .today, .weekend: return true
+        case .range(let start, let end): return abs(end - start) < 13
+        }
+    }
 }
 
 public struct EventFilter: Codable, Hashable, Sendable {
@@ -44,6 +53,13 @@ public struct EventFilter: Codable, Hashable, Sendable {
         return plain == EventFilter() || (places == nil && plain == EventFilter())
     }
 
+    public func resolved(for saved: [SavedPlace]) -> EventFilter {
+        var result = self
+        let known = places?.intersection(saved.map(\.slot)) ?? []
+        result.places = known.isEmpty ? nil : known
+        return result
+    }
+
     public func merged(with other: EventFilter) -> EventFilter {
         var result = self
         result.types.formIntersection(other.types)
@@ -60,6 +76,7 @@ public struct EventFilter: Codable, Hashable, Sendable {
     public func accepts(_ event: EventSummary, places saved: [SavedPlace], today: Day) -> Bool {
         guard acceptsType(event), acceptsScale(event) else { return false }
         if !includesUncertain, event.state == .uncertain || event.state == .monthOnly { return false }
+        if period.isTooShort(for: event) { return false }
         if let days = period.days(from: today), !event.overlaps(days) { return false }
         return acceptsDistance(event, saved)
     }
@@ -174,8 +191,8 @@ public struct Widening: Hashable, Sendable {
     public static func first(
         for filter: EventFilter, events: [EventSummary], places: [SavedPlace], today: Day
     ) -> Widening? {
-        options(for: filter).first { option in
-            events.contains { !$0.isOver(on: today) && option.filter.accepts($0, places: places, today: today) }
+        options(for: filter).first {
+            EventFeed.count(events: events, filter: $0.filter, places: places, today: today) > 0
         }
     }
 

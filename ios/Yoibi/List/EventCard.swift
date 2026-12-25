@@ -12,7 +12,7 @@ struct EventCard: View {
     private var text: EventText { EventText(language: language, today: today) }
 
     var body: some View {
-        NavigationLink(value: Route.event(event.eventID)) {
+        NavigationLink(value: Route.event(event.id)) {
             VStack(alignment: .leading, spacing: 10) {
                 AdaptiveStack(spacing: 12) {
                     EventThumb(event: event, size: event.isPlatinum ? 120 : 88, fillsWidth: isLargeText)
@@ -97,11 +97,13 @@ struct EventThumb: View {
     var body: some View {
         if let photo = event.photo, !fillsWidth {
             VStack(spacing: 3) {
-                picture(photo.url)
-                if photo.kind == .place {
-                    Text(event.place.kind.photoLabel(language)).font(.caption.weight(.bold))
-                        .foregroundStyle(Color.inkSecondary).multilineTextAlignment(.center)
+                picture(photo)
+                Group {
+                    if photo.kind == .place { Text(event.place.kind.photoLabel(language)).fontWeight(.bold) }
+                    if let credit = photo.creditLine { Text(credit) }
                 }
+                .font(.caption).foregroundStyle(Color.inkSecondary).multilineTextAlignment(.center)
+                .accessibilitySortPriority(-1)
             }
             .frame(width: size)
         } else {
@@ -118,8 +120,8 @@ struct EventThumb: View {
 
     private var height: CGFloat { fillsWidth ? 160 : size }
 
-    private func picture(_ url: URL) -> some View {
-        RemotePhoto(url: url) { CoverView(art: CoverArt(event)) }
+    private func picture(_ photo: CardPhoto) -> some View {
+        RemotePhoto(url: photo.url, size: .small, focus: photo.focus) { CoverView(art: CoverArt(event)) }
             .frame(width: size, height: size)
             .clipShape(.rect(cornerRadius: 10))
             .accessibilityHidden(true)
@@ -132,23 +134,6 @@ extension PlaceKind {
         case .shrine: language("神社の写真", "Photo of the shrine")
         case .temple: language("お寺の写真", "Photo of the temple")
         case .venue: language("会場の写真", "Photo of the venue")
-        }
-    }
-}
-
-struct RemotePhoto<Fallback: View>: View {
-    let url: URL
-    var fills = true
-    @ViewBuilder let fallback: Fallback
-
-    var body: some View {
-        AsyncImage(url: url) { phase in
-            switch phase {
-            case .success(let image):
-                Color.sunk.overlay { image.resizable().aspectRatio(contentMode: fills ? .fill : .fit) }.clipped()
-            case .failure: fallback
-            default: Color.sunk
-            }
         }
     }
 }

@@ -1,0 +1,159 @@
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  min-width: 0;
+}
+
+.kind {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+.matsuri {
+  color: var(--matsuri);
+}
+
+.fireworks {
+  color: var(--fireworks);
+}
+
+.platinum {
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-height: 2.75rem;
+}
+
+.other {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.directions,
+.wide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  position: relative;
+  min-height: 3.125rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.directions {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.directions:focus-visible {
+  outline-color: var(--ink);
+}
+
+.wide {
+  background: var(--sunk);
+}
+
+.directions:hover,
+.wide:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.ask {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 1rem;
+  border: 1.5px solid var(--line);
+  border-radius: 1rem;
+}
+
+.ask p {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 2.75rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.sources {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+
+.sources span {
+  display: block;
+  color: var(--muted);
+}
+
+.sources span span {
+  display: inline;
+}
+
+.onward {
+  margin-top: 2rem;
+  font-weight: 700;
+}
+
+.onward a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+@media (min-width: 60rem) {
+  .columns {
+    grid-template-columns: minmax(0, 47.5rem) minmax(0, 22.5rem);
+    grid-template-rows: auto 1fr;
+    column-gap: 5rem;
+    justify-content: space-between;
+  }
+
+  .side {
+    grid-area: 1 / 2 / span 2;
+  }
+
+  .side .summary {
+    position: sticky;
+    top: 1rem;
+  }
+}

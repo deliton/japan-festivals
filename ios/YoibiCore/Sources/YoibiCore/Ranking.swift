@@ -39,7 +39,7 @@ public struct Ranking: Sendable {
 
     private func soon(_ event: EventSummary) -> Double {
         let day = event.start ?? event.yearMonth.map { Day(year: $0.year, month: $0.month, day: 15) }
-        guard let day else { return 0 }
+        guard let day, !event.isOver(on: today) else { return 0 }
         return pow(0.5, Double(max(0, day - today)) / 14)
     }
 

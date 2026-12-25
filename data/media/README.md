@@ -1,0 +1,62 @@
+# Pictures and histories
+
+Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedia, and 17 photos from the photo bank of the city of Kishiwada. The repository keeps the address, author and licence of each picture, and a light copy of those with an open licence in [public/photos](../../public/photos/README.md).
+
+| Folder | What it holds |
+| --- | --- |
+| `regions.json` | Where to look for each prefecture: its Wikidata item, categories and searches |
+| `subjects/` | The festivals found, their articles and, once the catalogue has them, their event ids |
+| `reviews/` | What a person or Claude saw in each picture: festival, place, spare or dropped, and why |
+| `places/` | Wikidata items chosen by hand for places the catalogue has without one, by the id of the place |
+| `stories/` | Facts with article and revision, and our own text in Japanese and English written from them |
+| `numbers/` | The id given to each picture page, by municipality. An id is never given again, so this file only grows |
+| `copies/` | The pictures that have a copy in `public/photos`, with the page each was made from and the size of the big one, and of the `wide` one where a page fills the screen with it. Written by `copies.py` |
+| `images/`, `texts/`, `facts/` | Written by `build.py` from the others, for the festivals and places the catalogue knows. It keeps the rows of `images/` that were written by hand, such as those of the photo bank of Kishiwada. Those of the private catalogue go to `private/data/media/` |
+
+A picture of a shrine is never a picture of its festival: it has the use `place` and is linked to the place alone. A picture with no named author or no open licence keeps an empty clearance and stays out of the database.
+
+## Taking a picture out
+
+The id of a picture is the `id` of its row in `images/`: search there for its page on Commons. When an owner asks, `python3 scripts/media/take_down.py <id>` removes the picture from `images/`, deletes its copies in `public/photos/` and adds its page to `taken_down.json`, beside the folder it was in, so a private picture is never named in the public list. `build.py` leaves out every page on the two lists.
+
+Push the change: the next build of the website and the next update of the app no longer have it. Do not write in the repository who asked. The git history still holds the old copy: [public/photos](../../public/photos/README.md) says how to clean it.
+
+## The files written by hand
+
+`subjects/<prefecture>.json`, by a short name in Latin letters: `name_ja`, `name_en`, `municipality`, `articles` (titles in the Japanese Wikipedia) and `events` (ids in the catalogue, empty until it has the festival). `match.py` fills `events` when one festival of the same town, and only one, has the same name. The others are written by hand, and it never changes an `events` that is filled.
+
+`reviews/<prefecture>.json`, one row for each picture somebody looked at:
+
+- `file`: its title on Commons
+- `use`: `event`, `place`, `spare` (good, but shows what another one shows) or `dropped`, with the `reason`
+- `of`: the short name of the festival, the Wikidata item of the place, or `place:` and the id of a place that has no item
+- `rank`: the lowest comes first. Twelve pictures of a festival are used at most
+- `focus`, `caption_ja`, `caption_en`, `looked_on`
+- `taken_year`, `taken_on`: only to correct a wrong date on Commons
+- `author`: only when Commons gives no author field and the words of the file page say who took the picture
+
+`stories/<prefecture>/<municipality>.json`, by the same short name: `facts`, and `ja` and `en` with `about`, `history` and `history_subject`, as in the texts file. Everything a text says is in its facts.
+
+The first picture of a festival keeps the lowest number, and the lowest number is on the card. To put a better one in front later, write it in `reviews/` and swap the two numbers in `numbers/`.
+
+## Doing another prefecture
+
+1. Add it to `regions.json`.
+2. `python3 scripts/media/discover.py 28` finds items, articles and pictures.
+3. `python3 scripts/media/details.py 28` reads the author, licence, date and size of each.
+4. `python3 scripts/media/candidates.py 28` picks what may show a festival, and the main picture of each shrine and temple. `thumbnails.py 28` downloads small copies to look at.
+5. `python3 scripts/media/festival_lines.py 28` pulls the festival lines out of the articles, with their revision. Write `subjects/28.json` from them and from the pictures.
+6. Look at every picture and write `reviews/28.json`. Write `stories/28/` from the articles.
+7. `python3 scripts/media/match.py 28` links the festivals to the catalogue.
+8. `python3 scripts/media/build.py 28 2026-12-25` writes the final files.
+9. `python3 scripts/media/copies.py 28` makes the light copies. It needs Pillow: `python3 -m pip install Pillow`.
+
+## When the catalogue grows
+
+Run `match.py`, `build.py` and `copies.py` again. `match.py` prints what it linked, the festivals left with the closest names of their town, so a person writes the right id in `subjects/`, the ids that are gone, and the shrines and temples with no picture yet. For those with a Wikidata item, `discover.py` and `details.py` bring the pictures to look at. For those with none, search Commons by name, and use a picture only when its description, category or position names the same town.
+
+Requests go one at a time, wait as long as the server asks and are cached outside the repository, in `MEDIA_CACHE`. Work files and thumbnails go to `MEDIA_WORK`.
+
+## Owners to ask
+
+[docs/permissions.md](../../docs/permissions.md) lists the owners whose photos or words stay out, why, and where to ask them. It is made from `docs/permissions.json` by `python3 scripts/media/permissions.py`, and `npm run test:data` fails when the two differ or when a closed source of `data/sources.json` has no owner there.

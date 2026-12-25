@@ -24,13 +24,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yoibi uses your location only on this iPhone, to fill in a place you choose and to centre the map."
+            "value" : "Your location is used to show festivals near you first. Apple Maps is asked for the name of the place. Nothing is sent to Yoibi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "現在地は、場所の入力と地図の表示のために、このiPhoneの中だけで使います。"
+            "value" : "現在地は、近くの祭りを優先して表示するために使います。場所の名前は、Appleのマップに問い合わせます。よいびには何も送りません。"
           }
         }
       }

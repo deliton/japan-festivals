@@ -1,0 +1,6268 @@
+{
+ "places": [
+  {
+   "id": 1004,
+   "registry": null,
+   "name_ja": "北辰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "二見町東二見",
+   "town_en": "Futamicho Higashifutami",
+   "lat": 34.701289,
+   "lon": 134.887663,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1015,
+   "registry": null,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "西明石西町二丁目",
+   "town_en": "Nishiakashi Nishimachi 2",
+   "lat": 34.668864,
+   "lon": 134.955281,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1017,
+   "registry": null,
+   "name_ja": "岩屋神社",
+   "name_reading": "いわやじんじゃ",
+   "name_en": "Iwaya Shrine",
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "材木町",
+   "town_en": "Zaimokucho",
+   "lat": 34.643944,
+   "lon": 134.988194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11474394"
+  },
+  {
+   "id": 1018,
+   "registry": null,
+   "name_ja": "御厨神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "二見町東二見",
+   "town_en": "Futamicho Higashifutami",
+   "lat": 34.701289,
+   "lon": 134.887663,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1019,
+   "registry": null,
+   "name_ja": "蛭児神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "岬町",
+   "town_en": "Misakicho",
+   "lat": 34.642433,
+   "lon": 134.983453,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1021,
+   "registry": null,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "港町",
+   "town_en": "Minatocho",
+   "lat": 34.642384,
+   "lon": 134.987809,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1036,
+   "registry": null,
+   "name_ja": "伊弉冊神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "岬町",
+   "town_en": "Misakicho",
+   "lat": 34.642433,
+   "lon": 134.983453,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1037,
+   "registry": null,
+   "name_ja": "御崎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "東藤江二丁目",
+   "town_en": "Higashifujie 2",
+   "lat": 34.660331,
+   "lon": 134.954132,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1046,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "松江",
+   "town_en": "Matsue",
+   "lat": 34.653617,
+   "lon": 134.959142,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1049,
+   "registry": null,
+   "name_ja": "杉之本神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 1050,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林三丁目",
+   "town_en": "Hayashi 3",
+   "lat": 34.647717,
+   "lon": 134.966873,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1056,
+   "registry": null,
+   "name_ja": "林神社",
+   "name_reading": "はやしじんじゃ",
+   "name_en": "Hayashi Shrine",
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "宮の上",
+   "town_en": "Miyanoe",
+   "lat": 34.651997,
+   "lon": 134.969869,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11533249"
+  },
+  {
+   "id": 1064,
+   "registry": null,
+   "name_ja": "柿本神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "人丸町",
+   "town_en": "Hitomarucho",
+   "lat": 34.649853,
+   "lon": 135.000714,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1067,
+   "registry": null,
+   "name_ja": "君貢神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "二見町東二見",
+   "town_en": "Futamicho Higashifutami",
+   "lat": 34.701289,
+   "lon": 134.887663,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1068,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林二丁目",
+   "town_en": "Hayashi 2",
+   "lat": 34.646357,
+   "lon": 134.970984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1069,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林二丁目",
+   "town_en": "Hayashi 2",
+   "lat": 34.646357,
+   "lon": 134.970984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1070,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林一丁目",
+   "town_en": "Hayashi 1",
+   "lat": 34.645439,
+   "lon": 134.972733,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1071,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林三丁目",
+   "town_en": "Hayashi 3",
+   "lat": 34.647717,
+   "lon": 134.966873,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1072,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林二丁目",
+   "town_en": "Hayashi 2",
+   "lat": 34.646357,
+   "lon": 134.970984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1078,
+   "registry": null,
+   "name_ja": "熊野皇大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "東人丸町",
+   "town_en": "Higashihitomarucho",
+   "lat": 34.649067,
+   "lon": 135.004511,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1080,
+   "registry": null,
+   "name_ja": "明石神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "上ノ丸一丁目",
+   "town_en": "Uenomaru 1",
+   "lat": 34.651466,
+   "lon": 134.997177,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q128866996"
+  },
+  {
+   "id": 1082,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町松陰新田",
+   "town_en": "Okubocho Matsukageshinden",
+   "lat": 34.690716,
+   "lon": 134.961005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1114,
+   "registry": null,
+   "name_ja": "大窪八幡宮",
+   "name_reading": "おおくぼはちまんぐう",
+   "name_en": "Okubo Hachimangu",
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町大窪",
+   "town_en": "Okubocho Okubo",
+   "lat": 34.691205,
+   "lon": 134.943901,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97310831"
+  },
+  {
+   "id": 1120,
+   "registry": null,
+   "name_ja": "真湯坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "上ノ丸一丁目",
+   "town_en": "Uenomaru 1",
+   "lat": 34.652309,
+   "lon": 134.998456,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1124,
+   "registry": null,
+   "name_ja": "住吉神社（大久保町）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 1138,
+   "registry": null,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町西島",
+   "town_en": "Okubocho Nishijima",
+   "lat": 34.683133,
+   "lon": 134.910407,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1139,
+   "registry": null,
+   "name_ja": "素盞嗚神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町西岡",
+   "town_en": "Uozumicho Nishioka",
+   "lat": 34.699167,
+   "lon": 134.899784,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1143,
+   "registry": null,
+   "name_ja": "明石公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "明石公園",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.65361111,
+   "lon": 134.98916667,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1148,
+   "registry": null,
+   "name_ja": "厳島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林二丁目",
+   "town_en": "Hayashi 2",
+   "lat": 34.646357,
+   "lon": 134.970984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1156,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町西島",
+   "town_en": "Okubocho Nishijima",
+   "lat": 34.683133,
+   "lon": 134.910407,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1161,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町中尾",
+   "town_en": "Uozumicho Nakao",
+   "lat": 34.689166,
+   "lon": 134.909489,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1167,
+   "registry": null,
+   "name_ja": "和坂小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "和坂小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.662111,
+   "lon": 134.970861,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1173,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": "Tenjin-sha",
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大蔵天神町",
+   "town_en": "Okura Tenjincho",
+   "lat": 34.646744,
+   "lon": 135.002823,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929658"
+  },
+  {
+   "id": 1185,
+   "registry": null,
+   "name_ja": "二見北小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "二見北小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.712056,
+   "lon": 134.891944,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1191,
+   "registry": null,
+   "name_ja": "西新町2丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "西新町2丁目公園",
+   "town_ja": "西新町二丁目",
+   "town_en": "Nishishimmachi 2",
+   "lat": 34.651152,
+   "lon": 134.981753,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1196,
+   "registry": null,
+   "name_ja": "林小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "林小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.648556,
+   "lon": 134.971472,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1197,
+   "registry": null,
+   "name_ja": "錦が丘中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "錦が丘中央公園",
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 1200,
+   "registry": null,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町大窪",
+   "town_en": "Okubocho Okubo",
+   "lat": 34.696695,
+   "lon": 134.941957,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1203,
+   "registry": null,
+   "name_ja": "二見小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "二見小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.69875,
+   "lon": 134.8875,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1204,
+   "registry": null,
+   "name_ja": "明石小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "明石小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.650278,
+   "lon": 134.995,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1205,
+   "registry": null,
+   "name_ja": "林崎松江海岸駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "林崎松江海岸駅前広場",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.6525,
+   "lon": 134.965,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1211,
+   "registry": null,
+   "name_ja": "江井島小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "江井島小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.680306,
+   "lon": 134.914556,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1212,
+   "registry": null,
+   "name_ja": "高丘コミセン",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "高丘コミセン",
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 1221,
+   "registry": null,
+   "name_ja": "和坂稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "和坂稲荷町",
+   "town_en": "Wasakainaricho",
+   "lat": 34.655948,
+   "lon": 134.974232,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1238,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大蔵八幡町",
+   "town_en": "Okura Hachimancho",
+   "lat": 34.64514,
+   "lon": 135.010591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1262,
+   "registry": null,
+   "name_ja": "宗賢神社（西脇）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町西脇",
+   "town_en": "Okubocho Nishiwaki",
+   "lat": 34.692637,
+   "lon": 134.932151,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1277,
+   "registry": null,
+   "name_ja": "伊弉諾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大観町",
+   "town_en": "Taikancho",
+   "lat": 34.643934,
+   "lon": 134.980082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1278,
+   "registry": null,
+   "name_ja": "若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大観町",
+   "town_en": "Taikancho",
+   "lat": 34.643934,
+   "lon": 134.980082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1283,
+   "registry": null,
+   "name_ja": "三社神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "小久保二丁目",
+   "town_en": "Kokubo 2",
+   "lat": 34.667326,
+   "lon": 134.959968,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1284,
+   "registry": null,
+   "name_ja": "住吉神社（八木）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町八木",
+   "town_en": "Okubocho Yagi",
+   "lat": 34.67323,
+   "lon": 134.931348,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1285,
+   "registry": null,
+   "name_ja": "住吉神社（松陰）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町松陰",
+   "town_en": "Okubocho Matsukage",
+   "lat": 34.695561,
+   "lon": 134.957193,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1286,
+   "registry": null,
+   "name_ja": "住吉神社（福田）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町福田",
+   "town_en": "Okubocho Fukuda",
+   "lat": 34.684698,
+   "lon": 134.936332,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1287,
+   "registry": null,
+   "name_ja": "住吉神社（谷八木）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町谷八木",
+   "town_en": "Okubocho Taniyagi",
+   "lat": 34.669062,
+   "lon": 134.940737,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1288,
+   "registry": null,
+   "name_ja": "住吉神社（長坂寺）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町長坂寺",
+   "town_en": "Uozumicho Chohanji",
+   "lat": 34.697843,
+   "lon": 134.916751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1289,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "鳥羽",
+   "town_en": "Toba",
+   "lat": 34.679232,
+   "lon": 134.960098,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1290,
+   "registry": null,
+   "name_ja": "宗賢神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 1291,
+   "registry": null,
+   "name_ja": "宗賢神社（松陰新田）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町松陰新田",
+   "town_en": "Okubocho Matsukageshinden",
+   "lat": 34.690716,
+   "lon": 134.961005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1292,
+   "registry": null,
+   "name_ja": "宗賢神社（清水新田）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町清水",
+   "town_en": "Uozumicho Shimizu",
+   "lat": 34.712146,
+   "lon": 134.905459,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1293,
+   "registry": null,
+   "name_ja": "浜西神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町清水",
+   "town_en": "Uozumicho Shimizu",
+   "lat": 34.712146,
+   "lon": 134.905459,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1294,
+   "registry": null,
+   "name_ja": "清水神社",
+   "name_reading": "しみずじんじゃ",
+   "name_en": "Shimizu Shrine",
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町清水",
+   "town_en": "Uozumicho Shimizu",
+   "lat": 34.711056,
+   "lon": 134.90675,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11561095"
+  },
+  {
+   "id": 1295,
+   "registry": null,
+   "name_ja": "稲爪神社",
+   "name_reading": "いなづめじんじゃ",
+   "name_en": "Inazume Shrine",
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大蔵本町",
+   "town_en": "Okura Hommachi",
+   "lat": 34.646236,
+   "lon": 135.004265,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11596731"
+  },
+  {
+   "id": 1296,
+   "registry": null,
+   "name_ja": "若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "林二丁目",
+   "town_en": "Hayashi 2",
+   "lat": 34.646357,
+   "lon": 134.970984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1297,
+   "registry": null,
+   "name_ja": "金ケ崎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町金ケ崎",
+   "town_en": "Uozumicho Kanagasaki",
+   "lat": 34.695414,
+   "lon": 134.923601,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1298,
+   "registry": null,
+   "name_ja": "金刀比羅神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "二見町東二見",
+   "town_en": "Futamicho Higashifutami",
+   "lat": 34.701289,
+   "lon": 134.887663,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1299,
+   "registry": null,
+   "name_ja": "青龍神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "藤江",
+   "town_en": "Fujie",
+   "lat": 34.664623,
+   "lon": 134.951127,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1300,
+   "registry": null,
+   "name_ja": "鳥羽八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "野々上三丁目",
+   "town_en": "Nonoe 3",
+   "lat": 34.667408,
+   "lon": 134.966415,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1319,
+   "registry": null,
+   "name_ja": "宗賢神社（長池）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町長坂寺",
+   "town_en": "Uozumicho Chohanji",
+   "lat": 34.697843,
+   "lon": 134.916751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1320,
+   "registry": null,
+   "name_ja": "素盞嗚神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "太寺天王町",
+   "town_en": "Taidera Tennocho",
+   "lat": 34.657155,
+   "lon": 135.002675,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1359,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "松江",
+   "town_en": "Matsue",
+   "lat": 34.653617,
+   "lon": 134.959142,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1361,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "鳥羽",
+   "town_en": "Toba",
+   "lat": 34.679232,
+   "lon": 134.960098,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1366,
+   "registry": null,
+   "name_ja": "住吉神社（東嶋）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町江井島",
+   "town_en": "Okubocho Eigashima",
+   "lat": 34.679749,
+   "lon": 134.924236,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1367,
+   "registry": null,
+   "name_ja": "住吉神社（森田）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町森田",
+   "town_en": "Okubocho Morita",
+   "lat": 34.675006,
+   "lon": 134.955652,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1368,
+   "registry": null,
+   "name_ja": "住吉神社（西江井）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町江井島",
+   "town_en": "Okubocho Eigashima",
+   "lat": 34.679749,
+   "lon": 134.924236,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1369,
+   "registry": null,
+   "name_ja": "大年神社（東江井）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町江井島",
+   "town_en": "Okubocho Eigashima",
+   "lat": 34.679749,
+   "lon": 134.924236,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1370,
+   "registry": null,
+   "name_ja": "大歳神社（大久保町）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "大久保町大久保町",
+   "town_en": "Okubocho Okubomachi",
+   "lat": 34.678082,
+   "lon": 134.945055,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1371,
+   "registry": null,
+   "name_ja": "王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": "西新町2-10-8",
+   "town_ja": "西新町二丁目",
+   "town_en": "Nishishimmachi 2",
+   "lat": 34.651152,
+   "lon": 134.981753,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1374,
+   "registry": null,
+   "name_ja": "住吉神社（金ケ崎）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町金ケ崎",
+   "town_en": "Uozumicho Kanagasaki",
+   "lat": 34.695414,
+   "lon": 134.923601,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1397,
+   "registry": null,
+   "name_ja": "大年神社（福里）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "二見町福里",
+   "town_en": "Futamicho Fukusato",
+   "lat": 34.713117,
+   "lon": 134.894822,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1401,
+   "registry": null,
+   "name_ja": "住吉神社（中尾）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28203",
+   "address_ja": null,
+   "town_ja": "魚住町中尾",
+   "town_en": "Uozumicho Nakao",
+   "lat": 34.689166,
+   "lon": 134.909489,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1402,
+   "registry": null,
+   "name_ja": "朝霧小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28203",
+   "address_ja": "朝霧小学校",
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.653417,
+   "lon": 135.018583,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 1004,
+   "place": 1004,
+   "name_ja": "北辰神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:3:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309063.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1015,
+   "place": 1015,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:8:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309030.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1017,
+   "place": 1017,
+   "name_ja": "岩屋神社 初戎祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初戎祭",
+   "title_en": "New Year Ebisu Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:9:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-01-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/event/event2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309003.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1018,
+   "place": 1018,
+   "name_ja": "御厨神社 えびす祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "えびす祭",
+   "title_en": "Ebisu Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:9:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-01-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/event/event2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1019,
+   "place": 1019,
+   "name_ja": "蛭児神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:9:2",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309011.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1021,
+   "place": 1021,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309012.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1036,
+   "place": 1036,
+   "name_ja": "伊弉冊神社 左義長",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "左義長",
+   "title_en": "Sagicho Fire Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "NS:1:15",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1037,
+   "place": 1037,
+   "name_ja": "御崎神社 藤江の的射",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "藤江の的射",
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:1:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309029.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1046,
+   "place": 1046,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309032.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1049,
+   "place": 1049,
+   "name_ja": "杉之本神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309013.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1050,
+   "place": 1050,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309023.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1056,
+   "place": 1056,
+   "name_ja": "林神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309016.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1064,
+   "place": 1064,
+   "name_ja": "柿本神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309004.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1067,
+   "place": 1067,
+   "name_ja": "君貢神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309064.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1068,
+   "place": 1068,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309019.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1069,
+   "place": 1069,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309020.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1070,
+   "place": 1070,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309021.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1071,
+   "place": 1071,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309022.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1072,
+   "place": 1072,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309024.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1078,
+   "place": 1078,
+   "name_ja": "熊野皇大神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:19:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-19",
+     "end": "2027-04-19",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309014.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1080,
+   "place": 1080,
+   "name_ja": "明石神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:21:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309008.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1082,
+   "place": 1082,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309054.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1115,
+   "place": 1114,
+   "name_ja": "大窪八幡宮 春祭 獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭 獅子舞",
+   "title_en": "Spring Festival, lion dance",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:5:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1121,
+   "place": 1120,
+   "name_ja": "真湯坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:14:2",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-14",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309009.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1125,
+   "place": 1124,
+   "name_ja": "住吉神社（大久保町） 春大祭 獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春大祭 獅子舞",
+   "title_en": "Spring Grand Festival, lion dance",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309044.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1139,
+   "place": 1138,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:10:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-10",
+     "end": "2027-06-10",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309060.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1140,
+   "place": 1139,
+   "name_ja": "素盞嗚神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:12:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-12",
+     "end": "2027-06-12",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309043.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1144,
+   "place": 1143,
+   "name_ja": "時のフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/event/event2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1149,
+   "place": 1148,
+   "name_ja": "厳島神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:6:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-06",
+     "end": "2027-07-06",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309018.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1157,
+   "place": 1056,
+   "name_ja": "林神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309016.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1159,
+   "place": 1156,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309061.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1164,
+   "place": 1017,
+   "name_ja": "岩屋神社 おしゃたか舟神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おしゃたか舟神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/18289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309003.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1166,
+   "place": 1161,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:20:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-20",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309035.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1172,
+   "place": 1167,
+   "name_ja": "和坂 ふれあい納涼まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-24",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-07-26",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1178,
+   "place": 1173,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309007.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1191,
+   "place": 1185,
+   "name_ja": "二見北納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1197,
+   "place": 1191,
+   "name_ja": "王子夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:13:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-13",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-13",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1202,
+   "place": 1196,
+   "name_ja": "林校区花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "SAT:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-07",
+     "alternative_end": "2027-08-07",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-10",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-09",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1203,
+   "place": 1197,
+   "name_ja": "錦が丘まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "SATSUN:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1206,
+   "place": 1200,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309056.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1209,
+   "place": 1203,
+   "name_ja": "二見の夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1210,
+   "place": 1204,
+   "name_ja": "明石錦城校区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-21",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-17",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1211,
+   "place": 1205,
+   "name_ja": "貴崎ふれあい夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-21",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-17",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1217,
+   "place": 1143,
+   "name_ja": "明石納涼フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-30",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/event/event2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1218,
+   "place": 1211,
+   "name_ja": "江井島夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-03",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": null,
+     "state": "cancelled"
+    },
+    {
+     "year": 2026,
+     "day": null,
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1219,
+   "place": 1212,
+   "name_ja": "高丘こども夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-24",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": null,
+     "state": "not_held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1229,
+   "place": 1221,
+   "name_ja": "和坂稲荷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:10:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309033.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1248,
+   "place": 1238,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309006.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1272,
+   "place": 1262,
+   "name_ja": "宗賢神社（西脇） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-09",
+     "alternative_end": "2027-10-10",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-04",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309050.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1287,
+   "place": 1277,
+   "name_ja": "伊弉諾神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309010.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1288,
+   "place": 1278,
+   "name_ja": "若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8:2",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309002.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1293,
+   "place": 1283,
+   "name_ja": "三社神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309059.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1294,
+   "place": 1284,
+   "name_ja": "住吉神社（八木） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309057.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1295,
+   "place": 1285,
+   "name_ja": "住吉神社（松陰） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309053.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1296,
+   "place": 1286,
+   "name_ja": "住吉神社（福田） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-16",
+     "alternative_end": "2027-10-17",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309051.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1297,
+   "place": 1287,
+   "name_ja": "住吉神社（谷八木） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309058.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1298,
+   "place": 1288,
+   "name_ja": "住吉神社（長坂寺） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-16",
+     "alternative_end": "2027-10-17",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309042.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1299,
+   "place": 1289,
+   "name_ja": "八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-15",
+     "alternative_end": "2027-10-15",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1300,
+   "place": 1114,
+   "name_ja": "大窪八幡宮 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309055.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1301,
+   "place": 1290,
+   "name_ja": "宗賢神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309067.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1302,
+   "place": 1291,
+   "name_ja": "宗賢神社（松陰新田） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-03",
+     "alternative_end": "2027-10-03",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-04",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309052.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1303,
+   "place": 1292,
+   "name_ja": "宗賢神社（清水新田） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309038.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1304,
+   "place": 1017,
+   "name_ja": "岩屋神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309003.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1305,
+   "place": 1056,
+   "name_ja": "林神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-16",
+     "alternative_end": "2027-10-17",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309016.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1306,
+   "place": 1293,
+   "name_ja": "浜西神明神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309037.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1307,
+   "place": 1294,
+   "name_ja": "清水神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-16",
+     "alternative_end": "2027-10-17",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309036.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1308,
+   "place": 1295,
+   "name_ja": "稲爪神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309005.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1309,
+   "place": 1296,
+   "name_ja": "若宮神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-16",
+     "alternative_end": "2027-10-16",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-10",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-07",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-14",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309017.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1310,
+   "place": 1297,
+   "name_ja": "金ケ崎神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309041.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1311,
+   "place": 1298,
+   "name_ja": "金刀比羅神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1312,
+   "place": 1299,
+   "name_ja": "青龍神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309028.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1313,
+   "place": 1300,
+   "name_ja": "鳥羽八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1332,
+   "place": 1319,
+   "name_ja": "宗賢神社（長池） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1333,
+   "place": 1320,
+   "name_ja": "素盞嗚神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-17",
+     "alternative_end": "2027-10-17",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309015.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1374,
+   "place": 1359,
+   "name_ja": "八雲神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309031.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1376,
+   "place": 1361,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309027.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1381,
+   "place": 1036,
+   "name_ja": "伊弉冊神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-09",
+     "alternative_end": "2027-10-10",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1382,
+   "place": 1124,
+   "name_ja": "住吉神社（大久保町） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309044.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1383,
+   "place": 1366,
+   "name_ja": "住吉神社（東嶋） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309048.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1384,
+   "place": 1367,
+   "name_ja": "住吉神社（森田） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309046.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1385,
+   "place": 1368,
+   "name_ja": "住吉神社（西江井） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309047.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1386,
+   "place": 1369,
+   "name_ja": "大年神社（東江井） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309049.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1387,
+   "place": 1370,
+   "name_ja": "大歳神社（大久保町） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309045.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1388,
+   "place": 1371,
+   "name_ja": "王子神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-16",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1392,
+   "place": 1374,
+   "name_ja": "住吉神社（金ケ崎）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309040.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1408,
+   "place": 1064,
+   "name_ja": "柿本神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-18",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1414,
+   "place": 1018,
+   "name_ja": "御厨神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-25",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-23",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-22",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309062.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1416,
+   "place": 1397,
+   "name_ja": "大年神社（福里） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-25",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-22",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309066.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1421,
+   "place": 1401,
+   "name_ja": "住吉神社（中尾） 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:10:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2015,
+     "day": "2015-10-25",
+     "state": "held"
+    },
+    {
+     "year": 2016,
+     "day": "2016-10-30",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-29",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/akimaturi.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-towns",
+     "url": "https://akashitowns.com/event/27000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akashi-journal",
+     "url": "https://akashi-journal.com/matome/akimaturi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6309034.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1422,
+   "place": 1402,
+   "name_ja": "朝霧ふれあい秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-24",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-11-22",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akashi-ganbaro",
+     "url": "https://akashi.ganbaro.org/natumaturi2024.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

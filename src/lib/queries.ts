@@ -2,6 +2,7 @@ import type { DatabaseSync } from "node:sqlite";
 import { clauseOf, type Filters, SUMMARY } from "./clauses";
 import { all, first } from "./db";
 import { calendar, evidence, images, texts } from "./parts";
+import type { Addressed } from "./site";
 import type { EventDetail, EventSummary } from "./types";
 
 export type { Filters } from "./clauses";
@@ -57,22 +58,36 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
   };
 }
 
-export function cities(db: DatabaseSync): { code: string; name_ja: string; name_en: string }[] {
-  return all(db, "SELECT code, name_ja, name_en FROM municipality ORDER BY code");
+const readable = (address: string): string => {
+  try {
+    return decodeURIComponent(address).normalize("NFKC").toLowerCase();
+  } catch {
+    return address;
+  }
+};
+
+export function eventAt(db: DatabaseSync, address: string): number | null {
+  if (/^\d{1,12}$/.test(address)) return Number(address);
+  const slug = readable(address);
+  const row = first<{ id: number }>(
+    db,
+    `SELECT id FROM event WHERE slug_ja = ? UNION ALL SELECT id FROM event WHERE slug_en = ?
+     UNION ALL SELECT event_id FROM old_address WHERE slug = ? LIMIT 1`,
+    [slug, slug, slug],
+  );
+  return row?.id ?? null;
 }
 
-export function indexableEvents(db: DatabaseSync): { id: number; checked_on: string }[] {
+export function indexableEvents(db: DatabaseSync): (Addressed & { checked_on: string })[] {
   return all(
     db,
-    `SELECT event_id AS id, max(checked_on) AS checked_on FROM occurrence
-     JOIN rule USING (event_id) WHERE ${INDEXABLE} GROUP BY event_id ORDER BY event_id`,
+    `SELECT slug_ja, slug_en, max(checked_on) AS checked_on FROM occurrence JOIN event ON event.id = event_id
+     GROUP BY event_id HAVING count(start_date) + count(month) > 0 ORDER BY event_id`,
   );
 }
 
-const INDEXABLE = "basis NOT IN ('registry', 'none') OR stability = 'matched_recent_year'";
-
-export function isIndexable(event: Pick<EventSummary, "basis" | "stability">): boolean {
-  return !["registry", "none"].includes(event.basis) || event.stability === "matched_recent_year";
+export function isIndexable({ occurrences }: Pick<EventDetail, "occurrences">): boolean {
+  return occurrences.some(({ start_date, month }) => start_date !== null || month !== null);
 }
 
 export function metaValue(db: DatabaseSync, key: string): string | null {

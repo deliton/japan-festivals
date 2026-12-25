@@ -22,12 +22,15 @@ export interface EventSummary {
   motif: string;
   is_platinum: number;
   official_url: string | null;
+  slug_ja: string;
+  slug_en: string;
   place_id: number;
   place_ja: string;
   place_kind: string;
   place_reading: string | null;
   place_en: string | null;
   address_ja: string | null;
+  town_ja: string | null;
   town_en: string | null;
   prefecture_code: string;
   city_code: string;
@@ -54,6 +57,7 @@ export interface EventSummary {
   image_height: number | null;
   image_focus_x: number | null;
   image_focus_y: number | null;
+  image_credit: string | null;
 }
 
 export type NearSummary = EventSummary & { distance_km: number | null; near_index: number | null };

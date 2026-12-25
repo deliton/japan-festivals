@@ -33,5 +33,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 scripts/data/build.py
-      - run: ios/scripts/build_simulator.sh "$PWD/db/yoibi.sqlite"
+      - run: ios/scripts/build_app.sh simulator db/yoibi.sqlite
       - run: python3 scripts/quality/unused_swift.py

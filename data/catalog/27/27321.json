@@ -1,0 +1,443 @@
+{
+ "places": [
+  {
+   "id": 273210004,
+   "registry": null,
+   "name_ja": "吉川八幡神社",
+   "name_reading": "よしかわ はちまんじんじゃ",
+   "name_en": "Yoshikawa-hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "27321",
+   "address_ja": null,
+   "town_ja": "吉川",
+   "town_en": "Yoshikawa",
+   "lat": 34.919611,
+   "lon": 135.446944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17230661"
+  },
+  {
+   "id": 273210005,
+   "registry": null,
+   "name_ja": "旧吉川小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27321",
+   "address_ja": null,
+   "town_ja": "吉川",
+   "town_en": "Yoshikawa",
+   "lat": 34.910409,
+   "lon": 135.449776,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273210006,
+   "registry": null,
+   "name_ja": "光風台中央公園グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27321",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.898543,
+   "lon": 135.436458,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273210007,
+   "registry": null,
+   "name_ja": "ふれあい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27321",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.90086,
+   "lon": 135.447854,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273210008,
+   "registry": null,
+   "name_ja": "初谷ひろば",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27321",
+   "address_ja": null,
+   "town_ja": "吉川",
+   "town_en": "Yoshikawa",
+   "lat": 34.910409,
+   "lon": 135.449776,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273210009,
+   "registry": null,
+   "name_ja": "ときわ台駅",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27321",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.90086,
+   "lon": 135.447854,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273210001,
+   "place": 273210004,
+   "name_ja": "吉川八幡神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉川八幡神社_(豊能町)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://noseden.hankyu.co.jp/guide/spot/kq8239ksna/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273210002,
+   "place": 273210004,
+   "name_ja": "吉川八幡神社 放生祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "放生祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉川八幡神社_(豊能町)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://noseden.hankyu.co.jp/guide/spot/kq8239ksna/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273210003,
+   "place": 273210005,
+   "name_ja": "続魂祭",
+   "name_reading": "ぞっこんまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://matsuri.toyono.town/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://matsuri.toyono.town/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://koubo.jp/press-release/prtimes/c124975_r3",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273210004,
+   "place": 273210006,
+   "name_ja": "光風台夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://noseden.hankyu.co.jp/guide/spot/wtkpj3bpzs/event/rf43gvfejv/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://toyokan.net/project24/index.php/tag/natsumatsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273210005,
+   "place": 273210007,
+   "name_ja": "ときわ台・東ときわ台 夏祭り盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://noseden.hankyu.co.jp/guide/spot/wtkpj3bpzs/event/rf43gvfejv/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://toyokan.net/project24/index.php/tag/natsumatsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273210006,
+   "place": 273210008,
+   "name_ja": "とよの観光まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://noseden.hankyu.co.jp/guide/spot/wtkpj3bpzs/event/rf43gvfejv/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://toyokan.net/project24/index.php/2026/09/15/260829kankoumatsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273210007,
+   "place": 273210009,
+   "name_ja": "高山右近・志野花嫁行列",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://noseden.hankyu.co.jp/guide/spot/noseden_ns13/event/cma4zwdtpx/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

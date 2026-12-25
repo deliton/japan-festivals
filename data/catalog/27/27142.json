@@ -1,0 +1,630 @@
+{
+ "places": [
+  {
+   "id": 271420001,
+   "registry": null,
+   "name_ja": "野々宮神社",
+   "name_reading": "ののみやじんじゃ",
+   "name_en": "Nonomiya Shrine",
+   "kind": "shrine",
+   "municipality": "27142",
+   "address_ja": null,
+   "town_ja": "深井清水町",
+   "town_en": "Fukaishimizucho",
+   "lat": 34.532389,
+   "lon": 135.496083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11644899"
+  },
+  {
+   "id": 271420002,
+   "registry": null,
+   "name_ja": "陶荒田神社",
+   "name_reading": null,
+   "name_en": "Suearata Shrine",
+   "kind": "shrine",
+   "municipality": "27142",
+   "address_ja": null,
+   "town_ja": "上之",
+   "town_en": "Ueno",
+   "lat": 34.510422,
+   "lon": 135.52253,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11658473"
+  },
+  {
+   "id": 271420004,
+   "registry": null,
+   "name_ja": "蜂田神社",
+   "name_reading": "はちたじんじゃ",
+   "name_en": "Hachita Shrine",
+   "kind": "shrine",
+   "municipality": "27142",
+   "address_ja": null,
+   "town_ja": "八田寺町",
+   "town_en": "Handaijicho",
+   "lat": 34.528108,
+   "lon": 135.479119,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22119986"
+  },
+  {
+   "id": 271420008,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27142",
+   "address_ja": null,
+   "town_ja": "福田",
+   "town_en": "Fukuda",
+   "lat": 34.524,
+   "lon": 135.523654,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271420009,
+   "registry": null,
+   "name_ja": "原池公園ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27142",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271420011,
+   "registry": null,
+   "name_ja": "原池公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27142",
+   "address_ja": null,
+   "town_ja": "八田寺町",
+   "town_en": "Handaijicho",
+   "lat": 34.528958,
+   "lon": 135.478666,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271420001,
+   "place": 271420001,
+   "name_ja": "深井だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/深井だんじり祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420002,
+   "place": 271420002,
+   "name_ja": "陶荒田神社禮大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "禮大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.dentou-hasshin.bunka.go.jp/search/319.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420003,
+   "place": 271420008,
+   "name_ja": "愛宕神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420004,
+   "place": 271420004,
+   "name_ja": "八田荘だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "WD:10:3:4:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/hattashoukouku.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420005,
+   "place": 271420004,
+   "name_ja": "鈴占神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420006,
+   "place": 271420001,
+   "name_ja": "野々宮神社 火祭り（12月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火祭り（12月）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-12",
+     "end": "2027-12-12",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/野々宮神社_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420007,
+   "place": 271420009,
+   "name_ja": "中区区民フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/r7_2gatu.files/R7.2_R8hureaimatsuri.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/machidukuritorikumi/kuminfesta/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/machidukuritorikumi/kuminfesta/index.files/R6panhurreto.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420008,
+   "place": 271420004,
+   "name_ja": "風鈴まつり（蜂田神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://okumura-yukie.jp/report/3011/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/hattashoukouku.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420011,
+   "place": 271420001,
+   "name_ja": "野々宮神社 火祭り（10月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火祭り（10月）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:10:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/野々宮神社_(堺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420012,
+   "place": 271420001,
+   "name_ja": "久世だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久世だんじり祭り",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/kuze.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271420013,
+   "place": 271420011,
+   "name_ja": "一輪花 堺花火まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://sansei123.com/2026_hanabi/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-fireworks",
+     "url": "https://sansei123.com/2026_hanabi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-fireworks",
+     "url": "https://sansei123.com/ichirinka-hanabi-6/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

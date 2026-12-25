@@ -8,6 +8,10 @@ enum ListSheet: String, Identifiable {
     var id: String { rawValue }
 }
 
+extension AppModel {
+    var shownFilter: EventFilter { activeFilter.resolved(for: places) }
+}
+
 struct FilterSheetFlow: View {
     @Environment(AppModel.self) private var model
     let first: ListSheet
@@ -16,7 +20,7 @@ struct FilterSheetFlow: View {
 
     var body: some View {
         let edited = Binding {
-            draft ?? model.activeFilter
+            (draft ?? model.activeFilter).resolved(for: model.places)
         } set: {
             draft = $0
         }
@@ -39,7 +43,7 @@ struct FilterSheet: View {
     @State private var count: Int?
 
     var body: some View {
-        SheetScaffold(title: language("絞り込み", "Filters")) {
+        SheetScaffold(title: language("絞り込み", "Filters"), fitsContent: false) {
             FilterSection(title: language("種類", "Type")) { TypeButtons(types: $filter.types) }
             FilterSection(title: language("いつ", "When")) {
                 PeriodChoice(period: $filter.period, today: model.today)
@@ -51,7 +55,7 @@ struct FilterSheet: View {
                     .font(.subheadline).tint(Color.ink).frame(minHeight: 44)
             }
             Button(showTitle) {
-                model.apply(filter)
+                if filter != model.shownFilter { model.apply(filter) }
                 dismiss()
             }
             .buttonStyle(PrimaryButtonStyle())
@@ -59,7 +63,11 @@ struct FilterSheet: View {
                 .buttonStyle(SecondaryButtonStyle())
                 .disabled(model.chips.count >= FilterChip.limit)
         }
-        .task(id: request) { count = await request.count() }
+        .task(id: request) {
+            let found = await request.count()
+            guard !Task.isCancelled else { return }
+            count = found
+        }
     }
 
     private var showTitle: String {
@@ -97,7 +105,7 @@ struct TypeButtons: View {
     @Binding var types: Set<EventType>
 
     var body: some View {
-        HStack(spacing: 8) {
+        AdaptiveStack(spacing: 8) {
             ForEach(EventType.allCases, id: \.self) { type in
                 let isOn = types.contains(type)
                 Button {
@@ -109,6 +117,7 @@ struct TypeButtons: View {
                         if isOn { YoibiIcon(.check, size: 16) }
                     }
                     .foregroundStyle(Color.ink)
+                    .padding(.horizontal, 12).padding(.vertical, 6)
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .overlay {
                         Capsule().strokeBorder(isOn ? Color.ink : Color.hairline, lineWidth: isOn ? 2 : 1.5)

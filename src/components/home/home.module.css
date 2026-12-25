@@ -1,0 +1,133 @@
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.areas a {
+  align-items: baseline;
+  padding: 1rem 0;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.areas span:last-child {
+  font-size: 1.125rem;
+}
+
+.growing {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.states {
+  display: grid;
+  gap: 1.5rem 2.5rem;
+}
+
+.states li {
+  padding-top: 1rem;
+  border-top: 3px solid var(--ink);
+}
+
+.states p {
+  margin-top: 0.625rem;
+}
+
+.app {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+.app h2 {
+  font-size: 1.0625rem;
+}
+
+.band {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  gap: 2.5rem;
+  margin-top: clamp(3.5rem, 8vw, 7rem);
+  padding: 4rem var(--gutter);
+  overflow: hidden;
+  background: #0c1120;
+  color: #fff;
+}
+
+.band picture {
+  z-index: -2;
+}
+
+.band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgb(10 16 37 / 88%), rgb(10 16 37 / 66%) 45%, rgb(10 16 37 / 30%));
+}
+
+.bandText {
+  max-width: 34rem;
+}
+
+.bandText p {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.bandText a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  margin-top: 1.5rem;
+  padding: 0 1.5rem;
+  border-radius: 2rem;
+  background: #fff;
+  color: #141b2e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.bandText a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 40rem) {
+  .states {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: start;
+    max-width: calc(var(--page) + 2 * var(--gutter));
+    margin: 0 auto;
+  }
+
+  .states {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .band {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    justify-items: start;
+    gap: 4rem;
+    padding: 5rem var(--edge);
+  }
+
+  .band::before {
+    background: linear-gradient(90deg, rgb(10 16 37 / 88%), rgb(10 16 37 / 66%) 45%, rgb(10 16 37 / 14%));
+  }
+}

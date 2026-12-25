@@ -1,0 +1,64 @@
+.text {
+  max-width: 47.5rem;
+  line-height: 1.9;
+}
+
+.states,
+.terms {
+  max-width: 47.5rem;
+}
+
+.states {
+  margin-top: 0.75rem;
+}
+
+.states li,
+.terms div {
+  display: grid;
+  gap: 0.25rem 1rem;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.7;
+}
+
+.terms dt {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.totals,
+.areas {
+  max-width: 26.25rem;
+}
+
+.totals li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.totals small {
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 700;
+}
+
+@media (min-width: 48rem) {
+  .states li,
+  .terms div {
+    grid-template-columns: 13.75rem minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .terms div {
+    align-items: baseline;
+  }
+}

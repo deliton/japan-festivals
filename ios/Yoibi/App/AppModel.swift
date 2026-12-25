@@ -34,7 +34,7 @@ final class AppModel {
     var needsOnboarding: Bool
     var tab = Tab.list
     var calendarDay: Day?
-    var isNight = false
+    private var nightPage: UUID?
     var filter = FilterState()
     var places: [SavedPlace] { didSet { preferences.places = places } }
     var chips: [FilterChip] { didSet { preferences.chips = chips } }
@@ -50,7 +50,7 @@ final class AppModel {
         self.preferences = preferences
         store = AdFreeStore(product: AppConfiguration.adFreeProduct, isAlwaysOwned: options.isAdFree)
         today = options.today ?? Day(Date())
-        places = options.hasSamplePlaces ? SavedPlace.samples : options.skipsOnboarding ? [] : preferences.places
+        places = options.places ?? (options.skipsOnboarding ? [] : preferences.places)
         chips = preferences.chips
         sort = preferences.sort
         scope = preferences.scope
@@ -62,9 +62,11 @@ final class AppModel {
 
     var language: Language { languageChoice.resolved(preferred: Locale.preferredLanguages) }
     var events: [EventSummary] { snapshot?.events ?? [] }
-    var activeFilter: EventFilter { filter.effective(chips) }
+    var activeFilter: EventFilter { filter.effective(chips).resolved(for: places) }
     var isFiltering: Bool { activeFilter != .plain }
+    var isNight: Bool { nightPage != nil }
     var showsAdverts: Bool { !store.isAdFree && options.showsAdFrames }
+    var offersAdFree: Bool { store.isAdFree || options.showsAdFrames }
 
     func start() async {
         await load()
@@ -83,15 +85,29 @@ final class AppModel {
         }
     }
 
+    func becomeActive() async {
+        if isLocationDenied, !options.isLocationDenied { isLocationDenied = finder.isDenied }
+        guard phase == .ready else { return }
+        await refresh()
+    }
+
     func refresh() async {
         today = options.today ?? Day(Date())
-        isChecking = options.isChecking
+        if options.isChecking { isChecking = true }
         guard let server = AppConfiguration.server, isOnline, !isChecking else { return }
         isChecking = true
         defer { isChecking = false }
         guard let result = try? await library.update(from: server) else { return }
         needsNewerApp = result == .needsNewerApp
         if result == .updated { await load() }
+    }
+
+    func setNight(_ isNight: Bool, page: UUID) {
+        if isNight {
+            nightPage = page
+        } else if nightPage == page {
+            nightPage = nil
+        }
     }
 
     func finishOnboarding(_ outcome: OnboardingOutcome) {
@@ -114,17 +130,23 @@ final class AppModel {
             return
         }
         for await path in monitor {
+            let wasOnline = isOnline
             isOnline = path.status == .satisfied
+            if isOnline, !wasOnline { await refresh() }
         }
     }
 }
 
 extension SavedPlace {
-    static let samples = [
-        SavedPlace(slot: .home, name: "明石", latitude: 34.6491, longitude: 134.9932),
-        SavedPlace(slot: .second, name: "三宮", latitude: 34.6946, longitude: 135.1955),
-        SavedPlace(slot: .third, name: "京都", latitude: 34.9858, longitude: 135.7588),
-    ]
+    static func list(_ text: String) -> [SavedPlace] {
+        zip(PlaceSlot.allCases, text.split(separator: ",")).compactMap { slot, entry in
+            let parts = entry.split(separator: ":")
+            guard parts.count == 3, let latitude = Double(parts[1]), let longitude = Double(parts[2]) else {
+                return nil
+            }
+            return SavedPlace(slot: slot, name: String(parts[0]), latitude: latitude, longitude: longitude)
+        }
+    }
 }
 
 extension LanguageChoice {

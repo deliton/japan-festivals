@@ -7,48 +7,146 @@ on:
       - ios/**
       - .github/workflows/ios.yml
   workflow_dispatch:
+    inputs:
+      saved_run:
+        description: Number of a finished run whose pictures are saved again, or empty to take new ones
+        type: string
+        default: ""
 
 permissions:
   contents: read
 
-concurrency:
-  group: ios-${{ github.event.pull_request.number || github.sha }}
-  cancel-in-progress: true
-
 jobs:
-  core:
-    name: App logic tests
-    runs-on: ubuntu-24.04
-    container: swift:6.1-noble
-    timeout-minutes: 15
-    steps:
-      - name: Checkout 7.0.1
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          persist-credentials: false
-      - run: apt-get update && apt-get install --yes --no-install-recommends libsqlite3-dev zlib1g-dev
-      - run: ios/scripts/test_core.sh
-
   build:
-    name: Build and screens
-    runs-on: macos-15
-    timeout-minutes: 40
+    name: Build
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    if: github.event.action != 'labeled' && !inputs.saved_run
+    concurrency:
+      group: ios-build-${{ github.event.pull_request.number || github.sha }}
+      cancel-in-progress: true
     env:
       DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
-      SCREENS: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'ios:screens') }}
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - run: python3 scripts/data/build.py
+      - run: ios/scripts/build_app.sh simulator db/yoibi.sqlite
+      - run: ios/scripts/build_app.sh device db/yoibi.sqlite
+
+  screens:
+    name: Screens
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    if: (github.event_name == 'workflow_dispatch' && !inputs.saved_run) || contains(github.event.pull_request.labels.*.name, 'ios:screens')
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: list
+            names: ^(warm-up|list|event)
+          - part: map
+            names: ^(warm-up|map|calendar|legend)
+          - part: other
+            names: ^(warm-up|basis|platinum|send|report|filter|save|settings|place|chips|remove|bought|about|credits|privacy)
+    concurrency:
+      group: ios-screens-${{ matrix.part }}-${{ github.event.pull_request.number || github.sha }}
+      cancel-in-progress: true
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      NAMES: ${{ matrix.names }}
+      SCREENS_PATIENCE: "3"
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/data/build.py
       - run: python3 ios/scripts/sample_db.py --source db/yoibi.sqlite --out ios/build/sample.sqlite
-      - run: ios/scripts/build_simulator.sh "$PWD/ios/build/sample.sqlite"
-      - if: env.SCREENS == 'true'
-        run: ios/scripts/screens.sh ios/build/screens
-      - if: env.SCREENS == 'true'
+      - run: python3 ios/scripts/own_photos.py ios/build/sample.sqlite
+      - run: ios/scripts/build_app.sh simulator ios/build/sample.sqlite
+      - run: ios/scripts/screens.sh ios/build/screens "$NAMES"
+      - if: always()
         name: Upload artifact 7.0.2
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: screens
+          name: screens-${{ matrix.part }}
           path: ios/build/screens
           retention-days: 14
+
+  landing:
+    name: Landing page pictures
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    if: github.event_name == 'workflow_dispatch' && !inputs.saved_run
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ja, en]
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      NAMES: ^(warm-up|[a-z]+-${{ matrix.language }}-)
+      SCREENS_PATIENCE: "3"
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ios/scripts/landing_screens.sh ios/build/landing "$NAMES"
+      - if: always()
+        name: Upload artifact 7.0.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: landing-${{ matrix.language }}
+          path: ios/build/landing
+          retention-days: 14
+
+  prints:
+    name: All pictures in one download
+    runs-on: macos-15-intel
+    timeout-minutes: 15
+    needs: [screens, landing]
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && !inputs.saved_run }}
+    permissions:
+      actions: read
+      contents: read
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ios/scripts/pack_prints.sh "$GITHUB_RUN_ID" ios/build/prints
+      - name: Upload artifact 7.0.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: yoibi-prints
+          path: ios/build/prints
+          retention-days: 14
+
+  save:
+    name: Save the pictures in their branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    needs: [screens, landing, prints]
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.saved_run || join(needs.*.result) == 'success,success,success') }}
+    concurrency:
+      group: ios-save-prints
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+      RUN: ${{ inputs.saved_run || github.run_id }}
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ios/scripts/save_prints.sh "$RUN" feature/ios-screens

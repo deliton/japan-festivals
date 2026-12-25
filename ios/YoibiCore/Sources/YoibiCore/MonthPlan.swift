@@ -43,6 +43,8 @@ public struct MonthPlan: Sendable {
     public let undated: [RankedEvent]
     public let yearCounts: [Int]
     public let motif: Motif?
+    public let hasAnyKnownEvent: Bool
+    public let onlyEvent: EventSummary?
 
     public var leadingBlanks: Int { month.first.weekday }
     public var total: Int { yearCounts[month.month - 1] }
@@ -81,13 +83,16 @@ public struct CalendarPlanner: Sendable {
         let platinum = national.filter { $0.start != nil && $0.overlaps(range) }
         let holidays = Holidays.days(in: month.year)
         let ranking = Ranking(today: today, places: places)
+        let known = scoped.filter { $0.state != .cancelled && $0.overlaps(range) }
         return MonthPlan(
             month: month,
             cells: month.days.map { cell($0, inMonth, platinum, holidays) },
             undated: scoped.filter { $0.start == nil && $0.yearMonth == month && $0.state != .cancelled }
                 .map { ranking.rank($0) }.sorted { ($1.score, $0.id) < ($0.score, $1.id) },
             yearCounts: (1...12).map { count(in: YearMonth(year: month.year, month: $0)) },
-            motif: motif(inMonth + platinum)
+            motif: motif(inMonth + platinum),
+            hasAnyKnownEvent: events.contains { $0.state != .cancelled && $0.overlaps(range) },
+            onlyEvent: known.count == 1 ? known.first : nil
         )
     }
 
@@ -98,10 +103,14 @@ public struct CalendarPlanner: Sendable {
         return (found + extra).map { ranking.rank($0) }.sorted { ($1.score, $0.id) < ($0.score, $1.id) }
     }
 
+    public func count(on day: Day) -> Int {
+        events(on: day).reduce(0) { $0 + ($1.event.state == .cancelled ? 0 : 1) }
+    }
+
     public func nextDay(after day: Day, step: Int) -> Day? {
         let known = scoped + national
         guard let first = known.compactMap(\.start).min(), let last = known.compactMap(\.end).max() else { return nil }
-        var candidate = day + step
+        var candidate = step > 0 ? max(day + step, first) : min(day + step, last)
         while candidate >= first, candidate <= last {
             if known.contains(where: { $0.covers(candidate) && $0.state != .cancelled }) { return candidate }
             candidate += step

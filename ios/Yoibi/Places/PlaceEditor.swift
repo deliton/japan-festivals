@@ -19,7 +19,7 @@ struct PlaceEditor: View {
     }
 
     var body: some View {
-        SheetScaffold(title: slot.title(language)) {
+        SheetScaffold(title: slot.title(language), fitsContent: false) {
             if saved != nil, slot != .home {
                 NameField(title: language("表示する名前（任意）", "Name to show (optional)"), text: $label)
                 Button(language("保存", "Save"), action: rename).buttonStyle(PrimaryButtonStyle())
@@ -27,7 +27,10 @@ struct PlaceEditor: View {
             searchField
             outcome
         }
-        .onAppear { label = saved?.label ?? "" }
+        .onAppear {
+            label = saved?.label ?? ""
+            if let search = model.options.search { query = search }
+        }
         .task(id: query, search)
     }
 
@@ -89,10 +92,10 @@ struct PlaceEditor: View {
         state = .searching
         do {
             try await Task.sleep(for: .milliseconds(300))
-            results = try await model.finder.places(matching: wanted, language: language)
+            let found = try await model.finder.places(matching: wanted, language: language)
+            guard !Task.isCancelled else { return }
+            results = found
             state = .found
-        } catch is CancellationError {
-            return
         } catch {
             guard !Task.isCancelled else { return }
             state = .failed

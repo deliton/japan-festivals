@@ -1,0 +1,88 @@
+.hero {
+  --phone: 17rem;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  gap: 2.5rem;
+  min-height: min(100svh, 60rem);
+  padding: 8.5rem var(--gutter) 4rem;
+  overflow: hidden;
+  background: #0c1120;
+  color: #fff;
+}
+
+.hero > picture {
+  z-index: -2;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgb(10 16 37 / 84%), rgb(10 16 37 / 68%) 28rem, rgb(10 16 37 / 24%) 40rem);
+}
+
+.words {
+  width: 100%;
+}
+
+.product {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: #ffb59c;
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.words h1 {
+  font-size: clamp(2.5rem, 5.6vw, 5rem);
+  line-height: 1.2;
+}
+
+.line {
+  display: block;
+}
+
+.lead {
+  max-width: 32rem;
+  margin-top: 1.125rem;
+  font-weight: 600;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  margin: 1.5rem 1.5rem 0 0;
+  padding: 0 1.25rem;
+  border: 2px solid #fff;
+  border-radius: 2rem;
+  font-weight: 700;
+}
+
+.words a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 700;
+}
+
+@media (min-width: 60rem) {
+  .hero {
+    --phone: clamp(16rem, calc((100svh - 9rem) * 0.46), 23rem);
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4rem;
+    padding: 6.5rem var(--edge) 2.5rem;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(rgb(10 16 37 / 70%), transparent 9rem),
+      linear-gradient(90deg, rgb(10 16 37 / 80%), rgb(10 16 37 / 62%) 45%, rgb(10 16 37 / 8%));
+  }
+}

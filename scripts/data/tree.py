@@ -5,6 +5,9 @@ from collections import defaultdict
 from pathlib import Path
 
 TOWN_TABLES = ("places", "events")
+ATTACHED = ("texts", "address")
+COPY = "/photos/{code}/{number}-1280.webp"
+RESIZED = "縮小 / Resized"
 
 
 def read_json(path: Path, default=None):
@@ -34,10 +37,27 @@ def by_id(rows: list[dict]) -> list[dict]:
     return sorted(rows, key=lambda row: row["id"])
 
 
+def resized(changes: str | None) -> str:
+    return f"{changes}, {RESIZED}" if changes else RESIZED
+
+
+def with_copy(image: dict, code: str, size: dict | None) -> dict:
+    if size is None:
+        return image
+    url = COPY.format(code=code, number=image["id"])
+    return image | size | {"url": url, "changes": resized(image.get("changes"))}
+
+
+def with_copies(data: Path, path: Path) -> list[dict]:
+    code = path.parent.name
+    sizes = read_json(data / "media" / "copies" / f"{code}.json", {})
+    return [with_copy(image, code, sizes.get(str(image["id"]))) for image in read_json(path)]
+
+
 def read_rows(data: Path) -> dict[str, list[dict]]:
     towns = [read_json(path) for path in town_files(data, "catalog")]
     tables = {table: [row for town in towns for row in town[table]] for table in TOWN_TABLES}
-    tables["images"] = [image for path in town_files(data, "media/images") for image in read_json(path)]
+    tables["images"] = [image for path in town_files(data, "media/images") for image in with_copies(data, path)]
     for table, rows in tables.items():
         if len(rows) != len({row["id"] for row in rows}):
             raise ValueError(f"an id is used twice in {table}")
@@ -70,11 +90,28 @@ def read_tree(*folders: Path) -> dict:
     return catalog
 
 
+def with_names(data: Path, events: list[dict]) -> list[dict]:
+    names = read_json(data / "names_en.json", {})
+    return [
+        event | {field: event.get(field) or value for field, value in names.get(str(event["id"]), {}).items()}
+        for event in events
+    ]
+
+
+def read_named(*folders: Path) -> dict:
+    catalog = read_tree(*folders)
+    for data in folders:
+        catalog["events"] = with_names(data, catalog["events"])
+    return catalog
+
+
 def write_events(data: Path, catalog: dict) -> list[Path]:
     town_of = {place["id"]: place["municipality"] for place in catalog["places"]}
     towns: dict[str, dict] = defaultdict(lambda: {table: [] for table in TOWN_TABLES})
     for place in by_id(catalog["places"]):
         towns[place["municipality"]]["places"].append(place)
     for event in by_id(catalog["events"]):
-        towns[town_of[event["place"]]]["events"].append({key: value for key, value in event.items() if key != "texts"})
+        towns[town_of[event["place"]]]["events"].append(
+            {key: value for key, value in event.items() if key not in ATTACHED}
+        )
     return [path for code, town in sorted(towns.items()) if write_json(path := town_file(data, "catalog", code), town)]

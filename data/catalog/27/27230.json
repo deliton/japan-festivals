@@ -1,0 +1,548 @@
+{
+ "places": [
+  {
+   "id": 272300001,
+   "registry": null,
+   "name_ja": "星田神社",
+   "name_reading": "ほしだじんじゃ",
+   "name_en": "Hoshida Shrine",
+   "kind": "shrine",
+   "municipality": "27230",
+   "address_ja": null,
+   "town_ja": "星田二丁目",
+   "town_en": "Hoshida 2",
+   "lat": 34.765306,
+   "lon": 135.672111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11512968"
+  },
+  {
+   "id": 272300003,
+   "registry": null,
+   "name_ja": "機物神社",
+   "name_reading": "はたものじんじゃ",
+   "name_en": "Hatamono Shrine",
+   "kind": "shrine",
+   "municipality": "27230",
+   "address_ja": null,
+   "town_ja": "倉治一丁目",
+   "town_en": "Kuraji 1",
+   "lat": 34.794528,
+   "lon": 135.694694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11544512"
+  },
+  {
+   "id": 272300004,
+   "registry": null,
+   "name_ja": "磐船神社",
+   "name_reading": "いわふねじんじゃ",
+   "name_en": "Iwafune Shrine",
+   "kind": "shrine",
+   "municipality": "27230",
+   "address_ja": null,
+   "town_ja": "私市九丁目",
+   "town_en": "Kisaichi 9",
+   "lat": 34.74778,
+   "lon": 135.693167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11587926"
+  },
+  {
+   "id": 272300005,
+   "registry": null,
+   "name_ja": "小松神社（星田妙見宮）",
+   "name_reading": null,
+   "name_en": "Komatsu Shrine",
+   "kind": "shrine",
+   "municipality": "27230",
+   "address_ja": null,
+   "town_ja": "星田九丁目",
+   "town_en": "Hoshida 9",
+   "lat": 34.759472,
+   "lon": 135.678583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11461218"
+  },
+  {
+   "id": 272300006,
+   "registry": null,
+   "name_ja": "私市駅前広場ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27230",
+   "address_ja": null,
+   "town_ja": "私市山手三丁目",
+   "town_en": "Kisaichiyamate 3",
+   "lat": 34.768129,
+   "lon": 135.687492,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272300010,
+   "registry": null,
+   "name_ja": "星田会館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27230",
+   "address_ja": null,
+   "town_ja": "星田三丁目",
+   "town_en": "Hoshida 3",
+   "lat": 34.76552,
+   "lon": 135.669955,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272300001,
+   "place": 272300003,
+   "name_ja": "機物神社 七夕祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "F:7:6:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-06",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=68482",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E7%89%A9%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katano-city",
+     "url": "https://www.city.katano.osaka.jp/docs/2025062300019/file_contents/2025-07-0405.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300002,
+   "place": 272300006,
+   "name_ja": "天の川七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://katano-kanko.com/%E7%AC%AC21%E5%9B%9E-%E5%A4%A9%E3%81%AE%E5%B7%9D%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A2026-%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=68482",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katano-city",
+     "url": "https://www.city.katano.osaka.jp/docs/2025062300019/file_contents/2025-07-0405.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katano-tourism",
+     "url": "https://katano-kanko.com/20230729-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katano-tourism",
+     "url": "https://katano-kanko.com/%E7%AC%AC21%E5%9B%9E-%E5%A4%A9%E3%81%AE%E5%B7%9D%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A2026-%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300003,
+   "place": 272300001,
+   "name_ja": "星田神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:10:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=68482",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300004,
+   "place": 272300001,
+   "name_ja": "星田戎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=68482",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300005,
+   "place": 272300001,
+   "name_ja": "星田神社 とんど祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300009,
+   "place": 272300010,
+   "name_ja": "星田区サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.osakafusyakyo.or.jp/vcenter/about/summerv/pdf/2026/katano.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300015,
+   "place": 272300005,
+   "name_ja": "星降り祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-23",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300016,
+   "place": 272300005,
+   "name_ja": "星祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300017,
+   "place": 272300005,
+   "name_ja": "小松神社（星田妙見宮） 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272300018,
+   "place": 272300004,
+   "name_ja": "磐船神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E8%88%B9%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

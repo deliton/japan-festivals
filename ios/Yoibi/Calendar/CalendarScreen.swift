@@ -41,22 +41,25 @@ struct CalendarScreen: View {
         let shown = month ?? model.today.yearMonth
         RoutedStack(path: $path) {
             ScreenScroll {
-                VStack(alignment: .leading, spacing: 10) {
-                    CalendarHeader(month: shown, years: planner?.years, motif: plan?.motif, show: show) {
-                        showsLegend = true
-                    }
+                VStack(alignment: .leading, spacing: 8) {
+                    CalendarHeader(
+                        month: shown, years: planner?.years, motif: plan.map { $0.motif ?? .general }, show: show,
+                        perform: perform
+                    )
                     YearBar(month: shown, counts: plan?.yearCounts ?? [], show: show)
                     MonthPanel(plan: plan, month: shown, selection: selection, choose: choose, show: show)
                         .padding(.horizontal, 16)
-                    if let plan { CalendarFooter(plan: plan, planner: planner, selection: $selection, open: open) }
+                    if let plan, plan.month == shown {
+                        CalendarFooter(plan: plan, planner: planner, selection: $selection, open: open)
+                    }
                 }
-                .padding(.top, 8).padding(.bottom, 24)
+                .padding(.bottom, 24)
             }
         }
         .task(id: MonthRequest(calendar: request, month: shown)) { await compute(shown) }
         .onChange(of: model.calendarDay, initial: true) { _, day in
             guard let day else { return }
-            open(day)
+            reveal(day)
             model.calendarDay = nil
         }
         .onAppear {
@@ -68,7 +71,7 @@ struct CalendarScreen: View {
 
     private var request: CalendarRequest {
         CalendarRequest(
-            snapshot: model.snapshot, filter: model.activeFilter, scope: model.scope, places: model.places,
+            snapshot: model.snapshot, filter: model.shownFilter, scope: model.scope, places: model.places,
             today: model.today
         )
     }
@@ -95,6 +98,20 @@ struct CalendarScreen: View {
         }
     }
 
+    private func perform(_ action: CalendarHeader.Action) {
+        switch action {
+        case .explain: showsLegend = true
+        case .addPlace: path.append(.places)
+        }
+    }
+
+    private func reveal(_ day: Day) {
+        path = []
+        showsLegend = false
+        model.scope = model.shownFilter.places == nil ? .all : .near
+        open(day)
+    }
+
     private func open(_ day: Day) {
         month = day.yearMonth
         selection = .day(day)
@@ -102,62 +119,81 @@ struct CalendarScreen: View {
 }
 
 struct CalendarHeader: View {
+    enum Action {
+        case explain
+        case addPlace
+    }
+
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.isLargeText) private var isLargeText
     let month: YearMonth
     let years: ClosedRange<Int>?
     let motif: Motif?
     let show: (YearMonth) -> Void
-    let explain: () -> Void
+    let perform: (Action) -> Void
 
     var body: some View {
-        @Bindable var model = model
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .bottom, spacing: 8) {
                 title
                 Spacer(minLength: 0)
-                if let motif {
+                if let motif, !isLargeText {
                     CoverView(art: CoverArt(motif: motif, seed: month.month), mode: .fit)
                         .frame(width: 132, height: 68).clipShape(.rect(cornerRadius: 10)).accessibilityHidden(true)
                 }
             }
             HStack {
-                Segments(options: CalendarScope.allCases, selection: $model.scope, fillsWidth: false) {
+                Segments(options: CalendarScope.allCases, selection: scope, fillsWidth: false) {
                     $0.title(language)
                 }
-                Spacer()
-                RoundIconButton(icon: .info, title: language("凡例", "Legend"), action: explain)
+                Spacer(minLength: 0)
+                RoundIconButton(icon: .info, title: language("凡例", "Legend")) { perform(.explain) }
             }
             StatusLine()
         }
         .padding(.horizontal, 16)
     }
 
+    private var scope: Binding<CalendarScope> {
+        Binding {
+            model.places.isEmpty ? .all : model.scope
+        } set: { choice in
+            if choice == .near, model.places.isEmpty {
+                perform(.addPlace)
+            } else {
+                model.scope = choice
+            }
+        }
+    }
+
     private var title: some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
             if language == .japanese {
-                Text("\(month.month)").font(.poster(72))
+                Text("\(month.month)").font(.poster(72)).lineLimit(1).minimumScaleFactor(isLargeText ? 0.6 : 1)
+                    .fixedSize(horizontal: !isLargeText, vertical: true)
                 Text("月").font(.zenBlack(24))
             } else {
-                Text(EventText.months[month.month - 1]).font(.poster(56)).lineLimit(1).minimumScaleFactor(0.6)
+                Text(EventText.months[month.month - 1]).font(.poster(56)).lineLimit(1).minimumScaleFactor(0.5)
             }
             yearChoice.padding(.leading, 4)
         }
         .foregroundStyle(Color.ink)
-        .frame(minHeight: 68, alignment: .bottom)
+        .frame(height: isLargeText ? nil : 68, alignment: .bottom)
         .accessibilityElement(children: .contain)
         .accessibilityAddTraits(.isHeader)
     }
 
     @ViewBuilder private var yearChoice: some View {
-        let label = Text(String(month.year)).font(.footnote).foregroundStyle(Color.inkSecondary)
+        let label = Text(String(month.year)).font(.footnote).lineLimit(1).fixedSize().foregroundStyle(
+            Color.inkSecondary)
         if let years, years.count > 1 {
             Menu {
                 ForEach(years, id: \.self) { year in
                     Button(String(year)) { show(YearMonth(year: year, month: month.month)) }
                 }
             } label: {
-                label.underline().frame(minWidth: 44, minHeight: 32)
+                label.underline().frame(minWidth: 44, minHeight: 44).contentShape(.rect)
             }
             .accessibilityLabel(language("年を選ぶ", "Choose the year"))
             .accessibilityValue(String(month.year))

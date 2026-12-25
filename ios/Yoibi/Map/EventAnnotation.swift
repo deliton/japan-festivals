@@ -1,6 +1,12 @@
 import MapKit
 import YoibiCore
 
+extension MapGroup {
+    var mapPoint: MKMapPoint {
+        MKMapPoint(CLLocationCoordinate2D(latitude: coordinate.latitude, longitude: coordinate.longitude))
+    }
+}
+
 final class EventAnnotation: NSObject, MKAnnotation {
     let group: MapGroup
     let coordinate: CLLocationCoordinate2D
@@ -44,9 +50,9 @@ struct AnnotationLook {
     private func dress(_ view: MKAnnotationView, _ annotation: EventAnnotation, isSelected: Bool) {
         let group = annotation.group
         view.clusteringIdentifier = group.isPlatinum ? "platinum" : "event"
-        view.displayPriority = group.isPlatinum ? .required : .defaultHigh
+        view.displayPriority = .required
         guard annotation.isSpot, let first = group.events.first else { return dressCluster(view, group.events) }
-        var style = PinStyle(first, count: group.events.count)
+        var style = PinStyle(first, among: group.events)
         style.isSelected = isSelected
         view.image = images.pin(style)
         view.centerOffset = CGPoint(x: 0, y: -2)
@@ -63,7 +69,7 @@ struct AnnotationLook {
             )
         )
         view.centerOffset = isPlatinum ? CGPoint(x: 0, y: -2) : .zero
-        view.displayPriority = isPlatinum ? .required : .defaultHigh
+        view.displayPriority = .required
         view.zPriority = isPlatinum ? .defaultSelected : .defaultUnselected
         view.accessibilityLabel = label(events)
     }
@@ -75,6 +81,8 @@ struct AnnotationLook {
             drawing.cgContext.fillEllipse(in: CGRect(x: 0, y: 0, width: 30, height: 30))
             UIImage(named: name)?.withTintColor(.white).draw(in: CGRect(x: 6, y: 6, width: 18, height: 18))
         }
+        view.clusteringIdentifier = nil
+        view.centerOffset = .zero
         view.displayPriority = .required
         view.zPriority = .min
         view.accessibilityLabel = annotation.place.title(language)
@@ -91,8 +99,18 @@ struct AnnotationLook {
         let fireworks = events.filter { $0.type == .fireworks }.count
         let matsuri = events.count - fireworks
         return language(
-            "\(events.count)件のまとまり。祭り\(matsuri)件、花火\(fireworks)件",
-            "Group of \(events.count). \(matsuri) matsuri, \(fireworks) fireworks"
+            "\(events.count)件のまとまり。祭り\(matsuri)件、花火\(fireworks)件。\(certainty(events))",
+            "Group of \(events.count). \(matsuri) matsuri, \(fireworks) fireworks. \(certainty(events))"
+        )
+    }
+
+    private func certainty(_ events: [EventSummary]) -> String {
+        let confirmed = events.filter { $0.state == .confirmed }.count
+        if confirmed == events.count { return language("すべて日程確定", "All dates confirmed") }
+        if confirmed < 1 { return language("日程確定はなし", "No dates confirmed") }
+        return language(
+            "日程確定\(confirmed)件、未確定\(events.count - confirmed)件",
+            "\(confirmed) confirmed, \(events.count - confirmed) not confirmed"
         )
     }
 }

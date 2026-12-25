@@ -26,12 +26,16 @@ actor EventLibrary {
         return EventSnapshot(revision: revision, events: try database.summaries(), version: try database.version())
     }
 
-    func detail(of event: Int, on today: Day) throws -> EventDetail? {
-        try open().detail(of: event, on: today)
+    func detail(of occurrence: Int) throws -> EventDetail? {
+        try open().detail(of: occurrence)
     }
 
     func photoCredits() throws -> [PhotoCredit] {
         try open().photoCredits()
+    }
+
+    func textCredits() throws -> [TextCredit] {
+        try open().textCredits()
     }
 
     func sources() throws -> [EventSource] {
@@ -46,7 +50,7 @@ actor EventLibrary {
 
     private func open() throws -> EventDatabase {
         if let database { return database }
-        let opened = try EventDatabase(url: try locate().prepare())
+        let opened = try EventDatabase(url: AppConfiguration.otherDatabase ?? locate().prepare())
         database = opened
         return opened
     }

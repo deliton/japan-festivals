@@ -3,20 +3,77 @@
 | File | Content | Written by |
 | --- | --- | --- |
 | `catalog/<prefecture>/<municipality>.json` | Places and festivals of one municipality | by hand, collectors and the scheduled update |
+| `addresses/<prefecture>/<municipality>.json` | Address of each festival's page in both languages, and its old ones | `scripts/data/addresses.py` |
 | `media/images/<prefecture>/<municipality>.json` | Photos: links, authors, licences | collectors, looked at by a person |
 | `media/texts/<prefecture>/<municipality>.json` | Descriptions and histories, by festival | by hand |
+| `media/subjects/`, `media/reviews/`, `media/stories/` | What the photos and texts are made from, described in [media/README.md](media/README.md) | `scripts/media` and whoever looked at the photos |
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
-| `sources.json` | Each source, its terms and the credit it needs | by hand |
+| `names_en.json` | English names of festivals that have an item of their own in Wikidata, by festival id. They fill an empty `name_en` and `wikidata` | Wikidata, CC0 1.0, chosen by hand |
+| `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
+| `geo/27/` | The same three files for Osaka Prefecture. `wikidata.json` also says the municipality, by the nearest town point | `scripts/collect/geography.py` |
+| `links/<prefecture>/<municipality>.json` | Pages worth opening again for each municipality: `id`, `url`, `source`, `events`, `kind`, whether they give days or rules (`dates`), and `newest_year` | `scripts/collect/compile.py` |
 | `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
 
-New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. A festival enters this repository only when every source it names is openly licensed; the others stay in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
+New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. After adding festivals, run `python3 scripts/data/addresses.py`: the build stops when one has no address. What may not be here stays in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
 
-The numbers below are for both editions together, on 25 December 2026.
+## What may be used from a source
+
+`use` in `sources.json` is one of three:
+
+| `use` | When | What may be here |
+| --- | --- | --- |
+| `open` | Its terms are an open licence, listed in `quality/config.json` | Everything, with its credit |
+| `facts_only` | It has no open licence: all rights reserved, or nothing said | The name of the festival, its date with the rule, and its place, with a link to the page |
+| `not_allowed` | Its terms forbid reproduction, as in Walkerplus and Jorudan | Nothing, not even a fact or a link |
+
+- `terms` is the licence, or `reserved` or `unstated`. Read the terms of a site before adding it. When they forbid reproduction, it is `not_allowed`.
+- `match` is the domain of the source and counts for its subdomains, with or without `www.`. The page of each source has to be on it, and a page of a listed site cannot be called `other`. `other` is for a site not listed here, and is `facts_only`.
+- When a festival has one `facts_only` source, `highlight_ja` and any other field with words of the page stay empty, even with an open source beside it. Put what the open source says in `facts`, with its name.
+- A name, title or address of such a festival is a name: up to 40 characters in Japanese and 80 in Latin letters or kana reading, with no `。`, no `、` and no hour. A description that is short enough to look like a name still passes, so do not write one.
+- `type`, `has_fireworks`, `category`, `scale` and `motif` are our own sorting. Take them from the name, the kind of place or an open source, never from the words of a `facts_only` page. The check cannot see where they came from.
+- A text on such a festival needs its facts in `media/facts/`, with their open source.
+- A row of `links/` to a `facts_only` page holds no words, only the address and codes.
+- `facts`, the statements of `platinum` and the facts our own texts are written from come from `open` sources only.
+- A photo from a `facts_only` site needs the written permission of its owner. The exception is a photo bank whose rules allow the use with a credit: `photos` of that source names its pages, the folder of its files, the credit line and the day the project accepted the rules, and the check holds each photo to them. Such a photo has `clearance` `site_terms`.
+
+`python3 scripts/quality/run.py repository` checks all the rest of this.
+
+## How a prefecture is collected
+
+1. Somebody reads the pages of each municipality and writes one file for each, outside this repository: every page, and every festival with its dates, quotes, doubts and own words. `ledger.json` beside them keeps the ids, and it only grows. The first compile writes the id into that file too, so a festival or a place can be renamed there and keep it.
+2. `npm run collect:check -- <folder>/found` compares weekdays in the quotes with the calendar and the rule with every known year.
+3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here. An edition that the scheduled update looked at later than the collected file stays as the update left it.
+
+`npm run test:data` stops when a festival looks entered twice: the same place name in the same town, the same name of the rite at one place, or one fireworks display under two cities, when their first days agree within a day in every year known for both. Two shrines pass when the registry or Wikipedia has a page for each: 明石市林二丁目 really has three 恵比須神社, and the registry gives each its own street address.
+
+What the last step decides for the next year:
+
+| State | When |
+| --- | --- |
+| `confirmed` | An organiser or a city hall published that day |
+| `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
+| `uncertain` | Only an encyclopedia or a registry gives it, the rule is stated and nobody saw an edition since 2023, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
+| `month_only` | One year is known and no source states the rule, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
+| `cancelled` | An organiser or a city hall called the edition off |
+
+A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
+
+A rule has to state the day, or to fit two known years. Two codes hold spans around a weekday: `WD:8:4:5:-1:0` is the fourth Saturday of August (weekday 5, counted from Monday as 0) and the day before, and `NEAR:8:20:5:0:0` the Saturday nearest 20 August. When another rule of the same kind fits the same years and gives another day next year, such as the last Saturday beside the fourth, the date is `uncertain` and both days are shown. The two kinds are not compared with each other. Tried on the years already known, a rule that fitted two years gave the right day of the following edition 4 times in 5, one that fitted three 9 times in 10, and one guessed from a single year 6 times in 10. So nobody guesses a rule from a single year. A rite of setsubun has its day by its name.
+
+When a source says that the rule changed, `rule_since` gives its first year, and older editions stay on record without counting against it.
+
+A festival held every second or third year has `every_years` in the collected file, and its next edition is counted from the last one known.
+
+Kept private: festivals marked doubtful, those that happened once, those whose place is not known, those with no date, rule or month, those last seen before 2024 without a page that states the rule, and those known only from sites in `scripts/collect/hosts.json`, whose terms nobody has read or which refuse copies. For a site that asks for links to its front page only, the link is the front page.
+
+`python3 scripts/collect/reduce.py 28 <private data>` brought the older study of Akashi and Kobe here. It is run once: a second run writes the festivals again as the study had them, without what the scheduled update changed since. When one of the sources of a festival may not be used, its past days leave with it, because the study does not say which page gave which day, and the state goes down to `uncertain` unless the city states the rule. A festival whose date rests on past days alone is then left out.
+
+The numbers below are for Akashi and Kobe, both editions together, on 25 December 2026.
 
 ## Date states
 
@@ -50,10 +107,12 @@ A Wikidata item is used only when its name equals the shrine's, it lies within 1
 
 ## Photos
 
+For Akashi and Kobe, in the public edition:
+
 | Entries of the calendar | Photos |
 | --- | --- |
 | 1 | Photo of the festival itself: 長田神社 節分祭・古式追儺式 |
-| 67 | Photo of the shrine or temple, the one above included |
-| 370 | None. They wait for an illustration |
+| 68 | Photo of the shrine or temple, the one above included |
+| 361 | None. They wait for an illustration |
 
-No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. Two photos found on Commons are held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in, and one of 湊川神社, because its page names no author.
+No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. One photo found on Commons is held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in.

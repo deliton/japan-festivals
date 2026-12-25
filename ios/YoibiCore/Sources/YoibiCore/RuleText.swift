@@ -10,7 +10,37 @@ public struct RuleText: Sendable {
     public func text(_ rule: DateRule) -> String? {
         guard let base = base(rule) else { return nil }
         guard rule.everyYears > 1 else { return base }
-        return language("\(rule.everyYears)年に1度、\(base)", "every \(rule.everyYears) years, \(base)")
+        return language("\(rule.everyYears)年に一度、\(base)", "\(base), every \(rule.everyYears) years")
+    }
+
+    public func isAssumed(_ rule: DateRule) -> Bool {
+        rule.stability == "single_year" || rule.stability == "unstable"
+    }
+
+    public func habit(_ rule: DateRule) -> String? {
+        guard !isAssumed(rule), let base = base(rule) else { return nil }
+        guard rule.everyYears > 1 else { return language("例年、\(base)", "Usually \(base)") }
+        return text(rule)
+    }
+
+    private func habitSentence(_ rule: DateRule) -> String? {
+        guard rule.kind != "month_only", habit(rule) != nil, let base = base(rule) else { return nil }
+        let link = rule.kind == "fixed_date" && rule.length > 1 ? "for" : "on"
+        guard rule.everyYears > 1 else {
+            return language("例年は\(base)です。", "It is usually held \(link) \(base). ")
+        }
+        return language(
+            "\(rule.everyYears)年に一度、\(base)\(base.hasSuffix("日間") ? "" : "に")開かれます。",
+            "It is held every \(rule.everyYears) years, \(link) \(base). "
+        )
+    }
+
+    private func expectation(_ rule: DateRule?) -> String {
+        guard let rule else { return "" }
+        if rule.stability == "single_year" {
+            return language("前回の開催日から推定した日程です。", "This date is worked out from the last known edition. ")
+        }
+        return habitSentence(rule) ?? ""
     }
 
     public func basis(_ rule: DateRule) -> String {
@@ -23,11 +53,14 @@ public struct RuleText: Sendable {
         case "fixed_date": fixed(rule)
         case "nth_weekday": weekday(rule)
         case "weekend_of_nth_sunday": weekend(rule)
-        case "nearest_sunday": nearest(rule, withEve: false)
-        case "nearest_weekend": nearest(rule, withEve: true)
+        case "nearest_sunday": nearest(rule).map { span(rule, $0) }
+        case "nearest_weekend":
+            nearest(rule).map { language("\($0.japanese)とその前日", "\($0.english) and the day before") }
         case "sports_day": sportsDay(rule)
         case "first_horse_day":
             rule.month.map { language("\($0)月の初午の日", "the first Day of the Horse in \(month($0))") }
+        case "month_only":
+            rule.month.map { language("\($0)月", month($0)) }
         case "setsubun": language("節分の日", "Setsubun, the day before spring begins")
         default: nil
         }
@@ -35,9 +68,9 @@ public struct RuleText: Sendable {
 
     private func fixed(_ rule: DateRule) -> String? {
         guard let month = rule.month, let day = rule.day else { return nil }
-        if rule.length == 1 { return language("毎年\(month)月\(day)日", "\(self.month(month)) \(day) every year") }
+        if rule.length == 1 { return language("\(month)月\(day)日", "\(self.month(month)) \(day)") }
         return language(
-            "毎年\(month)月\(day)日から\(rule.length)日間", "\(rule.length) days from \(self.month(month)) \(day) every year"
+            "\(month)月\(day)日から\(rule.length)日間", "\(rule.length) days from \(self.month(month)) \(day)"
         )
     }
 
@@ -45,10 +78,41 @@ public struct RuleText: Sendable {
         guard let month = rule.month, let nth = rule.nth, let weekday = rule.weekday, (0...6).contains(weekday) else {
             return nil
         }
-        let japanese = "\(month)月の\(nthJa(nth))\(Self.weekdaysJa[weekday])曜"
-        let english = "the \(nthEn(nth)) \(Self.weekdaysEn[weekday]) of \(self.month(month))"
-        return rule.length == 2
-            ? language("\(japanese)とその翌日", "\(english) and the day after") : language(japanese, english)
+        return span(
+            rule,
+            (
+                "\(month)月の\(nthJa(nth))\(Self.weekdaysJa[weekday])曜",
+                "the \(nthEn(nth)) \(Self.weekdaysEn[weekday]) of \(self.month(month))"
+            )
+        )
+    }
+
+    private func span(_ rule: DateRule, _ day: Pair) -> String {
+        let before = -(rule.firstOffset ?? 0)
+        let isPair = rule.length == 2
+        if rule.length == 1, before == 0 { return language(day.japanese, day.english) }
+        if before == 0 {
+            return isPair
+                ? language("\(day.japanese)とその翌日", "\(day.english) and the day after")
+                : language("\(day.japanese)から\(rule.length)日間", "the \(rule.length) days from \(day.english)")
+        }
+        if before == rule.length - 1 {
+            return isPair
+                ? language("\(day.japanese)とその前日", "\(day.english) and the day before")
+                : language("\(day.japanese)までの\(rule.length)日間", "the \(rule.length) days up to \(day.english)")
+        }
+        let start = away(before, from: day)
+        guard rule.length > 1 else { return start }
+        return language("\(start)から\(rule.length)日間", "the \(rule.length) days from \(start)")
+    }
+
+    private func away(_ before: Int, from day: Pair) -> String {
+        let count = abs(before)
+        let side = before > 0 ? "before" : "after"
+        return language(
+            "\(day.japanese)の\(count)日\(before > 0 ? "前" : "後")",
+            "\(count == 1 ? "the day" : "\(count) days") \(side) \(day.english)"
+        )
     }
 
     private func weekend(_ rule: DateRule) -> String? {
@@ -58,11 +122,13 @@ public struct RuleText: Sendable {
         )
     }
 
-    private func nearest(_ rule: DateRule, withEve: Bool) -> String? {
-        guard let month = rule.month, let day = rule.day else { return nil }
-        let japanese = "\(month)月\(day)日に近い日曜"
-        let english = "the Sunday nearest \(self.month(month)) \(day)"
-        return withEve ? language("\(japanese)とその前日", "\(english) and the day before") : language(japanese, english)
+    private func nearest(_ rule: DateRule) -> Pair? {
+        let weekday = rule.weekday ?? 6
+        guard let month = rule.month, let day = rule.day, (0...6).contains(weekday) else { return nil }
+        return (
+            "\(month)月\(day)日に近い\(Self.weekdaysJa[weekday])曜",
+            "the \(Self.weekdaysEn[weekday]) nearest \(self.month(month)) \(day)"
+        )
     }
 
     private func sportsDay(_ rule: DateRule) -> String? {
@@ -89,6 +155,7 @@ public struct RuleText: Sendable {
         "0:1": ("スポーツの日", "Sports Day (second Monday of October)"),
         "-1:1": ("スポーツの日の前日", "the day before Sports Day"),
         "-2:1": ("スポーツの日の前々日", "the Saturday before Sports Day"),
+        "-8:1": ("スポーツの日の8日前の日曜", "the Sunday eight days before Sports Day"),
         "-1:2": ("スポーツの日とその前日", "Sports Day and the day before"),
         "-2:2": ("スポーツの日の直前の土曜と日曜", "the Saturday and Sunday before Sports Day"),
         "-2:3": ("スポーツの日までの3連休", "the three-day Sports Day weekend"),
@@ -110,7 +177,7 @@ extension RuleText {
     public func label(_ state: DateState) -> String {
         switch state {
         case .confirmed: language("日程確定", "Date confirmed")
-        case .expected: language("例年の見込み", "Expected date")
+        case .expected: language("日程見込み", "Expected date")
         case .uncertain: language("日程未確認", "Date not confirmed")
         case .monthOnly: language("日にち未定", "Day not set")
         case .cancelled: language("中止", "Cancelled")
@@ -121,12 +188,11 @@ extension RuleText {
         switch event.state {
         case .confirmed: return nil
         case .expected:
-            let usual = rule.flatMap(text)
-            let japanese = usual.map { "例年は\($0)です。" } ?? ""
-            let english = usual.map { "It is usually held on \($0). " } ?? ""
+            let usual = expectation(rule)
             return language(
-                "主催者の発表はまだありません。\(japanese)出かける前に公式情報を確認してください。",
-                "The organiser has not announced this date yet. \(english)Check official information before you go."
+                "主催者の発表は、まだ確認できていません。\(usual)出かける前に公式情報を確認してください。",
+                "We have not found an announcement from the organiser yet. \(usual)"
+                    + "Check official information before you go."
             )
         case .uncertain:
             return language(

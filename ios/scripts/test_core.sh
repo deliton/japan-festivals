@@ -3,7 +3,7 @@ set -euo pipefail
 
 ios="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 package="$ios/build/core"
-mkdir -p "$package"
+mkdir -p "$package" "$ios/build/versions.new"
 ln -sfn "$ios/YoibiCore/Sources" "$package/Sources"
 ln -sfn "$ios/YoibiCore/Tests" "$package/Tests"
 cat > "$package/Package.swift.new" <<'MANIFEST'
@@ -34,6 +34,12 @@ if ! cmp -s "$package/Package.swift.new" "$package/Package.swift"; then
 else
     rm "$package/Package.swift.new"
 fi
+
+versions="$ios/build/versions"
+PYTHONPATH="$ios/../scripts/data" python3 "$ios/../scripts/data/tests/make_versions.py" "$versions.new"
+rm -rf "$ios/build/versions"
+mv "$versions.new" "$versions"
+python3 "$ios/../scripts/data/build.py"
 
 cd "$package"
 exec swift test "$@"

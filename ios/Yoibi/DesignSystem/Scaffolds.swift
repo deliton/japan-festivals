@@ -4,7 +4,9 @@ import YoibiCore
 
 struct ScreenScroll<Content: View>: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.accessibilityReduceMotion) private var reducesMotion
     @State private var position = ScrollPosition()
+    var jumps = 0
     @ViewBuilder let content: Content
 
     var body: some View {
@@ -12,6 +14,9 @@ struct ScreenScroll<Content: View>: View {
             .scrollPosition($position)
             .background(Color.ground)
             .toolbar(.hidden, for: .navigationBar)
+            .onChange(of: jumps) {
+                withAnimation(reducesMotion ? nil : .snappy) { position.scrollTo(edge: .top) }
+            }
             .task {
                 guard let offset = model.options.scroll else { return }
                 try? await Task.sleep(for: .seconds(1))
@@ -54,7 +59,9 @@ struct PageScaffold<Content: View>: View {
 struct SheetScaffold<Content: View>: View {
     @Environment(\.language) private var language
     @Environment(\.dismiss) private var dismiss
+    @State private var height: CGFloat?
     let title: String
+    var fitsContent = true
     @ViewBuilder let content: Content
 
     var body: some View {
@@ -69,13 +76,25 @@ struct SheetScaffold<Content: View>: View {
             }
             .padding(.horizontal, 16).padding(.top, 24).padding(.bottom, 24)
             .frame(maxWidth: .infinity, alignment: .leading)
+            .onGeometryChange(for: CGFloat.self) {
+                $0.size.height
+            } action: {
+                height = $0
+            }
         }
         .scrollBounceBehavior(.basedOnSize)
         .foregroundStyle(Color.ink)
         .background(Color.surface)
+        .presentationDetents(detents)
         .presentationDragIndicator(.visible)
         .presentationCornerRadius(16)
         .presentationBackground(Color.surface)
+    }
+
+    private var detents: Set<PresentationDetent> {
+        guard fitsContent else { return [.large] }
+        guard let height else { return [.medium] }
+        return [.height(height)]
     }
 }
 
@@ -85,14 +104,29 @@ struct SwipeBack: UIViewControllerRepresentable {
     func updateUIViewController(_ controller: Controller, context: Context) {}
 
     final class Controller: UIViewController, UIGestureRecognizerDelegate {
+        private weak var usual: (any UIGestureRecognizerDelegate)?
+
         override func viewWillAppear(_ animated: Bool) {
             super.viewWillAppear(animated)
-            navigationController?.interactivePopGestureRecognizer?.delegate = self
-            navigationController?.interactivePopGestureRecognizer?.isEnabled = true
+            guard let gesture = navigationController?.interactivePopGestureRecognizer, gesture.delegate !== self else {
+                return
+            }
+            usual = gesture.delegate
+            gesture.delegate = self
+            gesture.isEnabled = true
+        }
+
+        override func viewWillDisappear(_ animated: Bool) {
+            super.viewWillDisappear(animated)
+            guard let gesture = navigationController?.interactivePopGestureRecognizer, gesture.delegate === self else {
+                return
+            }
+            gesture.delegate = usual
         }
 
         func gestureRecognizerShouldBegin(_ gesture: UIGestureRecognizer) -> Bool {
-            (navigationController?.viewControllers.count ?? 0) > 1
+            guard let stack = navigationController else { return false }
+            return stack.viewControllers.count > 1 && stack.transitionCoordinator == nil
         }
     }
 }

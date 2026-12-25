@@ -42,12 +42,12 @@ struct LoadFailure: View {
 }
 
 struct SetPlacesCard: View {
+    @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(language("場所が未設定なので、全国の予定を表示しています。", "No places are set, so events from all Japan are shown."))
-                .font(.subheadline).lineSpacing(4)
+            Text(message).font(.subheadline).lineSpacing(4)
             NavigationLink(value: Route.places) {
                 IconLabel(icon: .pin, text: language("場所を設定する", "Set your places"))
             }
@@ -56,6 +56,14 @@ struct SetPlacesCard: View {
         .foregroundStyle(Color.ink)
         .padding(14)
         .background(Color.sunk, in: .rect(cornerRadius: 16))
+    }
+
+    private var message: String {
+        let areas = EventText(language: language, today: model.today).coverage(model.events)
+        return language(
+            "場所が未設定なので、分かっている予定をすべて表示しています（\(areas)）。",
+            "No places are set, so every known event is shown: \(areas)."
+        )
     }
 }
 
@@ -70,7 +78,7 @@ struct QuietWeek: View {
                 ForEach(0..<7, id: \.self) { _ in Lantern(level: 0, look: .paper).frame(width: 36, height: 32) }
             }
             .accessibilityHidden(true)
-            Text(language("今週は、近くに予定がありません", "Nothing near you this week")).font(.zenBlack(20))
+            Text(language("今週、近くに予定は見つかりません", "No known events near you this week")).font(.zenBlack(20))
             if let next {
                 Text(language("次の予定はこちらです。", "This is the next one.")).font(.subheadline)
                     .foregroundStyle(Color.inkSecondary)
@@ -91,7 +99,7 @@ struct NextEventCard: View {
     private var text: EventText { EventText(language: language, today: today) }
 
     var body: some View {
-        NavigationLink(value: Route.event(ranked.event.eventID)) {
+        NavigationLink(value: Route.event(ranked.event.id)) {
             VStack(alignment: .leading, spacing: 8) {
                 PosterDate(event: ranked.event, size: 40, unitSize: 15)
                 Text(text.name(ranked.event)).font(.zenBlack(17))
@@ -120,7 +128,7 @@ struct NoResults: View {
     var body: some View {
         VStack(spacing: 16) {
             YoibiIcon(.search, size: 40).foregroundStyle(Color.inkSecondary)
-            Text(language("この条件の予定はありません", "No events match these filters")).font(.zenBlack(20))
+            Text(language("この条件で分かっている予定はありません", "No known events match these filters")).font(.zenBlack(20))
             if let widening {
                 Text(widening.change.advice(language)).font(.subheadline).lineSpacing(5)
                     .foregroundStyle(Color.inkSecondary)

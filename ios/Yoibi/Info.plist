@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
 	<key>CFBundleLocalizations</key>
 	<array>
 		<string>ja</string>
@@ -16,9 +18,13 @@
 	</array>
 	<key>YoibiAdFreeProduct</key>
 	<string>$(YOIBI_AD_FREE_PRODUCT)</string>
+	<key>YoibiContactEmail</key>
+	<string>$(YOIBI_CONTACT_EMAIL)</string>
+	<key>YoibiPhotoHost</key>
+	<string>$(YOIBI_PHOTO_HOST)</string>
 	<key>YoibiPhotoSharing</key>
 	<string>$(YOIBI_PHOTO_SHARING)</string>
-	<key>YoibiServerURL</key>
-	<string>$(YOIBI_SERVER_URL)</string>
+	<key>YoibiServerHost</key>
+	<string>$(YOIBI_SERVER_HOST)</string>
 </dict>
 </plist>

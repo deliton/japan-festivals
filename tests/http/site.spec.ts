@@ -20,7 +20,9 @@ const base = `http://127.0.0.1:${PORT}`;
 let server: ChildProcess;
 const get = (path: string, init?: RequestInit) => fetch(`${base}${path}`, { redirect: "manual", ...init });
 const json = async <Answer>(path: string) => (await (await get(path)).json()) as Answer;
-const html = async (path: string) => (await get(path)).text();
+const html = async (path: string) => (await fetch(`${base}${path}`)).text();
+const JA = "塩屋-盆踊り-神戸市垂水区";
+const EN = "塩屋-盆踊り-tarumi-kobe";
 let shioya: number;
 
 beforeAll(async () => {
@@ -142,29 +144,73 @@ it("sends the visitor to a language", async () => {
 });
 
 it("renders the list in both languages", async () => {
-  const ja = await html("/ja?from=2027-08-28&to=2027-08-28");
-  expect(ja).toContain('<html lang="ja">');
+  const ja = await html("/ja/list?from=2027-08-28&to=2027-08-28");
+  expect(ja).toContain('<html lang="ja"');
   expect(ja).toContain("例年の見込み");
   expect(ja).toContain('name="robots" content="noindex, follow"');
   const en = await html("/en");
-  expect(en).toContain("<title>Yoibi: Matsuri &amp; Fireworks</title>");
+  expect(en).toContain("<title>Yoibi: matsuri and fireworks in Japan, dates and map</title>");
   expect(en).toContain('hrefLang="ja"');
-  expect((await get("/ja?from=nonsense")).status).toBe(200);
+  expect(en).toContain('"@type":"WebSite"');
+  expect(en).toContain('property="og:site_name" content="Yoibi, festivals and fireworks in Japan"');
+  expect((await get("/ja/list?from=nonsense")).status).toBe(200);
   expect((await get("/fr")).status).toBe(404);
+});
+
+it("names the site and gives a picture to every page that is shared", async () => {
+  const paths = [
+    "",
+    "/areas",
+    "/areas/hyogo",
+    "/areas/hyogo/this-weekend",
+    "/calendar",
+    "/map",
+    "/app",
+    "/about",
+    "/sources",
+  ];
+  const pages = await Promise.all(paths.map((path) => html(`/ja${path}`)));
+  for (const page of pages) {
+    expect(page).toContain('property="og:site_name" content="よいび 祭りと花火"');
+    expect(page).toContain('property="og:locale" content="ja_JP"');
+    expect(page).toMatch(/property="og:image" content="[^"]*\/ja\/opengraph-image\/home/);
+    expect(page).toContain('name="twitter:card" content="summary_large_image"');
+  }
+  expect((await get("/ja/opengraph-image/home")).headers.get("content-type")).toBe("image/png");
 });
 
 it("renders an event with its warning, links and metadata", async () => {
   const ja = await html(`/ja/events/${shioya}`);
-  expect(ja).toContain("<title>塩屋 盆踊り 2027 | よいび</title>");
+  expect(ja).toContain(
+    "<title>塩屋 盆踊り（神戸市垂水区）｜例年の見込み 2027年8月28日(土)〜8月29日(日)｜よいび</title>",
+  );
   expect(ja).toContain("主催者の発表はまだありません");
-  expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${shioya}"`));
-  expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${shioya}"`));
-  expect(ja).not.toContain("application/ld+json");
+  expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${encodeURIComponent(JA)}"`));
+  expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${encodeURIComponent(EN)}"`));
+  expect(ja).toContain('"@type":"BreadcrumbList"');
+  expect(ja).not.toContain('"@type":"Event"');
+  expect(ja).toContain('property="og:site_name" content="よいび 祭りと花火"');
+  expect(ja).toMatch(/property="og:image" content="[^"]*\/events\/[^"]*\/opengraph-image\/expected-/);
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
-  expect(en).toContain('<html lang="en">');
+  expect(en).toContain('<html lang="en"');
   expect(en).toContain("Expected date");
   expect((await get("/ja/events/1")).status).toBe(404);
+});
+
+it("leads every other address of a festival to the current one for good", async () => {
+  const others = [`${shioya}`, encodeURIComponent(EN), encodeURIComponent("塩屋音頭の夕べ-神戸市垂水区")];
+  for (const address of others) {
+    const answer = await get(`/ja/events/${address}`);
+    expect(answer.status, address).toBe(308);
+    expect(answer.headers.get("location")).toBe(`/ja/events/${encodeURIComponent(JA)}`);
+  }
+  const nada = "灘のだんじり祭り-神戸市灘区";
+  const typed = await get(`/ja/events/${encodeURIComponent(nada.normalize("NFD"))}`);
+  expect([typed.status, typed.headers.get("location")]).toEqual([308, `/ja/events/${encodeURIComponent(nada)}`]);
+  expect((await get(`/ja/events/${encodeURIComponent(JA)}`)).status).toBe(200);
+  expect((await get(`/ja/events/${encodeURIComponent("ない祭り")}`)).status).toBe(404);
+  expect(await html(`/ja/list?q=${encodeURIComponent("塩屋")}`)).toContain(`/ja/events/${encodeURIComponent(JA)}"`);
 });
 
 it("shows the photo with its label and puts the credit at the end", async () => {
@@ -179,10 +225,30 @@ it("shows the photo with its label and puts the credit at the end", async () => 
   expect(await html(`/ja/events/${shioya}`)).not.toContain("写真クレジット");
 });
 
-it("marks announced dates for search engines and hides weak pages", async () => {
+it("answers what is on this weekend, for every reader, in the first answer of the server", async () => {
+  for (const path of ["/ja/this-weekend", "/ja/areas/hyogo/this-weekend", "/en/areas/hyogo/kobe/this-weekend"]) {
+    const answer = await get(path, { headers: { "User-Agent": "OAI-SearchBot/1.3" } });
+    const page = await answer.text();
+    expect([path, answer.status, answer.headers.get("cache-control")?.includes("no-store")]).toEqual([path, 200, true]);
+    expect(page.indexOf("<title>")).toBeLessThan(page.indexOf("</head>"));
+    expect(page).toMatch(path.startsWith("/ja") ? /<h1>.*今週末の祭り・花火<\/h1>/ : /<h1>.* this weekend<\/h1>/);
+  }
+  const hyogo = await html("/ja/areas/hyogo/this-weekend");
+  expect(hyogo).not.toContain('name="robots"');
+  expect(hyogo).toMatch(/<main[^]*\d{4}年\d+月\d+日\([^)]\)[^<]*、兵庫県の祭り・花火の掲載は/);
+  expect(await html("/ja/areas/tokyo/this-weekend")).toContain('content="noindex, follow"');
+  expect(await html("/sitemap/ja.xml")).toContain("/ja/areas/hyogo/this-weekend<");
+});
+
+it("marks announced dates for search engines and lists the pages for them", async () => {
   const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
   expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
   const sitemap = await html("/sitemap/ja.xml");
-  expect(sitemap).toContain(`/ja/events/${shioya}<`);
+  expect(sitemap).toContain(`/ja/events/${encodeURIComponent(JA)}<`);
   expect(await html("/robots.txt")).toContain("Disallow: /api/");
+  const guide = await get("/llms.txt");
+  expect(guide.headers.get("content-type")).toBe("text/plain; charset=utf-8");
+  const text = await guide.text();
+  expect(text).toMatch(/\/en\/areas\/hyogo\/this-weekend\)/);
+  expect(text).toContain("separate from other apps and products of the same name");
 });

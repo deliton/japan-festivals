@@ -45,6 +45,7 @@ def image_errors(files: list[str], config: dict) -> list[str]:
         for name in files
         if Path(name).suffix.lower().lstrip(".") in rules["extensions"]
         and not any(fnmatchcase(name, pattern) for pattern in rules["ownArtwork"])
+        and not name.startswith(rules["copies"]["folder"])
     ]
 
 
@@ -90,7 +91,7 @@ def main() -> int:
     for error in errors:
         print(f"error: {error}", file=sys.stderr)
     if not errors:
-        print(f"{len(files)} tracked files, nothing private, no photo files, no local paths")
+        print(f"{len(files)} tracked files, nothing private, no photo files out of place, no local paths")
     return 1 if errors else 0
 
 

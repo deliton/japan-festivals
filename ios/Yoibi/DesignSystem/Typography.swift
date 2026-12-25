@@ -34,13 +34,14 @@ extension EnvironmentValues {
 struct AdaptiveStack<Content: View>: View {
     @Environment(\.isLargeText) private var isLargeText
     let spacing: CGFloat
+    var alignment = VerticalAlignment.top
     @ViewBuilder let content: Content
 
     var body: some View {
         let layout =
             isLargeText
             ? AnyLayout(VStackLayout(alignment: .leading, spacing: spacing))
-            : AnyLayout(HStackLayout(alignment: .top, spacing: spacing))
+            : AnyLayout(HStackLayout(alignment: alignment, spacing: spacing))
         layout { content }
     }
 }

@@ -1,5 +1,34 @@
 [
  {
+  "id": 1,
+  "kind": "event",
+  "events": [
+   1047
+  ],
+  "places": [],
+  "motif": null,
+  "caption_ja": null,
+  "caption_en": null,
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Shirikujiri_oni.JPG/1280px-Shirikujiri_oni.JPG",
+  "width": 1280,
+  "height": 851,
+  "taken_year": 2014,
+  "is_cropped": false,
+  "author": "Sarukuma",
+  "source_name": "Wikimedia Commons",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Shirikujiri_oni.JPG",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit_line": null,
+  "clearance": "licence",
+  "cleared_on": "2026-12-25",
+  "note": null,
+  "taken_on": null,
+  "changes": null,
+  "focus": null,
+  "looked_on": "2026-12-25"
+ },
+ {
   "id": 9,
   "kind": "place",
   "events": [],
@@ -26,7 +55,7 @@
   "taken_on": null,
   "changes": null,
   "focus": null,
-  "looked_on": null
+  "looked_on": "2026-12-25"
  },
  {
   "id": 17,
@@ -55,6 +84,35 @@
   "taken_on": null,
   "changes": null,
   "focus": null,
-  "looked_on": null
+  "looked_on": "2026-12-25"
+ },
+ {
+  "id": 45,
+  "kind": "place",
+  "events": [],
+  "places": [
+   1273
+  ],
+  "motif": null,
+  "caption_ja": null,
+  "caption_en": null,
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E7%A5%9E%E6%88%B8%E6%B0%B4%E5%A4%A9%E5%AE%AE%E6%8B%9D%E6%AE%BF.jpg",
+  "width": 1280,
+  "height": 960,
+  "taken_year": 2012,
+  "is_cropped": false,
+  "author": "Nozomikobe",
+  "source_name": "Wikimedia Commons",
+  "page_url": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E6%88%B8%E6%B0%B4%E5%A4%A9%E5%AE%AE%E6%8B%9D%E6%AE%BF.jpg",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "credit_line": null,
+  "clearance": "licence",
+  "cleared_on": "2026-12-25",
+  "note": null,
+  "taken_on": null,
+  "changes": null,
+  "focus": null,
+  "looked_on": "2026-12-25"
  }
 ]

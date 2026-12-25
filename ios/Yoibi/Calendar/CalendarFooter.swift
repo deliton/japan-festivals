@@ -2,6 +2,7 @@ import SwiftUI
 import YoibiCore
 
 struct CalendarFooter: View {
+    @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
     let plan: MonthPlan
     let planner: CalendarPlanner?
@@ -13,6 +14,7 @@ struct CalendarFooter: View {
             if !plan.undated.isEmpty { undatedStrip }
             if selection == nil, let sentence {
                 Text(sentence).font(.subheadline).lineSpacing(4).foregroundStyle(Color.inkSecondary)
+                if plan.total == 0, plan.hasAnyKnownEvent { EmptyMonthActions(limit: limit) }
             }
             switch selection {
             case .day(let day):
@@ -52,18 +54,9 @@ struct CalendarFooter: View {
         .buttonStyle(PressableStyle())
     }
 
-    private var sentence: String? {
-        let month = EventText(language: language, today: plan.month.first).month(plan.month)
-        guard plan.total > 0 else { return language("\(month)の予定はありません。", "There are no events in \(month).") }
-        let busy = plan.cells.filter { $0.hasEvents }
-        guard plan.total == 1, plan.undated.isEmpty, let cell = busy.first else { return nil }
-        let day = EventText(language: language, today: plan.month.first)
-        let base = language(
-            "\(month)の予定は、\(cell.day.day)日(\(day.weekday(cell.day)))の1件だけです。",
-            "The only event in \(month) is on \(day.day(cell.day))."
-        )
-        return cell.isAllUncertain ? base + language("日程は未確認です。", " Its date is not confirmed.") : base
-    }
+    private var limit: CalendarLimit { CalendarLimit(model) }
+
+    private var sentence: String? { CalendarSentence(language: language, limit: limit).month(plan) }
 }
 
 struct DaySection: View {
@@ -79,7 +72,7 @@ struct DaySection: View {
 
     var body: some View {
         let events = planner.events(on: day)
-        let count = events.filter { $0.event.state != .cancelled }.count
+        let count = planner.count(on: day)
         VStack(spacing: 10) {
             heading(count)
             if events.isEmpty { empty }
@@ -103,7 +96,7 @@ struct DaySection: View {
                 Text(text.day(day)).font(.zenBlack(20)).accessibilityAddTraits(.isHeader)
                 Text(text.count(count)).font(.footnote).foregroundStyle(Color.inkSecondary)
             }
-            .foregroundStyle(Color.ink).frame(maxWidth: .infinity)
+            .multilineTextAlignment(.center).foregroundStyle(Color.ink).frame(maxWidth: .infinity)
             step(.chevronRight, language("次の予定がある日", "Next day with events"), 1)
         }
     }
@@ -115,19 +108,20 @@ struct DaySection: View {
     }
 
     @ViewBuilder private var empty: some View {
+        let nothing = CalendarSentence(language: language, limit: CalendarLimit(model)).emptyDay()
         if let next = planner.nextDay(after: day, step: 1) {
-            let count = planner.events(on: next).count
+            let count = planner.count(on: next)
             Text(
                 language(
-                    "この日の予定はありません。次は\(text.day(next))で、\(count)件あります。",
-                    "Nothing on this day. The next is \(text.day(next)), with \(text.count(count))."
+                    "\(nothing)次は\(text.day(next))で、\(count)件あります。",
+                    "\(nothing) The next is \(text.day(next)), with \(text.count(count))."
                 )
             )
             .font(.subheadline).lineSpacing(4).multilineTextAlignment(.center).foregroundStyle(Color.ink)
             Button(language("\(text.shortDay(next))を開く", "Open \(text.shortDay(next))")) { open(next) }
                 .buttonStyle(SecondaryButtonStyle())
         } else {
-            Text(language("この日の予定はありません。", "Nothing on this day.")).font(.subheadline)
+            Text(nothing).font(.subheadline).multilineTextAlignment(.center).foregroundStyle(Color.ink)
         }
     }
 }
@@ -141,7 +135,7 @@ struct DayRow: View {
     private var event: EventSummary { ranked.event }
 
     var body: some View {
-        NavigationLink(value: Route.event(event.eventID)) {
+        NavigationLink(value: Route.event(event.id)) {
             AdaptiveStack(spacing: 12) {
                 EventThumb(event: event, size: 72, fillsWidth: isLargeText)
                 VStack(alignment: .leading, spacing: 4) {
@@ -151,7 +145,7 @@ struct DayRow: View {
                         Text(EventText(language: language, today: today).name(event)).font(.zenBlack(15))
                     }
                     FlowLayout(spacing: 6) {
-                        StatusPill(state: event.state, isSmall: true)
+                        StatusPill(state: event.state, size: .small)
                         if let nearest = ranked.nearest { DistanceLabel(nearest: nearest, today: today) }
                     }
                     .font(.footnote).foregroundStyle(Color.inkSecondary)
@@ -178,7 +172,7 @@ struct LegendSheet: View {
     var body: some View {
         SheetScaffold(title: language("カレンダーの見かた", "How to read the calendar")) {
             VStack(alignment: .leading, spacing: 8) {
-                row(language("消灯：予定なし", "Unlit: no events")) { Lantern(level: 0) }
+                row(language("消灯：分かっている予定なし", "Unlit: no known events")) { Lantern(level: 0) }
                 row(language("1〜2件", "1–2 events")) { Lantern(level: 1) }
                 row(language("3〜9件", "3–9 events")) { Lantern(level: 2) }
                 row(language("10〜29件", "10–29 events")) { Lantern(level: 3) }
@@ -204,15 +198,16 @@ struct LegendSheet: View {
     }
 
     private var note: String {
-        model.scope == .near
+        CalendarLimit(model).isNear
             ? language("灯りの高さは、設定した場所の近くの件数です。", "The height of the light is the number of events near your places.")
-            : language("灯りの高さは、全国の件数です。", "The height of the light is the number of events in all Japan.")
+            : language("灯りの高さは、分かっている予定すべての件数です。", "The height of the light is the number of all known events.")
     }
 
     private func row(_ text: String, @ViewBuilder mark: () -> some View) -> some View {
         HStack(spacing: 14) {
             mark().padding(.horizontal, 10).frame(width: 56, height: 48)
                 .background(Color.night, in: .rect(cornerRadius: 10)).accessibilityHidden(true)
+                .dynamicTypeSize(.large)
             Text(text).font(.subheadline)
         }
     }

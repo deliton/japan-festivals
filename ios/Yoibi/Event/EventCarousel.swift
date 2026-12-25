@@ -4,6 +4,7 @@ import YoibiCore
 struct EventCarousel: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.accessibilityReduceMotion) private var reducesMotion
     let detail: EventDetail
     @Binding var selection: Int
     @Binding var sheet: EventSheet?
@@ -17,13 +18,15 @@ struct EventCarousel: View {
             pager
             if pages > 1 { thumbs }
             if !photos.isEmpty { caption.padding(.horizontal, 16) }
+            ForEach(credits, id: \.self) { Text($0).font(.footnote).foregroundStyle(Color.inkSecondary) }
+                .padding(.horizontal, 16)
         }
     }
 
     private var pager: some View {
         TabView(selection: $selection) {
             ForEach(0..<pages, id: \.self) { index in
-                page(index).tag(index).accessibilityElement().accessibilityLabel(label(index))
+                page(index, .large).tag(index).accessibilityElement().accessibilityLabel(label(index))
                     .accessibilityAddTraits(.isImage)
             }
         }
@@ -32,11 +35,12 @@ struct EventCarousel: View {
         .overlay(alignment: .bottom) { if pages > 1 { dots } }
     }
 
-    @ViewBuilder private func page(_ index: Int) -> some View {
+    @ViewBuilder private func page(_ index: Int, _ size: PhotoSize) -> some View {
         if index < photos.count {
-            RemotePhoto(url: photos[index].url, fills: photos[index].isCropped) {
-                CoverView(art: CoverArt(detail.summary))
-            }
+            let photo = photos[index]
+            RemotePhoto(
+                url: photo.url, size: size, focus: photo.focus, fills: photo.isCropped || photo.focus != nil
+            ) { Color.sunk }
         } else {
             CoverView(art: CoverArt(detail.summary))
         }
@@ -60,9 +64,9 @@ struct EventCarousel: View {
             HStack(spacing: 8) {
                 ForEach(0..<pages, id: \.self) { index in
                     Button {
-                        withAnimation(.snappy) { selection = index }
+                        withAnimation(reducesMotion ? nil : .snappy) { selection = index }
                     } label: {
-                        page(index).frame(width: 82, height: 61.5).clipShape(.rect(cornerRadius: 8))
+                        page(index, .small).frame(width: 82, height: 61.5).clipShape(.rect(cornerRadius: 8))
                             .padding(3)
                             .overlay {
                                 RoundedRectangle(cornerRadius: 11)
@@ -93,6 +97,18 @@ struct EventCarousel: View {
         guard selection < photos.count else { return language("イラスト", "Illustration") }
         let photo = photos[selection]
         return photo.kindLabel(detail.summary.place.kind, language) ?? photo.title(language)
+    }
+
+    private var credits: [String] {
+        let lines = photos.compactMap(\.creditLine)
+        return Set(lines).sorted().map { line in
+            guard photos.count > 1 else { return line }
+            let numbers = photos.indices.filter { photos[$0].creditLine == line }.map { String($0 + 1) }
+            let which = numbers.count == 1 ? "photo" : "photos"
+            return language(
+                "\(line)（\(numbers.joined(separator: "、"))枚目）", "\(line) (\(which) \(numbers.joined(separator: ", ")))"
+            )
+        }
     }
 
     private func label(_ index: Int) -> String {

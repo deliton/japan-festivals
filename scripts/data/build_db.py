@@ -4,17 +4,20 @@ import hashlib
 import sqlite3
 from pathlib import Path
 
+import addresses
 import rows
 import tree
+from closed import refuse_closed
 from editions import ROOT, edition
 from search_text import indexed
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 CONTENT_TABLES = (
     "municipality",
     "source",
     "place",
     "event",
+    "old_address",
     "event_text",
     "event_fact",
     "rule",
@@ -90,6 +93,12 @@ def named_sources(catalog: dict) -> set[str]:
     return {item["source"] for event in catalog["events"] for item in [*event["sources"], *event.get("facts", [])]}
 
 
+def fill_children(connection: sqlite3.Connection, events: list[dict]) -> None:
+    children = [rows.child_rows(event) for event in events]
+    for table in children[0] if children else ():
+        insert(connection, table, [row for child in children for row in child[table]])
+
+
 def fill_tables(connection: sqlite3.Connection, catalog: dict, reference: dict) -> None:
     insert(connection, "municipality", rows.municipality_rows(reference["municipalities"]))
     named = named_sources(catalog)
@@ -97,9 +106,7 @@ def fill_tables(connection: sqlite3.Connection, catalog: dict, reference: dict) 
     insert(connection, "place", [rows.place_row(place) for place in catalog["places"]])
     insert(connection, "event", [rows.event_row(event) for event in catalog["events"]])
     insert(connection, "rule", [rows.rule_row(event) for event in catalog["events"]])
-    children = [rows.child_rows(event) for event in catalog["events"]]
-    for table in ("event_text", "event_fact", "occurrence", "past_date", "event_source", "platinum_criterion"):
-        insert(connection, table, [row for child in children for row in child[table]])
+    fill_children(connection, catalog["events"])
     images, links = rows.image_rows(catalog)
     insert(connection, "image", images)
     insert(connection, "event_image", links)
@@ -136,9 +143,14 @@ def build(catalog: dict, reference: dict, database: Path, with_body: bool = Fals
 
 def load(name: str = "open", root: Path = ROOT) -> tuple[dict, dict]:
     data = edition("open", root).data
-    catalog = tree.read_tree(*dict.fromkeys((data, edition(name, root).data)))
+    folders = tuple(dict.fromkeys((data, edition(name, root).data)))
+    catalog = tree.read_named(*folders)
+    addresses.attach(catalog, addresses.read(*folders), name)
+    known = tree.read_json(data / "sources.json")
+    if name == "open":
+        refuse_closed(catalog, known)
     sources = [
         {"id": key, **{field: value[field] for field in ("name_ja", "name_en", "terms", "attribution")}}
-        for key, value in tree.read_json(data / "sources.json").items()
+        for key, value in known.items()
     ]
     return catalog, {"municipalities": tree.read_json(data / "municipalities.json"), "sources": sources}

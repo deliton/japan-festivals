@@ -4,12 +4,13 @@ import YoibiCore
 struct PinCard: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.isLargeText) private var isLargeText
     let event: EventSummary
 
     var body: some View {
-        NavigationLink(value: Route.event(event.eventID)) {
+        NavigationLink(value: Route.event(event.id)) {
             HStack(alignment: .top, spacing: 12) {
-                EventThumb(event: event, size: 88)
+                if !isLargeText { EventThumb(event: event, size: 88) }
                 VStack(alignment: .leading, spacing: 5) {
                     HStack(alignment: .top, spacing: 6) {
                         YoibiIcon(YoibiIcon.Name(event.type), size: 17).foregroundStyle(event.type.color).padding(
@@ -35,8 +36,10 @@ struct PinCard: View {
             .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
             .padding(12)
             .background(Color.surface, in: .rect(cornerRadius: 16))
+            .contentShape(.rect(cornerRadius: 16))
         }
         .buttonStyle(PressableStyle())
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
     }
 
     private var text: EventText { EventText(language: language, today: model.today) }
@@ -54,13 +57,12 @@ struct SameSpotSheet: View {
         SheetScaffold(title: language("同じ場所の予定 \(events.count)件", "\(events.count) events in one place")) {
             VStack(spacing: 10) { ForEach(events) { row($0) } }
         }
-        .presentationDetents([.medium, .large])
     }
 
     private func row(_ event: EventSummary) -> some View {
         Button {
             dismiss()
-            open(event.eventID)
+            open(event.id)
         } label: {
             HStack(spacing: 10) {
                 YoibiIcon(YoibiIcon.Name(event.type), size: 20).foregroundStyle(event.type.color)

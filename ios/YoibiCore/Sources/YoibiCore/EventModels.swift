@@ -83,6 +83,7 @@ public struct EventPlace: Hashable, Sendable {
     public let reading: String?
     public let kind: PlaceKind
     public let addressJa: String?
+    public let townJa: String?
     public let townEn: String?
     public let cityJa: String
     public let cityEn: String
@@ -92,9 +93,21 @@ public struct EventPlace: Hashable, Sendable {
     public let precision: PositionPrecision
 }
 
+public struct FocusPoint: Hashable, Sendable {
+    public let horizontal: Double
+    public let vertical: Double
+
+    public init(horizontal: Double, vertical: Double) {
+        self.horizontal = horizontal
+        self.vertical = vertical
+    }
+}
+
 public struct CardPhoto: Hashable, Sendable {
     public let url: URL
     public let kind: PhotoKind
+    public let focus: FocusPoint?
+    public let creditLine: String?
 }
 
 public struct EventSummary: Identifiable, Hashable, Sendable {
@@ -118,6 +131,7 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
     public let month: Int?
     public let state: DateState
     public let photo: CardPhoto?
+    public let officialURL: URL?
 
     public static func == (left: EventSummary, right: EventSummary) -> Bool {
         left.id == right.id && left.state == right.state && left.start == right.start && left.end == right.end
@@ -149,109 +163,4 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
         guard let yearMonth else { return false }
         return yearMonth.first <= range.upperBound && yearMonth.last >= range.lowerBound
     }
-}
-
-public struct DateRule: Hashable, Sendable {
-    public let kind: String
-    public var month: Int?
-    public var day: Int?
-    public var nth: Int?
-    public var weekday: Int?
-    public var firstOffset: Int?
-    public var length = 1
-    public var everyYears = 1
-    public var basis = "none"
-    public var stability = "unchecked"
-}
-
-public struct PastDate: Hashable, Sendable {
-    public enum Outcome: String, Sendable {
-        case held
-        case cancelled
-        case notHeld = "not_held"
-    }
-
-    public let year: Int
-    public let day: Day?
-    public let outcome: Outcome
-}
-
-public struct EventSource: Hashable, Sendable {
-    public let url: URL?
-    public let nameJa: String
-    public let nameEn: String
-    public let attribution: String?
-    public let checkedOn: Day?
-}
-
-public struct EventStory: Hashable, Sendable {
-    public let about: String?
-    public let history: String?
-    public let isAboutPlace: Bool
-    public let licence: String
-}
-
-public enum PhotoKind: String, Codable, Sendable {
-    case event
-    case organiser
-    case visitor
-    case place
-    case illustration
-}
-
-public struct EventPhoto: Identifiable, Hashable, Sendable {
-    public let id: Int
-    public let kind: PhotoKind
-    public let url: URL
-    public let width: Int
-    public let height: Int
-    public let takenYear: Int?
-    public let isCropped: Bool
-    public let captionJa: String?
-    public let captionEn: String?
-    public let author: String
-    public let sourceName: String
-    public let pageURL: URL?
-    public let licence: String
-    public let licenceURL: URL?
-    public let creditLine: String?
-}
-
-public struct PlatinumCriterion: Hashable, Sendable {
-    public enum Kind: String, Sendable, CaseIterable {
-        case heritage
-        case nationalList = "national_list"
-        case attendance
-        case broadcast
-    }
-
-    public let kind: Kind
-    public let statementJa: String
-    public let statementEn: String
-    public let sourceURL: URL?
-}
-
-public struct EventDetail: Sendable {
-    public let summary: EventSummary
-    public let rule: DateRule?
-    public let past: [PastDate]
-    public let sources: [EventSource]
-    public let stories: [Language: EventStory]
-    public let photos: [EventPhoto]
-    public let platinum: [PlatinumCriterion]
-    public let checkedOn: Day?
-}
-
-public struct PhotoCredit: Identifiable, Hashable, Sendable {
-    public let photo: EventPhoto
-    public let eventNameJa: String
-    public let eventNameEn: String?
-
-    public var id: Int { photo.id }
-}
-
-public struct DataVersion: Hashable, Sendable {
-    public let schema: Int
-    public let contentHash: String
-    public let updatedOn: Day?
 }

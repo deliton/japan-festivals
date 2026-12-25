@@ -14,12 +14,12 @@ struct MonthPanel: View {
     private let columns = Array(repeating: GridItem(.flexible(minimum: 40), spacing: 0), count: 7)
 
     var body: some View {
-        LazyVGrid(columns: columns, spacing: 4) {
+        LazyVGrid(columns: columns, spacing: 2) {
             ForEach(0..<7, id: \.self) { weekday in
                 Text(language(EventText.weekdaysJa[weekday], EventText.weekdaysEn[weekday]))
-                    .font(.system(size: 13, weight: .bold))
-                    .foregroundStyle(weekday == 0 ? Color.holiday : Color(uiColor: Palette.platinumEdge))
-                    .frame(height: 28).accessibilityHidden(true)
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(weekday == 0 ? Color.holiday : .nightSecondary)
+                    .frame(height: 20).accessibilityHidden(true)
             }
             ForEach(0..<month.first.weekday, id: \.self) { blank in
                 Color.clear.frame(height: 78).id("blank-\(blank)")
@@ -36,13 +36,14 @@ struct MonthPanel: View {
                 .accessibilityAddTraits(selection == .day(cell.day) ? .isSelected : [])
             }
         }
+        .dynamicTypeSize(.large)
         .padding(8)
         .background(Color.nightPanel, in: .rect(cornerRadius: 16))
         .contentShape(.rect)
         .gesture(swipe)
         .task(id: plan?.month) {
-            isLit = false
-            guard plan?.month == month else { return }
+            isLit = reducesMotion
+            guard plan?.month == month, !reducesMotion else { return }
             try? await Task.sleep(for: .milliseconds(30))
             isLit = true
         }
@@ -74,12 +75,9 @@ struct DayCellView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Group {
-                if cell.hasFireworks {
-                    YoibiIcon(.fireworks, size: 13).foregroundStyle(Color.nightFireworks)
-                } else if cell.isHoliday {
-                    Text(language("祝", "H")).font(.system(size: 12, weight: .bold)).foregroundStyle(Color.holiday)
-                }
+            ZStack {
+                Color.clear
+                if cell.hasFireworks { YoibiIcon(.fireworks, size: 13).foregroundStyle(Color.nightFireworks) }
             }
             .frame(height: 13)
             Text("\(cell.day.day)").font(.posterFixed(20)).frame(height: 22)
@@ -88,9 +86,15 @@ struct DayCellView: View {
             Lantern(level: cell.level, isOutline: cell.isAllUncertain).frame(width: 36, height: 32).padding(.top, 2)
                 .opacity(isLit ? 1 : 0.2)
         }
-        .frame(maxWidth: 46, minHeight: 78, maxHeight: 78)
+        .frame(maxWidth: 46, minHeight: 78, maxHeight: 78, alignment: .top)
         .background(isSelected ? Color.nightRaised : Color.clear, in: .rect(cornerRadius: 10))
         .overlay { if isSelected { RoundedRectangle(cornerRadius: 10).strokeBorder(Color.snow, lineWidth: 2) } }
+        .overlay(alignment: .topLeading) {
+            if cell.isHoliday {
+                Text(language("祝", "H")).font(.system(size: 12, weight: .bold)).foregroundStyle(Color.holiday)
+                    .offset(x: 1)
+            }
+        }
         .overlay(alignment: .topTrailing) {
             if cell.platinum > 0 {
                 Image(decorative: "platinum").resizable().frame(width: 16, height: 16).offset(x: 1, y: -1)
@@ -139,7 +143,13 @@ struct YearBar: View {
                 }
             }
             .contentShape(.rect)
-            .gesture(DragGesture(minimumDistance: 0).onChanged { choose(at: $0.location.x, of: area.size.width) })
+            .onTapGesture { choose(at: $0.x, of: area.size.width) }
+            .gesture(
+                DragGesture(minimumDistance: 12).onChanged { drag in
+                    guard abs(drag.translation.width) > abs(drag.translation.height) else { return }
+                    choose(at: drag.location.x, of: area.size.width)
+                }
+            )
         }
         .frame(height: 54)
         .padding(.horizontal, 16)

@@ -1,0 +1,154 @@
+{
+ "places": [
+  {
+   "id": 283010001,
+   "registry": null,
+   "name_ja": "猪名川町総合公園・文化体育館・生涯学習センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28301",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 283010003,
+   "registry": null,
+   "name_ja": "大原公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28301",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 283010001,
+   "place": 283010001,
+   "name_ja": "いながわまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.inagawa.lg.jp/soshiki/1041/gyomu/6/inagawamatsuri/8670.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "inagawa-town",
+     "url": "https://www.town.inagawa.lg.jp/soshiki/1041/gyomu/6/inagawamatsuri/8670.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "inagawa-town",
+     "url": "https://www.town.inagawa.lg.jp/soshiki/1041/gyomu/6/inagawamatsuri/8977.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "inagawa-town",
+     "url": "https://www.town.inagawa.lg.jp/material/files/group/1/koho_11gatugo_1_24.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 283010003,
+   "place": 283010003,
+   "name_ja": "若葉自治会サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "inagawa-town",
+     "url": "https://www.town.inagawa.lg.jp/soshiki/1002/gyomu/14/1/3/8711.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

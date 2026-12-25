@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Lang } from "@/lib/dates";
+import { useTodaySince } from "../event/today";
 import type { CardEvent } from "../event/types";
 import { isInJapan, nearParameter, type Origin, useOrigins, useVisit } from "../places/store";
 import { HOME } from "./copy";
@@ -48,7 +49,17 @@ function captionOf(answer: Answer | null, origins: readonly Origin[], lang: Lang
   return words.nearby(origins.map((origin) => origin.name).join(lang === "ja" ? "、" : ", "));
 }
 
-export function Upcoming({ lang, today, events }: { lang: Lang; today: string; events: readonly CardEvent[] }) {
+interface Props {
+  lang: Lang;
+  built: string;
+  events: readonly CardEvent[];
+}
+
+export const notOver = (events: readonly CardEvent[], today: string): CardEvent[] =>
+  events.filter(({ end_date }) => !end_date || end_date >= today);
+
+export function Upcoming({ lang, built, events }: Props) {
+  const today = useTodaySince(built);
   const places = useOrigins();
   const near = nearParameter(places);
   const loaded = useNearby(near);
@@ -63,7 +74,7 @@ export function Upcoming({ lang, today, events }: { lang: Lang; today: string; e
         {captionOf(answer, origins, lang)}
       </p>
       <ol className={styles.rows} aria-busy={Boolean(near) && !answer}>
-        {(nearby ?? events).map((event) => (
+        {notOver(nearby ?? events, today).map((event) => (
           <DateRow
             key={event.occurrence_id}
             event={event}

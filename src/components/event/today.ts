@@ -14,3 +14,5 @@ export const useToday = (): string | null =>
     () => todayInJapan(),
     () => null,
   );
+
+export const useTodaySince = (built: string): string => useToday() ?? built;

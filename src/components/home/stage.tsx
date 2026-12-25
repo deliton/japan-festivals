@@ -6,12 +6,13 @@ import { distanceKm } from "@/lib/geo";
 import { STATE_LABEL } from "@/lib/text";
 import { kmText } from "../event/distance";
 import { StateBadge } from "../event/state-badge";
+import { useTodaySince } from "../event/today";
 import { BigDate } from "../landing/big-date";
 import { Photo } from "../landing/photo";
 import { isInJapan, type Origin, useOrigins } from "../places/store";
 import { Icon } from "../ui/icon";
 import { HOME } from "./copy";
-import type { Slide } from "./slides";
+import { kickOf, type Slide } from "./slides";
 import styles from "./stage.module.css";
 import { useTurns } from "./use-turns";
 
@@ -20,6 +21,7 @@ interface Props {
   theme: "day" | "night";
   slides: readonly Slide[];
   start: number;
+  built: string;
 }
 
 function nearest({ at }: Slide, origins: readonly Origin[]): number | null {
@@ -29,12 +31,15 @@ function nearest({ at }: Slide, origins: readonly Origin[]): number | null {
 
 type Turning = ReturnType<typeof useTurns>;
 
-function Now({ slide, lang, hold }: { slide: Slide; lang: Lang; hold: Turning["hold"] }) {
+type NowProps = Pick<Props, "lang" | "built"> & { slide: Slide; hold: Turning["hold"] };
+
+function Now({ slide, lang, built, hold }: NowProps) {
+  const today = useTodaySince(built);
   const km = nearest(slide, useOrigins());
   return (
     <a href={slide.href} className={styles.now} {...hold}>
       <Fragment key={slide.key}>
-        <span className={styles.kick}>{slide.kick}</span>
+        <span className={styles.kick}>{kickOf(slide, lang, today)}</span>
         <BigDate parts={slide.parts} />
         <strong>{slide.title}</strong>
         <span className={styles.when}>{slide.when}</span>
@@ -92,7 +97,7 @@ function Rail({ lang, slides, turns: { active, playing, waiting, choose, toggle,
   );
 }
 
-export function Stage({ lang, theme, slides, start }: Props) {
+export function Stage({ lang, theme, slides, start, built }: Props) {
   const turns = useTurns({ count: slides.length, start });
   const slide = slides[turns.active];
   if (!slide) return null;
@@ -114,7 +119,7 @@ export function Stage({ lang, theme, slides, start }: Props) {
           ) : null,
         )}
       </div>
-      <Now slide={slide} lang={lang} hold={turns.hold} />
+      <Now slide={slide} lang={lang} built={built} hold={turns.hold} />
       <Rail lang={lang} slides={slides} turns={turns} />
       <p key={slide.key} className={styles.credit}>
         {slide.credit}

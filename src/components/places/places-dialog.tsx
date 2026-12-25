@@ -2,14 +2,43 @@
 
 import type { Lang } from "@/lib/dates";
 import { Icon } from "../ui/icon";
+import sheet from "../ui/sheet.module.css";
 import ui from "../ui/ui.module.css";
 import { PLACES } from "./copy";
 import { PlaceField } from "./place-field";
 import styles from "./places.module.css";
-import { usePlaces } from "./store";
+import { type Place, usePlaces } from "./store";
 import { useMunicipalities } from "./use-municipalities";
 
 const SUGGESTIONS = "municipalities";
+
+function Head({ lang }: { lang: Lang }) {
+  const words = PLACES[lang];
+  return (
+    <div className={sheet.head}>
+      <h2 id="places-title">{words.title}</h2>
+      <button
+        type="button"
+        popoverTarget="places"
+        popoverTargetAction="hide"
+        className={ui.round}
+        aria-label={words.close}
+      >
+        <Icon name="close" />
+      </button>
+    </div>
+  );
+}
+
+function Suggestions({ all }: { all: readonly Place[] }) {
+  return (
+    <datalist id={SUGGESTIONS}>
+      {all.map((place) => (
+        <option key={`${place.name}${place.lat}`} value={place.name} />
+      ))}
+    </datalist>
+  );
+}
 
 export function PlacesDialog({ lang }: { lang: Lang }) {
   const places = usePlaces();
@@ -21,23 +50,12 @@ export function PlacesDialog({ lang }: { lang: Lang }) {
       popover="auto"
       role="dialog"
       aria-labelledby="places-title"
-      className={styles.dialog}
+      className={`${sheet.sheet} ${styles.dialog}`}
       onToggle={(event) => {
         if (event.newState === "open") load();
       }}
     >
-      <div className={styles.head}>
-        <h2 id="places-title">{words.title}</h2>
-        <button
-          type="button"
-          popoverTarget="places"
-          popoverTargetAction="hide"
-          className={ui.round}
-          aria-label={words.close}
-        >
-          <Icon name="close" />
-        </button>
-      </div>
+      <Head lang={lang} />
       {places.map((place, slot) => (
         <PlaceField
           key={words.slots[slot]}
@@ -49,11 +67,7 @@ export function PlacesDialog({ lang }: { lang: Lang }) {
           withLocation={slot === 0}
         />
       ))}
-      <datalist id={SUGGESTIONS}>
-        {all.map((place) => (
-          <option key={`${place.name}${place.lat}`} value={place.name} />
-        ))}
-      </datalist>
+      <Suggestions all={all} />
       {state === "failed" && (
         <p role="alert" className={styles.trouble}>
           {words.failed}

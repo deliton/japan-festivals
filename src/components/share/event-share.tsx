@@ -72,7 +72,7 @@ function Platinum({ label }: { label: string }) {
 }
 
 const nameSize = (name: string): number => {
-  const width = [...name].reduce((sum, letter) => sum + (letter > "\u00ff" ? 2 : 1), 0);
+  const width = Array.from(name, (letter) => (letter > "\u00ff" ? 2 : 1)).reduce<number>((sum, size) => sum + size, 0);
   if (width > 48) return 36;
   return width > 30 ? 44 : 52;
 };

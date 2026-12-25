@@ -6,9 +6,8 @@ import { ABOUT } from "@/components/about/copy";
 import { StateBadge } from "@/components/event/state-badge";
 import { AreaList, countText } from "@/components/home/area-list";
 import { CODE_URL } from "@/components/shell/copy";
-import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { Section } from "@/components/ui/section";
-import ui from "@/components/ui/ui.module.css";
+import { TitledPage } from "@/components/ui/titled-page";
 import { isLang, type Lang, rangeText, todayInJapan } from "@/lib/dates";
 import { STATES } from "@/lib/types";
 import { dataYear, stateTotals } from "../../_data/area-events";
@@ -132,7 +131,7 @@ function Licences({ lang }: { lang: Lang }) {
           <dt>{words.codeLicence}</dt>
           <dd>
             <a href={`${CODE_URL}/blob/main/LICENSE`} rel="license">
-              PolyForm Strict 1.0.0
+              {words.codeLicenceName}
             </a>
             <br />
             {words.codeTerms}
@@ -158,9 +157,7 @@ export default async function Page({ params }: PageProps<"/[lang]/about">) {
   if (!isLang(lang)) notFound();
   const words = ABOUT[lang];
   return (
-    <div className={ui.page}>
-      <Breadcrumb lang={lang} trail={[{ label: words.title }]} />
-      <h1>{words.title}</h1>
+    <TitledPage lang={lang} title={words.title}>
       <p className={styles.text}>{words.lead}</p>
       <States lang={lang} />
       <Section title={words.prediction}>
@@ -171,6 +168,6 @@ export default async function Page({ params }: PageProps<"/[lang]/about">) {
       <Limits lang={lang} />
       <Mistakes lang={lang} />
       <Licences lang={lang} />
-    </div>
+    </TitledPage>
   );
 }

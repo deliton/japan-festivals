@@ -39,6 +39,7 @@ interface Words {
   codeText: string;
   codeLink: string;
   codeLicence: string;
+  codeLicenceName: string;
   codeTerms: string;
   dataLicence: string;
   dataTerms: string;
@@ -93,6 +94,7 @@ export const ABOUT: Record<Lang, Words> = {
     codeText: "このサイトのコードは公開していて、どなたでも読めます。",
     codeLink: "GitHubで見る",
     codeLicence: "コードのライセンス",
+    codeLicenceName: "PolyForm Strict 1.0.0",
     codeTerms: "非営利の目的で動かすことができます。配布、変更、これをもとにした制作には許可が必要です。",
     dataLicence: "データのライセンス",
     dataTerms:
@@ -146,6 +148,7 @@ export const ABOUT: Record<Lang, Words> = {
     codeText: "The code of this site is public, and anyone can read it.",
     codeLink: "See it on GitHub",
     codeLicence: "Code licence",
+    codeLicenceName: "PolyForm Strict 1.0.0",
     codeTerms:
       "You may run it for noncommercial purposes. Distributing it, changing it or making new works from it needs permission.",
     dataLicence: "Data licence",

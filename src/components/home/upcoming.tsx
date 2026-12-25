@@ -21,7 +21,7 @@ async function loadNear(near: string): Promise<CardEvent[]> {
 function useNearby(near: string): Answer | null {
   const [answer, setAnswer] = useState<Answer | null>(null);
   useEffect(() => {
-    if (!near) return;
+    if (!near) return undefined;
     let current = true;
     loadNear(near).then(
       (events) => current && setAnswer({ near, events }),

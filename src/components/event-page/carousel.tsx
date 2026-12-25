@@ -90,7 +90,6 @@ export function Carousel({ slides, label, previous, next }: Props) {
         <ul
           ref={track}
           className={styles.track}
-          tabIndex={0}
           aria-label={label}
           onScroll={({ currentTarget }) => follow(currentTarget)}
         >

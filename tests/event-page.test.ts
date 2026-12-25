@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { areaCrumbs } from "@/components/event-page/area";
 import { isOver, plainWhen, posterParts, posterYear } from "@/components/event-page/dates";
-import { directionsUrl, factRows, unknownKeys, unknownText } from "@/components/event-page/facts";
+import { directionsUrl, factRows, isUnread, unknownKeys, unknownText } from "@/components/event-page/facts";
 import { pageDescription, pageTitle } from "@/components/event-page/meta";
 import { pastRows } from "@/components/event-page/past";
 import { needsCover, photoText, showsEvent, sourceSet } from "@/components/event-page/photos";
@@ -23,6 +23,7 @@ const WATATSUMI = 1205;
 const HANABI = 1423;
 const LUMINARIE = 1045;
 const NO_POSITION = 1193;
+const NO_READING = 1014;
 
 describe("the title and description", () => {
   it("name the town, the date and how sure it is", () => {
@@ -88,8 +89,10 @@ describe("the facts", () => {
       { key: "access", label: "Getting there", value: "駅から徒歩5分", lang: "ja", notes: ["Source: City"] },
     ]);
   });
+});
 
-  it("list as unknown only what is really empty", () => {
+describe("what is not known", () => {
+  it("lists only what is really empty", () => {
     const bare = detail(WATATSUMI);
     expect(unknownKeys(bare, TODAY)).toEqual(["announcement", "hours", "content", "stalls", "access", "official"]);
     const known = {
@@ -104,7 +107,17 @@ describe("the facts", () => {
     expect(unknownText(detail(HANABI), "ja", TODAY)).toMatch(/^日にち、打ち上げ時刻と時間、/);
   });
 
-  it("list past dates once, newest first, with what became of them", () => {
+  it("never asks for the reading of a park or a school", () => {
+    const { event } = detail(NO_READING);
+    expect(isUnread(event)).toBe(true);
+    expect(isUnread(detail(SHIOYA).event)).toBe(false);
+    expect(isUnread(detail(WATATSUMI).event)).toBe(false);
+    expect(isUnread({ ...event, reading: "てんぽうりんじ" })).toBe(false);
+  });
+});
+
+describe("the past dates", () => {
+  it("are listed once, newest first, with what became of them", () => {
     const base = detail(SHIOYA);
     const past: PageDetail["past"] = [
       { year: 2024, main_day: "2024-08-24", state: "held" },

@@ -63,6 +63,8 @@ What the last step decides for the next year:
 
 A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
 
+A festival held every second or third year has `every_years` in the collected file, and its next edition is counted from the last one known.
+
 Kept private: festivals marked doubtful, those that happened once, those whose place is not known, those with no date, rule or month, those last seen before 2024 without a page that states the rule, and those known only from sites in `scripts/collect/hosts.json`, whose terms nobody has read or which refuse copies. For a site that asks for links to its front page only, the link is the front page.
 
 `python3 scripts/collect/reduce.py 28 <private data>` brought the older study of Akashi and Kobe here. It is run once: a second run writes the festivals again as the study had them, without what the scheduled update changed since. When one of the sources of a festival may not be used, its past days leave with it, because the study does not say which page gave which day, and the state goes down to `uncertain` unless the city states the rule. A festival whose date rests on past days alone is then left out.

@@ -129,7 +129,7 @@ def interval(event: dict) -> int:
 
 
 def due_year(event: dict, evidence: Evidence) -> int:
-    last = max((edition.year for edition in evidence.dated), default=NEXT_YEAR - 1)
+    last = max((edition.year for edition in evidence.dated), default=NEXT_YEAR)
     while last < NEXT_YEAR:
         last += interval(event)
     return last
@@ -189,6 +189,6 @@ def reason_to_hold(event: dict, evidence: Evidence, found: Forecast, ended: set[
         ("its place is not known", event["place"]["name_ja"] == NOWHERE),
         ("no page that may be used", not evidence.urls),
         ("no date, rule or month", found.days is None and found.month is None and not evidence.dated),
-        ("last seen before 2024", 0 < last_year < OLD and not evidence.stated_by),
+        ("last seen before 2024", 0 < last_year <= OLD - interval(event) and not evidence.stated_by),
     )
     return next((reason for reason, holds in checks if holds), None)

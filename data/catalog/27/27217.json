@@ -103,23 +103,6 @@
    "wikidata": null
   },
   {
-   "id": 272170011,
-   "registry": null,
-   "name_ja": "ハートビュー（松原市人権交流センター）",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "27217",
-   "address_ja": null,
-   "town_ja": "南新町二丁目",
-   "town_en": "Minamishimmachi 2",
-   "lat": 34.572852,
-   "lon": 135.539072,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 272170013,
    "registry": null,
    "name_ja": "我堂八幡宮",
@@ -247,47 +230,6 @@
     {
      "source": "matsubara-city",
      "url": "https://www.city.matsubara.lg.jp/docs/2615393.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 272170003,
-   "place": 272170011,
-   "name_ja": "更池納涼盆踊り大会",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "bon_dance",
-   "rule": "M:8",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "odottar",
-     "url": "https://odottar.com/event/4684e59ad8",
      "checked_on": "2026-12-25"
     }
    ]

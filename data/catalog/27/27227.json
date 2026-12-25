@@ -375,23 +375,6 @@
    "wikidata": null
   },
   {
-   "id": 272270051,
-   "registry": null,
-   "name_ja": "御劔神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "27227",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 272270052,
    "registry": null,
    "name_ja": "河内永和駅前広場",
@@ -2222,52 +2205,6 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 272270046,
-   "place": 272270051,
-   "name_ja": "御劔神社 秋祭り奉納音頭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "秋祭り奉納音頭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "bon_dance",
-   "rule": "M:9",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 9,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "odottar",
-     "url": "https://odottar.com/en/area/osaka",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "odottar",
-     "url": "https://odottar.com/song/%E6%B1%9F%E5%B7%9E%E9%9F%B3%E9%A0%AD",
      "checked_on": "2026-12-25"
     }
    ]

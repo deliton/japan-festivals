@@ -70,22 +70,22 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | 56 | 大阪府警察 · Osaka Prefectural Police | Rule not read | not counted | Not contacted |
 | 57 | 富田林市ホームページ · City of Tondabayashi website | Rule not read | not counted | Not contacted |
 | 58 | 太子町ホームページ · Town of Taishi website | Rule not read | not counted | Not contacted |
-| 59 | 島本町ホームページ · Town of Shimamoto website | Rule not read | not counted | Not contacted |
-| 60 | 茨木市ホームページ · City of Ibaraki (Osaka) website | Rule not read | not counted | Not contacted |
-| 61 | 豊中市ホームページ · City of Toyonaka website | Rule not read | not counted | Not contacted |
+| 59 | 島本町ホームページ · Town of Shimamoto website | Reproduction needs permission | not counted | Not contacted |
+| 60 | 茨木市ホームページ · City of Ibaraki (Osaka) website | Reproduction needs permission | not counted | Not contacted |
+| 61 | 豊中市ホームページ · City of Toyonaka website | Reproduction needs permission | not counted | Not contacted |
 | 62 | 泉南市ホームページ · City of Sennan website | Rule not read | not counted | Not contacted |
 | 63 | 藤井寺市ホームページ · City of Fujiidera website | Rule not read | not counted | Not contacted |
-| 64 | 和泉市ホームページ · City of Izumi website | Rule not read | not counted | Not contacted |
-| 65 | 羽曳野市ホームページ · City of Habikino website | Rule not read | not counted | Not contacted |
-| 66 | 摂津市ホームページ · City of Settsu website | Rule not read | not counted | Not contacted |
+| 64 | 和泉市ホームページ · City of Izumi website | Reproduction needs permission | not counted | Not contacted |
+| 65 | 羽曳野市ホームページ · City of Habikino website | Reproduction needs permission | not counted | Not contacted |
+| 66 | 摂津市ホームページ · City of Settsu website | Reproduction needs permission | not counted | Not contacted |
 | 67 | 岬町ホームページ · Town of Misaki website | Rule not read | not counted | Not contacted |
-| 68 | 大阪狭山市ホームページ · City of Osakasayama website | Rule not read | not counted | Not contacted |
-| 69 | 門真市ホームページ · City of Kadoma website | Rule not read | not counted | Not contacted |
+| 68 | 大阪狭山市ホームページ · City of Osakasayama website | Reproduction needs permission | not counted | Not contacted |
+| 69 | 門真市ホームページ · City of Kadoma website | Reuse within copyright law, source named | not counted | Not contacted |
 | 70 | 寝屋川市ホームページ · City of Neyagawa website | Rule not read | not counted | Not contacted |
 | 71 | 泉大津市ホームページ · City of Izumiotsu website | Rule not read | not counted | Not contacted |
-| 72 | 忠岡町ホームページ · Town of Tadaoka website | Rule not read | not counted | Not contacted |
-| 73 | 阪南市ホームページ · City of Hannan website | Rule not read | not counted | Not contacted |
-| 74 | 高石市ホームページ · City of Takaishi website | Rule not read | not counted | Not contacted |
+| 72 | 忠岡町ホームページ · Town of Tadaoka website | Reproduction needs permission | not counted | Not contacted |
+| 73 | 阪南市ホームページ · City of Hannan website | Reproduction needs permission | not counted | Not contacted |
+| 74 | 高石市ホームページ · City of Takaishi website | Reproduction needs permission | not counted | Not contacted |
 | 75 | 四條畷市ホームページ · City of Shijonawate website | Rule not read | not counted | Not contacted |
 | 76 | 河内長野市ホームページ · City of Kawachinagano website | Rule not read | not counted | Not contacted |
 | 77 | 松原市ホームページ · City of Matsubara website | Rule not read | not counted | Not contacted |
@@ -120,7 +120,7 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | 106 | 道明寺天満宮 · Domyoji Tenmangu Shrine | Rule not read | not counted | Not contacted |
 | 107 | 石切劔箭神社 · Ishikiri Tsurugiya Shrine | Rule not read | not counted | Not contacted |
 | 108 | 阿部野神社 · Abeno Shrine | Rule not read | not counted | Not contacted |
-| 109 | 阿倍王子神社 · Abe Oji Shrine | Rule not read | not counted | Not contacted |
+| 109 | 阿倍王子神社 · Abe Oji Shrine | Reproduction needs permission | not counted | Not contacted |
 | 110 | 服部天神宮 · Hattori Tenjingu Shrine | Rule not read | not counted | Not contacted |
 | 111 | 豊中稲荷神社 · Toyonaka Inari Shrine | Rule not read | not counted | Not contacted |
 | 112 | 茨木神社 · Ibaraki Shrine | Rule not read | not counted | Not contacted |
@@ -134,7 +134,7 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | 120 | 四條畷神社 · Shijonawate Shrine | Rule not read | not counted | Not contacted |
 | 121 | 福島天満宮 · Fukushima Tenmangu Shrine | Rule not read | not counted | Not contacted |
 | 122 | 諏訪神社（城東区） · Suwa Shrine, Joto | Rule not read | not counted | Not contacted |
-| 123 | 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society | Rule not read | not counted | Not contacted |
+| 123 | 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society | Reproduction needs permission | not counted | Not contacted |
 | 124 | なにわ淀川花火大会 · Naniwa Yodogawa Fireworks Festival | Rule not read | not counted | Not contacted |
 | 125 | 高石超花火実行委員会 · Takaishi Cho Hanabi committee | Rule not read | not counted | Not contacted |
 | 126 | 照らせ！ひがよど祭り · Higayodo Matsuri committee | Rule not read | not counted | Not contacted |
@@ -667,7 +667,7 @@ Official websites whose words or photos are closed.
 #### 59. 島本町ホームページ · Town of Shimamoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.town.shimamoto.lg.jp/site/userguide/1984.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -675,7 +675,7 @@ Official websites whose words or photos are closed.
 #### 60. 茨木市ホームページ · City of Ibaraki (Osaka) website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.ibaraki.osaka.jp/aboutsite/copyright.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -683,7 +683,7 @@ Official websites whose words or photos are closed.
 #### 61. 豊中市ホームページ · City of Toyonaka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.toyonaka.osaka.jp/aboutweb/link.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -707,7 +707,7 @@ Official websites whose words or photos are closed.
 #### 64. 和泉市ホームページ · City of Izumi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.osaka-izumi.lg.jp/copyright.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -715,7 +715,7 @@ Official websites whose words or photos are closed.
 #### 65. 羽曳野市ホームページ · City of Habikino website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/other/copyright.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -723,7 +723,7 @@ Official websites whose words or photos are closed.
 #### 66. 摂津市ホームページ · City of Settsu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.settsu.osaka.jp/soshiki/shichoukoushitsu/kouhouka/homepage/6297.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -739,7 +739,7 @@ Official websites whose words or photos are closed.
 #### 68. 大阪狭山市ホームページ · City of Osakasayama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.osakasayama.osaka.jp/copyright_disclaimer.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -747,7 +747,7 @@ Official websites whose words or photos are closed.
 #### 69. 門真市ホームページ · City of Kadoma website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Its content may be quoted or copied where copyright law allows it, when the source is named. Anything beyond that has to be asked. ([page read](https://www.city.kadoma.osaka.jp/3969.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -771,7 +771,7 @@ Official websites whose words or photos are closed.
 #### 72. 忠岡町ホームページ · Town of Tadaoka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.town.tadaoka.osaka.jp/about_tadaoka.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -779,7 +779,7 @@ Official websites whose words or photos are closed.
 #### 73. 阪南市ホームページ · City of Hannan website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.hannan.lg.jp/about.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -787,7 +787,7 @@ Official websites whose words or photos are closed.
 #### 74. 高石市ホームページ · City of Takaishi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.takaishi.lg.jp/copyright.html) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -1080,7 +1080,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 #### 109. 阿倍王子神社 · Abe Oji Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://abeoujijinjya.jp/event/) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -1192,7 +1192,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 #### 123. 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
-- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://sakuranomiya-danjiri.com/?page_id=20) on 25 December 2026)
 - **Where to ask:** Not looked up yet
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted

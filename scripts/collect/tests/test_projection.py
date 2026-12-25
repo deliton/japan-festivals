@@ -56,8 +56,9 @@ class StateTests(unittest.TestCase):
         self.assertEqual((row["year"], row["month"], row["state"]), (2028, 11, "month_only"))
         row, _ = next_year(every_years=2, rule="SAT:11:1", dates=[held("2024-11-02"), held("2026-11-07")])
         self.assertEqual((row["start"], row["state"]), ("2028-11-04", "expected"))
-        row, _ = next_year(every_years=2, dates=[held("2025-11-08")])
-        self.assertEqual(row["year"], 2027)
+        for dates in ([held("2025-11-08")], []):
+            self.assertEqual(next_year(every_years=2, rule="SAT:11:2", dates=dates)[0]["year"], 2027)
+        self.assertIsNone(reason(every_years=4, rule="SAT:11:1", dates=[held("2022-11-05")]))
 
     def test_an_edition_called_off_is_not_confirmed(self):
         day = {"start": "2027-01-09", "end": "2027-01-11", "url": CITY, "state": "cancelled"}

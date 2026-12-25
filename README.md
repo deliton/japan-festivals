@@ -109,7 +109,7 @@ No image file is in this repository: the pages load them from Wikimedia Commons.
 
 ## Keeping the dates right
 
-`.github/workflows/dates.yml` runs on Mondays and Thursdays at 06:17 in Japan, and by hand. It uses no language model, no key and no paid service.
+`.github/workflows/dates.yml` runs on Mondays and Thursdays at 06:17 in Japan, and by hand, then also with every page instead of the ones that are due. It uses no language model, no key and no paid service.
 
 1. **What is due.** A predicted date is checked every two weeks in the 60 days before it and every 6 days in the last two weeks. A confirmed one is checked again in the last two weeks, in case it is cancelled. A festival with only a month is checked from three months before. Everything else is checked twice a year. The closest festivals come first, and after 30 minutes the rest waits for the next run.
 2. **Reading.** Only pages listed in the festival's `sources` or in `data/links/`, and never one of a source marked `not_allowed`. The reader follows robots.txt and asks each site at most once a second. A page with an open licence is kept between runs, so an unchanged one is not downloaded again. No copy is kept of a `facts_only` page: a run takes only the date from it.

@@ -77,9 +77,10 @@ class RefreshCase(unittest.TestCase):
                 event["sources"].append({"source": source, "url": self.site.url(path), "checked_on": "2026-12-25"})
         self.calendar.save()
 
-    def look(self, today: str) -> dict:
+    def look(self, today: str, everything: bool = False) -> dict:
         options = argparse.Namespace(
             today=today,
+            everything=everything,
             edition="open",
             cache=self.root / "cache",
             observations=self.root / "observations.json",

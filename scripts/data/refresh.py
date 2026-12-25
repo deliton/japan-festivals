@@ -126,7 +126,7 @@ def look_command(
     today = today_of(options)
     pages = pages or Pages(options.cache)
     add_following(calendar.events, today)
-    given = look(calendar, sources, pages, today) | {"answered": []}
+    given = look(calendar, sources, pages, today, options.everything) | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     items, checked = told(report), checked_days(Calendar(calendar.data), today)
     doubts = still_open(tree.read_json(options.cache / DOUBTS, {}), report, given, checked)
@@ -171,6 +171,7 @@ def main() -> None:
     parser.add_argument("command", choices=("look", "apply"))
     parser.add_argument("--edition", choices=("open", "full"), default="open")
     parser.add_argument("--today")
+    parser.add_argument("--everything", action="store_true")
     parser.add_argument("--observations", type=Path, default=ROOT / "build/refresh/observations.json")
     parser.add_argument("--cache", type=Path, default=ROOT / "build/refresh/cache")
     parser.add_argument("--report", type=Path, default=ROOT / "build/refresh")

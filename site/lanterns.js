@@ -3,7 +3,7 @@ const DAYS=[0,0,0,0,0,0,0,1,1,1,8,1,0,4,3,12,19,14,2,1,2,10,0,2,1,7,0,0,0,0,0,1,
 const START=Date.UTC(2026,11,25);
 const level=n=>n===0?0:n<3?1:n<7?2:n<15?3:4;
 const NIGHT=[
- {a:'#c08d68',b:'#86594c',c:'#3d2a42',g:.1},
+ {a:'#d9a67c',b:'#9a6650',c:'#47303f',g:.14},
  {a:'#ffcf8a',b:'#d9793f',c:'#7c3020',g:.28},
  {a:'#ffe3a6',b:'#f19348',c:'#a83f1e',g:.5},
  {a:'#fff0c4',b:'#ffa552',c:'#c94c20',g:.75},
@@ -34,10 +34,21 @@ window.Lanterns=function(cv,o={}){
  let W,H,dpr;const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr};size();addEventListener('resize',size);
  const weeks=Math.floor(DAYS.length/7);let cam=0,born=performance.now();
  const still=o.still||matchMedia('(prefers-reduced-motion:reduce)').matches;
- let show=null;if(dark&&window.Hanabi&&o.fire!==false){const vy=()=>H*(o.vy||.6);const mk=()=>{const r=Math.min(W*.34,H*.32);return new Hanabi.Show({spots:[{x:W*.12,y:H*.37,radius:r},{x:W*.88,y:H*.36,radius:r*1.05},{x:W*.25,y:H*.45,radius:r*.7},{x:W*.76,y:H*.46,radius:r*.7},{x:W*.95,y:H*.25,radius:r*.8},{x:W*.04,y:H*.27,radius:r*.8}],floor:vy()},[],{from:-3,launches:14,rest:.4})};show=mk();addEventListener('resize',()=>show=mk())}
+ const fire=dark&&o.fire!==false;
+ const SKY=[[.115,.45,.3,'255,196,92',0],[.885,.42,.33,'255,120,104',1.1],[.36,.13,.17,'150,196,255',2.3],[.94,.2,.22,'255,214,140',3.2],[.66,.11,.18,'255,150,190',.5],[.05,.2,.22,'126,226,205',4]];
+ const rnd=(a,b)=>{const v=Math.sin(a*127.1+b*311.7)*43758.5453;return v-Math.floor(v)};
+ function boom(px,py,R,rgb,age,seed){
+  if(age<0){const u=1+age/.9;if(u<0)return;const y=H*(o.vy||.6)+(py-H*(o.vy||.6))*(1-(1-u)*(1-u));const g=x.createLinearGradient(px,y,px,y+R*.35);g.addColorStop(0,`rgba(${rgb},.9)`);g.addColorStop(1,`rgba(${rgb},0)`);x.strokeStyle=g;x.lineWidth=Math.max(1.2,R*.01);x.beginPath();x.moveTo(px,y);x.lineTo(px+R*.01,y+R*.35);x.stroke();return}
+  const L=3;if(age>L)return;const ease=v=>1-Math.pow(1-Math.min(1,v),3.2),fall=v=>R*.055*v*v,fade=Math.max(0,1-Math.pow(age/L,2.2));
+  const gl=x.createRadialGradient(px,py,0,px,py,R*1.25);gl.addColorStop(0,`rgba(${rgb},${.3*Math.exp(-age*1.3)+.05*fade})`);gl.addColorStop(1,`rgba(${rgb},0)`);x.fillStyle=gl;x.fillRect(px-R*1.3,py-R*1.3,R*2.6,R*2.6);
+  for(let ring=0;ring<3;ring++){const n=[46,30,16][ring],k=[1,.68,.36][ring],c=ring===2?'255,248,230':rgb;
+   for(let i=0;i<n;i++){const A=(i+rnd(seed+ring,i)*.55)/n*6.283,v=R*k*(.9+.16*rnd(i,seed+ring*7));
+    for(let j=0;j<9;j++){const q=age-j*.055*(1+age*.5);if(q<=0)break;const d=v*ease(q*.62),X=px+Math.cos(A)*d,Y=py+Math.sin(A)*d+fall(q),tw=j===0?1:(.75*(1-j/9)),fl=age>1.5?.55+.45*Math.sin(age*26+i*9+j):1;
+     x.fillStyle=`rgba(${j===0&&age<1.4?'255,250,235':c},${fade*tw*fl})`;x.beginPath();x.arc(X,Y,Math.max(.7,R*.0105*(1-j*.07)*(j===0?1.25:1)),0,7);x.fill()}}}}
+ function sky(t){x.save();x.globalCompositeOperation='lighter';SKY.forEach(([a,b,r,c,d],i)=>{const P=5.4,u=t+3.4-d,n=Math.floor(u/P);boom(W*(a+(rnd(i,n)-.5)*.05),H*b,Math.min(W*.42,H*r*.95),c,u-n*P-.9,i*17+n)});x.restore()}
  function frame(now){const t=(still?+(Q.get('st')||6):(now-born)/1000);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
   if(dark){const g=x.createRadialGradient(W/2,H*(o.vy||.6),0,W/2,H*(o.vy||.6),W*.42);g.addColorStop(0,'rgba(255,140,60,.34)');g.addColorStop(.4,'rgba(220,80,50,.12)');g.addColorStop(1,'rgba(200,60,60,0)');x.save();x.translate(0,H*(o.vy||.6)*.5);x.scale(1,.5);x.fillStyle=g;x.fillRect(0,-H,W,H*4);x.restore()}
-  if(show){Hanabi.drawHanabi(x,show.at(t),t)}
+  if(fire)sky(t)
   const z0=3.6,s0=Math.min(W/6.9,H*.3),f=s0*z0,vy=H*(o.vy||.6),top=-(vy-H*(o.top||.15))/s0,cx=W*(o.cx||.5),gap=1.12;
   for(let k=weeks-1;k>=0;k--){const z=z0+k*gap-cam;if(z<.9)continue;const s=f/z,fade=Math.min(1,(z-.9)/.5),far=Math.max(0,1-k*.0);
    const sway=still?0:Math.sin(t*.55+k*.9)*.05;const P=i=>{const u=(i-3)/3.35;return[cx+(u*3.12+sway)*s,vy+(top+.36*(1-u*u))*s]};

@@ -1,32 +1,59 @@
+import { ahead } from "@/app/_data/landing";
 import type { Lang } from "@/lib/dates";
+import type { ShotName } from "../landing/shots";
 import { Icon } from "../ui/icon";
 import { HOME } from "./copy";
 import styles from "./hero.module.css";
 import { NearMe } from "./near-me";
+import { opening, slideOf } from "./slides";
+import { Stage } from "./stage";
 
-export function Hero({ lang }: { lang: Lang }) {
+const DAY: readonly ShotName[] = ["horikawa", "planting", "hirano", "boats", "castle"];
+const NIGHT: readonly ShotName[] = ["imamiya", "nankinmachi", "boats", "kishiwada", "yodogawa"];
+
+export const HERO_SHOTS: readonly ShotName[] = [...DAY, ...NIGHT];
+
+function Find({ lang }: { lang: Lang }) {
   const words = HOME[lang];
   return (
-    <div className={styles.hero}>
-      <img src="/art/night-town.svg" alt="" width={1600} height={480} className={styles.town} fetchPriority="high" />
-      <div className={styles.inner}>
-        <h1>{words.title}</h1>
-        <p>{words.lead}</p>
-        <form action={`/${lang}/list`} role="search" className={styles.search}>
-          <label>
-            <Icon name="search" />
-            <input
-              type="search"
-              name="q"
-              aria-label={words.search}
-              placeholder={words.searchHint}
-              autoComplete="off"
-              enterKeyHint="search"
-            />
-          </label>
-          <NearMe lang={lang} />
-        </form>
-      </div>
+    <div className={styles.find}>
+      <h1>
+        {words.headline.map((line) => (
+          <span key={line}>
+            {line}
+            {lang === "en" && " "}
+          </span>
+        ))}
+      </h1>
+      <p className={styles.lead}>{words.lead}</p>
+      <form action={`/${lang}/list`} role="search" className={styles.search}>
+        <label>
+          <Icon name="search" />
+          <input
+            type="search"
+            name="q"
+            aria-label={words.search}
+            placeholder={words.searchHint}
+            autoComplete="off"
+            enterKeyHint="search"
+          />
+        </label>
+        <NearMe lang={lang} />
+      </form>
+    </div>
+  );
+}
+
+export function Hero({ lang, today }: { lang: Lang; today: string }) {
+  const day = ahead(DAY, today);
+  const night = ahead(NIGHT, today);
+  const slides = (shown: typeof day) => shown.map((each) => slideOf(each, lang, today));
+  return (
+    <div className={styles.hero} data-night="">
+      <div className={styles.shade} />
+      <Find lang={lang} />
+      <Stage lang={lang} theme="day" slides={slides(day)} start={opening(day, undefined, today)} />
+      <Stage lang={lang} theme="night" slides={slides(night)} start={opening(night, "yodogawa", today)} />
     </div>
   );
 }

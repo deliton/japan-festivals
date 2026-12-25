@@ -1,33 +1,112 @@
 .caption {
-  min-height: 2.75rem;
+  min-height: 3.25rem;
+  margin-top: -0.5rem;
+  color: var(--muted);
 }
 
-.cards ul {
-  grid-auto-rows: 11.75rem;
+.rows {
+  min-height: calc(7 * 7.25rem);
+  border-top: 3px solid var(--ink);
 }
 
-.cards:lang(en) ul {
-  grid-auto-rows: 13.25rem;
-}
-
-.cards li:nth-child(n + 7) {
-  display: none;
-}
-
-.cards[aria-busy="true"] {
+.rows[aria-busy="true"] {
   opacity: 0.45;
 }
 
-@media (min-width: 48rem) {
+.rows a {
+  display: grid;
+  grid-template-columns: 6.75rem minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  gap: 0.375rem 1rem;
+  min-height: 7.25rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.rows a > span:first-child {
+  grid-row: 1 / 3;
+  color: var(--matsuri);
+  font-size: 2.875rem;
+}
+
+.rows:lang(en) a > span:first-child {
+  font-size: 2.375rem;
+}
+
+.rows a > span:last-child {
+  grid-column: 2;
+  justify-self: start;
+}
+
+.rows a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.name strong {
+  display: -webkit-box;
+  overflow: hidden;
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 900;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.name > span {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.when {
+  display: none;
+}
+
+@media (min-width: 60rem) {
   .caption {
-    min-height: 1.375rem;
+    min-height: 2rem;
   }
 
-  .cards li:nth-child(n + 7) {
-    display: list-item;
+  .rows a {
+    grid-template-columns: 13rem minmax(0, 1fr) 16rem 9rem;
+    gap: 1.5rem;
+    min-height: 7.25rem;
   }
 
-  .cards ul {
-    grid-auto-flow: dense;
+  .rows a > span:first-child {
+    grid-row: auto;
+    font-size: 4.25rem;
+  }
+
+  .rows:lang(en) a > span:first-child {
+    font-size: 3.5rem;
+  }
+
+  .rows a > span:last-child {
+    grid-column: auto;
+    justify-self: end;
+  }
+
+  .name strong {
+    font-size: 1.5rem;
+  }
+
+  .when {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9375rem;
   }
 }

@@ -1,82 +1,113 @@
 import type { Lang } from "@/lib/dates";
 
-export const HOME: Record<
-  Lang,
-  {
-    title: string;
-    lead: string;
-    search: string;
-    searchHint: string;
-    go: string;
-    here: string;
-    locating: string;
-    denied: string;
-    coming: string;
-    all: string;
-    nationwide: string;
-    nearby: (places: string) => string;
-    noneNearby: string;
-    failed: string;
-    calendar: (month: number) => string;
-    wholeCalendar: string;
-    areas: string;
-    allAreas: string;
-    states: string;
-    about: string;
-    app: string;
-    appMore: string;
-    empty: string;
-  }
-> = {
+interface HomeCopy {
+  title: string;
+  headline: readonly [string, string];
+  lead: string;
+  matsuri: string;
+  fireworks: string;
+  photo: string;
+  pause: string;
+  play: string;
+  search: string;
+  searchHint: string;
+  here: string;
+  locating: string;
+  denied: string;
+  coming: string;
+  all: string;
+  nationwide: string;
+  nearby: (places: string) => string;
+  noneNearby: string;
+  failed: string;
+  year: string;
+  wholeCalendar: string;
+  calendar: (month: number) => string;
+  largeCalendar: string;
+  areas: string;
+  allAreas: string;
+  growing: string;
+  sure: string;
+  about: string;
+  app: string;
+  appMore: string;
+  appTitle: string;
+  appText: string;
+  empty: string;
+}
+
+const MONTHS = "January February March April May June July August September October November December".split(" ");
+
+export const HOME: Record<Lang, HomeCopy> = {
   ja: {
     title: "近くの祭りと花火が見つかる",
-    lead: "近所の秋祭りから全国の花火大会まで。その日付がどのくらい確かかも、あわせて分かります。",
+    headline: ["近くの祭りと花火を、", "見のがさない。"],
+    lead: "近所の秋祭りから、町じゅうが見上げる花火まで。いつ、どこであるかを、日付の確かさといっしょに探せます。",
+    matsuri: "祭り",
+    fireworks: "花火",
+    photo: "写真：",
+    pause: "写真の切り替えを止める",
+    play: "写真を順に切り替える",
     search: "祭りや市区町村で探す",
     searchHint: "市区町村・祭り",
-    go: "探す",
     here: "現在地",
     locating: "確認中",
     denied: "現在地を使えませんでした。市区町村の名前で探せます。",
-    coming: "これからの予定",
+    coming: "近い日から、見に行ける祭り",
     all: "一覧を見る",
-    nationwide: "掲載中の地域の予定",
-    nearby: (places) => `おすすめ順・${places}`,
+    nationwide: "掲載中の地域の予定です。「現在地」を押すと、近くの予定に変わります。",
+    nearby: (places) => `${places}の近くの予定`,
     noneNearby: "設定した場所の近くには、まだ掲載中の予定がありません。掲載中の地域の予定を表示しています。",
     failed: "近くの予定を読み込めませんでした。掲載中の地域の予定を表示しています。",
-    calendar: (month) => `${month}月のカレンダー`,
-    wholeCalendar: "大きく見る",
+    year: "冬のえびすから、秋のだんじりまで",
+    wholeCalendar: "カレンダーで見る",
+    calendar: (month) => `${month}月は、この日がにぎやか`,
+    largeCalendar: "大きく見る",
     areas: "地域から探す",
     allAreas: "47都道府県を見る",
-    states: "日付には、どのくらい確かかを必ず表示します。",
-    about: "データについて",
+    growing: "大阪と兵庫から始めて、地域を少しずつ増やしています。",
+    sure: "その日付、どのくらい確か？",
+    about: "日付の調べ方",
     app: "iPhoneアプリは準備中です",
     appMore: "アプリについて",
+    appTitle: "祭りを、ポケットに。",
+    appText: "圏外でも開けるiPhoneアプリを準備しています。家のまわりの祭りを、カレンダーと地図で見わたせます。",
     empty: "これからの予定はまだ掲載していません。",
   },
   en: {
     title: "Find matsuri and fireworks near you",
-    lead: "From the shrine festival down the road to the big summer fireworks, with how sure each date is.",
+    headline: ["Don’t miss the matsuri", "and fireworks near you."],
+    lead: "From the shrine festival down the road to the fireworks a whole town looks up at: find the day and the place, and see how sure the date is.",
+    matsuri: "Matsuri",
+    fireworks: "Fireworks",
+    photo: "Photo: ",
+    pause: "Stop changing the photo",
+    play: "Change the photo in turn",
     search: "Search a festival or city",
     searchHint: "City or festival",
-    go: "Search",
     here: "Near me",
     locating: "Checking",
     denied: "We could not use your location. You can search by city instead.",
-    coming: "Coming up",
+    coming: "Coming up, soonest first",
     all: "See the list",
-    nationwide: "In the areas covered so far",
-    nearby: (places) => `Best matches · ${places}`,
+    nationwide: "In the areas covered so far. Press “Near me” to see what is close to you.",
+    nearby: (places) => `Near ${places}`,
     noneNearby: "Nothing is listed near your places yet. These are from the areas covered so far.",
     failed: "Events near you could not be loaded. These are from the areas covered so far.",
-    calendar: (month) =>
-      `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][month - 1]} calendar`,
-    wholeCalendar: "Full calendar",
+    year: "From winter Ebisu to autumn floats",
+    wholeCalendar: "Open the calendar",
+    calendar: (month) => `The busy days of ${MONTHS[month - 1]}`,
+    largeCalendar: "Full calendar",
     areas: "Browse by area",
     allAreas: "All 47 prefectures",
-    states: "Every date says how sure it is.",
-    about: "About the data",
+    growing: "We started with Osaka and Hyogo, and are adding areas little by little.",
+    sure: "How sure is that date?",
+    about: "How we check dates",
     app: "The iPhone app is on its way",
     appMore: "About the app",
+    appTitle: "Festivals in your pocket.",
+    appText:
+      "We are making an iPhone app that works with no signal, with the festivals around your home on a calendar and a map.",
     empty: "No upcoming events are listed yet.",
   },
 };

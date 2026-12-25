@@ -87,10 +87,13 @@ def recent(years: set[int]) -> str:
     return "matched_recent_year" if years and max(years) >= RECENT else "unchecked"
 
 
+def still_held(evidence: Evidence) -> str:
+    return "expected" if (evidence.last_year or OLD) >= OLD else "uncertain"
+
+
 def agreed(code: str, days: tuple[date, date], evidence: Evidence, fits: set[int]) -> Forecast:
     if evidence.stated_by:
-        seen = evidence.last_year or OLD
-        return Forecast(code, voice(evidence), recent(fits), "expected" if seen >= OLD else "uncertain", days)
+        return Forecast(code, voice(evidence), recent(fits), still_held(evidence), days)
     other = other_reading(code, evidence, days[0].year) if fits else None
     if other:
         return Forecast(code, "past_dates", "unstable", "uncertain", days, other_days=other)

@@ -57,7 +57,7 @@ What the last step decides for the next year:
 | --- | --- |
 | `confirmed` | An organiser or a city hall published that day |
 | `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
-| `uncertain` | Only an encyclopedia or a registry gives it, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
+| `uncertain` | Only an encyclopedia or a registry gives it, the rule is stated and nobody saw an edition since 2023, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
 | `month_only` | One year is known, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
 | `cancelled` | An organiser or a city hall called the edition off |
 

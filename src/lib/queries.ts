@@ -1,7 +1,7 @@
 import type { DatabaseSync } from "node:sqlite";
 import { clauseOf, type Filters, SUMMARY } from "./clauses";
 import { all, first } from "./db";
-import { calendar, evidence, images, texts } from "./parts";
+import { calendar, evidence, festivalKind, images, placeTexts, texts } from "./parts";
 import type { Addressed } from "./site";
 import type { EventDetail, EventSummary } from "./types";
 
@@ -54,6 +54,8 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
     ...calendar(db, id),
     ...evidence(db, id),
     texts: texts(db, id),
+    place_texts: placeTexts(db, event.place_id),
+    kind: festivalKind(db, id),
     images: images(db, id, event.motif),
   };
 }

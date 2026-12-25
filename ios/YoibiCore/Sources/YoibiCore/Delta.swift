@@ -78,6 +78,7 @@ enum ContentHash {
         "past_date", "event_source",
         "image", "event_image", "platinum_criterion",
     ]
+    static let changeable = tables + ["place_text", "kind_text"]
 
     static func of(_ url: URL) throws -> String {
         try of(SQLiteDatabase(url: url))
@@ -117,7 +118,7 @@ enum DeltaApplier {
         do {
             let old = try touched(by: delta, connection)
             for id in old { try SearchIndex.remove(id, connection) }
-            for table in ContentHash.tables {
+            for table in ContentHash.changeable {
                 if let change = delta.tables[table] { try write(change, to: table, connection) }
             }
             for id in old.union(try touched(by: delta, connection)) { try SearchIndex.add(id, connection) }
@@ -139,7 +140,7 @@ enum DeltaApplier {
             throw DeltaError.otherSchema
         }
         guard meta["content_sha256"] == delta.fromHash else { throw DeltaError.otherVersion }
-        if let unknown = delta.tables.keys.sorted().first(where: { !ContentHash.tables.contains($0) }) {
+        if let unknown = delta.tables.keys.sorted().first(where: { !ContentHash.changeable.contains($0) }) {
             throw DeltaError.unknownTable(unknown)
         }
     }

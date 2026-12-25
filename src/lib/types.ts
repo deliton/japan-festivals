@@ -121,7 +121,24 @@ export interface TextOrigin {
   licence_url: string | null;
 }
 
-export type EventText = TextOrigin & { about: string | null; history: string | null };
+export type EventText = TextOrigin & { about: string | null; history: string | null; sources?: TextSource[] };
+
+export interface TextSource {
+  name: string;
+  title: string | null;
+  url: string;
+  revision: string | null;
+}
+
+export type SourcedText = Omit<TextOrigin, "history_subject" | "licence_url"> &
+  Pick<EventText, "about" | "history"> & { sources: TextSource[] };
+
+export interface FestivalKind {
+  id: string;
+  name_ja: string;
+  name_en: string;
+  texts: SourcedText[];
+}
 
 export interface EventDetail {
   event: EventSummary;
@@ -137,6 +154,8 @@ export interface EventDetail {
     checked_on: string;
   }[];
   texts: EventText[];
+  place_texts: SourcedText[];
+  kind: FestivalKind | null;
   facts: { key: string; value_ja: string; value_en: string | null; source_ja: string; source_en: string }[];
   images: EventImage[];
   platinum: { criterion: string; statement_ja: string; statement_en: string; source_url: string; checked_on: string }[];

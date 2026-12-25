@@ -30,6 +30,7 @@ def second(catalog: dict) -> dict:
         }
     ]
     event_named(changed, "真陽盆おどり大会")["occurrences"][0]["state"] = "cancelled"
+    changed["kinds"]["bon_dance"]["ja"]["about"] = "見本：新しい説明です。"
     return changed
 
 
@@ -47,6 +48,9 @@ def third(catalog: dict) -> dict:
         "address": {"ja": "試験花火大会", "en": "test-fireworks", "old": []},
     }
     changed["events"].append(added)
+    changed["kinds"].pop("fireworks")
+    for place in changed["places"]:
+        place["story"] = None
     return changed
 
 

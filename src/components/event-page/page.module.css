@@ -89,6 +89,12 @@
   overflow-wrap: anywhere;
 }
 
+.basedOn {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+
 .ask {
   display: flex;
   flex-direction: column;

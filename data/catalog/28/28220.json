@@ -1,0 +1,995 @@
+{
+ "places": [
+  {
+   "id": 282200001,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": "すみよしじんじゃ",
+   "name_en": "Sumiyoshi Shrine",
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "北条町北条",
+   "town_en": "Hojocho Hojo",
+   "lat": 34.935116,
+   "lon": 134.828607,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11381861"
+  },
+  {
+   "id": 282200002,
+   "registry": null,
+   "name_ja": "加西市役所駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "北条町横尾",
+   "town_en": "Hojocho Yoko",
+   "lat": 34.929792,
+   "lon": 134.838084,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200003,
+   "registry": null,
+   "name_ja": "東光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "上万願寺町",
+   "town_en": "Kamimanganjicho",
+   "lat": 35.002175,
+   "lon": 134.843071,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200004,
+   "registry": null,
+   "name_ja": "五百羅漢",
+   "name_reading": null,
+   "name_en": "Rakan-ji Temple (Kasai)",
+   "kind": "temple",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "北条町北条",
+   "town_en": "Hojocho Hojo",
+   "lat": 34.937033,
+   "lon": 134.829328,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11608594"
+  },
+  {
+   "id": 282200005,
+   "registry": null,
+   "name_ja": "古法華寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "西長町",
+   "town_en": "Nishiosacho",
+   "lat": 34.889979,
+   "lon": 134.822142,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200006,
+   "registry": null,
+   "name_ja": "乎疑原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282200007,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "池上町",
+   "town_en": "Ikegamicho",
+   "lat": 34.940043,
+   "lon": 134.883967,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200008,
+   "registry": null,
+   "name_ja": "石部神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "上野町",
+   "town_en": "Uenocho",
+   "lat": 34.951282,
+   "lon": 134.858976,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200009,
+   "registry": null,
+   "name_ja": "高峯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "畑町",
+   "town_en": "Hatacho",
+   "lat": 34.955416,
+   "lon": 134.810644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200010,
+   "registry": null,
+   "name_ja": "八王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282200011,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "網引町",
+   "town_en": "Abikicho",
+   "lat": 34.85506,
+   "lon": 134.879715,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200012,
+   "registry": null,
+   "name_ja": "北条旧市街地 本町通・御旅町通",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "北条町北条",
+   "town_en": "Hojocho Hojo",
+   "lat": 34.93311,
+   "lon": 134.828673,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282200014,
+   "registry": null,
+   "name_ja": "酒見寺",
+   "name_reading": null,
+   "name_en": "Sagami-ji Temple",
+   "kind": "temple",
+   "municipality": "28220",
+   "address_ja": null,
+   "town_ja": "北条町北条",
+   "town_en": "Hojocho Hojo",
+   "lat": 34.9357,
+   "lon": 134.829592,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3137229"
+  }
+ ],
+ "events": [
+  {
+   "id": 282200001,
+   "place": 282200001,
+   "name_ja": "北条節句祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kanko-kasai.com/sekku-2026/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/sekku-2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/sesekku-2025/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/5kasaisi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/住吉神社_(加西市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200002,
+   "place": 282200002,
+   "name_ja": "加西サイサイまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kasai.hyogo.jp/site/bunka03/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "W:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-08-07",
+     "alternative_end": "2027-08-08",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kasai-city",
+     "url": "https://www.city.kasai.hyogo.jp/site/bunka03/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/spot/fes/kasai_saisai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-city",
+     "url": "https://www.city.kasai.hyogo.jp/uploaded/attachment/30284.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200003,
+   "place": 282200003,
+   "name_ja": "東光寺 田遊び・鬼会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "田遊び・鬼会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:1:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-01-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/261225/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/5kasaisi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-city",
+     "url": "https://www.city.kasai.hyogo.jp/uploaded/attachment/28060.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200004,
+   "place": 282200004,
+   "name_ja": "五百羅漢 千灯会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "千灯会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/spot/fes/gohyakurakan/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200005,
+   "place": 282200005,
+   "name_ja": "古法華寺 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/spot/fes/furuhokke/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200006,
+   "place": 282200006,
+   "name_ja": "乎疑原神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-25",
+     "end": "2027-03-25",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200007,
+   "place": 282200007,
+   "name_ja": "日吉神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/spot/fes/hiyoshi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/5kasaisi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200008,
+   "place": 282200007,
+   "name_ja": "日吉神社 お田植祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お田植祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/spot/fes/hiyoshi/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200009,
+   "place": 282200008,
+   "name_ja": "石部神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/5kasaisi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200010,
+   "place": 282200009,
+   "name_ja": "高峯神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/5kasaisi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200011,
+   "place": 282200010,
+   "name_ja": "八王子神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/genre/fes/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200012,
+   "place": 282200011,
+   "name_ja": "八幡神社 獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 3,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-tourism",
+     "url": "https://kanko-kasai.com/spot/fes/yahata/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200013,
+   "place": 282200012,
+   "name_ja": "加西北条秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasai-city",
+     "url": "https://www.city.kasai.hyogo.jp/soshiki/22/63531.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200015,
+   "place": 282200014,
+   "name_ja": "酒見寺 花祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/酒見寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200016,
+   "place": 282200014,
+   "name_ja": "酒見寺 青葉祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "青葉祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/酒見寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282200017,
+   "place": 282200014,
+   "name_ja": "酒見寺 四万六千縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "四万六千縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/酒見寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

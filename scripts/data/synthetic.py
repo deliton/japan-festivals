@@ -64,6 +64,7 @@ class Writer:
     def event(self, model: tuple[dict, dict], number: int, bytes_each: int) -> tuple[dict, dict]:
         event, place = copy.deepcopy(model[0]), dict(model[1])
         place |= {"id": number, "registry": None, "wikidata": None, "precision": "town", "position_source": "geolonia"}
+        place["story"] = None
         place |= self.position()
         event |= {"id": number, "place": number, "texts": []}
         event["address"] = {

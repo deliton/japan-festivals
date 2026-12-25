@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from licences import data_errors, history_errors, image_errors, text_errors, unfounded_errors
+from licences import data_errors, history_errors, image_errors, story_errors, text_errors, unfounded_errors
 from settings import load
 from sources import banned_errors, event_errors, lookup_errors, owner_of, source_errors, unused_place_errors
 
@@ -224,11 +224,31 @@ class PhotoAndTextTests(unittest.TestCase):
         found = unfounded_errors(texts, [BY_CITY, BY_SHRINE], {"1"}, SOURCES)
         self.assertEqual([error.split(":")[0] for error in found], ["text 2"])
 
-    def test_our_own_texts_are_written_from_open_sources(self):
-        fact = {"key": "origin", "ja": "古い", "source_url": "https://www.city.jp/a"}
-        self.assertEqual(history_errors([("1", [fact])], SOURCES), [])
-        for url in ("https://shrine.jp/a", "https://unknown.jp/a", None):
-            self.assertEqual(len(history_errors([("1", [fact | {"source_url": url}])], SOURCES)), 1, url)
+    def test_our_own_texts_are_written_from_sources_that_allow_facts(self):
+        def errors(url: str | None) -> list[str]:
+            fact = {"key": "origin", "ja": "古い", "source_url": url}
+            return history_errors([("1", [fact])], SOURCES, {"https://blog.jp/a"})
+
+        for url in ("https://www.city.jp/a", "https://shrine.jp/a", "https://blog.jp/a"):
+            self.assertEqual(errors(url), [], url)
+        for url in ("https://guide.com/a", "https://unknown.jp/a", "https://blog.jp/b", None):
+            self.assertEqual(len(errors(url)), 1, url)
+
+    def test_a_text_of_a_place_or_a_kind_is_in_both_languages_and_names_its_sources(self):
+        words = {"about": "a", "history": None}
+        page = {"name": "City", "url": "https://www.city.jp/a"}
+        story = {"sources": [page, {"name": "Shrine", "url": "https://shrine.jp/a"}], "ja": words, "en": words}
+        self.assertEqual(story_errors("a", story, SOURCES), [])
+        for change in (
+            {"en": None},
+            {"ja": words | {"about": ""}},
+            {"ja": words | {"history": "b"}},
+            {"sources": []},
+            {"sources": [page | {"name": None}]},
+            {"sources": [page, {"name": "Guide", "url": "https://guide.com/a"}]},
+            {"sources": [{"name": "Unknown", "url": "https://unknown.jp/a"}]},
+        ):
+            self.assertEqual(len(story_errors("a", story | change, SOURCES)), 1, change)
 
 
 class FolderTests(unittest.TestCase):
@@ -248,11 +268,14 @@ class FolderTests(unittest.TestCase):
             write("media/facts/27/27123.json", {"4": [{"key": "origin"}]})
             write("media/stories/27/27123.json", {"five": {"facts": [{"key": "origin"}]}})
             write("media/texts/27/27123.json", {"6": [TEXT | {"licence": None}]})
+            write("media/place_texts/27/27123.json", {"7": {"ja": {"about": "a"}, "en": {"about": "a"}}})
+            write("media/kinds/fire.json", {"sources": [{"name": "W", "url": "https://city.jp/a"}]})
             write("links/27/27123.json", [{"url": "https://guide.com/a"}])
             self.assertEqual(
                 [" ".join(error.split()[:3]).rstrip(":") for error in data_errors(data, CONFIG)[0]],
                 ["event 2: event.highlight_ja", "event 1: no", "image 3: no", "history of 4", "history of five"]
-                + ["text 6 ja", "links/27/27123.json: names guide.com,"],
+                + ["text of place", "text of kind", "text of kind", "text 6 ja"]
+                + ["links/27/27123.json: names guide.com,"],
             )
 
 

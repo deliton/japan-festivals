@@ -1,6 +1,6 @@
 # Pictures and histories
 
-Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedia, and 17 photos from the photo bank of the city of Kishiwada. The repository keeps the address, author and licence of each picture, and a light copy of those with an open licence in [public/photos](../../public/photos/README.md).
+Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedia, but for texts that name another page as their source and 17 photos from the photo bank of the city of Kishiwada. The repository keeps the address, author and licence of each picture, and a light copy of those with an open licence in [public/photos](../../public/photos/README.md).
 
 | Folder | What it holds |
 | --- | --- |
@@ -9,6 +9,8 @@ Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedi
 | `reviews/` | What a person or Claude saw in each picture: festival, place, spare or dropped, and why |
 | `places/` | Wikidata items chosen by hand for places the catalogue has without one, by the id of the place |
 | `stories/` | Facts with article and revision, and our own text in Japanese and English written from them |
+| `place_texts/` | Our own text on a shrine, temple or venue, by municipality and id of the place |
+| `kinds/` | Our own text on a kind of festival, one file for each kind of `scripts/data/kinds.py` |
 | `numbers/` | The id given to each picture page, by municipality. An id is never given again, so this file only grows |
 | `copies/` | The pictures that have a copy in `public/photos`, with the page each was made from and the size of the big one, and of the `wide` one where a page fills the screen with it. Written by `copies.py` |
 | `images/`, `texts/`, `facts/` | Written by `build.py` from the others, for the festivals and places the catalogue knows. It keeps the rows of `images/` that were written by hand, such as those of the photo bank of Kishiwada. Those of the private catalogue go to `private/data/media/` |
@@ -41,7 +43,7 @@ The first picture of a festival keeps the lowest number, and the lowest number i
 
 ## How the texts are written
 
-The source is one or more articles of the Japanese Wikipedia, read with their revision. The article is information, never something to copy.
+The source is one or more articles of the Japanese Wikipedia, read with their revision, or a page of an organiser, a town or a register that is `open` or `facts_only`. The page is information, never something to copy.
 
 1. Read the festival in the catalogue first: town, place, rule and fireworks. The article must be about the same festival at the same place, so beware of shrines with the same name.
 2. Write the facts, five to nine plain sentences in our own words, each with its article and revision. `key` is one of `what_happens`, `origin`, `deity`, `name_meaning`, `interrupted`, `celebrates`, `designation` and `first_held`.
@@ -54,7 +56,24 @@ The source is one or more articles of the Japanese Wikipedia, read with their re
 - Leave out what goes out of date, accidents, scandals, living private people, prices and access.
 - Do not guess a reading. When the article does not give it, write the English without the name.
 - Years are western years. No praise, no dashes, no exclamation marks. Both languages say the same.
-- When the article says nothing on what happens at the festival, there is no text.
+- When the page says nothing on what happens at the festival, there is no text.
+
+## Texts of places and of kinds
+
+`place_texts/<prefecture>/<municipality>.json` holds one text for each place, by its id. `kinds/<kind>.json` is one such text, with `name_ja` and `name_en` before it:
+
+```json
+{"271270001": {"sources": [{"name": "Wikipedia", "title": "", "url": "https://", "revision": "1"}],
+  "ja": {"about": "", "history": null}, "en": {"about": "", "history": null}}}
+```
+
+- `about` is there in both languages, and `history` in both or in none.
+- `sources` names every page the text rests on, the most important first. The page shows them all under the text. `title` is the title of the article, or `null` for a page without one, and `revision` is only for Wikipedia.
+- The sources may be `open` or `facts_only`, always in our own words. [data/README.md](../README.md) has the rule.
+- A text of a place does not describe its festivals, and a text of a kind names no festival as if all were like it.
+- The private edition may hold texts of public places. The build stops at a text of a place it does not know.
+
+Our own text of a festival names every page that its facts in `facts/` come from, the most cited first. The build puts them into `sources` of the text, so `source_name`, `source_url` and `source_revision` stay empty in `texts/` and in the database.
 
 ## Doing another prefecture
 

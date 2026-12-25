@@ -6,6 +6,7 @@ from pathlib import Path
 
 import addresses
 import rows
+import stories
 import tree
 from closed import refuse_closed
 from editions import ROOT, edition
@@ -28,6 +29,7 @@ CONTENT_TABLES = (
     "event_image",
     "platinum_criterion",
 )
+DELTA_TABLES = (*CONTENT_TABLES, "place_text", "kind_text")
 
 
 def insert(connection: sqlite3.Connection, table: str, rows: list[dict]) -> None:
@@ -104,7 +106,11 @@ def fill_tables(connection: sqlite3.Connection, catalog: dict, reference: dict) 
     named = named_sources(catalog)
     insert(connection, "source", [source for source in reference["sources"] if source["id"] in named])
     insert(connection, "place", [rows.place_row(place) for place in catalog["places"]])
-    insert(connection, "event", [rows.event_row(event) for event in catalog["events"]])
+    texts = stories.table_rows(catalog)
+    digests = stories.digests(catalog, texts)
+    insert(connection, "event", [rows.event_row(event, digests[event["id"]]) for event in catalog["events"]])
+    for table, lines in texts.items():
+        insert(connection, table, lines)
     insert(connection, "rule", [rows.rule_row(event) for event in catalog["events"]])
     fill_children(connection, catalog["events"])
     images, links = rows.image_rows(catalog)
@@ -146,6 +152,7 @@ def load(name: str = "open", root: Path = ROOT) -> tuple[dict, dict]:
     folders = tuple(dict.fromkeys((data, edition(name, root).data)))
     catalog = tree.read_named(*folders)
     addresses.attach(catalog, addresses.read(*folders), name)
+    stories.attach(catalog, folders)
     known = tree.read_json(data / "sources.json")
     if name == "open":
         refuse_closed(catalog, known)

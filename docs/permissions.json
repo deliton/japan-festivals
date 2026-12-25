@@ -2,7 +2,7 @@
   "introduction": [
     "Owners whose photos or words the project leaves out, or uses only as facts, with the reason and the place to ask. An owner has been contacted only if its state says so.",
     "",
-    "What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. A photo comes in only from an owner whose terms allow it, with the credit they ask for. The link lets a reader check the date.",
+    "What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. A text of our own may also rest on facts from their pages, in our own words and with a link. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. A photo comes in only from an owner whose terms allow it, with the credit they ask for. The link lets a reader check the date.",
     "",
     "The count of festivals says how many entries were read on pages of that owner, or how many a single picture would serve. It covers Kobe and Akashi (436 festivals) and the 72 towns, villages and wards of Osaka Prefecture (2,168 festivals read, those kept private included), as of 25 December 2026. A festival can count for several owners. New owners are added as the catalogue grows, and those with fewer than five festivals only when there is a reason to write to them.",
     "",
@@ -4941,6 +4941,29 @@
       "read_on": null,
       "ask": "Not looked up yet",
       "ask_url": null,
+      "shown": "facts",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "京都市文化市民局文化財保護課",
+      "name_en": "Cultural Properties Protection Division, City of Kyoto",
+      "group": "towns",
+      "reason": "All rights reserved",
+      "sources": ["kyoto-heritage"],
+      "want": "Its words on the yearly customs of Kyoto, for the general texts on a kind of festival.",
+      "examples": [
+        {
+          "name": "お火焚き",
+          "url": "https://kyo-tsunagu.city.kyoto.lg.jp/gyoji/tsunagu300/9-11/ohitaki/"
+        }
+      ],
+      "why": "Its page on the customs of Kyoto says that all rights are reserved and gives no rule on reuse.",
+      "rule_url": "https://kyo-tsunagu.city.kyoto.lg.jp/gyoji/tsunagu300/9-11/ohitaki/",
+      "read_on": "2026-12-25",
+      "ask": "The division named at the foot of its pages",
+      "ask_url": "https://kyo-tsunagu.city.kyoto.lg.jp/",
       "shown": "facts",
       "festivals": null,
       "state": "not_contacted",

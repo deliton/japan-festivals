@@ -11,8 +11,8 @@ interface Area {
 }
 
 export function countText(count: number, lang: Lang): string {
-  if (lang === "ja") return `${count}件`;
-  return count === 1 ? "1 event" : `${count} events`;
+  if (lang === "ja") return `${count.toLocaleString("ja")}件`;
+  return count === 1 ? "1 event" : `${count.toLocaleString("en")} events`;
 }
 
 export function AreaList({ areas, lang }: { areas: readonly Area[]; lang: Lang }) {

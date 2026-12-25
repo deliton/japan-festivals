@@ -1,0 +1,58 @@
+# Festival data
+
+| File | Content | Written by |
+| --- | --- | --- |
+| `catalog/places.json`, `catalog/events.json`, `catalog/images.json` | The open edition the database is built from | `open_edition.py` |
+| `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
+| `sources.json` | Each source, its terms and the credit it needs | by hand |
+| `municipalities.json` | Municipality codes and names | by hand, checked against `geo/towns.csv` |
+| `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
+| `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
+| `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
+| `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
+
+The full edition lives in `private/data` and is not in this repository. It adds the study itself, hand corrections, the ledger of ids and the photos picked by hand. Ids are the same in both editions, and the ledger only grows, so an id never changes meaning.
+
+The open edition takes an event only when every source it names is openly licensed. An address that came from the shrine registry is left empty, and the town stays.
+
+The numbers below are for the full edition.
+
+## Date states
+
+| State | Entries | Meaning |
+| --- | --- | --- |
+| `confirmed` | 6 | The organiser published the 2027 date |
+| `expected` | 184 | A source states the rule, or past dates give it |
+| `uncertain` | 234 | Only the shrine registry has a date (220), or past years do not follow one rule (14) |
+| `month_only` | 13 | No day is known |
+
+The study and the design brief count 235 and 12. The registry gives 東尻池長田神社 only 「6月中旬」, so it has no day and is `month_only` here. 前開下大歳神社 has no month either: its `month` is empty.
+
+`rule.basis` says where the date comes from and `rule.stability` whether a later year confirmed it. For 八坂神社 (東灘区) the rule says 4 May and the 2026 date on record is 3 May.
+
+## Positions
+
+| Precision | Places | Meaning |
+| --- | --- | --- |
+| `point` | 66 | The shrine itself, from Wikidata |
+| `venue` | 21 | The park, school or street where it is held, from Wikidata |
+| `nearby` | 5 | A station beside the place |
+| `town` | 307 | The representative point of the 町丁目 or 大字 |
+| `town_group` | 2 | The middle of a few neighbouring towns |
+| `unknown` | 13 | No position. The event is in lists and search, not on the map or in "near me" |
+
+For the 66 places that have both, the town point is 94 m from the shrine in the middle case, and more than 587 m in one case out of ten. Rural 大字 are the worst. The map must not draw a `town` point as an exact pin.
+
+The Ministry's own block-level file (街区レベル位置参照情報) would place most of them within a block. Its download page asks the person to agree to terms, so it was not fetched.
+
+A Wikidata item is used only when its name equals the shrine's, it lies within 1.5 km of the town point, and no other shrine of that name is almost as near.
+
+## Photos
+
+| Entries of the calendar | Photos |
+| --- | --- |
+| 1 | Photo of the festival itself: 長田神社 節分祭・古式追儺式 |
+| 67 | Photo of the shrine or temple, the one above included |
+| 370 | None. They wait for an illustration |
+
+No entry has a photo from an organiser or a visitor, and no illustration exists yet. 55 entries have a known type (`motif`), 382 use `general`. Two photos found on Commons are held back: a photo of the Kobe Luminarie, because it shows a light sculpture that someone else holds rights in, and one of 湊川神社, because its page names no author.

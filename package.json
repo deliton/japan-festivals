@@ -1,0 +1,36 @@
+{
+  "name": "japan-festivals",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:data": "python3 -m unittest discover -s scripts/data/tests",
+    "data:compile": "python3 scripts/data/compile_study.py",
+    "bench": "vitest run --config bench/vitest.config.ts",
+    "test:http": "next build && vitest run --config tests/http/vitest.config.ts",
+    "data:release": "python3 scripts/data/release.py",
+    "data:open": "python3 scripts/data/open_edition.py",
+    "data:images": "python3 scripts/data/commons.py"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}

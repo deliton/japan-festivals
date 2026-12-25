@@ -27,6 +27,16 @@ struct Strokes {
         }
     }
 
+    mutating func ripple(_ centre: CGPoint, half: Double, thick: Double, ink: Ink, alpha: Double) {
+        guard half > 0.05 else { return }
+        let ends = [CGPoint(x: centre.x - half, y: centre.y), CGPoint(x: centre.x + half, y: centre.y)]
+        add(ink, alpha) { path in
+            path.move(to: ends[0])
+            path.addQuadCurve(to: ends[1], control: CGPoint(x: centre.x, y: centre.y - thick))
+            path.addQuadCurve(to: ends[0], control: CGPoint(x: centre.x, y: centre.y + thick))
+        }
+    }
+
     func draw(in context: GraphicsContext) {
         for batch in batches {
             context.fill(batch.path, with: .color(batch.ink.color(batch.alpha)))

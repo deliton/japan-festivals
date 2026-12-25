@@ -1,6 +1,6 @@
 import Foundation
 
-struct CrowdMood {
+struct SkyMood {
     private(set) var wonder = 0.0
     private(set) var look = 0.0
     private(set) var gust = 0.0

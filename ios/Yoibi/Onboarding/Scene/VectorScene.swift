@@ -45,10 +45,6 @@ struct VectorScene {
         shapes = spec.shapes.map { Self.compile($0, order) }
     }
 
-    func firstShape(of bone: String) -> Int {
-        shapes.firstIndex { bones[$0.bone].id == bone } ?? shapes.count
-    }
-
     func place(_ look: SceneLook, root: CGAffineTransform = .identity) -> [Placement] {
         var placed: [Placement] = []
         placed.reserveCapacity(bones.count)

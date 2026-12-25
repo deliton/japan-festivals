@@ -90,9 +90,9 @@ struct HeroPainter {
 
     private func somersault(_ progress: Double) -> CGAffineTransform {
         let scale = Motion.lerp(art.foxInFestival.a, art.foxInTown.a, Motion.smooth(0.1, 0.95, progress))
-        let ground = Motion.lerp(418.7 - crop, 177.1 + drop, pow(progress, 0.62))
+        let ground = Motion.lerp(414.7 - crop, 177.1 + drop, pow(progress, 0.62))
         let down = ground - 104 * sin(.pi * pow(progress, 0.8)) - 260 * scale
-        return CGAffineTransform(translationX: Motion.lerp(69.6, 112.9, progress), y: down)
+        return CGAffineTransform(translationX: Motion.lerp(81.6, 112.9, progress), y: down)
             .rotated(by: Motion.turn * Motion.smooth(0.12, 0.86, progress))
             .scaledBy(x: scale, y: scale)
             .translatedBy(x: -512, y: -700)

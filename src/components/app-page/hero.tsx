@@ -24,7 +24,7 @@ export function AppHero({ lang }: { lang: Lang }) {
   return (
     <div className={styles.hero} data-night="">
       <div className={styles.scene}>
-        <Sky />
+        <Sky lang={lang} />
         <img src="/art/app-road.svg" alt="" width={1600} height={1000} className={styles.road} fetchPriority="high" />
       </div>
       <div className={styles.inner}>

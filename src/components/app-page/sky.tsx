@@ -1,9 +1,11 @@
+import type { Lang } from "@/lib/dates";
+import { Fireworks } from "../motion/fireworks";
 import styles from "./hero.module.css";
 
-export function Sky() {
+export function Sky({ lang }: { lang: Lang }) {
   return (
-    <div className={styles.sky} data-slot="fireworks">
+    <Fireworks lang={lang} sky="app" className={styles.sky}>
       <img src="/art/app-sky.svg" alt="" width={1600} height={1000} />
-    </div>
+    </Fireworks>
   );
 }

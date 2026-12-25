@@ -171,7 +171,10 @@ extension EventText {
             guard let month = event.yearMonth else { return nil }
             return language("\(self.month(month))の開催見込み", "expected in \(self.month(month))")
         }
-        if start <= today, end >= today { return language("今日", "today") }
+        return start <= today && end >= today ? language("今日", "today") : countdown(to: start, event)
+    }
+
+    private func countdown(to start: Day, _ event: EventSummary) -> String? {
         if let weekend = Period.weekend.days(from: today), event.overlaps(weekend) {
             return language("今週末", "this weekend")
         }

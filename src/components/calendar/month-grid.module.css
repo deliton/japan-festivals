@@ -9,7 +9,8 @@
 .heads,
 .grid {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(7, var(--column, minmax(0, 1fr)));
+  justify-content: center;
   gap: 2px 4px;
 }
 
@@ -51,7 +52,8 @@
   background: rgb(255 255 255 / 8%);
 }
 
-.grid a[aria-current] {
+.grid a[aria-current],
+.grid a:has([data-pending]) {
   background: #232d47;
   box-shadow: 0 0 0 2px var(--on-night);
 }
@@ -112,6 +114,11 @@
 
 .paper {
   fill: #2b3552;
+}
+
+.light,
+.outline {
+  opacity: var(--lit, 1);
 }
 
 .light {

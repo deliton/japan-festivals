@@ -5,7 +5,7 @@ const MONTHS_WITHOUT_YEAR = 300;
 
 type Dated = Pick<EventSummary, "start_date" | "end_date" | "month" | "year" | "state">;
 
-function withoutYear(text: string, lang: Lang): string {
+export function withoutYear(text: string, lang: Lang): string {
   return lang === "ja" ? text.replace(/^\d{4}年/, "") : text.replace(/, \d{4}$/, "");
 }
 

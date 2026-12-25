@@ -6,6 +6,7 @@ import { TypeIcon } from "../event/type-icon";
 import { holidays } from "./holidays";
 import { Lantern } from "./lantern";
 import styles from "./month-grid.module.css";
+import { Pending } from "./pending";
 import type { DayCount } from "./types";
 
 const HEADS: Record<Lang, readonly string[]> = {
@@ -75,10 +76,11 @@ interface Props {
   month: string;
   days: ReadonlyMap<string, DayCount>;
   hrefOf: (day: string) => string;
-  selected?: string;
+  selected?: string | null;
+  linkEmpty?: boolean;
 }
 
-export function MonthGrid({ lang, month, days, hrefOf, selected }: Props) {
+export function MonthGrid({ lang, month, days, hrefOf, selected, linkEmpty = false }: Props) {
   const every = daysOf(month);
   const free = holidays(Number(month.slice(0, 4)));
   return (
@@ -97,9 +99,10 @@ export function MonthGrid({ lang, month, days, hrefOf, selected }: Props) {
           const place = { "--order": index, gridColumnStart: index === 0 ? weekday(day) + 1 : undefined } as CSSProperties;
           return (
             <li key={day} style={place}>
-              {count.total > 0 ? (
+              {linkEmpty || count.total > 0 ? (
                 <Link href={hrefOf(day)} scroll={false} prefetch={false} aria-label={label} aria-current={day === selected ? "date" : undefined}>
                   {cell}
+                  <Pending kind="day" />
                 </Link>
               ) : (
                 <span role="img" aria-label={label}>

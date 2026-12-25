@@ -118,9 +118,28 @@ def links_of(found: dict, numbers: dict[str, list[int]], hosts: Hosts) -> list[d
     return [row | {"id": f"{found['municipality']}-{index:03}"} for index, row in enumerate(ordered, start=1)]
 
 
-def spot_of(event: dict, qids: dict[str, str], code: str, ledger: Ledger) -> dict:
+def seed_items(seed: dict, events: list[dict]) -> dict[str, dict]:
+    names = Counter(place["name"] for place in seed["places"])
+    towns: dict[str, set[str]] = {}
+    for event in events:
+        towns.setdefault(event["place"]["name_ja"], set()).add(event["place"].get("town_ja") or "")
+    return {
+        place["name"]: place | {"shared": len(towns.get(place["name"], ())) > 1}
+        for place in seed["places"]
+        if names[place["name"]] == 1
+    }
+
+
+def is_same(item: dict, spot: dict) -> bool:
+    return not item["shared"] or bool(spot.get("town_ja") and (item.get("town") or "").startswith(spot["town_ja"]))
+
+
+def spot_of(event: dict, items: dict[str, dict], code: str, ledger: Ledger) -> dict:
     spot = event["place"]
-    spot["qid"] = spot.get("qid") or qids.get(spot["name_ja"])
+    item = items.get(spot["name_ja"])
+    if not spot.get("qid"):
+        spot["qid"] = item["qid"] if item and is_same(item, spot) else None
+        spot["namesake"] = bool(item) and spot["qid"] is None
     spot["id"] = ledger.place_id(code, spot)
     return spot
 
@@ -128,13 +147,12 @@ def spot_of(event: dict, qids: dict[str, str], code: str, ledger: Ledger) -> dic
 def compile_town(found: dict, seed: dict, town: Town, tools: tuple[Ledger, Positions, Setting]) -> Compiled:
     ledger, positions, setting = tools
     done, pages = Compiled(), {}
-    names = Counter(place["name"] for place in seed["places"])
-    qids = {place["name"]: place["qid"] for place in seed["places"] if names[place["name"]] == 1}
+    items = seed_items(seed, found["events"])
     ended = {lasting_name(row["name_ja"]) for row in found.get("ended") or []}
     twice = repeated(found["events"])
     for number, event in zip(ledger.event_ids(town.code, found["events"]), found["events"], strict=True):
         verdict = judge(event, ended, twice, setting)
-        event["id"], spot = number, spot_of(event, qids, town.code, ledger)
+        event["id"], spot = number, spot_of(event, items, town.code, ledger)
         place = place_row(spot["id"], spot, town, positions)
         add_event(done, number, place, verdict)
         done.notes[str(number)] = private_note(event, verdict)

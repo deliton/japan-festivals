@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date
+from urllib.parse import unquote, urldefrag
 
 from hosts import Hosts
 
@@ -51,8 +52,11 @@ def edition_of(item: dict, hosts: Hosts) -> Edition | None:
     return Edition(start.year, start, max(start, end), state, url, hosts.is_official(url))
 
 
-def announced_next(event: dict, hosts: Hosts) -> Edition | None:
-    return edition_of(event.get("date_2027") or {}, hosts)
+def announced_next(event: dict, hosts: Hosts, year: int) -> Edition | None:
+    listed = [event.get("date_2027") or {}, *(event.get("dates") or [])]
+    found = [edition for item in listed if (edition := edition_of(item, hosts)) and edition.year == year]
+    usable = [edition for edition in found if edition.official or edition.state in HAPPENED]
+    return min(usable, key=lambda edition: (edition.state in HAPPENED, not edition.official), default=None)
 
 
 def editions_of(event: dict, hosts: Hosts) -> list[Edition]:
@@ -73,14 +77,22 @@ def stated_by(event: dict, hosts: Hosts) -> str | None:
     return None
 
 
+def page_of(url: str | None) -> str:
+    return unquote(urldefrag(url or "").url).rstrip("/")
+
+
 def gives_day(source: dict) -> bool:
     return source.get("from") == "encyclopedia" and bool({"date", "rule"} & set(source.get("gives") or []))
 
 
 def is_listed(event: dict, editions: list[Edition], hosts: Hosts) -> bool:
-    dated = {edition.url for edition in editions}
-    written = bool(event.get("rule_text")) and event.get("rule_url") not in dated
-    known = [source["url"] for source in event.get("sources") or [] if gives_day(source) and source["url"] not in dated]
+    dated = {page_of(edition.url) for edition in editions}
+    written = bool(event.get("rule_text")) and page_of(event.get("rule_url")) not in dated
+    known = [
+        source["url"]
+        for source in event.get("sources") or []
+        if gives_day(source) and page_of(source["url"]) not in dated
+    ]
     pages = [*known, *([event.get("rule_url")] if written else [])]
     return any(hosts.source_of(page) for page in pages)
 
@@ -88,8 +100,7 @@ def is_listed(event: dict, editions: list[Edition], hosts: Hosts) -> bool:
 def pages_of(event: dict, editions: list[Edition], hosts: Hosts) -> list[str]:
     named = [source.get("url") for source in event.get("sources") or []]
     extra = [event.get("rule_url"), *(edition.url for edition in editions[-1:])]
-    upcoming = announced_next(event, hosts)
-    pages = [*named, *extra, *([upcoming.url] if upcoming else [])]
+    pages = [*named, *extra, (event.get("date_2027") or {}).get("url")]
     return list(dict.fromkeys(page for page in pages if page and hosts.source_of(page)))
 
 

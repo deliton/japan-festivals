@@ -79,6 +79,16 @@ class TownTests(unittest.TestCase):
             row = next(iter(done.places.values()))
             self.assertEqual((row["precision"], row["lat"]), (precision, lat), name)
 
+    def test_shrines_of_one_name_in_different_towns_do_not_share_an_item(self):
+        def at(town):
+            place = {"name_ja": "例神社", "kind": "shrine", "address_ja": None, "town_ja": town}
+            return festival(name_ja=f"{town}の祭", place=place, dates=[held("2026-10-11")])
+
+        seed = {"places": [{"name": "例神社", "qid": "Q1", "town": "本町三丁目"}]}
+        found = {"municipality": "27126", "checked_on": "2026-12-25", "events": [at("北町"), at("本町")], "links": []}
+        done = compile_town(found, seed, TOWN, self.tools)
+        self.assertEqual([row["wikidata"] for row in done.places.values()], [None, "Q1"])
+
     def test_a_namesake_far_from_the_address_is_not_the_place(self):
         place = {"name_ja": "例神社", "kind": "shrine", "address_ja": "本町3-4", "town_ja": None, "qid": "Q1"}
         far = self.compiled([festival(place=place, dates=[held("2026-10-11")])])

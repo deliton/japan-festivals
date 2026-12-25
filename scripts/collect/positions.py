@@ -42,10 +42,8 @@ class Positions:
     def __init__(self, folder: Path):
         self.geocoder = Geocoder(folder)
 
-    def town_of(self, town: Town, address: str | None) -> dict:
-        found = self.geocoder.town(town.name, without_town(address, town)) if address else None
-        row = found[0] if found and found[1] == "town" else {}
-        return {"town_ja": row.get("town_ja"), "town_en": titled(row.get("town_romaji"))}
+    def town_of(self, written: dict | None) -> dict:
+        return {key: (written or {}).get(key) for key in ("town_ja", "town_en")}
 
     def venue(self, town: Town, place: dict) -> dict | None:
         name = place["name_ja"]
@@ -71,7 +69,9 @@ class Positions:
         }
 
     def from_address(self, town: Town, address: str) -> dict | None:
-        found = self.geocoder.locate(town.name, without_town(address, town))
+        text = without_town(address, town)
+        tries = (self.geocoder.locate(town.name, start + text) for start in ("", "大字", "字"))
+        found = next((position for position in tries if position), None)
         if found is None:
             return None
         return {
@@ -94,8 +94,8 @@ class Positions:
     def locate(self, town: Town, place: dict) -> dict:
         written = self.written(town, place)
         given = self.geocoder.items.get(place.get("qid") or "")
-        item = given or self.venue(town, place)
+        item = given or (None if place.get("namesake") else self.venue(town, place))
         if item is None or (written and is_far(written, item)):
             return written or {"precision": "unknown"}
         precision = "venue" if place["kind"] == "venue" and not given else "point"
-        return self.town_of(town, place.get("address_ja")) | self.from_item(item, precision)
+        return self.town_of(written) | self.from_item(item, precision)

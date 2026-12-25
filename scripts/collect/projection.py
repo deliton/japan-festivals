@@ -12,7 +12,8 @@ NEXT_YEAR = 2027
 RECENT = 2025
 OLD = 2024
 EDGE = 3
-SHOWN = {"held": "confirmed", "announced": "confirmed", "cancelled": "cancelled"}
+NOWHERE = "会場不明"
+SHOWN = {"held": "confirmed", "announced": "confirmed", "cancelled": "cancelled", "not_held": "cancelled"}
 NO_ALTERNATIVE = {"alternative_start": None, "alternative_end": None}
 
 
@@ -116,7 +117,7 @@ def by_rule(code: str, rule: rules.Rule, evidence: Evidence) -> Forecast:
 def announced(code: str | None, edition: Edition) -> Forecast:
     days = (edition.start, edition.end)
     code = code or f"M:{edition.start.month}"
-    if edition.state in ("cancelled", "not_held"):
+    if SHOWN[edition.state] == "cancelled":
         return Forecast(code, "announcement", "announced", "cancelled", days)
     if edition.official:
         return Forecast(code, "announcement", "announced", "confirmed", days)
@@ -125,7 +126,7 @@ def announced(code: str | None, edition: Edition) -> Forecast:
 
 def forecast(event: dict, evidence: Evidence, upcoming: Edition | None) -> Forecast:
     code = event.get("rule") or None
-    if upcoming and upcoming.year == NEXT_YEAR:
+    if upcoming:
         return announced(code, upcoming)
     rule = rules.parse(code or "")
     if rule is None or rule.kind == "month_only":
@@ -152,12 +153,12 @@ def overlap(one: Edition, other: Edition) -> bool:
 
 
 def called_off(edition: Edition, editions: list[Edition]) -> bool:
-    return any(other.state == "cancelled" and overlap(edition, other) for other in editions)
+    return any(SHOWN[other.state] == "cancelled" and overlap(edition, other) for other in editions)
 
 
 def official_this_year(evidence: Evidence) -> list[Edition]:
     found = [item for item in evidence.editions if item.year == NEXT_YEAR - 1 and item.official and item.state in SHOWN]
-    return [item for item in found if item.state == "cancelled" or not called_off(item, found)]
+    return [item for item in found if SHOWN[item.state] == "cancelled" or not called_off(item, found)]
 
 
 def this_year(evidence: Evidence, checked_on: str) -> list[dict]:
@@ -177,6 +178,8 @@ def reason_to_hold(event: dict, evidence: Evidence, found: Forecast, ended: set[
     checks = (
         ("ended", lasting_name(event["name_ja"]) in ended),
         ("doubtful", event.get("visit") == "doubtful"),
+        ("it happened once", bool(event.get("once"))),
+        ("its place is not known", event["place"]["name_ja"] == NOWHERE),
         ("no page that may be used", not evidence.urls),
         ("no date, rule or month", found.days is None and found.month is None and not evidence.dated),
         ("last seen before 2024", 0 < last_year < OLD and not evidence.stated_by),

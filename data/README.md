@@ -58,10 +58,12 @@ What the last step decides for the next year:
 | `confirmed` | An organiser or a city hall published that day |
 | `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
 | `uncertain` | Only an encyclopedia or a registry gives it, the rule is stated and nobody saw an edition since 2023, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
-| `month_only` | One year is known, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
+| `month_only` | One year is known and no source states the rule, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
 | `cancelled` | An organiser or a city hall called the edition off |
 
 A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
+
+A rule has to state the day, or to fit two known years. Two codes hold spans around a weekday: `WD:8:4:5:-1:0` is the fourth Saturday of August (weekday 5, counted from Monday as 0) and the day before, and `NEAR:8:20:5:0:0` the Saturday nearest 20 August. When another rule of the same kind fits the same years and gives another day next year, such as the last Saturday beside the fourth, the date is `uncertain` and both days are shown. The two kinds are not compared with each other. Tried on the years already known, a rule that fitted two years gave the right day of the following edition 4 times in 5, one that fitted three 9 times in 10, and one guessed from a single year 6 times in 10. So nobody guesses a rule from a single year. A rite of setsubun has its day by its name.
 
 A festival held every second or third year has `every_years` in the collected file, and its next edition is counted from the last one known.
 

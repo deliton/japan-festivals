@@ -1,0 +1,52 @@
+name: Onboarding recording
+
+on:
+  push:
+    branches: [feature/onboarding-recording]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: onboarding-recording
+  cancel-in-progress: true
+
+env:
+  XCODE_VERSION: "16.4"
+
+jobs:
+  record:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
+      - name: Build
+        run: |
+          mkdir -p build/Demo.app
+          cp demo/Info.plist ios/Yoibi/Onboarding/Resources/onboarding-scenes.json build/Demo.app/
+          find ios/Yoibi/Onboarding demo -name '*.swift' > build/files.txt
+          xcrun --sdk iphonesimulator swiftc -swift-version 6 -O -parse-as-library -warnings-as-errors \
+            -target arm64-apple-ios18.0-simulator -module-name Demo -o build/Demo.app/Demo @build/files.txt
+          codesign --force --sign - build/Demo.app
+      - name: Lint
+        if: always()
+        run: |
+          mkdir -p build
+          swift format lint --strict --configuration demo/swift-format.json --recursive ios 2>&1 | tee build/format.txt || true
+          which swiftlint || brew install -q swiftlint
+          swiftlint lint --strict --config demo/swiftlint.yml ios 2>&1 | tee build/swiftlint.txt || true
+      - name: Record
+        run: bash demo/record.sh
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: recording
+          path: |
+            build/*.mp4
+            build/*.txt
+            build/*.png
+          retention-days: 7

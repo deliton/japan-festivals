@@ -1,14 +1,16 @@
 {
-  "hyogo-jinjacho": {"match": "www.hyogo-jinjacho.com", "name_ja": "兵庫県神社庁", "name_en": "Hyogo Shrine Association registry", "terms": "reserved", "attribution": null},
-  "kobe-city": {"match": "www.city.kobe.lg.jp", "name_ja": "神戸市ウェブサイト", "name_en": "City of Kobe website", "terms": "CC-BY-4.0", "attribution": "神戸市ウェブサイト（神戸市）を加工して作成"},
-  "akashi-ganbaro": {"match": "akashi.ganbaro.org", "name_ja": "さあ明石", "name_en": "Saa Akashi", "terms": "reserved", "attribution": null},
-  "akashi-towns": {"match": "akashitowns.com", "name_ja": "明石タウンズ", "name_en": "Akashi Towns", "terms": "reserved", "attribution": null},
-  "akashi-journal": {"match": "akashi-journal.com", "name_ja": "明石じゃーなる", "name_en": "Akashi Journal", "terms": "reserved", "attribution": null},
-  "iwanee": {"match": "www5a.biglobe.ne.jp", "name_ja": "兵庫県の祭り一覧（個人サイト）", "name_en": "Hyogo festival list (personal site)", "terms": "unstated", "attribution": null},
-  "nagata-shrine": {"match": "nagatajinja.jp", "name_ja": "長田神社", "name_en": "Nagata Shrine", "terms": "unstated", "attribution": null},
-  "yanagihara-ebisu": {"match": "www.hyogo-ebisu.com", "name_ja": "柳原蛭子神社", "name_en": "Yanagihara Ebisu Shrine", "terms": "unstated", "attribution": null},
-  "nankinmachi": {"match": "www.nankinmachi.or.jp", "name_ja": "南京町商店街振興組合", "name_en": "Nankinmachi", "terms": "unstated", "attribution": null},
-  "kobe-matsuri": {"match": "kobe-matsuri.com", "name_ja": "神戸まつり", "name_en": "Kobe Festival", "terms": "unstated", "attribution": null},
-  "walkerplus": {"match": "summer.walkerplus.com", "name_ja": "ウォーカープラス", "name_en": "Walkerplus", "terms": "reserved", "attribution": null},
-  "other": {"match": "", "name_ja": "その他のウェブページ", "name_en": "Other web page", "terms": "unstated", "attribution": null}
+  "hyogo-jinjacho": {"match": "www.hyogo-jinjacho.com", "name_ja": "兵庫県神社庁", "name_en": "Hyogo Shrine Association registry", "terms": "reserved", "use": "facts_only", "attribution": null},
+  "kobe-city": {"match": "www.city.kobe.lg.jp", "name_ja": "神戸市ウェブサイト", "name_en": "City of Kobe website", "terms": "CC-BY-4.0", "use": "open", "attribution": "神戸市ウェブサイト（神戸市）を加工して作成"},
+  "akashi-ganbaro": {"match": "akashi.ganbaro.org", "name_ja": "さあ明石", "name_en": "Saa Akashi", "terms": "reserved", "use": "facts_only", "attribution": null},
+  "akashi-towns": {"match": "akashitowns.com", "name_ja": "明石タウンズ", "name_en": "Akashi Towns", "terms": "reserved", "use": "facts_only", "attribution": null},
+  "akashi-journal": {"match": "akashi-journal.com", "name_ja": "明石じゃーなる", "name_en": "Akashi Journal", "terms": "reserved", "use": "facts_only", "attribution": null},
+  "iwanee": {"match": "www5a.biglobe.ne.jp", "name_ja": "兵庫県の祭り一覧（個人サイト）", "name_en": "Hyogo festival list (personal site)", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "nagata-shrine": {"match": "nagatajinja.jp", "name_ja": "長田神社", "name_en": "Nagata Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "yanagihara-ebisu": {"match": "www.hyogo-ebisu.com", "name_ja": "柳原蛭子神社", "name_en": "Yanagihara Ebisu Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "nankinmachi": {"match": "www.nankinmachi.or.jp", "name_ja": "南京町商店街振興組合", "name_en": "Nankinmachi", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "kobe-matsuri": {"match": "kobe-matsuri.com", "name_ja": "神戸まつり", "name_en": "Kobe Festival", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "walkerplus": {"match": "walkerplus.com", "name_ja": "ウォーカープラス", "name_en": "Walkerplus", "terms": "reserved", "use": "not_allowed", "attribution": null},
+  "jorudan": {"match": "jorudan.co.jp", "name_ja": "ジョルダン", "name_en": "Jorudan", "terms": "reserved", "use": "not_allowed", "attribution": null},
+  "wikipedia": {"match": "wikipedia.org", "name_ja": "ウィキペディア", "name_en": "Wikipedia", "terms": "CC-BY-SA-4.0", "use": "open", "attribution": "Wikipedia"},
+  "other": {"match": "", "name_ja": "その他のウェブページ", "name_en": "Other web page", "terms": "unstated", "use": "facts_only", "attribution": null}
 }

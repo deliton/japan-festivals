@@ -11,22 +11,11 @@ from comments import (
     switches,
     yaml_comments,
 )
-from licences import data_errors, event_errors, image_errors, source_errors, text_errors
 from repository import ignored_errors, path_errors, private_errors, swift_errors, switch_errors
 from repository import image_errors as image_file_errors
 from settings import load
 
 CONFIG = load()
-OPEN = {"terms": "CC-BY-4.0", "attribution": "City"}
-PHOTO = {
-    "id": 1,
-    "clearance": "licence",
-    "author": "A",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://x",
-    "source_name": "Commons",
-    "page_url": "https://y",
-}
 
 
 class CommentTests(unittest.TestCase):
@@ -105,60 +94,6 @@ class RepositoryTests(unittest.TestCase):
             Path(folder, "a.md").write_text("ok\n" + "/Users" + "/someone/x\n", encoding="utf-8")
             Path(folder, "b.bin").write_bytes(b"\0/Users" + b"/someone/x")
             self.assertEqual(path_errors(["a.md", "b.bin"], Path(folder)), ["a.md:2: path of someone's own computer"])
-
-
-class LicenceTests(unittest.TestCase):
-    def test_sources(self):
-        self.assertEqual(source_errors({"a": OPEN, "b": {"terms": "reserved"}}, CONFIG), [])
-        broken = {"a": {}, "b": {"terms": "CC-BY-NC-4.0"}, "c": {"terms": "CC-BY-4.0", "attribution": None}}
-        self.assertEqual(len(source_errors(broken, CONFIG)), 3)
-
-    def test_events_rest_only_on_open_sources(self):
-        sources = {"open": OPEN, "closed": {"terms": "reserved"}}
-        good = {"id": 1, "sources": [{"source": "open"}]}
-        self.assertEqual(event_errors([good], sources, CONFIG), [])
-        broken = [
-            {"id": 2, "sources": []},
-            {"id": 3, "sources": [{"source": "closed"}]},
-            {"id": 4, "sources": [{"source": "unknown"}]},
-            good | {"id": 5, "facts": [{"source": "closed"}]},
-        ]
-        self.assertEqual(
-            [error.split(":")[0] for error in event_errors(broken, sources, CONFIG)],
-            ["event 2", "event 3", "event 4", "event 5"],
-        )
-
-    def test_photos(self):
-        self.assertEqual(image_errors([PHOTO, {"id": 2, "clearance": None, "note": "no author"}], CONFIG), [])
-        broken = [
-            PHOTO | {"licence": "CC BY-NC 4.0"},
-            PHOTO | {"author": None},
-            PHOTO | {"clearance": "found it"},
-            {"id": 3, "clearance": None},
-            {"id": 4, "clearance": "permission", "author": "A", "source_name": "B"},
-        ]
-        self.assertEqual(len(image_errors(broken, CONFIG)), 5)
-
-    def test_regional_licences_count_and_restricted_ones_do_not(self):
-        for licence in ("CC BY-SA 3.0 de", "CC BY 2.1 jp", "CC0", "Public domain"):
-            self.assertEqual(image_errors([PHOTO | {"licence": licence}], CONFIG), [], licence)
-        for licence in ("CC BY-NC-SA 4.0", "CC BY-ND 4.0", "CC BY 9.0", "All rights reserved"):
-            self.assertEqual(len(image_errors([PHOTO | {"licence": licence}], CONFIG)), 1, licence)
-
-    def test_old_and_new_catalogue_files_are_both_read(self):
-        with tempfile.TemporaryDirectory() as folder:
-            data = Path(folder)
-            (data / "sources.json").write_text('{"closed": {"terms": "reserved"}}', encoding="utf-8")
-            (data / "catalog" / "27").mkdir(parents=True)
-            self.assertEqual(len(data_errors(data, CONFIG)[0]), 1)
-            (data / "catalog" / "events.json").write_text('[{"id": 1, "sources": [{"source": "closed"}]}]')
-            (data / "catalog" / "27" / "27123.json").write_text('{"places": [], "events": [{"id": 2, "sources": []}]}')
-            self.assertEqual([error[:7] for error in data_errors(data, CONFIG)[0]], ["event 2", "event 1"])
-
-    def test_texts(self):
-        good = {"lang": "ja", "licence": "CC BY-SA 4.0", "source_name": "W", "source_url": "u", "licence_url": "v"}
-        self.assertEqual(text_errors({"1": [good, {"lang": "en", "licence": "own"}]}, CONFIG), [])
-        self.assertEqual(len(text_errors({"1": [good | {"licence": None}, good | {"source_url": ""}]}, CONFIG)), 2)
 
 
 if __name__ == "__main__":

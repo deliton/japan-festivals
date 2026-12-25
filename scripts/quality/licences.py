@@ -1,12 +1,11 @@
 import json
-import re
 import sys
 from collections.abc import Iterator
 from pathlib import Path
 
 from settings import ROOT, load
+from sources import banned_errors, event_errors, is_open, owner_of, source_errors, use_of
 
-TERMS_WITHOUT_LICENCE = ("reserved", "unstated")
 CLEARANCES = ("licence", "site_terms", "permission", "sender", "own_work")
 PROOF = {
     "licence": ("author", "licence", "licence_url", "source_name", "page_url"),
@@ -19,51 +18,11 @@ PROOF = {
 TEXT_PROOF = ("source_name", "source_url", "licence_url")
 
 
-def normal(licence: str) -> str:
-    return re.sub(r"[\s_]+", "-", licence.strip()).upper()
-
-
-def is_open(licence: str | None, config: dict) -> bool:
-    return any(re.fullmatch(pattern, normal(licence or "")) for pattern in config["openLicences"])
-
-
 def missing(item: dict, fields: tuple[str, ...]) -> list[str]:
     return [field for field in fields if not item.get(field)]
 
 
-def source_errors(sources: dict[str, dict], config: dict) -> list[str]:
-    errors = []
-    for name, source in sources.items():
-        terms = source.get("terms")
-        if not terms:
-            errors.append(f"source {name}: no terms")
-        elif terms not in TERMS_WITHOUT_LICENCE and not is_open(terms, config):
-            errors.append(f"source {name}: '{terms}' is not an accepted open licence")
-        elif (
-            is_open(terms, config) and not normal(terms).startswith(("CC0", "PUBLIC")) and not source.get("attribution")
-        ):
-            errors.append(f"source {name}: {terms} asks for a credit line")
-    return errors
-
-
-def event_errors(events: list[dict], sources: dict[str, dict], config: dict) -> list[str]:
-    errors = []
-    for event in events:
-        used = [item["source"] for item in event.get("sources", [])]
-        used += [fact["source"] for fact in event.get("facts", [])]
-        if not used:
-            errors.append(f"event {event['id']}: no source")
-        for name in sorted(set(used)):
-            if name not in sources:
-                errors.append(f"event {event['id']}: source {name} is not in data/sources.json")
-            elif not is_open(sources[name].get("terms"), config):
-                errors.append(
-                    f"event {event['id']}: source {name} has no open licence, it belongs in the private edition"
-                )
-    return errors
-
-
-def image_errors(images: list[dict], config: dict) -> list[str]:
+def image_errors(images: list[dict], sources: dict[str, dict], config: dict) -> list[str]:
     errors = []
     for image in images:
         clearance = image.get("clearance")
@@ -73,14 +32,24 @@ def image_errors(images: list[dict], config: dict) -> list[str]:
         errors += [f"image {image['id']}: no {field}" for field in missing(image, PROOF[clearance])]
         if clearance == "licence" and image.get("licence") and not is_open(image["licence"], config):
             errors.append(f"image {image['id']}: '{image['licence']}' is not an accepted open licence")
+        if clearance in ("licence", "site_terms"):
+            owners = {owner_of(image.get(field), sources) for field in ("page_url", "url")}
+            errors += [
+                f"image {image['id']}: it comes from {owner}, where only the name, the date and the place may be used"
+                for owner in sorted(owners - {None})
+                if use_of(owner, sources) == "facts_only"
+            ]
     return errors
 
 
-def text_errors(texts: dict[str, list[dict]], config: dict) -> list[str]:
+def text_errors(texts: dict[str, list[dict]], sources: dict[str, dict], config: dict) -> list[str]:
     errors = []
     for event, versions in texts.items():
         for text in versions:
             where = f"text {event} {text.get('lang')}"
+            owner = owner_of(text.get("source_url"), sources)
+            if use_of(owner, sources) in ("facts_only", "not_allowed"):
+                errors.append(f"{where}: it comes from {owner}, which has no open licence")
             if text.get("licence") == "own":
                 continue
             errors += [f"{where}: no {field}" for field in missing(text, TEXT_PROOF)]
@@ -89,19 +58,28 @@ def text_errors(texts: dict[str, list[dict]], config: dict) -> list[str]:
     return errors
 
 
+def history_errors(histories: list[tuple[str, list[dict]]], sources: dict[str, dict]) -> list[str]:
+    return [
+        f"history of {name}: {fact.get('key')} does not come from a source with an open licence"
+        for name, facts in histories
+        for fact in facts
+        if use_of(owner_of(fact.get("source_url"), sources), sources) != "open"
+    ]
+
+
 def documents(folder: Path) -> Iterator[tuple[str, dict | list]]:
     for path in sorted(folder.rglob("*.json")):
         yield path.name, json.loads(path.read_text(encoding="utf-8"))
 
 
-def catalogue_events(data: Path) -> list[dict]:
-    events = []
+def catalogue_rows(data: Path, table: str) -> list[dict]:
+    rows = []
     for name, content in documents(data / "catalog"):
-        if name == "events.json":
-            events += content
+        if name == f"{table}.json":
+            rows += content
         elif isinstance(content, dict):
-            events += content["events"]
-    return events
+            rows += content[table]
+    return rows
 
 
 def catalogue_images(data: Path) -> list[dict]:
@@ -110,13 +88,33 @@ def catalogue_images(data: Path) -> list[dict]:
     return [image for town in [*old, *towns] for image in town]
 
 
+def histories(data: Path) -> list[tuple[str, list[dict]]]:
+    ready = [row for _, town in documents(data / "media" / "facts") for row in town.items()]
+    stories = [town.items() for _, town in documents(data / "media" / "stories")]
+    return ready + [(name, story["facts"]) for town in stories for name, story in town]
+
+
+def banned_everywhere(data: Path, sources: dict[str, dict]) -> list[str]:
+    return [
+        error
+        for path in sorted(data.rglob("*.json"))
+        if path != data / "sources.json"
+        for error in banned_errors(
+            path.relative_to(data).as_posix(), json.loads(path.read_text(encoding="utf-8")), sources
+        )
+    ]
+
+
 def data_errors(data: Path, config: dict) -> tuple[list[str], str]:
     sources = json.loads((data / "sources.json").read_text(encoding="utf-8"))
-    events, images = catalogue_events(data), catalogue_images(data)
+    events, images = catalogue_rows(data, "events"), catalogue_images(data)
+    places = {place["id"]: place for place in catalogue_rows(data, "places")}
     texts = [town for _, town in documents(data / "media" / "texts")]
-    errors = source_errors(sources, config) + event_errors(events, sources, config) + image_errors(images, config)
+    errors = source_errors(sources, config) + event_errors(events, places, sources)
+    errors += image_errors(images, sources, config) + history_errors(histories(data), sources)
     for town in texts:
-        errors += text_errors(town, config)
+        errors += text_errors(town, sources, config)
+    errors += banned_everywhere(data, sources)
     if not events:
         errors.append("no festival found in data/catalog, so nothing was checked")
     return (

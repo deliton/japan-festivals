@@ -15,7 +15,7 @@ The source of truth is a readable JSON file per municipality, in `data/`. The SQ
 | `db/yoibi.sqlite` | The database that the site reads and the app ships with | no, built |
 | `public/data/` | Manifest, whole database and deltas, for the app to download | no, built |
 
-There are two editions. The open one is this repository: festivals known only from openly licensed pages. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
+There are two editions. The open one is this repository: festivals from openly licensed pages, and the name, date and place of others with a link to the page they were read on. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
 
 Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 45 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
 

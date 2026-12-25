@@ -35,6 +35,11 @@
   display: flex;
   align-items: baseline;
   gap: 0.25rem;
+  height: 4.5rem;
+}
+
+.month:lang(en) {
+  height: 2.5rem;
 }
 
 .numeral {

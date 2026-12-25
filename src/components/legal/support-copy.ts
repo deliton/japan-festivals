@@ -79,7 +79,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
         title: "使い方",
         questions: [
           {
-            id: "places",
+            id: "saved-places",
             question: "近い順の基準になる場所を変えたい",
             answer: [
               "サイトの上にある「マイ場所」で、自宅とあと2つ、合わせて3つまで選べます。「消す」で外せます。",
@@ -181,7 +181,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
         title: "Using Yoibi",
         questions: [
           {
-            id: "places",
+            id: "saved-places",
             question: "How do I change my places?",
             answer: [
               "Open “My places” at the top of the site and choose up to three: home and two more. “Clear” removes one.",

@@ -25,6 +25,11 @@
   font-size: 1.0625rem;
 }
 
+.sources a,
+.photos a {
+  padding-block: 0.125rem;
+}
+
 .muted {
   color: var(--muted);
 }

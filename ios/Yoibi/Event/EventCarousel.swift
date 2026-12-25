@@ -1,0 +1,121 @@
+import SwiftUI
+import YoibiCore
+
+struct EventCarousel: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.language) private var language
+    let detail: EventDetail
+    @Binding var selection: Int
+    @Binding var sheet: EventSheet?
+
+    private var photos: [EventPhoto] { detail.photos }
+    private var pages: Int { photos.count + (showsCover ? 1 : 0) }
+    private var showsCover: Bool { !photos.contains { $0.kind != .place } }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            pager
+            if pages > 1 { thumbs }
+            if !photos.isEmpty { caption.padding(.horizontal, 16) }
+        }
+    }
+
+    private var pager: some View {
+        TabView(selection: $selection) {
+            ForEach(0..<pages, id: \.self) { index in
+                page(index).tag(index).accessibilityElement().accessibilityLabel(label(index))
+                    .accessibilityAddTraits(.isImage)
+            }
+        }
+        .tabViewStyle(.page(indexDisplayMode: .never))
+        .aspectRatio(4 / 3, contentMode: .fit)
+        .overlay(alignment: .bottom) { if pages > 1 { dots } }
+    }
+
+    @ViewBuilder private func page(_ index: Int) -> some View {
+        if index < photos.count {
+            RemotePhoto(url: photos[index].url, fills: photos[index].isCropped) {
+                CoverView(art: CoverArt(detail.summary))
+            }
+        } else {
+            CoverView(art: CoverArt(detail.summary))
+        }
+    }
+
+    private var dots: some View {
+        HStack(spacing: 5) {
+            ForEach(0..<pages, id: \.self) { index in
+                Capsule().fill(.white.opacity(index == selection ? 1 : 0.55))
+                    .frame(width: index == selection ? 14 : 6, height: 6)
+            }
+        }
+        .padding(.horizontal, 8).padding(.vertical, 5)
+        .background(Color.night, in: .capsule)
+        .padding(.bottom, 14)
+        .accessibilityHidden(true)
+    }
+
+    private var thumbs: some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: 8) {
+                ForEach(0..<pages, id: \.self) { index in
+                    Button {
+                        withAnimation(.snappy) { selection = index }
+                    } label: {
+                        page(index).frame(width: 82, height: 61.5).clipShape(.rect(cornerRadius: 8))
+                            .padding(3)
+                            .overlay {
+                                RoundedRectangle(cornerRadius: 11)
+                                    .strokeBorder(index == selection ? Color.ink : Color.clear, lineWidth: 2)
+                            }
+                    }
+                    .buttonStyle(PressableStyle())
+                    .accessibilityLabel(label(index))
+                    .accessibilityAddTraits(index == selection ? .isSelected : [])
+                }
+            }
+            .padding(.horizontal, 13)
+        }
+        .scrollIndicators(.hidden)
+        .defaultScrollAnchor(.center, for: .alignment)
+    }
+
+    private var caption: some View {
+        HStack(spacing: 16) {
+            Text(captionText).font(.footnote).foregroundStyle(Color.inkSecondary)
+            if model.options.sharesPhotos {
+                LinkButton(title: language("写真を送る", "Send a photo"), font: .footnote.weight(.bold)) { sheet = .send }
+            }
+        }
+    }
+
+    private var captionText: String {
+        guard selection < photos.count else { return language("イラスト", "Illustration") }
+        let photo = photos[selection]
+        return photo.kindLabel(detail.summary.place.kind, language) ?? photo.title(language)
+    }
+
+    private func label(_ index: Int) -> String {
+        let name = index < photos.count ? photos[index].title(language) : language("イラスト", "Illustration")
+        return language("写真\(index + 1)/\(pages)：\(name)", "Photo \(index + 1) of \(pages): \(name)")
+    }
+}
+
+extension EventPhoto {
+    func title(_ language: Language) -> String {
+        let caption = language(captionJa ?? captionEn ?? "", captionEn ?? captionJa ?? "")
+        return caption.isEmpty ? language("写真", "Photo") : language("写真：\(caption)", "Photo: \(caption)")
+    }
+
+    func kindLabel(_ place: PlaceKind, _ language: Language) -> String? {
+        switch kind {
+        case .place: return place.photoLabel(language)
+        case .organiser: return language("主催者提供", "Provided by the organiser")
+        case .visitor:
+            let year = takenYear.map { language("・\($0)年", ", \($0)") } ?? ""
+            return language("みんなの写真", "Visitor photo") + year
+        case .illustration: return language("イラスト", "Illustration")
+        case .event: return nil
+        }
+    }
+}

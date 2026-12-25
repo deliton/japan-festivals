@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>ja</string>
+		<string>en</string>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>BigShoulders-ExtraBold.ttf</string>
+		<string>ZenKakuGothicNew-Black.ttf</string>
+	</array>
+	<key>YoibiAdFreeProduct</key>
+	<string>$(YOIBI_AD_FREE_PRODUCT)</string>
+	<key>YoibiPhotoSharing</key>
+	<string>$(YOIBI_PHOTO_SHARING)</string>
+	<key>YoibiServerURL</key>
+	<string>$(YOIBI_SERVER_URL)</string>
+</dict>
+</plist>

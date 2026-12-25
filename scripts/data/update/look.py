@@ -106,15 +106,16 @@ def closeness(event: dict, today: date) -> date:
     return first_day(next_edition(event, today))
 
 
-def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date, everything: bool = False) -> dict:
+def due_now(events: list[dict], looked: dict[str, str], today: date, also: set[int]) -> list[dict]:
+    coming = [event for event in events if next_edition(event, today)]
+    return [event for event in coming if event["id"] in also or is_due(event, looked, today)]
+
+
+def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date, also: set[int]) -> dict:
     links = links_of(calendar.data)
     readable = readable_sources(sources)
     looked = tree.read_json(pages.cache / LOOKED, {})
-    due = [
-        event
-        for event in calendar.events
-        if (everything and next_edition(event, today)) or is_due(event, looked, today)
-    ]
+    due = due_now(calendar.events, looked, today, also)
     wanted = [
         (event, addresses(event, links, readable)) for event in sorted(due, key=lambda row: closeness(row, today))
     ]

@@ -85,7 +85,7 @@ class WholeUpdateTests(RefreshCase):
             path: town | {"events": [event for event in town["events"] if event["sources"]]}
             for path, town in calendar.towns.items()
         }
-        given = refresh.look(calendar, SOURCES, pages, date(2027, 7, 5))
+        given = refresh.look(calendar, SOURCES, pages, date(2027, 7, 5), set())
         self.assertEqual([item["event"] for item in given["observations"]], [KOMAGABAYASHI])
         self.assertEqual(given["waiting"], [TAISHOSUJI])
 

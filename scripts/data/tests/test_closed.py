@@ -34,6 +34,8 @@ class ClosedSourceTests(unittest.TestCase):
     def test_nothing_at_all_from_a_source_that_forbids_it(self):
         with self.assertRaisesRegex(ValueError, "forbids"):
             self.refuse("walkerplus")
+        with self.assertRaisesRegex(ValueError, "not in the list"):
+            self.refuse("nobody")
 
 
 if __name__ == "__main__":

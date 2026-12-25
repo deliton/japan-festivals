@@ -2,14 +2,15 @@ from __future__ import annotations
 
 
 def is_open(source: str, sources: dict[str, dict]) -> bool:
-    return sources[source]["use"] == "open"
+    return sources.get(source, {}).get("use") == "open"
 
 
 def problems_of(event: dict, place: dict, sources: dict[str, dict]) -> list[str]:
     named, facts = {item["source"] for item in event["sources"]}, event.get("facts", [])
     everywhere = named | {fact["source"] for fact in facts}
     found = {
-        "a source that forbids it": any(sources[source]["use"] == "not_allowed" for source in everywhere),
+        "a source that is not in the list": not everywhere <= sources.keys(),
+        "a source that forbids it": any(sources.get(name, {}).get("use") == "not_allowed" for name in everywhere),
         "a fact from a source without an open licence": not all(is_open(fact["source"], sources) for fact in facts),
     }
     if not all(is_open(source, sources) for source in named):

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       everything:
-        description: Read every page, not only the ones that are due
+        description: Read every page, not only the ones that are due, for up to 30 minutes
         type: boolean
         default: false
 

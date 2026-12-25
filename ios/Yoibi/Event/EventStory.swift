@@ -97,7 +97,7 @@ struct EventStorySections: View {
         switch place.kind {
         case .shrine: return language("神社について", "About the shrine")
         case .temple: return language("お寺について", "About the temple")
-        case .venue: return language("会場について", "About the venue")
+        case .venue: return language("会場について", "About the place")
         }
     }
 }

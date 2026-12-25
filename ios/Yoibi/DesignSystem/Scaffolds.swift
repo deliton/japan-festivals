@@ -199,6 +199,10 @@ struct TextBlock: View {
     let text: String
 
     var body: some View {
-        Text(text).lineSpacing(6).fixedSize(horizontal: false, vertical: true)
+        VStack(alignment: .leading, spacing: 10) {
+            ForEach(text.split(separator: "\n"), id: \.self) { paragraph in
+                Text(paragraph).lineSpacing(6).fixedSize(horizontal: false, vertical: true)
+            }
+        }
     }
 }

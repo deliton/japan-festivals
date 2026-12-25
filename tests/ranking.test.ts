@@ -7,8 +7,9 @@ import { rankEvents } from "@/lib/ranked";
 import { score } from "@/lib/ranking";
 import type { EventSummary } from "@/lib/types";
 import { makeVersions } from "./versions";
+import { SAMPLE } from "./expectations";
 
-const db = openDatabase("db/yoibi.sqlite");
+const db = openDatabase(SAMPLE);
 const TARUMI = { lat: 34.63, lon: 135.054 };
 const today = "2027-01-01";
 const all = { today, limit: 100 } as const;

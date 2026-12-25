@@ -4,10 +4,10 @@ import { openDatabase } from "@/lib/db";
 import { must } from "@/lib/must";
 import { countEvents, eventDetail, indexableEvents, isIndexable, listEvents } from "@/lib/queries";
 import { tokens } from "@/lib/search";
-import { expectFound, expectSearchLikeScan } from "./expectations";
+import { expectFound, expectSearchLikeScan, SAMPLE } from "./expectations";
 import { severalYears } from "./versions";
 
-const db = openDatabase("db/yoibi.sqlite");
+const db = openDatabase(SAMPLE);
 const named = (query: string) => listEvents(db, { query }).items;
 const day = (date: string) => countEvents(db, { from: date, to: date, undated: false });
 const undatedNames = (from: string, to: string) =>

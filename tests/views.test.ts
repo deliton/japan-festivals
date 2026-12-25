@@ -1,14 +1,15 @@
 import { describe, expect, it } from "vitest";
+import { openDatabase } from "@/lib/db";
 import { areas } from "@/lib/areas";
 import { listCredits, listSources } from "@/lib/credits";
 import { countDays } from "@/lib/days";
-import { openDatabase } from "@/lib/db";
 import { must } from "@/lib/must";
 import { countEvents, listEvents } from "@/lib/queries";
 import { suggest } from "@/lib/suggest";
 import { severalYears } from "./versions";
+import { SAMPLE } from "./expectations";
 
-const db = openDatabase("db/yoibi.sqlite");
+const db = openDatabase(SAMPLE);
 
 describe("days", () => {
   it("counts an event on each of its days and leaves cancelled ones out", () => {

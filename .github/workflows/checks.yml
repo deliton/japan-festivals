@@ -12,8 +12,135 @@ concurrency:
   group: checks-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
+env:
+  BASE_SHA: ${{ github.event.pull_request.base.sha }}
+
 jobs:
-  data:
+  changes:
+    name: What changed
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      swift: ${{ steps.areas.outputs.swift }}
+      web: ${{ steps.areas.outputs.web }}
+      data: ${{ steps.areas.outputs.data }}
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - id: areas
+        run: python3 scripts/quality/changes.py --base "$BASE_SHA" --github-output "$GITHUB_OUTPUT"
+
+  scripts:
+    name: Scripts and workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: scripts/verify.sh scripts
+
+  repository:
+    name: Repository rules
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: scripts/verify.sh repository
+
+  secrets:
+    name: Secrets
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - run: scripts/verify.sh secrets
+
+  duplication:
+    name: Duplication
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: scripts/verify.sh duplication
+
+  website:
+    name: Website lint
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Node 22
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: "22"
+          cache: npm
+      - run: scripts/verify.sh website
+
+  swift-format:
+    name: Swift format
+    needs: changes
+    if: needs.changes.outputs.swift == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: scripts/verify.sh swift-format
+
+  swift-lint:
+    name: SwiftLint
+    needs: changes
+    if: needs.changes.outputs.swift == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: scripts/verify.sh swift-lint
+
+  swift-complexity:
+    name: Swift complexity
+    needs: changes
+    if: needs.changes.outputs.swift == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: scripts/verify.sh swift-complexity
+
+  data-tests:
+    name: Data tests
+    needs: changes
+    if: needs.changes.outputs.data == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -27,7 +154,10 @@ jobs:
           python-version: "3.12"
       - run: npm run test:data
 
-  web:
+  website-tests:
+    name: Website tests
+    needs: changes
+    if: needs.changes.outputs.web == 'true' || needs.changes.outputs.data == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
@@ -47,6 +177,32 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm ci
-      - run: npm run typecheck
       - run: npm test
       - run: npm run test:http
+
+  gate:
+    name: Quality gate
+    if: always()
+    needs:
+      - changes
+      - scripts
+      - repository
+      - secrets
+      - duplication
+      - website
+      - swift-format
+      - swift-lint
+      - swift-complexity
+      - data-tests
+      - website-tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Every check passed
+        env:
+          NEEDS_JSON: ${{ toJSON(needs) }}
+        run: python3 scripts/quality/gate.py

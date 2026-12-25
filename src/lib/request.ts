@@ -13,7 +13,8 @@ export function number(params: Params, name: string, min: number, max: number, f
     throw new BadRequest(`${name} is required`);
   }
   const value = Number(text);
-  if (!Number.isFinite(value) || value < min || value > max) throw new BadRequest(`${name} must be between ${min} and ${max}`);
+  if (!Number.isFinite(value) || value < min || value > max)
+    throw new BadRequest(`${name} must be between ${min} and ${max}`);
   return value;
 }
 
@@ -23,7 +24,11 @@ export function integer(params: Params, name: string, min: number, max: number, 
   return value;
 }
 
-export function choice<Value extends string>(params: Params, name: string, allowed: readonly Value[]): Value | undefined {
+export function choice<Value extends string>(
+  params: Params,
+  name: string,
+  allowed: readonly Value[],
+): Value | undefined {
   const text = params.get(name);
   if (!text) return undefined;
   if (!allowed.includes(text as Value)) throw new BadRequest(`${name} must be one of ${allowed.join(", ")}`);
@@ -37,16 +42,29 @@ function day(params: Params, name: string): string | undefined {
   return text;
 }
 
+function states(params: Params): State[] | undefined {
+  const wanted = params.get("state")?.split(",").filter(Boolean) as State[] | undefined;
+  if (wanted?.some((state) => !STATES.includes(state))) {
+    throw new BadRequest(`state must be one of ${STATES.join(", ")}`);
+  }
+  return wanted;
+}
+
+function city(params: Params): string | undefined {
+  const code = params.get("city") || undefined;
+  if (code && !/^\d{5}$/.test(code)) throw new BadRequest("city must be a five digit municipality code");
+  return code;
+}
+
 export function filters(params: Params): Filters {
   const from = day(params, "from");
   const to = day(params, "to");
   if (from && to && from > to) throw new BadRequest("from must not be after to");
-  const states = params.get("state")?.split(",").filter(Boolean) as State[] | undefined;
-  if (states?.some((state) => !STATES.includes(state))) throw new BadRequest(`state must be one of ${STATES.join(", ")}`);
-  const city = params.get("city") || undefined;
-  if (city && !/^\d{5}$/.test(city)) throw new BadRequest("city must be a five digit municipality code");
   return {
-    from, to, city, states,
+    from,
+    to,
+    states: states(params),
+    city: city(params),
     type: choice<EventType>(params, "type", TYPES),
     query: params.get("q")?.slice(0, 100) || undefined,
     undated: params.get("undated") !== "0",

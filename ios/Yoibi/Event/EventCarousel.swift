@@ -4,6 +4,7 @@ import YoibiCore
 struct EventCarousel: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.statusBarHeight) private var statusBarHeight
     @Environment(\.accessibilityReduceMotion) private var reducesMotion
     let detail: EventDetail
     @Binding var selection: Int
@@ -39,10 +40,10 @@ struct EventCarousel: View {
         if index < photos.count {
             let photo = photos[index]
             RemotePhoto(
-                url: photo.url, size: size, focus: photo.focus, fills: photo.isCropped || photo.focus != nil
+                url: photo.url, size: size, focus: photo.focus, fills: photo.width >= photo.height
             ) { Color.sunk }
         } else {
-            CoverView(art: CoverArt(detail.summary))
+            CoverView(art: CoverArt(detail.summary), clearance: size == .large ? statusBarHeight : 0)
         }
     }
 

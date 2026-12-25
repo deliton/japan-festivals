@@ -6,7 +6,9 @@ from pathlib import Path
 
 from settings import ROOT, tracked_files
 
-HASH_LINE = re.compile(r"^\s*#(?!!)|\s#\s")
+HASH_LINE = re.compile(r"^\s*#(?!!)|\s#")
+HEREDOC = re.compile(r"<<-?\s*(?P<quote>[\'\"]?)(?P<word>\w+)(?P=quote)")
+TEXT_BLOCK = re.compile(r"^(?P<indent>\s*)(?:-\s+)?(?!run:)[\w-]+:\s*[|>][+-]?\s*$")
 QUOTED = re.compile(r"'[^']*'|\"(?:\\.|[^\"\\])*\"")
 SWIFT_SWITCH_OFF = re.compile(r"swiftlint:(?:disable|enable)|swift-format-ignore|periphery:ignore")
 
@@ -20,9 +22,38 @@ def python_comments(text: str) -> list[int]:
     ]
 
 
+def without_heredocs(lines: list[str]) -> list[str]:
+    kept, end = [], None
+    for line in lines:
+        found = None if end else HEREDOC.search(line)
+        kept.append("" if end else line)
+        if end and line.strip() == end:
+            end = None
+        elif found:
+            end = found["word"]
+    return kept
+
+
+def without_text_blocks(lines: list[str]) -> list[str]:
+    kept, indent = [], None
+    for line in lines:
+        if indent is not None and line.strip() and len(line) - len(line.lstrip()) <= indent:
+            indent = None
+        inside = indent is not None
+        found = None if inside else TEXT_BLOCK.match(line)
+        kept.append("" if inside else line)
+        if found:
+            indent = len(found["indent"])
+    return kept
+
+
 def hash_comments(text: str) -> list[int]:
-    lines = enumerate(text.splitlines(), start=1)
-    return [number for number, line in lines if HASH_LINE.search(QUOTED.sub("''", line))]
+    lines = without_heredocs(text.splitlines())
+    return [number for number, line in enumerate(lines, start=1) if HASH_LINE.search(QUOTED.sub("''", line))]
+
+
+def yaml_comments(text: str) -> list[int]:
+    return hash_comments("\n".join(without_text_blocks(text.splitlines())))
 
 
 def pattern_lines(pattern: str, text: str) -> list[int]:
@@ -45,8 +76,8 @@ def swift_switches(text: str) -> list[int]:
 READERS = {
     ".py": python_comments,
     ".sh": hash_comments,
-    ".yml": hash_comments,
-    ".yaml": hash_comments,
+    ".yml": yaml_comments,
+    ".yaml": yaml_comments,
     ".toml": hash_comments,
     ".sql": sql_comments,
     ".css": css_comments,

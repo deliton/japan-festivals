@@ -15,7 +15,7 @@ import delta
 import published
 import rules
 import tree
-from editions import ROOT, edition
+from editions import ROOT, SAMPLE, edition
 from search_text import tokens
 
 PRIVATE = (edition("full").data / "catalog").exists()
@@ -100,6 +100,21 @@ class OpenEditionTests(unittest.TestCase):
         ready = {image["id"] for image in self.catalog["images"] if image["clearance"] and image["looked_on"]}
         self.assertEqual(shown, ready)
 
+    def test_build_is_repeatable(self):
+        with tempfile.TemporaryDirectory() as folder:
+            first = built(self.catalog, self.reference, folder)
+            again = built(self.catalog, self.reference, folder, "b.sqlite")
+            self.assertEqual(first.read_bytes(), again.read_bytes())
+
+    def test_search_tokens(self):
+        for case in json.loads((ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
+            self.assertEqual(tokens(case["text"]), case["tokens"])
+
+
+class SampleTests(unittest.TestCase):
+    def setUp(self):
+        self.catalog, self.reference = build_db.load("open", SAMPLE)
+
     def test_a_photo_nobody_looked_at_or_cleared_never_reaches_the_database(self):
         images = copy.deepcopy(self.catalog["images"])
         for number, image in enumerate(images):
@@ -125,16 +140,9 @@ class OpenEditionTests(unittest.TestCase):
             order = [row[0] for row in sqlite3.connect(path).execute("SELECT image_id FROM event_image ORDER BY id")]
         self.assertEqual(order, [3, 2, 1])
 
-    def test_build_is_repeatable(self):
-        with tempfile.TemporaryDirectory() as folder:
-            first = built(self.catalog, self.reference, folder)
-            again = built(self.catalog, self.reference, folder, "b.sqlite")
-            self.assertEqual(first.read_bytes(), again.read_bytes())
-
     def test_the_content_hash_does_not_depend_on_how_texts_are_packed(self):
         text = {"lang": "ja", "about": "祭り" * 50, "history": None, "history_subject": None, "origin": "own"}
         self.catalog["events"][0]["texts"] = [text | {"licence": "own"}]
-        self.addCleanup(self.catalog["events"][0].pop, "texts")
         with tempfile.TemporaryDirectory() as folder:
             path = built(self.catalog, self.reference, folder)
             again = Path(folder, "again.sqlite")
@@ -153,10 +161,6 @@ class OpenEditionTests(unittest.TestCase):
         rows = build_db.occurrence_rows(event | {"occurrences": [later, first]})
         self.assertEqual([row["start_date"] for row in rows], ["2027-05-05", "2027-11-20"])
         self.assertLess(rows[0]["id"], rows[1]["id"])
-
-    def test_search_tokens(self):
-        for case in json.loads((ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
-            self.assertEqual(tokens(case["text"]), case["tokens"])
 
 
 class TreeTests(unittest.TestCase):
@@ -234,7 +238,7 @@ class PublishedTests(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.folder = Path(folder.name)
-        self.catalog, self.reference = build_db.load("open")
+        self.catalog, self.reference = build_db.load("open", SAMPLE)
         self.site: dict[str, bytes] = {}
 
     def publish(self, state: str) -> dict:

@@ -5,7 +5,7 @@ import { CODE_URL, SHELL } from "./copy";
 import { LanguageSwitch } from "./language-switch";
 import styles from "./shell.module.css";
 
-const ENTRIES = ["areas", "about", "sources", "app", "support", "privacy"] as const;
+const ENTRIES = ["this-weekend", "areas", "about", "sources", "app", "support", "privacy"] as const;
 
 export function Footer({ lang }: { lang: Lang }) {
   const words = SHELL[lang];

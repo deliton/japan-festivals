@@ -1,7 +1,7 @@
 import { launch, type Colours, type Launch, type Spot } from "./launch";
 import { hash } from "./maths";
 import type { ShellKind } from "./shells";
-import { COLOURS, Show, type Stage } from "./show";
+import { COLOURS, Show, type Rhythm, type Stage } from "./show";
 
 export type SkyName = "home" | "app";
 
@@ -11,7 +11,7 @@ export interface Sky {
   ground: number;
   stage: Stage;
   opening: readonly Cue[];
-  repeatsFrom: number;
+  rhythm: Rhythm;
 }
 
 type Cue = readonly [kind: ShellKind, opens: number, spot: number, colours: Colours];
@@ -54,7 +54,7 @@ export const SKIES: Record<SkyName, Sky> = {
       [750, 190, 130],
     ]),
     opening: HOME_OPENING,
-    repeatsFrom: 8.6,
+    rhythm: { from: 8.6, launches: 7, rest: 2.1 },
   },
   app: {
     size: [1600, 1000],
@@ -66,7 +66,7 @@ export const SKIES: Record<SkyName, Sky> = {
       [1150, 392, 92],
     ]),
     opening: APP_OPENING,
-    repeatsFrom: 14.5,
+    rhythm: { from: 14.5, launches: 5, rest: 3.1 },
   },
 };
 
@@ -86,11 +86,11 @@ export function stageBelow({ stage, ground }: Sky, top: number): Stage {
   };
 }
 
-export function skyShow({ opening, repeatsFrom }: Sky, stage: Stage): Show {
+export function skyShow({ opening, rhythm }: Sky, stage: Stage): Show {
   return new Show(
     stage,
     opening.flatMap((cue, order) => cued(stage, cue, order)),
-    repeatsFrom,
+    rhythm,
   );
 }
 

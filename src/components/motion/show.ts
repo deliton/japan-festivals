@@ -34,12 +34,20 @@ function verse(stage: Stage, n: number, i: number, opens: number): Launch {
   return launch({ kind, opens, spot, floor: stage.floor, seed, colours });
 }
 
-function phrase(stage: Stage, n: number, start: number): Launch[] {
-  let opens = start + 1.4;
-  return Array.from({ length: 5 }, (_, i) => {
+export interface Rhythm {
+  from: number;
+  launches: number;
+  rest: number;
+}
+
+const NEVER: Rhythm = { from: Infinity, launches: 0, rest: 0 };
+
+function phrase(stage: Stage, n: number, { from, launches, rest }: Rhythm): Launch[] {
+  let opens = from + n * PHRASE + 1.4;
+  return Array.from({ length: launches }, (_, i) => {
     const l = verse(stage, n, i, opens);
-    const rests = i === 1 || i === 3;
-    opens += rests ? 3.1 + hash(l.seed, 7) * 0.9 : 0.62 + hash(l.seed, 8) * 0.75;
+    const rests = i % 2 === 1;
+    opens += rests ? rest + hash(l.seed, 7) * 0.9 : 0.62 + hash(l.seed, 8) * 0.75;
     return l;
   });
 }
@@ -51,13 +59,13 @@ export class Show {
   constructor(
     readonly stage: Stage,
     readonly opening: readonly Launch[],
-    private readonly loopFrom = Infinity,
+    private readonly rhythm = NEVER,
   ) {}
 
   at(t: number): Launch[] {
     const scripted = [...this.opening, ...this.extra];
-    if (t < this.loopFrom) return scripted;
-    const now = Math.floor((t - this.loopFrom) / PHRASE);
+    if (t < this.rhythm.from) return scripted;
+    const now = Math.floor((t - this.rhythm.from) / PHRASE);
     return [...scripted, ...(now > 0 ? this.phrase(now - 1) : []), ...this.phrase(now)];
   }
 
@@ -68,7 +76,7 @@ export class Show {
   }
 
   private phrase(n: number): Launch[] {
-    const list = this.phrases.get(n) ?? phrase(this.stage, n, this.loopFrom + n * PHRASE);
+    const list = this.phrases.get(n) ?? phrase(this.stage, n, this.rhythm);
     this.phrases.set(n, list);
     this.phrases.delete(n - 2);
     return list;

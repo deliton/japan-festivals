@@ -19,6 +19,14 @@ if ! gh api "repos/{owner}/{repo}/contents/ios/scripts/own_photos.py?ref=$commit
     exit 1
 fi
 
+whole="$(gh api "repos/{owner}/{repo}/actions/runs/$run/jobs?per_page=100" --jq '
+    [.jobs[] | select(.name | test("^(Screens|Landing page pictures) \\(|^All pictures"))]
+    | length > 0 and all(.[]; .conclusion == "success")')"
+if [[ "$whole" != "true" ]]; then
+    echo "Some pictures of this run are missing, so nothing is saved." >&2
+    exit 1
+fi
+
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 gh run download "$run" --name yoibi-prints --dir "$work/prints"

@@ -1,27 +1,50 @@
+import re
 import unicodedata
 from collections import defaultdict
 from itertools import combinations
+from urllib.parse import unquote
 
 ONE_PAGE_EACH = ("hyogo-jinjacho", "wikipedia")
+CHOME = re.compile(r"[一二三四五六七八九十]+丁目?$")
+FESTIVAL = re.compile(r"例大祭|例祭|大祭|祭り|まつり|祭礼")
 
 
 def plain(name: str) -> str:
     return "".join(unicodedata.normalize("NFKC", name).split())
 
 
-def same_place(one: dict, other: dict) -> bool:
-    if one["id"] == other["id"]:
+def same_town(one: str | None, other: str | None) -> bool:
+    if one is None or other is None or one == other:
         return True
-    return one["town_ja"] == other["town_ja"] or None in (one["town_ja"], other["town_ja"])
+    return CHOME.sub("", one) == other or CHOME.sub("", other) == one
+
+
+def bare(event: dict, place: dict) -> str:
+    return FESTIVAL.sub("祭", plain(event["name_ja"]).replace(plain(place["name_ja"]), ""))
+
+
+def pages_of(event: dict, source: str) -> set[str]:
+    return {unquote(item["url"]) for item in event["sources"] if item["source"] == source}
 
 
 def told_apart(one: dict, other: dict) -> bool:
-    pages = {item["source"]: item["url"] for item in one["sources"] if item["source"] in ONE_PAGE_EACH}
-    return any(pages.get(item["source"], item["url"]) != item["url"] for item in other["sources"])
+    pairs = [(pages_of(one, source), pages_of(other, source)) for source in ONE_PAGE_EACH]
+    return any(ours and theirs and not ours & theirs for ours, theirs in pairs)
 
 
-def day_of(event: dict) -> str | None:
-    return event["occurrences"][-1]["start"] if event["occurrences"] else None
+def days_of(event: dict) -> set[str]:
+    days = [item["start"] for item in event["occurrences"]] + [item["day"] for item in event["past"]]
+    return {day for day in days if day}
+
+
+def is_twin(one: dict, other: dict, places: dict[int, dict]) -> bool:
+    here, there = places[one["place"]], places[other["place"]]
+    if not days_of(one) & days_of(other):
+        return False
+    if here["id"] == there["id"]:
+        ours, theirs = bare(one, here), bare(other, there)
+        return ours in theirs or theirs in ours
+    return same_town(here["town_ja"], there["town_ja"]) and not told_apart(one, other)
 
 
 def twins(catalog: dict) -> list[tuple[int, int]]:
@@ -29,11 +52,6 @@ def twins(catalog: dict) -> list[tuple[int, int]]:
     groups = defaultdict(list)
     for event in catalog["events"]:
         place = places[event["place"]]
-        if day_of(event):
-            groups[place["municipality"], plain(place["name_ja"]), day_of(event)].append(event)
-    return [
-        (one["id"], other["id"])
-        for group in groups.values()
-        for one, other in combinations(group, 2)
-        if same_place(places[one["place"]], places[other["place"]]) and not told_apart(one, other)
-    ]
+        groups[place["municipality"], plain(place["name_ja"])].append(event)
+    pairs = (pair for group in groups.values() for pair in combinations(group, 2))
+    return [(one["id"], other["id"]) for one, other in pairs if is_twin(one, other, places)]

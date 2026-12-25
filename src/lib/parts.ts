@@ -1,9 +1,22 @@
 import type { DatabaseSync } from "node:sqlite";
 import { inflateRawSync } from "node:zlib";
 import { all, first } from "./db";
-import type { EventDetail, EventImage, EventText, Occurrence, Rule, TextOrigin } from "./types";
+import type {
+  EventDetail,
+  EventImage,
+  EventText,
+  FestivalKind,
+  Occurrence,
+  Rule,
+  SourcedText,
+  TextOrigin,
+} from "./types";
 
-type PackedText = TextOrigin & Pick<EventText, "lang" | "history_subject"> & { content: Uint8Array };
+interface Packed {
+  content: Uint8Array;
+}
+
+const TEXT_COLUMNS = "lang, content, origin, source_name, source_url, source_revision, licence";
 
 export const IMAGE_COLUMNS = `image.id, kind, url, width, height, taken_year, taken_on, is_cropped, changes, focus_x, focus_y,
   caption_ja, caption_en, author, source_name, page_url, licence, licence_url, credit_line`;
@@ -20,17 +33,31 @@ export function images(db: DatabaseSync, event: number, motif: string): EventIma
   return [...own, ...all<EventImage>(db, `${IMAGE} WHERE motif = ? ORDER BY id LIMIT 1`, [motif])];
 }
 
+function unpacked<Text>({ content, ...columns }: Packed): Text {
+  return { ...columns, ...JSON.parse(inflateRawSync(content).toString("utf8")) } as Text;
+}
+
 export function texts(db: DatabaseSync, event: number): EventText[] {
-  const packed = all<PackedText>(
+  const sql = `SELECT history_subject, licence_url, ${TEXT_COLUMNS} FROM event_text WHERE event_id = ?`;
+  return all<Packed & TextOrigin>(db, sql, [event]).map(unpacked<EventText>);
+}
+
+export function placeTexts(db: DatabaseSync, place: number): SourcedText[] {
+  const sql = `SELECT ${TEXT_COLUMNS} FROM place_text WHERE place_id = ? ORDER BY id`;
+  return all<Packed>(db, sql, [place]).map(unpacked<SourcedText>);
+}
+
+export function festivalKind(db: DatabaseSync, event: number): FestivalKind | null {
+  const rows = all<Packed & { kind: string; name: string }>(
     db,
-    `SELECT lang, history_subject, content, origin, source_name, source_url, source_revision, licence, licence_url
-     FROM event_text WHERE event_id = ?`,
+    `SELECT kind_text.kind, kind_text.name, ${TEXT_COLUMNS} FROM kind_text
+     JOIN event ON festival_kind = kind_text.kind WHERE event.id = ? ORDER BY kind_text.id`,
     [event],
   );
-  return packed.map(({ content, ...text }) => ({
-    ...text,
-    ...(JSON.parse(inflateRawSync(content).toString("utf8")) as Pick<EventText, "about" | "history">),
-  }));
+  const [ja, en] = rows;
+  if (!ja || !en) return null;
+  const found = rows.map(({ kind: _kind, name: _name, ...row }) => unpacked<SourcedText>(row));
+  return { id: ja.kind, name_ja: ja.name, name_en: en.name, texts: found };
 }
 
 export function calendar(db: DatabaseSync, event: number): Pick<EventDetail, "occurrences" | "rule" | "past"> {

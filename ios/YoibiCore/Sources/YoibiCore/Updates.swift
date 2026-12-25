@@ -79,7 +79,7 @@ public enum UpdatePlan: Sendable {
     case unsupported
 }
 
-public enum UpdateError: Error, Equatable {
+enum UpdateError: Error, Equatable {
     case damaged
     case badAddress
 }

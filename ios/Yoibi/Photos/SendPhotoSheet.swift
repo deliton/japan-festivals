@@ -164,15 +164,17 @@ struct SendPhotoSheet: View {
     }
 
     private func send() {
-        let submission = PhotoSubmission(
-            event: event.eventID, photos: drafts.map(\.upload), year: Int(year), credit: credit.isEmpty ? nil : credit
-        )
         step = .sending
-        Task { await deliver(submission) }
+        Task { await deliver() }
     }
 
-    private func deliver(_ submission: PhotoSubmission) async {
-        step = await SharingStep.after { try await model.sharing.send(submission) }
+    private func deliver() async {
+        step = await SharingStep.after {
+            try await model.sharing.send(
+                photos: drafts.map(\.upload), event: event.eventID, year: Int(year),
+                credit: credit.isEmpty ? nil : credit
+            )
+        }
     }
 }
 

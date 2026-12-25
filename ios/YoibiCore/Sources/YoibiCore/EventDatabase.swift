@@ -47,14 +47,6 @@ public final class EventDatabase {
         )
     }
 
-    public func search(_ query: String, limit: Int = 200) throws -> [Int] {
-        guard let expression = SearchText.matchExpression(query) else { return [] }
-        return try connection.rows(
-            "SELECT rowid FROM event_search WHERE event_search MATCH ? ORDER BY rank LIMIT ?",
-            [.text(expression), .init(limit)]
-        ) { $0.integer(0) }
-    }
-
     public func photoCredits() throws -> [PhotoCredit] {
         try connection.rows(
             """

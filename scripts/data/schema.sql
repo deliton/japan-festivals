@@ -63,6 +63,8 @@ CREATE TABLE event (
   wikidata_id TEXT,
   slug_ja TEXT NOT NULL,
   slug_en TEXT NOT NULL,
+  festival_kind TEXT NOT NULL,
+  texts_sha256 TEXT,
   CHECK (type <> 'fireworks' OR has_fireworks = 1)
 );
 
@@ -87,6 +89,35 @@ CREATE TABLE event_text (
   licence_url TEXT,
   UNIQUE (event_id, lang),
   CHECK (origin = 'own' OR (source_name IS NOT NULL AND source_url IS NOT NULL AND licence_url IS NOT NULL))
+);
+
+CREATE TABLE place_text (
+  id INTEGER PRIMARY KEY,
+  place_id INTEGER NOT NULL REFERENCES place (id),
+  lang TEXT NOT NULL CHECK (lang IN ('ja', 'en')),
+  content BLOB NOT NULL,
+  content_sha256 TEXT NOT NULL,
+  origin TEXT NOT NULL CHECK (origin = 'own'),
+  source_name TEXT NOT NULL,
+  source_url TEXT NOT NULL,
+  source_revision TEXT,
+  licence TEXT NOT NULL,
+  UNIQUE (place_id, lang)
+);
+
+CREATE TABLE kind_text (
+  id INTEGER PRIMARY KEY,
+  kind TEXT NOT NULL,
+  name TEXT NOT NULL,
+  lang TEXT NOT NULL CHECK (lang IN ('ja', 'en')),
+  content BLOB NOT NULL,
+  content_sha256 TEXT NOT NULL,
+  origin TEXT NOT NULL CHECK (origin = 'own'),
+  source_name TEXT NOT NULL,
+  source_url TEXT NOT NULL,
+  source_revision TEXT,
+  licence TEXT NOT NULL,
+  UNIQUE (kind, lang)
 );
 
 CREATE TABLE event_fact (

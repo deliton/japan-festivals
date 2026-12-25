@@ -36,7 +36,8 @@ const TABLES = [
   "image",
   "event_image",
   "platinum_criterion",
-] as const;
+];
+const DELTA_TABLES = [...TABLES, "place_text", "kind_text"];
 
 const SEARCH_ROW = `
   SELECT event.id, event.name_ja, event.name_reading, event.name_en, title_ja, title_en, highlight_ja, place.name_ja, place.name_reading,
@@ -138,14 +139,14 @@ function refuseMismatch(before: Map<string, string>, delta: Delta): void {
     throw new Error("The delta needs another schema");
   }
   if (before.get("content_sha256") !== delta.from) throw new Error("The delta starts from another version");
-  const unknown = Object.keys(delta.tables).filter((name) => !(TABLES as readonly string[]).includes(name));
+  const unknown = Object.keys(delta.tables).filter((name) => !DELTA_TABLES.includes(name));
   if (unknown.length > 0) throw new Error(`Unknown tables: ${unknown.join(", ")}`);
 }
 
 function changeContent(db: DatabaseSync, delta: Delta): void {
   const old = touched(db, delta);
   for (const id of old) indexRow(db, id, "remove");
-  for (const table of TABLES) {
+  for (const table of DELTA_TABLES) {
     const change = delta.tables[table];
     if (change) changeTable(db, table, change);
   }

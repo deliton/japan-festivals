@@ -83,8 +83,6 @@ enum AppConfiguration {
         text("YoibiServerHost").flatMap { URL(string: "https://\($0)") }
     }
 
-    static var photoHost: String? { text("YoibiPhotoHost").flatMap { URL(string: "https://\($0)")?.host() } }
-
     static let photos: URL? = {
         #if DEBUG
             if let folder = UserDefaults.standard.string(forKey: "photos") { return URL(fileURLWithPath: folder) }
@@ -109,7 +107,11 @@ enum AppConfiguration {
         return "\(number) (\(build))"
     }
 
-    static let website = URL(string: "https://github.com/deliton/japan-festivals")
+    static let code = URL(string: "https://github.com/deliton/japan-festivals")
+
+    static func website(_ language: Language, path: String = "") -> URL? {
+        text("YoibiWebsiteHost").flatMap { URL(string: "https://\($0)/\(language.rawValue)\(path)") }
+    }
 
     private static func text(_ key: String) -> String? {
         let value = Bundle.main.object(forInfoDictionaryKey: key) as? String

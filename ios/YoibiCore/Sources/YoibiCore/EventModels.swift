@@ -77,7 +77,6 @@ public struct Coordinate: Hashable, Sendable, Codable {
 }
 
 public struct EventPlace: Hashable, Sendable {
-    public let id: Int
     public let nameJa: String
     public let nameEn: String?
     public let reading: String?
@@ -117,7 +116,6 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
     public let nameEn: String?
     public let titleJa: String?
     public let titleEn: String?
-    public let highlightJa: String?
     public let type: EventType
     public let hasFireworks: Bool
     public let category: String

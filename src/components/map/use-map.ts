@@ -97,7 +97,7 @@ interface Wanted {
   lang: Lang;
   search: string;
   places: Places;
-  trial?: Trial;
+  trial?: Trial | undefined;
 }
 
 export function useMap({ lang, search, places, trial }: Wanted) {

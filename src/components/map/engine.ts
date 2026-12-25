@@ -37,7 +37,7 @@ export interface EngineOptions {
   dark: boolean;
   points: readonly MapPoint[];
   start: Box;
-  tiles?: string;
+  tiles?: string | undefined;
   onSignal: (signal: Signal) => void;
   onMarkers: (markers: PlacedMarker[]) => void;
   onArea: (area: Box) => void;

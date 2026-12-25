@@ -26,7 +26,6 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     title: { default: title, template: lang === "ja" ? `%s｜${name}` : `%s | ${name}` },
     description,
     openGraph: { siteName: name, type: "website", locale: lang === "ja" ? "ja_JP" : "en_US" },
-    robots: process.env.YOIBI_NOINDEX ? { index: false, follow: false } : undefined,
   };
 }
 

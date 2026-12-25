@@ -74,7 +74,7 @@ interface Props {
   events: readonly MapEvent[];
   total: number;
   unmapped: number;
-  trial?: Trial;
+  trial?: Trial | undefined;
   art: ReactNode;
   children: ReactNode;
 }

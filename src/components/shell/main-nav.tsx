@@ -10,7 +10,7 @@ import styles from "./shell.module.css";
 const ENTRIES = [
   { key: "list", path: "/list", near: true },
   { key: "map", path: "/map", near: false },
-  { key: "calendar", path: "/calendar", near: false },
+  { key: "calendar", path: "/calendar", near: true },
   { key: "areas", path: "/areas", near: false },
 ] as const;
 

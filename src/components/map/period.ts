@@ -9,7 +9,7 @@ export type Trial = (typeof TRIALS)[number];
 
 export interface MapQuery {
   period: Period;
-  type?: EventType;
+  type?: EventType | undefined;
 }
 
 export function oneOf<Value extends string>(allowed: readonly Value[], text: unknown): Value | undefined {
@@ -17,7 +17,8 @@ export function oneOf<Value extends string>(allowed: readonly Value[], text: unk
 }
 
 export function readQuery(values: Record<string, unknown>): Partial<MapQuery> {
-  return { period: oneOf(PERIODS, values.period), type: oneOf(TYPES, values.type) };
+  const period = oneOf(PERIODS, values.period);
+  return { ...(period && { period }), type: oneOf(TYPES, values.type) };
 }
 
 export function searchOf({ period, type }: Partial<MapQuery>): string {

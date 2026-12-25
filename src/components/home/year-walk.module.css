@@ -35,7 +35,7 @@
   flex: 1;
   flex-direction: column;
   min-width: 0;
-  padding: 5rem 0.625rem 0.875rem;
+  padding: 5rem 0.5rem 0.875rem;
   background: linear-gradient(transparent, rgb(10 16 37 / 66%) 4rem, rgb(10 16 37 / 92%));
 }
 
@@ -98,7 +98,7 @@
 
   .text > span:first-child,
   .cards li:nth-child(3n + 1) .text > span:first-child {
-    font-size: 6rem;
+    font-size: min(6rem, 7vw);
   }
 
   .text strong {

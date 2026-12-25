@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { type FocusEvent, type PointerEvent, useCallback, useEffect, useRef, useState } from "react";
 
 const TURN = 7000;
 const SLOW = /2g|3g/;
@@ -19,7 +19,10 @@ function usePlaying(count: number) {
   }, []);
 
   useEffect(() => {
-    const begin = () => setPlaying(!touched.current && count > 1 && mayPlay());
+    const begin = () => {
+      const isTyping = document.activeElement instanceof HTMLInputElement;
+      setPlaying(!touched.current && !isTyping && count > 1 && mayPlay());
+    };
     if (document.readyState === "complete") begin();
     else window.addEventListener("load", begin, { once: true });
     return () => window.removeEventListener("load", begin);
@@ -36,9 +39,23 @@ function usePlaying(count: number) {
   return { playing, play };
 }
 
+function useHold() {
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  return {
+    held: hovered || focused,
+    hold: {
+      onFocus: ({ target }: FocusEvent) => setFocused(target.matches(":focus-visible")),
+      onBlur: () => setFocused(false),
+      onPointerEnter: ({ pointerType }: PointerEvent) => setHovered(pointerType === "mouse"),
+      onPointerLeave: () => setHovered(false),
+    },
+  };
+}
+
 export function useTurns({ count, start }: { count: number; start: number }) {
   const [active, setActive] = useState(start);
-  const [held, setHeld] = useState(false);
+  const { held, hold } = useHold();
   const [ready, setReady] = useState<ReadonlySet<number>>(() => new Set());
   const { playing, play } = usePlaying(count);
   const next = (active + 1) % count;
@@ -61,11 +78,6 @@ export function useTurns({ count, start }: { count: number; start: number }) {
       setActive(index);
     },
     toggle: () => play(!playing),
-    hold: {
-      onFocus: () => setHeld(true),
-      onBlur: () => setHeld(false),
-      onPointerEnter: () => setHeld(true),
-      onPointerLeave: () => setHeld(false),
-    },
+    hold,
   };
 }

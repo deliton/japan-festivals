@@ -68,8 +68,8 @@ interface RailProps {
 function Rail({ lang, slides, turns: { active, playing, waiting, choose, toggle, hold } }: RailProps) {
   if (slides.length < 2) return null;
   return (
-    <div className={styles.rail} {...hold}>
-      <ol data-playing={waiting} aria-label={HOME[lang].choose}>
+    <div className={styles.rail}>
+      <ol {...hold} data-playing={waiting} aria-label={HOME[lang].choose}>
         {slides.map(({ key, short, title, when, state }, index) => (
           <li key={key}>
             <button

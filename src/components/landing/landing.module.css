@@ -73,7 +73,7 @@ body:has(.landing) > header > div:first-of-type {
   color: #fff;
 }
 
-body:has(.landing form) > header form {
+body:has(.landing form) > header form[role="search"] {
   visibility: hidden;
 }
 

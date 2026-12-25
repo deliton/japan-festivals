@@ -1,14 +1,10 @@
-Filtering the log data using "composedMessage CONTAINS "METER""
+Filtering the log data using "composedMessage BEGINSWITH "METER ""
 Timestamp               Ty Process[PID:TID]
-2026-12-25 17:51:19.712 Df Tour-Runner[40347:c5a3e] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
-2026-12-25 17:51:22.763 Df Yoibi[40358:c5b0b] (Foundation) METER art 0.0 ms
-2026-12-25 17:51:28.461 Df Yoibi[40358:c5b0b] (Foundation) METER drawing median 0.30 ms p95 0.47 ms worst 1.12 ms
-2026-12-25 17:51:28.510 Df Yoibi[40358:c5b0b] (Foundation) METER frames median 16.7 ms p95 25.2 ms worst 180.0 ms
-2026-12-25 17:51:32.477 Df Yoibi[40358:c5b0b] (Foundation) METER drawing median 0.16 ms p95 0.46 ms worst 1.06 ms
-2026-12-25 17:51:32.527 Df Yoibi[40358:c5b0b] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 17:51:36.577 Df Yoibi[40358:c5b0b] (Foundation) METER drawing median 0.14 ms p95 0.30 ms worst 0.51 ms
-2026-12-25 17:51:36.627 Df Yoibi[40358:c5b0b] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 86.4 ms
-2026-12-25 17:51:42.510 Df Yoibi[40358:c5b0b] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 1566.0 ms
-2026-12-25 17:51:46.677 Df Yoibi[40358:c5b0b] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 198.0 ms
-2026-12-25 17:51:48.027 Df Yoibi[40358:c5b0b] (Foundation) METER drawing median 0.14 ms p95 0.31 ms worst 19.18 ms
-2026-12-25 17:51:51.043 Df Yoibi[40358:c5b0b] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 300.8 ms
+2026-12-25 12:06:29.817 Df Tour-Runner[21709:10459] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 12:06:32.370 Df Yoibi[21843:105b8] (Foundation) METER art 0.0 ms
+2026-12-25 12:06:44.514 Df Yoibi[21843:105b8] (Foundation) METER drawing median 0.50 ms p95 1.41 ms worst 2.36 ms
+2026-12-25 12:06:44.610 Df Yoibi[21843:105b8] (Foundation) METER frames median 36.9 ms p95 114.9 ms worst 506.9 ms
+2026-12-25 12:06:52.817 Df Yoibi[21843:105b8] (Foundation) METER drawing median 0.38 ms p95 0.75 ms worst 1.27 ms
+2026-12-25 12:06:53.785 Df Yoibi[21843:105b8] (Foundation) METER frames median 17.3 ms p95 86.5 ms worst 1631.7 ms
+2026-12-25 12:06:58.334 Df Yoibi[21843:105b8] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 232.1 ms
+2026-12-25 12:07:06.117 Df Yoibi[21843:105b8] (Foundation) METER frames median 16.7 ms p95 82.2 ms worst 1228.0 ms

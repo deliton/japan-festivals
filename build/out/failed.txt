@@ -1,8 +1,0 @@
-test-full.txt:<worktree>/tour/Tour/Tour.swift:58: error: -[Tour.Tour testFull] : failed - no result for 三ノ宮駅
-test-full.txt:<worktree>/tour/Tour/Tour.swift:32: error: -[Tour.Tour testFull] : failed - no button 場所2の名前を変更
-test-full.txt:<worktree>/tour/Tour/Tour.swift:78: error: -[Tour.Tour testFull] : Failed to synthesize event: Neither element nor any descendant has keyboard focus. Event dispatch snapshot: Application, pid: 40220, label: 'よいび'
-test-full.txt:	 Executed 1 test, with 3 failures (0 unexpected) in 67.520 (67.523) seconds
-test-full.txt:	 Executed 1 test, with 3 failures (0 unexpected) in 67.520 (67.528) seconds
-test-full.txt:	 Executed 1 test, with 3 failures (0 unexpected) in 67.520 (67.529) seconds
-test-full.txt: xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
-test-full.txt:** TEST EXECUTE FAILED **

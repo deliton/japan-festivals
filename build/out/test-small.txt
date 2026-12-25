@@ -1,45 +1,47 @@
 Command line invocation:
-    <Xcode>/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=92BC3404-365F-4152-A641-F395768CE4EF -derivedDataPath build/tour -only-testing Tour/Tour/testEnglish
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=3EE82EF9-7429-4E42-B6F7-9AACA53FD039 -derivedDataPath build/tour -only-testing Tour/Tour/testEnglish
 
-2026-12-25 17:54:40.311760+0900 Tour-Runner[42106:827790] [Default] Running tests...
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:3EE82EF9-7429-4E42-B6F7-9AACA53FD039, OS:26.5, name:yoibi-tour }
+{ platform:iOS Simulator, arch:x86_64, id:3EE82EF9-7429-4E42-B6F7-9AACA53FD039, OS:26.5, name:yoibi-tour }
+2026-12-25 12:14:40.006616+0000 Tour-Runner[31314:98735] [Default] Running tests...
+objc[31314]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a378310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a3ac398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 17:54:49.608.
-Test Suite 'Tour.xctest' started at 2026-12-25 17:54:49.609.
-Test Suite 'Tour' started at 2026-12-25 17:54:49.609.
+Test Suite 'Selected tests' started at 2026-12-25 12:14:48.589.
+Test Suite 'Tour.xctest' started at 2026-12-25 12:14:48.590.
+Test Suite 'Tour' started at 2026-12-25 12:14:48.590.
     t =      nans Suite Set Up
-2026-12-25 17:54:49.693464+0900 Tour-Runner[42106:827790] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 12:14:48.596185+0000 Tour-Runner[31314:98735] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
 Test Case '-[Tour.Tour testEnglish]' started.
-    t =     0.01s Start Test at 2026-12-25 17:54:49.710
-    t =     0.12s Set Up
-    t =     0.16s Open com.delitonjunior.Yoibi
-    t =     0.16s     Launch com.delitonjunior.Yoibi
-    t =     0.44s         Setting up automation session
-objc[42106]: Class UIAccessibilityLoaderWebShared is implemented in both <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105f48310) and <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x105e7c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-objc[42106]: Class AXSpringBoardUtilities is implemented in both <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardUIServices.axbundle/SpringBoardUIServices (0x22dea1ea0) and <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardFoundation.axbundle/SpringBoardFoundation (0x105efc438). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-    t =     7.69s Waiting 12.0s for "Get started" Button to exist
-    t =     8.82s     Checking `Expect predicate `existsNoRetry == 1` for object "Get started" Button`
-    t =     8.83s         Checking existence of `"Get started" Button`
-    t =     9.05s Tap "Get started" Button[0.50, 0.50]
-    t =     9.06s     Find the "Get started" Button
-    t =     9.13s     Check for interrupting elements affecting "Get started" Button
-    t =    11.30s     Synthesize event
-    t =    11.30s         Find the "Get started" Button
-    t =    11.38s         Find the "Get started" Button
-    t =    11.53s         Find the "Get started" Button
-    t =    17.82s Tear Down
-Test Case '-[Tour.Tour testEnglish]' passed (18.278 seconds).
-Test Suite 'Tour' passed at 2026-12-25 17:55:07.986.
-	 Executed 1 test, with 0 failures (0 unexpected) in 18.278 (18.377) seconds
-Test Suite 'Tour.xctest' passed at 2026-12-25 17:55:07.987.
-	 Executed 1 test, with 0 failures (0 unexpected) in 18.278 (18.378) seconds
-Test Suite 'Selected tests' passed at 2026-12-25 17:55:07.989.
-	 Executed 1 test, with 0 failures (0 unexpected) in 18.278 (18.381) seconds
-2026-12-25 17:55:08.407 xcodebuild[41956:826816] [MT] IDETestOperationsObserverDebug: 34.792 elapsed -- Testing started completed.
-2026-12-25 17:55:08.408 xcodebuild[41956:826816] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-25 17:55:08.408 xcodebuild[41956:826816] [MT] IDETestOperationsObserverDebug: 34.792 sec, +34.792 sec -- end
+    t =     0.00s Start Test at 2026-12-25 12:14:48.598
+    t =     0.11s Set Up
+    t =     0.13s Open com.delitonjunior.Yoibi
+    t =     0.14s     Launch com.delitonjunior.Yoibi
+    t =    15.96s         Setting up automation session
+    t =    22.18s Waiting 12.0s for "Get started" Button to exist
+    t =    23.18s     Checking `Expect predicate `existsNoRetry == 1` for object "Get started" Button`
+    t =    23.20s         Checking existence of `"Get started" Button`
+    t =    23.30s Tap "Get started" Button[0.50, 0.50]
+    t =    23.31s     Find the "Get started" Button
+    t =    23.35s     Check for interrupting elements affecting "Get started" Button
+    t =    23.52s     Synthesize event
+    t =    23.52s         Find the "Get started" Button
+    t =    23.64s         Find the "Get started" Button
+    t =    23.74s         Find the "Get started" Button
+    t =    29.27s Tear Down
+Test Case '-[Tour.Tour testEnglish]' passed (34.634 seconds).
+Test Suite 'Tour' passed at 2026-12-25 12:15:23.233.
+	 Executed 1 test, with 0 failures (0 unexpected) in 34.634 (34.643) seconds
+Test Suite 'Tour.xctest' passed at 2026-12-25 12:15:23.235.
+	 Executed 1 test, with 0 failures (0 unexpected) in 34.634 (34.645) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 12:15:23.235.
+	 Executed 1 test, with 0 failures (0 unexpected) in 34.634 (34.646) seconds
+2026-12-25 12:15:26.624 xcodebuild[30725:97182] [MT] IDETestOperationsObserverDebug: 53.714 elapsed -- Testing started completed.
+2026-12-25 12:15:26.624 xcodebuild[30725:97182] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 12:15:26.624 xcodebuild[30725:97182] [MT] IDETestOperationsObserverDebug: 53.714 sec, +53.714 sec -- end
 
 Test session results, code coverage, and logs:
-	<worktree>/build/tour/Logs/Test/Test-Tour-2026.12.25_17-54-33-+0900.xcresult
+	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_12-14-26-+0000.xcresult
 
 ** TEST EXECUTE SUCCEEDED **
 

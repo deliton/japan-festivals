@@ -1,563 +1,155 @@
 Command line invocation:
-    <Xcode>/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=7D7CDB61-6EEF-4629-8913-C2EFD1F1DFA8 -derivedDataPath build/tour -only-testing Tour/Tour/testFull
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=163A4DF8-9462-4F09-AD8F-E74771FB4FAE -derivedDataPath build/tour -only-testing Tour/Tour/testFull
 
-2026-12-25 17:49:58.090117+0900 Tour-Runner[40212:805708] [Default] Running tests...
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:163A4DF8-9462-4F09-AD8F-E74771FB4FAE, OS:26.5, name:yoibi-tour }
+{ platform:iOS Simulator, arch:x86_64, id:163A4DF8-9462-4F09-AD8F-E74771FB4FAE, OS:26.5, name:yoibi-tour }
+2026-12-25 12:03:18.664989+0000 Tour-Runner[18980:57529] [Default] Running tests...
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 17:49:59.683.
-Test Suite 'Tour.xctest' started at 2026-12-25 17:49:59.683.
-Test Suite 'Tour' started at 2026-12-25 17:49:59.684.
+Test Suite 'Selected tests' started at 2026-12-25 12:03:21.616.
+Test Suite 'Tour.xctest' started at 2026-12-25 12:03:21.617.
+Test Suite 'Tour' started at 2026-12-25 12:03:21.617.
     t =      nans Suite Set Up
-2026-12-25 17:49:59.684083+0900 Tour-Runner[40212:805708] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 12:03:21.617271+0000 Tour-Runner[18980:57529] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
 Test Case '-[Tour.Tour testFull]' started.
-    t =     0.00s Start Test at 2026-12-25 17:49:59.686
-    t =     0.02s Set Up
-    t =     0.03s Open com.delitonjunior.Yoibi
-    t =     0.03s     Launch com.delitonjunior.Yoibi
-    t =     0.12s         Setting up automation session
-objc[40212]: Class UIAccessibilityLoaderWebShared is implemented in both <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107428310) and <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1066f4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-objc[40212]: Class AXSpringBoardUtilities is implemented in both <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardUIServices.axbundle/SpringBoardUIServices (0x22dea1ea0) and <simulator-runtime>/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardFoundation.axbundle/SpringBoardFoundation (0x10745c438). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-    t =    13.40s Tap Application 'com.delitonjunior.Yoibi'[0.30, 0.20]
-    t =    13.40s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    13.47s     Check for interrupting elements affecting "よいび" Application
-    t =    13.51s     Synthesize event
-    t =    13.51s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    13.54s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    13.56s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    16.91s Waiting 12.0s for "はじめる" Button to exist
-    t =    17.92s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
-    t =    17.92s         Checking existence of `"はじめる" Button`
-    t =    17.94s Tap "はじめる" Button[0.50, 0.50]
-    t =    17.94s     Find the "はじめる" Button
-    t =    17.94s     Check for interrupting elements affecting "はじめる" Button
-    t =    18.01s     Synthesize event
-    t =    18.01s         Find the "はじめる" Button
-    t =    18.03s         Find the "はじめる" Button
-    t =    18.05s         Find the "はじめる" Button
-    t =    22.39s Waiting 12.0s for "現在地を使う" Button to exist
-    t =    23.43s     Checking `Expect predicate `existsNoRetry == 1` for object "現在地を使う" Button`
-    t =    23.43s         Checking existence of `"現在地を使う" Button`
-    t =    23.44s Tap "現在地を使う" Button[0.50, 0.50]
-    t =    23.44s     Find the "現在地を使う" Button
-    t =    23.45s     Check for interrupting elements affecting "現在地を使う" Button
-    t =    23.48s     Synthesize event
-    t =    23.48s         Find the "現在地を使う" Button
-    t =    23.49s         Find the "現在地を使う" Button
-    t =    23.51s         Find the "現在地を使う" Button
-    t =    30.81s Waiting 12.0s for "place-2" Button to exist
-    t =    31.85s     Checking `Expect predicate `existsNoRetry == 1` for object "place-2" Button`
-    t =    31.85s         Checking existence of `"place-2" Button`
-    t =    31.86s Tap "place-2" Button[0.50, 0.50]
-    t =    31.86s     Find the "place-2" Button
-    t =    31.87s     Check for interrupting elements affecting "place-2" Button
-    t =    31.90s     Synthesize event
-    t =    31.90s         Find the "place-2" Button
-    t =    31.92s         Find the "place-2" Button
-    t =    31.94s         Find the "place-2" Button
-    t =    33.46s Type '三ノ宮駅' into Application 'com.delitonjunior.Yoibi'
-    t =    33.46s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    33.49s     Check for interrupting elements affecting "よいび" Application
-    t =    33.53s     Synthesize event
-    t =    33.53s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    37.32s Waiting 10.0s for Button (First Match) to exist
-    t =    38.36s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    38.36s         Checking existence of `Button (First Match)`
-    t =    38.39s         Capturing element debug description
-    t =    39.33s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    39.33s         Checking existence of `Button (First Match)`
-    t =    39.35s         Capturing element debug description
-    t =    40.39s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    40.40s         Checking existence of `Button (First Match)`
-    t =    40.45s         Capturing element debug description
-    t =    41.39s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    41.39s         Checking existence of `Button (First Match)`
-    t =    41.41s         Capturing element debug description
-    t =    42.34s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    42.34s         Checking existence of `Button (First Match)`
-    t =    42.36s         Capturing element debug description
-    t =    43.39s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    43.39s         Checking existence of `Button (First Match)`
-    t =    43.42s         Capturing element debug description
-    t =    44.33s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    44.33s         Checking existence of `Button (First Match)`
-    t =    44.35s         Capturing element debug description
-    t =    45.39s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    45.39s         Checking existence of `Button (First Match)`
-    t =    45.41s         Capturing element debug description
-    t =    46.35s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    46.35s         Checking existence of `Button (First Match)`
-    t =    46.37s         Capturing element debug description
-    t =    47.33s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    47.33s         Checking existence of `Button (First Match)`
-    t =    47.34s         Capturing element debug description
-    t =    47.34s     Checking existence of `Button (First Match)`
-    t =    47.35s Collecting debug information to assist test failure triage
-    t =    47.36s     Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    47.52s Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    47.68s Requesting snapshot of accessibility hierarchy for app with pid 40220
-<worktree>/tour/Tour/Tour.swift:58: error: -[Tour.Tour testFull] : failed - no result for 三ノ宮駅
-Optional(Attributes: Application, 0x107316300, pid: 40220, label: 'よいび'
-Element subtree:
- →Application, 0x107316300, pid: 40220, label: 'よいび'
-    Window (Main), 0x107316440, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107316580, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x1073166c0, {{0.0, 0.0}, {402.0, 874.0}}
-          Other, 0x107316800, {{0.0, 0.0}, {402.0, 874.0}}
-            Other, 0x107316940, {{0.0, 0.0}, {402.0, 874.0}}
-              Other, 0x107316a80, {{0.0, 0.0}, {402.0, 185.7}}, label: 'イラスト'
-                StaticText, 0x107316bc0, {{341.0, 159.4}, {45.0, 14.3}}, label: 'イラスト'
-              Alert, 0x107316d00, {{0.0, 0.0}, {402.0, 874.0}}
-                Button, 0x107316e40, {{315.7, 72.0}, {70.3, 44.0}}, label: 'キャンセル'
-                Other, 0x107316f80, {{30.7, 87.7}, {13.3, 13.3}}
-                TextField, 0x1073170c0, {{54.0, 83.0}, {241.7, 22.0}}, placeholderValue: '場所2を検索', value: 三ノ宮駅, Keyboard Focused
-                StaticText, 0x107317200, {{16.0, 128.0}, {72.3, 15.7}}, label: '場所2を検索'
-                ScrollView, 0x107317340, {{16.0, 155.7}, {370.0, 718.3}}
-                  Other, 0x107317480, {{16.0, 155.7}, {370.0, 18.0}}
-                    StaticText, 0x1073175c0, {{16.0, 155.7}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Other, 0x107317700, {{353.0, 155.7}, {30.0, 382.3}}, label: '垂直スクロールバー, 1ページ', value: 0%
-                    Other, 0x107317840, {{380.0, 523.0}, {3.0, 12.0}}
-                  Other, 0x107317980, {{353.0, 155.7}, {30.0, 382.3}}, label: '垂直スクロールバー, 1ページ', value: 0%
-                    Other, 0x107317ac0, {{380.0, 523.0}, {3.0, 12.0}}
-              ScrollView, 0x107317c00, {{16.0, 185.7}, {370.0, 688.3}}
-                Other, 0x107317d40, {{16.0, 185.7}, {370.0, 423.0}}
-              Button, 0x107317e80, {{16.0, 744.0}, {370.0, 50.0}}, label: '一覧を見る'
-              Button, 0x1060d2580, {{16.0, 802.0}, {370.0, 44.0}}, label: 'あとで'
-    Window, 0x107368000, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107368140, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107368280, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x1073683c0, {{0.0, 538.0}, {402.0, 336.0}}
-          Other, 0x107368500, {{0.0, 538.0}, {402.0, 336.0}}, identifier: 'inputView'
-    Window, 0x107368640, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107368780, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x1073688c0, {{0.0, 538.0}, {402.0, 336.0}}
-          Other, 0x107368a00, {{0.0, 538.0}, {402.0, 45.0}}, identifier: 'SystemInputAssistantView'
-            Other, 0x107368b40, {{0.0, 538.0}, {402.0, 45.0}}
-              Other, 0x107368c80, {{0.0, 538.0}, {402.0, 45.0}}, identifier: 'CenterPageView'
-                Other, 0x107368dc0, {{0.0, -62.0}, {402.0, 1245.0}}
-                  ScrollView, 0x107368f00, {{0.0, 538.0}, {402.0, 45.0}}
-                Other, 0x107369040, {{0.0, 538.0}, {402.0, 45.0}}
-                  Other, 0x107369180, {{0.0, 538.0}, {402.0, 45.0}}
-                    Other, 0x1073692c0, {{0.0, 538.0}, {402.0, 45.0}}
-                      Other, 0x107369400, {{0.0, 538.0}, {402.0, 45.0}}
-                        Other, 0x107369540, {{0.0, 538.0}, {402.0, 45.0}}
-                          CollectionView, 0x107369680, {{0.0, 538.0}, {402.0, 45.0}}
-          Other, 0x1073697c0, {{0.0, 538.0}, {402.0, 337.0}}
-            Other, 0x107369900, {{0.0, 538.0}, {402.0, 337.0}}
-              Other, 0x107369a40, {{0.0, 538.0}, {402.0, 337.0}}
-          Other, 0x107369b80, {{0.0, 583.0}, {402.0, 233.0}}
-            Keyboard, 0x107369cc0, {{0.0, 583.0}, {402.0, 233.0}}
-              Other, 0x107369e00, {{0.0, 583.0}, {402.0, 233.0}}
-                Other, 0x107369f40, {{0.0, 583.0}, {402.0, 233.0}}, identifier: 'UIKeyboardLayoutStar Preview'
-                  Key, 0x10736a080, {{4.7, 590.0}, {78.3, 54.0}}, label: '完了', Disabled
-                  Key, 0x10736a1c0, {{83.0, 590.0}, {78.7, 54.0}}, label: 'あ'
-                  Key, 0x10736a300, {{161.7, 590.0}, {78.7, 54.0}}, label: 'か'
-                  Key, 0x10736a440, {{240.3, 590.0}, {78.7, 54.0}}, label: 'さ'
-                  Key, 0x10736a580, {{319.0, 590.0}, {78.7, 54.0}}, identifier: 'delete', label: '削除'
-                  Key, 0x10736a6c0, {{4.7, 644.0}, {78.3, 54.0}}, label: '逆順', Disabled
-                  Key, 0x10736a800, {{83.0, 644.0}, {78.7, 54.0}}, label: 'た'
-                  Key, 0x10736a940, {{161.7, 644.0}, {78.7, 54.0}}, label: 'な'
-                  Key, 0x10736aa80, {{240.3, 644.0}, {78.7, 54.0}}, label: 'は'
-                  Key, 0x10736abc0, {{319.0, 644.0}, {78.7, 54.0}}, label: '　'
-                  Key, 0x10736ad00, {{4.7, 698.0}, {78.3, 54.0}}, label: '文字'
-                  Key, 0x10736ae40, {{83.0, 698.0}, {78.7, 54.0}}, label: 'ま'
-                  Key, 0x10736af80, {{161.7, 698.0}, {78.7, 54.0}}, label: 'や'
-                  Key, 0x10736b0c0, {{240.3, 698.0}, {78.7, 54.0}}, label: 'ら'
-                  Key, 0x10736b200, {{314.3, 691.0}, {78.7, 108.0}}, label: '
-'
-                  Button, 0x10736b340, {{4.7, 752.0}, {78.3, 54.0}}, identifier: 'emoji', label: '絵文字'
-                  Key, 0x10736b480, {{83.0, 752.0}, {78.7, 54.0}}, label: '顔文字'
-                  Key, 0x10736b5c0, {{161.7, 752.0}, {78.7, 54.0}}, label: 'わ'
-                  Key, 0x10736b700, {{240.3, 752.0}, {78.7, 54.0}}, label: '、'
-                  Button, 0x10736b840, {{314.3, 691.0}, {78.7, 108.0}}, identifier: 'Search', label: '検索'
-          Other, 0x10736b980, {{0.0, 583.0}, {402.0, 291.0}}
-            Button, 0x10736bac0, {{8.5, 797.4}, {68.1, 68.7}}, label: '次のキーボード', value: 日本語ローマ字
-              StaticText, 0x10736bc00, {{8.5, 797.4}, {0.0, 0.0}}
-            Button, 0x10736bd40, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: '音声入力'
-              StaticText, 0x10736be80, {{325.4, 805.4}, {0.0, 0.0}}
-            Button, 0x10736c000, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: '音声入力'
-              StaticText, 0x10736c140, {{325.4, 805.4}, {0.0, 0.0}}
-Path to element:
- →Application, 0x107316300, pid: 40220, label: 'よいび'
-Query chain:
- →Find: Application 'com.delitonjunior.Yoibi'
-  Output: {
-    Application, 0x10736c280, pid: 40220, label: 'よいび'
-  }
-)
-    t =    47.96s Waiting 12.0s for "キャンセル" Button to exist
-    t =    49.02s     Checking `Expect predicate `existsNoRetry == 1` for object "キャンセル" Button`
-    t =    49.02s         Checking existence of `"キャンセル" Button`
-    t =    49.04s Tap "キャンセル" Button[0.50, 0.50]
-    t =    49.04s     Find the "キャンセル" Button
-    t =    49.05s     Check for interrupting elements affecting "キャンセル" Button
-    t =    49.14s     Synthesize event
-    t =    49.14s         Find the "キャンセル" Button
-    t =    49.16s         Find the "キャンセル" Button
-    t =    49.17s         Find the "キャンセル" Button
-    t =    49.49s Waiting 12.0s for "場所2の名前を変更" Button to exist
-    t =    50.53s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    50.54s         Checking existence of `"場所2の名前を変更" Button`
-    t =    50.82s         Capturing element debug description
-    t =    51.55s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    51.55s         Checking existence of `"場所2の名前を変更" Button`
-    t =    51.56s         Capturing element debug description
-    t =    52.50s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    52.50s         Checking existence of `"場所2の名前を変更" Button`
-    t =    52.52s         Capturing element debug description
-    t =    53.56s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    53.56s         Checking existence of `"場所2の名前を変更" Button`
-    t =    53.58s         Capturing element debug description
-    t =    54.50s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    54.51s         Checking existence of `"場所2の名前を変更" Button`
-    t =    54.53s         Capturing element debug description
-    t =    55.57s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    55.57s         Checking existence of `"場所2の名前を変更" Button`
-    t =    55.61s         Capturing element debug description
-    t =    56.55s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    56.56s         Checking existence of `"場所2の名前を変更" Button`
-    t =    56.58s         Capturing element debug description
-    t =    57.51s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    57.52s         Checking existence of `"場所2の名前を変更" Button`
-    t =    57.53s         Capturing element debug description
-    t =    58.57s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    58.57s         Checking existence of `"場所2の名前を変更" Button`
-    t =    58.59s         Capturing element debug description
-    t =    59.52s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    59.52s         Checking existence of `"場所2の名前を変更" Button`
-    t =    59.53s         Capturing element debug description
-    t =    60.56s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    60.56s         Checking existence of `"場所2の名前を変更" Button`
-    t =    60.57s         Capturing element debug description
-    t =    61.50s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    61.50s         Checking existence of `"場所2の名前を変更" Button`
-    t =    61.52s         Capturing element debug description
-    t =    61.52s     Checking existence of `"場所2の名前を変更" Button`
-    t =    61.54s Collecting debug information to assist test failure triage
-    t =    61.54s     Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    61.65s Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    61.81s Requesting snapshot of accessibility hierarchy for app with pid 40220
-<worktree>/tour/Tour/Tour.swift:32: error: -[Tour.Tour testFull] : failed - no button 場所2の名前を変更
-Optional(Attributes: Application, 0x10736c000, pid: 40220, label: 'よいび'
-Element subtree:
- →Application, 0x10736c000, pid: 40220, label: 'よいび'
-    Window (Main), 0x10736c140, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x10736f340, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x10736f480, {{0.0, 0.0}, {402.0, 874.0}}
-          Other, 0x10736f5c0, {{0.0, 0.0}, {402.0, 874.0}}
-            Other, 0x10736f700, {{0.0, 0.0}, {402.0, 874.0}}
-              Other, 0x10736ee40, {{0.0, 0.0}, {402.0, 185.7}}, label: 'イラスト'
-                StaticText, 0x10736ef80, {{341.0, 159.4}, {45.0, 14.3}}, label: 'イラスト'
-              ScrollView, 0x10736e080, {{16.0, 185.7}, {370.0, 550.3}}
-                Other, 0x10736e1c0, {{16.0, 185.7}, {370.0, 423.0}}
-                  StaticText, 0x10736e440, {{16.0, 197.7}, {196.0, 85.3}}, label: 'よく行く場所を
-教えてください'
-                  Button, 0x10736e580, {{30.0, 305.0}, {342.0, 44.0}}, identifier: 'place-1', label: '自宅、駅・市区町村・郵便番号'
-                    StaticText, 0x10736e300, {{66.0, 309.2}, {24.3, 15.7}}, label: '自宅'
-                    Other, 0x10736c3c0, {{33.1, 318.1}, {17.8, 17.7}}
-                    Other, 0x10736c500, {{68.4, 330.1}, {11.8, 11.8}}
-                    StaticText, 0x10736c640, {{88.0, 326.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x10736c780, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    StaticText, 0x10736c8c0, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    Other, 0x10736df40, {{102.0, 374.3}, {15.3, 15.3}}, Disabled
-                    Other, 0x10736de00, {{103.9, 376.3}, {11.5, 11.5}}, Disabled
-                    Other, 0x10736db80, {{106.4, 378.7}, {6.6, 6.6}}, Disabled
-                  Button, 0x10736dcc0, {{30.0, 441.0}, {342.0, 44.0}}, identifier: 'place-2', label: '場所2（任意）、駅・市区町村・郵便番号'
-                    Other, 0x10736cc80, {{34.1, 452.6}, {15.8, 20.2}}
-                    StaticText, 0x10736d2c0, {{66.0, 445.2}, {73.3, 15.7}}, label: '場所2（任意）'
-                    Other, 0x10736d900, {{68.4, 466.4}, {11.8, 11.8}}
-                    StaticText, 0x10736da40, {{88.0, 462.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x10736d680, {{312.0, 441.0}, {60.0, 44.0}}, label: '場所2（任意）の名前を変更'
-                    StaticText, 0x10736d7c0, {{312.0, 441.0}, {60.0, 44.0}}, label: '名前を変更'
-                  Button, 0x10736d400, {{30.0, 519.0}, {342.0, 44.0}}, identifier: 'place-3', label: '場所3（任意）、駅・市区町村・郵便番号'
-                    Other, 0x10736d540, {{34.1, 530.6}, {15.8, 20.2}}
-                    StaticText, 0x10736d180, {{66.0, 523.2}, {73.7, 15.7}}, label: '場所3（任意）'
-                    Other, 0x10736d040, {{68.4, 544.4}, {11.8, 11.8}}
-                    StaticText, 0x10736cf00, {{88.0, 540.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x10736cdc0, {{312.0, 519.0}, {60.0, 44.0}}, label: '場所3（任意）の名前を変更'
-                    StaticText, 0x10736ca00, {{312.0, 519.0}, {60.0, 44.0}}, label: '名前を変更'
-                  StaticText, 0x10736cb40, {{16.0, 585.0}, {190.7, 15.7}}, label: '場所はこのiPhoneに保存されます'
-              Button, 0x107316300, {{16.0, 744.0}, {370.0, 50.0}}, label: '一覧を見る'
-              Button, 0x107316440, {{16.0, 802.0}, {370.0, 44.0}}, label: 'あとで'
-    Window, 0x107316580, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x1073166c0, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107316800, {{0.0, 0.0}, {402.0, 874.0}}
-Path to element:
- →Application, 0x10736c000, pid: 40220, label: 'よいび'
-Query chain:
- →Find: Application 'com.delitonjunior.Yoibi'
-  Output: {
-    Application, 0x107314280, pid: 40220, label: 'よいび'
-  }
-)
-    t =    63.39s Type '職場' into Application 'com.delitonjunior.Yoibi'
-    t =    63.39s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    63.42s     Check for interrupting elements affecting "よいび" Application
-    t =    63.52s     Synthesize event
-    t =    63.53s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    63.54s         Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    63.65s         Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    63.69s         Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    63.78s         Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    63.81s         Failed: Neither element nor any descendant has keyboard focus. Event dispatch snapshot: Application, pid: 40220, label: 'よいび'
-Element debug description:
-Attributes: Application, 0x107316580, pid: 40220, label: 'よいび'
-Element subtree:
- →Application, 0x107316580, pid: 40220, label: 'よいび'
-    Window (Main), 0x1073166c0, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107316800, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107316440, {{0.0, 0.0}, {402.0, 874.0}}
-          Other, 0x107316300, {{0.0, 0.0}, {402.0, 874.0}}
-            Other, 0x107314280, {{0.0, 0.0}, {402.0, 874.0}}
-              Other, 0x107317200, {{0.0, 0.0}, {402.0, 185.7}}, label: 'イラスト'
-                StaticText, 0x1073170c0, {{341.0, 159.4}, {45.0, 14.3}}, label: 'イラスト'
-              ScrollView, 0x107316f80, {{16.0, 185.7}, {370.0, 550.3}}
-                Other, 0x107314140, {{16.0, 185.7}, {370.0, 423.0}}
-                  StaticText, 0x107314500, {{16.0, 197.7}, {196.0, 85.3}}, label: 'よく行く場所を
-教えてください'
-                  Button, 0x1073143c0, {{30.0, 305.0}, {342.0, 44.0}}, identifier: 'place-1', label: '自宅、駅・市区町村・郵便番号'
-                    StaticText, 0x107314780, {{66.0, 309.2}, {24.3, 15.7}}, label: '自宅'
-                    Other, 0x107314640, {{33.1, 318.1}, {17.8, 17.7}}
-                    Other, 0x1073175c0, {{68.4, 330.1}, {11.8, 11.8}}
-                    StaticText, 0x107317480, {{88.0, 326.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107315b80, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    StaticText, 0x107316080, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    Other, 0x107317840, {{100.6, 372.9}, {18.1, 18.1}}, Disabled
-                    Other, 0x107317ac0, {{103.9, 376.3}, {11.5, 11.5}}, Disabled
-                    Other, 0x107317700, {{107.6, 380.0}, {4.0, 4.0}}, Disabled
-                  Button, 0x107317c00, {{30.0, 441.0}, {342.0, 44.0}}, identifier: 'place-2', label: '場所2（任意）、駅・市区町村・郵便番号'
-                    Other, 0x107317980, {{34.1, 452.6}, {15.8, 20.2}}
-                    StaticText, 0x107317340, {{66.0, 445.2}, {73.3, 15.7}}, label: '場所2（任意）'
-                    Other, 0x107316d00, {{68.4, 466.4}, {11.8, 11.8}}
-                    StaticText, 0x107317d40, {{88.0, 462.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107316940, {{312.0, 441.0}, {60.0, 44.0}}, label: '場所2（任意）の名前を変更'
-                    StaticText, 0x107317e80, {{312.0, 441.0}, {60.0, 44.0}}, label: '名前を変更'
-                  Button, 0x107315040, {{30.0, 519.0}, {342.0, 44.0}}, identifier: 'place-3', label: '場所3（任意）、駅・市区町村・郵便番号'
-                    Other, 0x107315400, {{34.1, 530.6}, {15.8, 20.2}}
-                    StaticText, 0x107315a40, {{66.0, 523.2}, {73.7, 15.7}}, label: '場所3（任意）'
-                    Other, 0x107314c80, {{68.4, 544.4}, {11.8, 11.8}}
-                    StaticText, 0x107314f00, {{88.0, 540.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107315900, {{312.0, 519.0}, {60.0, 44.0}}, label: '場所3（任意）の名前を変更'
-                    StaticText, 0x107315180, {{312.0, 519.0}, {60.0, 44.0}}, label: '名前を変更'
-                  StaticText, 0x1073152c0, {{16.0, 585.0}, {190.7, 15.7}}, label: '場所はこのiPhoneに保存されます'
-              Button, 0x107314dc0, {{16.0, 744.0}, {370.0, 50.0}}, label: '一覧を見る'
-              Button, 0x1073157c0, {{16.0, 802.0}, {370.0, 44.0}}, label: 'あとで'
-    Window, 0x107315e00, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107314000, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107315cc0, {{0.0, 0.0}, {402.0, 874.0}}
-Path to element:
- →Application, 0x107316580, pid: 40220, label: 'よいび'
-Query chain:
- →Find: Application 'com.delitonjunior.Yoibi'
-  Output: {
-    Application, 0x107315680, pid: 40220, label: 'よいび'
-  }
-
-    t =    63.81s         Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    64.84s     Retrying `Type '職場' into Application 'com.delitonjunior.Yoibi'` (attempt #2)
-    t =    64.85s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    64.87s         Check for interrupting elements affecting "よいび" Application
-    t =    64.89s         Synthesize event
-    t =    64.90s             Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    64.92s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    65.01s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    65.05s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    65.18s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    65.21s             Failed: Neither element nor any descendant has keyboard focus. Event dispatch snapshot: Application, pid: 40220, label: 'よいび'
-Element debug description:
-Attributes: Application, 0x107315b80, pid: 40220, label: 'よいび'
-Element subtree:
- →Application, 0x107315b80, pid: 40220, label: 'よいび'
-    Window (Main), 0x107314500, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107317200, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x1073170c0, {{0.0, 0.0}, {402.0, 874.0}}
-          Other, 0x107317700, {{0.0, 0.0}, {402.0, 874.0}}
-            Other, 0x107317ac0, {{0.0, 0.0}, {402.0, 874.0}}
-              Other, 0x107317980, {{0.0, 0.0}, {402.0, 185.7}}, label: 'イラスト'
-                StaticText, 0x107317340, {{341.0, 159.4}, {45.0, 14.3}}, label: 'イラスト'
-              ScrollView, 0x107316d00, {{16.0, 185.7}, {370.0, 550.3}}
-                Other, 0x107314780, {{16.0, 185.7}, {370.0, 423.0}}
-                  StaticText, 0x107314640, {{16.0, 197.7}, {196.0, 85.3}}, label: 'よく行く場所を
-教えてください'
-                  Button, 0x107314c80, {{30.0, 305.0}, {342.0, 44.0}}, identifier: 'place-1', label: '自宅、駅・市区町村・郵便番号'
-                    StaticText, 0x107317e80, {{66.0, 309.2}, {24.3, 15.7}}, label: '自宅'
-                    Other, 0x1073175c0, {{33.1, 318.1}, {17.8, 17.7}}
-                    Other, 0x1073143c0, {{68.4, 330.1}, {11.8, 11.8}}
-                    StaticText, 0x107317480, {{88.0, 326.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107315cc0, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    StaticText, 0x107316080, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    Other, 0x107317840, {{101.7, 374.0}, {16.0, 16.0}}, Disabled
-                    Other, 0x107316580, {{103.9, 376.3}, {11.5, 11.5}}, Disabled
-                    Other, 0x107314000, {{106.8, 379.1}, {5.7, 5.7}}, Disabled
-                  Button, 0x107316800, {{30.0, 441.0}, {342.0, 44.0}}, identifier: 'place-2', label: '場所2（任意）、駅・市区町村・郵便番号'
-                    Other, 0x1073166c0, {{34.1, 452.6}, {15.8, 20.2}}
-                    StaticText, 0x107314dc0, {{66.0, 445.2}, {73.3, 15.7}}, label: '場所2（任意）'
-                    Other, 0x107315e00, {{68.4, 466.4}, {11.8, 11.8}}
-                    StaticText, 0x107316300, {{88.0, 462.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107314280, {{312.0, 441.0}, {60.0, 44.0}}, label: '場所2（任意）の名前を変更'
-                    StaticText, 0x1073157c0, {{312.0, 441.0}, {60.0, 44.0}}, label: '名前を変更'
-                  Button, 0x107315180, {{30.0, 519.0}, {342.0, 44.0}}, identifier: 'place-3', label: '場所3（任意）、駅・市区町村・郵便番号'
-                    Other, 0x107316440, {{34.1, 530.6}, {15.8, 20.2}}
-                    StaticText, 0x107314140, {{66.0, 523.2}, {73.7, 15.7}}, label: '場所3（任意）'
-                    Other, 0x1073152c0, {{68.4, 544.4}, {11.8, 11.8}}
-                    StaticText, 0x107315900, {{88.0, 540.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107315400, {{312.0, 519.0}, {60.0, 44.0}}, label: '場所3（任意）の名前を変更'
-                    StaticText, 0x107316f80, {{312.0, 519.0}, {60.0, 44.0}}, label: '名前を変更'
-                  StaticText, 0x107314f00, {{16.0, 585.0}, {190.7, 15.7}}, label: '場所はこのiPhoneに保存されます'
-              Button, 0x107315040, {{16.0, 744.0}, {370.0, 50.0}}, label: '一覧を見る'
-              Button, 0x107315a40, {{16.0, 802.0}, {370.0, 44.0}}, label: 'あとで'
-    Window, 0x107316940, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107317c00, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107317d40, {{0.0, 0.0}, {402.0, 874.0}}
-Path to element:
- →Application, 0x107315b80, pid: 40220, label: 'よいび'
-Query chain:
- →Find: Application 'com.delitonjunior.Yoibi'
-  Output: {
-    Application, 0x107315680, pid: 40220, label: 'よいび'
-  }
-
-    t =    65.21s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    66.24s     Retrying `Type '職場' into Application 'com.delitonjunior.Yoibi'` (attempt #3)
-    t =    66.24s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    66.26s         Check for interrupting elements affecting "よいび" Application
-    t =    66.32s         Synthesize event
-    t =    66.33s             Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    66.35s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    66.44s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    66.47s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    66.55s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    66.57s             Failed: Neither element nor any descendant has keyboard focus. Event dispatch snapshot: Application, pid: 40220, label: 'よいび'
-Element debug description:
-Attributes: Application, 0x107315f40, pid: 40220, label: 'よいび'
-Element subtree:
- →Application, 0x107315f40, pid: 40220, label: 'よいび'
-    Window (Main), 0x1073161c0, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107315540, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107315680, {{0.0, 0.0}, {402.0, 874.0}}
-          Other, 0x107315b80, {{0.0, 0.0}, {402.0, 874.0}}
-            Other, 0x107315040, {{0.0, 0.0}, {402.0, 874.0}}
-              Other, 0x1073170c0, {{0.0, 0.0}, {402.0, 185.7}}, label: 'イラスト'
-                StaticText, 0x107317700, {{341.0, 159.4}, {45.0, 14.3}}, label: 'イラスト'
-              ScrollView, 0x107314640, {{16.0, 185.7}, {370.0, 550.3}}
-                Other, 0x107317980, {{16.0, 185.7}, {370.0, 423.0}}
-                  StaticText, 0x107317340, {{16.0, 197.7}, {196.0, 85.3}}, label: 'よく行く場所を
-教えてください'
-                  Button, 0x107316940, {{30.0, 305.0}, {342.0, 44.0}}, identifier: 'place-1', label: '自宅、駅・市区町村・郵便番号'
-                    StaticText, 0x107317c00, {{66.0, 309.2}, {24.3, 15.7}}, label: '自宅'
-                    Other, 0x107314780, {{33.1, 318.1}, {17.8, 17.7}}
-                    Other, 0x107314f00, {{68.4, 330.1}, {11.8, 11.8}}
-                    StaticText, 0x107317200, {{88.0, 326.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107317e80, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    StaticText, 0x107315400, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    Other, 0x107316d00, {{100.6, 373.0}, {18.1, 18.1}}, Disabled
-                    Other, 0x107316f80, {{103.9, 376.3}, {11.5, 11.5}}, Disabled
-                    Other, 0x107315180, {{106.3, 378.6}, {6.7, 6.7}}, Disabled
-                  Button, 0x107315900, {{30.0, 441.0}, {342.0, 44.0}}, identifier: 'place-2', label: '場所2（任意）、駅・市区町村・郵便番号'
-                    Other, 0x1073152c0, {{34.1, 452.6}, {15.8, 20.2}}
-                    StaticText, 0x107314140, {{66.0, 445.2}, {73.3, 15.7}}, label: '場所2（任意）'
-                    Other, 0x107316440, {{68.4, 466.4}, {11.8, 11.8}}
-                    StaticText, 0x107316800, {{88.0, 462.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x1073157c0, {{312.0, 441.0}, {60.0, 44.0}}, label: '場所2（任意）の名前を変更'
-                    StaticText, 0x107314dc0, {{312.0, 441.0}, {60.0, 44.0}}, label: '名前を変更'
-                  Button, 0x107316300, {{30.0, 519.0}, {342.0, 44.0}}, identifier: 'place-3', label: '場所3（任意）、駅・市区町村・郵便番号'
-                    Other, 0x107315e00, {{34.1, 530.6}, {15.8, 20.2}}
-                    StaticText, 0x107314280, {{66.0, 523.2}, {73.7, 15.7}}, label: '場所3（任意）'
-                    Other, 0x1073166c0, {{68.4, 544.4}, {11.8, 11.8}}
-                    StaticText, 0x107315cc0, {{88.0, 540.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107314000, {{312.0, 519.0}, {60.0, 44.0}}, label: '場所3（任意）の名前を変更'
-                    StaticText, 0x107316580, {{312.0, 519.0}, {60.0, 44.0}}, label: '名前を変更'
-                  StaticText, 0x107317840, {{16.0, 585.0}, {190.7, 15.7}}, label: '場所はこのiPhoneに保存されます'
-              Button, 0x107316080, {{16.0, 744.0}, {370.0, 50.0}}, label: '一覧を見る'
-              Button, 0x107317ac0, {{16.0, 802.0}, {370.0, 44.0}}, label: 'あとで'
-    Window, 0x107317480, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107314c80, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x1073143c0, {{0.0, 0.0}, {402.0, 874.0}}
-Path to element:
- →Application, 0x107315f40, pid: 40220, label: 'よいび'
-Query chain:
- →Find: Application 'com.delitonjunior.Yoibi'
-  Output: {
-    Application, 0x107315a40, pid: 40220, label: 'よいび'
-  }
-
-    t =    66.58s             Requesting snapshot of accessibility hierarchy for app with pid 40220
-    t =    66.61s     Requesting snapshot of accessibility hierarchy for app with pid 40220
-<worktree>/tour/Tour/Tour.swift:78: error: -[Tour.Tour testFull] : Failed to synthesize event: Neither element nor any descendant has keyboard focus. Event dispatch snapshot: Application, pid: 40220, label: 'よいび'
-Element debug description:
-Attributes: Application, 0x107315f40, pid: 40220, label: 'よいび'
-Element subtree:
- →Application, 0x107315f40, pid: 40220, label: 'よいび'
-    Window (Main), 0x1073161c0, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107315540, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x107315680, {{0.0, 0.0}, {402.0, 874.0}}
-          Other, 0x107315b80, {{0.0, 0.0}, {402.0, 874.0}}
-            Other, 0x107315040, {{0.0, 0.0}, {402.0, 874.0}}
-              Other, 0x1073170c0, {{0.0, 0.0}, {402.0, 185.7}}, label: 'イラスト'
-                StaticText, 0x107317700, {{341.0, 159.4}, {45.0, 14.3}}, label: 'イラスト'
-              ScrollView, 0x107314640, {{16.0, 185.7}, {370.0, 550.3}}
-                Other, 0x107317980, {{16.0, 185.7}, {370.0, 423.0}}
-                  StaticText, 0x107317340, {{16.0, 197.7}, {196.0, 85.3}}, label: 'よく行く場所を
-教えてください'
-                  Button, 0x107316940, {{30.0, 305.0}, {342.0, 44.0}}, identifier: 'place-1', label: '自宅、駅・市区町村・郵便番号'
-                    StaticText, 0x107317c00, {{66.0, 309.2}, {24.3, 15.7}}, label: '自宅'
-                    Other, 0x107314780, {{33.1, 318.1}, {17.8, 17.7}}
-                    Other, 0x107314f00, {{68.4, 330.1}, {11.8, 11.8}}
-                    StaticText, 0x107317200, {{88.0, 326.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107317e80, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    StaticText, 0x107315400, {{30.0, 357.0}, {342.0, 50.0}}, label: '現在地を確認しています', Disabled
-                    Other, 0x107316d00, {{100.6, 373.0}, {18.1, 18.1}}, Disabled
-                    Other, 0x107316f80, {{103.9, 376.3}, {11.5, 11.5}}, Disabled
-                    Other, 0x107315180, {{106.3, 378.6}, {6.7, 6.7}}, Disabled
-                  Button, 0x107315900, {{30.0, 441.0}, {342.0, 44.0}}, identifier: 'place-2', label: '場所2（任意）、駅・市区町村・郵便番号'
-                    Other, 0x1073152c0, {{34.1, 452.6}, {15.8, 20.2}}
-                    StaticText, 0x107314140, {{66.0, 445.2}, {73.3, 15.7}}, label: '場所2（任意）'
-                    Other, 0x107316440, {{68.4, 466.4}, {11.8, 11.8}}
-                    StaticText, 0x107316800, {{88.0, 462.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x1073157c0, {{312.0, 441.0}, {60.0, 44.0}}, label: '場所2（任意）の名前を変更'
-                    StaticText, 0x107314dc0, {{312.0, 441.0}, {60.0, 44.0}}, label: '名前を変更'
-                  Button, 0x107316300, {{30.0, 519.0}, {342.0, 44.0}}, identifier: 'place-3', label: '場所3（任意）、駅・市区町村・郵便番号'
-                    Other, 0x107315e00, {{34.1, 530.6}, {15.8, 20.2}}
-                    StaticText, 0x107314280, {{66.0, 523.2}, {73.7, 15.7}}, label: '場所3（任意）'
-                    Other, 0x1073166c0, {{68.4, 544.4}, {11.8, 11.8}}
-                    StaticText, 0x107315cc0, {{88.0, 540.8}, {154.7, 18.0}}, label: '駅・市区町村・郵便番号'
-                  Button, 0x107314000, {{312.0, 519.0}, {60.0, 44.0}}, label: '場所3（任意）の名前を変更'
-                    StaticText, 0x107316580, {{312.0, 519.0}, {60.0, 44.0}}, label: '名前を変更'
-                  StaticText, 0x107317840, {{16.0, 585.0}, {190.7, 15.7}}, label: '場所はこのiPhoneに保存されます'
-              Button, 0x107316080, {{16.0, 744.0}, {370.0, 50.0}}, label: '一覧を見る'
-              Button, 0x107317ac0, {{16.0, 802.0}, {370.0, 44.0}}, label: 'あとで'
-    Window, 0x107317480, {{0.0, 0.0}, {402.0, 874.0}}
-      Other, 0x107314c80, {{0.0, 0.0}, {402.0, 874.0}}
-        Other, 0x1073143c0, {{0.0, 0.0}, {402.0, 874.0}}
-Path to element:
- →Application, 0x107315f40, pid: 40220, label: 'よいび'
-Query chain:
- →Find: Application 'com.delitonjunior.Yoibi'
-  Output: {
-    Application, 0x107315a40, pid: 40220, label: 'よいび'
-  }
-
-    t =    66.64s Tear Down
-Test Case '-[Tour.Tour testFull]' failed (67.520 seconds).
-Test Suite 'Tour' failed at 2026-12-25 17:51:07.207.
-	 Executed 1 test, with 3 failures (0 unexpected) in 67.520 (67.523) seconds
-Test Suite 'Tour.xctest' failed at 2026-12-25 17:51:07.211.
-	 Executed 1 test, with 3 failures (0 unexpected) in 67.520 (67.528) seconds
-Test Suite 'Selected tests' failed at 2026-12-25 17:51:07.212.
-	 Executed 1 test, with 3 failures (0 unexpected) in 67.520 (67.529) seconds
-2026-12-25 17:51:07.686 xcodebuild[40193:805625]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
- xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
-
-2026-12-25 17:51:07.694 xcodebuild[40193:805515] [MT] IDETestOperationsObserverDebug: 70.963 elapsed -- Testing started completed.
-2026-12-25 17:51:07.694 xcodebuild[40193:805515] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-25 17:51:07.694 xcodebuild[40193:805515] [MT] IDETestOperationsObserverDebug: 70.963 sec, +70.963 sec -- end
+    t =     0.00s Start Test at 2026-12-25 12:03:21.619
+    t =     0.08s Set Up
+    t =     0.09s Open com.delitonjunior.Yoibi
+    t =     0.09s     Launch com.delitonjunior.Yoibi
+    t =     1.29s         Setting up automation session
+objc[18980]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107084310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106048398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =    13.62s Tap Application 'com.delitonjunior.Yoibi'[0.30, 0.20]
+    t =    13.63s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    13.99s     Check for interrupting elements affecting "よいび" Application
+    t =    14.16s     Synthesize event
+    t =    14.22s         Find the Application 'com.delitonjunior.Yoibi'
+    t =    14.32s         Find the Application 'com.delitonjunior.Yoibi'
+    t =    14.58s         Find the Application 'com.delitonjunior.Yoibi'
+    t =    18.04s Waiting 12.0s for "はじめる" Button to exist
+    t =    19.08s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
+    t =    19.08s         Checking existence of `"はじめる" Button`
+    t =    19.14s Tap "はじめる" Button[0.50, 0.50]
+    t =    19.15s     Find the "はじめる" Button
+    t =    19.17s     Check for interrupting elements affecting "はじめる" Button
+    t =    19.35s     Synthesize event
+    t =    19.41s         Find the "はじめる" Button
+    t =    19.52s         Find the "はじめる" Button
+    t =    19.66s         Find the "はじめる" Button
+    t =    24.20s Waiting 12.0s for "現在地を使う" Button to exist
+    t =    25.26s     Checking `Expect predicate `existsNoRetry == 1` for object "現在地を使う" Button`
+    t =    25.26s         Checking existence of `"現在地を使う" Button`
+    t =    25.33s Tap "現在地を使う" Button[0.50, 0.50]
+    t =    25.33s     Find the "現在地を使う" Button
+    t =    25.38s     Check for interrupting elements affecting "現在地を使う" Button
+    t =    25.50s     Synthesize event
+    t =    25.50s         Find the "現在地を使う" Button
+    t =    25.63s         Find the "現在地を使う" Button
+    t =    25.70s         Find the "現在地を使う" Button
+    t =    27.24s Waiting 16.0s for "現在地を確認しています" Button to not exist
+    t =    28.30s     Checking `Expect predicate `existsNoRetry == 0` for object "現在地を確認しています" Button`
+    t =    28.31s         Checking existence of `"現在地を確認しています" Button`
+2026-12-25 12:03:50.068464+0000 Tour-Runner[18980:57529] METER location answered or gave up
+    t =    32.46s Waiting 12.0s for "place-2" Button to exist
+    t =    33.47s     Checking `Expect predicate `existsNoRetry == 1` for object "place-2" Button`
+    t =    33.47s         Checking existence of `"place-2" Button`
+    t =    33.56s Tap "place-2" Button[0.50, 0.50]
+    t =    33.57s     Find the "place-2" Button
+    t =    33.65s     Check for interrupting elements affecting "place-2" Button
+    t =    33.90s     Synthesize event
+    t =    33.91s         Find the "place-2" Button
+    t =    34.02s         Find the "place-2" Button
+    t =    34.19s         Find the "place-2" Button
+    t =    35.86s Type '三ノ宮駅' into Application 'com.delitonjunior.Yoibi'
+    t =    35.86s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    37.87s     Check for interrupting elements affecting "よいび" Application
+    t =    38.51s     Synthesize event
+    t =    38.52s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    42.86s Waiting 10.0s for Button (First Match) to exist
+    t =    43.90s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    43.90s         Checking existence of `Button (First Match)`
+    t =    43.94s Tap Button (First Match)[0.30, 0.50]
+    t =    43.94s     Find the Button (First Match)
+    t =    44.04s     Check for interrupting elements affecting "三ノ宮駅、兵庫県神戸市" Button
+    t =    44.15s     Synthesize event
+    t =    44.15s         Find the "三ノ宮駅、兵庫県神戸市" Button
+    t =    44.23s         Find the "三ノ宮駅、兵庫県神戸市" Button
+    t =    44.30s         Find the "三ノ宮駅、兵庫県神戸市" Button
+    t =    48.28s Waiting 12.0s for "場所2の名前を変更" Button to exist
+    t =    49.33s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
+    t =    49.34s         Checking existence of `"場所2の名前を変更" Button`
+    t =    49.41s Tap "場所2の名前を変更" Button[0.50, 0.50]
+    t =    49.41s     Find the "場所2の名前を変更" Button
+    t =    49.46s     Check for interrupting elements affecting "場所2の名前を変更" Button
+    t =    49.57s     Synthesize event
+    t =    49.58s         Find the "場所2の名前を変更" Button
+    t =    49.68s         Find the "場所2の名前を変更" Button
+    t =    49.74s         Find the "場所2の名前を変更" Button
+    t =    51.71s Type '職場' into Application 'com.delitonjunior.Yoibi'
+    t =    51.71s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    51.92s     Check for interrupting elements affecting "よいび" Application
+    t =    52.25s     Synthesize event
+    t =    52.28s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    53.24s Waiting 12.0s for "保存" Button to exist
+    t =    54.27s     Checking `Expect predicate `existsNoRetry == 1` for object "保存" Button`
+    t =    54.27s         Checking existence of `"保存" Button`
+    t =    54.66s Tap "保存" Button[0.50, 0.50]
+    t =    54.69s     Find the "保存" Button
+    t =    54.90s     Check for interrupting elements affecting "保存" Button
+    t =    55.17s     Synthesize event
+    t =    55.19s         Find the "保存" Button
+    t =    55.44s         Find the "保存" Button
+    t =    55.70s         Find the "保存" Button
+    t =    57.87s Waiting 12.0s for "place-3" Button to exist
+    t =    58.88s     Checking `Expect predicate `existsNoRetry == 1` for object "place-3" Button`
+    t =    58.89s         Checking existence of `"place-3" Button`
+    t =    59.03s Tap "place-3" Button[0.50, 0.50]
+    t =    59.03s     Find the "place-3" Button
+    t =    59.05s     Check for interrupting elements affecting "place-3" Button
+    t =    59.19s     Synthesize event
+    t =    59.26s         Find the "place-3" Button
+    t =    59.42s         Find the "place-3" Button
+    t =    59.56s         Find the "place-3" Button
+    t =    61.24s Type '京都駅' into Application 'com.delitonjunior.Yoibi'
+    t =    61.24s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    61.30s     Check for interrupting elements affecting "よいび" Application
+    t =    61.48s     Synthesize event
+    t =    61.50s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    65.30s Waiting 10.0s for Button (First Match) to exist
+    t =    66.31s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    66.31s         Checking existence of `Button (First Match)`
+    t =    66.36s Tap Button (First Match)[0.30, 0.50]
+    t =    66.36s     Find the Button (First Match)
+    t =    66.39s     Check for interrupting elements affecting "京都駅、京都府京都市" Button
+    t =    66.44s     Synthesize event
+    t =    66.44s         Find the "京都駅、京都府京都市" Button
+    t =    66.65s         Find the "京都駅、京都府京都市" Button
+    t =    66.71s         Find the "京都駅、京都府京都市" Button
+    t =    70.87s Waiting 12.0s for "一覧を見る" Button to exist
+    t =    72.06s     Checking `Expect predicate `existsNoRetry == 1` for object "一覧を見る" Button`
+    t =    72.80s         Checking existence of `"一覧を見る" Button`
+    t =    73.33s Tap "一覧を見る" Button[0.50, 0.50]
+    t =    73.33s     Find the "一覧を見る" Button
+    t =    73.87s     Check for interrupting elements affecting "一覧を見る" Button
+    t =    76.25s     Synthesize event
+    t =    77.32s         Find the "一覧を見る" Button
+    t =    79.24s         Find the "一覧を見る" Button
+    t =    80.72s         Find the "一覧を見る" Button
+    t =    85.88s Tear Down
+Test Case '-[Tour.Tour testFull]' passed (88.856 seconds).
+Test Suite 'Tour' passed at 2026-12-25 12:04:50.829.
+	 Executed 1 test, with 0 failures (0 unexpected) in 88.856 (89.212) seconds
+Test Suite 'Tour.xctest' passed at 2026-12-25 12:04:50.863.
+	 Executed 1 test, with 0 failures (0 unexpected) in 88.856 (89.247) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 12:04:50.869.
+	 Executed 1 test, with 0 failures (0 unexpected) in 88.856 (89.253) seconds
+2026-12-25 12:05:35.113320+0000 Tour-Runner[18980:58172] [Default] Xcode took 41.93 seconds to acknowledge that testing finished.
+2026-12-25 12:05:37.090 xcodebuild[18276:55515] [MT] IDETestOperationsObserverDebug: 142.173 elapsed -- Testing started completed.
+2026-12-25 12:05:37.091 xcodebuild[18276:55515] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 12:05:37.091 xcodebuild[18276:55515] [MT] IDETestOperationsObserverDebug: 142.173 sec, +142.173 sec -- end
 
 Test session results, code coverage, and logs:
-	<worktree>/build/tour/Logs/Test/Test-Tour-2026.12.25_17-49-56-+0900.xcresult
+	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_12-03-09-+0000.xcresult
 
-Failing tests:
-	Tour.testFull()
-	Tour.testFull()
-	Tour.testFull()
-
-** TEST EXECUTE FAILED **
+** TEST EXECUTE SUCCEEDED **
 
 Testing started

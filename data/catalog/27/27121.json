@@ -1,0 +1,1728 @@
+{
+ "places": [
+  {
+   "id": 271210001,
+   "registry": null,
+   "name_ja": "法楽寺",
+   "name_reading": null,
+   "name_en": "Hōraku-ji Temple",
+   "kind": "temple",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.62643,
+   "lon": 135.52296,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11555228"
+  },
+  {
+   "id": 271210003,
+   "registry": null,
+   "name_ja": "阿麻美許曾神社",
+   "name_reading": "あまみこそじんじゃ",
+   "name_en": "Amamikoso Shrine",
+   "kind": "shrine",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.595436,
+   "lon": 135.529697,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11658015"
+  },
+  {
+   "id": 271210004,
+   "registry": null,
+   "name_ja": "桑津天神社",
+   "name_reading": "くわずてんじんしゃ",
+   "name_en": "Kuwazu Tenjinsha",
+   "kind": "shrine",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "桑津三丁目",
+   "town_en": "Kuwazu 3",
+   "lat": 34.638278,
+   "lon": 135.53,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11537573"
+  },
+  {
+   "id": 271210005,
+   "registry": null,
+   "name_ja": "中井神社",
+   "name_reading": "なかいじんじゃ",
+   "name_en": "Nakai Shrine",
+   "kind": "shrine",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "針中野二丁目",
+   "town_en": "Harinakano 2",
+   "lat": 34.619361,
+   "lon": 135.535861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11362944"
+  },
+  {
+   "id": 271210007,
+   "registry": null,
+   "name_ja": "山阪神社",
+   "name_reading": null,
+   "name_en": "Yamasaka Shrine",
+   "kind": "shrine",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "山坂二丁目",
+   "town_en": "Yamasaka 2",
+   "lat": 34.62325,
+   "lon": 135.521889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11471104"
+  },
+  {
+   "id": 271210013,
+   "registry": null,
+   "name_ja": "鷹合神社",
+   "name_reading": "たかあいじんじゃ",
+   "name_en": "Takāi Shrine (Osaka)",
+   "kind": "shrine",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "鷹合四丁目",
+   "town_en": "Takaai 4",
+   "lat": 34.610833,
+   "lon": 135.531167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11676338"
+  },
+  {
+   "id": 271210014,
+   "registry": null,
+   "name_ja": "育和地域",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271210015,
+   "registry": null,
+   "name_ja": "育和小学校運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "杭全四丁目",
+   "town_en": "Kumata 4",
+   "lat": 34.634474,
+   "lon": 135.536314,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210016,
+   "registry": null,
+   "name_ja": "北田辺商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "北田辺四丁目",
+   "town_en": "Kitatanabe 4",
+   "lat": 34.63302,
+   "lon": 135.52711,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210017,
+   "registry": null,
+   "name_ja": "今川公園グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "今川四丁目",
+   "town_en": "Imagawa 4",
+   "lat": 34.628377,
+   "lon": 135.536135,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210018,
+   "registry": null,
+   "name_ja": "田辺中央会館前・コミュニティ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "田辺二丁目",
+   "town_en": "Tanabe 2",
+   "lat": 34.626091,
+   "lon": 135.526638,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210019,
+   "registry": null,
+   "name_ja": "南田辺小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "南田辺四丁目",
+   "town_en": "Minamitanabe 4",
+   "lat": 34.616718,
+   "lon": 135.521859,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210020,
+   "registry": null,
+   "name_ja": "東田辺小学校〜駒川商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "東田辺二丁目",
+   "town_en": "Higashitanabe 2",
+   "lat": 34.620074,
+   "lon": 135.528348,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210021,
+   "registry": null,
+   "name_ja": "東田辺小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "東田辺二丁目",
+   "town_en": "Higashitanabe 2",
+   "lat": 34.620074,
+   "lon": 135.528348,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210022,
+   "registry": null,
+   "name_ja": "南百済小学校 東運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271210023,
+   "registry": null,
+   "name_ja": "鷹合小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "鷹合三丁目",
+   "town_en": "Takaai 3",
+   "lat": 34.611096,
+   "lon": 135.528737,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210024,
+   "registry": null,
+   "name_ja": "矢田北小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "照ケ丘矢田二丁目",
+   "town_en": "Terugaokayata 2",
+   "lat": 34.607528,
+   "lon": 135.537288,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210025,
+   "registry": null,
+   "name_ja": "西浦池グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "住道矢田三丁目",
+   "town_en": "Sunjiyata 3",
+   "lat": 34.599782,
+   "lon": 135.534625,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210029,
+   "registry": null,
+   "name_ja": "賽の神社（矢田の道祖神）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271210030,
+   "registry": null,
+   "name_ja": "長居公園 自由広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "長居公園",
+   "town_en": "Nagaikoen",
+   "lat": 34.612822,
+   "lon": 135.520611,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271210001,
+   "place": 271210014,
+   "name_ja": "育和だんじり夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:7:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-03",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210002,
+   "place": 271210015,
+   "name_ja": "育和おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210003,
+   "place": 271210016,
+   "name_ja": "夏まつりだョ！北田辺",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210004,
+   "place": 271210017,
+   "name_ja": "今川納涼まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210005,
+   "place": 271210018,
+   "name_ja": "田辺ふれあい夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210006,
+   "place": 271210019,
+   "name_ja": "南田辺まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210007,
+   "place": 271210020,
+   "name_ja": "東田辺子ども神輿",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-05",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210008,
+   "place": 271210021,
+   "name_ja": "東田辺サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210010,
+   "place": 271210022,
+   "name_ja": "南百夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210011,
+   "place": 271210023,
+   "name_ja": "鷹合サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SATSUN:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-25",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210012,
+   "place": 271210024,
+   "name_ja": "矢田北夜店と花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210013,
+   "place": 271210025,
+   "name_ja": "矢田東ふれ愛フェスティバル「花火大会」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000600898.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000675/675383/0701.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210016,
+   "place": 271210005,
+   "name_ja": "中井神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:7:12:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-12",
+     "end": "2027-07-13",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%BA%95%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210018,
+   "place": 271210013,
+   "name_ja": "鷹合神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:13:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%90%88%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210019,
+   "place": 271210013,
+   "name_ja": "鷹合神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:12:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%90%88%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210021,
+   "place": 271210004,
+   "name_ja": "桑津天神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:7:16:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000204/204448/2019-8-No.31-39.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E6%B4%A5%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210022,
+   "place": 271210004,
+   "name_ja": "桑津天神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E6%B4%A5%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210023,
+   "place": 271210007,
+   "name_ja": "山阪神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:20:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-21",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%98%AA%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210025,
+   "place": 271210007,
+   "name_ja": "山阪神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%98%AA%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210026,
+   "place": 271210007,
+   "name_ja": "山阪神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%98%AA%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210027,
+   "place": 271210003,
+   "name_ja": "阿麻美許曾神社 戎祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "戎祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%BA%BB%E7%BE%8E%E8%A8%B1%E6%9B%BE%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210028,
+   "place": 271210003,
+   "name_ja": "阿麻美許曾神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%BA%BB%E7%BE%8E%E8%A8%B1%E6%9B%BE%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210029,
+   "place": 271210003,
+   "name_ja": "阿麻美許曾神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%BA%BB%E7%BE%8E%E8%A8%B1%E6%9B%BE%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210031,
+   "place": 271210001,
+   "name_ja": "法楽寺 節分（厄除星祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分（厄除星祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:2:1:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-01",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E6%A5%BD%E5%AF%BA_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210032,
+   "place": 271210029,
+   "name_ja": "賽の神社のとんど",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000033856.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210033,
+   "place": 271210030,
+   "name_ja": "東住吉区民フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000689808.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

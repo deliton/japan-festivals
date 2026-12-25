@@ -290,23 +290,6 @@
    "wikidata": null
   },
   {
-   "id": 272020027,
-   "registry": null,
-   "name_ja": "WHATAWON 芝生エリア",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "27202",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 34.427922,
-   "lon": 135.429394,
-   "precision": "town_group",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 272020029,
    "registry": null,
    "name_ja": "岸和田駅前通商店街",
@@ -489,7 +472,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": "https://harukatsu.com/",
+   "official_url": null,
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -548,11 +531,6 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202609p10-11.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://harukatsu.com/",
      "checked_on": "2026-12-25"
     },
     {
@@ -1223,11 +1201,6 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
-     "url": "https://waryaji.com/events/1-121/",
-     "checked_on": "2026-12-25"
-    },
-    {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/page/44-shigen63.html",
      "checked_on": "2026-12-25"
@@ -1307,11 +1280,6 @@
     {
      "source": "other",
      "url": "https://tonboike-osakap.com/event/event_event/entry-759.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://waryaji.com/1-3891/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2379,58 +2347,6 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2026040405oshiromatsuri.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 272020040,
-   "place": 272020027,
-   "name_ja": "岸和田音頭 盆踊り大会",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "bon_dance",
-   "rule": "M:3",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 3,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-03-28",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "other",
-     "url": "https://waryaji.com/1-2412/",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "kcp",
-     "url": "https://kcp.or.jp/",
      "checked_on": "2026-12-25"
     }
    ]

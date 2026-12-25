@@ -1,0 +1,646 @@
+{
+ "places": [
+  {
+   "id": 271460001,
+   "registry": null,
+   "name_ja": "百舌鳥八幡宮",
+   "name_reading": null,
+   "name_en": "Mozu-hachimangu",
+   "kind": "shrine",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.554139,
+   "lon": 135.494722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11580841"
+  },
+  {
+   "id": 271460002,
+   "registry": null,
+   "name_ja": "金岡神社",
+   "name_reading": "かなおかじんじゃ",
+   "name_en": "Kanaoka Shrine",
+   "kind": "shrine",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": "金岡町",
+   "town_en": "Kanaokacho",
+   "lat": 34.5595,
+   "lon": 135.520389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11647027"
+  },
+  {
+   "id": 271460011,
+   "registry": null,
+   "name_ja": "華表神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.580032,
+   "lon": 135.514709,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q131919940"
+  },
+  {
+   "id": 271460012,
+   "registry": null,
+   "name_ja": "金岡公園野球場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": "長曽根町",
+   "town_en": "Nagasonecho",
+   "lat": 34.565019,
+   "lon": 135.508596,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271460013,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": "南花田町",
+   "town_en": "Minamihanadacho",
+   "lat": 34.570868,
+   "lon": 135.528685,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271460014,
+   "registry": null,
+   "name_ja": "堺市産業振興センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27146",
+   "address_ja": null,
+   "town_ja": "長曽根町",
+   "town_en": "Nagasonecho",
+   "lat": 34.565019,
+   "lon": 135.508596,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271460001,
+   "place": 271460001,
+   "name_ja": "百舌鳥八幡宮 月見祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "月見祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": null,
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/miryoku/akimaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/百舌鳥八幡宮",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/miryoku/matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460002,
+   "place": 271460002,
+   "name_ja": "金岡町盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:14:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-16",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/miryoku/kanaokabonodori.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/kusei_kukoho/kohoshi/kitakkukouhou2026.files/kita2608all.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/kusei_kukoho/kita_kucho/r5/77221320230712162305027.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460003,
+   "place": 271460012,
+   "name_ja": "北区交流まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:11:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-07",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-06",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/torikumi/machidukuritorikumi/machi/koryu-matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/miryoku/matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460004,
+   "place": 271460011,
+   "name_ja": "華表神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "F:10:4:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-04",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460006,
+   "place": 271460013,
+   "name_ja": "八坂神社（南花田町）秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "（南花田町）秋祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/南花田町だんじり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460007,
+   "place": 271460013,
+   "name_ja": "八坂神社（中村町）秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "（中村町）秋祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460008,
+   "place": 271460013,
+   "name_ja": "八坂神社（野遠町）秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "（野遠町）秋祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460009,
+   "place": 271460001,
+   "name_ja": "古式弓道射初式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-tourism",
+     "url": "https://www.sakai-tcb.or.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460010,
+   "place": 271460002,
+   "name_ja": "画神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金岡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460011,
+   "place": 271460002,
+   "name_ja": "金岡神社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金岡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271460012,
+   "place": 271460014,
+   "name_ja": "堺刃物まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kita/miryoku/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

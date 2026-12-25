@@ -1,0 +1,488 @@
+{
+ "places": [
+  {
+   "id": 273810001,
+   "registry": null,
+   "name_ja": "西方院",
+   "name_reading": null,
+   "name_en": "Saihō-in Temple",
+   "kind": "temple",
+   "municipality": "27381",
+   "address_ja": null,
+   "town_ja": "大字太子",
+   "town_en": null,
+   "lat": 34.5173,
+   "lon": 135.638678,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11628345"
+  },
+  {
+   "id": 273810004,
+   "registry": null,
+   "name_ja": "科長神社",
+   "name_reading": "しながじんじゃ",
+   "name_en": "Shinaga Shrine",
+   "kind": "shrine",
+   "municipality": "27381",
+   "address_ja": null,
+   "town_ja": "大字山田",
+   "town_en": null,
+   "lat": 34.511993,
+   "lon": 135.658702,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11595950"
+  },
+  {
+   "id": 273810009,
+   "registry": null,
+   "name_ja": "叡福寺・聖徳太子御廟ほか",
+   "name_reading": null,
+   "name_en": "Eifuku-ji Temple",
+   "kind": "venue",
+   "municipality": "27381",
+   "address_ja": null,
+   "town_ja": "大字太子",
+   "town_en": null,
+   "lat": 34.518625,
+   "lon": 135.639761,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11410732"
+  },
+  {
+   "id": 273810010,
+   "registry": null,
+   "name_ja": "竹内街道（春日西交差点から道の駅 近つ飛鳥の里・太子）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27381",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273810011,
+   "registry": null,
+   "name_ja": "太子町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27381",
+   "address_ja": null,
+   "town_ja": "大字山田",
+   "town_en": null,
+   "lat": 34.517423,
+   "lon": 135.661214,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 273810013,
+   "registry": null,
+   "name_ja": "太子・和みの広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27381",
+   "address_ja": null,
+   "town_ja": "大字太子",
+   "town_en": null,
+   "lat": 34.520149,
+   "lon": 135.632068,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273810001,
+   "place": 273810004,
+   "name_ja": "科長神社 夏祭り（山田だんじり祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り（山田だんじり祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.taishi.osaka.jp/kanko/event_info/natsumatsuri.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "NW:7:27",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/kanko/event_info/natsumatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://taishi.town/danjiri2023/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://taishi.town/p-15983/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okukawachi-news",
+     "url": "https://www.okukawachi.biz/2026/07/21/shinaga-jinja-shrine/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/科長神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273810003,
+   "place": 273810009,
+   "name_ja": "太子聖燈会",
+   "name_reading": "たいししょうとうえ",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://taishi-kankou.jp/event/detail.cgi?id=441",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "SAT:4:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-24",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://taishi-kankou.jp/event/detail.cgi?id=441",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://taishi-kankou.jp/event/detail.cgi?id=432",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/busyo/seisakusoumubu/hisyoseisakuka/sinchakujyouhou/6978.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273810004,
+   "place": 273810010,
+   "name_ja": "竹内街道灯路祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.taishi.osaka.jp/kanko/event_info/4727.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okukawachi-news",
+     "url": "https://www.okukawachi.biz/2026/10/20/takenouchi-kaido-light-up-festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/material/files/group/1/kouhoutaisireiwa8nen_10.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/busyo/seisakusoumubu/hisyoseisakuka/sinchakujyouhou/6978.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273810005,
+   "place": 273810011,
+   "name_ja": "富田林商工会太子町支部 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.taishi.osaka.jp/kanko/event_info/4726.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okukawachi-news",
+     "url": "https://www.okukawachi.biz/2026/08/03/taishi_fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/busyo/seisakusoumubu/hisyoseisakuka/sinchakujyouhou/6978.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/kanko/event_info/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273810007,
+   "place": 273810001,
+   "name_ja": "西方院 結縁祭",
+   "name_reading": "さいほういん けちえんさい",
+   "name_en": null,
+   "title_ja": "結縁祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "http://www.saihoin.com/?p=5761",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://taishi.town/saihouin_kechiensai2022/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273810008,
+   "place": 273810013,
+   "name_ja": "ふれあいTAISHI",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.taishi.osaka.jp/kanko/event_info/4785.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/busyo/seisakusoumubu/hisyoseisakuka/sinchakujyouhou/6978.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/kanko/event_info/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273810009,
+   "place": 273810011,
+   "name_ja": "太子町町制施行70周年記念だんじりパレード",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-22",
+     "end": "2026-11-22",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taishi-town",
+     "url": "https://www.town.taishi.osaka.jp/busyo/seisakusoumubu/hisyoseisakuka/sinchakujyouhou/6978.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

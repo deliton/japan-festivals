@@ -1,0 +1,420 @@
+{
+ "places": [
+  {
+   "id": 272080001,
+   "registry": null,
+   "name_ja": "感田神社",
+   "name_reading": "かんだじんじゃ",
+   "name_en": "Kanda Shrine",
+   "kind": "shrine",
+   "municipality": "27208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.447056,
+   "lon": 135.358833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11494969"
+  },
+  {
+   "id": 272080003,
+   "registry": null,
+   "name_ja": "円光寺",
+   "name_reading": null,
+   "name_en": "Enkō-ji Temple",
+   "kind": "temple",
+   "municipality": "27208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.445833,
+   "lon": 135.362306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54152951"
+  },
+  {
+   "id": 272080008,
+   "registry": null,
+   "name_ja": "脇浜戎大社",
+   "name_reading": "かむさきのじんじゃ",
+   "name_en": "Kamusakino Shrine",
+   "kind": "shrine",
+   "municipality": "27208",
+   "address_ja": null,
+   "town_ja": "脇浜三丁目",
+   "town_en": "Wakihama 3",
+   "lat": 34.442953,
+   "lon": 135.344483,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135039190"
+  },
+  {
+   "id": 272080010,
+   "registry": null,
+   "name_ja": "貝塚市内各地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272080011,
+   "registry": null,
+   "name_ja": "二色の浜海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272080001,
+   "place": 272080001,
+   "name_ja": "貝塚太鼓台祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "NW:7:17",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/material/files/group/80/20260703hyousi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/感田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272080002,
+   "place": 272080010,
+   "name_ja": "貝塚だんじり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272080003,
+   "place": 272080008,
+   "name_ja": "脇浜戎大社 十日戎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十日戎",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/wakihamaebisu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272080004,
+   "place": 272080001,
+   "name_ja": "貝塚三夜音頭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/sanyaondo.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/sanyaondo.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa8nendo/8gatsu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272080005,
+   "place": 272080003,
+   "name_ja": "東盆踊り",
+   "name_reading": "ひがしぼんおどり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/higasibonodori.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:14:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/bunkazai/bunkazaidata/bunkazai/fu_shitei/higasibonodori.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/shicho/sichonougoki/reiwa8nendo/8gatsu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272080007,
+   "place": 272080011,
+   "name_ja": "JAPAN FIREWORKS EXPO in Osaka – Nishikinohama",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://prtimes.jp/main/html/rd/p/000000006.000176000.html",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-04",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://prtimes.jp/main/html/rd/p/000000006.000176000.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizuka-city",
+     "url": "https://www.city.kaizuka.lg.jp/material/files/group/80/20260703hyousi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

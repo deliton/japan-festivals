@@ -27,8 +27,8 @@ function verse(stage: Stage, n: number, i: number, opens: number): Launch {
   const golden = kind === "yanagi" || kind === "yashi";
   const colours = golden ? COLOURS.gold : pick(ROTATION, (n + i + Math.floor(hash(seed, 2) * 2)) % ROTATION.length);
   const spot = {
-    x: place.x + (hash(seed, 5) - 0.5) * 24,
-    y: place.y + (hash(seed, 6) - 0.5) * 18,
+    x: place.x + (hash(seed, 5) - 0.5) * place.radius * 0.3,
+    y: place.y + (hash(seed, 6) - 0.5) * place.radius * 0.22,
     radius: place.radius * (0.84 + 0.3 * hash(seed, 3)) * (kind === "yanagi" ? 1.12 : 1),
   };
   return launch({ kind, opens, spot, floor: stage.floor, seed, colours });

@@ -94,6 +94,7 @@
   min-height: 3.5rem;
   padding: 0 1rem;
   border-radius: 0.875rem;
+  border: 1.5px solid var(--ink);
   background: var(--ink);
   color: var(--on-ink);
   font-weight: 700;
@@ -117,14 +118,14 @@
 @media (min-width: 40rem) {
   .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(12.5rem, 30vw, 18rem);
+    grid-template-columns: minmax(0, 1fr) clamp(15rem, 30vw, 18rem);
     align-items: start;
     gap: 1.5rem 2.5rem;
   }
 
   .scene {
     order: 0;
-    height: 10rem;
+    height: 7.5rem;
     aspect-ratio: auto;
   }
 }
@@ -132,6 +133,10 @@
 @media (min-width: 60rem) {
   .hero {
     grid-template-columns: minmax(0, 1fr) 22.5rem;
+  }
+
+  .scene {
+    height: 10rem;
   }
 }
 

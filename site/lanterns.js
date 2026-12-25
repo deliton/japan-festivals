@@ -34,8 +34,8 @@ window.Lanterns=function(cv,o={}){
  let W,H,dpr;const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr};size();addEventListener('resize',size);
  const weeks=Math.floor(DAYS.length/7);let cam=0,born=performance.now();
  const still=o.still||matchMedia('(prefers-reduced-motion:reduce)').matches;
- let show=null;if(dark&&window.Hanabi&&o.fire!==false){const vy=()=>H*(o.vy||.6);const mk=()=>{const r=Math.min(W*.3,H*.24);return new Hanabi.Show({spots:[{x:W*.14,y:H*.4,radius:r*.9},{x:W*.86,y:H*.36,radius:r},{x:W*.33,y:H*.2,radius:r*.75},{x:W*.68,y:H*.18,radius:r*.8},{x:W*.93,y:H*.17,radius:r*.7}],floor:vy()},[],{from:-3,launches:7,rest:1.1})};show=mk();addEventListener('resize',()=>show=mk())}
- function frame(now){const t=(still?6:(now-born)/1000);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
+ let show=null;if(dark&&window.Hanabi&&o.fire!==false){const vy=()=>H*(o.vy||.6);const mk=()=>{const r=Math.min(W*.3,H*.225);return new Hanabi.Show({spots:[{x:W*.1,y:H*.42,radius:r},{x:W*.89,y:H*.4,radius:r*1.05},{x:W*.2,y:H*.46,radius:r*.8},{x:W*.8,y:H*.47,radius:r*.75},{x:W*.93,y:H*.3,radius:r*.7},{x:W*.05,y:H*.3,radius:r*.7}],floor:vy()},[],{from:-3,launches:9,rest:.5})};show=mk();addEventListener('resize',()=>show=mk())}
+ function frame(now){const t=(still?+(Q.get('st')||6):(now-born)/1000);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
   if(dark){const g=x.createRadialGradient(W/2,H*(o.vy||.6),0,W/2,H*(o.vy||.6),W*.42);g.addColorStop(0,'rgba(255,140,60,.34)');g.addColorStop(.4,'rgba(220,80,50,.12)');g.addColorStop(1,'rgba(200,60,60,0)');x.save();x.translate(0,H*(o.vy||.6)*.5);x.scale(1,.5);x.fillStyle=g;x.fillRect(0,-H,W,H*4);x.restore()}
   if(show){Hanabi.drawHanabi(x,show.at(t),t)}
   const z0=3.6,s0=Math.min(W/6.9,H*.3),f=s0*z0,vy=H*(o.vy||.6),top=-(vy-H*(o.top||.15))/s0,cx=W*(o.cx||.5),gap=1.12;

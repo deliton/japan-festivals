@@ -12,8 +12,8 @@ from comments import (
     yaml_comments,
 )
 from licences import data_errors, event_errors, image_errors, source_errors, text_errors
+from repository import ignored_errors, path_errors, private_errors, swift_errors, switch_errors
 from repository import image_errors as image_file_errors
-from repository import path_errors, private_errors, swift_errors, switch_errors
 from settings import load
 
 CONFIG = load()
@@ -84,6 +84,10 @@ class RepositoryTests(unittest.TestCase):
             "ios/.swift-format",
         ]
         self.assertEqual(len(switch_errors([*wrong, ".swiftlint.yml", "ruff.toml"])), len(wrong))
+
+    def test_a_tracked_file_is_not_ignored(self):
+        self.assertEqual(ignored_errors(""), [])
+        self.assertEqual(len(ignored_errors("scripts/data/x.py\0src/a.ts\0")), 2)
 
     def test_swift_lives_where_the_checks_look(self):
         self.assertEqual(len(swift_errors(["ios/A.swift", "tools/B.swift"])), 1)

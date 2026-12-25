@@ -12,6 +12,7 @@ export const SHELL: Record<
     list: string;
     map: string;
     calendar: string;
+    "this-weekend": string;
     areas: string;
     search: string;
     searchHint: string;
@@ -32,6 +33,7 @@ export const SHELL: Record<
     list: "一覧",
     map: "地図",
     calendar: "カレンダー",
+    "this-weekend": "今週末の祭り",
     areas: "地域から探す",
     search: "祭り・市区町村を検索",
     searchHint: "祭り・市区町村",
@@ -51,6 +53,7 @@ export const SHELL: Record<
     list: "List",
     map: "Map",
     calendar: "Calendar",
+    "this-weekend": "This weekend",
     areas: "Areas",
     search: "Search a festival or city",
     searchHint: "Festival or city",

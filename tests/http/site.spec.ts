@@ -196,6 +196,21 @@ it("shows the photo with its label and puts the credit at the end", async () => 
   expect(await html(`/ja/events/${shioya}`)).not.toContain("写真クレジット");
 });
 
+it("answers what is on this weekend, for every reader, in the first answer of the server", async () => {
+  for (const path of ["/ja/this-weekend", "/ja/areas/hyogo/this-weekend", "/en/areas/hyogo/kobe/this-weekend"]) {
+    const answer = await get(path, { headers: { "User-Agent": "OAI-SearchBot/1.3" } });
+    const page = await answer.text();
+    expect([path, answer.status, answer.headers.get("cache-control")?.includes("no-store")]).toEqual([path, 200, true]);
+    expect(page.indexOf("<title>")).toBeLessThan(page.indexOf("</head>"));
+    expect(page).toMatch(path.startsWith("/ja") ? /<h1>.*今週末の祭り・花火<\/h1>/ : /<h1>.* this weekend<\/h1>/);
+  }
+  const hyogo = await html("/ja/areas/hyogo/this-weekend");
+  expect(hyogo).not.toContain('name="robots"');
+  expect(hyogo).toMatch(/<main[^]*\d{4}年\d+月\d+日\([^)]\)[^<]*、兵庫県の祭り・花火の掲載は/);
+  expect(await html("/ja/areas/tokyo/this-weekend")).toContain('content="noindex, follow"');
+  expect(await html("/sitemap/ja.xml")).toContain("/ja/areas/hyogo/this-weekend<");
+});
+
 it("marks announced dates for search engines and hides weak pages", async () => {
   const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
   expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');

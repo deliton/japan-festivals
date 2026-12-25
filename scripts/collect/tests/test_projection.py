@@ -37,6 +37,23 @@ class StateTests(unittest.TestCase):
         row, found = next_year(rule="F:10:15:2", sources=sources, dates=[held("2026-10-15", "2026-10-16")])
         self.assertEqual((row["state"], found.basis), ("expected", "two_sources"))
 
+    def test_one_article_with_the_rule_and_the_year_is_one_source(self):
+        sources = [{"url": ARTICLE, "from": "encyclopedia", "gives": ["rule", "date"]}]
+        row, _ = next_year(rule="F:10:15", sources=sources, dates=[held("2025-10-15", url=ARTICLE)])
+        self.assertEqual(row["state"], "uncertain")
+
+    def test_an_old_year_or_an_article_without_the_day_proves_nothing(self):
+        sources = [{"url": ARTICLE, "from": "encyclopedia", "gives": ["date"]}]
+        self.assertEqual(
+            next_year(rule="F:10:15", sources=sources, dates=[held("2012-10-15")])[0]["state"], "uncertain"
+        )
+        named = [{"url": ARTICLE, "from": "encyclopedia", "gives": ["name"]}]
+        self.assertEqual(next_year(rule="F:10:15", sources=named, dates=[held("2026-10-15")])[0]["state"], "uncertain")
+
+    def test_an_edition_called_off_is_not_confirmed(self):
+        day = {"start": "2027-01-09", "end": "2027-01-11", "url": CITY, "state": "cancelled"}
+        self.assertEqual(next_year(date_2027=day)[0]["state"], "cancelled")
+
     def test_the_organiser_stating_the_rule_is_enough(self):
         row, found = next_year(rule="F:5:18", rule_text="毎年5月18日", rule_url=CITY)
         self.assertEqual((row["state"], found.basis), ("expected", "ward_office"))
@@ -57,7 +74,8 @@ class StateTests(unittest.TestCase):
 
     def test_one_year_gives_a_month_and_near_its_edge_not_even_that(self):
         self.assertEqual(next_year(dates=[held("2026-08-15")])[0]["month"], 8)
-        self.assertIsNone(next_year(dates=[held("2026-08-01")])[0]["month"])
+        for day in ("2026-08-01", "2026-02-26", "2026-04-28"):
+            self.assertIsNone(next_year(dates=[held(day)])[0]["month"], day)
 
 
 class YearTests(unittest.TestCase):
@@ -71,6 +89,13 @@ class YearTests(unittest.TestCase):
         event = festival(dates=[held("2026-10-11", state="announced"), held("2026-10-11", state="cancelled")])
         rows = projection.this_year(evidence_of(event, HOSTS), "2026-12-25")
         self.assertEqual([(row["start"], row["state"]) for row in rows], [("2026-10-11", "cancelled")])
+
+    def test_a_longer_announcement_does_not_undo_a_cancellation(self):
+        event = festival(
+            dates=[held("2026-10-10", state="cancelled"), held("2026-10-10", "2026-10-11", state="announced")]
+        )
+        rows = projection.this_year(evidence_of(event, HOSTS), "2026-12-25")
+        self.assertEqual([row["state"] for row in rows], ["cancelled"])
 
 
 class HoldTests(unittest.TestCase):

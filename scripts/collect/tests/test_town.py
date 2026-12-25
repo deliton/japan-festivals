@@ -57,7 +57,11 @@ class TownTests(unittest.TestCase):
         self.assertEqual((event["name_ja"], event["title_en"]), ("例神社 秋祭り", "Autumn Festival"))
 
     def test_a_guessed_reading_and_its_english_name_stay_private(self):
-        for source, reading, english in (("mine", None, None), (CITY, "れいまつり", "Rei Festival")):
+        for source, reading, english in (
+            ("mine", None, None),
+            ("https://listing.example/1", None, None),
+            (CITY, "れいまつり", "Rei Festival"),
+        ):
             names = {"name_reading": "れいまつり", "name_en": "Rei Festival", "reading_source": source}
             event = self.compiled([festival(dates=[held("2026-10-11")], **names)]).events[0]
             self.assertEqual((event["name_reading"], event["name_en"]), (reading, english))
@@ -74,6 +78,19 @@ class TownTests(unittest.TestCase):
             done = self.compiled([festival(name_ja=f"{name}まつり", place=place, dates=[held("2026-10-11")])])
             row = next(iter(done.places.values()))
             self.assertEqual((row["precision"], row["lat"]), (precision, lat), name)
+
+    def test_a_namesake_far_from_the_address_is_not_the_place(self):
+        place = {"name_ja": "例神社", "kind": "shrine", "address_ja": "本町3-4", "town_ja": None, "qid": "Q1"}
+        far = self.compiled([festival(place=place, dates=[held("2026-10-11")])])
+        self.assertEqual([row["precision"] for row in far.places.values()], ["point"])
+        self.tools[1].geocoder.items["Q1"]["lat"] = 34.9
+        moved = self.compiled([festival(place=place, dates=[held("2026-10-11")])])
+        self.assertEqual([(row["precision"], row["lat"]) for row in moved.places.values()], [("town", 34.61)])
+
+    def test_a_shrine_with_a_district_does_not_take_its_namesake(self):
+        place = {"name_ja": "例神社（天見）", "kind": "shrine", "address_ja": None, "town_ja": None}
+        done = self.compiled([festival(place=place, dates=[held("2026-10-11")])])
+        self.assertEqual([row["precision"] for row in done.places.values()], ["unknown"])
 
     def test_a_list_of_places_is_named_by_the_first(self):
         place = {"name_ja": "本町通り、駅前広場", "kind": "venue", "address_ja": None, "town_ja": None}

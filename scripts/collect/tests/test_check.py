@@ -17,6 +17,10 @@ class CheckTests(unittest.TestCase):
     def test_a_weekday_that_does_not_fit_the_year_is_found(self):
         self.assertIn("10/11 is 土", problems(dates=[held("2026-10-11", quote="10月11日(土曜日)")])[0])
 
+    def test_the_next_year_is_looked_at_too(self):
+        day = {"start": "2027-01-09", "end": "2027-01-11", "url": CITY, "quote": "1月9日（日）"}
+        self.assertIn("1/9 is 日", problems(date_2027=day)[0])
+
     def test_slips_in_days_and_rules_are_found(self):
         self.assertIn("ends before", problems(dates=[held("2026-10-11", "2026-10-10")])[0])
         self.assertIn("gives 2026-10-11", problems(rule="S:10:2", dates=[held("2026-10-04")])[0])

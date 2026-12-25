@@ -32,7 +32,7 @@ def one_of(value: str | None, allowed: tuple[str, ...], default: str) -> str:
 
 def named(event: dict, twice: set[str], setting: Setting) -> dict:
     name, title = name_of(event, twice)
-    reading = readable(event)
+    reading = readable(event, setting.hosts)
     return {
         "name_ja": name,
         "name_reading": reading,

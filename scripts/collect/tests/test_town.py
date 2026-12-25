@@ -121,14 +121,14 @@ class TownTests(unittest.TestCase):
             done = self.compiled([festival(name_ja=f"{shown}まつり", place=place, dates=[held("2026-10-11")])])
             self.assertEqual([row["name_ja"] for row in done.places.values()], [shown])
 
-    def test_the_list_of_next_years_page_serves_its_festivals(self):
+    def test_a_page_names_the_list_where_next_year_appears(self):
         back_numbers = "https://www.city.example.jp/newsletter/"
         page = {"kind": "city_events", "status": "ok", "dates": "year", "newest_year": 2026}
         links = [page | {"url": CITY, "index": back_numbers}, page | {"url": back_numbers, "index": back_numbers}]
         done = self.compiled([festival(dates=[held("2026-10-11")])], links)
         self.assertEqual(
             [(link["url"], link["index"], link["events"]) for link in done.links],
-            [(CITY, back_numbers, [271260001]), (back_numbers, back_numbers, [271260001])],
+            [(CITY, back_numbers, [271260001]), (back_numbers, back_numbers, [])],
         )
         closed = self.compiled([festival()], [page | {"url": CITY, "index": "https://listing.example/list"}])
         self.assertIsNone(closed.links[0]["index"])

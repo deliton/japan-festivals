@@ -100,13 +100,6 @@ def add_event(done: Compiled, number: int, place: dict, verdict: Verdict) -> Non
     done.events.append({"id": number, "place": place["id"], **verdict.row})
 
 
-def served(rows: dict[str, dict]) -> dict[str, dict]:
-    events: dict[str, set[int]] = {}
-    for row in rows.values():
-        events.setdefault(row["index"] or row["url"], set()).update(row["events"])
-    return {url: row | {"events": sorted({*row["events"], *events.get(url, ())})} for url, row in rows.items()}
-
-
 def links_of(found: dict, numbers: dict[str, list[int]], hosts: Hosts) -> list[dict]:
     rows: dict[str, dict] = {}
     for link in found["links"]:
@@ -122,7 +115,7 @@ def links_of(found: dict, numbers: dict[str, list[int]], hosts: Hosts) -> list[d
             "index": hosts.link_of(link["index"]) if hosts.source_of(link.get("index")) else None,
             "checked_on": found["checked_on"],
         }
-    ordered = sorted(served(rows).values(), key=lambda row: row["url"])
+    ordered = sorted(rows.values(), key=lambda row: row["url"])
     return [row | {"id": f"{found['municipality']}-{index:03}"} for index, row in enumerate(ordered, start=1)]
 
 

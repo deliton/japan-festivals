@@ -63,19 +63,6 @@
  },
  {
   "id": "28212-006",
-  "url": "https://web.pref.hyogo.lg.jp/cgi-bin/press/press.cgi?year=2026&month=7",
-  "source": "hyogo-prefecture-site",
-  "events": [
-   282120009
-  ],
-  "kind": "other",
-  "dates": "none",
-  "newest_year": null,
-  "index": "https://web.pref.hyogo.lg.jp/cgi-bin/press/press.cgi?year=2026&month=7",
-  "checked_on": "2026-12-25"
- },
- {
-  "id": "28212-007",
   "url": "https://web.pref.hyogo.lg.jp/whk02/genkizukuri/20261104kaki.html",
   "source": "hyogo-prefecture-site",
   "events": [],
@@ -86,7 +73,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-008",
+  "id": "28212-007",
   "url": "https://web.pref.hyogo.lg.jp/whk12/press/20260727_2.html",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -95,11 +82,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
-  "index": "https://web.pref.hyogo.lg.jp/cgi-bin/press/press.cgi?year=2026&month=7",
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-009",
+  "id": "28212-008",
   "url": "https://www.ako-ooishijinjya.or.jp/category/news",
   "source": "ako-oishi-shrine",
   "events": [
@@ -112,7 +99,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-010",
+  "id": "28212-009",
   "url": "https://www.ako-ooishijinjya.or.jp/events",
   "source": "ako-oishi-shrine",
   "events": [
@@ -131,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-011",
+  "id": "28212-010",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/faq/event.html",
   "source": "ako-city",
   "events": [
@@ -144,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-012",
+  "id": "28212-011",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/gishisai.html",
   "source": "ako-city",
   "events": [
@@ -157,7 +144,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-013",
+  "id": "28212-012",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/doyouyomise.html",
   "source": "ako-city",
   "events": [
@@ -170,7 +157,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-014",
+  "id": "28212-013",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai122.html",
   "source": "ako-city",
   "events": [
@@ -183,15 +170,10 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-015",
+  "id": "28212-014",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/index.html",
   "source": "ako-city",
-  "events": [
-   282120002,
-   282120003,
-   282120007,
-   282120008
-  ],
+  "events": [],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
@@ -199,7 +181,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-016",
+  "id": "28212-015",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/tako.html",
   "source": "ako-city",
   "events": [
@@ -212,7 +194,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-017",
+  "id": "28212-016",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/autumn.html",
   "source": "ako-city",
   "events": [
@@ -227,7 +209,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-018",
+  "id": "28212-017",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/spring.html",
   "source": "ako-city",
   "events": [],
@@ -238,7 +220,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-019",
+  "id": "28212-018",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/summer.html",
   "source": "ako-city",
   "events": [],
@@ -249,7 +231,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-020",
+  "id": "28212-019",
   "url": "https://www.city.ako.lg.jp/kensetsu/kankou/visitor/winter.html",
   "source": "ako-city",
   "events": [],
@@ -260,7 +242,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-021",
+  "id": "28212-020",
   "url": "https://www.city.ako.lg.jp/koushitsu/hishokouhou/mayor_message0401.html",
   "source": "ako-city",
   "events": [],
@@ -271,7 +253,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-022",
+  "id": "28212-021",
   "url": "https://www.city.ako.lg.jp/sangyoshinko/kanko/akohachimanguakimatsuri.html",
   "source": "ako-city",
   "events": [
@@ -284,7 +266,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-023",
+  "id": "28212-022",
   "url": "https://www.city.ako.lg.jp/sangyoshinko/kanko/hunamaturi.html",
   "source": "ako-city",
   "events": [
@@ -297,7 +279,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-024",
+  "id": "28212-023",
   "url": "https://www.hyogo-jinjacho.com/data/6321052.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -310,7 +292,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28212-025",
+  "id": "28212-024",
   "url": "https://www.hyogo-jinjacho.com/data/6321055.html",
   "source": "hyogo-jinjacho",
   "events": [

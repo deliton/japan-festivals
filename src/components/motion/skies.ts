@@ -8,6 +8,7 @@ export type SkyName = "home" | "app";
 export interface Sky {
   size: readonly [width: number, height: number];
   unit: number;
+  ground: number;
   stage: Stage;
 }
 
@@ -36,6 +37,7 @@ export const SKIES: Record<SkyName, Sky> = {
   home: {
     size: [1600, 480],
     unit: 1.75,
+    ground: 350 / 1.75,
     stage: scaled(1.75, 372, [
       [1130, 156, 134],
       [1396, 144, 102],
@@ -45,6 +47,7 @@ export const SKIES: Record<SkyName, Sky> = {
   app: {
     size: [1600, 1000],
     unit: 2.6,
+    ground: 560 / 2.6,
     stage: scaled(2.6, 640, [
       [970, 226, 206],
       [1300, 192, 156],
@@ -56,6 +59,17 @@ export const SKIES: Record<SkyName, Sky> = {
 function cued(stage: Stage, [kind, opens, index, colours]: Cue, order: number): Launch[] {
   const spot: Spot | undefined = stage.spots[index];
   return spot ? [launch({ kind, opens, spot, floor: stage.floor, seed: 7 + order * 12, colours })] : [];
+}
+
+export function stageBelow({ stage, ground }: Sky, top: number): Stage {
+  const room = Math.max(0, ground - top) * 0.44;
+  return {
+    floor: stage.floor,
+    spots: stage.spots.map((spot) => {
+      const radius = Math.min(spot.radius, Math.max(room, spot.radius * 0.42));
+      return { x: spot.x, y: Math.max(spot.y, top + radius * 1.12), radius };
+    }),
+  };
 }
 
 export function skyShow(stage: Stage): Show {

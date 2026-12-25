@@ -2,7 +2,7 @@ import { drawHanabi } from "./hanabi";
 import { INK } from "./ink";
 import { css, TAU } from "./maths";
 import type { Show } from "./show";
-import { SKIES, skyShow, starsOf, type Sky, type SkyName, type Star } from "./skies";
+import { SKIES, skyShow, stageBelow, starsOf, type Sky, type SkyName, type Star } from "./skies";
 
 interface Fit {
   scale: number;
@@ -31,11 +31,12 @@ function drawStars(ctx: CanvasRenderingContext2D, stars: readonly Star[], t: num
 }
 
 export class Player {
-  private readonly ctx: CanvasRenderingContext2D | null;
+  private readonly ctx: CanvasRenderingContext2D;
   private readonly sky: Sky;
-  private readonly show: Show;
   private readonly stars: readonly Star[];
-  private readonly density = Math.min(DENSITY, window.devicePixelRatio || 1);
+  private show: Show;
+  private top = 0;
+  private density = 1;
   private fit: Fit = { scale: 1, x: 0, y: 0 };
   private request = 0;
   private last = 0;
@@ -45,7 +46,9 @@ export class Player {
     private readonly canvas: HTMLCanvasElement,
     name: SkyName,
   ) {
-    this.ctx = canvas.getContext("2d", { alpha: false });
+    const ctx = canvas.getContext("2d", { alpha: false });
+    if (!ctx) throw new Error("this browser gave no canvas to draw on");
+    this.ctx = ctx;
     this.sky = SKIES[name];
     this.show = skyShow(this.sky.stage);
     this.stars = starsOf(this.sky);
@@ -53,9 +56,11 @@ export class Player {
 
   resize() {
     const { width, height } = this.canvas.getBoundingClientRect();
+    this.density = Math.min(DENSITY, window.devicePixelRatio || 1);
     this.canvas.width = Math.round(width * this.density);
     this.canvas.height = Math.round(height * this.density);
     this.fit = cover(this.sky.size, [width, height], getComputedStyle(this.canvas).objectPosition);
+    this.keepBelow(-this.fit.y / (this.fit.scale * this.sky.unit));
     this.draw();
   }
 
@@ -70,6 +75,12 @@ export class Player {
     this.request = 0;
   }
 
+  private keepBelow(top: number) {
+    if (Math.abs(top - this.top) < 1) return;
+    this.top = top;
+    this.show = skyShow(stageBelow(this.sky, top));
+  }
+
   private readonly tick = (now: number) => {
     this.time += Math.min(LONGEST_STEP, Math.max(0, now - this.last) / 1000);
     this.last = now;
@@ -79,7 +90,6 @@ export class Player {
 
   private draw() {
     const { ctx, density, fit } = this;
-    if (!ctx) return;
     const zoom = fit.scale * this.sky.unit * density;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.fillStyle = css(INK.night);

@@ -1,5 +1,6 @@
 .hero {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
   background: #0b1020;
   color: var(--on-night);

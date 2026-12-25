@@ -2,10 +2,16 @@ import { INK } from "./ink";
 import type { Launch } from "./launch";
 import { clamp, easeOut, hash, lerp, pick, smooth, type Rgb } from "./maths";
 import { drawFlower } from "./rocket";
-import { fallOf, paletteOf, reachOf, type Spark } from "./shells";
+import { fallOf, paletteOf, reachOf, type ShellKind, type Spark } from "./shells";
 import type { Point, Strokes } from "./strokes";
 
 export const WIND = 3.2;
+
+function youth(kind: ShellKind, age: number): number {
+  if (kind === "yashi" || kind === "yanagi") return 1;
+  const isRound = kind === "botan" || kind === "kitsune";
+  return isRound ? smooth(0.3, 0.6, age) : smooth(0.1, 0.9, age);
+}
 
 export class Bloom {
   private readonly scale: number;
@@ -41,7 +47,7 @@ export class Bloom {
     const { shell, kind, seed } = this.launch;
     const longest = shell.trail * (0.7 + 0.45 * hash(seed, i + 60));
     const shrink = kind === "yanagi" ? 1 : lerp(1, 0.55, smooth(0.3, 0.9, progress));
-    return Math.min(longest, this.age * (kind === "yashi" ? 0.66 : 0.5)) * shrink;
+    return Math.min(longest, this.age * (kind === "yashi" ? 0.66 : 0.5)) * shrink * youth(kind, this.age);
   }
 
   private spark(spark: Spark, i: number, ink: Rgb) {
@@ -80,7 +86,7 @@ export class Bloom {
     if (open < 0) {
       const line = [
         this.position(spark, this.age),
-        this.position(spark, Math.max(0, this.age - Math.min(0.09, this.age * 0.4))),
+        this.position(spark, Math.max(0, this.age - Math.min(0.09, this.age * 0.4) * youth("senrin", this.age))),
       ];
       this.strokes.streak(line, 1.1, INK.gold, 0.5 * (1 - smooth(spark.delay * 0.4, spark.delay, this.age) * 0.6));
     } else if (open < 0.95) {

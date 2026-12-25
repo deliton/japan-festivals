@@ -32,7 +32,9 @@ function useFireworks(sky: SkyName) {
       if (gone) current.stop();
       else setMounted(current);
     };
-    const cancel = whenLoaded(() => void begin());
+    const cancel = whenLoaded(() => {
+      begin().catch(() => setMounted(null));
+    });
     return () => {
       gone = true;
       cancel();

@@ -77,7 +77,7 @@ const kiku = (plan: ShellPlan): Shell => ({
 });
 
 const botan = (plan: ShellPlan): Shell => ({
-  sparks: [...sphere(count(plan, 76), plan.seed, 0.1), ...heart(count(plan, 22), plan.seed, 0.24, 0.42, 0.86)],
+  sparks: [...sphere(count(plan, 76), plan.seed, 0.3), ...heart(count(plan, 22), plan.seed, 0.24, 0.42, 0.86)],
   drag: 3.6,
   gravity: 20,
   trail: 0.11,

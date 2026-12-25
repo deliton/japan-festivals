@@ -36,10 +36,11 @@ export function wantsStill(): boolean {
 }
 
 function follow(canvas: HTMLCanvasElement, player: Player): Mounted {
+  const reduced = matchMedia(REDUCED);
   let visible = false;
   let paused = false;
   const update = () => {
-    if (visible && !document.hidden && !paused) player.play();
+    if (visible && !document.hidden && !paused && !reduced.matches) player.play();
     else player.pause();
   };
   const sight = new IntersectionObserver((entries) => {
@@ -50,6 +51,7 @@ function follow(canvas: HTMLCanvasElement, player: Player): Mounted {
   sight.observe(canvas);
   size.observe(canvas);
   document.addEventListener("visibilitychange", update);
+  reduced.addEventListener("change", update);
   return {
     setPaused(next) {
       paused = next;
@@ -60,6 +62,7 @@ function follow(canvas: HTMLCanvasElement, player: Player): Mounted {
       sight.disconnect();
       size.disconnect();
       document.removeEventListener("visibilitychange", update);
+      reduced.removeEventListener("change", update);
     },
   };
 }

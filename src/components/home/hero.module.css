@@ -1,5 +1,6 @@
 .hero {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
   background: #141b2e;
   color: var(--on-night);
@@ -113,7 +114,7 @@
 
 .hero {
   display: flex;
-  flex-direction: column-reverse;
+  flex-direction: column;
 }
 
 @media (min-width: 60rem) {
@@ -140,6 +141,7 @@
 
   .inner {
     position: relative;
+    z-index: 1;
     padding-top: 3.5rem;
   }
 

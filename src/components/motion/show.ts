@@ -35,7 +35,7 @@ function verse(stage: Stage, n: number, i: number, opens: number): Launch {
 }
 
 function phrase(stage: Stage, n: number, start: number): Launch[] {
-  let opens = start + 0.9;
+  let opens = start + 1.4;
   return Array.from({ length: 5 }, (_, i) => {
     const l = verse(stage, n, i, opens);
     const rests = i === 1 || i === 3;
@@ -70,6 +70,7 @@ export class Show {
   private phrase(n: number): Launch[] {
     const list = this.phrases.get(n) ?? phrase(this.stage, n, this.loopFrom + n * PHRASE);
     this.phrases.set(n, list);
+    this.phrases.delete(n - 2);
     return list;
   }
 }

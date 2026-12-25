@@ -32,14 +32,20 @@ def is_fine(item: object, known: dict[int, set[str]]) -> bool:
     return has_days(item) and (item.get("reason") == "" or is_word(item.get("reason")))
 
 
+def known_only(numbers: list, known: dict[int, set[str]]) -> list[int]:
+    return [number for number in numbers if number in known]
+
+
 def checked(given: dict, known: dict[int, set[str]]) -> dict:
     if not is_day(given.get("today")):
         raise ValueError("the observations have no day")
     wrong = [item for item in given["observations"] if not is_fine(item, known)]
     if wrong:
         raise ValueError(f"{len(wrong)} observations do not fit the catalogue")
-    looked = {key: day for key, day in given.get("looked", {}).items() if key.isdigit() and is_day(day)}
-    lists = {
-        name: [number for number in given.get(name, []) if number in known] for name in ("without_address", "waiting")
+    return {
+        "today": given["today"],
+        "looked": {key: day for key, day in given.get("looked", {}).items() if key.isdigit() and is_day(day)},
+        "without_address": known_only(given.get("without_address", []), known),
+        "waiting": known_only(given.get("waiting", []), known),
+        "observations": given["observations"],
     }
-    return {"today": given["today"], "looked": looked, "observations": given["observations"]} | lists

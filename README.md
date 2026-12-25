@@ -43,7 +43,7 @@ npm run dev
 
 ```
 data/            Catalogue, media and reference data
-scripts/data/    Rules, geocoding, database build, update files
+scripts/data/    Rules, geocoding, database build, update files, scheduled check of the dates
 src/app/         Pages and API routes
 src/lib/         Queries, search, texts, update planning, delta reference code
 tests/           Unit and HTTP tests, and `sample/`, the fixed festivals they read
@@ -106,6 +106,28 @@ The code does not count requests: each function instance would only see its own 
 Each image carries author, source, licence, link to the original page and `clearance`, the reason it may be used. An image enters the database only when it has a clearance and somebody looked at it (`looked_on`), so neither the site nor the app can show another one. Credits are the last block of the page.
 
 No image file is in this repository: the pages load them from Wikimedia Commons. Before launch they should be copied to our own storage.
+
+## Keeping the dates right
+
+`.github/workflows/dates.yml` runs on Mondays and Thursdays at 06:17 in Japan, and by hand. It uses no language model, no key and no paid service.
+
+1. **What is due.** A predicted date is checked every two weeks in the 60 days before it and every 6 days in the last two weeks. A confirmed one is checked again in the last two weeks, in case it is cancelled. A festival with only a month is checked from three months before. Everything else is checked twice a year. The closest festivals come first, and after 30 minutes the rest waits for the next run.
+2. **Reading.** Only pages of sources with an open licence, listed in the festival's `sources` or in `data/links/`. The reader follows robots.txt, asks each site at most once a second, and sends the date of its last copy, so an unchanged page is not downloaded again.
+3. **Finding the date.** The festival's name has to be on the page, with a date beside it or under it. The year must be written, or proved by the weekday together with the year of the page. A cancellation counts only when the page says it is decided, for this year.
+4. **Changing.** Only an official source (`"official": true` in `data/sources.json`) changes a date. When a festival is over, its next edition is added from its rule, as `expected` or `uncertain`, never as confirmed.
+5. **Doubt goes to a person.** Pages that disagree, a date more than 45 days away, fewer days than expected, a postponement, or a cancelled festival that seems to be back are listed and not applied.
+6. **Stops.** Many unreadable pages, many moved dates, many cancellations, the same new date for several festivals of one page, or festivals that disappear make the run fail, and the pull request is a draft.
+
+The result is one pull request, renewed by each run until somebody merges it. It lists every change with the page it came from, what is left for a person and which pages failed. Nothing merges by itself. GitHub holds the checks of a pull request opened by a workflow until somebody with write access presses "Approve workflows to run".
+
+The job that reads the web can only read the repository. It hands over a small file of dates, and a second job, which checks that file against the catalogue, opens the pull request. The repository setting "Allow GitHub Actions to create and approve pull requests" has to be on. In a public repository GitHub turns a schedule off after 60 days without activity.
+
+```sh
+python3 scripts/data/refresh.py look
+python3 scripts/data/refresh.py apply
+```
+
+do the same on your computer and leave the changes in `data/`, with the text of the pull request in `build/refresh/`. With `--edition full` both work on the private edition and read its sources too, which must not run in this repository.
 
 ## Updates for the app
 

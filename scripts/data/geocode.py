@@ -112,6 +112,10 @@ class Geocoder:
             return None
         row, precision = match
         return Position(
-            round(float(row["lat"]), 6), round(float(row["lon"]), 6), precision, "geolonia",
-            row["town_ja"], row["town_romaji"],
+            round(float(row["lat"]), 6),
+            round(float(row["lon"]), 6),
+            precision,
+            "geolonia",
+            row["town_ja"],
+            row["town_romaji"],
         )

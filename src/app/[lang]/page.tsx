@@ -5,7 +5,7 @@ import { AdSlot, hasAd } from "@/components/ad-slot";
 import { type Lang, isLang, todayInJapan } from "@/lib/dates";
 import { database } from "@/lib/db";
 import { cities, countEvents, type Filters, listEvents } from "@/lib/queries";
-import { BadRequest, filters, integer } from "@/lib/request";
+import { filters, integer, RequestError } from "@/lib/request";
 import { alternates, SITE } from "@/lib/site";
 import { eventName, placeText, STATE_LABEL, TYPE_LABEL, whenText } from "@/lib/text";
 import type { EventSummary } from "@/lib/types";
@@ -68,7 +68,7 @@ function wantedFrom(query: URLSearchParams): { wanted: Filters; offset: number; 
       valid: true,
     };
   } catch (error) {
-    if (!(error instanceof BadRequest)) throw error;
+    if (!(error instanceof RequestError)) throw error;
     return { wanted: { from: todayInJapan() }, offset: 0, valid: false };
   }
 }

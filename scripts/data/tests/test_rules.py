@@ -1,7 +1,6 @@
 import unittest
 from datetime import date
 
-import context
 import rules
 
 
@@ -32,6 +31,7 @@ class RuleTests(unittest.TestCase):
 
     def test_no_guess_where_the_day_is_unknown(self):
         self.assertIsNone(rules.dates_of(rules.parse("M:10"), 2027))
+        self.assertIsNone(rules.parse("M:").month)
         self.assertIsNone(rules.dates_of(rules.parse("SD:0:0"), 2021))
         self.assertIsNone(rules.nth_weekday(2027, 2, rules.MONDAY, 5))
 

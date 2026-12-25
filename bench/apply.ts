@@ -15,6 +15,6 @@ it("applies", () => {
     const delta = readDelta(content, createHash("sha256").update(content).digest("hex"));
     applyDelta(db, delta);
     process.stdout.write(`${count} events: delta applied and checked in ${Math.round(performance.now() - start)} ms\n`);
-    expect(metaValue(db, "data_version")).toBe(String(delta.to));
+    expect(metaValue(db, "content_sha256")).toBe(delta.to);
   }
 });

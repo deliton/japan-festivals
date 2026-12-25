@@ -1,0 +1,116 @@
+@font-face {
+  font-family: "Yoibi date width";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  size-adjust: 78%;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.date > :last-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.625rem;
+  font-family: var(--font-poster), "Yoibi date width", var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.date > :last-child > span {
+  white-space: nowrap;
+}
+
+.date small {
+  font-family: var(--font-ui);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.date .year {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.date > s {
+  color: var(--cancelled);
+  text-decoration: line-through;
+}
+
+.unknown {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.75rem 0.875rem;
+  border: 1.5px solid var(--warning-line);
+  border-radius: 0.625rem;
+  background: var(--surface);
+  color: var(--warning-ink);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.expected {
+  border-style: solid;
+}
+
+.uncertain {
+  border-color: var(--warning);
+  background: var(--warning);
+}
+
+.month_only {
+  border-style: dashed;
+}
+
+.cancelled {
+  border-color: var(--cancelled);
+  background: var(--sunk);
+  color: var(--cancelled);
+}
+
+.confirmed {
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: var(--confirmed);
+}
+
+.confirmed .title {
+  font-size: 1.0625rem;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.more {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.box:hover .more {
+  text-decoration-thickness: 3px;
+}

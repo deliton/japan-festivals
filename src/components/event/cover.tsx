@@ -4,7 +4,7 @@ import type { CardEvent } from "./types";
 
 type Scheme = "night" | "tint" | "sparks";
 
-function schemeOf(event: Pick<CardEvent, "id" | "motif" | "type">): Scheme {
+export function schemeOf(event: Pick<CardEvent, "id" | "motif" | "type">): Scheme {
   if (motifOf(event) === "fireworks" || event.type === "fireworks") return "sparks";
   return event.id % 2 === 0 ? "night" : "tint";
 }

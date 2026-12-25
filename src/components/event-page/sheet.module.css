@@ -1,0 +1,83 @@
+.sheet {
+  inset: auto 0 0;
+  width: 100%;
+  max-width: none;
+  max-height: 88dvh;
+  margin: 0;
+  padding: 0.75rem 1rem calc(1.5rem + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 1rem 1rem 0 0;
+  background: var(--surface);
+}
+
+.sheet:popover-open {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sheet::backdrop {
+  background: rgb(20 27 46 / 55%);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.mark {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+}
+
+.criteria {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.criteria li {
+  display: flex;
+  gap: 0.625rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.criteria .met {
+  color: var(--ink);
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid var(--muted);
+  border-radius: 0.375rem;
+}
+
+.met .box {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+@media (min-width: 60rem) {
+  .sheet {
+    inset: 0;
+    width: 35rem;
+    height: fit-content;
+    max-height: calc(100dvh - 2.5rem);
+    margin: auto;
+    padding: 1rem 1.5rem 1.5rem;
+    border-radius: 1rem;
+  }
+}

@@ -1,0 +1,30 @@
+import type { Lang } from "@/lib/dates";
+import { eventName, imageLabel } from "@/lib/text";
+import { thumb, type ThumbWidth } from "../event/thumb";
+import { EVENT_PAGE } from "./copy";
+import type { PageDetail, PageEvent, PageImage } from "./types";
+
+const WIDTHS: readonly ThumbWidth[] = [500, 960];
+
+export function sourceSet({ url, width }: Pick<PageImage, "url" | "width">): string | undefined {
+  const smaller = WIDTHS.filter((size) => size < width && thumb(url, size) !== url);
+  if (smaller.length === 0) return undefined;
+  return [...smaller.map((size) => `${thumb(url, size)} ${size}w`), `${url} ${width}w`].join(", ");
+}
+
+export function photoName(image: PageImage, event: PageEvent, lang: Lang): string {
+  const caption = lang === "ja" ? image.caption_ja : image.caption_en;
+  if (caption) return caption;
+  if (image.kind === "place") return lang === "en" && event.place_en ? event.place_en : event.place_ja;
+  return image.kind === "illustration" ? EVENT_PAGE[lang].illustration : eventName(event, lang);
+}
+
+export function photoText(image: PageImage, event: PageEvent, lang: Lang): string {
+  const label = imageLabel(image, event, lang);
+  const name = photoName(image, event, lang);
+  return label && label !== name ? `${label}${EVENT_PAGE[lang].colon}${name}` : name;
+}
+
+export const showsEvent = ({ images }: PageDetail): boolean => images.some(({ kind }) => ["event", "organiser", "visitor"].includes(kind));
+
+export const needsCover = ({ images }: PageDetail): boolean => images.every(({ kind }) => kind === "place");

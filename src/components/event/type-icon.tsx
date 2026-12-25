@@ -20,14 +20,12 @@ const TRAILS = [
 
 const SPARKS = "M5 4h.01M19 4h.01M1.8 11h.01M22.2 11h.01M6 17.5h.01M18 17.5h.01M12 1.8h.01";
 
-function Burst() {
-  return (
-    <g fill="none" stroke="currentColor" strokeLinecap="round">
-      <path d={TRAILS} strokeWidth="1.7" />
-      <path d={SPARKS} strokeWidth="3.4" />
-    </g>
-  );
-}
+const BURST = (
+  <g fill="none" stroke="currentColor" strokeLinecap="round">
+    <path d={TRAILS} strokeWidth="1.7" />
+    <path d={SPARKS} strokeWidth="3.4" />
+  </g>
+);
 
 export function TypeIcon({ type, size = 17 }: { type: EventType; size?: number }) {
   return (
@@ -39,7 +37,7 @@ export function TypeIcon({ type, size = 17 }: { type: EventType; size?: number }
       aria-hidden="true"
       color={type === "fireworks" ? "var(--fireworks)" : "var(--matsuri)"}
     >
-      {type === "fireworks" ? <Burst /> : <path d={TORII} fill="currentColor" />}
+      {type === "fireworks" ? BURST : <path d={TORII} fill="currentColor" />}
     </svg>
   );
 }

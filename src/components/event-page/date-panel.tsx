@@ -1,0 +1,87 @@
+import type { Lang } from "@/lib/dates";
+import { STATE_LABEL, warningText, whenText } from "@/lib/text";
+import { Icon } from "../ui/icon";
+import ui from "../ui/ui.module.css";
+import { EVENT_PAGE } from "./copy";
+import { BASIS_ID } from "./date-basis";
+import { isOver, posterParts, posterYear } from "./dates";
+import styles from "./date-panel.module.css";
+import type { PageDetail, PageEvent } from "./types";
+
+const AROUND: Record<Lang, { before: string; after: string }> = { ja: { before: "", after: "ごろ" }, en: { before: "around", after: "" } };
+
+function Poster({ event, lang }: { event: PageEvent; lang: Lang }) {
+  const parts = posterParts(event, lang);
+  if (parts.length === 0) return <p className={styles.unknown}>{whenText(event, lang)}</p>;
+  const around = event.state === "uncertain" ? AROUND[lang] : null;
+  const Tag = event.state === "cancelled" ? "s" : "span";
+  return (
+    <p className={styles.date}>
+      <span className={ui.visuallyHidden}>{whenText(event, lang)}</span>
+      <Tag aria-hidden="true">
+        <small className={styles.year}>{posterYear(event, lang)}</small>
+        {around?.before && <small>{around.before}</small>}
+        {parts.map(({ big, small }) => (
+          <span key={big}>
+            {big}
+            {small && <small> {small}</small>}
+          </span>
+        ))}
+        {around?.after && <small>{around.after}</small>}
+      </Tag>
+    </p>
+  );
+}
+
+function BasisLink({ lang }: { lang: Lang }) {
+  return (
+    <span className={styles.more}>
+      {EVENT_PAGE[lang].basis}
+      <Icon name="next" size={16} weight={2} />
+    </span>
+  );
+}
+
+function StateTitle({ event, lang }: { event: PageEvent; lang: Lang }) {
+  return (
+    <span className={styles.title}>
+      <Icon name={event.state} size={20} weight={2} />
+      {STATE_LABEL[event.state][lang]}
+    </span>
+  );
+}
+
+interface Props {
+  detail: PageDetail;
+  lang: Lang;
+  today: string;
+}
+
+function StateBox({ detail: { event, rule }, lang, today }: Props) {
+  const words = EVENT_PAGE[lang];
+  if (event.state === "cancelled") {
+    return (
+      <div className={`${styles.box} ${styles.cancelled}`}>
+        <StateTitle event={event} lang={lang} />
+        <span>{words.wasCancelled(whenText(event, lang))}</span>
+      </div>
+    );
+  }
+  const text = isOver(event, today) ? words.over : warningText(event, rule, lang);
+  return (
+    <button type="button" popoverTarget={BASIS_ID} className={`${styles.box} ${styles[event.state]}`}>
+      <StateTitle event={event} lang={lang} />
+      {text && <span>{text}</span>}
+      <BasisLink lang={lang} />
+    </button>
+  );
+}
+
+export function DatePanel(props: Props) {
+  return (
+    <div className={styles.panel}>
+      <Poster event={props.detail.event} lang={props.lang} />
+      <StateBox {...props} />
+    </div>
+  );
+}

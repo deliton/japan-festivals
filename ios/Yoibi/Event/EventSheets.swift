@@ -17,7 +17,7 @@ struct DateBasisSheet: View {
                 if let usual = rules.text(rule) {
                     fact(
                         rules.isAssumed(rule)
-                            ? language("仮のルール（前回の開催日から）", "Assumed from the last known date")
+                            ? language("仮のルール", "Assumed rule")
                             : language("ルール", "Rule"), usual)
                     if event.start != nil, event.state != .confirmed {
                         fact(language("\(event.year)年にあてはめると", "Applied to \(event.year)"), text.when(event))

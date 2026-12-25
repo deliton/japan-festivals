@@ -1,22 +1,21 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import styles from "@/components/app-page/app-page.module.css";
-import { CalendarStop } from "@/components/app-page/calendar-stop";
 import { Closing } from "@/components/app-page/closing";
 import { APP } from "@/components/app-page/copy";
-import { AppHero } from "@/components/app-page/hero";
-import { MapStop } from "@/components/app-page/map-stop";
-import { NearStop } from "@/components/app-page/near-stop";
-import { Rack } from "@/components/app-page/rack";
-import { SureStop } from "@/components/app-page/sure-stop";
-import { daysOf } from "@/components/calendar/month-grid";
-import ui from "@/components/ui/ui.module.css";
+import { Facts } from "@/components/app-page/facts";
+import { APP_HERO, AppHero } from "@/components/app-page/hero";
+import { Stop } from "@/components/app-page/stop";
+import { PhotoCredits } from "@/components/landing/credits";
+import landing from "@/components/landing/landing.module.css";
+import type { Pair } from "@/components/landing/day-night";
 import { isLang, todayInJapan } from "@/lib/dates";
-import { alternates } from "@/lib/site";
-import { kobeVenues, liveliestMonth, nearExamples, pickedInKobe, stateExamples } from "../../_data/app-page";
-import { dayCounts } from "../../_data/days";
+import { alternates, pageGraph } from "@/lib/site";
 
 export const revalidate = 3600;
+
+const NEAR: Pair = { day: "hirano", night: "kishiwada" };
+const MAP: Pair = { day: "otori", night: "yodogawa" };
+const SURE: Pair = { day: "mozu", night: "mozu" };
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/app">): Promise<Metadata> {
   const { lang } = await params;
@@ -26,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/app">): Pr
     title,
     description,
     alternates: alternates(lang, "/app"),
-    openGraph: { title, description, url: `/${lang}/app` },
+    openGraph: pageGraph(lang, { title, description }, `/${lang}/app`),
   };
 }
 
@@ -34,24 +33,17 @@ export default async function Page({ params }: PageProps<"/[lang]/app">) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const today = todayInJapan();
-  const month = liveliestMonth(today);
-  const picked = pickedInKobe(today);
+  const words = APP[lang];
+  const both = { lang, today };
   return (
-    <>
-      <AppHero lang={lang} />
-      <div id="tour" className={styles.tour}>
-        <div className={ui.page}>
-          <p className={styles.plan}>{APP[lang].plan}</p>
-          <NearStop lang={lang} today={today} events={nearExamples(today, 4)} />
-          <SureStop lang={lang} examples={stateExamples(today)} />
-          <CalendarStop lang={lang} month={month} days={dayCounts(`${month}-01`, daysOf(month).at(-1) ?? month)} />
-          <MapStop lang={lang} today={today} venues={kobeVenues(picked)} picked={picked} />
-        </div>
-      </div>
-      <Rack lang={lang} />
-      <div className={ui.page}>
-        <Closing lang={lang} />
-      </div>
-    </>
+    <div className={landing.landing}>
+      <AppHero {...both} />
+      <Stop words={words.near} photos={NEAR} screen="list" {...both} />
+      <Stop words={words.map} photos={MAP} screen="map" {...both} />
+      <Stop words={words.sure} photos={SURE} screen="event" {...both} />
+      <Facts lang={lang} />
+      <Closing lang={lang} />
+      <PhotoCredits shots={[APP_HERO, NEAR, MAP, SURE].flatMap(({ day, night }) => [day, night])} {...both} />
+    </div>
   );
 }

@@ -1,0 +1,774 @@
+{
+ "places": [
+  {
+   "id": 272150001,
+   "registry": null,
+   "name_ja": "成田山大阪別院明王院",
+   "name_reading": null,
+   "name_en": "Naritasan Osaka betsuin Myoo-in Temple",
+   "kind": "temple",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "成田西町",
+   "town_en": "Narita Nishimachi",
+   "lat": 34.780408,
+   "lon": 135.638714,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11495647"
+  },
+  {
+   "id": 272150002,
+   "registry": null,
+   "name_ja": "萱島神社",
+   "name_reading": "かやしまじんじゃ",
+   "name_en": "Kayashima Shrine",
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "萱島本町",
+   "town_en": "Kayashima Hommachi",
+   "lat": 34.74722,
+   "lon": 135.61083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620508"
+  },
+  {
+   "id": 272150004,
+   "registry": null,
+   "name_ja": "友呂岐神社",
+   "name_reading": "ともろぎじんじゃ",
+   "name_en": "Tomorogi Shrine",
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "東香里園町",
+   "town_en": "Higashikoriencho",
+   "lat": 34.782361,
+   "lon": 135.6355,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124804728"
+  },
+  {
+   "id": 272150009,
+   "registry": null,
+   "name_ja": "寝屋川市駅前線さわやかロード",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272150010,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "木田町",
+   "town_en": "Kidacho",
+   "lat": 34.76056,
+   "lon": 135.620738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272150011,
+   "registry": null,
+   "name_ja": "打上神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272150012,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272150013,
+   "registry": null,
+   "name_ja": "寝屋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272150014,
+   "registry": null,
+   "name_ja": "梅が丘二丁目の田んぼ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "梅が丘二丁目",
+   "town_en": "Umegaoka 2",
+   "lat": 34.749161,
+   "lon": 135.655388,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 272150016,
+   "registry": null,
+   "name_ja": "市立望が丘小学校・中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272150018,
+   "registry": null,
+   "name_ja": "大利神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "大利町",
+   "town_en": "Otoshicho",
+   "lat": 34.766136,
+   "lon": 135.617566,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272150001,
+   "place": 272150009,
+   "name_ja": "寝屋川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.neyagawa.osaka.jp/organization_list/shiminkatsudou/shiminkatsudou/neyagawamatsuri/49neyagawamaturi/26145.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/shiminkatsudou/shiminkatsudou/neyagawamatsuri/49neyagawamaturi/27441.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/material/files/group/20/2608_all_web.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/material/files/group/67/dai49neyagawamaturi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/material/files/group/67/8787.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寝屋川まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150002,
+   "place": 272150001,
+   "name_ja": "成田山大阪別院明王院 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-02-02",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-02-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.keihan.co.jp/okeihan/report/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/keieikikaku/kikakusanka/kouhou/koho/kohoneyagwatext/r06/24491.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/成田山大阪別院明王院",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150003,
+   "place": 272150010,
+   "name_ja": "ねや川戎大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/54772",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/keieikikaku/kikakusanka/kouhou/koho/kohoneyagwatext/r06/24491.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/material/files/group/20/2601koho020.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150004,
+   "place": 272150004,
+   "name_ja": "三井のお弓式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/keieikikaku/kikakusanka/kouhou/koho/kohoneyagwatext/r06/24491.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150005,
+   "place": 272150011,
+   "name_ja": "打上神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/shiminkatsudou/bunkasport/bunkazai/neyagawa_no_danjiri/neyagawa_danjiri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150006,
+   "place": 272150012,
+   "name_ja": "春日神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "NS:10:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/shiminkatsudou/bunkasport/bunkazai/neyagawa_no_danjiri/neyagawa_danjiri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150009,
+   "place": 272150013,
+   "name_ja": "寝屋神社の秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "の秋祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/shiminkatsudou/bunkasport/bunkazai/neyagawa_no_danjiri/neyagawa_danjiri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/54772",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150010,
+   "place": 272150014,
+   "name_ja": "高倉とんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-01-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/organization_list/keieikikaku/kikakusanka/kouhou/koho/kohoneyagwatext/r06/24491.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150011,
+   "place": 272150002,
+   "name_ja": "萱島神社夏大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:7:26:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-26",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/54772",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150012,
+   "place": 272150010,
+   "name_ja": "住吉神社夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:30:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/54772",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150015,
+   "place": 272150016,
+   "name_ja": "望が丘校区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/material/files/group/20/2602koho12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150018,
+   "place": 272150018,
+   "name_ja": "大利神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大利神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -44,7 +44,8 @@ def script_commands(_base: str) -> Commands:
 
 
 def repository_commands(_base: str) -> Commands:
-    return [quality("repository.py"), quality("comments.py"), quality("licences.py"), quality("languages.py")]
+    scripts = ("repository.py", "comments.py", "licences.py", "photos.py", "languages.py")
+    return [quality(script) for script in scripts]
 
 
 def secret_commands(base: str) -> Commands:

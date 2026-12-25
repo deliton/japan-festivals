@@ -35,9 +35,14 @@ struct SceneSpec: Decodable {
         let down: Double
     }
 
-    struct LanternString: Decodable {
+    struct Garland: Decodable {
         let curve: [[Double]]
         let lanterns: [Lantern]
+    }
+
+    struct Marks: Decodable {
+        let water: Int
+        let string: Int
     }
 
     let size: [Double]
@@ -45,7 +50,9 @@ struct SceneSpec: Decodable {
     let foxBase: [Double]
     let bones: [Bone]
     let shapes: [Shape]
-    let strings: [LanternString]?
+    let garland: Garland?
+    let marks: Marks?
+    let eaves: Int?
     let foxStart: Int?
     let paths: [String]?
 }

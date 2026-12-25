@@ -107,6 +107,7 @@ public struct CardPhoto: Hashable, Sendable {
     public let url: URL
     public let kind: PhotoKind
     public let focus: FocusPoint?
+    public let creditLine: String?
 }
 
 public struct EventSummary: Identifiable, Hashable, Sendable {

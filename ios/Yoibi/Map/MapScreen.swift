@@ -12,9 +12,11 @@ struct MapScreen: View {
     @State private var picked: [EventSummary] = []
     @State private var isEmptyHere = false
     @State private var move: MapMove?
-    @State private var isLocating = false
+    @State private var locating: Task<Void, Never>?
     @State private var showsUser = false
     @State private var isLocationMissing = false
+
+    private var isLocating: Bool { locating != nil }
 
     var body: some View {
         RoutedStack(path: $path) {
@@ -34,9 +36,9 @@ struct MapScreen: View {
         }
         .onDisappear {
             isLocationMissing = false
-            showsUser = false
+            hideUser()
         }
-        .onChange(of: scene) { if scene == .background { showsUser = false } }
+        .onChange(of: scene) { if scene == .background { hideUser() } }
         .onAppear {
             if let requested = model.options.mapPeriod { period = requested }
             if model.options.showsJapan { move = MapMove(target: .japan) }
@@ -129,21 +131,28 @@ struct MapScreen: View {
     }
 
     private func locate() {
-        guard !isLocating else { return }
-        isLocating = true
+        guard locating == nil else { return }
         isLocationMissing = false
-        Task {
-            defer { isLocating = false }
+        locating = Task {
             do {
-                let found = try await model.finder.currentLocation().coordinate
+                let found = try await model.finder.currentLocation()
+                guard !Task.isCancelled else { return }
                 model.isLocationDenied = false
                 showsUser = true
-                move = MapMove(target: .user(Coordinate(latitude: found.latitude, longitude: found.longitude)))
+                move = MapMove(target: .user(found))
             } catch {
+                guard !Task.isCancelled else { return }
                 model.isLocationDenied = error as? PlaceError == .denied
                 isLocationMissing = !model.isLocationDenied
             }
+            locating = nil
         }
+    }
+
+    private func hideUser() {
+        locating?.cancel()
+        locating = nil
+        showsUser = false
     }
 }
 

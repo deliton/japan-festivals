@@ -23,10 +23,14 @@ struct ReportPhotoSheet: View {
 
     @ViewBuilder private var form: some View {
         HStack(spacing: 12) {
-            RemotePhoto(url: photo.url, focus: photo.focus) { Color.sunk }.frame(width: 64, height: 48)
+            RemotePhoto(url: photo.url, size: .small, focus: photo.focus) { Color.sunk }.frame(width: 64, height: 48)
                 .clipShape(.rect(cornerRadius: 8))
                 .accessibilityHidden(true)
-            Text(photo.title(language)).font(.footnote)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(photo.title(language))
+                if let credit = photo.creditLine { Text(credit).foregroundStyle(Color.inkSecondary) }
+            }
+            .font(.footnote)
         }
         VStack(alignment: .leading, spacing: 0) {
             Text(language("理由", "Reason")).font(.footnote.weight(.bold))

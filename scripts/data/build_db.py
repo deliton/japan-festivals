@@ -144,7 +144,7 @@ def build(catalog: dict, reference: dict, database: Path, with_body: bool = Fals
 def load(name: str = "open", root: Path = ROOT) -> tuple[dict, dict]:
     data = edition("open", root).data
     folders = tuple(dict.fromkeys((data, edition(name, root).data)))
-    catalog = tree.read_tree(*folders)
+    catalog = tree.read_named(*folders)
     addresses.attach(catalog, addresses.read(*folders), name)
     known = tree.read_json(data / "sources.json")
     if name == "open":

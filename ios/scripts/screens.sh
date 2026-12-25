@@ -9,7 +9,7 @@ app="$root/build/simulator/Build/Products/Debug-iphonesimulator/Yoibi.app"
 bundle="$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$app/Info.plist")"
 list="${SCREENS_LIST:-$root/scripts/screens.txt}"
 places="三宮:34.6946:135.1955,岸和田:34.4599:135.3777,天王寺:34.6473:135.5139"
-common=(-today 2027-10-05 -places "$places" -AppleLanguages "(ja)" -AppleLocale ja_JP)
+common=(-photos "$root/../public" -today 2027-10-05 -places "$places" -AppleLanguages "(ja)" -AppleLocale ja_JP)
 mkdir -p "$out"
 DEVELOPER_DIR="$("$root/scripts/find_xcode.sh")"
 export DEVELOPER_DIR

@@ -94,8 +94,8 @@
    "kind": "shrine",
    "municipality": "27204",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "綾羽二丁目",
+   "town_en": "Ayaha 2",
    "lat": 34.82963,
    "lon": 135.425557,
    "precision": "point",
@@ -1247,10 +1247,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "WD:8:1:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1264,10 +1264,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1709,7 +1709,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "ikeda-tourism",
      "url": "https://www.ikedashi-kanko.jp/gangara",
      "checked_on": "2026-12-25"
     },
@@ -1747,9 +1747,9 @@
    "scale": "regional",
    "motif": "fireworks",
    "rule": "M:11",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "every_years": 2,
+   "basis": "ward_office",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2026,
@@ -1762,7 +1762,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "year": 2027,
+     "year": 2028,
      "start": null,
      "end": null,
      "month": 11,
@@ -1782,6 +1782,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/猪名川花火大会",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ikeda-city",
+     "url": "https://www.city.ikeda.osaka.jp/material/files/group/1/20251201_inagawahanabitaikai_reiwa08kaisai.pdf",
      "checked_on": "2026-12-25"
     }
    ]

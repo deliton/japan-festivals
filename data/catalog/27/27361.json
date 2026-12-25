@@ -1,0 +1,272 @@
+{
+ "places": [
+  {
+   "id": 273610004,
+   "registry": null,
+   "name_ja": "大森神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273610008,
+   "registry": null,
+   "name_ja": "キテーネホール・かむかむプラザ周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273610011,
+   "registry": null,
+   "name_ja": "長池オアシス公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273610001,
+   "place": 273610004,
+   "name_ja": "熊取だんじり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-12",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-11",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/material/files/group/1/kouhou2610.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊取だんじり祭",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/rengakan/arekore/3519.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/kosaihi/15259.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/schedule/11929.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/r7/14660.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/kosaihi/12836.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273610004,
+   "place": 273610008,
+   "name_ja": "熊取ふれあい農業祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kumatori.lg.jp/soshiki/sangyo_shinko/gyomu/sangyo_shinko/event/10057.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-06",
+     "end": "2026-12-06",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/material/files/group/1/kouhou2610.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/sangyo_shinko/gyomu/sangyo_shinko/event/10057.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/material/files/group/1/kouhoukumatoriR811.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273610009,
+   "place": 273610011,
+   "name_ja": "長池オアシスため池ふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/chocho/nisshi/r5/12016.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumatori-town",
+     "url": "https://www.town.kumatori.lg.jp/material/files/group/1/kouhou2610.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "places": [
+  {
+   "id": 272180001,
+   "registry": null,
+   "name_ja": "坐摩神社",
+   "name_reading": null,
+   "name_en": "Zama Shrine (Daito City)",
+   "kind": "shrine",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": "平野屋一丁目",
+   "town_en": "Hiranoya 1",
+   "lat": 34.7075,
+   "lon": 135.63556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11425668"
+  },
+  {
+   "id": 272180003,
+   "registry": null,
+   "name_ja": "慈眼寺（野崎観音）",
+   "name_reading": null,
+   "name_en": "Jigen-ji Temple",
+   "kind": "temple",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": "野崎二丁目",
+   "town_en": "Nozaki 2",
+   "lat": 34.71917,
+   "lon": 135.64466,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3178626"
+  },
+  {
+   "id": 272180004,
+   "registry": null,
+   "name_ja": "三箇菅原神社",
+   "name_reading": "さんがすがわらじんじゃ",
+   "name_en": "Sangasugawara Shrine",
+   "kind": "shrine",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": "三箇五丁目",
+   "town_en": "Sanga 5",
+   "lat": 34.721194,
+   "lon": 135.627917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11356937"
+  },
+  {
+   "id": 272180005,
+   "registry": null,
+   "name_ja": "末広公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272180010,
+   "registry": null,
+   "name_ja": "野崎参道商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272180011,
+   "registry": null,
+   "name_ja": "泉公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272180012,
+   "registry": null,
+   "name_ja": "三箇第3公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272180001,
+   "place": 272180003,
+   "name_ja": "のざきまいり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:1:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=62292",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/soshiki/55/44722.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180002,
+   "place": 272180005,
+   "name_ja": "大東だんじりフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-17",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=62292",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/69868.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/28377.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180008,
+   "place": 272180005,
+   "name_ja": "大東平和夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-06",
+     "end": "2026-09-06",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/44599.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180009,
+   "place": 272180010,
+   "name_ja": "のざ参まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/73528.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180010,
+   "place": 272180001,
+   "name_ja": "坐摩神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9D%90%E6%91%A9%E7%A5%9E%E7%A4%BE%20%28%E5%A4%A7%E6%9D%B1%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180011,
+   "place": 272180011,
+   "name_ja": "住道だんじり祭り（泉公園）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/73528.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=62292",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/30157.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/39992.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/45076.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180012,
+   "place": 272180012,
+   "name_ja": "住道だんじり祭り（三箇第3公園）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "NS:10:15",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/73528.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=62292",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/30157.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/39992.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/45076.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180014,
+   "place": 272180005,
+   "name_ja": "南大東連合会パレード",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=62292",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/30157.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/39992.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/45076.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/miryoku/22289.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180015,
+   "place": 272180004,
+   "name_ja": "三箇菅原神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%AE%87%E8%8F%85%E5%8E%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180017,
+   "place": 272180005,
+   "name_ja": "だいとう市民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/74289.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/iju/68665.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=62292",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/uploaded/attachment/45076.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272180021,
+   "place": 272180005,
+   "name_ja": "農業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-29",
+     "end": "2026-11-29",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/74289.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/iju/68665.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

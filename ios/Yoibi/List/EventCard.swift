@@ -98,10 +98,12 @@ struct EventThumb: View {
         if let photo = event.photo, !fillsWidth {
             VStack(spacing: 3) {
                 picture(photo)
-                if photo.kind == .place {
-                    Text(event.place.kind.photoLabel(language)).font(.caption.weight(.bold))
-                        .foregroundStyle(Color.inkSecondary).multilineTextAlignment(.center)
+                Group {
+                    if photo.kind == .place { Text(event.place.kind.photoLabel(language)).fontWeight(.bold) }
+                    if let credit = photo.creditLine { Text(credit) }
                 }
+                .font(.caption).foregroundStyle(Color.inkSecondary).multilineTextAlignment(.center)
+                .accessibilitySortPriority(-1)
             }
             .frame(width: size)
         } else {
@@ -119,7 +121,7 @@ struct EventThumb: View {
     private var height: CGFloat { fillsWidth ? 160 : size }
 
     private func picture(_ photo: CardPhoto) -> some View {
-        RemotePhoto(url: photo.url, focus: photo.focus) { CoverView(art: CoverArt(event)) }
+        RemotePhoto(url: photo.url, size: .small, focus: photo.focus) { CoverView(art: CoverArt(event)) }
             .frame(width: size, height: size)
             .clipShape(.rect(cornerRadius: 10))
             .accessibilityHidden(true)

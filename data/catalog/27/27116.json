@@ -237,6 +237,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 271160020,
+   "registry": null,
+   "name_ja": "ワンワールドインターナショナルスクール（旧生野小学校）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27116",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271160021,
+   "registry": null,
+   "name_ja": "勝山小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27116",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -258,7 +292,7 @@
    "motif": "danjiri",
    "rule": "SATSUN:7:3",
    "every_years": 1,
-   "basis": "past_dates",
+   "basis": "ward_office",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -301,8 +335,13 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000156.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -323,10 +362,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:10",
+   "rule": "NEAR:10:11:6:0:0",
    "every_years": 1,
    "basis": "shrine",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -340,10 +379,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -370,6 +409,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B9%B8%E6%A3%AE%E5%A4%A9%E7%A5%9E%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000156.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -438,8 +482,8 @@
    "motif": "danjiri",
    "rule": "M:7",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -469,6 +513,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E6%A6%AE%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000144.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -490,7 +539,7 @@
    "motif": "danjiri",
    "rule": "F:7:31:2",
    "every_years": 1,
-   "basis": "past_dates",
+   "basis": "ward_office",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -520,6 +569,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E8%A6%8B%E5%8E%9F%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000180.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -541,7 +595,7 @@
    "motif": "danjiri",
    "rule": "F:10:14:3",
    "every_years": 1,
-   "basis": "past_dates",
+   "basis": "ward_office",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -565,6 +619,11 @@
     {
      "source": "kiyomihara-shrine",
      "url": "https://www.kiyomihara-jinja.com/posts/news_archive.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000180.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -677,17 +736,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "danjiri",
-   "rule": "M:7",
+   "rule": "SATSUN:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -698,6 +757,11 @@
     {
      "source": "tajima-shrine",
      "url": "https://tashimajinja.or.jp/?p=642",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000135.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -766,15 +830,15 @@
    "motif": "danjiri",
    "rule": "F:7:14:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-14",
      "end": "2027-07-15",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -783,8 +847,18 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000119.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000140.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -805,17 +879,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "danjiri",
-   "rule": "M:10",
+   "rule": "F:10:13:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-13",
+     "end": "2027-10-15",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -830,8 +904,18 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2025-10-19",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000119.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000140.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -979,7 +1063,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2025-10-19",
      "checked_on": "2026-12-25"
     }
@@ -1026,12 +1110,12 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2026-07-27-1",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
      "checked_on": "2026-12-25"
     }
@@ -1053,16 +1137,16 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 7,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -1071,6 +1155,11 @@
    ],
    "past": [
     {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    },
+    {
      "year": 2026,
      "day": "2026-07-25",
      "state": "held"
@@ -1078,13 +1167,18 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2026-07-27-1",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2023-08-07",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1105,16 +1199,16 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 7,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -1123,6 +1217,16 @@
    ],
    "past": [
     {
+     "year": 2023,
+     "day": "2023-08-06",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-03",
+     "state": "held"
+    },
+    {
      "year": 2026,
      "day": "2026-07-26",
      "state": "held"
@@ -1130,13 +1234,23 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2026-07-27-1",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2025-08-03-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2023-08-07",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1159,21 +1273,31 @@
    "motif": "summer_night",
    "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-07",
      "end": "2027-08-07",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-01",
@@ -1182,13 +1306,23 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2026-08-02",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2025-08-02",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2023-08-07",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1211,21 +1345,31 @@
    "motif": "bon_dance",
    "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-07",
      "end": "2027-08-07",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-01",
@@ -1234,13 +1378,23 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2026-08-02",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "dai2keihan-blog",
      "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2025-08-02",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2023-08-07",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1264,6 +1418,63 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-03",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2026-08-02",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2023-08-07",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271160024,
+   "place": 271160020,
+   "name_ja": "生野ふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
@@ -1279,15 +1490,72 @@
    ],
    "past": [
     {
-     "year": 2026,
-     "day": "2026-08-01",
+     "year": 2025,
+     "day": "2025-08-02",
      "state": "held"
     }
    ],
    "sources": [
     {
-     "source": "other",
-     "url": "https://www.take-naoki.com/post/2026-08-02",
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2025-08-02",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271160025,
+   "place": 271160021,
+   "name_ja": "勝山サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28156858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "take-naoki",
+     "url": "https://www.take-naoki.com/post/2025-08-02",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1333,8 +1601,49 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "take-naoki",
      "url": "https://www.take-naoki.com/post/2026-10-13-2",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271160029,
+   "place": 271160005,
+   "name_ja": "彌榮神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:10:15:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/ikuno/page/0000000144.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -339,6 +339,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 271210032,
+   "registry": null,
+   "name_ja": "大阪市長居障がい者スポーツセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "長居公園",
+   "town_en": "Nagaikoen",
+   "lat": 34.612822,
+   "lon": 135.520611,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 271210033,
+   "registry": null,
+   "name_ja": "ヤンマースタジアム長居",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "長居公園",
+   "town_en": "Nagaikoen",
+   "lat": 34.612822,
+   "lon": 135.520611,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1013,10 +1047,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "NEAR:8:20:5:0:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1030,10 +1064,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1142,7 +1176,7 @@
    "motif": "mikoshi",
    "rule": "F:7:12:2",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1150,7 +1184,7 @@
      "start": "2027-07-12",
      "end": "2027-07-13",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1158,6 +1192,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/page/0000033872.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%BA%95%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
@@ -1338,7 +1377,7 @@
    "id": 271210023,
    "place": 271210007,
    "name_ja": "山阪神社 夏祭り",
-   "name_reading": null,
+   "name_reading": "やまさかじんじゃ なつまつり",
    "name_en": null,
    "title_ja": "夏祭り",
    "title_en": "Summer Festival",
@@ -1349,15 +1388,15 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:7:20:2",
+   "motif": "mikoshi",
+   "rule": "F:7:21:1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-07-20",
+     "start": "2027-07-21",
      "end": "2027-07-21",
      "month": 7,
      "state": "uncertain",
@@ -1369,6 +1408,11 @@
    "past": [],
    "sources": [
     {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000430/430206/hhp2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%98%AA%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
@@ -1379,7 +1423,7 @@
    "id": 271210025,
    "place": 271210007,
    "name_ja": "山阪神社 例大祭",
-   "name_reading": null,
+   "name_reading": "やまさかじんじゃ れいたいさい",
    "name_en": null,
    "title_ja": "例大祭",
    "title_en": null,
@@ -1420,7 +1464,7 @@
    "id": 271210026,
    "place": 271210007,
    "name_ja": "山阪神社 春祭",
-   "name_reading": null,
+   "name_reading": "やまさかじんじゃ はるまつり",
    "name_en": null,
    "title_ja": "春祭",
    "title_en": "Spring Festival",
@@ -1680,8 +1724,8 @@
    "motif": "general",
    "rule": "S:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1698,7 +1742,7 @@
      "start": "2027-10-17",
      "end": "2027-10-17",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1720,6 +1764,98 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210035,
+   "place": 271210032,
+   "name_ja": "長居障がい者スポーツセンター 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://nagaipark.com/events/000269",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271210036,
+   "place": 271210033,
+   "name_ja": "スタぼん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://nagaipark.com/events/000355",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://nagaipark.com/events/000254",
      "checked_on": "2026-12-25"
     }
    ]

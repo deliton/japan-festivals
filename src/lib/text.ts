@@ -21,6 +21,8 @@ const ORDINAL_EN: Record<number, string> = {
 const WEEKDAY_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const WEEKDAY_JA = ["月曜", "火曜", "水曜", "木曜", "金曜", "土曜", "日曜"];
 
+const SUNDAY = 6;
+
 const nthJa = (nth: number) => (nth === -1 ? "最終" : `第${nth}`);
 
 type RuleField = "month" | "day" | "nth" | "weekday";
@@ -42,19 +44,33 @@ function fixedEn(rule: Rule): string {
 }
 
 function weekdayJa(rule: Rule): string {
-  const day = `${rule.month}月の${nthJa(field(rule, "nth"))}${WEEKDAY_JA[field(rule, "weekday")]}`;
-  return rule.length === 2 ? `${day}とその翌日` : day;
+  return spanJa(rule, `${rule.month}月の${nthJa(field(rule, "nth"))}${WEEKDAY_JA[field(rule, "weekday")]}`);
 }
 
 function weekdayEn(rule: Rule): string {
-  const base = `the ${nthEn(rule)} ${WEEKDAY_EN[field(rule, "weekday")]} of ${monthEn(rule)}`;
-  return rule.length === 2 ? `${base} and the day after` : base;
+  return spanEn(rule, `the ${nthEn(rule)} ${WEEKDAY_EN[field(rule, "weekday")]} of ${monthEn(rule)}`);
+}
+
+function spanJa(rule: Rule, day: string): string {
+  const [before, days] = [-(rule.first_offset ?? 0), rule.length];
+  if (before === 0) return days === 1 ? day : days === 2 ? `${day}とその翌日` : `${day}から${days}日間`;
+  if (before === days - 1) return days === 2 ? `${day}とその前日` : `${day}までの${days}日間`;
+  return days === 1 ? `${day}の${before}日前` : `${day}の${before}日前から${days}日間`;
+}
+
+function spanEn(rule: Rule, day: string): string {
+  const [before, days] = [-(rule.first_offset ?? 0), rule.length];
+  const back = before === 1 ? "the day before" : `${before} days before`;
+  if (before === 0) return days === 1 ? day : days === 2 ? `${day} and the day after` : `the ${days} days from ${day}`;
+  if (before === days - 1) return days === 2 ? `${day} and the day before` : `the ${days} days up to ${day}`;
+  return days === 1 ? `${back} ${day}` : `the ${days} days from ${back} ${day}`;
 }
 
 const OFFSET_JA: Record<string, string> = {
   "0:1": "スポーツの日",
   "-1:1": "スポーツの日の前日",
   "-2:1": "スポーツの日の前々日",
+  "-8:1": "スポーツの日の8日前の日曜",
   "-1:2": "スポーツの日とその前日",
   "-2:2": "スポーツの日の直前の土曜と日曜",
   "-2:3": "スポーツの日までの3連休",
@@ -63,6 +79,7 @@ const OFFSET_EN: Record<string, string> = {
   "0:1": "Sports Day (second Monday of October)",
   "-1:1": "the day before Sports Day",
   "-2:1": "the Saturday before Sports Day",
+  "-8:1": "the Sunday eight days before Sports Day",
   "-1:2": "Sports Day and the day before",
   "-2:2": "the Saturday and Sunday before Sports Day",
   "-2:3": "the three-day Sports Day weekend",
@@ -78,8 +95,8 @@ const RULE_WRITERS: Record<string, Record<Lang, RuleWriter>> = {
     en: (rule) => `the ${nthEn(rule)} Sunday of ${monthEn(rule)} and the day before`,
   },
   nearest_sunday: {
-    ja: (rule) => `${rule.month}月${rule.day}日に近い日曜`,
-    en: (rule) => `the Sunday nearest ${monthEn(rule)} ${rule.day}`,
+    ja: (rule) => spanJa(rule, `${rule.month}月${rule.day}日に近い${WEEKDAY_JA[rule.weekday ?? SUNDAY]}`),
+    en: (rule) => spanEn(rule, `the ${WEEKDAY_EN[rule.weekday ?? SUNDAY]} nearest ${monthEn(rule)} ${rule.day}`),
   },
   nearest_weekend: {
     ja: (rule) => `${rule.month}月${rule.day}日に近い日曜とその前日`,

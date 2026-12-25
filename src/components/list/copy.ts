@@ -75,7 +75,7 @@ export const LIST: Record<Lang, Words> = {
   ja: {
     title: "祭りと花火の一覧",
     description: (count) =>
-      `これからの祭りと花火${count}件の一覧。日付・地域・種類・近さで絞り込めて、日程がどのくらい確かかも一件ごとに分かります。`,
+      `これからの祭りと花火${count.toLocaleString("ja")}件の一覧。日付・地域・種類・近さで絞り込めて、日程がどのくらい確かかも一件ごとに分かります。`,
     search: "祭り・市区町村を検索",
     searchHint: "祭り・市区町村",
     go: "探す",
@@ -107,7 +107,7 @@ export const LIST: Record<Lang, Words> = {
     platinumOnly: "プラチナだけ",
     state: "日程の状態",
     uncertain: "日程が未確認のものも表示",
-    show: (count) => `${count}件を表示`,
+    show: (count) => `${count.toLocaleString("ja")}件を表示`,
     showAny: "この条件で表示",
     loading: "読み込み中",
     sort: "並べ替え",
@@ -160,7 +160,7 @@ export const LIST: Record<Lang, Words> = {
   en: {
     title: "Matsuri and fireworks",
     description: (count) =>
-      `${count} upcoming matsuri and fireworks in Japan. Filter by date, area, type and distance, and see how sure each date is.`,
+      `${count.toLocaleString("en")} upcoming matsuri and fireworks in Japan. Filter by date, area, type and distance, and see how sure each date is.`,
     search: "Search a festival or city",
     searchHint: "Festival or city",
     go: "Search",
@@ -198,7 +198,7 @@ export const LIST: Record<Lang, Words> = {
     platinumOnly: "Platinum only",
     state: "Date status",
     uncertain: "Include unconfirmed dates",
-    show: (count) => (count === 1 ? "Show 1 event" : `Show ${count} events`),
+    show: (count) => (count === 1 ? "Show 1 event" : `Show ${count.toLocaleString("en")} events`),
     showAny: "Show results",
     loading: "Loading",
     sort: "Sort",

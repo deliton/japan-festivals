@@ -9,7 +9,8 @@ from tests.samples import ARTICLE, BLOG, CITY, HOSTS, festival, held
 def next_year(**more):
     event = festival(**more)
     found = projection.forecast(event, evidence_of(event, HOSTS), announced_next(event, HOSTS, 2027))
-    return projection.next_occurrence(found, "2026-12-25"), found
+    due = projection.due_year(event, evidence_of(event, HOSTS))
+    return projection.next_occurrence(found, "2026-12-25", due), found
 
 
 def reason(**more):
@@ -49,6 +50,31 @@ class StateTests(unittest.TestCase):
         )
         named = [{"url": ARTICLE, "from": "encyclopedia", "gives": ["name"]}]
         self.assertEqual(next_year(rule="F:10:15", sources=named, dates=[held("2026-10-15")])[0]["state"], "uncertain")
+
+    def test_a_festival_of_every_second_year_skips_the_next_one(self):
+        row, _ = next_year(every_years=2, dates=[held("2026-11-07")])
+        self.assertEqual((row["year"], row["month"], row["state"]), (2028, 11, "month_only"))
+        row, _ = next_year(every_years=2, rule="SAT:11:1", dates=[held("2024-11-02"), held("2026-11-07")])
+        self.assertEqual((row["start"], row["state"]), ("2028-11-04", "expected"))
+        for dates in ([held("2025-11-08")], []):
+            self.assertEqual(next_year(every_years=2, rule="SAT:11:2", dates=dates)[0]["year"], 2027)
+        self.assertIsNone(reason(every_years=4, rule="SAT:11:1", dates=[held("2022-11-05")]))
+
+    def test_two_rules_that_part_next_year_leave_the_date_uncertain(self):
+        dates = [held("2025-08-22", "2025-08-23"), held("2026-08-28", "2026-08-29")]
+        row, _ = next_year(rule="WD:8:4:4:0:1", dates=dates)
+        self.assertEqual((row["start"], row["state"]), ("2027-08-27", "expected"))
+        row, _ = next_year(rule="WD:10:-1:6:0:0", dates=[held("2025-10-26"), held("2026-10-25")])
+        self.assertEqual((row["state"], row["alternative_start"]), ("uncertain", "2027-10-24"))
+        row, _ = next_year(rule="NEAR:8:20:5:0:0", dates=[held("2024-08-17"), held("2026-08-22")])
+        self.assertEqual((row["start"], row["state"]), ("2027-08-21", "expected"))
+        row, _ = next_year(rule="NEAR:8:7:4:0:0", dates=[held("2025-08-08"), held("2026-08-07")])
+        self.assertEqual(row["state"], "uncertain")
+
+    def test_a_rule_around_the_leap_day_has_a_date_in_a_common_year(self):
+        for rule in ("NEAR:2:29:6:0:0", "NS:2:29"):
+            row, _ = next_year(rule=rule, dates=[held("2025-03-02"), held("2026-03-01")])
+            self.assertEqual(row["start"], "2027-02-28")
 
     def test_an_edition_called_off_is_not_confirmed(self):
         day = {"start": "2027-01-09", "end": "2027-01-11", "url": CITY, "state": "cancelled"}

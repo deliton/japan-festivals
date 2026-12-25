@@ -39,6 +39,7 @@ versions="$ios/build/versions"
 PYTHONPATH="$ios/../scripts/data" python3 "$ios/../scripts/data/tests/make_versions.py" "$versions.new"
 rm -rf "$ios/build/versions"
 mv "$versions.new" "$versions"
+python3 "$ios/../scripts/data/build.py"
 
 cd "$package"
 exec swift test "$@"

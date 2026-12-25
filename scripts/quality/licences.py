@@ -1,7 +1,8 @@
 import json
 import sys
 from collections.abc import Iterator
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+from urllib.parse import unquote, urlsplit
 
 from settings import ROOT, load
 from sources import (
@@ -32,12 +33,27 @@ def missing(item: dict, fields: tuple[str, ...]) -> list[str]:
     return [field for field in fields if not item.get(field)]
 
 
+def in_folder(address: str | None, folder: str) -> bool:
+    return bool(address) and address.startswith(folder) and ".." not in unquote(address)
+
+
+def follows_terms(image: dict, terms: dict | None) -> bool:
+    if not terms or image.get("clearance") != "site_terms":
+        return False
+    return (
+        in_folder(image.get("page_url"), terms["pages"])
+        and in_folder(image.get("url"), terms["files"])
+        and PurePosixPath(urlsplit(image["url"]).path).stem == urlsplit(image["page_url"]).fragment
+        and image.get("credit_line") == terms["credit"]
+    )
+
+
 def site_errors(image: dict, sources: dict[str, dict]) -> list[str]:
     owners = {owner_of(image.get(field), sources) for field in ("page_url", "url")}
     return [
         f"it comes from {owner}, where only the name, the date and the place may be used"
         for owner in sorted(owners - {None})
-        if use_of(owner, sources) == "facts_only"
+        if use_of(owner, sources) == "facts_only" and not follows_terms(image, sources[owner].get("photos"))
     ]
 
 

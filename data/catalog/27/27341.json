@@ -1,0 +1,591 @@
+{
+ "places": [
+  {
+   "id": 273410001,
+   "registry": null,
+   "name_ja": "忠岡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273410002,
+   "registry": null,
+   "name_ja": "忠岡本通り線",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273410003,
+   "registry": null,
+   "name_ja": "忠岡小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273410004,
+   "registry": null,
+   "name_ja": "北出公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273410005,
+   "registry": null,
+   "name_ja": "東忠岡小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273410006,
+   "registry": null,
+   "name_ja": "北区チビッコ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273410007,
+   "registry": null,
+   "name_ja": "忠岡町民運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27341",
+   "address_ja": null,
+   "town_ja": "忠岡東一丁目",
+   "town_en": "Tadaokahigashi 1",
+   "lat": 34.488091,
+   "lon": 135.400047,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273410001,
+   "place": 273410001,
+   "name_ja": "忠岡だんじり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.tadaoka.osaka.jp/soshiki/kyouiku/1_1/5536.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2020,
+     "day": "2020-10-10",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_10.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/2/pict/5468.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/3/4632.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/2/kouhou-tadaoka2017-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/gaiyou/36.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273410002,
+   "place": 273410002,
+   "name_ja": "墓店",
+   "name_reading": "はかみせ",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/3/3769.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:13:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-13",
+     "end": "2026-08-13",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-13",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/3/3769.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou-tadaoka-2025-08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/gaiyou/36.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273410003,
+   "place": 273410003,
+   "name_ja": "忠岡町民盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.tadaoka.osaka.jp/kankou_bunka/event/6054.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-13",
+     "end": "2026-08-13",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2020,
+     "day": "2020-08-13",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/kankou_bunka/event/6054.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou-tadaoka-2025-08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/2/kouhou-tadaoka-2020-08.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273410004,
+   "place": 273410004,
+   "name_ja": "北出地区盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou-tadaoka-2025-08.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273410005,
+   "place": 273410005,
+   "name_ja": "馬瀬地区盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:11:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou-tadaoka-2025-08.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273410006,
+   "place": 273410006,
+   "name_ja": "北区盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_08.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou-tadaoka-2025-08.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273410007,
+   "place": 273410007,
+   "name_ja": "忠岡町商工カーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_11.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/6/kouhou_tadaoka_2026_09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tadaoka-town",
+     "url": "https://www.town.tadaoka.osaka.jp/material/files/group/3/R6jimuhoukokusho.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -6,12 +6,13 @@ struct OnboardingArt {
 
     let festival: VectorScene
     let town: VectorScene
-    let strings: [SceneSpec.LanternString]
+    let garland: SceneSpec.Garland
+    let marks: SceneSpec.Marks
+    let eaves: Int
     let festivalStars: [[Double]]
     let townStars: [[Double]]
     let foxInFestival: CGAffineTransform
     let foxInTown: CGAffineTransform
-    let firstLantern: Int
     let firstFox: Int
     let route: TownRoute
     let symbol: [VectorScene.Shape]
@@ -32,12 +33,13 @@ struct OnboardingArt {
     init(_ library: SceneLibrary) {
         festival = VectorScene(library.festival)
         town = VectorScene(library.town)
-        strings = library.festival.strings ?? []
+        garland = library.festival.garland ?? SceneSpec.Garland(curve: [], lanterns: [])
+        marks = library.festival.marks ?? SceneSpec.Marks(water: 0, string: 0)
+        eaves = library.festival.eaves ?? 0
         festivalStars = library.festival.stars
         townStars = library.town.stars
         foxInFestival = CGAffineTransform(library.festival.foxBase)
         foxInTown = CGAffineTransform(library.town.foxBase)
-        firstLantern = festival.firstShape(of: "lanternL0")
         firstFox = library.festival.foxStart ?? festival.shapes.count
         route = TownRoute(paths: (library.town.paths ?? []).map(SVGPath.parse))
         symbol = library.symbol.map { VectorScene.compile($0, [:]) }

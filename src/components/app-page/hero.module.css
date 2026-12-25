@@ -1,57 +1,46 @@
 .hero {
+  --phone: 17rem;
   position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  gap: 2.5rem;
+  min-height: min(100svh, 60rem);
+  padding: 8.5rem var(--gutter) 4rem;
   overflow: hidden;
-  background: #0b1020;
-  color: var(--on-night);
+  background: #0c1120;
+  color: #fff;
 }
 
-.scene {
-  position: relative;
-  height: 24rem;
-  overflow: hidden;
-  background: #141b2e;
+.hero > picture {
+  z-index: -2;
 }
 
-.sky,
-.road,
-.sky img {
+.hero::before {
+  content: "";
   position: absolute;
   inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgb(10 16 37 / 84%), rgb(10 16 37 / 68%) 28rem, rgb(10 16 37 / 24%) 40rem);
+}
+
+.words {
   width: 100%;
-  height: 100%;
-}
-
-.road,
-.sky img {
-  object-fit: cover;
-  object-position: 98% 100%;
-}
-
-.inner {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1.25rem;
-  max-width: calc(var(--page) + 2 * var(--gutter));
-  margin: 0 auto;
-  padding: 0.75rem var(--gutter) 2.5rem;
-}
-
-.inner h1 {
-  display: flex;
-  flex-direction: column;
-  font-size: clamp(2rem, 11vw, 3rem);
-  line-height: 1.3;
-}
-
-.inner h1:lang(en) {
-  font-size: clamp(1.375rem, 6.6vw, 2.25rem);
 }
 
 .product {
-  margin-bottom: 0.625rem;
-  font: 700 0.9375rem/1.5 var(--font-ui);
-  color: #ffd27a;
+  display: block;
+  margin-bottom: 0.75rem;
+  color: #ffb59c;
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.words h1 {
+  font-size: clamp(2.5rem, 5.6vw, 5rem);
+  line-height: 1.2;
 }
 
 .line {
@@ -59,103 +48,41 @@
 }
 
 .lead {
-  color: #d3dae6;
+  max-width: 32rem;
+  margin-top: 1.125rem;
+  font-weight: 600;
 }
 
 .status {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.875rem;
+  min-height: 3rem;
+  margin: 1.5rem 1.5rem 0 0;
+  padding: 0 1.25rem;
+  border: 2px solid #fff;
+  border-radius: 2rem;
+  font-weight: 700;
 }
 
-.status svg {
-  transform-origin: 50% 0;
-  animation: sway 5s ease-in-out infinite alternate;
-}
-
-.status p {
-  display: flex;
-  flex-direction: column;
-  gap: 0.125rem;
-}
-
-.status span {
-  color: var(--night-muted);
-  font-size: 0.8125rem;
-}
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-@keyframes sway {
-  from {
-    transform: rotate(-4deg);
-  }
-
-  to {
-    transform: rotate(4deg);
-  }
+.words a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 700;
 }
 
 @media (min-width: 60rem) {
   .hero {
-    min-height: 44rem;
+    --phone: clamp(16rem, calc((100svh - 9rem) * 0.46), 23rem);
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4rem;
+    padding: 6.5rem var(--edge) 2.5rem;
   }
 
-  .scene {
-    position: absolute;
-    inset: 0;
-    height: 100%;
-  }
-
-  .scene::after {
-    content: "";
-    position: absolute;
-    inset: 0 45% 0 0;
-    background: linear-gradient(90deg, #141b2e 45%, rgb(20 27 46 / 0%));
-    opacity: 0.8;
-  }
-
-  .road,
-  .sky img {
-    object-position: 100% 100%;
-  }
-
-  .inner {
-    position: relative;
-    justify-content: center;
-    gap: 1.5rem;
-    min-height: 44rem;
-    padding-top: 2rem;
-    padding-bottom: 4rem;
-  }
-
-  .inner > * {
-    max-width: 30rem;
-  }
-
-  .inner > .lead,
-  .inner > .status {
-    max-width: 24rem;
-  }
-
-  .inner h1 {
-    max-width: 34rem;
-    font-size: 4rem;
-    line-height: 1.25;
-  }
-
-  .inner h1:lang(en) {
-    font-size: 2.5rem;
-  }
-}
-
-@media (min-width: 120rem) {
-  .scene {
-    inset: 0 calc(50% - 60rem);
-    mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent);
+  .hero::before {
+    background:
+      linear-gradient(rgb(10 16 37 / 70%), transparent 9rem),
+      linear-gradient(90deg, rgb(10 16 37 / 80%), rgb(10 16 37 / 62%) 45%, rgb(10 16 37 / 8%));
   }
 }

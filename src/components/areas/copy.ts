@@ -38,7 +38,7 @@ export const AREAS: Record<Lang, Words> = {
     indexLead:
       "都道府県ごとの掲載件数です。「準備中」の地域は、まだ掲載がありません。祭りがないという意味ではありません。",
     indexDescription: (events, prefectures) =>
-      `祭りと花火を都道府県と市区町村から探せます。いまは${prefectures.length > LISTED_NAMES ? `${prefectures.length}都道府県` : prefectures.join("と")}の${events}件を掲載しています。`,
+      `祭りと花火を都道府県と市区町村から探せます。いまは${prefectures.length > LISTED_NAMES ? `${prefectures.length}都道府県` : prefectures.join("と")}の${events.toLocaleString("ja")}件を掲載しています。`,
     notCovered: "準備中",
     cities: "市区町村",
     wards: "区から探す",
@@ -48,7 +48,7 @@ export const AREAS: Record<Lang, Words> = {
     list: "一覧を見る",
     map: "地図で見る",
     calendar: "カレンダーを見る",
-    allEvents: (count) => `これからの${count}件を一覧で見る`,
+    allEvents: (count) => `これからの${count.toLocaleString("ja")}件を一覧で見る`,
     year: "1年の予定",
     busyMonths: "行事が多い月",
     noneInMonth: "この月の掲載はありません",
@@ -74,7 +74,7 @@ export const AREAS: Record<Lang, Words> = {
     list: "See the list",
     map: "See on the map",
     calendar: "See the calendar",
-    allEvents: (count) => `See all ${count} upcoming events in the list`,
+    allEvents: (count) => `See all ${count.toLocaleString("en")} upcoming events in the list`,
     year: "The whole year",
     busyMonths: "Busiest months",
     noneInMonth: "Nothing listed this month",
@@ -105,14 +105,14 @@ export function pageHeading(name: string, lang: Lang, year: number, events: numb
 
 export function pageTitle(heading: string, lang: Lang, events: number): string {
   if (events === 0) return `${heading}${lang === "ja" ? "（準備中）" : " (not covered yet)"}`;
-  return lang === "ja" ? `${heading}（${events}件）` : `${heading} (${countText(events, lang)})`;
+  return lang === "ja" ? `${heading}（${countText(events, lang)}）` : `${heading} (${countText(events, lang)})`;
 }
 
 function statesText(events: readonly EventSummary[], lang: Lang): string {
   const counts = countStates(events);
   if (lang === "ja")
-    return `${counts.map((item) => `${STATE_LABEL[item.state].ja}が${item.events}件`).join("、")}です。`;
-  return `Dates: ${counts.map((item) => `${item.events} ${STATES_EN[item.state]}`).join(", ")}.`;
+    return `${counts.map((item) => `${STATE_LABEL[item.state].ja}が${countText(item.events, lang)}`).join("、")}です。`;
+  return `Dates: ${counts.map((item) => `${item.events.toLocaleString("en")} ${STATES_EN[item.state]}`).join(", ")}.`;
 }
 
 function busiestText(events: readonly EventSummary[], lang: Lang): string {
@@ -120,8 +120,8 @@ function busiestText(events: readonly EventSummary[], lang: Lang): string {
   if (!busiest) return "";
   const month = monthName(busiest.month, lang);
   return lang === "ja"
-    ? `いちばん多いのは${month}の${busiest.events}件です。`
-    : ` ${month} has the most, with ${busiest.events}.`;
+    ? `いちばん多いのは${month}の${countText(busiest.events, lang)}です。`
+    : ` ${month} has the most, with ${busiest.events.toLocaleString("en")}.`;
 }
 
 function announcedText(events: readonly EventSummary[], lang: Lang): string {
@@ -131,13 +131,14 @@ function announcedText(events: readonly EventSummary[], lang: Lang): string {
 
 export function yearText(events: readonly EventSummary[], year: number, lang: Lang): string {
   const parts = [busiestText(events, lang), announcedText(events, lang)].join("");
-  if (lang === "ja") return `${year}年は${events.length}件を掲載しています。${parts}${statesText(events, lang)}`;
+  if (lang === "ja")
+    return `${year}年は${events.length.toLocaleString("ja")}件を掲載しています。${parts}${statesText(events, lang)}`;
   return `We list ${countText(events.length, lang)} in ${year}.${parts} ${statesText(events, lang)}`;
 }
 
 export function areaDescription(name: string, events: readonly EventSummary[], year: number, lang: Lang): string {
   if (lang === "ja")
-    return `${name}の祭り・花火を${events.length}件掲載。${year}年の予定を月ごとに、日付の確かさとあわせて見られます。${statesText(events, lang)}`;
+    return `${name}の祭り・花火を${events.length.toLocaleString("ja")}件掲載。${year}年の予定を月ごとに、日付の確かさとあわせて見られます。${statesText(events, lang)}`;
   return `${countText(events.length, lang)} in ${name}: matsuri and fireworks in ${year}, month by month, with how certain each date is. ${statesText(events, lang)}`;
 }
 
@@ -155,7 +156,7 @@ export function coverageText(
   const names = cities.map((city) => localName(city, lang));
   if (lang === "ja") {
     const where = names.length > LISTED_NAMES ? `${names.length}市区町村` : names.join("と");
-    return `いまは${where}の${events}件を掲載しています。`;
+    return `いまは${where}の${events.toLocaleString("ja")}件を掲載しています。`;
   }
   const where =
     names.length > LISTED_NAMES ? `${names.length} cities and towns` : new Intl.ListFormat("en").format(names);

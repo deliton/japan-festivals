@@ -5,6 +5,7 @@ import { directionsUrl, factRows, isUnread, unknownKeys, unknownText } from "@/c
 import { pageDescription, pageTitle } from "@/components/event-page/meta";
 import { pastRows } from "@/components/event-page/past";
 import { needsCover, photoText, showsEvent, sourceSet } from "@/components/event-page/photos";
+import { thumb } from "@/components/event/thumb";
 import type { EventDetail } from "@/lib/types";
 import { openDatabase } from "@/lib/db";
 import { eventDetail } from "@/lib/queries";
@@ -219,5 +220,12 @@ describe("the photos", () => {
     const url = "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/800px-X.jpg";
     expect(sourceSet({ url, width: 800 })).toBe(`${url.replace("800px", "500px")} 500w, ${url} 800w`);
     expect(sourceSet({ url: "https://example.org/x.jpg", width: 2000 })).toBeUndefined();
+  });
+
+  it("offer our own copy in its two sizes", () => {
+    const url = "/photos/27/271270001-1280.webp";
+    expect(sourceSet({ url, width: 1280 })).toBe(`/photos/27/271270001-640.webp 640w, ${url} 1280w`);
+    expect(sourceSet({ url, width: 600 })).toBeUndefined();
+    expect([thumb(url, 330), thumb(url, 960)]).toEqual(["/photos/27/271270001-640.webp", url]);
   });
 });

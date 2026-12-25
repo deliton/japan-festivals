@@ -46,7 +46,10 @@ struct TownRig {
     }
 
     private var land: Poses {
-        ["hillFar": Pose(down: drop(0.2)), "hillNear": Pose(down: drop(0.6)), "torii": Pose(down: drop(0.7) / 0.62)]
+        [
+            "hillFar": Pose(down: drop(0.2)), "hillNear": Pose(down: drop(0.6)), "stand": Pose(down: drop(0.7)),
+            "torii": Pose(down: drop(0.7) / 0.62),
+        ]
     }
 
     private func building(_ index: Int) -> Pose {

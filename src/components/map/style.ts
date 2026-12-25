@@ -5,6 +5,7 @@ import type {
   StyleSpecification,
 } from "maplibre-gl";
 import type { Lang } from "@/lib/dates";
+import { TILES } from "./addresses";
 import { CLUSTER_PROPERTIES, leaves } from "./markers";
 import type { MapPoint } from "./points";
 
@@ -15,7 +16,6 @@ export const PLATINUM = "platinum";
 export const POINT_SOURCES = [EVENTS, PLATINUM] as const;
 
 export const CLOSEST = 17;
-const TILES = "https://tiles.openfreemap.org/planet";
 const GLYPHS = "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf";
 const CLUSTER_RADIUS = 44;
 

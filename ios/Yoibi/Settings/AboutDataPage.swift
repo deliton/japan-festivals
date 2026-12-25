@@ -124,6 +124,8 @@ struct PrivacyPage: View {
         }
     }
 
+    private var host: String { AppConfiguration.photoHost ?? language("よいびのサーバー", "Yoibi’s server") }
+
     private var paragraphs: [String] {
         [
             language(
@@ -142,8 +144,10 @@ struct PrivacyPage: View {
                     + "Nothing is sent to Yoibi."
             ),
             language(
-                "写真は、公開元のサイトから直接読み込みます。読み込むときに、公開元に通信の記録が残ることがあります。",
-                "Photos load directly from the site that publishes them. That site may keep a record of the request."
+                "写真は、\(host)から読み込みます。一部の写真は、公開元のサイトから直接読み込みます。"
+                    + "読み込むときに、読み込み先に通信の記録が残ることがあります。",
+                "Photos load from \(host). Some load directly from the site that publishes them. "
+                    + "Whoever runs the server or site may keep a record of the request."
             ),
             language(
                 "写真を送る機能は、まだ始まっていません。よいびが読めるのは、iOSの選択画面であなたが選んだ写真だけです。"

@@ -17,5 +17,7 @@ export function formEvent(id: Parameter, lang: Lang): FormEventName | null {
 export function formPhoto(event: Parameter, photo: Parameter, lang: Lang): FormPhoto | null {
   const detail = detailOf(event);
   const image = detail?.images.find(({ id }) => String(id) === photo);
-  return detail && image ? { id: image.id, url: image.url, name: photoText(image, detail.event, lang) } : null;
+  return detail && image
+    ? { id: image.id, url: image.url, name: photoText(image, detail.event, lang), credit: image.credit_line }
+    : null;
 }

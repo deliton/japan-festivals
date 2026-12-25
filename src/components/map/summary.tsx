@@ -3,7 +3,7 @@ import type { Lang } from "@/lib/dates";
 import { TYPE_LABEL } from "@/lib/text";
 import { pathOfSlug } from "@/lib/site";
 import { Distance } from "../event/distance";
-import { Picture } from "../event/event-card";
+import { PhotoCredit, Picture } from "../event/event-card";
 import { PlatinumBadge } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
 import { TypeIcon } from "../event/type-icon";
@@ -47,6 +47,7 @@ export function Summary({ event, lang, nearest, withPlace = false }: Props) {
             {isPlaced(event) && isApproximate(event) && <b>{MAP[lang].approximate}</b>}
           </span>
         )}
+        <PhotoCredit event={event} />
       </div>
     </Link>
   );

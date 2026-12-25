@@ -8,7 +8,7 @@ export interface FactRow {
   key: string;
   label: string;
   value: string;
-  lang?: "ja";
+  lang?: "ja" | undefined;
   notes: string[];
 }
 

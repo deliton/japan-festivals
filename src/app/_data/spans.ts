@@ -1,7 +1,7 @@
 import type { DayCount } from "@/components/calendar/types";
 import { addDays } from "@/lib/dates";
 import { distanceKm } from "@/lib/ranking";
-import type { EventSummary, State } from "@/lib/types";
+import type { EventSummary } from "@/lib/types";
 
 export type Span = Pick<
   EventSummary,

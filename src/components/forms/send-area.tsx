@@ -20,8 +20,8 @@ interface Props {
   lang: Lang;
   stage: Stage;
   label: string;
-  disabled?: boolean;
-  hint?: string;
+  disabled?: boolean | undefined;
+  hint?: string | undefined;
 }
 
 export function SendArea({ lang, stage, label, disabled = false, hint }: Props) {

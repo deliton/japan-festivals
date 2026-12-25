@@ -43,7 +43,7 @@ interface Props {
   kind: FormKind;
   event: FormEventName | null;
   form: ReactNode;
-  after?: ReactNode;
+  after?: ReactNode | undefined;
 }
 
 export function FormPage({ lang, kind, event, form, after }: Props) {

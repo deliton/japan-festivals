@@ -4,7 +4,7 @@ import styles from "./breadcrumb.module.css";
 
 export interface Crumb {
   label: string;
-  href?: string;
+  href?: string | undefined;
 }
 
 const WORDS = { ja: { label: "現在の位置", home: "トップ" }, en: { label: "You are here", home: "Home" } };

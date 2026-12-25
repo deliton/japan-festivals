@@ -57,7 +57,7 @@ export function findPrefecture(slug: string): Prefecture | undefined {
 export interface FoundArea {
   prefecture: Prefecture;
   city: Area;
-  ward?: Area;
+  ward?: Area | undefined;
 }
 
 export function findArea(slugs: { prefecture: string; city: string; ward?: string }): FoundArea | null {

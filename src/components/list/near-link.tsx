@@ -11,8 +11,8 @@ interface Props {
   lang: Lang;
   address: ListAddress;
   patch: Partial<ListAddress>;
-  current?: boolean;
-  className?: string;
+  current?: boolean | undefined;
+  className?: string | undefined;
   children: ReactNode;
 }
 

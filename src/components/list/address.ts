@@ -33,19 +33,19 @@ export type Sort = (typeof SORTS)[number];
 export type RawAddress = Record<string, string | string[] | undefined>;
 
 export interface ListAddress {
-  q?: string;
-  from?: string;
-  to?: string;
-  type?: EventType;
+  q?: string | undefined;
+  from?: string | undefined;
+  to?: string | undefined;
+  type?: EventType | undefined;
   scales: readonly Scale[];
   platinum: boolean;
   states: readonly State[];
   undated: boolean;
-  prefecture?: string;
-  city?: string;
+  prefecture?: string | undefined;
+  city?: string | undefined;
   near: readonly string[];
-  radius?: number;
-  sort?: Sort;
+  radius?: number | undefined;
+  sort?: Sort | undefined;
   offset: number;
   page: number;
 }

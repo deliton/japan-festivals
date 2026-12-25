@@ -7,7 +7,7 @@ interface Props {
   value: string;
   checked: boolean;
   onChange: (checked: boolean) => void;
-  kind?: "checkbox" | "radio";
+  kind?: "checkbox" | "radio" | undefined;
   children: ReactNode;
 }
 

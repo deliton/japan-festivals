@@ -4,10 +4,10 @@ import { PaperLantern } from "./paper-lantern";
 
 interface Props {
   words: { kanji: string; gloss: string | null; title: string; text: readonly string[] };
-  id?: string;
-  side?: "left" | "right" | "below";
+  id?: string | undefined;
+  side?: "left" | "right" | "below" | undefined;
   visual: ReactNode;
-  children?: ReactNode;
+  children?: ReactNode | undefined;
 }
 
 export function Stop({ words, id, side = "right", visual, children }: Props) {

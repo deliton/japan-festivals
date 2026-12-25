@@ -5,7 +5,7 @@ import { coveredAreas, prefectureCounts } from "./areas";
 
 interface SitePage {
   path: string;
-  checked?: string;
+  checked?: string | undefined;
 }
 
 const FIXED = ["", "/list", "/map", "/areas", "/about", "/sources", "/app"];

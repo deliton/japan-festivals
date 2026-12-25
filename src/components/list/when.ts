@@ -5,8 +5,8 @@ export const WHENS = ["any", "today", "weekend", "month", "dates"] as const;
 export type When = (typeof WHENS)[number];
 
 interface Range {
-  from?: string;
-  to?: string;
+  from?: string | undefined;
+  to?: string | undefined;
 }
 
 const PRESETS = ["any", "today", "weekend", "month"] as const;

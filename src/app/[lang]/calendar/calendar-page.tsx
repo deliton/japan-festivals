@@ -26,7 +26,7 @@ function shown(scope: Scope, lang: Lang): LegendScope {
 
 interface Asked {
   lang: string;
-  month?: string;
+  month?: string | undefined;
   params: SearchParams;
 }
 

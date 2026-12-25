@@ -127,7 +127,7 @@ interface LabelRule {
   to: number;
   filter: ExpressionSpecification;
   size: Width;
-  strong?: boolean;
+  strong?: boolean | undefined;
 }
 
 const LABELS: readonly LabelRule[] = [

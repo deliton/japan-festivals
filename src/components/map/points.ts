@@ -13,7 +13,7 @@ type Kept = Pick<
 
 export interface MapEvent extends Kept {
   name: string;
-  original?: string;
+  original?: string | undefined;
   when: string;
   place: string;
   lat: number | null;

@@ -20,7 +20,7 @@ export interface CardsProps {
   today: string;
   events: readonly CardEvent[];
   folds: Folds;
-  origins?: readonly OriginPlace[];
+  origins?: readonly OriginPlace[] | undefined;
 }
 
 export const anchorOf = (index: number): string => `more-${index}`;

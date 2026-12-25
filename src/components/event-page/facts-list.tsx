@@ -5,8 +5,8 @@ export interface Fact {
   key: string;
   label: string;
   value: ReactNode;
-  lang?: "ja";
-  notes?: readonly string[];
+  lang?: "ja" | undefined;
+  notes?: readonly string[] | undefined;
 }
 
 export function FactsList({ facts, stacked = false }: { facts: readonly Fact[]; stacked?: boolean }) {

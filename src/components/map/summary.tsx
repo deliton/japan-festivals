@@ -16,7 +16,7 @@ interface Props {
   event: MapEvent;
   lang: Lang;
   nearest: Nearest | null;
-  withPlace?: boolean;
+  withPlace?: boolean | undefined;
 }
 
 export function Summary({ event, lang, nearest, withPlace = false }: Props) {

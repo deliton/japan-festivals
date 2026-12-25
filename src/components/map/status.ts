@@ -53,9 +53,9 @@ export function nextStatus(status: MapStatus, { signal, attempt }: Report): MapS
 }
 
 export interface MapTrouble {
-  sourceId?: string;
-  tile?: unknown;
-  message?: string;
+  sourceId?: string | undefined;
+  tile?: unknown | undefined;
+  message?: string | undefined;
 }
 
 export function signalOf({ sourceId, tile, message }: MapTrouble, base: string): Signal | null {

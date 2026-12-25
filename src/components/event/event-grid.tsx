@@ -8,9 +8,9 @@ interface Props {
   events: readonly CardEvent[];
   lang: Lang;
   today: string;
-  origins?: readonly OriginPlace[];
-  withReason?: boolean;
-  after?: ReactNode;
+  origins?: readonly OriginPlace[] | undefined;
+  withReason?: boolean | undefined;
+  after?: ReactNode | undefined;
 }
 
 export function EventGrid({ events, lang, today, origins, withReason, after }: Props) {

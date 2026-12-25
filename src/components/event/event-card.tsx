@@ -19,8 +19,8 @@ interface Props {
   event: CardEvent;
   lang: Lang;
   today: string;
-  origins?: readonly OriginPlace[];
-  withReason?: boolean;
+  origins?: readonly OriginPlace[] | undefined;
+  withReason?: boolean | undefined;
 }
 
 const WORDS = {

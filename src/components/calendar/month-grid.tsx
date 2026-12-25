@@ -76,8 +76,8 @@ interface Props {
   month: string;
   days: ReadonlyMap<string, DayCount>;
   hrefOf: (day: string) => string;
-  selected?: string | null;
-  linkEmpty?: boolean;
+  selected?: string | null | undefined;
+  linkEmpty?: boolean | undefined;
 }
 
 export function MonthGrid({ lang, month, days, hrefOf, selected, linkEmpty = false }: Props) {

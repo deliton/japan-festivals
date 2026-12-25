@@ -3,6 +3,7 @@
 import type { Lang } from "@/lib/dates";
 import { FORMS } from "./copy";
 import { Field } from "./fields";
+import type { FormEventName } from "./form-page";
 import styles from "./forms.module.css";
 import { SendArea } from "./send-area";
 import { Sent } from "./sent";
@@ -22,8 +23,8 @@ function Reasons({ title, reasons }: { title: string; reasons: readonly (readonl
   );
 }
 
-export function ReportForm({ lang, event, photo }: { lang: Lang; event: number | null; photo: number | null }) {
-  const { stage, submit } = useSending({ kind: "report", lang, event, photo });
+export function ReportForm({ lang, event, photo }: { lang: Lang; event: FormEventName | null; photo: number | null }) {
+  const { stage, submit } = useSending({ kind: "report", lang, event: event?.id ?? null, photo });
   const words = FORMS[lang];
   if (stage === "sent") return <Sent lang={lang} text={words.sentReport} event={event} />;
   return (

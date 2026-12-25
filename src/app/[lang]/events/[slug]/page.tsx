@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { AppNote } from "@/components/home/app-note";
 import { Credits } from "@/components/event-page/credits";
 import { DateBasis } from "@/components/event-page/date-basis";
@@ -15,7 +15,7 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { isIndexable } from "@/lib/queries";
-import { alternates } from "@/lib/site";
+import { alternates, eventPath, eventPaths, isCurrentAddress } from "@/lib/site";
 import { structuredData } from "@/lib/structured";
 import { eventName } from "@/lib/text";
 import { areaSteps } from "../../../_data/areas";
@@ -25,9 +25,9 @@ export const revalidate = 3600;
 
 export const generateStaticParams = () => [];
 
-export async function generateMetadata({ params }: PageProps<"/[lang]/events/[id]">): Promise<Metadata> {
-  const { lang, id } = await params;
-  const detail = isLang(lang) ? loadEvent(id) : null;
+export async function generateMetadata({ params }: PageProps<"/[lang]/events/[slug]">): Promise<Metadata> {
+  const { lang, slug } = await params;
+  const detail = isLang(lang) ? loadEvent(slug) : null;
   if (!isLang(lang) || !detail) return {};
   const { event } = detail;
   const title = pageTitle(event, lang);
@@ -35,8 +35,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[id
   return {
     title,
     description,
-    alternates: alternates(lang, `/events/${event.id}`),
-    openGraph: { title, description, url: `/${lang}/events/${event.id}`, type: "article" },
+    alternates: alternates(lang, eventPaths(event)),
+    openGraph: { title, description, url: eventPath(event, lang), type: "article" },
     robots: isIndexable(event) ? undefined : { index: false, follow: true },
   };
 }
@@ -48,12 +48,13 @@ function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   });
 }
 
-export default async function Page({ params }: PageProps<"/[lang]/events/[id]">) {
-  const { lang, id } = await params;
+export default async function Page({ params }: PageProps<"/[lang]/events/[slug]">) {
+  const { lang, slug } = await params;
   if (!isLang(lang)) notFound();
-  const detail = loadEvent(id);
+  const detail = loadEvent(slug);
   if (!detail) notFound();
   const { event } = detail;
+  if (!isCurrentAddress(event, slug, lang)) permanentRedirect(eventPath(event, lang));
   const today = todayInJapan();
   const areas = areaSteps(event).map((step) => ({
     label: lang === "ja" ? step.name_ja : step.name_en,

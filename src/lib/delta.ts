@@ -26,6 +26,7 @@ const TABLES = [
   "source",
   "place",
   "event",
+  "old_address",
   "event_text",
   "event_fact",
   "rule",

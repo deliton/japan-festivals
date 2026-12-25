@@ -22,6 +22,8 @@ export interface EventSummary {
   motif: string;
   is_platinum: number;
   official_url: string | null;
+  slug_ja: string;
+  slug_en: string;
   place_id: number;
   place_ja: string;
   place_kind: string;

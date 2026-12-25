@@ -36,10 +36,12 @@ def second(catalog: dict) -> dict:
 def third(catalog: dict) -> dict:
     changed = second(catalog)
     renamed = next(place for place in changed["places"] if place["id"] == event_named(changed, "塩屋 盆踊り")["place"])
+    moved = event_named(changed, "塩屋 盆踊り")["address"]
+    moved |= {"ja": "塩屋の盆踊り", "old": [moved["ja"]]}
     renamed |= {"name_reading": "てすとよみ", "lat": 34.5, "lon": 134.9, "precision": "point"}
     changed["events"].remove(event_named(changed, "六甲ファミリーまつり"))
     added = copy.deepcopy(event_named(changed, "みなとHANABI"))
-    added |= {"id": 9001, "name_ja": "試験花火大会"}
+    added |= {"id": 9001, "name_ja": "試験花火大会", "address": {"ja": "試験花火大会", "en": "test-fireworks", "old": []}}
     changed["events"].append(added)
     return changed
 

@@ -97,8 +97,8 @@ describe("detail", () => {
   });
 
   it("keeps registry-only pages out of search engines", () => {
-    const ids = new Set(indexableEvents(db).map((event) => event.id));
+    const slugs = new Set(indexableEvents(db).map((event) => event.slug_ja));
     for (const event of listEvents(db, {}, 1000).items)
-      expect(ids.has(event.id), event.name_ja).toBe(isIndexable(event));
+      expect(slugs.has(event.slug_ja), event.name_ja).toBe(isIndexable(event));
   });
 });

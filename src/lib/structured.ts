@@ -1,5 +1,5 @@
 import type { Lang } from "./dates";
-import { SITE_URL } from "./site";
+import { eventPath, SITE_URL } from "./site";
 import { eventName, placeText } from "./text";
 import type { EventDetail } from "./types";
 
@@ -24,7 +24,7 @@ export function structuredData({ event, occurrences }: EventDetail, lang: Lang):
       endDate: item.end_date,
       eventStatus: `https://schema.org/${item.state === "cancelled" ? "EventCancelled" : "EventScheduled"}`,
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-      url: `${SITE_URL}/${lang}/events/${event.id}`,
+      url: `${SITE_URL}${eventPath(event, lang)}`,
       location,
     }));
 }

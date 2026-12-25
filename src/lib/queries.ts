@@ -54,8 +54,9 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
   const event = first<EventSummary>(
     db,
     `${SUMMARY} WHERE event.id = ?
-     ORDER BY (coalesce(end_date, printf('%04d-%02d-99', year, coalesce(occurrence.month, 12))) < ?), year, start_date LIMIT 1`,
-    [id, today],
+     ORDER BY coalesce(end_date, printf('%04d-%02d-31', year, coalesce(occurrence.month, 12))) < ?,
+       abs(julianday(coalesce(start_date, printf('%04d-%02d-15', year, coalesce(occurrence.month, 12)))) - julianday(?)) LIMIT 1`,
+    [id, today, today],
   );
   if (!event) return null;
   const texts = all<PackedText>(

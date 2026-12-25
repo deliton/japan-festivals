@@ -23,6 +23,8 @@ export const PIN_ZOOM = 14;
 const CELLS_PER_TILE = 4;
 const LAT_SHARE = 0.8;
 const MAX_PINS = 500;
+const MAX_CELLS = 128;
+const MAX_CLUSTERS = 3000;
 
 export function wholeCells(bounds: Bounds, zoom: number): Bounds {
   const lonCell = 360 / 2 ** zoom / CELLS_PER_TILE;
@@ -35,31 +37,41 @@ export function wholeCells(bounds: Bounds, zoom: number): Bounds {
   };
 }
 
+const across = (from: number, to: number, cell: number) => Math.round((to - from) / cell);
+
+export function tooWide(asked: Bounds, zoom: number): boolean {
+  const { west, south, east, north } = wholeCells(asked, zoom);
+  const cell = 360 / 2 ** zoom / CELLS_PER_TILE;
+  return Math.max(across(west, east, cell), across(south, north, cell * LAT_SHARE)) > MAX_CELLS;
+}
+
 export function mapEvents(db: DatabaseSync, asked: Bounds, zoom: number, filters: Filters): MapView {
   const { sql, values } = clauseOf(db, filters);
-  const bounds = wholeCells(asked, zoom);
-  const inside = "max_lat >= ? AND min_lat < ? AND max_lon >= ? AND min_lon < ?";
-  const area = [bounds.south, bounds.north, bounds.west, bounds.east];
-  const where = `event.id IN (SELECT id FROM event_position WHERE ${inside}) AND ${sql.join(" AND ")}`;
+  const { west, south, east, north } = wholeCells(asked, zoom);
+  const sides = [south, north, west, east];
+  const once = `occurrence.id IN (
+    SELECT min(occurrence.id) FROM event_position AS position
+    JOIN event ON event.id = position.id JOIN place ON place.id = place_id JOIN occurrence ON occurrence.event_id = event.id
+    WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ? AND lat >= ? AND lat < ? AND lon >= ? AND lon < ? AND ${sql.join(" AND ")}
+    GROUP BY event.id)`;
+  const asking = [...sides, ...sides, ...values];
   if (zoom >= PIN_ZOOM) {
-    const pins = all<EventSummary>(db, `${SUMMARY} WHERE ${where} ORDER BY is_platinum DESC, event.id LIMIT ${MAX_PINS + 1}`, [...area, ...values]);
+    const pins = all<EventSummary>(db, `${SUMMARY} WHERE ${once} ORDER BY is_platinum DESC, event.id LIMIT ${MAX_PINS + 1}`, asking);
     return { clusters: [], pins: pins.slice(0, MAX_PINS), truncated: pins.length > MAX_PINS };
   }
   const cell = 360 / 2 ** zoom / CELLS_PER_TILE;
   const clusters = all<Cluster>(
     db,
-    `SELECT avg((min_lat + max_lat) / 2) AS lat, avg((min_lon + max_lon) / 2) AS lon, count(*) AS total,
+    `SELECT avg(lat) AS lat, avg(lon) AS lon, count(*) AS total,
        sum(type = 'matsuri') AS matsuri, sum(type = 'fireworks') AS fireworks,
        sum(state NOT IN ('confirmed', 'cancelled')) AS unconfirmed,
-       min(min_lon) AS west, min(min_lat) AS south, max(max_lon) AS east, max(max_lat) AS north
-     FROM event_position AS position
-     JOIN event ON event.id = position.id
-     JOIN occurrence ON occurrence.event_id = event.id
-     WHERE ${inside} AND is_platinum = 0 AND ${sql.join(" AND ")}
-     GROUP BY CAST((min_lat + 90) / ? AS INTEGER), CAST((min_lon + 180) / ? AS INTEGER)
-     ORDER BY total DESC, lat, lon`,
-    [...area, ...values, cell * LAT_SHARE, cell],
+       min(lon) AS west, min(lat) AS south, max(lon) AS east, max(lat) AS north
+     FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id
+     WHERE is_platinum = 0 AND ${once}
+     GROUP BY CAST((place.lat + 90) / ? AS INTEGER), CAST((place.lon + 180) / ? AS INTEGER)
+     ORDER BY total DESC, 1, 2 LIMIT ${MAX_CLUSTERS + 1}`,
+    [...asking, cell * LAT_SHARE, cell],
   );
-  const pins = all<EventSummary>(db, `${SUMMARY} WHERE is_platinum = 1 AND ${where} ORDER BY event.id`, [...area, ...values]);
-  return { clusters, pins, truncated: false };
+  const pins = all<EventSummary>(db, `${SUMMARY} WHERE is_platinum = 1 AND ${once} ORDER BY event.id`, asking);
+  return { clusters: clusters.slice(0, MAX_CLUSTERS), pins, truncated: clusters.length > MAX_CLUSTERS };
 }

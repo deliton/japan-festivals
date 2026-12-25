@@ -15,7 +15,6 @@
     "test:data": "python3 -m unittest discover -s scripts/data/tests -t scripts/data",
     "bench": "vitest run --config bench/vitest.config.ts",
     "test:http": "npm run build && vitest run --config tests/http/vitest.config.ts",
-    "data:release": "python3 scripts/data/release.py",
     "data:build": "python3 scripts/data/build.py",
     "bench:history": "PYTHONPATH=scripts/data python3 bench/history.py"
   },

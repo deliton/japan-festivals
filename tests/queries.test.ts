@@ -5,7 +5,7 @@ import { areas } from "@/lib/areas";
 import { listCredits, listSources } from "@/lib/credits";
 import { countDays } from "@/lib/days";
 import { distanceKm } from "@/lib/geo";
-import { mapEvents, wholeCells } from "@/lib/map";
+import { mapEvents, tooWide, wholeCells } from "@/lib/map";
 import { countEvents, eventDetail, indexableEvents, isIndexable, listEvents } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
 import { score } from "@/lib/ranking";
@@ -16,6 +16,13 @@ import { makeVersions } from "./versions";
 import { expectFound, expectSearchLikeScan } from "./expectations";
 
 const db = openDatabase("db/yoibi.sqlite");
+
+function severalYears() {
+  const copy = makeVersions().copy(1);
+  copy.exec(`INSERT INTO occurrence SELECT id + 10, event_id, year + 1, replace(start_date, '2027', '2028'), replace(end_date, '2027', '2028'), month,
+    state, NULL, NULL, checked_on FROM occurrence WHERE year = 2027`);
+  return copy;
+}
 const TARUMI = { lat: 34.63, lon: 135.054 };
 const named = (query: string) => listEvents(db, { query }).items;
 
@@ -96,7 +103,7 @@ describe("ranking", () => {
     expect(items).toHaveLength(26);
     expect(items.find((event) => event.name_ja === "塩屋 盆踊り")).toMatchObject({ near_index: 1 });
     expect(items.find((event) => event.name_ja === "真陽盆おどり大会")).toMatchObject({ near_index: 0 });
-    const event = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027, start_date: today } as const;
+    const event = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027, start_date: today, end_date: today } as const;
     expect(score(event, today, [0]) - score(event, today, [1000, 0])).toBeCloseTo(7);
   });
 
@@ -106,19 +113,28 @@ describe("ranking", () => {
     const { items, folded, total } = rankEvents(crowded, {}, { ...all, sort: "best", fold: true });
     const neighbours = items.filter((event) => event.scale === "neighbourhood");
     expect(neighbours).toHaveLength(3);
-    expect(folded).toEqual([{ date: "2027-10-09", total: total - items.length, after: neighbours[2]!.id }]);
+    expect(folded).toEqual([{ date: "2027-10-09", total: total - items.length, after: neighbours[2]!.occurrence_id }]);
     const first = rankEvents(crowded, {}, { today, sort: "best", fold: true, limit: 1 });
     expect(first).toMatchObject({ total: 26, next: 1, folded: [] });
   });
 
   it("scores the worked example of the design brief", () => {
-    const base = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027 } as EventSummary;
+    const base = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027, end_date: "2027-10-10" } as EventSummary;
     const at = (change: Partial<EventSummary>, km: number) => score({ ...base, ...change }, "2027-10-05", [km]);
     expect(at({ start_date: "2027-10-10", scale: "regional" }, 6)).toBeCloseTo(76.5, 0);
     expect(at({ start_date: "2027-10-08" }, 1)).toBeCloseTo(75.8, 1);
     expect(at({ start_date: "2027-10-09", state: "uncertain" }, 2)).toBeCloseTo(68.1, 0);
     expect(at({ start_date: "2027-10-09", state: "cancelled" }, 0)).toBe(0);
     expect(score({ ...base, start_date: "2027-10-09", is_platinum: 1 }, "2027-10-05", [999, 187])).toBeCloseTo(70.8, 0);
+  });
+});
+
+describe("ranking of what is over", () => {
+  it("gives nothing for the date once a festival has ended", () => {
+    const event = { is_platinum: 0, scale: "neighbourhood", state: "expected", month: 10, year: 2027, start_date: "2027-10-09", end_date: "2027-10-10" } as const;
+    expect(score(event, "2027-10-10", []) - score(event, "2027-10-11", [])).toBeCloseTo(35);
+    const month = { ...event, start_date: null, end_date: null };
+    expect(score(month, "2027-10-31", []) - score(month, "2027-11-01", [])).toBeCloseTo(35);
   });
 });
 
@@ -148,6 +164,7 @@ describe("areas", () => {
   it("counts the wards inside their city", () => {
     const wards = hyogo.municipalities.filter((item) => item.parent === "28100");
     expect(city("28100").events).toBe(26);
+    expect(city("28100")).toMatchObject({ lat: expect.closeTo(34.68, 1), lon: expect.closeTo(135.15, 1) });
     expect(wards.reduce((sum, ward) => sum + ward.events, 0)).toBe(26);
     expect(hyogo.months.reduce((sum, count) => sum + count, 0)).toBe(26);
     expect(listEvents(db, { city: "28100" }, 100).items).toHaveLength(26);
@@ -203,6 +220,21 @@ describe("map", () => {
     expect(cells.west <= west && cells.south <= south && cells.east >= east && cells.north >= north).toBe(true);
   });
 
+  it("shows a festival once, however many years it has", () => {
+    const years = severalYears();
+    const once = listEvents(db, {}, 100).items.filter((event) => event.lat !== null).length;
+    expect(mapEvents(years, japan, 5, {}).clusters.reduce((sum, cluster) => sum + cluster.total, 0)).toBe(once);
+    const pins = mapEvents(years, japan, 14, { from: "2027-01-01" }).pins;
+    expect(pins).toHaveLength(once);
+    expect(new Set(pins.map((event) => event.year))).toEqual(new Set([2027]));
+  });
+
+  it("refuses an area far larger than a screen", () => {
+    expect(tooWide(japan, 7)).toBe(false);
+    expect(tooWide(japan, 10)).toBe(true);
+    expect(tooWide({ west: 135, south: 34.6, east: 135.2, north: 34.8 }, 14)).toBe(false);
+  });
+
   it("returns single events when zoomed in", () => {
     const { lat, lon } = named("塩屋 盆踊り")[0]! as { lat: number; lon: number };
     const { clusters, pins } = mapEvents(db, { west: lon - 0.005, south: lat - 0.005, east: lon + 0.005, north: lat + 0.005 }, 16, {});
@@ -221,6 +253,13 @@ describe("detail", () => {
     expect(detail.sources).toMatchObject([{ terms: "CC-BY-4.0" }]);
     expect(detail.texts).toEqual([]);
     expect(eventDetail(db, 1, "2027-01-01")).toBeNull();
+  });
+
+  it("shows the next year of a festival, or the latest when all are over", () => {
+    const years = severalYears();
+    const { id } = named("蓮池盆おどり大会")[0]!;
+    const shown = (today: string) => eventDetail(years, id, today)!.event.year;
+    expect([shown("2027-01-01"), shown("2027-08-29"), shown("2027-08-30"), shown("2029-01-01")]).toEqual([2027, 2027, 2028, 2028]);
   });
 
   it("gives each image its kind, author and licence, and none where there is none", () => {

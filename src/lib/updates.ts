@@ -18,12 +18,13 @@ export interface Manifest {
 
 export type UpdatePlan =
   | { action: "none" }
+  | { action: "app_update_needed" }
   | { action: "delta"; files: Manifest["deltas"] }
   | { action: "full"; file: Manifest["full"] };
 
 export function planUpdate(manifest: Manifest, held: { content_sha256: string; schema_version: number }): UpdatePlan {
   const { full, deltas, content_sha256 } = manifest;
-  if (held.schema_version !== manifest.schema_version) return { action: "full", file: full };
+  if (held.schema_version !== manifest.schema_version) return { action: "app_update_needed" };
   if (held.content_sha256 === content_sha256) return { action: "none" };
   const files: Manifest["deltas"] = [];
   let at = held.content_sha256;

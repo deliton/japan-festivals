@@ -65,14 +65,14 @@ function foldDays(rows: Placed[]): { kept: Placed[]; folded: Folded[] } {
   const days = new Map<string, { shown: number; after: number; total: number }>();
   const kept = rows.filter(({ row }) => {
     if (row.scale !== "neighbourhood" || row.is_platinum || !row.start_date) return true;
-    const day = days.get(row.start_date) ?? { shown: 0, after: row.id, total: 0 };
+    const day = days.get(row.start_date) ?? { shown: 0, after: row.occurrence_id, total: 0 };
     days.set(row.start_date, day);
     if (day.shown === SHOWN_PER_DAY) {
       day.total += 1;
       return false;
     }
     day.shown += 1;
-    day.after = row.id;
+    day.after = row.occurrence_id;
     return true;
   });
   const folded = [...days].filter(([, day]) => day.total > 0).map(([date, { total, after }]) => ({ date, total, after }));
@@ -94,7 +94,7 @@ export function rankEvents(db: DatabaseSync, filters: Filters, { sort, today, fo
   const { sql, values } = clauseOf(db, filters);
   const candidates = all<Candidate>(
     db,
-    `SELECT event.id, occurrence.id AS occurrence_id, state, scale, is_platinum, start_date, month, year, lat, lon
+    `SELECT event.id, occurrence.id AS occurrence_id, state, scale, is_platinum, start_date, end_date, month, year, lat, lon
      FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id WHERE ${sql.join(" AND ")}`,
     values,
   );
@@ -104,7 +104,7 @@ export function rankEvents(db: DatabaseSync, filters: Filters, { sort, today, fo
     .sort((a, b) => ORDER[sort](a, b) || a.row.occurrence_id - b.row.occurrence_id);
   const { kept, folded } = fold ? foldDays(rows) : { kept: rows, folded: [] };
   const page = kept.slice(offset, offset + limit);
-  const shown = new Set(page.map(({ row }) => row.id));
+  const shown = new Set(page.map(({ row }) => row.occurrence_id));
   return {
     items: summaries(db, page),
     total: rows.length,

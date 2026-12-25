@@ -49,9 +49,8 @@ def make(folder: Path) -> None:
     for version, content in enumerate((catalog, second(catalog), third(catalog)), start=1):
         databases.append(folder / f"v{version}.sqlite")
         build_db.build(content, reference, databases[-1])
-    for old, new in pairwise(databases):
-        delta.write_delta(old, new, folder / "deltas")
-    manifest = delta.manifest_of(databases[-1], folder / "deltas", folder / "data") | {"base_url": "/data/"}
+    steps = [delta.write_delta(old, new, folder / "deltas") for old, new in pairwise(databases)]
+    manifest = delta.manifest_of(databases[-1], steps, folder / "data") | {"base_url": "/data/"}
     (folder / "data" / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
 
 

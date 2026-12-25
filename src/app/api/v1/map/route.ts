@@ -1,6 +1,6 @@
 import { database } from "@/lib/db";
 import type { Bounds } from "@/lib/geo";
-import { mapEvents } from "@/lib/map";
+import { mapEvents, tooWide } from "@/lib/map";
 import { answer, FILTER_NAMES, integer, type Params, RequestError, upcoming } from "@/lib/request";
 
 const KNOWN = [...FILTER_NAMES, "bbox", "zoom"];
@@ -16,7 +16,9 @@ function bounds(params: Params): Bounds {
 }
 
 export function GET(request: Request): Response {
-  return answer(request, KNOWN, (params, today) =>
-    mapEvents(database(), bounds(params), integer(params, "zoom", 0, 20), upcoming(params, today)),
-  );
+  return answer(request, KNOWN, (params, today) => {
+    const [area, zoom] = [bounds(params), integer(params, "zoom", 0, 20)];
+    if (tooWide(area, zoom)) throw new RequestError("bad_parameter", "bbox is too large for this zoom", "bbox");
+    return mapEvents(database(), area, zoom, upcoming(params, today));
+  });
 }

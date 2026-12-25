@@ -5,9 +5,10 @@ import gzip
 import hashlib
 import json
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 
-from build_db import CONTENT_TABLES
+from build_db import CONTENT_TABLES, hashed_columns
 
 FORMAT = 2
 KEEP_DELTAS = 24
@@ -15,8 +16,8 @@ MAX_CHAIN_SHARE = 0.3
 SHORT = 12
 
 
-def open_read(path: Path) -> sqlite3.Connection:
-    return sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+def open_read(path: Path) -> closing[sqlite3.Connection]:
+    return closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True))
 
 
 def meta(connection: sqlite3.Connection) -> dict[str, str]:
@@ -29,6 +30,11 @@ def rows_of(connection: sqlite3.Connection, table: str) -> tuple[list[str], dict
     return columns, {row[0]: list(row) for row in rows}
 
 
+def seen_rows(connection: sqlite3.Connection, table: str) -> dict:
+    columns = hashed_columns(connection, table)
+    return {row[0]: row for row in connection.execute(f"SELECT {', '.join(columns)} FROM {table}")}
+
+
 def portable(row: list) -> list:
     return [{"base64": base64.b64encode(value).decode()} if isinstance(value, bytes) else value for value in row]
 
@@ -39,10 +45,10 @@ def difference(old: sqlite3.Connection, new: sqlite3.Connection) -> dict:
         raise ValueError("a schema change needs a full download")
     tables = {}
     for table in CONTENT_TABLES:
-        columns, old_rows = rows_of(old, table)
-        _, new_rows = rows_of(new, table)
-        upsert = [portable(row) for key, row in new_rows.items() if old_rows.get(key) != row]
-        delete = [key for key in old_rows if key not in new_rows]
+        old_rows, new_rows = seen_rows(old, table), seen_rows(new, table)
+        columns, whole = rows_of(new, table)
+        upsert = [portable(row) for key, row in whole.items() if old_rows.get(key) != new_rows[key]]
+        delete = sorted(key for key in old_rows if key not in new_rows)
         if upsert or delete:
             tables[table] = {"columns": columns, "upsert": upsert, "delete": delete}
     return {
@@ -79,21 +85,29 @@ def write_delta(old: Path, new: Path, folder: Path) -> Path | None:
     return path
 
 
-def chain(folder: Path, target: str, schema_version: int) -> list[dict]:
-    arriving = {}
-    for path in sorted(folder.glob("delta-*.json.gz")):
+def readable_steps(files: list[Path], schema_version: int) -> list[dict]:
+    steps = []
+    for path in files:
         change = unpack(path)
-        if change["format"] == FORMAT and change["schema_version"] == schema_version:
-            arriving.setdefault(change["to"], {"from": change["from"], "to": change["to"], "path": path})
-    steps: list[dict] = []
-    while target in arriving and len(steps) < KEEP_DELTAS:
-        step = arriving.pop(target)
-        steps.append(step)
-        target = step["from"]
-    return steps[::-1]
+        if (change["format"], change["schema_version"]) == (FORMAT, schema_version):
+            steps.append({"from": change["from"], "to": change["to"], "path": path})
+    return steps
 
 
-def manifest_of(database: Path, deltas: Path, files: Path) -> dict:
+def steps_to(files: list[Path], target: str, schema_version: int) -> list[dict]:
+    steps = readable_steps(files, schema_version)
+    reached, waiting, kept = {target}, [target], []
+    while waiting and len(kept) < KEEP_DELTAS:
+        state = waiting.pop(0)
+        for step in steps:
+            if step["to"] == state and step["from"] not in reached:
+                reached.add(step["from"])
+                waiting.append(step["from"])
+                kept.append(step)
+    return kept[:KEEP_DELTAS][::-1]
+
+
+def manifest_of(database: Path, deltas: list[Path], files: Path) -> dict:
     with open_read(database) as connection:
         info = meta(connection)
         events = connection.execute("SELECT count(*) FROM event").fetchone()[0]
@@ -101,7 +115,7 @@ def manifest_of(database: Path, deltas: Path, files: Path) -> dict:
     content = pack(database.read_bytes())
     full = files / f"yoibi-{hashlib.sha256(content).hexdigest()[:SHORT]}.sqlite.gz"
     full.write_bytes(content)
-    steps = chain(deltas, info["content_sha256"], int(info["schema_version"]))
+    steps = steps_to(deltas, info["content_sha256"], int(info["schema_version"]))
     for step in steps:
         (files / step["path"].name).write_bytes(step["path"].read_bytes())
     return {

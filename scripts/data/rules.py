@@ -103,7 +103,7 @@ CODES: dict[str, Callable[..., Rule]] = {
     "SD": lambda first, last: Rule("sports_day", month=10, first_offset=first, length=last - first + 1),
     "UMA": lambda month: Rule("first_horse_day", month=month),
     "SETSU": lambda: Rule("setsubun", month=2),
-    "M": lambda month: Rule("month_only", month=month),
+    "M": lambda month=None: Rule("month_only", month=month),
 }
 
 
@@ -113,4 +113,4 @@ def parse(code: str) -> Rule | None:
     name, *numbers = code.split(":")
     if name not in CODES:
         raise ValueError(f"unknown rule {code}")
-    return CODES[name](*(int(number) for number in numbers))
+    return CODES[name](*(int(number) for number in numbers if number))

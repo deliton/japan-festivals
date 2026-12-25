@@ -37,10 +37,12 @@ export function readDelta(content: Uint8Array, sha256: string): Delta {
   return JSON.parse(gunzipSync(content).toString("utf8")) as Delta;
 }
 
+const columnsOf = (db: DatabaseSync, table: string) => all<{ name: string; type: string }>(db, `PRAGMA table_info(${table})`);
+
 export function contentHash(db: DatabaseSync): string {
   const digest = createHash("sha256");
   for (const table of TABLES) {
-    const columns = all<{ name: string }>(db, `PRAGMA table_info(${table})`).map(({ name }) => name);
+    const columns = columnsOf(db, table).filter(({ type }) => type !== "BLOB").map(({ name }) => name);
     digest.update(`${table}\n`);
     const fields = columns.map((name) => `CASE typeof(${name}) WHEN 'real' THEN printf('%.6f', ${name}) ELSE quote(${name}) END`).join(` || char(31) || `);
     for (const row of db.prepare(`SELECT ${fields} AS line FROM ${table} ORDER BY ${columns[0]}`).iterate()) {
@@ -97,7 +99,7 @@ function cell(value: Cell): SQLInputValue {
 }
 
 function changeTable(db: DatabaseSync, table: string, change: TableChange): void {
-  const columns = all<{ name: string }>(db, `PRAGMA table_info(${table})`).map(({ name }) => name);
+  const columns = columnsOf(db, table).map(({ name }) => name);
   if (columns.join() !== change.columns.join()) throw new Error(`The delta does not fit table ${table}`);
   const remove = db.prepare(`DELETE FROM ${table} WHERE ${columns[0]} = ?`);
   for (const key of change.delete) remove.run(key);

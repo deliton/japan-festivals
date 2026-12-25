@@ -46,6 +46,7 @@ it("serves the map area", async () => {
   const country = await json("/api/v1/map?bbox=122,24,154,46&zoom=5&from=2027-07-01&to=2027-08-31");
   expect(country.clusters.length).toBeLessThanOrEqual(60);
   expect(country.clusters[0].total).toBeGreaterThan(5);
+  expect((await get("/api/v1/map?bbox=122,24,154,46&zoom=14")).status).toBe(400);
   const street = await json("/api/v1/map?bbox=135.05,34.61,135.1,34.65&zoom=15&from=2027-01-01");
   expect(street.pins.length).toBeGreaterThan(0);
 });

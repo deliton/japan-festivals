@@ -69,6 +69,7 @@ CREATE TABLE event_text (
   lang TEXT NOT NULL CHECK (lang IN ('ja', 'en')),
   history_subject TEXT CHECK (history_subject IN ('festival', 'place')),
   content BLOB NOT NULL,
+  content_sha256 TEXT NOT NULL,
   origin TEXT NOT NULL CHECK (origin IN ('own', 'adapted', 'copied')),
   source_name TEXT,
   source_url TEXT,
@@ -197,6 +198,7 @@ CREATE INDEX occurrence_month ON occurrence (year, month) WHERE start_date IS NU
 CREATE INDEX past_date_event ON past_date (event_id);
 CREATE INDEX event_source_event ON event_source (event_id);
 CREATE INDEX event_image_event ON event_image (event_id);
+CREATE INDEX event_image_image ON event_image (image_id);
 CREATE INDEX event_fact_event ON event_fact (event_id);
 CREATE INDEX municipality_parent ON municipality (parent_code) WHERE parent_code IS NOT NULL;
 CREATE INDEX place_municipality ON place (municipality_code);

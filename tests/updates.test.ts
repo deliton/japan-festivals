@@ -26,9 +26,12 @@ describe("update plan", () => {
   it("falls back to the whole file", () => {
     const whole = { action: "full", file: manifest.full };
     expect(planUpdate({ ...roomy, deltas: roomy.deltas.slice(1) }, holding(hash(1)))).toEqual(whole);
-    expect(planUpdate(roomy, holding(hash(3), 1))).toEqual(whole);
     expect(planUpdate(roomy, holding("unknown"))).toEqual(whole);
     expect(planUpdate({ ...roomy, max_chain_share: 0.000001 }, holding(hash(1)))).toEqual(whole);
+  });
+
+  it("downloads nothing for an app that knows another schema", () => {
+    expect(planUpdate(roomy, holding(hash(1), 1))).toEqual({ action: "app_update_needed" });
   });
 
   it("does not run in circles on a broken chain", () => {

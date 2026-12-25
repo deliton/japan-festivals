@@ -39,14 +39,14 @@ describe.skipIf(!existsSync(FILE))("the full edition", () => {
     const [day] = folded;
     expect(day!.total).toBeGreaterThan(20);
     expect(items.filter((event) => event.scale === "neighbourhood" && event.start_date === day!.date)).toHaveLength(3);
-    expect(items.some((event) => event.id === day!.after)).toBe(true);
+    expect(items.some((event) => event.occurrence_id === day!.after)).toBe(true);
   });
 
   it("finds what is near and what is on the map", () => {
     const near = rankEvents(db, { near: { places: [{ lat: 34.649, lon: 134.993 }], radiusKm: 5 } }, { today: "2027-01-01", sort: "distance", limit: 1000 });
     expect(near.total).toBeGreaterThan(50);
     const { clusters, pins } = mapEvents(db, { west: 122, south: 24, east: 154, north: 46 }, 5, {});
-    expect(clusters.reduce((sum, cluster) => sum + cluster.total, 0) + pins.length).toBe(423);
+    expect(clusters.reduce((sum, cluster) => sum + cluster.total, 0) + pins.length).toBe(422);
   });
 
   it("gives the rule, the past dates, the sources and the texts of one event", () => {

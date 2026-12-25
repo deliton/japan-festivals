@@ -12,13 +12,12 @@ The source of truth is a readable JSON file per municipality, in `data/`. The SQ
 | --- | --- | --- |
 | `data/catalog/28/28106.json` | Places and festivals of one municipality | yes |
 | `data/media/` | Photos (links and licences) and texts, by municipality | yes |
-| `data/deltas/` | Small update files, one per release | yes |
 | `db/yoibi.sqlite` | The database that the site reads and the app ships with | no, built |
 | `public/data/` | Manifest, whole database and deltas, for the app to download | no, built |
 
 There are two editions. The open one is this repository: festivals known only from openly licensed pages. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
 
-Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 50 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
+Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 41 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
 
 ## Getting started
 
@@ -34,7 +33,6 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run data:build` | Builds the database and the files for the app. `dev`, `build` and `test` run it first |
-| `npm run data:release` | Writes the update file from `origin/main` to the current data. Run it last in a pull request that changes `data/` |
 | `npm test` | Unit tests for queries, search, texts and updates |
 | `npm run test:http` | Builds the site, starts it and tests pages and API over HTTP |
 | `npm run test:data` | Python tests for rules, catalogue, database and update files |
@@ -44,7 +42,7 @@ npm run dev
 ## Layout
 
 ```
-data/            Catalogue, media, reference data and update files
+data/            Catalogue, media and reference data
 scripts/data/    Rules, geocoding, database build, update files
 src/app/         Pages and API routes
 src/lib/         Queries, search, texts, update planning, delta reference code
@@ -61,6 +59,7 @@ All are optional. See `.env.example`.
 | `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps |
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
+| `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |
 | `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent |
 
 ## API
@@ -112,9 +111,11 @@ No image file is in this repository: the pages load them from Wikimedia Commons.
 
 1. The app ships with the database and copies it to a writable folder.
 2. It reads `/data/manifest.json`. A state of the data is named by the hash of its rows, not by a number.
-3. `src/lib/updates.ts` says what to do: nothing, a chain of deltas, or the whole file. The whole file comes when the schema changed, when no chain starts at what the app holds, or when the chain would weigh more than 30% of it. The last 24 deltas are kept.
+3. `src/lib/updates.ts` says what to do: nothing, a chain of deltas, or the whole file. The whole file comes when no chain starts at what the app holds, or when the chain would weigh more than 30% of it. When the schema changed, there is nothing to download: the next version of the app brings its own database.
 4. It checks the SHA-256 of what it downloaded, applies a delta in one transaction, and compares the hash of the rows with the published one. Any mismatch rolls back.
 5. Without a connection it keeps what it has.
+
+Nobody writes the deltas by hand. Each build compares its database with the one that is live, writes the step between the two and carries over the earlier ones, up to 24. So every state that was ever published has a way forward, also when two pull requests merged at the same time or a change was undone. If the live files cannot be read, or do not match their checksums, the build stops instead of publishing without them.
 
 `src/lib/delta.ts` is the reference for the Swift version. Things the user saves belong in another file.
 

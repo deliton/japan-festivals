@@ -12,7 +12,7 @@ export function GET(request: Request): Response {
       sort: choice(params, "sort", ["date", "best", "distance"]) ?? (wanted.near ? "best" : "date"),
       fold: choice(params, "fold", ["0", "1"]) === "1",
       limit: integer(params, "limit", 1, 100, 24),
-      offset: integer(params, "offset", 0, 10_000, 0),
+      offset: integer(params, "offset", 0, 100_000, 0),
     });
   });
 }

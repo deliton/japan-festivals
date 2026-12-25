@@ -98,7 +98,7 @@ class History:
         packed = self.binary / "yoibi.sqlite.gz"
         packed.write_bytes(delta.pack(database.read_bytes()))
         write_sources(self.readable, catalog, towns)
-        change = delta.write_delta(self.previous, database, self.readable / "deltas") if self.previous else None
+        change = delta.write_delta(self.previous, database, self.work / "deltas") if self.previous else None
         self.previous = database
         return {
             "change": what,
@@ -114,7 +114,7 @@ class History:
         folder = ROOT / "bench" / "out"
         folder.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(first, folder / f"synthetic-{count}.sqlite")
-        change = next((self.readable / "deltas").glob("*.gz"))
+        change = next((self.work / "deltas").glob("*.gz"))
         shutil.copyfile(change, folder / f"delta-{count}.json.gz")
 
 

@@ -29,6 +29,7 @@ CONTENT_TABLES = (
     "platinum_criterion",
 )
 IMAGE_KINDS = ("event", "organiser", "visitor", "place", "illustration")
+NEEDED_TO_SHOW = ("clearance", "cleared_on", "looked_on")
 IMAGE_FIELDS = (
     "id",
     "kind",
@@ -140,19 +141,24 @@ def rule_row(event: dict) -> dict:
     }
 
 
-def packed(text: dict) -> bytes:
-    content = json.dumps({key: text.get(key) for key in ("about", "history")}, ensure_ascii=False)
+def written(text: dict) -> bytes:
+    return json.dumps({key: text.get(key) for key in ("about", "history")}, ensure_ascii=False).encode()
+
+
+def packed(content: bytes) -> bytes:
     compressor = zlib.compressobj(9, zlib.DEFLATED, -15, 9)
-    return compressor.compress(content.encode()) + compressor.flush()
+    return compressor.compress(content) + compressor.flush()
 
 
 def text_row(event: dict, index: int, text: dict) -> dict:
+    content = written(text)
     return {
         "id": event["id"] * 100 + index,
         "event_id": event["id"],
         "lang": text["lang"],
         "history_subject": text["history_subject"],
-        "content": packed(text),
+        "content": packed(content),
+        "content_sha256": hashlib.sha256(content).hexdigest(),
         "origin": text["origin"],
         "source_name": text.get("source_name"),
         "source_url": text.get("source_url"),
@@ -234,7 +240,7 @@ def image_row(image: dict) -> dict:
 
 def image_rows(catalog: dict) -> tuple[list[dict], list[dict]]:
     cleared = sorted(
-        (image for image in catalog["images"] if image["clearance"] and image.get("looked_on")),
+        (image for image in catalog["images"] if all(image.get(field) for field in NEEDED_TO_SHOW)),
         key=lambda image: (IMAGE_KINDS.index(image["kind"]), image["id"]),
     )
     of_event, of_place = defaultdict(set), defaultdict(set)
@@ -283,10 +289,14 @@ def bodies_of(events: list[dict]) -> dict[int, str]:
     }
 
 
+def hashed_columns(connection: sqlite3.Connection, table: str) -> list[str]:
+    return [row[1] for row in connection.execute(f"PRAGMA table_info({table})") if row[2] != "BLOB"]
+
+
 def content_hash(connection: sqlite3.Connection) -> str:
     digest = hashlib.sha256()
     for table in CONTENT_TABLES:
-        columns = [row[1] for row in connection.execute(f"PRAGMA table_info({table})")]
+        columns = hashed_columns(connection, table)
         digest.update(f"{table}\n".encode())
         fields = ", ".join(
             f"CASE typeof({name}) WHEN 'real' THEN printf('%.6f', {name}) ELSE quote({name}) END" for name in columns
@@ -343,9 +353,7 @@ def build(catalog: dict, reference: dict, database: Path, with_body: bool = Fals
 
 def load(name: str = "open", root: Path = ROOT) -> tuple[dict, dict]:
     data = edition("open", root).data
-    catalog = tree.read_tree(data)
-    if name == "full":
-        catalog = tree.merged(catalog, tree.read_tree(edition("full", root).data))
+    catalog = tree.read_tree(*dict.fromkeys((data, edition(name, root).data)))
     sources = [
         {"id": key, **{field: value[field] for field in ("name_ja", "name_en", "terms", "attribution")}}
         for key, value in tree.read_json(data / "sources.json").items()

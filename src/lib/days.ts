@@ -62,7 +62,7 @@ export function countDays(db: DatabaseSync, filters: Filters & { from: string; t
       day.uncertain += Number(row.state === "uncertain");
     });
   }
-  for (const row of rowsOf(db, { ...filters, near: undefined, platinum: true })) each(row, (day) => (day.platinum += 1));
+  for (const row of rowsOf(db, { ...filters, near: undefined, city: undefined, prefecture: undefined, scales: undefined, platinum: true })) each(row, (day) => (day.platinum += 1));
   return {
     days: [...days.values()].sort((a, b) => a.date.localeCompare(b.date)),
     undated: [...undated].map(([month, total]) => ({ month, total })).sort((a, b) => a.month.localeCompare(b.month)),

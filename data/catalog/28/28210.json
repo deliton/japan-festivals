@@ -290,23 +290,6 @@
    "wikidata": null
   },
   {
-   "id": 282100019,
-   "registry": null,
-   "name_ja": "上西条八幡神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "28210",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 34.773643,
-   "lon": 134.87715,
-   "precision": "town_group",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 282100020,
    "registry": null,
    "name_ja": "稲根神社",
@@ -2058,47 +2041,6 @@
      "year": 2027,
      "start": "2027-10-10",
      "end": "2027-10-11",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-toban.htm",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 282100034,
-   "place": 282100019,
-   "name_ja": "上西条八幡神社 秋祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "秋祭り",
-   "title_en": "Autumn Festival",
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "futon_daiko",
-   "rule": "SATSUN:10:2",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-09",
-     "end": "2027-10-10",
      "month": 10,
      "state": "uncertain",
      "alternative_start": null,

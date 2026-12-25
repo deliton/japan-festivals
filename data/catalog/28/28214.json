@@ -455,7 +455,7 @@
    "motif": "danjiri",
    "rule": "NEAR:10:14:6:-1:0",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -504,6 +504,11 @@
     {
      "source": "nakayamadera-danjiri",
      "url": "https://ndps.stars.ne.jp/event/festival2019/neighbor.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takarazuka-shrine",
+     "url": "https://takarazuka-jinja.org/event.html",
      "checked_on": "2026-12-25"
     }
    ]

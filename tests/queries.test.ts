@@ -178,6 +178,8 @@ describe("search field", () => {
     expect(suggest(db, "長田", "2027-01-01").areas.map((area) => area.code)).toEqual(["28106"]);
     expect(suggest(db, "kobe", "2027-01-01").areas[0]).toMatchObject({ code: "28100", events: 26 });
     expect(suggest(db, "ルミナリエ", "2028-01-01").events.map((event) => event.name_ja)).toEqual(["第32回 神戸ルミナリエ"]);
+    const past = suggest(severalYears(), "ルミナリエ", "2030-01-01").events;
+    expect(past.map((event) => event.year)).toEqual([2028]);
   });
 });
 

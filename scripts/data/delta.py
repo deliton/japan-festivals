@@ -24,6 +24,10 @@ def meta(connection: sqlite3.Connection) -> dict[str, str]:
     return dict(connection.execute("SELECT key, value FROM meta"))
 
 
+def definition(connection: sqlite3.Connection) -> list[tuple]:
+    return connection.execute("SELECT name, sql FROM sqlite_master ORDER BY name").fetchall()
+
+
 def rows_of(connection: sqlite3.Connection, table: str) -> tuple[list[str], dict]:
     columns = [row[1] for row in connection.execute(f"PRAGMA table_info({table})")]
     rows = connection.execute(f"SELECT * FROM {table} ORDER BY {columns[0]}")

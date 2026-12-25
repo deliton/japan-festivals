@@ -1,4 +1,6 @@
 import copy
+import gzip
+import hashlib
 import json
 import shutil
 import sqlite3
@@ -144,6 +146,14 @@ class OpenEditionTests(unittest.TestCase):
                 self.assertEqual(build_db.content_hash(old), build_db.content_hash(new))
                 self.assertEqual(delta.difference(old, new)["tables"], {})
 
+    def test_editions_of_a_year_are_numbered_by_date(self):
+        event = copy.deepcopy(self.catalog["events"][0])
+        first = event["occurrences"][0] | {"start": "2027-05-05", "end": "2027-05-05", "month": 5}
+        later = first | {"start": "2027-11-20", "end": "2027-11-20", "month": 11}
+        rows = build_db.occurrence_rows(event | {"occurrences": [later, first]})
+        self.assertEqual([row["start_date"] for row in rows], ["2027-05-05", "2027-11-20"])
+        self.assertLess(rows[0]["id"], rows[1]["id"])
+
     def test_search_tokens(self):
         for case in json.loads((ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
             self.assertEqual(tokens(case["text"]), case["tokens"])
@@ -177,7 +187,11 @@ class TreeTests(unittest.TestCase):
             tree.write_json(tree.town_file(data, "media/texts", "28106"), {"5": []})
             with self.assertRaisesRegex(ValueError, "unknown events"):
                 tree.read_tree(data)
-            tree.write_json(tree.town_file(data, "media/texts", "28106"), {})
+            tree.write_json(tree.town_file(data, "media/texts", "28107"), {"5": []})
+            with self.assertRaisesRegex(ValueError, "two files"):
+                tree.read_tree(data)
+            for town in ("28106", "28107"):
+                tree.write_json(tree.town_file(data, "media/texts", town), {})
             town = tree.town_files(data, "catalog")[0]
             tree.town_file(data, "catalog", "28111").write_text(town.read_text("utf-8"), "utf-8")
             with self.assertRaisesRegex(ValueError, "used twice"):
@@ -258,6 +272,19 @@ class PublishedTests(unittest.TestCase):
 
     def test_another_schema_starts_again(self):
         manifest = self.publish("2027-01-01") | {"schema_version": 1}
+        self.site[f"{self.SITE}/data/manifest.json"] = json.dumps(manifest).encode()
+        self.assertEqual(self.publish("2027-01-02")["deltas"], [])
+
+    def test_changed_tables_under_the_same_schema_need_the_whole_file(self):
+        manifest = self.publish("2027-01-01")
+        whole = f"{self.SITE}/data/{manifest['full']['file']}"
+        old = self.folder / "old.sqlite"
+        old.write_bytes(gzip.decompress(self.site[whole]))
+        with closing(sqlite3.connect(old)) as connection:
+            connection.execute("CREATE INDEX extra ON event (scale)")
+            connection.commit()
+        self.site[whole] = delta.pack(old.read_bytes())
+        manifest["full"]["sha256"] = hashlib.sha256(self.site[whole]).hexdigest()
         self.site[f"{self.SITE}/data/manifest.json"] = json.dumps(manifest).encode()
         self.assertEqual(self.publish("2027-01-02")["deltas"], [])
 

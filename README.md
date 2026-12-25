@@ -52,7 +52,7 @@ bench/           Measurements
 
 ## Settings
 
-All are optional. See `.env.example`.
+All are optional. See `.env.example`. The Python build reads the environment only, not `.env.local`.
 
 | Variable | Use |
 | --- | --- |
@@ -112,10 +112,12 @@ No image file is in this repository: the pages load them from Wikimedia Commons.
 1. The app ships with the database and copies it to a writable folder.
 2. It reads `/data/manifest.json`. A state of the data is named by the hash of its rows, not by a number.
 3. `src/lib/updates.ts` says what to do: nothing, a chain of deltas, or the whole file. The whole file comes when no chain starts at what the app holds, or when the chain would weigh more than 30% of it. When the schema changed, there is nothing to download: the next version of the app brings its own database.
-4. It checks the SHA-256 of what it downloaded, applies a delta in one transaction, and compares the hash of the rows with the published one. Any mismatch rolls back.
+4. It checks the SHA-256 of what it downloaded, applies a delta in one transaction, and compares the hash of the rows with the published one. Any mismatch rolls back, and after a delta that failed the app takes the whole file (`deltaFailed` in `planUpdate`).
 5. Without a connection it keeps what it has.
 
-Nobody writes the deltas by hand. Each build compares its database with the one that is live, writes the step between the two and carries over the earlier ones, up to 24. So every state that was ever published has a way forward, also when two pull requests merged at the same time or a change was undone. If the live files cannot be read, or do not match their checksums, the build stops instead of publishing without them.
+Nobody writes the deltas by hand. Each build compares its database with the one that is live, writes the step between the two and carries over the earlier ones, up to 24. So a phone that skipped releases has a way forward, also after a change was undone or when two pull requests merged in any order. A phone without a way takes the whole file: that happens when two builds ran at the same time and one replaced the other, and when the tables themselves changed.
+
+If the live files cannot be read, or do not match their checksums, the build stops instead of publishing without the deltas. If they are damaged for good, one build without `YOIBI_PUBLISHED_URL` starts again, and phones take the whole file once.
 
 `src/lib/delta.ts` is the reference for the Swift version. Things the user saves belong in another file.
 
@@ -125,7 +127,7 @@ SQLite's own tokenizers do not split Japanese, and iOS does not let an app count
 
 ## Measurements
 
-Synthetic festivals with about 3 KB of text each, spread over all Japan; a release changes 500 dates. `npm run bench:history` and `npm run bench` repeat it, results in `bench/`.
+Synthetic festivals with about 3 KB of text each, spread over all Japan; a release changes 500 dates. `npm run bench:history` and `npm run bench` repeat it. Results are in `bench/`; the time to apply an update file is only printed.
 
 | | 8,500 festivals | 28,000 festivals |
 | --- | --- | --- |
@@ -143,14 +145,15 @@ Typical times (median) on the machine that ran the bench, Node 22:
 
 | Query | 8,500 | 28,000 |
 | --- | --- | --- |
-| List of a month | 1.8 ms | 5.1 ms |
-| Best match within 20 km | 0.8 ms | 1.8 ms |
-| Best match, three places, all Japan | 3.3 ms | 13 ms |
-| Festivals per day of a month | 2.4 ms | 8.4 ms |
-| Map of all Japan | 22 ms | 93 ms |
-| Map of a region | 5.6 ms | 27 ms |
-| Search field | 5.9 ms | 20 ms |
-| Page of a festival | 1.6 ms | 2.9 ms |
+| List of a month | 2 ms | 6 ms |
+| Best match within 20 km | 1 ms | 2 ms |
+| Everything from today, best match for three places | 56 ms | 197 ms |
+| Festivals per day, one month | 2 ms | 12 ms |
+| Festivals per day, a whole year | 38 ms | 149 ms |
+| Map of all Japan, everything from today | 37 ms | 175 ms |
+| Map of a region, one month | 6 ms | 25 ms |
+| Search field | 6 ms | 21 ms |
+| Page of a festival | 2 ms | 3 ms |
 | Applying an update file and checking every row | 0.2 s | 0.8 s |
 
 ## Not verified

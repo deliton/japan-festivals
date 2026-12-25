@@ -43,7 +43,7 @@ def main() -> None:
     options = parser.parse_args()
     manifest = build(
         options.edition,
-        base_url=os.environ.get("YOIBI_FILES_URL") or "/data/",
+        base_url=(os.environ.get("YOIBI_FILES_URL") or "/data").rstrip("/") + "/",
         site=os.environ.get("YOIBI_PUBLISHED_URL") or "",
     )
     print(f"{manifest['events']} events, content {manifest['content_sha256'][:12]}, {len(manifest['deltas'])} deltas")

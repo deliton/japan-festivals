@@ -22,10 +22,17 @@ export type UpdatePlan =
   | { action: "delta"; files: Manifest["deltas"] }
   | { action: "full"; file: Manifest["full"] };
 
-export function planUpdate(manifest: Manifest, held: { content_sha256: string; schema_version: number }): UpdatePlan {
+export interface Held {
+  content_sha256: string;
+  schema_version: number;
+  deltaFailed?: boolean;
+}
+
+export function planUpdate(manifest: Manifest, held: Held): UpdatePlan {
   const { full, deltas, content_sha256 } = manifest;
   if (held.schema_version !== manifest.schema_version) return { action: "app_update_needed" };
   if (held.content_sha256 === content_sha256) return { action: "none" };
+  if (held.deltaFailed) return { action: "full", file: full };
   const files: Manifest["deltas"] = [];
   let at = held.content_sha256;
   while (at !== content_sha256) {

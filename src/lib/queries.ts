@@ -11,12 +11,12 @@ export interface Page {
   next: number | null;
 }
 
-export function listEvents(db: DatabaseSync, filters: Filters, limit = 50, offset = 0): Page {
+export function listEvents(db: DatabaseSync, filters: Filters, limit = 50, offset = 0, order: "ASC" | "DESC" = "ASC"): Page {
   const { sql, values } = clauseOf(db, filters);
   const rows = all<EventSummary>(
     db,
     `${SUMMARY} WHERE ${sql.join(" AND ")}
-     ORDER BY coalesce(start_date, printf('%04d-%02d-99', year, occurrence.month)), is_platinum DESC, event.id
+     ORDER BY coalesce(start_date, printf('%04d-%02d-99', year, occurrence.month)) ${order}, is_platinum DESC, event.id
      LIMIT ? OFFSET ?`,
     [...values, limit + 1, offset],
   );

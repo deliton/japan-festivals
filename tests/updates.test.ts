@@ -34,6 +34,11 @@ describe("update plan", () => {
     expect(planUpdate(roomy, holding(hash(1), 1))).toEqual({ action: "app_update_needed" });
   });
 
+  it("downloads the whole file after a delta that failed", () => {
+    expect(planUpdate(roomy, { ...holding(hash(1)), deltaFailed: true })).toEqual({ action: "full", file: manifest.full });
+    expect(planUpdate(roomy, { ...holding(hash(3)), deltaFailed: true })).toEqual({ action: "none" });
+  });
+
   it("does not run in circles on a broken chain", () => {
     const [step] = roomy.deltas;
     const circle = { ...roomy, deltas: [{ ...step!, from: "a", to: "b" }, { ...step!, from: "b", to: "a" }] };

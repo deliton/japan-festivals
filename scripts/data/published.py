@@ -56,8 +56,10 @@ def deltas_since(
     kept = earlier_deltas(manifest, files_at, folder, read)
     before = folder / "published.sqlite"
     before.write_bytes(gzip.decompress(checked(read(urljoin(files_at, manifest["full"]["file"])), manifest["full"])))
-    with delta.open_read(before) as connection:
-        if content_hash(connection) != manifest["content_sha256"]:
+    with delta.open_read(before) as old, delta.open_read(fresh) as new:
+        if content_hash(old) != manifest["content_sha256"]:
             raise ValueError("the published database does not match its manifest")
+        if delta.definition(old) != delta.definition(new):
+            return []
     newest = delta.write_delta(before, fresh, folder)
     return [newest, *kept] if newest else kept

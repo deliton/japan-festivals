@@ -47,7 +47,10 @@ def read_rows(data: Path) -> dict[str, list[dict]]:
 def read_texts(data: Path) -> dict[str, list[dict]]:
     texts: dict[str, list[dict]] = {}
     for path in town_files(data, "media/texts"):
-        texts |= read_json(path)
+        town = read_json(path)
+        if twice := sorted(texts.keys() & town.keys()):
+            raise ValueError(f"texts of an event are in two files: {twice[:5]}")
+        texts |= town
     return texts
 
 

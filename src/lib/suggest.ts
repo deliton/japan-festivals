@@ -40,8 +40,8 @@ function areaHits(db: DatabaseSync, query: string): AreaHit[] {
 
 export function suggest(db: DatabaseSync, query: string, today: string): { events: EventSummary[]; areas: AreaHit[] } {
   const once = new Map<number, EventSummary>();
-  for (const from of [today, undefined]) {
-    for (const event of listEvents(db, { query, from }, READ_AHEAD).items) if (!once.has(event.id)) once.set(event.id, event);
+  for (const [from, order] of [[today, "ASC"], [undefined, "DESC"]] as const) {
+    for (const event of listEvents(db, { query, from }, READ_AHEAD, 0, order).items) if (!once.has(event.id)) once.set(event.id, event);
     if (once.size >= MAX_EVENTS) break;
   }
   return { events: [...once.values()].slice(0, MAX_EVENTS), areas: areaHits(db, query) };

@@ -168,9 +168,13 @@ def text_row(event: dict, index: int, text: dict) -> dict:
     }
 
 
+def by_date(item: dict) -> tuple[int, str]:
+    return item["year"], item["start"] or f"{item['year']}-{item['month'] or 99:02}-99"
+
+
 def occurrence_rows(event: dict) -> list[dict]:
     rows, seen = [], Counter()
-    for item in event["occurrences"]:
+    for item in sorted(event["occurrences"], key=by_date):
         rows.append(
             {
                 "id": event["id"] * 1000000 + item["year"] * 10 + seen[item["year"]],

@@ -60,7 +60,8 @@ CREATE TABLE event (
     'summer_night', 'kagura', 'ebisu', 'setsubun', 'fireworks', 'general')),
   is_platinum INTEGER NOT NULL DEFAULT 0 CHECK (is_platinum IN (0, 1)),
   official_url TEXT,
-  wikidata_id TEXT
+  wikidata_id TEXT,
+  CHECK (type <> 'fireworks' OR has_fireworks = 1)
 );
 
 CREATE TABLE event_text (

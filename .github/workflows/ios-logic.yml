@@ -6,7 +6,7 @@ on:
       - ios/YoibiCore/**
       - ios/scripts/test_core.sh
       - scripts/data/**
-      - data/search-cases.json
+      - data/**
       - .github/workflows/ios-logic.yml
 
 permissions:

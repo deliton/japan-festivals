@@ -10,7 +10,7 @@ public struct RuleText: Sendable {
     public func text(_ rule: DateRule) -> String? {
         guard let base = base(rule) else { return nil }
         guard rule.everyYears > 1 else { return base }
-        return language("\(rule.everyYears)年に1度、\(base)", "\(base), every \(rule.everyYears) years")
+        return language("\(rule.everyYears)年に一度、\(base)", "\(base), every \(rule.everyYears) years")
     }
 
     public func isAssumed(_ rule: DateRule) -> Bool {
@@ -24,13 +24,13 @@ public struct RuleText: Sendable {
     }
 
     private func habitSentence(_ rule: DateRule) -> String? {
-        guard habit(rule) != nil, let base = base(rule) else { return nil }
+        guard rule.kind != "month_only", habit(rule) != nil, let base = base(rule) else { return nil }
         let link = rule.kind == "fixed_date" && rule.length > 1 ? "for" : "on"
         guard rule.everyYears > 1 else {
             return language("例年は\(base)です。", "It is usually held \(link) \(base). ")
         }
         return language(
-            "\(rule.everyYears)年に1度、\(base)に開かれます。",
+            "\(rule.everyYears)年に一度、\(base)に開かれます。",
             "It is held every \(rule.everyYears) years, \(link) \(base). "
         )
     }
@@ -58,6 +58,8 @@ public struct RuleText: Sendable {
         case "sports_day": sportsDay(rule)
         case "first_horse_day":
             rule.month.map { language("\($0)月の初午の日", "the first Day of the Horse in \(month($0))") }
+        case "month_only":
+            rule.month.map { language("\($0)月（日にちは未定）", "\(month($0)), day not set") }
         case "setsubun": language("節分の日", "Setsubun, the day before spring begins")
         default: nil
         }
@@ -119,6 +121,7 @@ public struct RuleText: Sendable {
         "0:1": ("スポーツの日", "Sports Day (second Monday of October)"),
         "-1:1": ("スポーツの日の前日", "the day before Sports Day"),
         "-2:1": ("スポーツの日の前々日", "the Saturday before Sports Day"),
+        "-8:1": ("スポーツの日の8日前の日曜", "the Sunday eight days before Sports Day"),
         "-1:2": ("スポーツの日とその前日", "Sports Day and the day before"),
         "-2:2": ("スポーツの日の直前の土曜と日曜", "the Saturday and Sunday before Sports Day"),
         "-2:3": ("スポーツの日までの3連休", "the three-day Sports Day weekend"),

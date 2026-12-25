@@ -17,6 +17,7 @@ const at = (name: ShotName, start_date: string) => ({ name, event: { start_date 
 interface Row {
   id: number;
   events: number[];
+  places: number[];
   author: string | null;
   licence: string;
   page_url: string | null;
@@ -72,18 +73,26 @@ test("a photo without a row in the data is left out", () => {
   expect(ahead(names, "2099-01-01")).toEqual([]);
 });
 
-test("a phone is shown only with captures that exist", () => {
+test("the captures in the repository are exactly the ones a phone can show", () => {
   const files = CAPTURED.flatMap((screen) =>
     LANGS.flatMap((lang) => (["light", "dark"] as const).map((mode) => `public${captureOf(screen, lang, mode)}`)),
   );
-  expect(files.filter((path) => !existsSync(path))).toEqual([]);
+  expect(globSync("public/app/**/*.*").toSorted()).toEqual(files.toSorted());
 });
 
 test("every photo inside an app screen has its credit in the data", () => {
-  const known = rows.filter(({ author, licence }) => author && licence).map(({ page_url }) => page_url ?? "");
-  const pages = new Set(known.map((page) => decodeURIComponent(page)));
-  const files = Object.values(SCREEN_PHOTOS).flat();
-  expect(files.filter(({ file }) => !pages.has(decodeURIComponent(commons(file))))).toEqual([]);
+  const place = new Map([
+    [272020022, 272020004],
+    [272020028, 272020006],
+  ]);
+  const gaps = Object.values(SCREEN_PHOTOS)
+    .flat()
+    .filter(({ event, file }) => {
+      const row = rows.find(({ page_url }) => decodeURIComponent(page_url ?? "") === decodeURIComponent(commons(file)));
+      const isLinked = row?.events.includes(event) || row?.places.includes(place.get(event) ?? 0);
+      return !(row?.author && row.licence && isLinked);
+    });
+  expect(gaps).toEqual([]);
 });
 
 test("the page opens on the wanted festival unless another is close", () => {

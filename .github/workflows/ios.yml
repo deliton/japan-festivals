@@ -133,7 +133,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     needs: [screens, landing, prints]
-    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.saved_run || !contains(join(needs.*.result), 'failure')) }}
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.saved_run || join(needs.*.result) == 'success,success,success') }}
     concurrency:
       group: ios-save-prints
       cancel-in-progress: false

@@ -15,7 +15,9 @@ A picture of a shrine is never a picture of its festival: it has the use `place`
 
 ## Taking a picture out
 
-When an owner asks, `python3 scripts/media/take_down.py <image id>` removes the picture from every file and adds its page to `taken_down.json`. No later build puts it back. Push the change: the next build of the website and the next update of the app no longer have it. Do not write in the repository who asked.
+The id of a picture is the `id` of its row in `images/`: search there for its page on Commons. When an owner asks, `python3 scripts/media/take_down.py <id>` removes the picture from `images/` and adds its page to `taken_down.json`, beside the folder it was in, so a private picture is never named in the public list. `build.py` leaves out every page on the two lists. If [THIRD-PARTY.md](../../THIRD-PARTY.md) names the picture, take that line out by hand.
+
+Push the change: the next build of the website and the next update of the app no longer have it. Do not write in the repository who asked.
 
 ## The files written by hand
 

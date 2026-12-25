@@ -27,6 +27,7 @@ class Sources:
     details: dict[str, dict]
     numbers: dict[str, dict[str, int]]
     today: str
+    gone: set[str]
 
 
 def catalogue(region: Region, tree: Path) -> dict[str, list[dict]]:
@@ -47,9 +48,9 @@ def links_of(subjects: dict[str, dict], known: dict[str, list[dict]]) -> Links:
     return links
 
 
-def allowed(reviews: list[dict], listed_at: Path) -> list[dict]:
-    gone = {unquote(row["page_url"]) for row in read(listed_at)} if listed_at.exists() else set()
-    return [row for row in reviews if unquote(page_address(row["file"])) not in gone]
+def taken_down(root: Path) -> set[str]:
+    lists = [root / tree / "media" / "taken_down.json" for tree in TREES]
+    return {unquote(row["page_url"]) for path in lists if path.exists() for row in read(path)}
 
 
 def chosen(reviews: list[dict], links: Links) -> dict[str, list[dict]]:
@@ -129,7 +130,10 @@ def present(folder: Path) -> dict[str, object]:
 
 
 def write_images(folder: Path, towns: dict[str, list[dict]], sources: Sources) -> int:
-    before = present(folder)
+    before = {
+        town: [row for row in rows if unquote(row["page_url"]) not in sources.gone]
+        for town, rows in present(folder).items()
+    }
     files = {}
     for town in sorted({*before, *towns}):
         numbers = sources.numbers.get(town, {})
@@ -173,13 +177,15 @@ def write_stories(folders: tuple[Path, Path], stories: dict[str, dict], links: L
 
 def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) -> dict[str, int]:
     subjects = read(media / "subjects" / f"{region.code}.json")
-    reviews = allowed(read(media / "reviews" / f"{region.code}.json"), media / "taken_down.json")
+    gone = taken_down(root)
+    reviews = read(media / "reviews" / f"{region.code}.json")
+    reviews = [row for row in reviews if unquote(page_address(row["file"])) not in gone]
     stories = {}
     for path in sorted((media / "stories" / region.code).glob("*.json")):
         stories |= read(path)
     numbers_at = media / "numbers" / f"{region.code}.json"
     numbers = read(numbers_at) if numbers_at.exists() else {}
-    sources = Sources(read(region.work / "details.json"), numbers, today)
+    sources = Sources(read(region.work / "details.json"), numbers, today, gone)
     covered = {str(event) for subject in subjects.values() for event in subject["events"]}
     counts = {"images": 0, "stories": 0}
     for tree in TREES:

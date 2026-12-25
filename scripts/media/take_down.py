@@ -4,21 +4,33 @@ import argparse
 import json
 from datetime import date
 from pathlib import Path
+from urllib.parse import unquote
 
 from region import ROOT, TREES, read, write
 
 
-def rows_of(root: Path) -> list[tuple[Path, dict]]:
-    paths = [path for tree in TREES for path in sorted((root / tree / "media" / "images").glob("*/*.json"))]
-    return [(path, row) for path in paths for row in read(path)]
+def images_at(root: Path, tree: str) -> list[Path]:
+    return sorted((root / tree / "media" / "images").glob("*/*.json"))
 
 
-def take_out(path: Path, page: str) -> None:
-    left = [row for row in read(path) if row["page_url"] != page]
+def page_of(number: int, root: Path) -> str:
+    rows = [row for tree in TREES for path in images_at(root, tree) for row in read(path)]
+    pages = {unquote(row["page_url"]): row["page_url"] for row in rows if row["id"] == number}
+    if len(pages) != 1:
+        raise SystemExit(f"{len(pages)} pictures have the id {number}, nothing was changed")
+    return next(iter(pages.values()))
+
+
+def take_out(path: Path, page: str) -> bool:
+    rows = read(path)
+    left = [row for row in rows if unquote(row["page_url"]) != unquote(page)]
+    if len(left) == len(rows):
+        return False
     if left:
         write(path, left)
     else:
         path.unlink()
+    return True
 
 
 def remember(listed_at: Path, picture: dict) -> None:
@@ -28,15 +40,15 @@ def remember(listed_at: Path, picture: dict) -> None:
 
 
 def take_down(number: int, day: str, root: Path = ROOT) -> dict:
-    rows = rows_of(root)
-    page = next((row["page_url"] for _, row in rows if row["id"] == number), None)
-    if page is None:
-        raise SystemExit(f"no picture has the id {number}")
-    remember(root / "data" / "media" / "taken_down.json", {"id": number, "page_url": page, "taken_down_on": day})
-    changed = sorted({path for path, row in rows if row["page_url"] == page})
-    for path in changed:
-        take_out(path, page)
-    return {"page_url": page, "files": [path.relative_to(root).as_posix() for path in changed]}
+    page = page_of(number, root)
+    changed = []
+    for tree in TREES:
+        found = [path for path in images_at(root, tree) if take_out(path, page)]
+        if found:
+            picture = {"id": number, "page_url": page, "taken_down_on": day}
+            remember(root / tree / "media" / "taken_down.json", picture)
+        changed += [path.relative_to(root).as_posix() for path in found]
+    return {"page_url": page, "files": changed}
 
 
 def main() -> None:

@@ -134,6 +134,29 @@ class FilesTest(unittest.TestCase):
         listed = read(self.media / "taken_down.json")
         self.assertEqual(listed, [{"id": gone["id"], "page_url": gone["page_url"], "taken_down_on": TODAY}])
 
+    def test_a_private_picture_is_never_named_in_the_public_list(self):
+        private = self.root / "private" / "data" / "media"
+        page = "https://commons.wikimedia.org/wiki/File:Secret_(a).jpg"
+        other = {"id": 8, "page_url": "https://commons.wikimedia.org/wiki/File:Secret_%28a%29.jpg"}
+        write(
+            private / "images" / "28" / "28101.json",
+            [{"id": 7, "page_url": page}, {"id": 9, "page_url": "https://x/9"}],
+        )
+        write(private / "images" / "28" / "28102.json", [other])
+        found = take_down(7, TODAY, self.root)
+        self.assertEqual(len(found["files"]), 2)
+        self.assertFalse((self.media / "taken_down.json").exists())
+        self.assertEqual([row["page_url"] for row in read(private / "taken_down.json")], [page])
+
+    def test_a_row_written_by_hand_does_not_come_back_either(self):
+        path = self.media / "images" / "27" / "27127.json"
+        row = {"id": 9, "page_url": "https://x/%28a%29", "cleared_on": None, "clearance": None}
+        write(path, [row])
+        take_down(9, TODAY, self.root)
+        write(path, [row | {"page_url": "https://x/(a)"}])
+        self.build()
+        self.assertFalse(path.exists())
+
     def test_the_last_picture_of_a_town_takes_its_file_along(self):
         self.build(review("File:A.jpg"))
         take_down(271270001, TODAY, self.root)

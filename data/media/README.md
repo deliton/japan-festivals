@@ -13,6 +13,10 @@ Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedi
 
 A picture of a shrine is never a picture of its festival: it has the use `place` and is linked to the place alone. A picture with no named author or no open licence keeps an empty clearance and stays out of the database.
 
+## Taking a picture out
+
+When an owner asks, `python3 scripts/media/take_down.py <image id>` removes the picture from every file and adds its page to `taken_down.json`. No later build puts it back. Push the change: the next build of the website and the next update of the app no longer have it. Do not write in the repository who asked.
+
 ## The files written by hand
 
 `subjects/<prefecture>.json`, by a short name in Latin letters: `name_ja`, `name_en`, `municipality`, `articles` (titles in the Japanese Wikipedia) and `events` (ids in the catalogue, empty until it has the festival).

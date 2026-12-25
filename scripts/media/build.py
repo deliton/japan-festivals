@@ -5,13 +5,13 @@ import json
 from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
+from urllib.parse import unquote
 
-from credit import described
-from region import MEDIA, ROOT, Region, load_region, read, write
+from credit import described, page_address
+from region import MEDIA, ROOT, TREES, Region, load_region, read, write
 
 MOST_PER_FESTIVAL = 12
 SHOWN = ("event", "place")
-TREES = ("data", "private/data")
 OWN = {"origin": "own", "source_name": None, "source_url": None, "source_revision": None, "licence": "own"}
 
 
@@ -45,6 +45,11 @@ def links_of(subjects: dict[str, dict], known: dict[str, list[dict]]) -> Links:
             links.places.setdefault(place["wikidata"], []).append(place["id"])
             links.towns[place["wikidata"]] = place["municipality"]
     return links
+
+
+def allowed(reviews: list[dict], listed_at: Path) -> list[dict]:
+    gone = {unquote(row["page_url"]) for row in read(listed_at)} if listed_at.exists() else set()
+    return [row for row in reviews if unquote(page_address(row["file"])) not in gone]
 
 
 def chosen(reviews: list[dict], links: Links) -> dict[str, list[dict]]:
@@ -168,7 +173,7 @@ def write_stories(folders: tuple[Path, Path], stories: dict[str, dict], links: L
 
 def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) -> dict[str, int]:
     subjects = read(media / "subjects" / f"{region.code}.json")
-    reviews = read(media / "reviews" / f"{region.code}.json")
+    reviews = allowed(read(media / "reviews" / f"{region.code}.json"), media / "taken_down.json")
     stories = {}
     for path in sorted((media / "stories" / region.code).glob("*.json")):
         stories |= read(path)

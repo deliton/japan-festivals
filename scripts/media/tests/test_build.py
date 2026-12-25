@@ -5,6 +5,7 @@ from unittest import mock
 
 import region
 from region import Region, read, write
+from take_down import take_down
 
 from build import MOST_PER_FESTIVAL, build, chosen, links_of, texts_of
 
@@ -120,6 +121,29 @@ class FilesTest(unittest.TestCase):
         self.assertEqual([image["id"] for image in read(path)], [9, 17, 271270001])
         self.assertEqual(read(path)[1]["cleared_on"], "2026-01-01")
         self.assertEqual(sorted(read(self.media / "texts" / "27" / "27127.json")), ["271270001", "5"])
+
+    def test_a_picture_taken_down_never_comes_back(self):
+        rows = [review("File:祭 A.jpg"), review("File:B.jpg", rank=1)]
+        self.build(*rows)
+        gone = self.images()["%E7%A5%AD_A.jpg"]
+        found = take_down(gone["id"], TODAY, self.root)
+        self.assertEqual(found["files"], ["data/media/images/27/27127.json"])
+        self.assertEqual(list(self.images()), ["B.jpg"])
+        self.build(*rows)
+        self.assertEqual(list(self.images()), ["B.jpg"])
+        listed = read(self.media / "taken_down.json")
+        self.assertEqual(listed, [{"id": gone["id"], "page_url": gone["page_url"], "taken_down_on": TODAY}])
+
+    def test_the_last_picture_of_a_town_takes_its_file_along(self):
+        self.build(review("File:A.jpg"))
+        take_down(271270001, TODAY, self.root)
+        self.assertFalse((self.media / "images" / "27" / "27127.json").exists())
+
+    def test_an_unknown_picture_changes_nothing(self):
+        self.build(review("File:A.jpg"))
+        with self.assertRaises(SystemExit):
+            take_down(5, TODAY, self.root)
+        self.assertFalse((self.media / "taken_down.json").exists())
 
     def test_the_first_day_of_clearance_stays(self):
         self.build(review("File:A.jpg"))

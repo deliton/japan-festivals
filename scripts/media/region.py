@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 MEDIA = ROOT / "data" / "media"
+TREES = ("data", "private/data")
 WORK = Path(os.environ.get("MEDIA_WORK", Path.home() / ".cache" / "festival-media-work"))
 
 

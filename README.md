@@ -15,7 +15,7 @@ The source of truth is a readable JSON file per municipality, in `data/`. The SQ
 | `db/yoibi.sqlite` | The database that the site reads and the app ships with | no, built |
 | `public/data/` | Manifest, whole database and deltas, for the app to download | no, built |
 
-There are two editions. The open one is this repository: festivals known only from openly licensed pages. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
+There are two editions. The open one is this repository: festivals from openly licensed pages, and the name, date and place of others with a link to the page they were read on. The private one adds a `private/` folder with the same tree, holding only what is not here. When the folder exists, `python3 scripts/data/build.py --edition full` builds both together, and the tests use it.
 
 Why not commit the database: see [Measurements](#measurements). At 28,000 festivals every release would add about 45 MB to the history, and nobody could read in a pull request what changed. A change to one date here is a change to one line.
 
@@ -112,7 +112,7 @@ No image file is in this repository: the pages load them from Wikimedia Commons.
 `.github/workflows/dates.yml` runs on Mondays and Thursdays at 06:17 in Japan, and by hand. It uses no language model, no key and no paid service.
 
 1. **What is due.** A predicted date is checked every two weeks in the 60 days before it and every 6 days in the last two weeks. A confirmed one is checked again in the last two weeks, in case it is cancelled. A festival with only a month is checked from three months before. Everything else is checked twice a year. The closest festivals come first, and after 30 minutes the rest waits for the next run.
-2. **Reading.** Only pages of sources with an open licence, listed in the festival's `sources` or in `data/links/`. The reader follows robots.txt, asks each site at most once a second, and sends the date of its last copy, so an unchanged page is not downloaded again.
+2. **Reading.** Only pages listed in the festival's `sources` or in `data/links/`, and never one of a source marked `not_allowed`. The reader follows robots.txt and asks each site at most once a second. A page with an open licence is kept between runs, so an unchanged one is not downloaded again. No copy is kept of a `facts_only` page: a run takes only the date from it.
 3. **Finding the date.** The festival's name has to stand on one line of the page by itself, not inside a longer name. A row of a table and an item of a list count alone, unless they say 名称 and the next ones say 日時; under a heading the reader goes as far as the next heading, and a line that says 日時 or 開催日 wins over other dates. The year must be written, or proved by the weekday together with the year in the page's headings or its date of update. One date is an answer. Two, or a leftover day, are a question. A date whose year nothing proves is only listed in the report.
 4. **Changing.** Only an official source (`"official": true` in `data/sources.json`) changes a date. A date announced as we expected becomes `confirmed`. A new date, or a cancellation said right after or before the name, is written too, but the pull request is then a draft that asks a person to open the page and compare: a program can take the date of something else for the festival's. When a festival is over, its next edition is added from its rule, as `expected` or `uncertain`, never as confirmed.
 5. **Doubt goes to a person.** Any other word about a cancellation, a postponement or a change, wherever it stands on the page, is a question, except when it only says what happens in bad weather, names only years long gone, or stands in a row or an item with the date or the cells of another festival. The words are a fixed list, and a notice inside a picture is not seen. So are pages that disagree, a date that is over, more than 45 days away, or of another edition, a different number of days, and a date other than ours on a page that also gives ours. Questions are listed and not applied. To answer one, or to refuse a change, correct the festival, or only set `checked_on` to the day you looked: it does not come back until the page's date or notice changes.
@@ -129,7 +129,7 @@ python3 scripts/data/refresh.py look
 python3 scripts/data/refresh.py apply
 ```
 
-do the same on your computer and leave the changes in `data/`, with the text of the pull request in `build/refresh/`. With `--edition full` both work on the private edition and read its sources too, which must not run in this repository.
+do the same on your computer and leave the changes in `data/`, with the text of the pull request in `build/refresh/`. With `--edition full` both work on the private edition.
 
 ## Updates for the app
 

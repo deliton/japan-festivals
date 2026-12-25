@@ -49,7 +49,7 @@ class NeighbourTests(unittest.TestCase):
         page = table(row("", "港の花火大会", "未定"), row("", "浜の盆踊り", "8月8日(日)"))
         self.assertEqual(reading(page)[0], "not_found")
         sheet = f"<h1>2027年 港の花火大会</h1><table>{row('日時', '8月1日(日)')}{row('', '前夜祭 7月31日(土)')}</table>"
-        self.assertEqual(reading(sheet)[0], "unclear")
+        self.assertEqual(reading(sheet)[1], "2027-08-01")
 
     def test_a_menu_takes_nothing_from_the_news_below(self):
         page = "<ul><li>東まつり大会</li><li>西まつり大会</li></ul><p>2027年7月31日(土) 休館します</p>"

@@ -60,8 +60,9 @@ def rest_of_sheet(lines: list[Line], at: int) -> list[Line]:
     return rest[: next(ends, len(rest))]
 
 
-def opens_row(line: Line, spots: list[tuple[int, int]]) -> bool:
-    return line.level == 0 and " | " not in line.text[: spots[0][0]]
+def rest_of_row(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Line]:
+    in_first_cell = lines[at].level == 0 and " | " not in lines[at].text[: spots[0][0]]
+    return list(takewhile(goes_on, lines[at + 1 :])) if in_first_cell else []
 
 
 def passage(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Line]:
@@ -71,7 +72,7 @@ def passage(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Li
     if NAMED.match(own.text) or (at and NAMED.fullmatch(lines[at - 1].text)):
         return [own, *rest_of_sheet(lines, at)]
     if own.kind == "row":
-        return [own, *(takewhile(goes_on, lines[at + 1 :]) if opens_row(own, spots) else [])]
+        return [own, *rest_of_row(lines, at, spots)]
     following = lines[at + 1 : at + 2]
     if own.kind not in ALONE and following and following[0].kind == "text" and says_when(following[0].text):
         return [own, *following]

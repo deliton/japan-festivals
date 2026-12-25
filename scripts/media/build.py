@@ -5,13 +5,13 @@ import json
 from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
+from urllib.parse import unquote
 
-from credit import described
-from region import MEDIA, ROOT, Region, load_region, read, write
+from credit import described, page_address
+from region import MEDIA, ROOT, TREES, Region, load_region, read, write
 
 MOST_PER_FESTIVAL = 12
 SHOWN = ("event", "place")
-TREES = ("data", "private/data")
 OWN = {"origin": "own", "source_name": None, "source_url": None, "source_revision": None, "licence": "own"}
 
 
@@ -27,6 +27,7 @@ class Sources:
     details: dict[str, dict]
     numbers: dict[str, dict[str, int]]
     today: str
+    gone: set[str]
 
 
 def catalogue(region: Region, tree: Path) -> dict[str, list[dict]]:
@@ -45,6 +46,11 @@ def links_of(subjects: dict[str, dict], known: dict[str, list[dict]]) -> Links:
             links.places.setdefault(place["wikidata"], []).append(place["id"])
             links.towns[place["wikidata"]] = place["municipality"]
     return links
+
+
+def taken_down(root: Path) -> set[str]:
+    lists = [root / tree / "media" / "taken_down.json" for tree in TREES]
+    return {unquote(row["page_url"]) for path in lists if path.exists() for row in read(path)}
 
 
 def chosen(reviews: list[dict], links: Links) -> dict[str, list[dict]]:
@@ -123,18 +129,28 @@ def present(folder: Path) -> dict[str, object]:
     return {path.stem: read(path) for path in sorted(folder.glob("*.json"))}
 
 
+def still_there(folder: Path, gone: set[str]) -> dict[str, list[dict]]:
+    return {
+        town: [row for row in rows if unquote(row["page_url"]) not in gone] for town, rows in present(folder).items()
+    }
+
+
+def town_images(images: list[dict], before: list[dict], numbers: dict[str, int], town: str) -> list[dict]:
+    by_hand = {row["page_url"]: row for row in before if row["page_url"] not in numbers}
+    numbers |= {
+        image["page_url"]: by_hand.pop(image["page_url"])["id"] for image in images if image["page_url"] in by_hand
+    }
+    rows = with_first_dates(numbered(images, numbers, town), before)
+    return sorted([*by_hand.values(), *rows], key=lambda image: image["id"])
+
+
 def write_images(folder: Path, towns: dict[str, list[dict]], sources: Sources) -> int:
-    before = present(folder)
+    before = still_there(folder, sources.gone)
     files = {}
     for town in sorted({*before, *towns}):
         numbers = sources.numbers.get(town, {})
-        by_hand = {row["page_url"]: row for row in before.get(town, []) if row["page_url"] not in numbers}
         images = joined([image_of(row, sources) for row in towns.get(town, [])])
-        numbers |= {
-            image["page_url"]: by_hand.pop(image["page_url"])["id"] for image in images if image["page_url"] in by_hand
-        }
-        images = with_first_dates(numbered(images, numbers, town), before.get(town, []))
-        files[town] = sorted([*by_hand.values(), *images], key=lambda image: image["id"])
+        files[town] = town_images(images, before.get(town, []), numbers, town)
         if numbers:
             sources.numbers[town] = numbers
     replace_files(folder, files)
@@ -168,13 +184,15 @@ def write_stories(folders: tuple[Path, Path], stories: dict[str, dict], links: L
 
 def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) -> dict[str, int]:
     subjects = read(media / "subjects" / f"{region.code}.json")
+    gone = taken_down(root)
     reviews = read(media / "reviews" / f"{region.code}.json")
+    reviews = [row for row in reviews if unquote(page_address(row["file"])) not in gone]
     stories = {}
     for path in sorted((media / "stories" / region.code).glob("*.json")):
         stories |= read(path)
     numbers_at = media / "numbers" / f"{region.code}.json"
     numbers = read(numbers_at) if numbers_at.exists() else {}
-    sources = Sources(read(region.work / "details.json"), numbers, today)
+    sources = Sources(read(region.work / "details.json"), numbers, today, gone)
     covered = {str(event) for subject in subjects.values() for event in subject["events"]}
     counts = {"images": 0, "stories": 0}
     for tree in TREES:

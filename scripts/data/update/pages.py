@@ -101,7 +101,7 @@ class Pages:
     def kept(self, url: str) -> Path:
         return self.cache / f"{hashlib.sha256(url.encode()).hexdigest()[:32]}.json"
 
-    def fetch(self, url: str) -> str:
+    def fetch(self, url: str, may_keep: bool) -> str:
         path = self.kept(url)
         known = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         validators = {"If-None-Match": known.get("etag"), "If-Modified-Since": known.get("modified")}
@@ -112,11 +112,14 @@ class Pages:
                 return known["html"]
             raise PageError(f"http_{error.code}") from None
         html = html_of(content, headers)
+        if not may_keep:
+            path.unlink(missing_ok=True)
+            return html
         kept = {"url": url, "etag": headers.get("ETag"), "modified": headers.get("Last-Modified"), "html": html}
         path.write_text(json.dumps(kept, ensure_ascii=False), encoding="utf-8")
         return html
 
-    def read(self, url: str) -> str:
+    def read(self, url: str, may_keep: bool = False) -> str:
         if urlsplit(url).scheme not in self.schemes:
             raise PageError("not_https")
         rules = self.rules_of(url)
@@ -125,7 +128,7 @@ class Pages:
         if not rules.can_fetch(AGENT, url):
             raise PageError("robots")
         try:
-            return self.fetch(url)
+            return self.fetch(url, may_keep)
         except UnicodeError:
             raise PageError("odd_address") from None
         except (URLError, OSError, HTTPException):

@@ -1,13 +1,10 @@
 from __future__ import annotations
 
-import json
-import re
 from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
 
 import tree
-from editions import ROOT
 
 from update.calendar import Calendar, as_date, first_day, next_edition
 from update.dates import Span
@@ -19,16 +16,18 @@ from update.text import Line, lines_of
 
 LOOKED = "looked.json"
 MOST_SECONDS = 1800
+READABLE = {"open", "facts_only"}
 
 
-def open_terms() -> re.Pattern:
-    patterns = json.loads((ROOT / "quality" / "config.json").read_text(encoding="utf-8"))["openLicences"]
-    return re.compile("|".join(f"(?:{pattern})" for pattern in patterns))
+def readable_sources(sources: dict[str, dict]) -> set[str]:
+    return {name for name, source in sources.items() if source["use"] in READABLE}
 
 
-def readable_sources(sources: dict[str, dict], everything: bool) -> set[str]:
-    terms = open_terms()
-    return {name for name, source in sources.items() if everything or terms.fullmatch(source["terms"])}
+def open_pages(calendar: Calendar, sources: dict[str, dict]) -> set[str]:
+    own = [(item["url"], item["source"]) for event in calendar.events for item in event["sources"]]
+    linked = [link for links in links_of(calendar.data).values() for link in links]
+    closed = {url for url, source in own + linked if sources[source]["use"] != "open"}
+    return {url for url, _ in own + linked} - closed
 
 
 def links_of(data: Path) -> dict[int, list[tuple[str, str]]]:
@@ -79,12 +78,13 @@ class Reader:
     pages: Pages
     names: dict[int, str]
     today: date
+    may_keep: set[str]
     read_once: dict[str, list[Line] | str] = field(default_factory=dict)
 
     def lines(self, url: str) -> list[Line] | str:
         if url not in self.read_once:
             try:
-                self.read_once[url] = lines_of(self.pages.read(url))
+                self.read_once[url] = lines_of(self.pages.read(url, url in self.may_keep))
             except PageError as error:
                 self.read_once[url] = str(error)
             except (ValueError, ArithmeticError, RecursionError):
@@ -106,15 +106,15 @@ def closeness(event: dict, today: date) -> date:
     return first_day(next_edition(event, today))
 
 
-def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date, everything: bool = False) -> dict:
+def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date) -> dict:
     links = links_of(calendar.data)
-    readable = readable_sources(sources, everything)
+    readable = readable_sources(sources)
     looked = tree.read_json(pages.cache / LOOKED, {})
     due = [event for event in calendar.events if is_due(event, looked, today)]
     wanted = [
         (event, addresses(event, links, readable)) for event in sorted(due, key=lambda row: closeness(row, today))
     ]
-    reader = Reader(pages, calendar.place_names, today)
+    reader = Reader(pages, calendar.place_names, today, open_pages(calendar, sources))
     end = pages.clock() + MOST_SECONDS
     seen, waiting = [], []
     for event, urls in wanted:

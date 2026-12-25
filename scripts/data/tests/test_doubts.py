@@ -168,7 +168,17 @@ class DoubtTests(RefreshCase):
         self.site.pages["/summer"] = page(("大正筋縁日", "7月24日（土）"))
         self.assertEqual(self.held(), {TAISHOSUJI: "was_cancelled"})
 
-    def test_sources_without_an_open_licence_are_not_read(self):
+    def test_no_copy_is_kept_of_a_page_without_an_open_licence(self):
+        self.listed("/shrine", TAISHOSUJI, source="shrine")
+        self.listed("/city", KOMAGABAYASHI)
+        self.site.pages["/shrine"] = page(("大正筋縁日", "7月24日（土）屋台多数"))
+        self.site.pages["/city"] = page(("駒林神社 夏祭り", "未定 市の言葉"))
+        self.assertEqual(self.kinds(self.run_update("2027-07-05")), {TAISHOSUJI: "confirmed"})
+        written = "".join(path.read_text("utf-8") for path in self.root.rglob("*") if path.is_file())
+        self.assertIn("市の言葉", written)
+        self.assertNotIn("屋台多数", written)
+
+    def test_sources_that_forbid_it_are_not_read(self):
         self.listed("/paper", TAISHOSUJI, source="closed")
         given = self.look("2027-07-05")
         self.assertEqual((given["observations"], self.site.sent["/paper"]), ([], 0))

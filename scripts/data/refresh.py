@@ -109,7 +109,7 @@ def look_command(
     today = today_of(options)
     pages = pages or Pages(options.cache)
     add_following(calendar.events, today)
-    given = look(calendar, sources, pages, today, everything=options.edition == "full") | {"answered": []}
+    given = look(calendar, sources, pages, today) | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     items = told(report)
     quiet = {str(number) for number in report["quiet"]}
@@ -133,7 +133,7 @@ def flags_of(report: dict) -> dict[str, bool]:
 
 
 def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict[str, dict]) -> None:
-    links, readable = links_of(calendar.data), readable_sources(sources, options.edition == "full")
+    links, readable = links_of(calendar.data), readable_sources(sources)
     known = {event["id"]: set(addresses(event, links, readable)) for event in calendar.events}
     given = observations.checked(tree.read_json(options.observations), known)
     if not timedelta(0) <= today_of(options) - as_date(given["today"]) <= OLDEST:

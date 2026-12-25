@@ -15,9 +15,31 @@ from update.pages import Pages
 from tests.festival_site import Site
 
 SOURCES = {
-    "city": {"name_ja": "市", "name_en": "City", "terms": "CC-BY-4.0", "attribution": None, "official": True},
-    "guide": {"name_ja": "案内", "name_en": "Guide", "terms": "CC-BY-4.0", "attribution": None},
-    "closed": {"name_ja": "新聞", "name_en": "Paper", "terms": "reserved", "attribution": None, "official": True},
+    "city": {
+        "name_ja": "市",
+        "name_en": "City",
+        "terms": "CC-BY-4.0",
+        "use": "open",
+        "attribution": None,
+        "official": True,
+    },
+    "guide": {"name_ja": "案内", "name_en": "Guide", "terms": "CC-BY-4.0", "use": "open", "attribution": None},
+    "shrine": {
+        "name_ja": "神社",
+        "name_en": "Shrine",
+        "terms": "unstated",
+        "use": "facts_only",
+        "attribution": None,
+        "official": True,
+    },
+    "closed": {
+        "name_ja": "雑誌",
+        "name_en": "Magazine",
+        "terms": "reserved",
+        "use": "not_allowed",
+        "attribution": None,
+        "official": True,
+    },
 }
 KOMAGABAYASHI, TAISHOSUJI, NAGATA, SHINYO, MURO, MANO = 1158, 1174, 1177, 1189, 1192, 1193
 MINATO = 1423

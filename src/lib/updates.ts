@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-export interface FileInfo {
+interface FileInfo {
   file: string;
   bytes: number;
   sha256: string;
@@ -27,7 +27,10 @@ export function planUpdate(manifest: Manifest, version: number, schema: number):
   const { data_version, schema_version, content_sha256, full, deltas } = manifest;
   const base = { data_version, schema_version, content_sha256 };
   const whole = (reason: "schema" | "too_old" | "smaller" | "newer_than_server"): Plan => ({
-    ...base, action: "full", file: full, reason,
+    ...base,
+    action: "full",
+    file: full,
+    reason,
   });
   if (schema !== schema_version) return whole("schema");
   if (version === data_version) return { ...base, action: "none" };
@@ -47,7 +50,9 @@ export function planUpdate(manifest: Manifest, version: number, schema: number):
 
 export const FILES_URL = process.env.YOIBI_FILES_URL ?? "/data/";
 
-export function readManifest(folder = process.env.YOIBI_FILES ?? join(process.cwd(), "public", "data")): Manifest | null {
+export function readManifest(
+  folder = process.env.YOIBI_FILES ?? join(process.cwd(), "public", "data"),
+): Manifest | null {
   const path = join(folder, "manifest.json");
   return existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as Manifest) : null;
 }

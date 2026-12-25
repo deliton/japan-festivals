@@ -10,7 +10,10 @@ HASH_LINE = re.compile(r"^\s*#(?!!)|\s#")
 HEREDOC = re.compile(r"<<-?\s*(?P<quote>[\'\"]?)(?P<word>\w+)(?P=quote)")
 TEXT_BLOCK = re.compile(r"^(?P<indent>\s*)(?:-\s+)?(?!run:)[\w-]+:\s*[|>][+-]?\s*$")
 QUOTED = re.compile(r"'[^']*'|\"(?:\\.|[^\"\\])*\"")
-SWIFT_SWITCH_OFF = re.compile(r"swiftlint:(?:disable|enable)|swift-format-ignore|periphery:ignore")
+SWITCH_OFF = re.compile(
+    r"swiftlint:(?:disable|enable)|swift-format-ignore|(?:oxlint|eslint)-(?:disable|enable)"
+    r"|prettier-ignore|jscpd:ignore|@ts-(?:ignore|nocheck|expect-error)|(?:v8|c8|istanbul) ignore"
+)
 
 
 def python_comments(text: str) -> list[int]:
@@ -69,8 +72,8 @@ def css_comments(text: str) -> list[int]:
     return pattern_lines(r"/\*", text)
 
 
-def swift_switches(text: str) -> list[int]:
-    return [text.count("\n", 0, found.start()) + 1 for found in SWIFT_SWITCH_OFF.finditer(text)]
+def switches(text: str) -> list[int]:
+    return [text.count("\n", 0, found.start()) + 1 for found in SWITCH_OFF.finditer(text)]
 
 
 READERS = {
@@ -81,7 +84,11 @@ READERS = {
     ".toml": hash_comments,
     ".sql": sql_comments,
     ".css": css_comments,
-    ".swift": swift_switches,
+    ".swift": switches,
+    ".ts": switches,
+    ".tsx": switches,
+    ".mjs": switches,
+    ".js": switches,
 }
 
 
@@ -91,7 +98,7 @@ def comment_errors(files: list[str], root: Path = ROOT) -> list[str]:
         reader = READERS.get(Path(name).suffix)
         if reader:
             lines = reader((root / name).read_text(encoding="utf-8"))
-            errors += [f"{name}:{line}: code comment" for line in lines]
+            errors += [f"{name}:{line}: code comment, or a mark that switches a check off" for line in lines]
     return errors
 
 

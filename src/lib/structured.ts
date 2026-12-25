@@ -8,7 +8,9 @@ export function structuredData({ event, occurrences }: EventDetail, lang: Lang):
     "@type": "Place",
     name: lang === "en" && event.place_en ? event.place_en : event.place_ja,
     address: {
-      "@type": "PostalAddress", addressCountry: "JP", addressRegion: lang === "ja" ? event.prefecture_ja : event.prefecture_en,
+      "@type": "PostalAddress",
+      addressCountry: "JP",
+      addressRegion: lang === "ja" ? event.prefecture_ja : event.prefecture_en,
       streetAddress: placeText(event, lang),
     },
   };

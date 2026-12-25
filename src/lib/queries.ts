@@ -1,9 +1,10 @@
 import type { DatabaseSync, SQLInputValue } from "node:sqlite";
-import { inflateRawSync } from "node:zlib";
 import { all, first } from "./db";
+import { must } from "./must";
+import { calendar, images, texts } from "./parts";
 import { distanceKm, score } from "./ranking";
 import { matchExpression } from "./search";
-import type { EventDetail, EventImage, EventSummary, EventType, Occurrence, Rule, State } from "./types";
+import type { EventDetail, EventSummary, EventType, State } from "./types";
 
 const SUMMARY = `
   SELECT event.id, event.name_ja, event.name_en, title_ja, title_en, highlight_ja, type, has_fireworks, category,
@@ -18,13 +19,13 @@ const SUMMARY = `
   JOIN rule ON rule.event_id = event.id`;
 
 export interface Filters {
-  from?: string;
-  to?: string;
-  type?: EventType;
-  states?: State[];
-  city?: string;
-  query?: string;
-  undated?: boolean;
+  from?: string | undefined;
+  to?: string | undefined;
+  type?: EventType | undefined;
+  states?: State[] | undefined;
+  city?: string | undefined;
+  query?: string | undefined;
+  undated?: boolean | undefined;
 }
 
 interface Clause {
@@ -140,13 +141,19 @@ export function nearEvents(db: DatabaseSync, options: NearOptions): NearItem[] {
     [lat - latSpan, lat + latSpan, lon - lonSpan, lon + lonSpan, ...values],
   );
   const near = rows
-    .map((row) => ({ ...row, distance_km: Math.round(distanceKm(lat, lon, row.lat!, row.lon!) * 10) / 10 }))
+    .map((row) => ({
+      ...row,
+      distance_km: Math.round(distanceKm(lat, lon, must(row.lat, "lat"), must(row.lon, "lon")) * 10) / 10,
+    }))
     .filter((row) => row.distance_km <= radiusKm);
   if (sort === "best") {
     const scored = near.map((row) => ({ row, value: score(row, today, row.distance_km) }));
-    return scored.sort((a, b) => b.value - a.value || a.row.id - b.row.id).slice(0, limit).map(({ row }) => row);
+    return scored
+      .toSorted((a, b) => b.value - a.value || a.row.id - b.row.id)
+      .slice(0, limit)
+      .map(({ row }) => row);
   }
-  return near.sort((a, b) => sorters[sort](a, b) || a.id - b.id).slice(0, limit);
+  return near.toSorted((a, b) => sorters[sort](a, b) || a.id - b.id).slice(0, limit);
 }
 
 export interface Bounds {
@@ -165,12 +172,13 @@ export interface Cluster {
   unconfirmed: number;
 }
 
-export const PIN_ZOOM = 14;
+const PIN_ZOOM = 14;
 const CELLS_PER_TILE = 4;
 
 export function mapEvents(db: DatabaseSync, bounds: Bounds, zoom: number, filters: Filters) {
   const { sql, values } = clauseOf(filters);
-  const box = "id IN (SELECT id FROM event_position WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ?)";
+  const box =
+    "id IN (SELECT id FROM event_position WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ?)";
   const area = [bounds.south, bounds.north, bounds.west, bounds.east];
   const where = `event.${box} AND ${sql.join(" AND ")}`;
   if (zoom >= PIN_ZOOM) {
@@ -196,27 +204,6 @@ export function mapEvents(db: DatabaseSync, bounds: Bounds, zoom: number, filter
   return { clusters, pins };
 }
 
-interface PackedText {
-  lang: "ja" | "en";
-  history_subject: string | null;
-  content: Uint8Array;
-  licence: string;
-}
-
-const IMAGE = `SELECT image.id, kind, url, width, height, taken_year, is_cropped, caption_ja, caption_en, author, source_name,
-  page_url, licence, licence_url, credit_line FROM image`;
-
-function images(db: DatabaseSync, event: number, motif: string): EventImage[] {
-  const own = all<EventImage>(
-    db,
-    `${IMAGE} JOIN event_image ON image_id = image.id WHERE event_id = ?
-     ORDER BY instr('event organiser visitor place illustration', kind), image.id`,
-    [event],
-  );
-  if (own.some((image) => image.kind !== "place")) return own;
-  return [...own, ...all<EventImage>(db, `${IMAGE} WHERE motif = ? ORDER BY id LIMIT 1`, [motif])];
-}
-
 export function eventDetail(db: DatabaseSync, id: number, today: string): EventDetail | null {
   const event = first<EventSummary>(
     db,
@@ -225,31 +212,16 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
     [id, today],
   );
   if (!event) return null;
-  const texts = all<PackedText>(db, "SELECT lang, history_subject, content, licence FROM event_text WHERE event_id = ?", [id]);
   return {
     event,
-    occurrences: all<Occurrence>(
-      db,
-      `SELECT year, start_date, end_date, month, state, alternative_start, alternative_end, checked_on
-       FROM occurrence WHERE event_id = ? ORDER BY year, start_date`,
-      [id],
-    ),
-    rule: first<Rule>(
-      db,
-      `SELECT kind, month, day, nth, weekday, first_offset, length, every_years, basis, stability FROM rule WHERE event_id = ?`,
-      [id],
-    ) ?? null,
-    past: all(db, "SELECT year, main_day, state FROM past_date WHERE event_id = ? ORDER BY year DESC, main_day DESC", [id]),
+    ...calendar(db, id),
     sources: all(
       db,
       `SELECT url, name_ja, name_en, terms, attribution, checked_on FROM event_source
        JOIN source ON source.id = source_id WHERE event_id = ? ORDER BY event_source.id`,
       [id],
     ),
-    texts: texts.map(({ content, ...text }) => ({
-      ...text,
-      ...(JSON.parse(inflateRawSync(content).toString("utf8")) as { about: string | null; history: string | null }),
-    })),
+    texts: texts(db, id),
     images: images(db, id, event.motif),
     platinum: all(
       db,

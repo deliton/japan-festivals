@@ -3,7 +3,13 @@ import type { EventSummary, Scale, State } from "./types";
 
 const REACH_KM: Record<Scale, number> = { neighbourhood: 8, regional: 25, national: 200 };
 const FAME: Record<Scale, number> = { neighbourhood: 0.3, regional: 0.6, national: 1 };
-const CERTAINTY: Record<State, number> = { confirmed: 1, expected: 0.75, uncertain: 0.4, month_only: 0.15, cancelled: 0 };
+const CERTAINTY: Record<State, number> = {
+  confirmed: 1,
+  expected: 0.75,
+  uncertain: 0.4,
+  month_only: 0.15,
+  cancelled: 0,
+};
 
 export function distanceKm(lat1: number, lon1: number, lat2: number, lon2: number): number {
   const rad = Math.PI / 180;

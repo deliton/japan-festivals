@@ -1,7 +1,7 @@
 const CJK = "\\u3005\\u3007\\u3040-\\u309f\\u30fc\\u3400-\\u4dbf\\u4e00-\\u9fff\\uf900-\\ufaff";
 const RUNS = new RegExp(`[${CJK}]+|[0-9a-z]+`, "g");
 
-export function fold(text: string): string {
+function fold(text: string): string {
   return text
     .normalize("NFKC")
     .toLowerCase()
@@ -14,7 +14,7 @@ export function fold(text: string): string {
 const isAscii = (run: string) => run.charCodeAt(0) < 128;
 
 function bigrams(run: string): string[] {
-  const chars = [...run];
+  const chars = Array.from(run);
   return chars.map((_, index) => chars.slice(index, index + 2).join(""));
 }
 

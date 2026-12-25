@@ -1,7 +1,7 @@
 export type State = "confirmed" | "expected" | "uncertain" | "month_only" | "cancelled";
 export type EventType = "matsuri" | "fireworks";
 export type Scale = "neighbourhood" | "regional" | "national";
-export type Precision = "point" | "venue" | "nearby" | "town" | "town_group" | "unknown";
+type Precision = "point" | "venue" | "nearby" | "town" | "town_group" | "unknown";
 
 export const STATES: readonly State[] = ["confirmed", "expected", "uncertain", "month_only", "cancelled"];
 export const TYPES: readonly EventType[] = ["matsuri", "fireworks"];
@@ -93,8 +93,21 @@ export interface EventDetail {
   occurrences: Occurrence[];
   rule: Rule | null;
   past: { year: number; main_day: string | null; state: "held" | "cancelled" | "not_held" }[];
-  sources: { url: string; name_ja: string; name_en: string; terms: string; attribution: string | null; checked_on: string }[];
-  texts: { lang: "ja" | "en"; about: string | null; history: string | null; history_subject: string | null; licence: string }[];
+  sources: {
+    url: string;
+    name_ja: string;
+    name_en: string;
+    terms: string;
+    attribution: string | null;
+    checked_on: string;
+  }[];
+  texts: {
+    lang: "ja" | "en";
+    about: string | null;
+    history: string | null;
+    history_subject: string | null;
+    licence: string;
+  }[];
   images: EventImage[];
   platinum: { criterion: string; statement_ja: string; statement_en: string; source_url: string; checked_on: string }[];
 }

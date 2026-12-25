@@ -1,0 +1,8 @@
+*.md
+/data/
+/public/data/
+/bench/*.json
+/db/
+/build/
+/private/
+/package-lock.json

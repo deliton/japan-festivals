@@ -41,7 +41,7 @@ def script_commands(_base: str) -> Commands:
 
 
 def repository_commands(_base: str) -> Commands:
-    return [quality("repository.py"), quality("comments.py"), quality("licences.py")]
+    return [quality("repository.py"), quality("comments.py"), quality("licences.py"), quality("languages.py")]
 
 
 def secret_commands(base: str) -> Commands:
@@ -54,6 +54,11 @@ def secret_commands(base: str) -> Commands:
 
 def duplication_commands(_base: str) -> Commands:
     return [["npx", "--yes", "jscpd@5.4.4", "--config", ".jscpd.json"]]
+
+
+def website_commands(_base: str) -> Commands:
+    reporter = ["--format", "github"] if os.environ.get("GITHUB_ACTIONS") else []
+    return [["next", "typegen"], ["tsc", "--noEmit"], ["oxlint", *reporter], ["prettier", "--check", "."], ["knip"]]
 
 
 def swift_format_commands(_base: str) -> Commands:
@@ -75,6 +80,7 @@ CHECKS = {
     "repository": Check("Repository rules", repository_commands),
     "secrets": Check("Secrets", secret_commands, needs=("gitleaks",)),
     "duplication": Check("Duplication", duplication_commands),
+    "website": Check("Website lint", website_commands, areas=("web",), needs=("node",)),
     "swift-format": Check("Swift format", swift_format_commands, areas=("swift",)),
     "swift-lint": Check("SwiftLint", swift_lint_commands, areas=("swift",), needs=("swiftlint",)),
     "swift-complexity": Check("Swift complexity", swift_complexity_commands, areas=("swift",), needs=("python",)),

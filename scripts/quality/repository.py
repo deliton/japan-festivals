@@ -9,7 +9,17 @@ PRIVATE_NAMES = re.compile(r"(^|/)(private|\.env(?!\.example$)[^/]*)(/|$)|\.(p12
 LOCAL_PATHS = re.compile(
     r"(?:file://|(?<![\w.~/:@-]))/(?:(?:Users|home)/[A-Za-z0-9._-]+/|root/)|(?<![\w.~/:@-])/mnt/project-files"
 )
-CHECK_SETTINGS = (".swiftlint.yml", ".swift-format", ".shellcheckrc", "ruff.toml", ".jscpd.json")
+CHECK_SETTINGS = (
+    ".swiftlint.yml",
+    ".swift-format",
+    ".shellcheckrc",
+    "ruff.toml",
+    ".jscpd.json",
+    ".oxlintrc.json",
+    ".prettierrc.json",
+    ".prettierignore",
+    "knip.json",
+)
 SWITCHES = (
     *CHECK_SETTINGS,
     ".ruff.toml",

@@ -1,4 +1,5 @@
 import { type Lang, MONTHS_EN, monthText, rangeText } from "./dates";
+import { must } from "./must";
 import type { EventImage, EventSummary, ImageKind, Rule, State } from "./types";
 
 export const STATE_LABEL: Record<State, Record<Lang, string>> = {
@@ -9,63 +10,93 @@ export const STATE_LABEL: Record<State, Record<Lang, string>> = {
   cancelled: { ja: "中止", en: "Cancelled" },
 };
 
-const ORDINAL_EN: Record<number, string> = { 1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", [-1]: "last" };
+const ORDINAL_EN: Record<number, string> = {
+  1: "first",
+  2: "second",
+  3: "third",
+  4: "fourth",
+  5: "fifth",
+  [-1]: "last",
+};
 const WEEKDAY_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const WEEKDAY_JA = ["月曜", "火曜", "水曜", "木曜", "金曜", "土曜", "日曜"];
 
 const nthJa = (nth: number) => (nth === -1 ? "最終" : `第${nth}`);
 
-function fixedText(rule: Rule, lang: Lang): string {
-  const { month, day, length } = rule;
-  if (lang === "ja") return length === 1 ? `毎年${month}月${day}日` : `毎年${month}月${day}日から${length}日間`;
-  const start = `${MONTHS_EN[month! - 1]} ${day}`;
-  return length === 1 ? `${start} every year` : `${length} days from ${start} every year`;
+type RuleField = "month" | "day" | "nth" | "weekday";
+type RuleWriter = (rule: Rule) => string | null;
+
+const field = (rule: Rule, name: RuleField) => must(rule[name], `rule ${name}`);
+const monthEn = (rule: Rule) => MONTHS_EN[field(rule, "month") - 1];
+const nthEn = (rule: Rule) => ORDINAL_EN[field(rule, "nth")];
+
+function fixedJa(rule: Rule): string {
+  const start = `毎年${rule.month}月${rule.day}日`;
+  return rule.length === 1 ? start : `${start}から${rule.length}日間`;
 }
 
-function weekdayText(rule: Rule, lang: Lang): string {
-  const two = rule.length === 2;
-  if (lang === "ja") return `${rule.month}月の${nthJa(rule.nth!)}${WEEKDAY_JA[rule.weekday!]}${two ? "とその翌日" : ""}`;
-  const base = `the ${ORDINAL_EN[rule.nth!]} ${WEEKDAY_EN[rule.weekday!]} of ${MONTHS_EN[rule.month! - 1]}`;
-  return two ? `${base} and the day after` : base;
+function fixedEn(rule: Rule): string {
+  const start = `${monthEn(rule)} ${rule.day}`;
+  return rule.length === 1 ? `${start} every year` : `${rule.length} days from ${start} every year`;
+}
+
+function weekdayJa(rule: Rule): string {
+  const day = `${rule.month}月の${nthJa(field(rule, "nth"))}${WEEKDAY_JA[field(rule, "weekday")]}`;
+  return rule.length === 2 ? `${day}とその翌日` : day;
+}
+
+function weekdayEn(rule: Rule): string {
+  const base = `the ${nthEn(rule)} ${WEEKDAY_EN[field(rule, "weekday")]} of ${monthEn(rule)}`;
+  return rule.length === 2 ? `${base} and the day after` : base;
 }
 
 const OFFSET_JA: Record<string, string> = {
-  "0:1": "スポーツの日", "-1:1": "スポーツの日の前日", "-2:1": "スポーツの日の前々日",
-  "-1:2": "スポーツの日とその前日", "-2:2": "スポーツの日の直前の土曜と日曜", "-2:3": "スポーツの日までの3連休",
+  "0:1": "スポーツの日",
+  "-1:1": "スポーツの日の前日",
+  "-2:1": "スポーツの日の前々日",
+  "-1:2": "スポーツの日とその前日",
+  "-2:2": "スポーツの日の直前の土曜と日曜",
+  "-2:3": "スポーツの日までの3連休",
 };
 const OFFSET_EN: Record<string, string> = {
-  "0:1": "Sports Day (second Monday of October)", "-1:1": "the day before Sports Day",
-  "-2:1": "the Saturday before Sports Day", "-1:2": "Sports Day and the day before",
-  "-2:2": "the Saturday and Sunday before Sports Day", "-2:3": "the three-day Sports Day weekend",
+  "0:1": "Sports Day (second Monday of October)",
+  "-1:1": "the day before Sports Day",
+  "-2:1": "the Saturday before Sports Day",
+  "-1:2": "Sports Day and the day before",
+  "-2:2": "the Saturday and Sunday before Sports Day",
+  "-2:3": "the three-day Sports Day weekend",
+};
+
+const offset = (rule: Rule) => `${rule.first_offset}:${rule.length}`;
+
+const RULE_WRITERS: Record<string, Record<Lang, RuleWriter>> = {
+  fixed_date: { ja: fixedJa, en: fixedEn },
+  nth_weekday: { ja: weekdayJa, en: weekdayEn },
+  weekend_of_nth_sunday: {
+    ja: (rule) => `${rule.month}月の${nthJa(field(rule, "nth"))}日曜とその前日`,
+    en: (rule) => `the ${nthEn(rule)} Sunday of ${monthEn(rule)} and the day before`,
+  },
+  nearest_sunday: {
+    ja: (rule) => `${rule.month}月${rule.day}日に近い日曜`,
+    en: (rule) => `the Sunday nearest ${monthEn(rule)} ${rule.day}`,
+  },
+  nearest_weekend: {
+    ja: (rule) => `${rule.month}月${rule.day}日に近い日曜とその前日`,
+    en: (rule) => `the Sunday nearest ${monthEn(rule)} ${rule.day} and the day before`,
+  },
+  sports_day: {
+    ja: (rule) => OFFSET_JA[offset(rule)] ?? null,
+    en: (rule) => OFFSET_EN[offset(rule)] ?? null,
+  },
+  first_horse_day: {
+    ja: (rule) => `${rule.month}月の初午の日`,
+    en: (rule) => `the first Day of the Horse in ${monthEn(rule)}`,
+  },
+  setsubun: { ja: () => "節分の日", en: () => "Setsubun, the day before spring begins" },
 };
 
 export function ruleText(rule: Rule, lang: Lang): string | null {
-  const month = rule.month ? MONTHS_EN[rule.month - 1] : "";
-  const offset = `${rule.first_offset}:${rule.length}`;
-  switch (rule.kind) {
-    case "fixed_date":
-      return fixedText(rule, lang);
-    case "nth_weekday":
-      return weekdayText(rule, lang);
-    case "weekend_of_nth_sunday":
-      return lang === "ja"
-        ? `${rule.month}月の${nthJa(rule.nth!)}日曜とその前日`
-        : `the ${ORDINAL_EN[rule.nth!]} Sunday of ${month} and the day before`;
-    case "nearest_sunday":
-      return lang === "ja" ? `${rule.month}月${rule.day}日に近い日曜` : `the Sunday nearest ${month} ${rule.day}`;
-    case "nearest_weekend":
-      return lang === "ja"
-        ? `${rule.month}月${rule.day}日に近い日曜とその前日`
-        : `the Sunday nearest ${month} ${rule.day} and the day before`;
-    case "sports_day":
-      return (lang === "ja" ? OFFSET_JA : OFFSET_EN)[offset] ?? null;
-    case "first_horse_day":
-      return lang === "ja" ? `${rule.month}月の初午の日` : `the first Day of the Horse in ${month}`;
-    case "setsubun":
-      return lang === "ja" ? "節分の日" : "Setsubun, the day before spring begins";
-    default:
-      return null;
-  }
+  return RULE_WRITERS[rule.kind]?.[lang](rule) ?? null;
 }
 
 export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
@@ -80,25 +111,34 @@ export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
   none: { ja: "根拠なし", en: "No basis found" },
 };
 
-export function warningText(event: EventSummary, rule: Rule | null, lang: Lang): string | null {
+function expectedWarning(rule: Rule | null, lang: Lang): string {
   const usual = rule ? ruleText(rule, lang) : null;
-  if (event.state === "expected") {
-    return lang === "ja"
-      ? `主催者の発表はまだありません。${usual ? `例年は${usual}です。` : ""}出かける前に公式情報を確認してください。`
-      : `The organiser has not announced this date yet. ${usual ? `It is usually held on ${usual}. ` : ""}Check official information before you go.`;
+  if (lang === "ja") {
+    const habit = usual ? `例年は${usual}です。` : "";
+    return `主催者の発表はまだありません。${habit}出かける前に公式情報を確認してください。`;
   }
-  if (event.state === "uncertain") {
-    return lang === "ja"
-      ? "この日程は確認できていません。変更や中止の可能性があります。"
-      : "We could not confirm this date. It may change or be cancelled.";
-  }
-  if (event.state === "month_only") {
-    if (!event.month) return lang === "ja" ? "開催日はまだ分かりません。" : "The date is not known yet.";
-    return lang === "ja"
-      ? `${event.month}月に開かれる見込みですが、日にちはまだ分かりません。`
-      : `Expected in ${MONTHS_EN[event.month - 1]}. The day is not known yet.`;
-  }
-  return null;
+  const habit = usual ? `It is usually held on ${usual}. ` : "";
+  return `The organiser has not announced this date yet. ${habit}Check official information before you go.`;
+}
+
+const UNCERTAIN: Record<Lang, string> = {
+  ja: "この日程は確認できていません。変更や中止の可能性があります。",
+  en: "We could not confirm this date. It may change or be cancelled.",
+};
+
+const NO_MONTH: Record<Lang, string> = { ja: "開催日はまだ分かりません。", en: "The date is not known yet." };
+
+function monthOnlyWarning(month: number | null, lang: Lang): string {
+  if (!month) return NO_MONTH[lang];
+  return lang === "ja"
+    ? `${month}月に開かれる見込みですが、日にちはまだ分かりません。`
+    : `Expected in ${MONTHS_EN[month - 1]}. The day is not known yet.`;
+}
+
+export function warningText(event: EventSummary, rule: Rule | null, lang: Lang): string | null {
+  if (event.state === "expected") return expectedWarning(rule, lang);
+  if (event.state === "uncertain") return UNCERTAIN[lang];
+  return event.state === "month_only" ? monthOnlyWarning(event.month, lang) : null;
 }
 
 export function whenText(event: EventSummary, lang: Lang): string {

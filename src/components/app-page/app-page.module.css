@@ -186,8 +186,6 @@
 @media (min-width: 60rem) {
   .stop {
     gap: 5rem;
-    max-width: 62rem;
-    margin: 0 auto;
     padding-top: 6rem;
   }
 
@@ -205,7 +203,6 @@
 
   .below {
     gap: 2.5rem;
-    max-width: none;
   }
 
   .right .words,
@@ -230,7 +227,6 @@
 
   .closing {
     flex-direction: row;
-    justify-content: center;
     gap: 3rem;
     padding-top: 5rem;
   }

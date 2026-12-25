@@ -6,6 +6,7 @@ from pathlib import Path
 
 import rows
 import tree
+from closed import refuse_closed
 from editions import ROOT, edition
 from search_text import indexed
 
@@ -137,8 +138,11 @@ def build(catalog: dict, reference: dict, database: Path, with_body: bool = Fals
 def load(name: str = "open", root: Path = ROOT) -> tuple[dict, dict]:
     data = edition("open", root).data
     catalog = tree.read_tree(*dict.fromkeys((data, edition(name, root).data)))
+    known = tree.read_json(data / "sources.json")
+    if name == "open":
+        refuse_closed(catalog, known)
     sources = [
         {"id": key, **{field: value[field] for field in ("name_ja", "name_en", "terms", "attribution")}}
-        for key, value in tree.read_json(data / "sources.json").items()
+        for key, value in known.items()
     ]
     return catalog, {"municipalities": tree.read_json(data / "municipalities.json"), "sources": sources}

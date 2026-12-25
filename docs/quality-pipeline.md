@@ -9,7 +9,7 @@ The static checks come from the owner's stations app, [jr-stations-map](https://
 | Check | Name | Tool | Fails when | Runs when |
 | --- | --- | --- | --- | --- |
 | Scripts and workflows | `scripts` | ruff, lizard, `unittest`, shellcheck, actionlint | lint or format of any Python file, a function over complexity 10, 40 lines or 5 parameters, a file over 300 lines, a failing test of the quality scripts, a shell or workflow problem | always |
-| Repository rules | `repository` | our own scripts | a private file, a photo or video file, a path of someone's computer, a file that would switch a check off, a code comment, a source, festival, photo or text without a licence, a text of the app missing in one language | always |
+| Repository rules | `repository` | our own scripts | a private file, a photo or video file, a path of someone's computer, a file that would switch a check off, a code comment, a photo or text without a licence, anything but the name, date and place from a source without an open licence, anything at all from a site that forbids reproduction, a text of the app missing in one language | always |
 | Secrets | `secrets` | gitleaks 8.24.3 | a secret in the commits of the pull request or in the files | always |
 | Duplication | `duplication` | jscpd 5.4.4 | a repeated block of 60 tokens and 6 lines or more, in Swift, TypeScript, JavaScript, Python, CSS or SQL | always |
 | Website lint | `website` | TypeScript 7.1, oxlint 1.99, Prettier 3.10, knip 6.58 | a type error, a lint rule, a difference from the format, an unused file, export or package | the website, its tests or `bench/` changed |

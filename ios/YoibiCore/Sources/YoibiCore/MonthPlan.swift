@@ -17,7 +17,6 @@ public struct DayCell: Hashable, Sendable, Identifiable {
     public let isHoliday: Bool
 
     public var id: Day { day }
-    public var hasEvents: Bool { count >= 1 }
 
     public static func empty(_ day: Day) -> DayCell {
         DayCell(
@@ -46,7 +45,6 @@ public struct MonthPlan: Sendable {
     public let hasAnyKnownEvent: Bool
     public let onlyEvent: EventSummary?
 
-    public var leadingBlanks: Int { month.first.weekday }
     public var total: Int { yearCounts[month.month - 1] }
 }
 

@@ -39,6 +39,23 @@ Push the change: the next build of the website and the next update of the app no
 
 The first picture of a festival keeps the lowest number, and the lowest number is on the card. To put a better one in front later, write it in `reviews/` and swap the two numbers in `numbers/`.
 
+## How the texts are written
+
+The source is one or more articles of the Japanese Wikipedia, read with their revision. The article is information, never something to copy.
+
+1. Read the festival in the catalogue first: town, place, rule and fireworks. The article must be about the same festival at the same place, so beware of shrines with the same name.
+2. Write the facts, five to nine plain sentences in our own words, each with its article and revision. `key` is one of `what_happens`, `origin`, `deity`, `name_meaning`, `interrupted`, `celebrates`, `designation` and `first_held`.
+3. Write `about` from the facts: two or three sentences, 60 to 130 characters in Japanese and 30 to 60 words in English. It says what it is, the town and the place, the month and what a visitor sees.
+4. Write `history` from the facts: two to four sentences, 80 to 180 characters and 40 to 80 words. `history_subject` is `festival`, or `place` when only the shrine or temple has a history. With nothing sure to say, both are `null`.
+5. Give the texts to a reader who did not write them, to check each claim against the article.
+
+- When the article and the catalogue give different dates, keep the month or season both agree on, or leave the date out.
+- A legend stays a legend: 「と伝わります」, "is said to".
+- Leave out what goes out of date, accidents, scandals, living private people, prices and access.
+- Do not guess a reading. When the article does not give it, write the English without the name.
+- Years are western years. No praise, no dashes, no exclamation marks. Both languages say the same.
+- When the article says nothing on what happens at the festival, there is no text.
+
 ## Doing another prefecture
 
 1. Add it to `regions.json`.

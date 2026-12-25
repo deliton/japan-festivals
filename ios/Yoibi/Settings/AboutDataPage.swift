@@ -25,10 +25,10 @@ struct AboutDataPage: View {
                     Text(updated).foregroundStyle(Color.inkSecondary)
                 }
                 .accessibilityElement(children: .combine)
-                if let server = AppConfiguration.server {
-                    Link(destination: server) { LinkRow(title: language("ウェブサイト", "Website"), icon: .globe) }
+                if let website = AppConfiguration.website(language) {
+                    Link(destination: website) { LinkRow(title: language("ウェブサイト", "Website"), icon: .globe) }
                 }
-                if let code = AppConfiguration.website {
+                if let code = AppConfiguration.code {
                     Link(destination: code) {
                         LinkRow(title: language("公開コード（PolyForm Strict 1.0.0）", "Public code (PolyForm Strict 1.0.0)"))
                     }
@@ -113,48 +113,4 @@ struct SourceLine: View {
     }
 
     private var name: String { text.language(source.nameJa, source.nameEn) }
-}
-
-struct PrivacyPage: View {
-    @Environment(\.language) private var language
-
-    var body: some View {
-        PageScaffold(title: language("プライバシー", "Privacy")) {
-            ForEach(paragraphs, id: \.self) { TextBlock(text: $0) }
-        }
-    }
-
-    private var host: String { AppConfiguration.photoHost ?? language("よいびのサーバー", "Yoibi’s server") }
-
-    private var paragraphs: [String] {
-        [
-            language(
-                "よいびにアカウントはありません。名前もメールアドレスも集めません。",
-                "Yoibi has no accounts. It does not collect your name or email address."),
-            language(
-                "登録した場所、絞り込みチップ、言語の設定は、このiPhoneの中だけに保存されます。",
-                "Your places, filter chips and language are saved only on this iPhone."
-            ),
-            language(
-                "現在地は、ボタンを押したときに確認し、近くの祭りを優先して表示するために使います。地図では、ボタンを押してから地図を閉じるまで現在地を表示します。"
-                    + "場所の名前を調べるために、位置や検索した言葉がAppleのマップに送られます。よいびには何も送りません。",
-                "Your location is read when you press the button, and is used to show festivals near you first. After "
-                    + "you press it on the map, the map shows where you are until you leave the map. "
-                    + "To look up place names, your position or the words you search for are sent to Apple Maps. "
-                    + "Nothing is sent to Yoibi."
-            ),
-            language(
-                "写真は、\(host)から読み込みます。一部の写真は、公開元のサイトから直接読み込みます。"
-                    + "読み込むときに、読み込み先に通信の記録が残ることがあります。",
-                "Photos load from \(host). Some load directly from the site that publishes them. "
-                    + "Whoever runs the server or site may keep a record of the request."
-            ),
-            language(
-                "写真を送る機能は、まだ始まっていません。よいびが読めるのは、iOSの選択画面であなたが選んだ写真だけです。"
-                    + "今の版では、選んだ写真もこのiPhoneの外には送られません。",
-                "Sending photos is not open yet. Yoibi can read only the photos you choose in the iOS picker. In this "
-                    + "version, even those are not sent anywhere."
-            ),
-        ]
-    }
 }

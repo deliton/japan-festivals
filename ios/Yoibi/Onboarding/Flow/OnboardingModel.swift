@@ -27,9 +27,14 @@ final class OnboardingModel {
     private(set) var locationProblem: PlaceError?
     private(set) var searched: PlaceSlot?
     private(set) var landings = 0
+    var festivalCrop = 0.0
+    private(set) var isFlying = false
+    private(set) var flightEnd = 0.0
 
     @ObservationIgnored var clock = SceneClock()
     @ObservationIgnored var scale = 1.0
+    @ObservationIgnored var wasAway = false
+    @ObservationIgnored var isStill = false
     @ObservationIgnored var startCentre = CGPoint(x: 195, y: 768)
     @ObservationIgnored var rowCentres: [PlaceSlot: CGPoint] = [:]
     @ObservationIgnored private(set) var festival = FestivalStage.show
@@ -47,12 +52,13 @@ final class OnboardingModel {
         self.onFinish = onFinish
     }
 
-    func cross(isStill: Bool) {
+    func cross() {
         guard !hasCrossed else { return }
         crossed = clock.now
         townState.arrival = crossed + Self.crossing
         town = TownState.show(arrival: townState.arrival, origin: onStage(startCentre))
-        withAnimation(isStill ? .easeInOut(duration: 0.25) : .timingCurve(0.5, 0, 0.15, 1, duration: 0.62)) {
+        fly(for: 2.2)
+        animate(.timingCurve(0.5, 0, 0.15, 1, duration: 0.62)) {
             hasCrossed = true
         }
     }
@@ -61,7 +67,7 @@ final class OnboardingModel {
         guard !isLocating else { return }
         townState.locating = clock.now
         townState.denied = nil
-        withAnimation(.snappy) {
+        animate(.snappy) {
             isLocating = true
             locationProblem = nil
         }
@@ -78,14 +84,16 @@ final class OnboardingModel {
     }
 
     func openSearch(_ slot: PlaceSlot) {
-        stopLocating()
-        withAnimation(.smooth(duration: 0.3)) {
+        if slot == .home {
+            stopLocating()
+        }
+        animate(.smooth(duration: 0.3)) {
             searched = slot
         }
     }
 
     func closeSearch() {
-        withAnimation(.smooth(duration: 0.22)) {
+        animate(.smooth(duration: 0.22)) {
             searched = nil
         }
     }
@@ -102,10 +110,14 @@ final class OnboardingModel {
     }
 
     func choose(_ place: PlaceResult, for slot: PlaceSlot) {
-        closeSearch()
-        stopLocating()
+        if searched == slot {
+            closeSearch()
+        }
+        if slot == .home {
+            stopLocating()
+        }
         celebrate(slot)
-        withAnimation(.snappy) {
+        animate(.snappy) {
             places[slot] = place
             locationProblem = slot == .home ? nil : locationProblem
         }
@@ -117,12 +129,32 @@ final class OnboardingModel {
         labels[slot] = trimmed.isEmpty ? nil : String(trimmed.prefix(20))
     }
 
+    func comeBack() {
+        defer { wasAway = false }
+        guard wasAway, locationProblem == .denied else { return }
+        townState.denied = nil
+        locationProblem = nil
+    }
+
+    func land() {
+        isFlying = false
+    }
+
     func finish() {
         stopLocating()
         let saved = PlaceSlot.allCases.compactMap { slot in
             places[slot]?.saved(in: slot, label: labels[slot])
         }
         onFinish(OnboardingOutcome(places: saved))
+    }
+
+    private func animate(_ animation: Animation, _ change: () -> Void) {
+        withAnimation(isStill ? nil : animation, change)
+    }
+
+    private func fly(for seconds: Double) {
+        flightEnd = max(flightEnd, clock.now + seconds)
+        isFlying = !isStill
     }
 
     private func stopLocating() {
@@ -133,7 +165,7 @@ final class OnboardingModel {
 
     private func refuse(_ problem: PlaceError) {
         townState.denied = clock.now
-        withAnimation(.snappy) {
+        animate(.snappy) {
             stopLocating()
             locationProblem = problem
         }
@@ -152,6 +184,7 @@ final class OnboardingModel {
         townState.walks.append(
             .init(start: now + TownState.spark + 0.12, origin: origin, goal: TownState.foxStops[index])
         )
+        fly(for: TownState.spark * 1.4 + 0.1)
         let row = rowCentres[slot].map(onStage) ?? CGPoint(x: 42, y: 300)
         comets = comets.suffix(3) + [Comet(start: now, place: index, origin: row)]
         let colours: [ShellColours] = [.coral, .sky, .gold]

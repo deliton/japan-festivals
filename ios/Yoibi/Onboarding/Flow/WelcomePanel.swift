@@ -3,12 +3,11 @@ import YoibiCore
 
 struct WelcomePanel: View {
     let model: OnboardingModel
-    let onStart: () -> Void
 
     @Environment(\.language) private var language
 
     var body: some View {
-        VStack(spacing: 16) {
+        PanelScaffold(margins: EdgeInsets(top: 18, leading: 24, bottom: 34, trailing: 24)) {
             BrandMark()
             Text(language("近くの祭りと花火が\n見つかる", "Find matsuri and fireworks near you"))
                 .font(.zenBlack(26))
@@ -22,10 +21,9 @@ struct WelcomePanel: View {
                 point(2, "check", language("アカウントは要りません", "No account needed"))
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            Spacer(minLength: 8)
+        } actions: {
             startButton
         }
-        .padding(EdgeInsets(top: 18, leading: 24, bottom: 34, trailing: 24))
     }
 
     private func point(_ order: Int, _ icon: String, _ text: String) -> some View {
@@ -38,7 +36,7 @@ struct WelcomePanel: View {
     }
 
     private var startButton: some View {
-        Button(language("はじめる", "Get started"), action: onStart)
+        Button(language("はじめる", "Get started"), action: model.cross)
             .buttonStyle(PrimaryButtonStyle())
             .onGeometryChange(for: CGPoint.self) { proxy in
                 let frame = proxy.frame(in: .named(OnboardingView.space))

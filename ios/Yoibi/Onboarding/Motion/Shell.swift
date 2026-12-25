@@ -109,7 +109,7 @@ struct ShellFactory {
 
     private var botan: Shell {
         Shell(
-            sparks: sphere(count(76), seed: seed, jitter: 0.1) + heart(count(22), jitter: 0.24, size: 0.42, life: 0.86),
+            sparks: sphere(count(76), seed: seed, jitter: 0.3) + heart(count(22), jitter: 0.24, size: 0.42, life: 0.86),
             drag: 3.6, gravity: 20, trail: 0.11, life: 1.8,
             fades: [
                 .init(start: colours.outer, end: colours.outer.mixed(with: .cream, 0.35)),

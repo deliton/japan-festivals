@@ -1,6 +1,8 @@
 import SwiftUI
+import YoibiCore
 
 struct BrandMark: View {
+    @Environment(\.language) private var language
     @Environment(\.accessibilityReduceMotion) private var isStill
     @State private var hasArrived = false
 
@@ -17,7 +19,7 @@ struct BrandMark: View {
                 .frame(width: 72, height: 26)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(verbatim: "よいび"))
+        .accessibilityLabel(language("よいび", "Yoibi"))
         .onAppear { hasArrived = true }
     }
 

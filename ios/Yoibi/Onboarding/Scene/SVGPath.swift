@@ -4,6 +4,7 @@ struct SVGPath {
     private let scanner: Scanner
     private var path = Path()
     private var current = CGPoint.zero
+    private var control: CGPoint?
 
     private init(_ text: String) {
         scanner = Scanner(string: text)
@@ -46,6 +47,7 @@ struct SVGPath {
         case 1 where command == "M": path.move(to: end)
         default: path.addLine(to: end)
         }
+        control = points.count == 3 ? points[1] : nil
         current = end
         return true
     }
@@ -55,9 +57,15 @@ struct SVGPath {
         case "H": scanner.scanDouble().map { [CGPoint(x: $0, y: current.y)] }
         case "V": scanner.scanDouble().map { [CGPoint(x: current.x, y: $0)] }
         case "C": pairs(3)
+        case "S": pairs(2).map { [mirrored] + $0 }
         case "Q": pairs(2)
         default: pairs(1)
         }
+    }
+
+    private var mirrored: CGPoint {
+        let last = control ?? current
+        return CGPoint(x: 2 * current.x - last.x, y: 2 * current.y - last.y)
     }
 
     private func pairs(_ count: Int) -> [CGPoint]? {

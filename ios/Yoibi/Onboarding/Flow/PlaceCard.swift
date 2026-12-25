@@ -6,6 +6,8 @@ struct PlaceCard: View {
     let slot: PlaceSlot
 
     @Environment(\.language) private var language
+    @Environment(\.isLargeText) private var isLargeText
+    @Environment(\.accessibilityReduceMotion) private var isStill
     @State private var isRenaming = false
     @State private var label = ""
 
@@ -20,8 +22,13 @@ struct PlaceCard: View {
             }
             .buttonStyle(PressableStyle())
             .accessibilityIdentifier("place-\(slot.rawValue)")
-            .overlay(alignment: .topTrailing) { renameButton }
-            if slot == .home, place == nil, model.locationProblem == nil {
+            .overlay(alignment: .topTrailing) {
+                if !isLargeText { renameButton }
+            }
+            if isLargeText {
+                renameButton.frame(maxWidth: .infinity, alignment: .trailing)
+            }
+            if slot == .home, place == nil, model.locationProblem != .denied {
                 locationButton
             }
         }
@@ -39,7 +46,7 @@ struct PlaceCard: View {
             lead
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.footnote).foregroundStyle(Color.inkSecondary)
-                    .padding(.trailing, slot == .home ? 0 : 84)
+                    .padding(.trailing, slot == .home || isLargeText ? 0 : 84)
                 value
             }
             .multilineTextAlignment(.leading)
@@ -60,7 +67,7 @@ struct PlaceCard: View {
 
     private var lead: some View {
         DrawnIcon(name: icon, size: 24, delay: 0.13 + Double(slot.rawValue) * 0.11)
-            .keyframeAnimator(initialValue: 0.0, trigger: place) { icon, lift in
+            .keyframeAnimator(initialValue: 0.0, trigger: isStill ? nil : place) { icon, lift in
                 icon.offset(y: -5 * lift).scaleEffect(1 + 0.14 * lift)
             } keyframes: { _ in
                 SpringKeyframe(1, duration: 0.16, spring: .snappy)
@@ -110,6 +117,7 @@ struct PlaceCard: View {
                     .contentShape(.rect)
             }
             .buttonStyle(PressableStyle())
+            .accessibilityLabel(language("\(title)の名前を変更", "Rename \(title)"))
         }
     }
 

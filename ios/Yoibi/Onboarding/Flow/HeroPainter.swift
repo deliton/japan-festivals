@@ -11,6 +11,7 @@ struct HeroPainter {
     let state: TownState
     let crossed: Double
     let comets: [OnboardingModel.Comet]
+    let crop: Double
     let time: Double
 
     private var age: Double { time - crossed }
@@ -23,10 +24,11 @@ struct HeroPainter {
         state = model.townState
         crossed = model.crossed
         comets = model.comets
+        crop = model.festivalCrop
         self.time = time
     }
 
-    func drawHero(in context: GraphicsContext, crop: Double) {
+    func drawHero(in context: GraphicsContext) {
         if age < Self.horizon {
             let camera = pow(Motion.clamp(age / Self.horizon), 2)
             let hasLeft = age >= Self.lift
@@ -61,10 +63,6 @@ struct HeroPainter {
         }
     }
 
-    var isOverlayBusy: Bool {
-        (age >= 0 && age < 2.2) || comets.contains { time - $0.start < TownState.spark * 1.4 }
-    }
-
     func drawOverlay(in context: GraphicsContext) {
         if age >= 0, age < 2.2, let rocket = town.opening.first {
             HanabiSky.drawRise(of: rocket, at: time, in: context)
@@ -85,7 +83,7 @@ struct HeroPainter {
 
     private func somersault(_ progress: Double) -> CGAffineTransform {
         let scale = Motion.lerp(art.foxInFestival.a, art.foxInTown.a, Motion.smooth(0.1, 0.95, progress))
-        let ground = Motion.lerp(418.7, 177.1, pow(progress, 0.62))
+        let ground = Motion.lerp(418.7 - crop, 177.1, pow(progress, 0.62))
         let down = ground - 104 * sin(.pi * pow(progress, 0.8)) - 260 * scale
         return CGAffineTransform(translationX: Motion.lerp(69.6, 112.9, progress), y: down)
             .rotated(by: Motion.turn * Motion.smooth(0.12, 0.86, progress))

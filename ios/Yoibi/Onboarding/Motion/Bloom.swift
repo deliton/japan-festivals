@@ -38,7 +38,15 @@ struct Bloom {
         let longest = shell.trail * (0.7 + 0.45 * Motion.hash(seed, index + 60))
         let early = age * (launch.kind == .yashi ? 0.66 : 0.5)
         let shrink = launch.kind == .yanagi ? 1 : Motion.lerp(1, 0.55, Motion.smooth(0.3, 0.9, progress))
-        return min(longest, early) * shrink
+        return min(longest, early) * shrink * youth(launch.kind)
+    }
+
+    private func youth(_ kind: ShellKind) -> Double {
+        switch kind {
+        case .yashi, .yanagi: 1
+        case .botan, .kitsune: Motion.smooth(0.3, 0.6, age)
+        case .kiku, .senrin: Motion.smooth(0.1, 0.9, age)
+        }
     }
 
     private func drawSpark(_ spark: Spark, _ index: Int, _ ink: Ink, into strokes: inout Strokes) {
@@ -71,7 +79,7 @@ struct Bloom {
     private func drawFlower(_ spark: Spark, _ index: Int, _ ink: Ink, into strokes: inout Strokes) {
         let open = age - spark.delay
         if open < 0 {
-            let points = [position(spark, age), position(spark, max(0, age - min(0.09, age * 0.4)))]
+            let points = [position(spark, age), position(spark, max(0, age - min(0.09, age * 0.4) * youth(.senrin)))]
             let alpha = 0.5 * (1 - Motion.smooth(spark.delay * 0.4, spark.delay, age) * 0.6)
             strokes.streak(points, width: 1.1, ink: .gold, alpha: alpha)
         } else if open < 0.95 {

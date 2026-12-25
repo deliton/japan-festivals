@@ -4,6 +4,7 @@ import YoibiCore
 struct LanguageSwitch: View {
     @Binding var choice: LanguageChoice
     @Environment(\.language) private var language
+    @Environment(\.accessibilityReduceMotion) private var isStill
     @Namespace private var thumb
 
     var body: some View {
@@ -20,7 +21,7 @@ struct LanguageSwitch: View {
     private func option(_ option: LanguageChoice, means shown: Language) -> some View {
         let isOn = language == shown
         return Button {
-            withAnimation(.spring(duration: 0.34, bounce: 0.25)) {
+            withAnimation(isStill ? nil : .spring(duration: 0.34, bounce: 0.25)) {
                 choice = option
             }
         } label: {

@@ -9,20 +9,22 @@ struct PlacesPanel: View {
     @State private var hasArrived = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            arriving(0, title)
-            if let problem = model.locationProblem {
-                LocationNotice(problem: problem)
-                    .transition(.offset(y: -10).combined(with: .opacity))
+        PanelScaffold(margins: EdgeInsets(top: 12, leading: 16, bottom: 28, trailing: 16)) {
+            VStack(alignment: .leading, spacing: 10) {
+                arriving(0, title)
+                if let problem = model.locationProblem {
+                    LocationNotice(problem: problem)
+                        .transition(.offset(y: -10).combined(with: .opacity))
+                }
+                ForEach(PlaceSlot.allCases) { slot in
+                    arriving(slot.rawValue, PlaceCard(model: model, slot: slot))
+                }
+                arriving(4, note)
             }
-            ForEach(PlaceSlot.allCases) { slot in
-                arriving(slot.rawValue, PlaceCard(model: model, slot: slot))
-            }
-            arriving(4, note)
-            Spacer(minLength: 8)
+            .frame(maxWidth: .infinity, alignment: .leading)
+        } actions: {
             arriving(5, actions)
         }
-        .padding(EdgeInsets(top: 12, leading: 16, bottom: 28, trailing: 16))
         .onAppear { hasArrived = true }
     }
 

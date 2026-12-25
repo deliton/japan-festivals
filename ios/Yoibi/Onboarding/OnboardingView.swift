@@ -32,27 +32,7 @@ struct OnboardingView: View {
         GeometryReader { proxy in
             let scale = Self.scale(of: proxy.size.width)
             let tall = proxy.size.height + proxy.safeAreaInsets.top + proxy.safeAreaInsets.bottom
-            ZStack(alignment: .top) {
-                page(scale: scale, tall: tall)
-                    .accessibilityHidden(model.searched != nil)
-                if model.isFlying {
-                    FlightOverlay(model: model, scale: scale, isRunning: isRunning)
-                }
-                if let slot = model.searched {
-                    SearchPanel(model: model, slot: slot)
-                        .padding(.top, proxy.safeAreaInsets.top)
-                        .padding(.bottom, proxy.safeAreaInsets.bottom)
-                        .background(Color.ground)
-                        .accessibilityAddTraits(.isModal)
-                        .transition(.offset(y: 28).combined(with: .opacity))
-                }
-            }
-            .coordinateSpace(.named(Self.space))
-            .ignoresSafeArea()
-            .onChange(of: Frame(scale: scale, tall: tall), initial: true) { _, frame in
-                model.scale = frame.scale
-                model.festivalCrop = max(0, FestivalStage.size.height - frame.festival / frame.scale)
-            }
+            layers(Frame(scale: scale, tall: tall), insets: proxy.safeAreaInsets)
         }
         .background(Color.ground.ignoresSafeArea())
         .foregroundStyle(Color.ink)
@@ -75,23 +55,46 @@ struct OnboardingView: View {
         }
     }
 
+    private func layers(_ frame: Frame, insets: EdgeInsets) -> some View {
+        ZStack(alignment: .top) {
+            page(frame)
+                .accessibilityHidden(model.searched != nil)
+            if model.isFlying {
+                FlightOverlay(model: model, scale: frame.scale, isRunning: isRunning)
+            }
+            if let slot = model.searched {
+                SearchPanel(model: model, slot: slot)
+                    .padding(.top, insets.top)
+                    .padding(.bottom, insets.bottom)
+                    .background(Color.ground)
+                    .accessibilityAddTraits(.isModal)
+                    .transition(.offset(y: 28).combined(with: .opacity))
+            }
+        }
+        .coordinateSpace(.named(Self.space))
+        .ignoresSafeArea()
+        .onChange(of: frame, initial: true) { _, frame in
+            model.scale = frame.scale
+            model.festivalCrop = max(0, FestivalStage.size.height - frame.festival / frame.scale)
+        }
+    }
+
     private var isRunning: Bool { scenePhase == .active && model.searched == nil }
 
-    private func page(scale: Double, tall: Double) -> some View {
-        let festival = Frame(scale: scale, tall: tall).festival
-        let height = model.hasCrossed ? TownState.size.height * scale : festival
+    private func page(_ frame: Frame) -> some View {
+        let height = model.hasCrossed ? TownState.size.height * frame.scale : frame.festival
         return VStack(spacing: 0) {
-            HeroView(model: model, scale: scale, height: height, isRunning: isRunning)
-                .overlay(alignment: .top) { languageSwitch.padding(.top, tall > 700 ? 62 : 28) }
+            HeroView(model: model, scale: frame.scale, height: height, isRunning: isRunning)
+                .overlay(alignment: .top) { languageSwitch.padding(.top, frame.tall > 700 ? 62 : 28) }
                 .zIndex(1)
             ZStack(alignment: .top) {
                 if model.hasCrossed {
                     PlacesPanel(model: model)
-                        .frame(height: max(0, tall - height))
+                        .frame(height: max(0, frame.tall - height))
                         .transition(.identity)
                 } else {
                     WelcomePanel(model: model)
-                        .frame(height: max(0, tall - height))
+                        .frame(height: max(0, frame.tall - height))
                         .transition(.asymmetric(insertion: .identity, removal: leaving))
                 }
             }

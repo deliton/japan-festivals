@@ -8,7 +8,7 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 mkdir -p build
 
 case "$target" in
-simulator) options=(-configuration Debug -destination "generic/platform=iOS Simulator" ARCHS=arm64) ;;
+simulator) options=(-configuration Debug -destination "generic/platform=iOS Simulator" ARCHS="$(uname -m)") ;;
 device) options=(-configuration Release -destination "generic/platform=iOS") ;;
 *)
     echo "$usage" >&2

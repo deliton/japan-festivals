@@ -14,8 +14,8 @@ permissions:
 jobs:
   build:
     name: Build and screens
-    runs-on: macos-15
-    timeout-minutes: 40
+    runs-on: macos-15-intel
+    timeout-minutes: 60
     if: github.event.action != 'labeled' || github.event.label.name == 'ios:screens'
     concurrency:
       group: ios-${{ github.event.pull_request.number || github.sha }}

@@ -19,6 +19,10 @@ interface Words {
   references: Reference[];
   photos: string;
   photosNote: string;
+  texts: string;
+  textsNote: string;
+  adapted: string;
+  copied: string;
   photoPages: string;
   pageTitle: (page: number, pages: number) => string;
   previous: string;
@@ -37,7 +41,6 @@ interface Words {
   cropped: string;
   uncropped: string;
   report: string;
-  contact: string;
 }
 
 const CC_BY = "https://creativecommons.org/licenses/by/4.0/";
@@ -92,6 +95,10 @@ export const SOURCES: Record<Lang, Words> = {
     next: "次のページ",
     photosNote:
       "「イラスト」と書かれた絵は、よいびのために描いた図です。行事の写真ではありません。カードなどの小さい写真は、枠に合わせて端が隠れることがあります。",
+    texts: "文章の出典",
+    textsNote: "祭りの紹介や由来のうち、ほかの方の文章を使ったものです。",
+    adapted: "内容を編集しています",
+    copied: "原文のまま",
     noPhotos: "写真はまだありません。",
     used: "使った内容",
     terms: "利用条件",
@@ -106,7 +113,6 @@ export const SOURCES: Record<Lang, Words> = {
     cropped: "トリミングあり",
     uncropped: "トリミングなし",
     report: "この写真を報告",
-    contact: "掲載について連絡したい方：[連絡先は準備中]",
   },
   en: {
     title: "Sources and photos",
@@ -148,6 +154,10 @@ export const SOURCES: Record<Lang, Words> = {
     next: "Next page",
     photosNote:
       "Pictures labelled “Illustration” were drawn for Yoibi. They are not photos of the event. Small photos, such as those on cards, may have their edges hidden to fit the frame.",
+    texts: "Text credits",
+    textsNote: "Descriptions and histories of festivals that use the writing of others.",
+    adapted: "Edited by us",
+    copied: "Unchanged",
     noPhotos: "There are no photos yet.",
     used: "Used for",
     terms: "Terms",
@@ -162,6 +172,5 @@ export const SOURCES: Record<Lang, Words> = {
     cropped: "Cropped",
     uncropped: "Not cropped",
     report: "Report this photo",
-    contact: "To contact us about something shown here: [contact address to come]",
   },
 };

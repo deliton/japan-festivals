@@ -57,7 +57,6 @@ interface FormCopy {
   location: string;
   removal: string;
   removalText: string;
-  removalContact: string;
 }
 
 export const FORMS: Record<Lang, FormCopy> = {
@@ -144,9 +143,9 @@ export const FORMS: Record<Lang, FormCopy> = {
     next: "次回の開催日",
     nextHint: "日付か「未定」",
     location: "位置情報は削除します。",
-    removal: "写真を削除したいとき",
-    removalText: "団体名と、削除したい写真のページをお知らせください。",
-    removalContact: "[削除依頼の連絡先は準備中]",
+    removal: "写真や文章を取り下げてほしいとき",
+    removalText:
+      "権利をお持ちの方、写っている方は、ページのアドレスと、どの写真や文章かをお知らせください。確認して取り下げます。",
   },
   en: {
     pages: {
@@ -232,8 +231,8 @@ export const FORMS: Record<Lang, FormCopy> = {
     next: "Next date",
     nextHint: "A date, or “not decided”",
     location: "Location data is removed.",
-    removal: "To have a photo removed",
-    removalText: "Tell us the name of your group and the page the photo is on.",
-    removalContact: "[contact for removals to come]",
+    removal: "To have a photo or text taken down",
+    removalText:
+      "If you own it, or you are in the photo, tell us the address of the page and which photo or text it is. We will check and take it down.",
   },
 };

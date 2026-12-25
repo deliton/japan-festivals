@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Removal } from "@/components/forms/removal";
 import { SOURCES } from "@/components/sources/copy";
 import { ReferenceList, SourceList } from "@/components/sources/source-list";
 import styles from "@/components/sources/sources.module.css";
@@ -7,8 +8,8 @@ import { Section } from "@/components/ui/section";
 import { TitledPage } from "@/components/ui/titled-page";
 import { isLang } from "@/lib/dates";
 import { pageMetadata } from "../../_data/metadata";
-import { photoCredits, usedSources } from "../../_data/sources";
-import { PhotoSection } from "./photo-section";
+import { usedSources } from "../../_data/sources";
+import { CreditLists, creditsOn } from "./credit-lists";
 
 export const revalidate = 3600;
 
@@ -33,7 +34,8 @@ export default async function Page({ params }: PageProps<"/[lang]/sources">) {
       <Section title={words.positions}>
         <ReferenceList lang={lang} />
       </Section>
-      <PhotoSection lang={lang} found={photoCredits()} />
+      <CreditLists lang={lang} found={creditsOn(1)} />
+      <Removal lang={lang} />
     </TitledPage>
   );
 }

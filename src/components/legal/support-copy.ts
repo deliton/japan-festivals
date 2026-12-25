@@ -13,7 +13,6 @@ interface SupportCopy {
   lead: string;
   contact: string;
   contactText: string;
-  contactAddress: string;
   report: string;
   organisers: string;
   topics: readonly { title: string; questions: readonly Question[] }[];
@@ -27,7 +26,6 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
     lead: "「よいび」のサイトと、準備中のiPhoneアプリについての、よくある質問です。",
     contact: "お問い合わせ",
     contactText: "ここに答えがないときは、こちらへ。",
-    contactAddress: "[連絡先は準備中]",
     report: "写真や間違いを報告",
     organisers: "神社・主催者の方へ",
     topics: [
@@ -129,7 +127,6 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
     lead: "Common questions about the Yoibi website and the iPhone app that is on its way.",
     contact: "Contact",
     contactText: "For anything this page does not answer.",
-    contactAddress: "[contact address to come]",
     report: "Report a photo or a mistake",
     organisers: "Shrines and organisers",
     topics: [

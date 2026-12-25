@@ -13,7 +13,7 @@ import {
 import { coveredAreas } from "@/app/_data/list";
 import { PREFECTURES } from "@/app/_data/prefectures";
 import { sitePages } from "@/app/_data/site-pages";
-import { photoCredits, usedSources } from "@/app/_data/sources";
+import { photoCredits, textCredits, usedSources } from "@/app/_data/sources";
 import { busiestMonth, planYear } from "@/components/areas/year";
 
 const row = (code: string, name_ja: string, name_en: string, held = 1, parent: string | null = null): Municipality => ({
@@ -151,4 +151,8 @@ it("credits every source and photo", () => {
   const { photos, pages } = photoCredits();
   expect(pages).toBe(1);
   expect(photos.every(({ author, licence, events }) => author && licence && events.length > 0)).toBe(true);
+});
+
+it("answers an empty page of text credits instead of failing", () => {
+  expect(textCredits(9)).toEqual({ texts: [], pages: 0 });
 });

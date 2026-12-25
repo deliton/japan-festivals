@@ -28,6 +28,12 @@
   white-space: nowrap;
 }
 
+.mark {
+  padding: 0 0.25rem;
+  background: var(--warning);
+  color: var(--warning-ink);
+}
+
 .muted {
   color: var(--muted);
   font-size: 0.8125rem;

@@ -2,12 +2,12 @@ import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { Mascot } from "../brand/mascot";
 import { Breadcrumb } from "../ui/breadcrumb";
+import { Contact } from "../ui/contact";
 import ui from "../ui/ui.module.css";
-import { Marked } from "./marked";
 import styles from "./prose.module.css";
 import { type Question, SUPPORT } from "./support-copy";
 
-function Contact({ lang }: { lang: Lang }) {
+function ContactBox({ lang }: { lang: Lang }) {
   const words = SUPPORT[lang];
   return (
     <section className={styles.contact}>
@@ -15,7 +15,7 @@ function Contact({ lang }: { lang: Lang }) {
       <h2>{words.contact}</h2>
       <p>{words.contactText}</p>
       <p>
-        <Marked text={words.contactAddress} />
+        <Contact lang={lang} />
       </p>
       <div className={styles.links}>
         <Link href={`/${lang}/report`} prefetch={false}>
@@ -55,7 +55,7 @@ export function Support({ lang }: { lang: Lang }) {
           <h1>{words.title}</h1>
           <p className={styles.lead}>{words.lead}</p>
         </div>
-        <Contact lang={lang} />
+        <ContactBox lang={lang} />
         {words.topics.map(({ title, questions }) => (
           <section key={title} className={styles.part}>
             <h2>{title}</h2>

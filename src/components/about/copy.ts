@@ -91,7 +91,7 @@ export const ABOUT: Record<Lang, Words> = {
     mistakesText:
       "間違いの報告を受け付けるページを準備しています。それまでは、行事ページの出典から公式の情報を確かめてください。",
     report: "間違いを知らせる",
-    contact: "そのほかの連絡先：[連絡先は準備中]",
+    contact: "そのほかの連絡先：",
     code: "公開コード",
     codeText: "このサイトのコードは公開していて、どなたでも読めます。",
     codeLink: "GitHubで見る",
@@ -147,7 +147,7 @@ export const ABOUT: Record<Lang, Words> = {
     mistakesText:
       "We are preparing a page to report mistakes. Until then, check the official information listed under the sources of the event.",
     report: "Report a mistake",
-    contact: "Other contact: [contact address to come]",
+    contact: "Other contact: ",
     code: "Public code",
     codeText: "The code of this site is public, and anyone can read it.",
     codeLink: "See it on GitHub",

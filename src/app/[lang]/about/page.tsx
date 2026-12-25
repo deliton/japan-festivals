@@ -6,6 +6,7 @@ import { ABOUT } from "@/components/about/copy";
 import { StateBadge } from "@/components/event/state-badge";
 import { AreaList, countText } from "@/components/home/area-list";
 import { CODE_URL } from "@/components/shell/copy";
+import { Contact } from "@/components/ui/contact";
 import { Section } from "@/components/ui/section";
 import { TitledPage } from "@/components/ui/titled-page";
 import { isLang, type Lang, rangeText, todayInJapan } from "@/lib/dates";
@@ -116,7 +117,10 @@ function Mistakes({ lang }: { lang: Lang }) {
           {words.report}
         </Link>
       </p>
-      <p className={styles.text}>{words.contact}</p>
+      <p className={styles.text}>
+        {words.contact}
+        <Contact lang={lang} />
+      </p>
     </Section>
   );
 }

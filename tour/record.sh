@@ -15,7 +15,7 @@ make_device() {
 
 ready() {
     xcrun simctl bootstatus "$1" -b >/dev/null
-    xcrun simctl location "$1" set 34.6491,134.9932
+    xcrun simctl location "$1" set 34.7025,135.4959
 }
 
 film() {

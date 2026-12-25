@@ -22,7 +22,7 @@ struct EventPage: View {
                 EventContent(detail: detail, picture: $picture, sheet: $sheet, show: show)
                     .onGeometryChange(for: Bool.self) { [statusBarHeight] area in
                         let page = area.frame(in: .global)
-                        return page.minY + page.width * 3 / 4 < statusBarHeight
+                        return page.minY + page.width * 3 / 4 < statusBarHeight + EventTopBar.height
                     } action: {
                         isPastCover = $0
                     }
@@ -42,10 +42,8 @@ struct EventPage: View {
         } action: {
             statusBarHeight = $0
         }
-        .overlay(alignment: .top) { StatusBarScrim(isSolid: isPastCover) }
-        .overlay(alignment: .topLeading) {
-            RoundIconButton(icon: .chevronLeft, title: language("戻る", "Back")) { dismiss() }
-                .padding(.leading, 16).padding(.top, 4)
+        .overlay(alignment: .top) {
+            EventTopBar(name: name, isSolid: isPastCover) { dismiss() }
         }
         .task(id: model.snapshot, load)
         .onAppear { model.setNight(isNight, page: page) }
@@ -53,6 +51,10 @@ struct EventPage: View {
         .sheet(item: $sheet) { sheet in
             if let detail { EventSheetView(sheet: sheet, detail: detail) }
         }
+    }
+
+    private var name: String {
+        detail.map { EventText(language: language, today: model.today).name($0.summary) } ?? ""
     }
 
     private var isNight: Bool { detail?.summary.type == .fireworks }
@@ -78,23 +80,6 @@ struct EventPage: View {
         default: break
         }
     }
-}
-
-struct StatusBarScrim: View {
-    let isSolid: Bool
-
-    var body: some View {
-        GeometryReader { area in
-            LinearGradient(colors: colors, startPoint: .top, endPoint: .bottom)
-                .frame(height: area.safeAreaInsets.top + (isSolid ? 0 : 8))
-                .ignoresSafeArea(edges: .top)
-        }
-        .frame(height: 0)
-        .allowsHitTesting(false)
-        .accessibilityHidden(true)
-    }
-
-    private var colors: [Color] { isSolid ? [.ground, .ground] : [.ground.opacity(0.92), .ground.opacity(0)] }
 }
 
 enum EventSheet: Identifiable {

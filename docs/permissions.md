@@ -13,51 +13,61 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | | Owner | Why | Festivals | State |
 | --- | --- | --- | --- | --- |
 | 1 | 公益財団法人大阪観光局 · Osaka Convention & Tourism Bureau | Tourism promotion only, one application per photo | 9 | Not contacted |
-| 2 | 公益社団法人堺観光コンベンション協会 · Sakai Tourism & Convention Bureau | One application per use | 23 | Not contacted |
-| 3 | 堺市 · City of Sakai | All rights reserved, photos lent on a written application | 48 | Not contacted |
-| 4 | 箕面市観光協会 · Minoh Tourism Association | Photos lent on application | 10 | Not contacted |
-| 5 | 神戸ルミナリエ組織委員会 · Kobe Luminarie Organising Committee | Rights in the light work shown | 1 | Not contacted |
-| 6 | 一般社団法人東北観光推進機構 · Tohoku Tourism Promotion Organization | Tourism promotion only, nothing said of apps | not counted | Not contacted |
-| 7 | 公益社団法人新潟県観光協会 · Niigata Prefectural Tourist Association | Tourism promotion only, by application | not counted | Not contacted |
-| 8 | 福井市 · City of Fukui | Not for sites that gather tourist information | not counted | Not contacted |
-| 9 | 兵庫県神社庁 · Hyogo Shrine Association | No licence stated | 383 | Not contacted |
-| 10 | 山車・だんじり悉皆調査（個人サイト） · Survey of floats and danjiri (personal site) | No licence stated | 123 | Not contacted |
-| 11 | ローカログ · Localog | No licence stated | 65 | Not contacted |
-| 12 | さあ 明石 · Saa Akashi | No licence stated | 44 | Not contacted |
-| 13 | 明石じゃーなる · Akashi Journal | No licence stated | 40 | Not contacted |
-| 14 | 明石たうんず · Akashi Towns | No licence stated | 37 | Not contacted |
-| 15 | 号外NET（本氣メディア株式会社） · Gogai NET | Permission in advance, commercial use is paid | 18 | Not contacted |
-| 16 | そらいろ · Sorairo | Reproduction needs permission | 12 | Not contacted |
-| 17 | ニッポン旅マガジン · Nippon Tabi Magazine | Rule not read, the site did not open | 9 | Not contacted |
-| 18 | はりまっぷ · Harimap | Reproduction needs permission | 5 | Not contacted |
-| 19 | 八尾市 · City of Yao | Reproduction needs permission | 67 | Not contacted |
-| 20 | 箕面市 · City of Minoh | Words free with the source named, photos need permission | 42 | Not contacted |
-| 21 | 柏原市 · City of Kashiwara | Reproduction needs permission | 39 | Not contacted |
-| 22 | 泉佐野市 · City of Izumisano | Reproduction needs permission | 23 | Not contacted |
-| 23 | 大阪府 · Osaka Prefecture | Reproduction needs permission | 18 | Not contacted |
-| 24 | 能勢町 · Town of Nose | Reproduction needs permission | 11 | Not contacted |
-| 25 | 千早赤阪村 · Village of Chihayaakasaka | Reproduction needs permission | 11 | Not contacted |
-| 26 | 田尻町 · Town of Tajiri | No licence stated | 9 | Not contacted |
-| 27 | 河南町 · Town of Kanan | Reproduction needs permission | 7 | Not contacted |
-| 28 | 枚方市 · City of Hirakata | Reproduction needs permission | 4 | Not contacted |
-| 29 | 能勢妙見山 · Nose Myoken-san | No licence stated | 9 | Not contacted |
-| 30 | 岸城神社 · Kishiki Shrine | No licence stated | 8 | Not contacted |
-| 31 | 岸和田天神宮 · Kishiwada Tenjingu | No licence stated | 6 | Not contacted |
-| 32 | 杭全神社 · Kumata Shrine | No licence stated | 5 | Not contacted |
-| 33 | 日根神社 · Hine Shrine | No licence stated | 5 | Not contacted |
-| 34 | 長田神社 · Nagata Shrine | No licence stated | 3 | Not contacted |
-| 35 | 柳原蛭子神社 · Yanagihara Ebisu Shrine | No licence stated | 1 | Not contacted |
-| 36 | 神戸市民祭協会 · Kobe Festival association | No licence stated | 1 | Not contacted |
-| 37 | 南京町商店街振興組合 · Nankinmachi Shopping Street association | No licence stated | 1 | Not contacted |
-| 38 | 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka | Photographer and uploader differ | 1 | Not contacted |
-| 39 | るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing | Private use only | 10 | Not contacted |
-| 40 | いこーよ（アクトインディ株式会社） · Iko-yo | Reproduction needs permission | 5 | Not contacted |
-| 41 | じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit | Reproduction needs permission | 3 | Not contacted |
-| 42 | ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA | Private use only, a link needs approval | 2 | Not contacted |
-| 43 | ジョルダン株式会社 · Jorudan | Reproduction forbidden | 0 | Not contacted |
-| 44 | 大阪市 · City of Osaka | Words free to use with the source named | 111 | No request needed |
-| 45 | 神戸市 · City of Kobe | Free to use with its credit | 34 | No request needed |
-| 46 | 岸和田市 · City of Kishiwada | Free to promote the city, with its credit | 22 | No request needed |
+| 2 | 東大阪市 · City of Higashiosaka | Photos lent on application, commercial use possible | 15 | Not contacted |
+| 3 | 公益社団法人堺観光コンベンション協会 · Sakai Tourism & Convention Bureau | One application per use | 23 | Not contacted |
+| 4 | 堺市 · City of Sakai | All rights reserved, photos lent on a written application | 48 | Not contacted |
+| 5 | 箕面市観光協会 · Minoh Tourism Association | Photos lent on application | 10 | Not contacted |
+| 6 | 神戸ルミナリエ組織委員会 · Kobe Luminarie Organising Committee | Rights in the light work shown | 1 | Not contacted |
+| 7 | 一般社団法人東北観光推進機構 · Tohoku Tourism Promotion Organization | Tourism promotion only, nothing said of apps | not counted | Not contacted |
+| 8 | 公益社団法人新潟県観光協会 · Niigata Prefectural Tourist Association | Tourism promotion only, by application | not counted | Not contacted |
+| 9 | 福井市 · City of Fukui | Not for sites that gather tourist information | not counted | Not contacted |
+| 10 | 兵庫県神社庁 · Hyogo Shrine Association | No licence stated | 383 | Not contacted |
+| 11 | 山車・だんじり悉皆調査（個人サイト） · Survey of floats and danjiri (personal site) | No licence stated | 123 | Not contacted |
+| 12 | ローカログ · Localog | No licence stated | 65 | Not contacted |
+| 13 | さあ 明石 · Saa Akashi | No licence stated | 44 | Not contacted |
+| 14 | 明石じゃーなる · Akashi Journal | No licence stated | 40 | Not contacted |
+| 15 | 明石たうんず · Akashi Towns | No licence stated | 37 | Not contacted |
+| 16 | 号外NET（本氣メディア株式会社） · Gogai NET | Permission in advance, commercial use is paid | 18 | Not contacted |
+| 17 | そらいろ · Sorairo | Reproduction needs permission | 12 | Not contacted |
+| 18 | ニッポン旅マガジン · Nippon Tabi Magazine | Rule not read, the site did not open | 9 | Not contacted |
+| 19 | 公益社団法人高槻市観光協会 · Takatsuki Tourism Association | No licence stated | 7 | Not contacted |
+| 20 | うえまちweb（NPO法人まち・すまいづくり） · Uemachi web | No licence stated | 6 | Not contacted |
+| 21 | はりまっぷ · Harimap | Reproduction needs permission | 5 | Not contacted |
+| 22 | 八尾市 · City of Yao | Reproduction needs permission | 67 | Not contacted |
+| 23 | 箕面市 · City of Minoh | Words free with the source named, photos need permission | 42 | Not contacted |
+| 24 | 柏原市 · City of Kashiwara | Reproduction needs permission | 39 | Not contacted |
+| 25 | 池田市 · City of Ikeda | Reproduction needs permission | 25 | Not contacted |
+| 26 | 泉佐野市 · City of Izumisano | Reproduction needs permission | 23 | Not contacted |
+| 27 | 大阪市中央区「大阪中心」 · Osaka Chuo Ward, The Heart of Osaka | Reproduction needs permission | 22 | Not contacted |
+| 28 | 大阪府 · Osaka Prefecture | Reproduction needs permission | 18 | Not contacted |
+| 29 | 能勢町 · Town of Nose | Reproduction needs permission | 11 | Not contacted |
+| 30 | 千早赤阪村 · Village of Chihayaakasaka | Reproduction needs permission | 11 | Not contacted |
+| 31 | 大東市 · City of Daito | Reproduction needs permission | 10 | Not contacted |
+| 32 | 田尻町 · Town of Tajiri | No licence stated | 9 | Not contacted |
+| 33 | 貝塚市 · City of Kaizuka | Reproduction needs permission | 9 | Not contacted |
+| 34 | 河南町 · Town of Kanan | Reproduction needs permission | 7 | Not contacted |
+| 35 | 熊取町 · Town of Kumatori | Reproduction needs permission | 7 | Not contacted |
+| 36 | 高槻市 · City of Takatsuki | Reproduction needs permission | 5 | Not contacted |
+| 37 | 枚方市 · City of Hirakata | Reproduction needs permission | 4 | Not contacted |
+| 38 | 大阪天満宮 · Osaka Temmangu Shrine | Reproduction needs permission | 14 | Not contacted |
+| 39 | 能勢妙見山 · Nose Myoken-san | No licence stated | 9 | Not contacted |
+| 40 | 岸城神社 · Kishiki Shrine | No licence stated | 8 | Not contacted |
+| 41 | 岸和田天神宮 · Kishiwada Tenjingu | No licence stated | 6 | Not contacted |
+| 42 | 杭全神社 · Kumata Shrine | No licence stated | 5 | Not contacted |
+| 43 | 日根神社 · Hine Shrine | No licence stated | 5 | Not contacted |
+| 44 | 長田神社 · Nagata Shrine | No licence stated | 3 | Not contacted |
+| 45 | 柳原蛭子神社 · Yanagihara Ebisu Shrine | No licence stated | 1 | Not contacted |
+| 46 | 神戸市民祭協会 · Kobe Festival association | No licence stated | 1 | Not contacted |
+| 47 | 南京町商店街振興組合 · Nankinmachi Shopping Street association | No licence stated | 1 | Not contacted |
+| 48 | 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka | Photographer and uploader differ | 1 | Not contacted |
+| 49 | るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing | Private use only | 10 | Not contacted |
+| 50 | いこーよ（アクトインディ株式会社） · Iko-yo | Reproduction needs permission | 5 | Not contacted |
+| 51 | じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit | Reproduction needs permission | 3 | Not contacted |
+| 52 | ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA | Private use only, a link needs approval | 2 | Not contacted |
+| 53 | ジョルダン株式会社 · Jorudan | Reproduction forbidden | 0 | Not contacted |
+| 54 | 大阪市 · City of Osaka | Words free to use with the source named | 111 | No request needed |
+| 55 | 神戸市 · City of Kobe | Free to use with its credit | 34 | No request needed |
+| 56 | 岸和田市 · City of Kishiwada | Free to promote the city, with its credit | 22 | No request needed |
 
 ## Owner by owner
 
@@ -74,7 +84,16 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 2. 公益社団法人堺観光コンベンション協会 · Sakai Tourism & Convention Bureau
+#### 2. 東大阪市 · City of Higashiosaka
+
+- **What we would like:** Photos taken by its public relations division, and photos on its festival pages.
+- **Pages:** [events of Higashiosaka](https://www.city.higashiosaka.lg.jp/pr/0000019107.html), [rule for the whole site](https://www.city.higashiosaka.lg.jp/site_policy/0000000029.html)
+- **Why not now:** The division lends its photos on application, also for a commercial use, with the credit 「東大阪市提供」. It has to be told which photo and how it will look, photos with people may be refused, and passing them on is not allowed. The rest of the site may not be copied without permission, and links are asked to go to its first page. ([page read](https://www.city.higashiosaka.lg.jp/0000043080.html) on 25 December 2026)
+- **Where to ask:** Public Relations Division, with the application sheet of the same page ([page](https://www.city.higashiosaka.lg.jp/0000043080.html))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 3. 公益社団法人堺観光コンベンション協会 · Sakai Tourism & Convention Bureau
 
 - **What we would like:** Photos of futon-daiko and danjiri from its photo library, and its pages on the festivals of Sakai.
 - **Pages:** [ふとん太鼓](https://www.sakai-tcb.or.jp/sakai-hyakucho/futon-daiko/), [開口神社 八朔祭](https://www.sakai-tcb.or.jp/event/detail/712)
@@ -83,7 +102,7 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 3. 堺市 · City of Sakai
+#### 4. 堺市 · City of Sakai
 
 - **What we would like:** Photos held by its public relations division, and photos on its festival pages.
 - **Pages:** [events of Sakai](https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html), [rule for the whole site](https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html)
@@ -92,7 +111,7 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 4. 箕面市観光協会 · Minoh Tourism Association
+#### 5. 箕面市観光協会 · Minoh Tourism Association
 
 - **What we would like:** Photos of the festivals of Minoh.
 - **Pages:** [箕面まつり](https://minohkankou.net/sights/382/), [まんどろ火祭り](https://minohkankou.net/sights/379/)
@@ -101,7 +120,7 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 5. 神戸ルミナリエ組織委員会 · Kobe Luminarie Organising Committee
+#### 6. 神戸ルミナリエ組織委員会 · Kobe Luminarie Organising Committee
 
 - **What we would like:** A yes to show one photo of the Kobe Luminarie from Wikimedia Commons, or one of the four that the committee lends.
 - **Pages:** [photo on Commons](https://commons.wikimedia.org/wiki/File:%E7%AC%AC30%E5%9B%9E%E7%A5%9E%E6%88%B8%E3%83%AB%E3%83%9F%E3%83%8A%E3%83%AA%E3%82%A8%281%29.jpg)
@@ -110,7 +129,7 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 6. 一般社団法人東北観光推進機構 · Tohoku Tourism Promotion Organization
+#### 7. 一般社団法人東北観光推進機構 · Tohoku Tourism Promotion Organization
 
 - **What we would like:** Photos of the festivals of Tohoku, for when the catalogue reaches it.
 - **Why not now:** Photos are free to promote tourism to Tohoku, with no application and no credit. The page of each photo forbids reproduction without permission, and nothing is said of apps, ads or paid versions, so the use has to be confirmed. ([page read](https://www.tohokukanko.jp/photos/index_1________2.html) on 25 December 2026)
@@ -118,7 +137,7 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 7. 公益社団法人新潟県観光協会 · Niigata Prefectural Tourist Association
+#### 8. 公益社団法人新潟県観光協会 · Niigata Prefectural Tourist Association
 
 - **What we would like:** Photos of festivals and fireworks of Niigata, for when the catalogue reaches it.
 - **Why not now:** Photos are lent free to promote tourism to Niigata, after an application that states the use. The files may not be passed on, and nothing is said of apps, ads or paid versions. ([page read](https://niigata-kankou.or.jp/photo/guide.html) on 25 December 2026)
@@ -126,7 +145,7 @@ Photos are what most festivals lack, so these come first.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 8. 福井市 · City of Fukui
+#### 9. 福井市 · City of Fukui
 
 - **What we would like:** Photos of the festivals of Fukui, for when the catalogue reaches it.
 - **Why not now:** Photos are lent only to promote tourism to the city. Websites that gather tourist information widely, such as portals, are excluded by name, so only a special permission would do. Linking straight to a photo is not allowed. ([page read](https://fuku-iro.jp/photo/terms.html) on 25 December 2026)
@@ -138,7 +157,7 @@ Photos are what most festivals lack, so these come first.
 
 The pages that know the most small festivals. A yes would let us show their words and photos, not only the date and the place.
 
-#### 9. 兵庫県神社庁 · Hyogo Shrine Association
+#### 10. 兵庫県神社庁 · Hyogo Shrine Association
 
 - **What we would like:** The page of each shrine in its register: history, deities and festival days.
 - **Pages:** [弓弦羽神社](https://www.hyogo-jinjacho.com/data/6301002.html), [保久良神社](https://www.hyogo-jinjacho.com/data/6301007.html)
@@ -147,7 +166,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 10. 山車・だんじり悉皆調査（個人サイト） · Survey of floats and danjiri (personal site)
+#### 11. 山車・だんじり悉皆調査（個人サイト） · Survey of floats and danjiri (personal site)
 
 - **What we would like:** Its notes on the floats of each district, and its photos.
 - **Pages:** [明石](http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm), [摂津](http://www5a.biglobe.ne.jp/~iwanee/osaka-settsu.htm)
@@ -156,7 +175,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 11. ローカログ · Localog
+#### 12. ローカログ · Localog
 
 - **What we would like:** Its descriptions of small neighbourhood festivals.
 - **Pages:** [枚方の夏祭り](https://local-media.heteml.net/?p=51234)
@@ -165,7 +184,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 12. さあ 明石 · Saa Akashi
+#### 13. さあ 明石 · Saa Akashi
 
 - **What we would like:** Its photos and descriptions of the summer festivals of the neighbourhoods of Akashi.
 - **Pages:** [夏祭り](https://akashi.ganbaro.org/natumaturi2024.php)
@@ -174,7 +193,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 13. 明石じゃーなる · Akashi Journal
+#### 14. 明石じゃーなる · Akashi Journal
 
 - **What we would like:** Its photos and reports of the autumn festivals of Akashi.
 - **Pages:** [秋祭り](https://akashi-journal.com/matome/akimaturi/)
@@ -183,7 +202,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 14. 明石たうんず · Akashi Towns
+#### 15. 明石たうんず · Akashi Towns
 
 - **What we would like:** Its photos and reports of the festivals of Akashi.
 - **Pages:** [岩屋神社 おしゃたか舟神事](https://akashitowns.com/event/18289/), [秋祭り](https://akashitowns.com/event/27000/)
@@ -192,7 +211,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 15. 号外NET（本氣メディア株式会社） · Gogai NET
+#### 16. 号外NET（本氣メディア株式会社） · Gogai NET
 
 - **What we would like:** Its photos and reports of danjiri and Bon dances, town by town.
 - **Pages:** [八木地区だんじり祭](https://kishiwada-kaizuka.goguynet.jp/2026/10/10/danjiri-26/)
@@ -201,7 +220,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 16. そらいろ · Sorairo
+#### 17. そらいろ · Sorairo
 
 - **What we would like:** Its photos and route notes on the danjiri of Higashinada, Kobe.
 - **Pages:** [東灘のだんじり](https://forestpost-jp.com/2026/05/04/higashinadakudanjiri/)
@@ -210,7 +229,7 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 17. ニッポン旅マガジン · Nippon Tabi Magazine
+#### 18. ニッポン旅マガジン · Nippon Tabi Magazine
 
 - **What we would like:** Its photos and descriptions of festivals.
 - **Pages:** [住吉祭](https://tabi-mag.jp/os0076/)
@@ -219,7 +238,23 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 18. はりまっぷ · Harimap
+#### 19. 公益社団法人高槻市観光協会 · Takatsuki Tourism Association
+
+- **What we would like:** Photos and descriptions of the festivals of Takatsuki.
+- **Why not now:** No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes. ([page read](https://www.takatsuki-kankou.org/about/) on 25 December 2026)
+- **Where to ask:** By the contacts on the same page ([page](https://www.takatsuki-kankou.org/about/))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 20. うえまちweb（NPO法人まち・すまいづくり） · Uemachi web
+
+- **What we would like:** Its list of the summer festivals and Bon dances of the Uemachi area of Osaka.
+- **Why not now:** No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes. ([page read](https://uemachiweb.com/privacy-policy/) on 25 December 2026)
+- **Where to ask:** Contact page, not opened ([page](https://uemachiweb.com/contact/))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 21. はりまっぷ · Harimap
 
 - **What we would like:** Its notes on the autumn festivals of Tarumi, Kobe.
 - **Pages:** [垂水の秋祭り](https://harimap.com/tarumi-autumn-festivals-20261010/)
@@ -232,7 +267,7 @@ The pages that know the most small festivals. A yes would let us show their word
 
 Official websites whose words or photos are closed.
 
-#### 19. 八尾市 · City of Yao
+#### 22. 八尾市 · City of Yao
 
 - **What we would like:** Photos and descriptions on its festival pages, and its map of the danjiri festivals.
 - **Pages:** [高安まつり](https://www.city.yao.osaka.jp/shisei/kouhou/1007738/1024870.html), [恩智まつり](https://www.city.yao.osaka.jp/shisei/kouhou/1007738/1025083.html)
@@ -241,7 +276,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 20. 箕面市 · City of Minoh
+#### 23. 箕面市 · City of Minoh
 
 - **What we would like:** Photos on its festival pages.
 - **Pages:** [箕面まつり](https://www.city.minoh.lg.jp/syoukou/maturi/r8minohmatsuri.html), [もみじまつり](https://www.city.minoh.lg.jp/brandsenryaku/event/momijimatsuri2026.html)
@@ -250,7 +285,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 21. 柏原市 · City of Kashiwara
+#### 24. 柏原市 · City of Kashiwara
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [夏祭り](https://www.city.kashiwara.lg.jp/docs/2025061100016/)
@@ -259,7 +294,16 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 22. 泉佐野市 · City of Izumisano
+#### 25. 池田市 · City of Ikeda
+
+- **What we would like:** Photos and descriptions on its festival pages.
+- **Pages:** [events of Ikeda](https://www.city.ikeda.osaka.jp/soshiki/siminseikatsu/citypro/event/17018.html)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. ([page read](https://www.city.ikeda.osaka.jp/homepage/copyright.html) on 25 December 2026)
+- **Where to ask:** General form for opinions, since the rule names no division ([page](https://www.city.ikeda.osaka.jp/shisei_info/comment/goiken/index.html))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 26. 泉佐野市 · City of Izumisano
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [イベント](https://www.city.izumisano.lg.jp/izumisano/ikitai/event.html)
@@ -268,7 +312,16 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 23. 大阪府 · Osaka Prefecture
+#### 27. 大阪市中央区「大阪中心」 · Osaka Chuo Ward, The Heart of Osaka
+
+- **What we would like:** Photos and descriptions on its festival pages.
+- **Pages:** [event page](https://osaka-chushin.jp/event/62339)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. This site is stricter than the website of the city. ([page read](https://osaka-chushin.jp/copyright) on 25 December 2026)
+- **Where to ask:** The ward office group named on this page, before any reuse ([page](https://osaka-chushin.jp/about-this-site))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 28. 大阪府 · Osaka Prefecture
 
 - **What we would like:** Photos and records of folk traditions, and its event pages.
 - **Pages:** [白島の太鼓念仏](https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/kiroku.html)
@@ -277,7 +330,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 24. 能勢町 · Town of Nose
+#### 29. 能勢町 · Town of Nose
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [folk traditions of Nose](https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/895.html)
@@ -286,16 +339,25 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 25. 千早赤阪村 · Village of Chihayaakasaka
+#### 30. 千早赤阪村 · Village of Chihayaakasaka
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [小吹台夏祭り](https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/6924.html)
-- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. ([page read](https://www.vill.chihayaakasaka.osaka.jp/homepage/copyright.html) on 25 December 2026)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. It asks that links go to its first page, and to be told of them. ([page read](https://www.vill.chihayaakasaka.osaka.jp/homepage/copyright.html) on 25 December 2026)
 - **Where to ask:** Contact form ([page](https://www.vill.chihayaakasaka.osaka.jp/cgi-bin/inquiry.php/33))
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 26. 田尻町 · Town of Tajiri
+#### 31. 大東市 · City of Daito
+
+- **What we would like:** Photos and descriptions on its festival pages.
+- **Pages:** [danjiri of Suminodo](https://www.city.daito.lg.jp/site/shicyounoheya/73528.html)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it. ([page read](https://www.city.daito.lg.jp/site/userguide/1014.html) on 25 December 2026)
+- **Where to ask:** Form of the public relations division ([page](https://www.city.daito.lg.jp/form/detail.php?sec_sec1=55))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 32. 田尻町 · Town of Tajiri
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [秋祭り](https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/2/1214.html)
@@ -304,16 +366,43 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 27. 河南町 · Town of Kanan
+#### 33. 貝塚市 · City of Kaizuka
+
+- **What we would like:** Photos and descriptions on its festival pages.
+- **Pages:** [太鼓台祭り](https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html), [だんじり祭](https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html)
+- **Why not now:** Its words and photos may be reproduced, with the source named, only as far as the law already allows, such as private use and quotation. Changes are not allowed. ([page read](https://www.city.kaizuka.lg.jp/faq/kakuka_faq/somu_faq/digital_faq/hp_link.html) on 25 December 2026)
+- **Where to ask:** Digital division, form of the same page ([page](https://www.city.kaizuka.lg.jp/cgi-bin/inquiry.php/38?page_no=9142))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 34. 河南町 · Town of Kanan
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [だんじり祭り](https://www.town.kanan.osaka.jp/soshiki/machisozobu/norinshokokankoka/gyomuannai/2/6/348.html)
-- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. ([page read](https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/3/1541.html) on 25 December 2026)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it. ([page read](https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/machidukurihishoka/gyomuannai/7/3/1541.html) on 25 December 2026)
 - **Where to ask:** Contact form of the division in charge of the site ([page](https://www.town.kanan.osaka.jp/cgi-bin/inquiry.php/1?page_no=1541))
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 28. 枚方市 · City of Hirakata
+#### 35. 熊取町 · Town of Kumatori
+
+- **What we would like:** Photos and descriptions on its festival pages.
+- **Pages:** [だんじり祭](https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. It asks that links go to its first page and open in a new window. ([page read](https://www.town.kumatori.lg.jp/gyosei_joho/gaiyo/homepage/copyright.html) on 25 December 2026)
+- **Where to ask:** Form of the public relations division ([page](https://www.town.kumatori.lg.jp/cgi-bin/inquiry.php/15?page_no=4980))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 36. 高槻市 · City of Takatsuki
+
+- **What we would like:** Photos and descriptions on its festival pages.
+- **Pages:** [高槻まつり](https://www.city.takatsuki.osaka.jp/soshiki/6/181904.html)
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. It prefers links to its first page. ([page read](https://www.city.takatsuki.osaka.jp/soshiki/6/38436.html) on 25 December 2026)
+- **Where to ask:** Suggestion form linked from the same page ([page](https://www.city.takatsuki.osaka.jp/soshiki/6/38436.html))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 37. 枚方市 · City of Hirakata
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it. ([page read](https://www.city.hirakata.osaka.jp/0000010379.html) on 25 December 2026)
@@ -325,7 +414,16 @@ Official websites whose words or photos are closed.
 
 The first of them. Small shrines are asked in the same way: a photo of the festival and a line on its history. They are not listed one by one until there is a reason to write to them.
 
-#### 29. 能勢妙見山 · Nose Myoken-san
+#### 38. 大阪天満宮 · Osaka Temmangu Shrine
+
+- **What we would like:** Photos of the Tenjin Matsuri and its other festivals, and a line of its own words on their history.
+- **Pages:** [year of events](https://osakatemmangu.or.jp/saijireki)
+- **Why not now:** Its articles and photos may not be used without permission. It also has rules of its own for taking photos in its grounds. ([page read](https://osakatemmangu.or.jp/) on 25 December 2026)
+- **Where to ask:** By the contacts at the foot of its pages ([page](https://osakatemmangu.or.jp/))
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 39. 能勢妙見山 · Nose Myoken-san
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://www.myoken.org/year_event/)
@@ -334,7 +432,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 30. 岸城神社 · Kishiki Shrine
+#### 40. 岸城神社 · Kishiki Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://www.kishikijinja.jp/events.html)
@@ -343,7 +441,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 31. 岸和田天神宮 · Kishiwada Tenjingu
+#### 41. 岸和田天神宮 · Kishiwada Tenjingu
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://www.kishiwadatenjingu.jp/event)
@@ -352,7 +450,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 32. 杭全神社 · Kumata Shrine
+#### 42. 杭全神社 · Kumata Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [平野郷夏まつり](https://kumata.jp/natsumatsuri)
@@ -361,7 +459,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 33. 日根神社 · Hine Shrine
+#### 43. 日根神社 · Hine Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [まくら祭り](https://hine-jinja.jp/)
@@ -370,7 +468,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 34. 長田神社 · Nagata Shrine
+#### 44. 長田神社 · Nagata Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://nagatajinja.jp/gyouji/ichiran.php)
@@ -379,7 +477,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 35. 柳原蛭子神社 · Yanagihara Ebisu Shrine
+#### 45. 柳原蛭子神社 · Yanagihara Ebisu Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Why not now:** No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes. ([page read](https://www.hyogo-ebisu.com/) on 25 December 2026)
@@ -387,7 +485,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 36. 神戸市民祭協会 · Kobe Festival association
+#### 46. 神戸市民祭協会 · Kobe Festival association
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [神戸まつり](https://kobe-matsuri.com/)
@@ -396,7 +494,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 37. 南京町商店街振興組合 · Nankinmachi Shopping Street association
+#### 47. 南京町商店街振興組合 · Nankinmachi Shopping Street association
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [春節祭](https://www.nankinmachi.or.jp/news/detail/171)
@@ -409,7 +507,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 
 Pictures on Wikimedia Commons that say they have an open licence, where it is not clear who gave it.
 
-#### 38. 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka
+#### 48. 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka
 
 - **What we would like:** The only picture found of this festival.
 - **Pages:** [picture](https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg)
@@ -422,7 +520,7 @@ Pictures on Wikimedia Commons that say they have an open licence, where it is no
 
 Commercial guides whose terms close their content.
 
-#### 39. るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing
+#### 49. るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing
 
 - **What we would like:** Festival pages.
 - **Pages:** [住吉祭](https://rurubu.jp/andmore/spot/20002696)
@@ -431,7 +529,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 40. いこーよ（アクトインディ株式会社） · Iko-yo
+#### 50. いこーよ（アクトインディ株式会社） · Iko-yo
 
 - **What we would like:** Event pages.
 - **Pages:** [だいがく祭り](https://iko-yo.net/events/581893)
@@ -440,7 +538,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 41. じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit
+#### 51. じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit
 
 - **What we would like:** Event pages.
 - **Pages:** [八朔祭](https://www.jalan.net/event/evt_312626/event/)
@@ -449,7 +547,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 42. ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA
+#### 52. ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA
 
 - **What we would like:** Its national lists of fireworks and festivals, as facts to check dates against.
 - **Why not now:** Only private use is allowed. Copying, changing and publishing need permission and may cost a fee, and a link needs approval. ([page read](https://www.walkerplus.com/info/rules.html) on 25 December 2026)
@@ -457,7 +555,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 43. ジョルダン株式会社 · Jorudan
+#### 53. ジョルダン株式会社 · Jorudan
 
 - **What we would like:** Its national list of fireworks, as facts to check dates against.
 - **Why not now:** Reproducing, copying or changing its content is forbidden. Part of the data comes from another company, MAPPLE. ([page read](https://sp.jorudan.co.jp/hanabi/about.html) on 25 December 2026)
@@ -469,7 +567,7 @@ Commercial guides whose terms close their content.
 
 Owners whose rules already allow the use with a credit.
 
-#### 44. 大阪市 · City of Osaka
+#### 54. 大阪市 · City of Osaka
 
 - **What we would like:** Words and figures of its website, and files marked CC BY.
 - **What its rule allows:** Words and figures may be copied and changed, also for profit, with the source named and any change said. A file without a licence mark may belong to someone else and has to be asked of the division that made its page. Its festival news come mostly from ward newsletters. ([page read](https://www.city.osaka.lg.jp/main/site_policy/0000000160.html) on 25 December 2026)
@@ -477,7 +575,7 @@ Owners whose rules already allow the use with a credit.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** No request needed
 
-#### 45. 神戸市 · City of Kobe
+#### 55. 神戸市 · City of Kobe
 
 - **What we would like:** Photos of KOBE PHOTO PORT.
 - **What its rule allows:** No request is needed, with the credit 「提供：神戸市」 or 「©Kobe City」. Goods whose value is the photo itself, such as postcards and calendars, may not be sold. How many photos show a festival was not counted. We do not use them yet. The words of the city website have the licence CC BY 4.0. ([page read](https://www.city.kobe.lg.jp/a57337/homepage/photoportform.html) on 25 December 2026)
@@ -485,7 +583,7 @@ Owners whose rules already allow the use with a credit.
 - **What we show:** Facts from its pages, with the credit its licence asks for. No photo.
 - **State:** No request needed
 
-#### 46. 岸和田市 · City of Kishiwada
+#### 56. 岸和田市 · City of Kishiwada
 
 - **What we would like:** Danjiri photos of its photo bank, from 2018 to 2026.
 - **Pages:** [danjiri, October 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0810danjiri.html), [danjiri, September 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0809danjiri.html)

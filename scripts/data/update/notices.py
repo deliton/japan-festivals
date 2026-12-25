@@ -8,7 +8,7 @@ DOING = r"(?:され|せ|しており|いたしており|し|いたし|致し|で
 NOT_HELD = rf"(?:開催|実施)(?:の?予定)?(?:は|を|が)?{DOING}?(?:ない|ません|ず(?!れ))"
 MENTION = {
     "cancelled": re.compile(
-        rf"中止|見送|休止|取り?や?止?め|とりやめ|見合わ?せ|キャンセル(?!料|待|ポリシー|規定|・払|は?(?:でき|不可))|断念|自粛|お休み(?!処|所)|行いません|行わ(?:ない|ず|れ(?:ない|ません|ず))|(?i:cancel)|{NOT_HELD}"
+        rf"中止|見送|休止|取り?や?止?め|とりやめ|見合わ?せ|キャンセル(?!料|待|ポリシー|規定|・払[^。]*(?:でき|不可|かね)|は?(?:でき|不可))|断念|自粛|お休み(?!処|所)|行いません|行わ(?:ない|ず|れ(?:ない|ません|ず))|(?i:cancel)|{NOT_HELD}"
     ),
     "postponed": re.compile(r"延期|順延"),
     "changed": re.compile(r"変更|振り?替え?(?!休日|輸送)|繰り?(?:上|下)げ"),
@@ -30,7 +30,8 @@ HARMLESS = re.compile(
     rf"|{STOPS}(?:(?:・|や|または|又は|もしくは|及び){STOPS}){{0,3}}(?:と|に|を)?(?:する|なる|なり|される|させていただく)(?:場合|こと|可能性)(?:が|も)(?:あ|ござ)"
 )
 PAUSED = re.compile(r"(?P<name>[^\s、。|()]{3,40})\s*[ー(【\[-]\s*(?:現在)?\s*休止中\s*[ー)】\]-]")
-NOW = re.compile(r"年|今|本")
+OURS = re.compile(r"年|今|本|第\d+回")
+FESTIVAL = re.compile(r"祭|まつり|踊|おどり|花火|音頭|獅子|太鼓|だんじり|神事|神社|寺|宮")
 OPEN, CLOSE = r"[【\[(<《]", r"[】\])>》]"
 SIGN = rf"{OPEN}\s*(?:開催)?中止\s*{CLOSE}"
 SIGN_BEFORE = re.compile(rf"{SIGN}\s*$")
@@ -41,7 +42,9 @@ OTHER_YEAR = re.compile(r"昨年|前年|過去|一昨年|例年|から|以降|�
 
 
 def is_ours(name: str, keys: list[str]) -> bool:
-    return is_common(name) or bool(NOW.search(name)) or any(key in name or name in key for key in keys)
+    if is_common(name) or OURS.search(name) or not FESTIVAL.search(name):
+        return True
+    return any(key in name or name in key for key in keys)
 
 
 def without_paused(text: str, keys: list[str]) -> str:

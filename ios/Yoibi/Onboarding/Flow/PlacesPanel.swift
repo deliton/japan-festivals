@@ -13,7 +13,10 @@ struct PlacesPanel: View {
             VStack(alignment: .leading, spacing: 10) {
                 arriving(0, title)
                 if let problem = model.locationProblem {
-                    LocationNotice(problem: problem)
+                    LocationProblem(problem: problem)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(EdgeInsets(top: 12, leading: 14, bottom: 12, trailing: 14))
+                        .background(Color.sunk, in: .rect(cornerRadius: 10))
                         .transition(.offset(y: -10).combined(with: .opacity))
                 }
                 ForEach(PlaceSlot.allCases) { slot in

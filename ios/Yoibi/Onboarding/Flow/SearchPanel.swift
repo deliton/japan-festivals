@@ -2,11 +2,17 @@ import SwiftUI
 import YoibiCore
 
 struct SearchPanel: View {
+    private struct Query: Equatable {
+        let text: String
+        let attempt: Int
+    }
+
     let model: OnboardingModel
     let slot: PlaceSlot
 
     @Environment(\.language) private var language
     @State private var text = ""
+    @State private var attempt = 0
     @State private var answer = OnboardingModel.Answer.none
     @State private var answered = ""
     @FocusState private var isTyping: Bool
@@ -27,7 +33,7 @@ struct SearchPanel: View {
         .padding(.top, 10)
         .background(Color.ground.ignoresSafeArea())
         .onAppear { isTyping = true }
-        .task(id: text) {
+        .task(id: Query(text: text, attempt: attempt)) {
             expect()
             let found = await model.matches(text, in: language)
             guard !Task.isCancelled else { return }
@@ -82,11 +88,12 @@ struct SearchPanel: View {
     private var bar: some View {
         HStack(spacing: 8) {
             HStack(spacing: 8) {
-                LineIcon(name: "search", size: 18)
+                YoibiIcon(.search, size: 18)
                 TextField(title, text: $text)
                     .focused($isTyping)
                     .autocorrectionDisabled()
                     .submitLabel(.search)
+                    .onSubmit { attempt += 1 }
             }
             .padding(.horizontal, 12)
             .frame(minHeight: 44)
@@ -111,7 +118,7 @@ private struct SearchHit: View {
     var body: some View {
         Button(action: onChoose) {
             HStack(spacing: 12) {
-                LineIcon(name: "pin", size: 22)
+                YoibiIcon(.pin)
                     .offset(y: isShown ? 0 : -9)
                 VStack(alignment: .leading, spacing: 0) {
                     Text(place.name).font(.body.bold())

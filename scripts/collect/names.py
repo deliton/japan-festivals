@@ -11,6 +11,8 @@ COMMON = re.compile(
     r"|だんじり(祭り?|まつり)?|(納涼)?盆(踊り|おどり)(大会)?|(納涼)?夏(祭り|まつり)大会|星祭会?|花祭り?"
 )
 
+LINK = re.compile(r"^(の|[（(][^）)]*[）)]\s*)")
+
 
 def is_common(name: str) -> bool:
     return COMMON.fullmatch(plain(name).replace("ダンジリ", "だんじり")) is not None
@@ -19,11 +21,15 @@ def is_common(name: str) -> bool:
 def name_of(event: dict, twice: set[str]) -> tuple[str, str | None]:
     name, place = lasting_name(event["name_ja"]), event["place"]["name_ja"]
     if plain(name).startswith(plain(place)):
-        rest = name[len(place) :].strip() if name.startswith(place) else ""
-        return name, rest or None
+        return name, rest_of(name, place) if name.startswith(place) else None
     if is_common(name) or name in twice:
         return f"{place_name(place)} {name}", name
     return name, None
+
+
+def rest_of(name: str, place: str) -> str | None:
+    rest = LINK.sub("", name[len(place) :].strip())
+    return None if len(rest) < 2 or re.match("と(?!んど)", rest) else rest
 
 
 def place_name(name: str) -> str:

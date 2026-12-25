@@ -1,0 +1,850 @@
+{
+ "places": [
+  {
+   "id": 282180001,
+   "registry": null,
+   "name_ja": "小野市役所周辺・うるおい交流館エクラ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282180003,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": "すみよしじんじゃ",
+   "name_en": "Sumiyoshi Shrine",
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "垂井町",
+   "town_en": "Taruicho",
+   "lat": 34.835639,
+   "lon": 134.935833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17220383"
+  },
+  {
+   "id": 282180004,
+   "registry": null,
+   "name_ja": "垣田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "小田町",
+   "town_en": "Odacho",
+   "lat": 34.884479,
+   "lon": 134.995323,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282180005,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "久保木町",
+   "town_en": "Kubokicho",
+   "lat": 34.877126,
+   "lon": 134.957777,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282180006,
+   "registry": null,
+   "name_ja": "鍬渓神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "下来住町",
+   "town_en": "Shimokishicho",
+   "lat": 34.83176,
+   "lon": 134.917634,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282180007,
+   "registry": null,
+   "name_ja": "近津神社",
+   "name_reading": "ちかつじんじゃ",
+   "name_en": "Chikatsu Shrine",
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "粟生町",
+   "town_en": "Aocho",
+   "lat": 34.866556,
+   "lon": 134.903694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65284063"
+  },
+  {
+   "id": 282180008,
+   "registry": null,
+   "name_ja": "鈴之宮神社",
+   "name_reading": "すずのみやじんじゃ",
+   "name_en": "Suzunomiya Shrine",
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "旭町",
+   "town_en": "Asahicho",
+   "lat": 34.875194,
+   "lon": 134.920444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65289183"
+  },
+  {
+   "id": 282180009,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "栄町",
+   "town_en": "Sakaecho",
+   "lat": 34.856749,
+   "lon": 134.995886,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282180010,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.847088,
+   "lon": 134.937549,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282180011,
+   "registry": null,
+   "name_ja": "小野商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282180012,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": "黍田町",
+   "town_en": "Kibitacho",
+   "lat": 34.817134,
+   "lon": 134.929661,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282180017,
+   "registry": null,
+   "name_ja": "青野原駐屯地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 282180001,
+   "place": 282180001,
+   "name_ja": "小野まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.ksks-arche.jp/maturi/maturitop.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "NEAR:8:19:5:0:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-19",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-16",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "ono-festival",
+     "url": "https://www.ksks-arche.jp/maturi/maturitop.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ono-festival",
+     "url": "https://www.ksks-arche.jp/maturi/schedule.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/chiikishinkobu_kankokoryusuishinka/gyomuannai/2/6/10349.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ono-navi",
+     "url": "https://ono-navi.jp/ono_wp/wp-content/uploads/2024/07/88196b16fba01155d3f6b73cff1a7dc5.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/25/14241.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/23/11914.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180003,
+   "place": 282180003,
+   "name_ja": "住吉神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-navi",
+     "url": "https://ono-navi.jp/spot/2172/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/4onosi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/住吉神社_(小野市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180004,
+   "place": 282180003,
+   "name_ja": "住吉神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:31:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-navi",
+     "url": "https://ono-navi.jp/spot/2172/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180005,
+   "place": 282180003,
+   "name_ja": "小乃請稲荷社 初午祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-navi",
+     "url": "https://ono-navi.jp/spot/2172/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180006,
+   "place": 282180004,
+   "name_ja": "垣田神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/4onosi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6311068.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180007,
+   "place": 282180005,
+   "name_ja": "住吉神社 秋祭り（久保木町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（久保木町）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "W:10:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/4onosi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180008,
+   "place": 282180006,
+   "name_ja": "鍬渓神社 的神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "的神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:2:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/4onosi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180009,
+   "place": 282180007,
+   "name_ja": "近津神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/近津神社_(小野市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180010,
+   "place": 282180008,
+   "name_ja": "鈴之宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鈴之宮神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180011,
+   "place": 282180009,
+   "name_ja": "熊野神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6311014.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/material/files/group/32/keikakusoan1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180012,
+   "place": 282180010,
+   "name_ja": "愛宕神社 播州音頭の大踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "播州音頭の大踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/material/files/group/32/keikakusoan1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180013,
+   "place": 282180011,
+   "name_ja": "小野陣屋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/material/files/group/32/keikakusoan1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180014,
+   "place": 282180012,
+   "name_ja": "黍田のハナフリ・ゴツキ行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/material/files/group/32/keikakusoan1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282180019,
+   "place": 282180017,
+   "name_ja": "青野原駐屯地 盆おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆おどり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-city",
+     "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/25/14241.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

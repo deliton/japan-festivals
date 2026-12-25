@@ -8,7 +8,8 @@ import { APP_HERO } from "@/components/app-page/hero";
 import { opening } from "@/components/home/slides";
 import { dateParts } from "@/components/landing/big-date";
 import { CAPTURED, captureOf } from "@/components/landing/phone";
-import { pageOf, type ShotName, SHOTS } from "@/components/landing/shots";
+import { SCREEN_PHOTOS } from "@/components/landing/screen-photos";
+import { commons, pageOf, type ShotName, SHOTS } from "@/components/landing/shots";
 import { photoAt, photoSet } from "@/components/landing/sizes";
 
 const at = (name: ShotName, start_date: string) => ({ name, event: { start_date } }) as unknown as Shown;
@@ -16,6 +17,7 @@ const at = (name: ShotName, start_date: string) => ({ name, event: { start_date 
 interface Row {
   id: number;
   events: number[];
+  places: number[];
   author: string | null;
   licence: string;
   page_url: string | null;
@@ -71,11 +73,26 @@ test("a photo without a row in the data is left out", () => {
   expect(ahead(names, "2099-01-01")).toEqual([]);
 });
 
-test("a phone is shown only with captures that exist", () => {
+test("the captures in the repository are exactly the ones a phone can show", () => {
   const files = CAPTURED.flatMap((screen) =>
     LANGS.flatMap((lang) => (["light", "dark"] as const).map((mode) => `public${captureOf(screen, lang, mode)}`)),
   );
-  expect(files.filter((path) => !existsSync(path))).toEqual([]);
+  expect(globSync("public/app/**/*.*").toSorted()).toEqual(files.toSorted());
+});
+
+test("every photo inside an app screen has its credit in the data", () => {
+  const place = new Map([
+    [272020022, 272020004],
+    [272020028, 272020006],
+  ]);
+  const gaps = Object.values(SCREEN_PHOTOS)
+    .flat()
+    .filter(({ event, file }) => {
+      const row = rows.find(({ page_url }) => decodeURIComponent(page_url ?? "") === decodeURIComponent(commons(file)));
+      const isLinked = row?.events.includes(event) || row?.places.includes(place.get(event) ?? 0);
+      return !(row?.author && row.licence && isLinked);
+    });
+  expect(gaps).toEqual([]);
 });
 
 test("the page opens on the wanted festival unless another is close", () => {

@@ -43,7 +43,11 @@ export default async function Page({ params }: PageProps<"/[lang]/app">) {
       <Stop words={words.sure} photos={SURE} screen="event" {...both} />
       <Facts lang={lang} />
       <Closing lang={lang} />
-      <PhotoCredits shots={[APP_HERO, NEAR, MAP, SURE].flatMap(({ day, night }) => [day, night])} {...both} />
+      <PhotoCredits
+        shots={[APP_HERO, NEAR, MAP, SURE].flatMap(({ day, night }) => [day, night])}
+        screens={["calendar", "list", "map", "event"]}
+        {...both}
+      />
     </div>
   );
 }

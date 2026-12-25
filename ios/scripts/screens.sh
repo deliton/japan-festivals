@@ -20,8 +20,8 @@ sim() {
 
 start() {
     sim 60 shutdown "$device" 2>/dev/null || true
-    sim 120 boot "$device"
-    sim 600 bootstatus "$device" -b >/dev/null
+    sim 120 boot "$device" || return 1
+    sim 600 bootstatus "$device" -b >/dev/null || return 1
     sim 240 status_bar "$device" override --time 9:41 --batteryState discharging \
         --batteryLevel 100 --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4
 }

@@ -238,3 +238,9 @@
     top: 5.25rem;
   }
 }
+
+@media (max-width: 59.99rem) {
+  .rail:lang(en) li button {
+    font-size: 1.125rem;
+  }
+}

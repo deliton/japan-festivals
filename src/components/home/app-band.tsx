@@ -5,7 +5,7 @@ import { Phone } from "../landing/phone";
 import { HOME } from "./copy";
 import styles from "./home.module.css";
 
-export const BAND: Pair = { day: "otori", night: "tsukuno" };
+export const BAND: Pair = { day: "otori", night: "rinku" };
 
 export function AppBand({ lang, today }: { lang: Lang; today: string }) {
   const words = HOME[lang];

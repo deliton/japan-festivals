@@ -14,7 +14,7 @@ import { alternates, pageGraph } from "@/lib/site";
 export const revalidate = 3600;
 
 const NEAR: Pair = { day: "hirano", night: "kishiwada" };
-const MAP: Pair = { day: "otori", night: "rinku" };
+const MAP: Pair = { day: "otori", night: "yodogawa" };
 const SURE: Pair = { day: "mozu", night: "mozu" };
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/app">): Promise<Metadata> {

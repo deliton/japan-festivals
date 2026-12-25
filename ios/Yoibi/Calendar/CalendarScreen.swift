@@ -154,6 +154,7 @@ struct CalendarHeader: View {
             StatusLine()
         }
         .padding(.horizontal, 16)
+        .padding(.top, 10)
     }
 
     private var scope: Binding<CalendarScope> {

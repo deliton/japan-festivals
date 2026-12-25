@@ -4,7 +4,7 @@ import argparse
 import json
 
 import client
-from region import Region, load_region, read, write
+from region import MEDIA, Region, load_region, read, write
 
 FIELDS = (
     "Artist|Attribution|Credit|DateTimeOriginal|GPSLatitude|GPSLongitude|ImageDescription"
@@ -32,12 +32,14 @@ def details_of(titles: list[str]) -> dict[str, dict]:
 
 
 def collect(region: Region) -> dict[str, object]:
-    files = read(region.work / "files.json")
+    reviewed = MEDIA / "reviews" / f"{region.code}.json"
+    files = set(read(region.work / "files.json"))
+    files |= {row["file"] for row in read(reviewed)} if reviewed.exists() else set()
     path = region.work / "details.json"
     known = read(path) if path.exists() else {}
-    known |= details_of(sorted(set(files) - set(known)))
+    known |= details_of(sorted(files - set(known)))
     write(path, known)
-    return {"details": len(known), "no answer": sorted(set(files) - set(known))}
+    return {"details": len(known), "no answer": sorted(files - set(known))}
 
 
 def main() -> None:

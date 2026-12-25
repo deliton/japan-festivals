@@ -97,9 +97,9 @@ def numbered(images: list[dict], numbers: dict[str, int], town: str) -> list[dic
     rows = []
     for image in images:
         if image["page_url"] not in numbers:
-            numbers[image["page_url"]] = max(numbers.values(), default=int(town) * 10000) + 1
+            numbers[image["page_url"]] = max(int(town) * 10000, *numbers.values(), 0) + 1
         rows.append({"id": numbers[image["page_url"]], **image})
-    return sorted(rows, key=lambda image: image["id"])
+    return rows
 
 
 def with_first_dates(images: list[dict], before: list[dict]) -> list[dict]:
@@ -112,19 +112,31 @@ def with_first_dates(images: list[dict], before: list[dict]) -> list[dict]:
 
 def replace_files(folder: Path, files: dict[str, object]) -> None:
     for path in folder.glob("*.json"):
-        if path.stem not in files:
+        if not files.get(path.stem):
             path.unlink()
     for town, content in files.items():
-        write(folder / f"{town}.json", content)
+        if content:
+            write(folder / f"{town}.json", content)
+
+
+def present(folder: Path) -> dict[str, object]:
+    return {path.stem: read(path) for path in sorted(folder.glob("*.json"))}
 
 
 def write_images(folder: Path, towns: dict[str, list[dict]], sources: Sources) -> int:
+    before = present(folder)
     files = {}
-    for town, rows in towns.items():
-        path = folder / f"{town}.json"
-        images = joined([image_of(row, sources) for row in rows])
-        images = numbered(images, sources.numbers.setdefault(town, {}), town)
-        files[town] = with_first_dates(images, read(path) if path.exists() else [])
+    for town in sorted({*before, *towns}):
+        numbers = sources.numbers.get(town, {})
+        by_hand = {row["page_url"]: row for row in before.get(town, []) if row["page_url"] not in numbers}
+        images = joined([image_of(row, sources) for row in towns.get(town, [])])
+        numbers |= {
+            image["page_url"]: by_hand.pop(image["page_url"])["id"] for image in images if image["page_url"] in by_hand
+        }
+        images = with_first_dates(numbered(images, numbers, town), before.get(town, []))
+        files[town] = sorted([*by_hand.values(), *images], key=lambda image: image["id"])
+        if numbers:
+            sources.numbers[town] = numbers
     replace_files(folder, files)
     return sum(len(images) for images in files.values())
 
@@ -133,17 +145,25 @@ def texts_of(story: dict) -> list[dict]:
     return [{"lang": lang, **story[lang], **OWN, "licence_url": None} for lang in ("ja", "en") if story[lang]["about"]]
 
 
-def write_stories(media: Path, stories: dict[str, dict], links: Links, code: str) -> int:
-    texts: dict[str, dict] = defaultdict(dict)
-    facts: dict[str, dict] = defaultdict(dict)
+def kept_by_hand(folder: Path, covered: set[str]) -> dict[str, dict]:
+    towns = present(folder)
+    return defaultdict(dict) | {
+        town: {event: rows for event, rows in events.items() if event not in covered} for town, events in towns.items()
+    }
+
+
+def write_stories(folders: tuple[Path, Path], stories: dict[str, dict], links: Links, covered: set[str]) -> int:
+    texts, facts = (kept_by_hand(folder, covered) for folder in folders)
+    count = 0
     for name, story in sorted(stories.items()):
         for event in links.events.get(name, []):
             facts[links.towns[name]][str(event)] = story["facts"]
             if rows := texts_of(story):
                 texts[links.towns[name]][str(event)] = rows
-    replace_files(media / "texts" / code, texts)
-    replace_files(media / "facts" / code, facts)
-    return sum(len(events) for events in texts.values())
+                count += 1
+    replace_files(folders[0], texts)
+    replace_files(folders[1], facts)
+    return count
 
 
 def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) -> dict[str, int]:
@@ -155,6 +175,7 @@ def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) ->
     numbers_at = media / "numbers" / f"{region.code}.json"
     numbers = read(numbers_at) if numbers_at.exists() else {}
     sources = Sources(read(region.work / "details.json"), numbers, today)
+    covered = {str(event) for subject in subjects.values() for event in subject["events"]}
     counts = {"images": 0, "stories": 0}
     for tree in TREES:
         if not (root / tree / "catalog" / region.code).exists():
@@ -162,7 +183,9 @@ def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) ->
         links = links_of(subjects, catalogue(region, root / tree))
         out = root / tree / "media"
         counts["images"] += write_images(out / "images" / region.code, chosen(reviews, links), sources)
-        counts["stories"] += write_stories(out, stories, links, region.code)
+        counts["stories"] += write_stories(
+            (out / "texts" / region.code, out / "facts" / region.code), stories, links, covered
+        )
     write(numbers_at, numbers)
     return counts
 

@@ -4,6 +4,7 @@ import calendar
 import html
 import re
 import urllib.parse
+from datetime import date
 
 OPEN_LICENCE = re.compile(r"^(CC0|CC BY(-SA)? \d|Public domain)", re.IGNORECASE)
 ERA = re.compile(r"(昭和|平成|令和)\s*(\d+)\s*年")
@@ -47,14 +48,21 @@ def year_of(value: str | None) -> int | None:
     return int(found[0]) if found else None
 
 
+def real_day(day: str) -> str | None:
+    try:
+        return date.fromisoformat(day).isoformat()
+    except ValueError:
+        return None
+
+
 def day_of(value: str | None) -> str | None:
     text = value or ""
     found = DAY.search(text)
     if found:
-        return "-".join(found.groups())
+        return real_day("-".join(found.groups()))
     words = DAY_IN_WORDS.search(text)
     if words and words[2] in MONTHS:
-        return f"{words[3]}-{MONTHS.index(words[2]):02d}-{int(words[1]):02d}"
+        return real_day(f"{words[3]}-{MONTHS.index(words[2]):02d}-{int(words[1]):02d}")
     return None
 
 

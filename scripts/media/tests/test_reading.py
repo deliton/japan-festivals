@@ -33,8 +33,11 @@ class ReadingTest(unittest.TestCase):
         )
 
     def test_a_line_with_its_own_month_does_not_take_the_one_above(self):
-        rows = lines_of("== 行事 ==\n* 7月\n** 14日 - 夏祭\n* 10月10日 - 秋祭\n")
-        self.assertEqual([(row["month"], row["text"]) for row in rows], [(7, "14日 - 夏祭"), (10, "10月10日 - 秋祭")])
+        rows = lines_of("== 行事 ==\n* 7月\n** 14日 - 夏祭\n* 10月10日 - 秋祭\n* 11月第2日曜日 - 例祭\n")
+        self.assertEqual(
+            [(row["month"], row["text"]) for row in rows],
+            [(7, "14日 - 夏祭"), (10, "10月10日 - 秋祭"), (11, "11月第2日曜日 - 例祭")],
+        )
 
     def test_a_reference_with_a_slash_and_a_table_do_not_eat_the_text(self):
         text = 'A<ref name="http://a/b"/>B<ref>x</ref>C\n{| class="x"\n|-\n| y\n|}\nD'

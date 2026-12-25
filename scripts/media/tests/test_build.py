@@ -108,6 +108,19 @@ class FilesTest(unittest.TestCase):
             {name: image["id"] for name, image in self.images().items()}, {"A.jpg": 271270001, "C.jpg": 271270003}
         )
 
+    def test_rows_written_by_hand_stay_with_their_numbers(self):
+        hand = [{"id": 9, "page_url": "https://x/9", "cleared_on": None, "clearance": None}]
+        same = {"id": 17, "page_url": "https://commons.wikimedia.org/wiki/File:A.jpg", "clearance": "licence"}
+        path = self.media / "images" / "27" / "27127.json"
+        write(path, [*hand, same | {"cleared_on": "2026-01-01"}])
+        write(self.media / "texts" / "27" / "27127.json", {"5": ["by hand"]})
+        self.build()
+        self.assertEqual([image["id"] for image in read(path)], [9, 17])
+        self.build(review("File:A.jpg"), review("File:B.jpg", rank=1))
+        self.assertEqual([image["id"] for image in read(path)], [9, 17, 271270001])
+        self.assertEqual(read(path)[1]["cleared_on"], "2026-01-01")
+        self.assertEqual(sorted(read(self.media / "texts" / "27" / "27127.json")), ["271270001", "5"])
+
     def test_the_first_day_of_clearance_stays(self):
         self.build(review("File:A.jpg"))
         self.build(review("File:A.jpg"), today="2027-01-01")

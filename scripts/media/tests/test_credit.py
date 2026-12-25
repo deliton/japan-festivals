@@ -83,6 +83,8 @@ class CreditTest(unittest.TestCase):
     def test_dates_in_words_and_in_the_japanese_era(self):
         words = described("File:A.jpg", info(Artist="A", DateTimeOriginal="Taken on 8 October 2006", **OPEN))
         era = described("File:A.jpg", info(Artist="A", DateTimeOriginal="平成22年4月22日", **OPEN))
+        never = described("File:A.jpg", info(Artist="A", DateTimeOriginal="2010-00-00", **OPEN))
+        self.assertEqual((never["taken_year"], never["taken_on"]), (2010, None))
         self.assertEqual(words["taken_on"], "2006-10-08")
         self.assertEqual((era["taken_year"], era["taken_on"]), (2010, None))
 

@@ -11,7 +11,7 @@ from region import Region, load_region, read, write
 HEADING = re.compile(r"^(=+)\s*([^=\n]+?)\s*=+\s*$", re.MULTILINE)
 ABOUT_EVENTS = re.compile(r"祭事|祭礼|行事|例祭|秋祭|祭日|神事|祭り|まつり|年中")
 NOT_EVENTS = re.compile(r"祭神")
-DATED = re.compile(r"^[;*:\s]*(\d{1,2})月\s*\d")
+DATED = re.compile(r"^[;*:\s]*(\d{1,2})月\s*(?:\d|第|上旬|中旬|下旬|初|末)")
 MONTH = re.compile(r"^[;*:]*\s*(\d{1,2})月\s*$")
 RULES = (
     (

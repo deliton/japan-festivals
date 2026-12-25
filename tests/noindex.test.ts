@@ -6,21 +6,19 @@ afterEach(() => {
   vi.unstubAllEnvs();
 });
 
-const EVERY_ADDRESS = "/:path*";
+const searchRules = async () =>
+  ((await config.headers?.()) ?? []).filter(({ headers }) => headers.some(({ key }) => key === "X-Robots-Tag"));
 
-const robotsTags = async () =>
-  ((await config.headers?.()) ?? []).flatMap(({ source, headers }) =>
-    headers.filter(({ key }) => key === "X-Robots-Tag").map(({ value }) => ({ source, value })),
-  );
-
-it("asks search engines to leave every address out while the variable is set", async () => {
-  vi.stubEnv("YOIBI_NOINDEX", "1");
-  expect(await robotsTags()).toEqual([{ source: EVERY_ADDRESS, value: "noindex, nofollow" }]);
+it.each(["1", "true"])("asks search engines to leave every address out when the variable is %o", async (value) => {
+  vi.stubEnv("YOIBI_NOINDEX", value);
+  expect(await searchRules()).toEqual([
+    { source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+  ]);
 });
 
 it.each([undefined, ""])("lets search engines in when the variable is %o", async (value) => {
   vi.stubEnv("YOIBI_NOINDEX", value);
-  expect(await robotsTags()).toEqual([]);
+  expect(await searchRules()).toEqual([]);
 });
 
 it("leaves the pages open in robots.txt, so that crawlers can read the header", () => {

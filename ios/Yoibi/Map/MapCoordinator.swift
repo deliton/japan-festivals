@@ -27,6 +27,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     private var levels: [Int: [MapGroup]] = [:]
     private var shown: [String: EventAnnotation] = [:]
     private var placePins: [PlaceAnnotation] = []
+    private var edges = MapEdges()
     private var isAnimated: Bool { !UIAccessibility.isReduceMotionEnabled }
 
     func start(_ map: MKMapView, places: [SavedPlace]) {
@@ -92,8 +93,28 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         if let annotation { map.selectAnnotation(annotation, animated: false) }
     }
 
+    func keep(_ edges: MapEdges, on map: MKMapView) {
+        guard edges != self.edges else { return }
+        self.edges = edges
+        map.layoutMargins = edges.margins
+        clear(map)
+    }
+
     func mapView(_ map: MKMapView, regionDidChangeAnimated animated: Bool) {
         refresh(map)
+        clear(map)
+    }
+
+    func mapViewDidChangeVisibleRegion(_ map: MKMapView) { clear(map) }
+
+    func mapView(_ map: MKMapView, didAdd views: [MKAnnotationView]) { clear(map) }
+
+    private func clear(_ map: MKMapView) {
+        let window = MapWindow(map, edges: edges)
+        for annotation in map.annotations where !(annotation is MKUserLocation) {
+            guard let view = map.view(for: annotation), view.cluster == nil else { continue }
+            view.alpha = view.isSelected || window.shows(view) ? 1 : 0
+        }
     }
 
     func mapView(_ map: MKMapView, viewFor annotation: any MKAnnotation) -> MKAnnotationView? {
@@ -149,14 +170,8 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         let important = Self.mostImportant(near)
         let missing = near.filter { selected.contains($0.id) && !important.contains($0) }
         replace(important + missing, on: map)
-        let seen = Self.uncovered(visible, of: map)
+        let seen = MapWindow(map, edges: edges).area(of: map)
         report.tell(isEmpty: !groups.contains { seen.contains($0.mapPoint) })
-    }
-
-    private static func uncovered(_ rect: MKMapRect, of map: MKMapView) -> MKMapRect {
-        var seen = rect
-        seen.size.height *= 1 - Double(map.safeAreaInsets.bottom / max(map.bounds.height, 1))
-        return seen
     }
 
     private func replace(_ groups: [MapGroup], on map: MKMapView) {

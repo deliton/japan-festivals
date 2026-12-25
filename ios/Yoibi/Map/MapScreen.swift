@@ -15,6 +15,7 @@ struct MapScreen: View {
     @State private var locating: Task<Void, Never>?
     @State private var showsUser = false
     @State private var isLocationMissing = false
+    @State private var edges = MapEdges()
 
     private var isLocating: Bool { locating != nil }
 
@@ -22,7 +23,7 @@ struct MapScreen: View {
         RoutedStack(path: $path) {
             EventMap(
                 grouping: grouping, revision: revision, places: model.places, today: model.today, move: move,
-                showsUser: showsUser, picked: $picked, isEmptyHere: $isEmptyHere
+                showsUser: showsUser, edges: edges, picked: $picked, isEmptyHere: $isEmptyHere
             )
             .ignoresSafeArea()
             .overlay(alignment: .top) { top }
@@ -51,6 +52,11 @@ struct MapScreen: View {
             MapBanner(isLocationMissing: isLocationMissing).padding(.horizontal, 16)
         }
         .padding(.top, 6)
+        .onGeometryChange(for: CGFloat.self) {
+            $0.size.height
+        } action: {
+            edges.top = $0
+        }
         .modifier(MapShadow())
     }
 
@@ -67,8 +73,13 @@ struct MapScreen: View {
                         .disabled(isLocating).opacity(isLocating ? 0.5 : 1)
                 }
             }
-            if picked.count == 1, let event = picked.first { PinCard(event: event) }
+            if picked.count == 1, let event = picked.first { PinCard(event: event).padding(.bottom, 16) }
             PeriodBar(period: $period)
+                .onGeometryChange(for: CGFloat.self) {
+                    $0.size.height
+                } action: {
+                    edges.bottom = $0
+                }
         }
         .padding(.horizontal, 16).padding(.bottom, 12)
         .modifier(MapShadow())
@@ -218,74 +229,5 @@ struct PeriodBar: View {
         .padding(4)
         .background(Color.surface, in: .rect(cornerRadius: 14))
         .dynamicTypeSize(...DynamicTypeSize.accessibility2)
-    }
-}
-
-struct MapBanner: View {
-    @Environment(AppModel.self) private var model
-    @Environment(\.language) private var language
-    let isLocationMissing: Bool
-
-    var body: some View {
-        VStack(spacing: 8) {
-            location
-            status
-        }
-    }
-
-    @ViewBuilder private var location: some View {
-        if model.isLocationDenied {
-            HStack(alignment: .top, spacing: 10) {
-                YoibiIcon(.locate, size: 20)
-                LocationProblem(problem: .denied, searches: false)
-            }
-            .modifier(BannerFrame())
-        } else if isLocationMissing {
-            banner(
-                .locate,
-                language(
-                    "現在地を確認できませんでした。少し待ってから、もう一度お試しください。",
-                    "Your location could not be found. Wait a moment and try again."
-                )
-            )
-        }
-    }
-
-    @ViewBuilder private var status: some View {
-        if !model.isOnline {
-            banner(
-                .offline,
-                language(
-                    "オフラインです。地図の背景は表示できないことがありますが、予定は一覧で見られます。",
-                    "You are offline. The map may be blank, but the list still works."
-                )
-            )
-        } else if model.isChecking || model.phase == .loading {
-            banner(.map, language("最新の情報を確認中", "Checking for updates"))
-        } else if model.phase == .failed {
-            banner(.map, language("予定を読み込めませんでした。", "The events could not be loaded."))
-        }
-    }
-
-    private func banner(_ icon: YoibiIcon.Name, _ text: String) -> some View {
-        HStack(alignment: .top, spacing: 10) {
-            YoibiIcon(icon, size: 20)
-            Text(text).font(.subheadline).lineSpacing(4)
-        }
-        .modifier(BannerFrame())
-    }
-}
-
-struct MapShadow: ViewModifier {
-    func body(content: Content) -> some View {
-        content.shadow(color: Color.night.opacity(0.18), radius: 4, y: 1)
-    }
-}
-
-struct BannerFrame: ViewModifier {
-    func body(content: Content) -> some View {
-        content.foregroundStyle(Color.ink)
-            .padding(14).frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color.surface, in: .rect(cornerRadius: 14))
     }
 }

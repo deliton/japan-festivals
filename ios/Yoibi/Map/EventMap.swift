@@ -29,6 +29,7 @@ struct EventMap: UIViewRepresentable {
     let today: Day
     let move: MapMove?
     let showsUser: Bool
+    let edges: MapEdges
     @Binding var picked: [EventSummary]
     @Binding var isEmptyHere: Bool
 
@@ -46,7 +47,7 @@ struct EventMap: UIViewRepresentable {
         for identifier in MapCoordinator.identifiers {
             map.register(MKAnnotationView.self, forAnnotationViewWithReuseIdentifier: identifier)
         }
-        map.layoutMargins = UIEdgeInsets(top: 60, left: 8, bottom: 68, right: 8)
+        map.layoutMargins = edges.margins
         map.delegate = context.coordinator
         context.coordinator.start(map, places: places)
         return map
@@ -59,6 +60,7 @@ struct EventMap: UIViewRepresentable {
             if let events, events != picked { picked = events }
             if isEmpty != isEmptyHere { isEmptyHere = isEmpty }
         }
+        coordinator.keep(edges, on: map)
         if map.showsUserLocation != showsUser { map.showsUserLocation = showsUser }
         coordinator.follow(picked, on: map)
         coordinator.show(

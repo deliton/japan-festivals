@@ -18,6 +18,23 @@
    "wikidata": "Q661395"
   },
   {
+   "id": 1052,
+   "registry": null,
+   "name_ja": "駒竹稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "駒ケ林町一丁目",
+   "town_en": "Komagabayashicho 1",
+   "lat": 34.651167,
+   "lon": 135.149594,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 1087,
    "registry": null,
    "name_ja": "駒林神社",
@@ -33,6 +50,91 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11668398"
+  },
+  {
+   "id": 1117,
+   "registry": null,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "駒ケ林町四丁目",
+   "town_en": "Komagabayashicho 4",
+   "lat": 34.649463,
+   "lon": 135.146888,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1137,
+   "registry": null,
+   "name_ja": "射場八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "東尻池町一丁目",
+   "town_en": "Higashishiriikecho 1",
+   "lat": 34.661767,
+   "lon": 135.155172,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1144,
+   "registry": null,
+   "name_ja": "東尻池長田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "東尻池町二丁目",
+   "town_en": "Higashishiriikecho 2",
+   "lat": 34.660465,
+   "lon": 135.155368,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1160,
+   "registry": null,
+   "name_ja": "祇園神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "池田寺町",
+   "town_en": "Ikeda Teramachi",
+   "lat": 34.669148,
+   "lon": 135.145336,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 1168,
+   "registry": null,
+   "name_ja": "六間道5丁目商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28106",
+   "address_ja": "六間道5丁目商店街",
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   },
   {
    "id": 1169,
@@ -66,6 +168,23 @@
    "lon": 135.143,
    "precision": "venue",
    "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 1180,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "西尻池町二丁目",
+   "town_en": "Nishishiriikecho 2",
+   "lat": 34.65855,
+   "lon": 135.15104,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -220,9 +339,143 @@
    "precision": "venue",
    "position_source": "wikidata",
    "wikidata": null
+  },
+  {
+   "id": 1256,
+   "registry": null,
+   "name_ja": "幸殿社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "野田町七丁目",
+   "town_en": "Nodacho 7",
+   "lat": 34.649027777,
+   "lon": 135.142166666,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q141217921"
+  },
+  {
+   "id": 1273,
+   "registry": null,
+   "name_ja": "神戸水天宮",
+   "name_reading": "こうべすいてんぐう",
+   "name_en": "Kobe Suiten-gū",
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "長田天神町五丁目",
+   "town_en": "Nagatatenjincho 5",
+   "lat": 34.682056,
+   "lon": 135.146194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11590168"
+  },
+  {
+   "id": 1405,
+   "registry": null,
+   "name_ja": "天照皇大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28106",
+   "address_ja": null,
+   "town_ja": "池田宮町",
+   "town_en": "Ikeda Miyamachi",
+   "lat": 34.676473,
+   "lon": 135.138219,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 1047,
+   "place": 1047,
+   "name_ja": "長田神社 節分祭・古式追儺式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭・古式追儺式",
+   "title_en": "Setsubun Festival and Demon-chasing Rite",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301159.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagata-shrine",
+     "url": "https://nagatajinja.jp/gyouji/ichiran.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1052,
+   "place": 1052,
+   "name_ja": "駒竹稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301168.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 1085,
    "place": 1047,
@@ -260,6 +513,172 @@
     }
    ],
    "motif": "general"
+  },
+  {
+   "id": 1088,
+   "place": 1087,
+   "name_ja": "駒林神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301160.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1118,
+   "place": 1117,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:10:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-10",
+     "end": "2027-05-10",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301169.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1138,
+   "place": 1137,
+   "name_ja": "射場八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-08",
+     "end": "2027-06-08",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301164.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1145,
+   "place": 1144,
+   "name_ja": "東尻池長田神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301165.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
   },
   {
    "id": 1158,
@@ -304,6 +723,155 @@
     }
    ],
    "motif": "summer_night"
+  },
+  {
+   "id": 1163,
+   "place": 1047,
+   "name_ja": "長田神社 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:17:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301159.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagata-shrine",
+     "url": "https://nagatajinja.jp/gyouji/ichiran.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kobe-journal.com/archives/7467943258.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1165,
+   "place": 1160,
+   "name_ja": "祇園神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301163.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1173,
+   "place": 1168,
+   "name_ja": "六間道縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
   },
   {
    "id": 1174,
@@ -392,6 +960,45 @@
     }
    ],
    "motif": "summer_night"
+  },
+  {
+   "id": 1186,
+   "place": 1180,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:30:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-30",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301166.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
   },
   {
    "id": 1189,
@@ -832,6 +1439,178 @@
     }
    ],
    "motif": "bon_dance"
+  },
+  {
+   "id": 1266,
+   "place": 1256,
+   "name_ja": "幸殿社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:24:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-24",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301167.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1283,
+   "place": 1273,
+   "name_ja": "神戸水天宮",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:5:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301170.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1410,
+   "place": 1047,
+   "name_ja": "長田まつり 例祭・神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:10:18:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301159.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagata-shrine",
+     "url": "https://nagatajinja.jp/gyouji/ichiran.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 1427,
+   "place": 1405,
+   "name_ja": "天照皇大神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:16:1",
+   "every_years": 1,
+   "basis": "registry",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-16",
+     "end": "2027-11-16",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6301162.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

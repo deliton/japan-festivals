@@ -15,7 +15,7 @@ export function Breadcrumb({ lang, trail }: { lang: Lang; trail: Crumb[] }) {
     <nav aria-label={words.label}>
       <ol className={styles.trail}>
         {[{ label: words.home, href: `/${lang}` }, ...trail].map((crumb) => (
-          <li key={crumb.label}>
+          <li key={crumb.href ?? crumb.label}>
             {crumb.href ? <Link href={crumb.href}>{crumb.label}</Link> : <span aria-current="page">{crumb.label}</span>}
           </li>
         ))}

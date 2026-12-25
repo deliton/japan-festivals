@@ -19,6 +19,8 @@ import { upcoming } from "../_data/upcoming";
 
 export const revalidate = 3600;
 
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};

@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { notFound } from "next/navigation";
 import { Footer } from "@/components/shell/footer";
 import { Header } from "@/components/shell/header";
 import { isLang, LANGS } from "@/lib/dates";
@@ -32,8 +31,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
 }
 
 export default async function Layout({ children, params }: LayoutProps<"/[lang]">) {
-  const { lang } = await params;
-  if (!isLang(lang)) notFound();
+  const { lang: asked } = await params;
+  const lang = isLang(asked) ? asked : "ja";
   return (
     <html lang={lang} className={`${heading.variable} ${poster.variable}`}>
       <body>

@@ -69,7 +69,7 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     totals: "発表された日付と、そうでない日付",
     totalsText: ({ events, confirmed, year }) =>
-      `${year}年に掲載している${events}件のうち、日付が発表されているのは${confirmed}件です。`,
+      `${year}年に掲載している${events.toLocaleString("ja")}件のうち、日付が発表されているのは${confirmed}件です。`,
     coverage: "掲載している地域",
     coverageText: "いま掲載しているのは次の地域だけです。ほかの地域は準備中です。",
     areas: "地域から探す",

@@ -1,0 +1,901 @@
+{
+ "places": [
+  {
+   "id": 282190001,
+   "registry": null,
+   "name_ja": "郷の音ホール・三田市役所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282190002,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "天神三丁目",
+   "town_en": "Tenjin 3",
+   "lat": 34.887482,
+   "lon": 135.215815,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190003,
+   "registry": null,
+   "name_ja": "三輪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "三輪三丁目",
+   "town_en": "Miwa 3",
+   "lat": 34.895223,
+   "lon": 135.227129,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190004,
+   "registry": null,
+   "name_ja": "御霊神社",
+   "name_reading": "ごりょうじんじゃ",
+   "name_en": "Goryō Shrine",
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "貴志",
+   "town_en": "Kishi",
+   "lat": 34.902667,
+   "lon": 135.199056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11489358"
+  },
+  {
+   "id": 282190005,
+   "registry": null,
+   "name_ja": "八王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "志手原",
+   "town_en": "Shidehara",
+   "lat": 34.921884,
+   "lon": 135.243815,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190006,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "福島",
+   "town_en": "Fukushima",
+   "lat": 34.916977,
+   "lon": 135.219006,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190007,
+   "registry": null,
+   "name_ja": "加茂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "加茂",
+   "town_en": "Kamo",
+   "lat": 34.927482,
+   "lon": 135.209245,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190008,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "末",
+   "town_en": "Sue",
+   "lat": 34.947439,
+   "lon": 135.220394,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190010,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "西野上",
+   "town_en": "Nishinogami",
+   "lat": 34.912623,
+   "lon": 135.202836,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190012,
+   "registry": null,
+   "name_ja": "駒宇佐八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "上本庄",
+   "town_en": "Kamihonjo",
+   "lat": 34.998467,
+   "lon": 135.190947,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282190013,
+   "registry": null,
+   "name_ja": "高売布神社",
+   "name_reading": "たかめふじんじゃ",
+   "name_en": "Takamefu Shrine",
+   "kind": "shrine",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "下里",
+   "town_en": "Shimozato",
+   "lat": 34.958732,
+   "lon": 135.267438,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11669105"
+  },
+  {
+   "id": 282190014,
+   "registry": null,
+   "name_ja": "菩提寺",
+   "name_reading": "ぼだいじ",
+   "name_en": "Bodai-ji Temple",
+   "kind": "temple",
+   "municipality": "28219",
+   "address_ja": null,
+   "town_ja": "市之瀬",
+   "town_en": "Ichinose",
+   "lat": 34.940389,
+   "lon": 135.2405,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q10981211"
+  }
+ ],
+ "events": [
+  {
+   "id": 282190001,
+   "place": 282190001,
+   "name_ja": "三田まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://sanda-matsuri.com/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/17/gyomu/gaiyo/city_sales/35422.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/134/gyomu/shichouheya/message/otegamitodokemasu/31084.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190002,
+   "place": 282190002,
+   "name_ja": "三田天満神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6306001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190003,
+   "place": 282190002,
+   "name_ja": "三田天満神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6306001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190004,
+   "place": 282190002,
+   "name_ja": "三田天満神社 初天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-25",
+     "end": "2027-02-25",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6306001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190005,
+   "place": 282190003,
+   "name_ja": "三輪神社 例祭",
+   "name_reading": "みわじんじゃ れいさい",
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6306004.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19512.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190006,
+   "place": 282190004,
+   "name_ja": "貴志御霊神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19515.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190007,
+   "place": 282190005,
+   "name_ja": "志手原八王子神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19520.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190008,
+   "place": 282190006,
+   "name_ja": "デンデンホー",
+   "name_reading": "でんでんほー",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19513.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190009,
+   "place": 282190007,
+   "name_ja": "加茂神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19521.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190010,
+   "place": 282190008,
+   "name_ja": "末西天満神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19524.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190012,
+   "place": 282190010,
+   "name_ja": "西野上天満神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_shi/19516.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190014,
+   "place": 282190012,
+   "name_ja": "三田本庄百石踊",
+   "name_reading": "さんだほんじょうひゃっこくおどり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:23:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/rekishi_bunkazai/bunkazai/bunkazai_ken/15492.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190015,
+   "place": 282190013,
+   "name_ja": "高売布神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高売布神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190016,
+   "place": 282190013,
+   "name_ja": "千本搗き",
+   "name_reading": "せんぼんつき",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-07",
+     "end": "2027-10-07",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高売布神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sanda-city",
+     "url": "https://www.city.sanda.lg.jp/material/files/group/3/04p-07p_04_2025_11_special-feature.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282190017,
+   "place": 282190014,
+   "name_ja": "菩提寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/菩提寺_(三田市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

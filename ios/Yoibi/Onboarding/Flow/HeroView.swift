@@ -27,7 +27,7 @@ struct HeroView: View {
         .clipShape(.rect(bottomLeadingRadius: 28, bottomTrailingRadius: 28))
         .contentShape(.rect)
         .gesture(SpatialTapGesture().onEnded { ignite(at: $0.location) })
-        .overlay(alignment: .bottomTrailing) { label }
+        .overlay(alignment: .bottomTrailing) { IllustrationTag().padding(6) }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(caption)
     }
@@ -66,16 +66,6 @@ struct HeroView: View {
         var layer = context
         layer.scaleBy(x: scale, y: scale)
         return layer
-    }
-
-    private var label: some View {
-        Text(caption)
-            .font(.caption.weight(.bold))
-            .foregroundStyle(Color.night)
-            .padding(.horizontal, 6)
-            .frame(minHeight: 18)
-            .background(.white, in: .rect(cornerRadius: 5))
-            .padding(10)
     }
 }
 

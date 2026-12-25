@@ -19,7 +19,7 @@ enum FestivalStage {
                 launch(Recipe(.senrin, .gold, seed: 23), 3.35, Spot(206, 178, 34)),
                 launch(Recipe(.yanagi, .willow, seed: 31), 6.1, Spot(290, 130, 66)),
                 launch(Recipe(.kiku, .pink, seed: 37), 7.3, Spot(86, 146, 46)),
-                launch(Recipe(.kitsune, .coral, seed: 43), 10.4, Spot(196, 158, 56)),
+                launch(Recipe(.kitsune, .coral, seed: 43), 10.4, Spot(334, 152, 44)),
             ],
             loopStart: 13
         )

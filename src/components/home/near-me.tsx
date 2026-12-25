@@ -25,7 +25,7 @@ export function NearMe({ lang }: { lang: Lang }) {
   };
   return (
     <>
-      <button type="button" onClick={start} disabled={progress === "busy"} className={styles.here}>
+      <button type="button" onClick={() => void start()} disabled={progress === "busy"} className={styles.here}>
         <Icon name="locate" size={20} />
         {progress === "busy" ? words.locating : words.here}
       </button>

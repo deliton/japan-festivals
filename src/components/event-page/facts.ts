@@ -16,6 +16,11 @@ const EXACT = new Set(["point", "venue"]);
 
 export const isExact = (event: PageEvent): boolean => event.lat !== null && EXACT.has(event.position_precision);
 
+const NAMED_AFTER_PLACE = new Set(["shrine", "temple"]);
+
+export const isUnread = ({ place_kind, reading, place_reading, name_ja }: PageEvent): boolean =>
+  NAMED_AFTER_PLACE.has(place_kind) && !reading && !place_reading && /\p{Script=Han}/u.test(name_ja);
+
 function addressBeside(event: PageEvent): string {
   const address = event.address_ja ?? "";
   return `${event.city_ja}${event.place_ja.includes(address) ? "" : address}`;

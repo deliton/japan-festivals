@@ -27,12 +27,11 @@ async function subset(letters: string, weight: Weight): Promise<ShareFont> {
 
 const lettersOf = (texts: readonly string[]): string => [...new Set(texts.join(""))].toSorted().join("");
 
-export async function shareFonts(texts: readonly string[]): Promise<ShareFont[] | null> {
+export async function shareFonts(texts: readonly string[]): Promise<{ fonts: ShareFont[] } | { missing: string }> {
   const letters = lettersOf(texts);
   try {
-    return await Promise.all([subset(letters, 700), subset(letters, 900)]);
+    return { fonts: await Promise.all([subset(letters, 700), subset(letters, 900)]) };
   } catch (error) {
-    console.warn("Share image without text:", error);
-    return null;
+    return { missing: String(error) };
   }
 }

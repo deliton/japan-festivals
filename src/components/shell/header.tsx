@@ -3,6 +3,7 @@ import { Symbol } from "../brand/symbol";
 import { Wordmark } from "../brand/wordmark";
 import { PlacesDialog } from "../places/places-dialog";
 import { Icon } from "../ui/icon";
+import search from "../ui/search.module.css";
 import ui from "../ui/ui.module.css";
 import { SHELL } from "./copy";
 import { LanguageSwitch } from "./language-switch";
@@ -13,7 +14,7 @@ function SearchForm({ lang }: { lang: Lang }) {
   const words = SHELL[lang];
   return (
     <form action={`/${lang}/list`} role="search" className={styles.search}>
-      <label>
+      <label className={search.box}>
         <Icon name="search" size={18} />
         <input type="search" name="q" aria-label={words.search} placeholder={words.searchHint} autoComplete="off" />
       </label>

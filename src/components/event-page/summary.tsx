@@ -6,7 +6,7 @@ import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
 import { EVENT_PAGE } from "./copy";
 import { DatePanel } from "./date-panel";
-import { directionsUrl, factRows, isExact } from "./facts";
+import { directionsUrl, factRows, isExact, isUnread } from "./facts";
 import { FactsList } from "./facts-list";
 import styles from "./page.module.css";
 import { PLATINUM_ID } from "./platinum-note";
@@ -20,7 +20,7 @@ function Reading({ event, lang }: { event: PageEvent; lang: Lang }) {
       </p>
     );
   }
-  if (event.place_reading || !/\p{Script=Han}/u.test(event.name_ja)) return null;
+  if (!isUnread(event)) return null;
   return <p className={ui.muted}>{EVENT_PAGE[lang].unread}</p>;
 }
 

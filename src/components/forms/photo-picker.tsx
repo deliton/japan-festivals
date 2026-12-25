@@ -26,6 +26,30 @@ function problemText(problem: PhotoProblem, lang: Lang): string {
   return problem.kind === "many" ? words.many : words[problem.kind](problem.number);
 }
 
+interface ChosenProps {
+  lang: Lang;
+  photos: readonly File[];
+  wrong: number;
+  remove: (file: File) => void;
+}
+
+function Chosen({ lang, photos, wrong, remove }: ChosenProps) {
+  const words = FORMS[lang];
+  if (photos.length === 0) return null;
+  return (
+    <ul>
+      {photos.map((file, index) => (
+        <li key={photoKey(file)} className={index === wrong ? styles.wrong : undefined}>
+          <Preview file={file} label={words.photo(index + 1)} />
+          <button type="button" aria-label={words.remove(index + 1)} onClick={() => remove(file)}>
+            <Icon name="close" size={16} weight={2.5} />
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 interface Props {
   lang: Lang;
   label: string;
@@ -36,7 +60,6 @@ interface Props {
 export function PhotoPicker({ lang, label, photos, onChange }: Props) {
   const [dropped, setDropped] = useState(false);
   const title = useId();
-  const words = FORMS[lang];
   const problem: PhotoProblem | null = findProblem(photos) ?? (dropped ? { kind: "many" } : null);
   const wrong = problem && problem.kind !== "many" ? problem.number - 1 : -1;
   const pick = (event: ChangeEvent<HTMLInputElement>) => {
@@ -52,21 +75,10 @@ export function PhotoPicker({ lang, label, photos, onChange }: Props) {
   return (
     <div role="group" aria-labelledby={title} className={styles.photos}>
       <span id={title}>{label}</span>
-      {photos.length > 0 && (
-        <ul>
-          {photos.map((file, index) => (
-            <li key={photoKey(file)} className={index === wrong ? styles.wrong : undefined}>
-              <Preview file={file} label={words.photo(index + 1)} />
-              <button type="button" aria-label={words.remove(index + 1)} onClick={() => remove(file)}>
-                <Icon name="close" size={16} weight={2.5} />
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
+      <Chosen lang={lang} photos={photos} wrong={wrong} remove={remove} />
       <label className={styles.choose}>
         <input type="file" accept={ACCEPTED} multiple onChange={pick} />
-        {words.choose}
+        {FORMS[lang].choose}
       </label>
       {problem && (
         <p role="alert" className={styles.trouble}>

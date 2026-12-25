@@ -8,9 +8,9 @@ import { isOver, posterParts, posterYear } from "./dates";
 import styles from "./date-panel.module.css";
 import type { PageDetail, PageEvent } from "./types";
 
-const AROUND: Record<Lang, { before: string; after: string }> = {
-  ja: { before: "", after: "ごろ" },
-  en: { before: "around", after: "" },
+const AROUND: Record<Lang, { text: string; isFirst: boolean }> = {
+  ja: { text: "ごろ", isFirst: false },
+  en: { text: "around", isFirst: true },
 };
 
 function Poster({ event, lang }: { event: PageEvent; lang: Lang }) {
@@ -23,14 +23,14 @@ function Poster({ event, lang }: { event: PageEvent; lang: Lang }) {
       <span className={ui.visuallyHidden}>{whenText(event, lang)}</span>
       <Tag aria-hidden="true">
         <small className={styles.year}>{posterYear(event, lang)}</small>
-        {around?.before && <small>{around.before}</small>}
+        {around?.isFirst && <small>{around.text}</small>}
         {parts.map(({ big, small }) => (
           <span key={big}>
             {big}
             {small && <small> {small}</small>}
           </span>
         ))}
-        {around?.after && <small>{around.after}</small>}
+        {around && !around.isFirst && <small>{around.text}</small>}
       </Tag>
     </p>
   );

@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import type { ReactElement, ReactNode } from "react";
+import type { ReactNode } from "react";
 import type { Lang } from "@/lib/dates";
 import { SITE } from "@/lib/site";
 import { Symbol } from "../brand/symbol";
@@ -108,7 +108,10 @@ interface ShareProps extends CardProps {
 }
 
 export async function shareImage({ texts, ...card }: ShareProps): Promise<ImageResponse> {
-  const fonts = await shareFonts([...texts, card.label, SITE[card.lang].name]);
-  const element: ReactElement = fonts ? <Card {...card} /> : <Wordless picture={card.picture} />;
-  return new ImageResponse(element, { ...SHARE_SIZE, headers: HEADERS, ...(fonts ? { fonts } : {}) });
+  const answer = await shareFonts([...texts, card.label, SITE[card.lang].name]);
+  if ("missing" in answer) {
+    const headers = { ...HEADERS, "X-Fonts-Missing": encodeURIComponent(answer.missing) };
+    return new ImageResponse(<Wordless picture={card.picture} />, { ...SHARE_SIZE, headers });
+  }
+  return new ImageResponse(<Card {...card} />, { ...SHARE_SIZE, headers: HEADERS, fonts: answer.fonts });
 }

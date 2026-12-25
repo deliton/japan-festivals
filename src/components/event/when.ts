@@ -33,12 +33,24 @@ export function thisWeekend(today: string): { from: string; to: string } {
   return { from: weekend.from < today ? today : weekend.from, to: weekend.to };
 }
 
+interface SoonWords {
+  now: string;
+  weekend: string;
+  tomorrow: string;
+  days: (count: number) => string;
+}
+
+const SOON: Record<Lang, SoonWords> = {
+  ja: { now: "開催中", weekend: "今週末", tomorrow: "明日", days: (count) => `${count}日後` },
+  en: { now: "On now", weekend: "This weekend", tomorrow: "Tomorrow", days: (count) => `In ${count} days` },
+};
+
 export function soonText({ start_date: start, end_date: end }: Dated, lang: Lang, today: string): string | null {
   if (!start || !end || end < today) return null;
+  const words = SOON[lang];
   const days = daysBetween(today, start);
-  if (days <= 0) return lang === "ja" ? "開催中" : "On now";
+  if (days <= 0) return words.now;
   const weekend = thisWeekend(today);
-  if (start <= weekend.to && end >= weekend.from) return lang === "ja" ? "今週末" : "This weekend";
-  if (days === 1) return lang === "ja" ? "明日" : "Tomorrow";
-  return lang === "ja" ? `${days}日後` : `In ${days} days`;
+  if (start <= weekend.to && end >= weekend.from) return words.weekend;
+  return days === 1 ? words.tomorrow : words.days(days);
 }

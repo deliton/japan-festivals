@@ -1,10 +1,23 @@
 import type { Lang } from "@/lib/dates";
+import { TERMS } from "../sources/copy";
 import { EVENT_PAGE } from "./copy";
 import { calendarDay } from "./dates";
 import styles from "./page.module.css";
 import type { PageDetail } from "./types";
 
-const CC_BY = "https://creativecommons.org/licenses/by/4.0/";
+function Credit({ attribution, terms }: Pick<PageDetail["sources"][number], "attribution" | "terms">) {
+  const licence = TERMS[terms];
+  if (!licence) return null;
+  return (
+    <span>
+      <span lang="ja">{attribution}</span> (
+      <a href={licence.url} rel="license noopener">
+        {licence.name}
+      </a>
+      )
+    </span>
+  );
+}
 
 export function SourceList({ sources, lang }: { sources: PageDetail["sources"]; lang: Lang }) {
   const words = EVENT_PAGE[lang];
@@ -19,15 +32,7 @@ export function SourceList({ sources, lang }: { sources: PageDetail["sources"]; 
             {words.checked}
             {calendarDay(source.checked_on, lang)}
           </span>
-          {source.terms === "CC-BY-4.0" && (
-            <span>
-              <span lang="ja">{source.attribution}</span> (
-              <a href={CC_BY} rel="license noopener">
-                CC BY 4.0
-              </a>
-              )
-            </span>
-          )}
+          <Credit attribution={source.attribution} terms={source.terms} />
         </li>
       ))}
     </ul>

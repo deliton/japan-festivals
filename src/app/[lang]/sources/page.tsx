@@ -4,8 +4,8 @@ import { SOURCES } from "@/components/sources/copy";
 import { PhotoList } from "@/components/sources/photo-list";
 import { ReferenceList, SourceList } from "@/components/sources/source-list";
 import styles from "@/components/sources/sources.module.css";
-import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { Section } from "@/components/ui/section";
+import { TitledPage } from "@/components/ui/titled-page";
 import ui from "@/components/ui/ui.module.css";
 import { isLang } from "@/lib/dates";
 import { pageMetadata } from "../../_data/metadata";
@@ -26,9 +26,7 @@ export default async function Page({ params }: PageProps<"/[lang]/sources">) {
   const words = SOURCES[lang];
   const photos = photoCredits();
   return (
-    <div className={ui.page}>
-      <Breadcrumb lang={lang} trail={[{ label: words.title }]} />
-      <h1>{words.title}</h1>
+    <TitledPage lang={lang} title={words.title}>
       <p className={styles.text}>{words.credit}</p>
       <Section title={words.festivals}>
         <p className={styles.text}>{words.lead}</p>
@@ -42,6 +40,6 @@ export default async function Page({ params }: PageProps<"/[lang]/sources">) {
         <p className={ui.muted}>{words.photosNote}</p>
         <p className={ui.muted}>{words.contact}</p>
       </Section>
-    </div>
+    </TitledPage>
   );
 }

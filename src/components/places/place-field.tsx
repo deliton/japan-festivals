@@ -27,10 +27,38 @@ function LocateButton({ lang, slot, onTrouble }: { lang: Lang; slot: number; onT
     setBusy(false);
   };
   return (
-    <button type="button" className={styles.locate} onClick={start} disabled={busy}>
+    <button type="button" className={styles.locate} onClick={() => void start()} disabled={busy}>
       <Icon name="locate" size={20} />
       {busy ? words.locating : words.locate}
     </button>
+  );
+}
+
+interface NameLabelProps {
+  label: string;
+  place: Place | null;
+  hint: string;
+  suggestions: string;
+  message: string;
+  trouble: Trouble;
+}
+
+function NameLabel({ label, place, hint, suggestions, message, trouble }: NameLabelProps) {
+  return (
+    <label>
+      {label}
+      <input
+        key={place?.name}
+        name="place"
+        defaultValue={place?.name}
+        placeholder={hint}
+        list={suggestions}
+        autoComplete="off"
+        aria-describedby={trouble ? message : undefined}
+        aria-invalid={trouble === "unknown" || undefined}
+        onBlur={(event) => event.currentTarget.form?.requestSubmit()}
+      />
+    </label>
   );
 }
 
@@ -56,22 +84,17 @@ export function PlaceField({ lang, slot, place, all, suggestions, withLocation }
     if (found || !text) savePlace(slot, found);
   };
   return (
-    <form className={styles.field} onSubmit={choose} onBlur={(event) => event.currentTarget.requestSubmit()}>
+    <form className={styles.field} onSubmit={choose}>
       <div className={styles.line}>
         <Icon name={ICONS[slot] ?? "place"} />
-        <label>
-          {words.slots[slot]}
-          <input
-            key={place?.name}
-            name="place"
-            defaultValue={place?.name}
-            placeholder={words.hint}
-            list={suggestions}
-            autoComplete="off"
-            aria-describedby={trouble ? message : undefined}
-            aria-invalid={trouble === "unknown" || undefined}
-          />
-        </label>
+        <NameLabel
+          label={words.slots[slot] ?? ""}
+          place={place}
+          hint={words.hint}
+          suggestions={suggestions}
+          message={message}
+          trouble={trouble}
+        />
         {place && (
           <button type="button" className={styles.clear} onClick={() => savePlace(slot, null)}>
             {words.clear}

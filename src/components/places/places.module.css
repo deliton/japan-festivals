@@ -1,30 +1,5 @@
 .dialog {
-  inset: auto 0 0;
-  width: 100%;
-  max-width: none;
-  max-height: 88dvh;
-  margin: 0;
-  padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
-  overflow-y: auto;
-  border: 1px solid var(--line);
-  border-radius: 1rem 1rem 0 0;
-  background: var(--surface);
-}
-
-.dialog:popover-open {
-  display: flex;
-  flex-direction: column;
   gap: 0.625rem;
-}
-
-.dialog::backdrop {
-  background: rgb(20 27 46 / 45%);
-}
-
-.head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
 }
 
 .field {

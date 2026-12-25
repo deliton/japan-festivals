@@ -2,33 +2,52 @@ import SwiftUI
 import YoibiCore
 
 struct RemotePhoto<Placeholder: View>: View {
+    private enum Phase {
+        case loading, failed
+        case shown(UIImage, URL)
+    }
+
     let url: URL
     var size = PhotoSize.large
     var focus: FocusPoint?
     var fills = true
     @ViewBuilder let placeholder: Placeholder
-    @State private var attempt = 0
+    @State private var phase = Phase.loading
 
-    @ViewBuilder var body: some View {
-        if let address = PhotoAddress.address(of: url, size: size, on: AppConfiguration.photos) {
-            loaded(address)
-        } else {
-            PhotoUnavailable()
+    private var address: URL? { PhotoAddress.address(of: url, size: size, on: AppConfiguration.photos) }
+
+    var body: some View {
+        content.task(id: address, load)
+    }
+
+    @ViewBuilder private var content: some View {
+        switch phase {
+        case .loading: placeholder
+        case .failed: PhotoUnavailable()
+        case .shown(let photo, _):
+            Color.sunk
+                .overlay {
+                    framed(Image(uiImage: photo).resizable()).allowsHitTesting(false).accessibilityHidden(true)
+                }
+                .clipped()
         }
     }
 
-    private func loaded(_ address: URL) -> some View {
-        AsyncImage(url: address) { phase in
-            switch phase {
-            case .success(let image):
-                Color.sunk.overlay { framed(image.resizable()).allowsHitTesting(false) }.clipped()
-            case .failure(let error) where canRetry(error):
-                placeholder.onAppear { attempt += 1 }
-            case .failure: PhotoUnavailable()
-            default: placeholder
-            }
+    @Sendable private func load() async {
+        if case .shown(_, let known) = phase, known == address { return }
+        phase = .loading
+        guard let address else {
+            phase = .failed
+            return
         }
-        .id(attempt)
+        do {
+            let photo = try await PhotoLoader.photo(at: address, isOurs: url.scheme == nil)
+            guard !Task.isCancelled else { return }
+            phase = .shown(photo, address)
+        } catch {
+            guard !Task.isCancelled else { return }
+            phase = .failed
+        }
     }
 
     @ViewBuilder private func framed(_ image: Image) -> some View {
@@ -39,10 +58,6 @@ struct RemotePhoto<Placeholder: View>: View {
         } else {
             image.aspectRatio(contentMode: .fit)
         }
-    }
-
-    private func canRetry(_ error: any Error) -> Bool {
-        attempt < 3 && (error as? URLError)?.code == .cancelled
     }
 }
 

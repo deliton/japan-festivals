@@ -14,6 +14,12 @@ AREA_LIMIT_M = 1500
 CLEAR_MARGIN_M = 1000
 
 
+def clearly_nearest(places: list[dict], item: dict) -> int | None:
+    near = sorted((distance_m(p["lat"], p["lon"], item["lat"], item["lon"]), p["id"]) for p in places)
+    clear = len(near) == 1 or near[1][0] - near[0][0] > CLEAR_MARGIN_M
+    return near[0][1] if near[0][0] <= SHRINE_RADIUS_M and clear else None
+
+
 @dataclass(frozen=True)
 class Position:
     lat: float
@@ -62,23 +68,30 @@ class Geocoder:
             self.shrines[item["label"]].append(item)
         self.venues = json.loads((folder / "venues.json").read_text(encoding="utf-8"))
 
+    def numbered_town(self, towns: dict, text: str) -> dict | None:
+        numbered = re.match(r"^(.*?)(\d+)(?:丁目|-)", text)
+        if not numbered or int(numbered[2]) >= 40:
+            return None
+        return towns.get(f"{numbered[1]}{kanji(int(numbered[2]))}丁目")
+
+    def town_group(self, towns: dict, text: str) -> tuple[dict, str] | None:
+        stem = re.split(r"[\d字]", text)[0]
+        for size in range(len(stem), 2, -1):
+            group = [row for name, row in towns.items() if name.startswith(stem[:size])]
+            if group:
+                return self.centre(group)
+        return None
+
     def town(self, city: str, address: str) -> tuple[dict, str] | None:
         towns = self.towns[city]
         text = spelling(address)
-        numbered = re.match(r"^(.*?)(\d+)(?:丁目|-)", text)
-        if numbered and int(numbered[2]) < 40:
-            name = f"{numbered[1]}{kanji(int(numbered[2]))}丁目"
-            if name in towns:
-                return towns[name], "town"
+        numbered = self.numbered_town(towns, text)
+        if numbered:
+            return numbered, "town"
         exact = [name for name in towns if text.startswith(name)]
         if exact:
             return towns[max(exact, key=len)], "town"
-        stem = re.split(r"[\d字]", text)[0]
-        for size in range(len(stem), 1, -1):
-            group = [row for name, row in towns.items() if name.startswith(stem[:size])]
-            if group and size >= 3:
-                return self.centre(group)
-        return None
+        return self.town_group(towns, text)
 
     def centre(self, rows: list[dict]) -> tuple[dict, str] | None:
         lat = sum(float(row["lat"]) for row in rows) / len(rows)
@@ -93,13 +106,12 @@ class Geocoder:
         for place in places:
             if place["precision"] == "town" and place["kind"] in ("shrine", "temple"):
                 same_name[re.sub(r"（.*?）", "", place["name_ja"])].append(place)
-        chosen = {}
+        chosen = defaultdict(list)
         for name, group in same_name.items():
             for item in self.shrines.get(name, []):
-                near = sorted((distance_m(p["lat"], p["lon"], item["lat"], item["lon"]), p["id"]) for p in group)
-                clear = len(near) == 1 or near[1][0] - near[0][0] > CLEAR_MARGIN_M
-                if near[0][0] <= SHRINE_RADIUS_M and clear:
-                    chosen.setdefault(near[0][1], []).append(item)
+                place_id = clearly_nearest(group, item)
+                if place_id is not None:
+                    chosen[place_id].append(item)
         return {place_id: items[0] for place_id, items in chosen.items() if len(items) == 1}
 
     def locate(self, city: str, address: str) -> Position | None:

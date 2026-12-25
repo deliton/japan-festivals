@@ -56,26 +56,35 @@ def setsubun(year: int) -> date | None:
     return date(year, 2, 2 if year in SETSUBUN_ON_FEBRUARY_2 else 3)
 
 
+def weekend_of_nth_sunday(rule: Rule, year: int) -> date | None:
+    sunday = nth_weekday(year, rule.month, SUNDAY, rule.nth)
+    return sunday - SPAN if sunday else None
+
+
+def nearest_sunday(rule: Rule, year: int) -> date:
+    return nearest_weekday(date(year, rule.month, rule.day), SUNDAY)
+
+
+def around_sports_day(rule: Rule, year: int) -> date | None:
+    holiday = sports_day(year)
+    return holiday + timedelta(days=rule.first_offset) if holiday else None
+
+
+STARTS = {
+    "fixed_date": lambda rule, year: date(year, rule.month, rule.day),
+    "nth_weekday": lambda rule, year: nth_weekday(year, rule.month, rule.weekday, rule.nth),
+    "weekend_of_nth_sunday": weekend_of_nth_sunday,
+    "nearest_sunday": nearest_sunday,
+    "nearest_weekend": lambda rule, year: nearest_sunday(rule, year) - SPAN,
+    "sports_day": around_sports_day,
+    "first_horse_day": lambda rule, year: first_horse_day(year, rule.month),
+    "setsubun": lambda rule, year: setsubun(year),
+}
+
+
 def start_of(rule: Rule, year: int) -> date | None:
-    if rule.kind == "fixed_date":
-        return date(year, rule.month, rule.day)
-    if rule.kind == "nth_weekday":
-        return nth_weekday(year, rule.month, rule.weekday, rule.nth)
-    if rule.kind == "weekend_of_nth_sunday":
-        sunday = nth_weekday(year, rule.month, SUNDAY, rule.nth)
-        return sunday - SPAN if sunday else None
-    if rule.kind == "nearest_sunday":
-        return nearest_weekday(date(year, rule.month, rule.day), SUNDAY)
-    if rule.kind == "nearest_weekend":
-        return nearest_weekday(date(year, rule.month, rule.day), SUNDAY) - SPAN
-    if rule.kind == "sports_day":
-        holiday = sports_day(year)
-        return holiday + timedelta(days=rule.first_offset) if holiday else None
-    if rule.kind == "first_horse_day":
-        return first_horse_day(year, rule.month)
-    if rule.kind == "setsubun":
-        return setsubun(year)
-    return None
+    start = STARTS.get(rule.kind)
+    return start(rule, year) if start else None
 
 
 def dates_of(rule: Rule, year: int) -> tuple[date, date] | None:

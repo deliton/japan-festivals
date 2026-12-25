@@ -32,8 +32,9 @@ def quality(script: str, *args: str) -> list[str]:
 def script_commands(_base: str) -> Commands:
     shell = [name for name in tracked_files() if name.endswith(".sh")]
     return [
-        ["ruff", "check", "scripts/quality"],
-        ["ruff", "format", "--check", "scripts/quality"],
+        ["ruff", "check", "--no-cache", "--config", "ruff.toml", "."],
+        ["ruff", "format", "--no-cache", "--config", "ruff.toml", "--check", "."],
+        quality("complexity.py", "python", "scripts", "bench"),
         [sys.executable, "-m", "unittest", "discover", "-s", "scripts/quality/tests", "-t", "scripts/quality"],
         ["shellcheck", *shell],
         ["actionlint"],

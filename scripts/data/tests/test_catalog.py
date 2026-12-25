@@ -16,6 +16,7 @@ import published
 import rules
 import tree
 from editions import ROOT, edition
+from rows import occurrence_rows
 from search_text import tokens
 
 PRIVATE = (edition("full").data / "catalog").exists()
@@ -150,7 +151,7 @@ class OpenEditionTests(unittest.TestCase):
         event = copy.deepcopy(self.catalog["events"][0])
         first = event["occurrences"][0] | {"start": "2027-05-05", "end": "2027-05-05", "month": 5}
         later = first | {"start": "2027-11-20", "end": "2027-11-20", "month": 11}
-        rows = build_db.occurrence_rows(event | {"occurrences": [later, first]})
+        rows = occurrence_rows(event | {"occurrences": [later, first]})
         self.assertEqual([row["start_date"] for row in rows], ["2027-05-05", "2027-11-20"])
         self.assertLess(rows[0]["id"], rows[1]["id"])
 

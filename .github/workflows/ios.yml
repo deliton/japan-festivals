@@ -35,6 +35,10 @@ jobs:
       - run: python3 scripts/data/build.py
       - run: ios/scripts/build_app.sh simulator db/yoibi.sqlite
       - run: ios/scripts/build_app.sh device db/yoibi.sqlite
+      - name: Without an iPhone the installer asks for one
+        run: |
+          YOIBI_TRIES=1 ios/scripts/install_iphone.sh 2>&1 | tee ios/build/install.txt || true
+          grep "Connect the iPhone by cable" ios/build/install.txt
 
   screens:
     name: Screens

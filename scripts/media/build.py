@@ -16,7 +16,7 @@ from region import (
     catalogue,
     items_of_places,
     load_region,
-    name_of_place,
+    names_of_place,
     read,
     write,
 )
@@ -48,9 +48,9 @@ def links_of(subjects: dict[str, dict], known: dict[str, list[dict]], items: dic
         links.events[name] = [event for event in subject["events"] if event in ids]
         links.towns[name] = subject["municipality"]
     for place in known["places"]:
-        name = name_of_place(place["id"], items)
-        links.places.setdefault(name, []).append(place["id"])
-        links.towns[name] = place["municipality"]
+        for name in names_of_place(place["id"], items):
+            links.places.setdefault(name, []).append(place["id"])
+            links.towns[name] = place["municipality"]
     return links
 
 

@@ -1,5 +1,13 @@
 :root {
   color-scheme: light dark;
+}
+
+[data-night] {
+  color-scheme: dark;
+}
+
+:root,
+[data-night] {
   --ground: light-dark(#f2f5f9, #0c1120);
   --surface: light-dark(#ffffff, #161d30);
   --sunk: light-dark(#e4e9f1, #222b44);
@@ -76,6 +84,10 @@ h3 {
   line-height: 1.5;
   overflow-wrap: anywhere;
   text-wrap: pretty;
+}
+
+:lang(ja) :is(h1, h2, h3) {
+  word-break: auto-phrase;
 }
 
 h1 {

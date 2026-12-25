@@ -1,0 +1,184 @@
+from __future__ import annotations
+
+import argparse
+import copy
+import json
+import os
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import tree
+from editions import ROOT, edition
+from update import guards, observations
+from update.apply import apply
+from update.calendar import Calendar, as_date, next_edition
+from update.due import is_overdue
+from update.following import add_following
+from update.look import LOOKED, addresses, links_of, look, readable_sources
+from update.pages import Pages
+from update.report import TO_COMPARE, pull_request
+
+JAPAN = timezone(timedelta(hours=9))
+DOUBTS = "doubts.json"
+OLDEST = timedelta(days=2)
+
+
+def official_urls(calendar: Calendar, sources: dict[str, dict]) -> set[str]:
+    trusted = {name for name, source in sources.items() if source.get("official")}
+    own = {(item["url"], item["source"]) for event in calendar.events for item in event["sources"]}
+    linked = {link for links in links_of(calendar.data).values() for link in links}
+    return {url for url, source in own | linked if source in trusted}
+
+
+def remember(calendar: Calendar, looked: dict[str, str], today: date) -> None:
+    for event in calendar.events:
+        edition_now, day = next_edition(event, today), looked.get(str(event["id"]), "")
+        if edition_now and edition_now["checked_on"] < day <= today.isoformat():
+            edition_now["checked_on"] = day
+
+
+def told(report: dict) -> list[dict]:
+    return [*report["held"], *(change for change in report["changes"] if change["kind"] != "next_year")]
+
+
+def checked_days(calendar: Calendar, today: date) -> dict[int, str]:
+    editions = {event["id"]: next_edition(event, today) for event in calendar.events}
+    return {number: edition_now["checked_on"] for number, edition_now in editions.items() if edition_now}
+
+
+def is_known(doubt: dict, item: dict) -> bool:
+    same_year = doubt.get("year") == item["before"]["year"]
+    return same_year and item["pages"].items() <= doubt["pages"].items()
+
+
+def is_answered(doubt: dict, event: int, checked: dict[int, str]) -> bool:
+    return bool(doubt) and checked.get(event, "") >= doubt["since"]
+
+
+def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str]) -> list[int]:
+    known = [(item["event"], doubts.get(str(item["event"]), {}), item) for item in items]
+    return [number for number, doubt, item in known if is_known(doubt, item) and is_answered(doubt, number, checked)]
+
+
+def renewed(doubt: dict, item: dict, answered: bool, today: str) -> dict:
+    if is_known(doubt, item) and (answered or doubt["pages"] == item["pages"]):
+        return doubt
+    year = item["before"]["year"]
+    earlier = doubt["pages"] if answered and doubt["year"] == year else {}
+    return {"year": year, "pages": earlier | item["pages"], "since": today}
+
+
+def kept_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str], today: str) -> dict[str, dict]:
+    asked = {}
+    for item in items:
+        number = item["event"]
+        doubt = doubts.get(str(number), {})
+        asked[str(number)] = renewed(doubt, item, is_answered(doubt, number, checked), today)
+    return doubts | asked
+
+
+def still_open(doubts: dict[str, dict], report: dict, given: dict, checked: dict[int, str]) -> dict[str, dict]:
+    broken = {item["event"] for item in given["observations"] if item["status"] == "failed"}
+    settled = {
+        str(number)
+        for number in report["quiet"]
+        if number not in broken or not is_answered(doubts.get(str(number), {}), number, checked)
+    }
+    return {number: doubt for number, doubt in doubts.items() if number not in settled}
+
+
+def without_date(given: list[dict]) -> list[int]:
+    told = {item["event"] for item in given if item["status"] != "not_found" or item["reason"] == "unproven"}
+    return sorted({item["event"] for item in given} - told)
+
+
+def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
+    today = as_date(given["today"])
+    before = copy.deepcopy(calendar.events)
+    added = add_following(calendar.events, today)
+    remember(calendar, given["looked"], today)
+    open_ones = [item for item in given["observations"] if item["event"] not in given["answered"]]
+    outcome = apply(calendar.events, open_ones, official_urls(calendar, sources), today)
+    stops = guards.reasons_to_stop(given["observations"], outcome.changes) + guards.losses(before, calendar.events)
+    return {
+        "today": given["today"],
+        "checked": len({item["event"] for item in given["observations"]}),
+        "changes": [*outcome.changes, *added],
+        "held": outcome.held,
+        "quiet": outcome.quiet,
+        "failed": guards.failed_urls(given["observations"]),
+        "nothing": without_date(open_ones),
+        "unproven": sorted({item["event"] for item in open_ones if item["reason"] == "unproven"}),
+        "without_address": given["without_address"],
+        "waiting": given["waiting"],
+        "overdue": [event["id"] for event in calendar.events if is_overdue(event, given["looked"], today)],
+        "stops": stops,
+    }
+
+
+def today_of(options: argparse.Namespace) -> date:
+    return as_date(options.today) if options.today else datetime.now(JAPAN).date()
+
+
+def look_command(
+    options: argparse.Namespace, calendar: Calendar, sources: dict[str, dict], pages: Pages | None = None
+) -> None:
+    today = today_of(options)
+    pages = pages or Pages(options.cache)
+    add_following(calendar.events, today)
+    given = look(calendar, sources, pages, today) | {"answered": []}
+    report = settle(Calendar(calendar.data), given, sources)
+    items, checked = told(report), checked_days(Calendar(calendar.data), today)
+    doubts = still_open(tree.read_json(options.cache / DOUBTS, {}), report, given, checked)
+    answered = answered_doubts(doubts, items, checked)
+    looked = given["looked"] | {str(number): given["today"] for number in [*report["quiet"], *answered]}
+    tree.write_json(options.cache / LOOKED, looked)
+    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, checked, given["today"]))
+    tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
+    print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
+
+
+def flags_of(report: dict) -> dict[str, bool]:
+    return {
+        "news": bool(report["changes"] or report["held"] or report["stops"]),
+        "stop": bool(report["stops"]),
+        "draft": bool(report["stops"]) or any(change["kind"] in TO_COMPARE for change in report["changes"]),
+        "partial": bool(report["failed"] or report["waiting"]),
+    }
+
+
+def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict[str, dict]) -> None:
+    links, readable = links_of(calendar.data), readable_sources(sources)
+    known = {event["id"]: set(addresses(event, links, readable)) for event in calendar.events}
+    given = observations.checked(tree.read_json(options.observations), known)
+    if not timedelta(0) <= today_of(options) - as_date(given["today"]) <= OLDEST:
+        raise ValueError(f"the observations are of {given['today']}")
+    report = settle(calendar, given, sources)
+    calendar.save()
+    names = {event["id"]: event["name_ja"] for event in calendar.events}
+    options.report.mkdir(parents=True, exist_ok=True)
+    tree.write_json(options.report / "report.json", report)
+    (options.report / "pull-request.md").write_text(pull_request(report, names), encoding="utf-8")
+    outputs = "".join(f"{name}={str(flag).lower()}\n" for name, flag in flags_of(report).items())
+    print(json.dumps({key: len(report[key]) for key in ("changes", "held", "failed", "stops")}))
+    if path := os.environ.get("GITHUB_OUTPUT"):
+        with Path(path).open("a", encoding="utf-8") as file:
+            file.write(outputs)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("command", choices=("look", "apply"))
+    parser.add_argument("--edition", choices=("open", "full"), default="open")
+    parser.add_argument("--today")
+    parser.add_argument("--observations", type=Path, default=ROOT / "build/refresh/observations.json")
+    parser.add_argument("--cache", type=Path, default=ROOT / "build/refresh/cache")
+    parser.add_argument("--report", type=Path, default=ROOT / "build/refresh")
+    options = parser.parse_args()
+    calendar = Calendar(edition(options.edition).data)
+    sources = tree.read_json(edition("open").data / "sources.json")
+    {"look": look_command, "apply": apply_command}[options.command](options, calendar, sources)
+
+
+if __name__ == "__main__":
+    main()

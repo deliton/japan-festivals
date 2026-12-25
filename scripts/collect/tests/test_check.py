@@ -30,7 +30,14 @@ class CheckTests(unittest.TestCase):
 def row(number, urls, **more):
     names = {CITY: "example-city", ARTICLE: "wikipedia"}
     sources = [{"source": names.get(url, "banned"), "url": url, "checked_on": "2026-12-25"} for url in urls]
-    event = {"id": number, "place": 5, "name_ja": "第54回 秋祭り", "highlight_ja": "屋台が並ぶ", "note": "x"}
+    event = {
+        "id": number,
+        "place": 5,
+        "name_ja": "第54回 秋祭り",
+        "highlight_ja": "屋台が並ぶ",
+        "note": "x",
+        "name_en": "54th Autumn Festival",
+    }
     years = [{"year": 2027, "start": "2027-10-10", "state": "expected"}]
     past = [{"year": 2026, "day": "2026-10-11", "state": "held"}]
     return event | {"basis": "registry", "occurrences": years, "past": past, "sources": sources} | more
@@ -52,6 +59,7 @@ class ReduceTests(unittest.TestCase):
         town, left_out = reduced([row(1, [CITY]), row(2, [BANNED])])
         event = town["events"][0]
         self.assertEqual((event["id"], event["name_ja"], event["highlight_ja"]), (1, "秋祭り", None))
+        self.assertEqual(event["name_en"], "Autumn Festival")
         self.assertNotIn("note", event)
         self.assertEqual(left_out, ["第54回 秋祭り"])
         self.assertEqual((town["places"][0]["address_ja"], town["places"][0]["town_ja"]), (None, "本町"))

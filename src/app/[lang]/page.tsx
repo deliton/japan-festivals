@@ -24,7 +24,7 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
-  const { title, description } = SITE[lang];
+  const { title, summary: description } = SITE[lang];
   return {
     title: { absolute: title },
     description,

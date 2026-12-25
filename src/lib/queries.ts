@@ -82,14 +82,12 @@ export function indexableEvents(db: DatabaseSync): (Addressed & { checked_on: st
   return all(
     db,
     `SELECT slug_ja, slug_en, max(checked_on) AS checked_on FROM occurrence JOIN event ON event.id = event_id
-     JOIN rule USING (event_id) WHERE ${INDEXABLE} GROUP BY event_id ORDER BY event_id`,
+     GROUP BY event_id HAVING count(start_date) + count(month) > 0 ORDER BY event_id`,
   );
 }
 
-const INDEXABLE = "basis NOT IN ('registry', 'none') OR stability = 'matched_recent_year'";
-
-export function isIndexable(event: Pick<EventSummary, "basis" | "stability">): boolean {
-  return !["registry", "none"].includes(event.basis) || event.stability === "matched_recent_year";
+export function isIndexable({ occurrences }: Pick<EventDetail, "occurrences">): boolean {
+  return occurrences.some(({ start_date, month }) => start_date !== null || month !== null);
 }
 
 export function metaValue(db: DatabaseSync, key: string): string | null {

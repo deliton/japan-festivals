@@ -58,12 +58,13 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 
 | Variable | Use |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps |
+| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps. Without it, the production address that Vercel gives the project, which reaches the build only with "Enable access to System Environment Variables" ticked in the project |
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
 | `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |
-| `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent |
+| `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent. Before setting them, change the privacy and support pages, which say that there are no ads |
 | `NEXT_PUBLIC_CONTACT` | Email address, or an `https://` page, for questions and for owners who want a photo or text taken down. Without it the pages say that it is still to come |
+| `YOIBI_OPERATOR`, `YOIBI_PRIVACY_SINCE` | Name of whoever runs the site, and the day (`2027-01-31`) the privacy page takes effect. The page says that it is a draft until both and `NEXT_PUBLIC_CONTACT` are set |
 | `NEXT_PUBLIC_FORMS` | `1` opens the forms for photos, reports and organisers and shows the link to send a photo. Without it they say that they are not open yet. Sending itself is not built: open them only after it is, and change the texts of the about, support and privacy pages, which say that they are closed |
 | `NEXT_PUBLIC_PREVIEW` | `1` lets the map page show its error states with `?map=down`, `slow`, `noscript` or `nowebgl` |
 | `YOIBI_NOINDEX` | Any value asks search engines to leave the whole site out |
@@ -77,6 +78,7 @@ Files made once at build, served without running code:
 | `/data/manifest.json` | Version of the data, the whole file and the deltas |
 | `/api/v1/areas` | The 47 prefectures and their municipalities, with counts |
 | `/api/v1/sources` | Sources, terms and credits |
+| `/llms.txt` | Main pages and what the date states mean, for AI assistants. No search engine is known to need it |
 | `/places.json` | Middle of each municipality of `data/geo/towns.csv`, for "My places" on the site |
 
 Functions that read the database:
@@ -110,7 +112,7 @@ Search engines get the page of all Japan, of each prefecture with festivals and 
 
 ## Date states
 
-`confirmed` means the organiser published it. `expected` means a rule or past years give it. `uncertain` means only a registry has it, or past years disagree. `month_only` never shows a day. `cancelled` stays visible. The site always prints the state, and only `confirmed` and `cancelled` dates are given to search engines as event data. Pages that rest only on a registry are kept out of search engines.
+`confirmed` means the organiser published it. `expected` means a rule or past years give it. `uncertain` means only a registry has it, or past years disagree. `month_only` never shows a day. `cancelled` stays visible. The site always prints the state, and only `confirmed` and `cancelled` dates are given to search engines as event data. A festival with a day or a month in any year is offered to search engines; one with neither stays out until something is known. Titles give the state before the date.
 
 ## Images
 

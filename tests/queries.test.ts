@@ -95,12 +95,6 @@ describe("detail", () => {
     expect(must(shrine).page_url).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
     expect(must(eventDetail(db, must(named("塩屋 盆踊り")[0]).id, "2027-01-01")).images).toEqual([]);
   });
-
-  it("keeps registry-only pages out of search engines", () => {
-    const slugs = new Set(indexableEvents(db).map((event) => event.slug_ja));
-    for (const event of listEvents(db, {}, 1000).items)
-      expect(slugs.has(event.slug_ja), event.name_ja).toBe(isIndexable(event));
-  });
 });
 
 it("finds a festival by its number and by every address it ever had", () => {
@@ -109,4 +103,17 @@ it("finds a festival by its number and by every address it ever had", () => {
   expect(known.map((address) => eventAt(db, encodeURIComponent(address)))).toEqual(known.map(() => id));
   expect(eventAt(db, "%E3%81")).toBeNull();
   expect(eventAt(db, "塩屋")).toBeNull();
+});
+
+it("offers search engines a festival known only from a registry, and none without a day or a month", () => {
+  const copy = severalYears();
+  const { items } = listEvents(copy, {}, 1000);
+  const [registry, undated] = [must(items[0]), must(items.at(-1))];
+  copy.exec(`UPDATE rule SET basis = 'registry', stability = 'unchecked' WHERE event_id = ${registry.id};
+    UPDATE occurrence SET start_date = NULL, end_date = NULL, month = NULL WHERE event_id = ${undated.id}`);
+  const offered = indexableEvents(copy).map(({ slug_ja }) => slug_ja);
+  expect(offered).toContain(registry.slug_ja);
+  expect(offered).not.toContain(undated.slug_ja);
+  const onPage = items.filter(({ id }) => isIndexable(must(eventDetail(copy, id, "2027-01-01"))));
+  expect([...new Set(onPage.map(({ slug_ja }) => slug_ja))].toSorted()).toEqual(offered.toSorted());
 });

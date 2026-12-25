@@ -10,6 +10,7 @@ type Kept = Pick<CardEvent, "id" | "type" | "state" | "motif" | "is_platinum" | 
 
 export interface MapEvent extends Kept {
   name: string;
+  slug: string;
   original?: string | undefined;
   when: string;
   place: string;
@@ -48,6 +49,7 @@ export function mapEvent(event: CardEvent, lang: Lang, today: string): MapEvent 
   return {
     id: event.id,
     name,
+    slug: event[`slug_${lang}`],
     ...(name !== original && { original }),
     when: shortWhen(event, lang, today),
     place: placeText(event, lang),

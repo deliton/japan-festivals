@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { openDatabase } from "@/lib/db";
 import { must } from "@/lib/must";
-import { countEvents, eventDetail, indexableEvents, isIndexable, listEvents } from "@/lib/queries";
+import { countEvents, eventAt, eventDetail, indexableEvents, isIndexable, listEvents } from "@/lib/queries";
 import { tokens } from "@/lib/search";
 import { expectFound, expectSearchLikeScan, SAMPLE } from "./expectations";
 import { severalYears } from "./versions";
@@ -97,8 +97,16 @@ describe("detail", () => {
   });
 
   it("keeps registry-only pages out of search engines", () => {
-    const ids = new Set(indexableEvents(db).map((event) => event.id));
+    const slugs = new Set(indexableEvents(db).map((event) => event.slug_ja));
     for (const event of listEvents(db, {}, 1000).items)
-      expect(ids.has(event.id), event.name_ja).toBe(isIndexable(event));
+      expect(slugs.has(event.slug_ja), event.name_ja).toBe(isIndexable(event));
   });
+});
+
+it("finds a festival by its number and by every address it ever had", () => {
+  const { id } = must(named("塩屋 盆踊り")[0]);
+  const known = [`${id}`, "塩屋-盆踊り-神戸市垂水区", "塩屋-盆踊り-tarumi-kobe", "塩屋音頭の夕べ-神戸市垂水区"];
+  expect(known.map((address) => eventAt(db, encodeURIComponent(address)))).toEqual(known.map(() => id));
+  expect(eventAt(db, "%E3%81")).toBeNull();
+  expect(eventAt(db, "塩屋")).toBeNull();
 });

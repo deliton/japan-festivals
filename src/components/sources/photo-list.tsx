@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Photo } from "@/app/_data/sources";
 import type { Lang } from "@/lib/dates";
 import { eventName, imageLabel } from "@/lib/text";
+import { eventPath } from "@/lib/site";
 import { thumb } from "../event/thumb";
 import { SOURCES } from "./copy";
 import styles from "./sources.module.css";
@@ -9,7 +10,7 @@ import styles from "./sources.module.css";
 function EventLinks({ photo, lang }: { photo: Photo; lang: Lang }) {
   return photo.events.map((event) => (
     <b key={event.id}>
-      <Link href={`/${lang}/events/${event.id}`} prefetch={false}>
+      <Link href={eventPath(event, lang)} prefetch={false}>
         {eventName(event, lang)}
       </Link>
     </b>

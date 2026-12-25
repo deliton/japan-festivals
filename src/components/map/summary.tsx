@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { TYPE_LABEL } from "@/lib/text";
+import { pathOfSlug } from "@/lib/site";
 import { Distance } from "../event/distance";
 import { Picture } from "../event/event-card";
 import { PlatinumBadge } from "../event/platinum";
@@ -21,7 +22,7 @@ interface Props {
 
 export function Summary({ event, lang, nearest, withPlace = false }: Props) {
   return (
-    <Link href={`/${lang}/events/${event.id}`} className={styles.summary} prefetch={false}>
+    <Link href={pathOfSlug(event.slug, lang)} className={styles.summary} prefetch={false}>
       <div className={styles.picture}>
         <Picture event={event} lang={lang} />
       </div>

@@ -3,6 +3,7 @@ import { Fragment } from "react";
 import type { Lang } from "@/lib/dates";
 import { eventName } from "@/lib/text";
 import type { EventSummary } from "@/lib/types";
+import { eventPath } from "@/lib/site";
 import { AdSlot } from "../ad-slot";
 import { PlatinumMark } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
@@ -31,7 +32,7 @@ function EventRow({ event, lang, withWard }: RowProps) {
   const inJapanese = lang === "en" && name === event.name_ja;
   return (
     <li>
-      <Link href={`/${lang}/events/${event.id}`} className={styles.event} prefetch={false}>
+      <Link href={eventPath(event, lang)} className={styles.event} prefetch={false}>
         <span className={styles.when}>
           <b>{rowWhen(event, lang)}</b>
           <span>

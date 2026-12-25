@@ -20,7 +20,9 @@ const base = `http://127.0.0.1:${PORT}`;
 let server: ChildProcess;
 const get = (path: string, init?: RequestInit) => fetch(`${base}${path}`, { redirect: "manual", ...init });
 const json = async <Answer>(path: string) => (await (await get(path)).json()) as Answer;
-const html = async (path: string) => (await get(path)).text();
+const html = async (path: string) => (await fetch(`${base}${path}`)).text();
+const JA = "塩屋-盆踊り-神戸市垂水区";
+const EN = "塩屋-盆踊り-tarumi-kobe";
 let shioya: number;
 
 beforeAll(async () => {
@@ -157,14 +159,29 @@ it("renders an event with its warning, links and metadata", async () => {
   const ja = await html(`/ja/events/${shioya}`);
   expect(ja).toContain("<title>塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み｜よいび</title>");
   expect(ja).toContain("主催者の発表はまだありません");
-  expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${shioya}"`));
-  expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${shioya}"`));
+  expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${encodeURIComponent(JA)}"`));
+  expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${encodeURIComponent(EN)}"`));
   expect(ja).not.toContain("application/ld+json");
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
   expect(en).toContain('<html lang="en"');
   expect(en).toContain("Expected date");
   expect((await get("/ja/events/1")).status).toBe(404);
+});
+
+it("leads every other address of a festival to the current one for good", async () => {
+  const others = [`${shioya}`, encodeURIComponent(EN), encodeURIComponent("塩屋音頭の夕べ-神戸市垂水区")];
+  for (const address of others) {
+    const answer = await get(`/ja/events/${address}`);
+    expect(answer.status, address).toBe(308);
+    expect(answer.headers.get("location")).toBe(`/ja/events/${encodeURIComponent(JA)}`);
+  }
+  const nada = "灘のだんじり祭り-神戸市灘区";
+  const typed = await get(`/ja/events/${encodeURIComponent(nada.normalize("NFD"))}`);
+  expect([typed.status, typed.headers.get("location")]).toEqual([308, `/ja/events/${encodeURIComponent(nada)}`]);
+  expect((await get(`/ja/events/${encodeURIComponent(JA)}`)).status).toBe(200);
+  expect((await get(`/ja/events/${encodeURIComponent("ない祭り")}`)).status).toBe(404);
+  expect(await html(`/ja/list?q=${encodeURIComponent("塩屋")}`)).toContain(`/ja/events/${encodeURIComponent(JA)}"`);
 });
 
 it("shows the photo with its label and puts the credit at the end", async () => {
@@ -183,6 +200,6 @@ it("marks announced dates for search engines and hides weak pages", async () => 
   const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
   expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
   const sitemap = await html("/sitemap/ja.xml");
-  expect(sitemap).toContain(`/ja/events/${shioya}<`);
+  expect(sitemap).toContain(`/ja/events/${encodeURIComponent(JA)}<`);
   expect(await html("/robots.txt")).toContain("Disallow: /api/");
 });

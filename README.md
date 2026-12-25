@@ -11,6 +11,7 @@ The source of truth is a readable JSON file per municipality, in `data/`. The SQ
 | | What | Kept in git |
 | --- | --- | --- |
 | `data/catalog/28/28106.json` | Places and festivals of one municipality | yes |
+| `data/addresses/` | The address of each festival's page, by municipality | yes |
 | `data/media/` | Photos (links and licences) and texts, by municipality | yes |
 | `db/yoibi.sqlite` | The database that the site reads and the app ships with | no, built |
 | `public/data/` | Manifest, whole database and deltas, for the app to download | no, built |
@@ -33,6 +34,7 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run data:build` | Builds the database and the files for the app. `dev`, `build` and `test` run it first |
+| `python3 scripts/data/addresses.py` | Gives an address to every festival that has none. Run it after adding festivals |
 | `npm test` | Unit tests for queries, search, texts and updates, on the fixed festivals of `tests/sample`, and a check of what every page of the current data says |
 | `npm run test:http` | Builds the site, starts it and tests pages and API over HTTP |
 | `npm run test:data` | Python tests for rules, catalogue, database and update files |
@@ -93,6 +95,12 @@ Filters of events, days and map: `from`, `to`, `type`, `state`, `scale`, `platin
 A wrong, unknown or repeated parameter answers 400 with `{"error": {"code", "parameter", "message"}}`, and a missing festival 404. The network keeps an answer until midnight in Japan, because lists start today, and a deployment empties that cache.
 
 The code does not count requests: each function instance would only see its own share. At launch, one rate limit rule in the hosting firewall covers `/api/`.
+
+## Addresses of the pages
+
+`/ja/events/海神社-盆踊り-神戸市垂水区` and `/en/events/watatsumi-shrine-bon-dance-tarumi-kobe`: the name of the festival, then the town, in the language of the page. An English page says "Reading not verified" beside a name that nobody checked, and an address cannot say that, so there it keeps the name of the place in Japanese. Festivals that would share an address get the place, then the street, then a number.
+
+An address is stored in `data/addresses/`, not worked out from the name, so correcting a name leaves it alone. `python3 scripts/data/addresses.py --rename 1012` makes a new one and keeps the former in `old`, only ever adding to that list. The number of a festival, an old address and the address of the other language answer with a permanent redirect to the current one. In the code, write links with `eventPath` from `src/lib/site.ts`.
 
 ## Date states
 

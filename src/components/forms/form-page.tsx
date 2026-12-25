@@ -15,6 +15,7 @@ import type { FormKind } from "./send";
 export interface FormEventName {
   id: number;
   name: string;
+  path: string;
 }
 
 export interface FormPhoto {
@@ -38,7 +39,7 @@ function Closed({ lang, kind, event }: { lang: Lang; kind: FormKind; event: Form
       {closedText.map((line) => (
         <p key={line}>{line}</p>
       ))}
-      <Link href={event ? `/${lang}/events/${event.id}` : `/${lang}/list`} className={ui.secondary}>
+      <Link href={event ? event.path : `/${lang}/list`} className={ui.secondary}>
         {event ? words.back : words.backToList}
       </Link>
     </div>

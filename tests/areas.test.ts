@@ -128,10 +128,15 @@ describe("the year of an area", () => {
 });
 
 it("lists only addresses with something on them in the sitemap", () => {
-  const paths = sitePages().map(({ path }) => path);
+  const paths = sitePages().map(({ paths: { ja } }) => decodeURIComponent(ja).replace("/ja", ""));
   expect(new Set(paths).size).toBe(paths.length);
   expect(paths).toEqual(
-    expect.arrayContaining(["/areas/hyogo/kobe/tarumi", "/calendar/2027-02", "/calendar/2027-10", "/events/1212"]),
+    expect.arrayContaining([
+      "/areas/hyogo/kobe/tarumi",
+      "/calendar/2027-02",
+      "/calendar/2027-10",
+      "/events/塩屋-盆踊り-神戸市垂水区",
+    ]),
   );
   expect(paths).not.toContain("/areas/hyogo/akashi");
   expect(paths).not.toContain("/areas/osaka");

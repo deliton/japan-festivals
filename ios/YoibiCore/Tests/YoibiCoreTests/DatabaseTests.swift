@@ -59,4 +59,14 @@ struct DatabaseTests {
         #expect(TextSource.labels(sources, .japanese) == ["見本百科「秋祭り」", "見本百科「秋祭り」 (2)", "見本市"])
         #expect(TextSource.labels(sources, .english).first == "見本百科, “秋祭り”")
     }
+
+    @Test func everyFestivalOfTheDataHasATextInBothLanguages() throws {
+        let database = try EventDatabase(url: Fixture.repository.appendingPathComponent("db/yoibi.sqlite"))
+        for summary in try database.summaries() {
+            let detail = try #require(try database.detail(of: summary.id))
+            #expect(Set(detail.kind?.texts.keys ?? [:].keys) == Set(Language.allCases), "\(summary.id)")
+            let texts = [detail.kind?.texts, detail.placeTexts].compactMap { $0 }.flatMap(\.values)
+            #expect(texts.allSatisfy { $0.about?.isEmpty == false && !$0.sources.isEmpty }, "\(summary.id)")
+        }
+    }
 }

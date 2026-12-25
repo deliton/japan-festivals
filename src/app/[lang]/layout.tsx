@@ -20,12 +20,12 @@ export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   if (!isLang(lang)) return {};
-  const { name, title, description } = SITE[lang];
+  const { name, fullName, title, description } = SITE[lang];
   return {
     metadataBase: new URL(SITE_URL),
     title: { default: title, template: lang === "ja" ? `%s｜${name}` : `%s | ${name}` },
     description,
-    openGraph: { siteName: name, type: "website", locale: lang === "ja" ? "ja_JP" : "en_US" },
+    openGraph: { siteName: fullName, type: "website", locale: lang === "ja" ? "ja_JP" : "en_US" },
   };
 }
 

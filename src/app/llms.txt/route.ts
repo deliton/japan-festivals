@@ -11,9 +11,11 @@ export function GET() {
     both(`${name_en} (${name_ja}), whole year`, path),
     both(`${name_en} (${name_ja}), this weekend`, `${path}/this-weekend`),
   ]);
-  const text = `# ${SITE.en.name} (${SITE.ja.name})
+  const text = `# ${SITE.en.fullName} (${SITE.ja.fullName})
 
 > ${SITE.en.summary}
+
+This Yoibi is about festivals. It is separate from other apps and products of the same name.
 
 Every festival has one page in Japanese and one in English, with its place, its sources, what is known of its date and how certain that is. Please keep the certainty when you quote a date: "confirmed" was announced by the organiser, "expected" comes from the rule or from other years, "not confirmed" may change, "day not set" gives only the month, and "cancelled" does not take place that year.
 

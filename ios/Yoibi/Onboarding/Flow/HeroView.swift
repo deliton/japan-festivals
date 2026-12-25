@@ -18,9 +18,7 @@ struct HeroView: View {
                 TimelineView(.animation(minimumInterval: Self.interval, paused: !isRunning)) { timeline in
                     let painter = HeroPainter(model, time: model.clock.time(at: timeline.date))
                     Canvas(opaque: true) { context, size in
-                        var layer = context
-                        layer.scaleBy(x: scale, y: scale)
-                        FrameMeter.time { painter.drawHero(in: layer, crop: crop(size)) }
+                        painter.drawHero(in: stage(context, size))
                     }
                 }
             }
@@ -36,7 +34,7 @@ struct HeroView: View {
 
     private func ignite(at location: CGPoint) {
         guard !isStill else { return }
-        let hidden = crop(CGSize(width: 0, height: height))
+        let hidden = model.hasCrossed ? 0 : model.festivalCrop
         model.ignite(at: CGPoint(x: location.x / scale, y: location.y / scale + hidden))
     }
 
@@ -56,16 +54,17 @@ struct HeroView: View {
 
     private func stillScene(hasCrossed: Bool) -> some View {
         Canvas(opaque: true) { context, size in
-            var layer = context
-            layer.scaleBy(x: scale, y: scale)
-            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: crop(size), in: layer)
+            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: model.festivalCrop, in: stage(context, size))
         }
     }
 
     private var caption: String { language("イラスト", "Illustration") }
 
-    private func crop(_ size: CGSize) -> Double {
-        model.hasCrossed ? 0 : max(0, FestivalStage.size.height - size.height / scale)
+    private func stage(_ context: GraphicsContext, _ size: CGSize) -> GraphicsContext {
+        context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.night))
+        var layer = context
+        layer.scaleBy(x: scale, y: scale)
+        return layer
     }
 
     private var label: some View {
@@ -80,6 +79,11 @@ struct HeroView: View {
 }
 
 struct FlightOverlay: View {
+    private struct Watch: Hashable {
+        let isRunning: Bool
+        let end: Double
+    }
+
     let model: OnboardingModel
     let scale: Double
     let isRunning: Bool
@@ -88,7 +92,6 @@ struct FlightOverlay: View {
         TimelineView(.animation(minimumInterval: HeroView.interval, paused: !isRunning)) { timeline in
             let painter = HeroPainter(model, time: model.clock.time(at: timeline.date))
             Canvas { context, _ in
-                guard painter.isOverlayBusy else { return }
                 var layer = context
                 layer.scaleBy(x: scale, y: scale)
                 painter.drawOverlay(in: layer)
@@ -96,5 +99,11 @@ struct FlightOverlay: View {
         }
         .allowsHitTesting(false)
         .accessibilityHidden(true)
+        .task(id: Watch(isRunning: isRunning, end: model.flightEnd)) {
+            guard isRunning else { return }
+            try? await Task.sleep(for: .seconds(max(0, model.flightEnd - model.clock.now)))
+            guard !Task.isCancelled else { return }
+            model.land()
+        }
     }
 }

@@ -2,6 +2,13 @@ import SwiftUI
 import YoibiCore
 
 struct OnboardingView: View {
+    private struct Frame: Equatable {
+        let scale: Double
+        let tall: Double
+
+        var festival: Double { min(FestivalStage.size.height * scale, tall * 0.52) }
+    }
+
     nonisolated static let space = "onboarding"
 
     @Binding private var language: LanguageChoice
@@ -25,26 +32,20 @@ struct OnboardingView: View {
         GeometryReader { proxy in
             let scale = Self.scale(of: proxy.size.width)
             let tall = proxy.size.height + proxy.safeAreaInsets.top + proxy.safeAreaInsets.bottom
-            ZStack(alignment: .top) {
-                page(scale: scale, tall: tall)
-                if !isStill {
-                    FlightOverlay(model: model, scale: scale, isRunning: isRunning)
-                }
-                if let slot = model.searched {
-                    SearchPanel(model: model, slot: slot)
-                        .padding(.top, proxy.safeAreaInsets.top)
-                        .background(Color.ground)
-                        .transition(.offset(y: 28).combined(with: .opacity))
-                }
-            }
-            .coordinateSpace(.named(Self.space))
-            .ignoresSafeArea()
-            .onChange(of: scale, initial: true) { _, scale in model.scale = scale }
+            layers(Frame(scale: scale, tall: tall), insets: proxy.safeAreaInsets)
         }
         .background(Color.ground.ignoresSafeArea())
         .foregroundStyle(Color.ink)
         .statusBarHidden()
         .sensoryFeedback(.impact(weight: .light), trigger: model.landings)
+        .onChange(of: isStill, initial: true) { _, isStill in model.isStill = isStill }
+        .onChange(of: scenePhase) { _, phase in
+            switch phase {
+            case .background: model.wasAway = true
+            case .active: model.comeBack()
+            default: break
+            }
+        }
         .onChange(of: isRunning, initial: true) { _, isRunning in
             if isRunning {
                 model.clock.resume()
@@ -54,21 +55,46 @@ struct OnboardingView: View {
         }
     }
 
+    private func layers(_ frame: Frame, insets: EdgeInsets) -> some View {
+        ZStack(alignment: .top) {
+            page(frame)
+                .accessibilityHidden(model.searched != nil)
+            if model.isFlying {
+                FlightOverlay(model: model, scale: frame.scale, isRunning: isRunning)
+            }
+            if let slot = model.searched {
+                SearchPanel(model: model, slot: slot)
+                    .padding(.top, insets.top)
+                    .padding(.bottom, insets.bottom)
+                    .background(Color.ground)
+                    .accessibilityAddTraits(.isModal)
+                    .transition(.offset(y: 28).combined(with: .opacity))
+            }
+        }
+        .coordinateSpace(.named(Self.space))
+        .ignoresSafeArea()
+        .onChange(of: frame, initial: true) { _, frame in
+            model.scale = frame.scale
+            model.festivalCrop = max(0, FestivalStage.size.height - frame.festival / frame.scale)
+        }
+    }
+
     private var isRunning: Bool { scenePhase == .active && model.searched == nil }
 
-    private func page(scale: Double, tall: Double) -> some View {
-        let festival = min(FestivalStage.size.height * scale, tall * 0.52)
-        let height = model.hasCrossed ? TownState.size.height * scale : festival
+    private func page(_ frame: Frame) -> some View {
+        let height = model.hasCrossed ? TownState.size.height * frame.scale : frame.festival
         return VStack(spacing: 0) {
-            HeroView(model: model, scale: scale, height: height, isRunning: isRunning)
-                .overlay(alignment: .top) { languageSwitch.padding(.top, tall > 700 ? 62 : 28) }
+            HeroView(model: model, scale: frame.scale, height: height, isRunning: isRunning)
+                .overlay(alignment: .top) { languageSwitch.padding(.top, frame.tall > 700 ? 62 : 28) }
                 .zIndex(1)
             ZStack(alignment: .top) {
                 if model.hasCrossed {
-                    scrolling(PlacesPanel(model: model), height: tall - height)
+                    PlacesPanel(model: model)
+                        .frame(height: max(0, frame.tall - height))
                         .transition(.identity)
                 } else {
-                    scrolling(WelcomePanel(model: model) { model.cross(isStill: isStill) }, height: tall - height)
+                    WelcomePanel(model: model)
+                        .frame(height: max(0, frame.tall - height))
                         .transition(.asymmetric(insertion: .identity, removal: leaving))
                 }
             }
@@ -76,22 +102,15 @@ struct OnboardingView: View {
     }
 
     private var leaving: AnyTransition {
-        isStill ? .opacity : .offset(y: -70).combined(with: .opacity).animation(.easeIn(duration: 0.18))
+        isStill ? .identity : .offset(y: -70).combined(with: .opacity).animation(.easeIn(duration: 0.18))
     }
 
     @ViewBuilder private var languageSwitch: some View {
         if !model.hasCrossed {
             LanguageSwitch(choice: $language)
-                .transition(.offset(y: 24).combined(with: .opacity).animation(.easeIn(duration: 0.16)))
+                .transition(
+                    isStill ? .identity : .offset(y: 24).combined(with: .opacity).animation(.easeIn(duration: 0.16))
+                )
         }
-    }
-
-    private func scrolling(_ panel: some View, height: Double) -> some View {
-        ScrollView {
-            panel.frame(minHeight: height)
-        }
-        .scrollBounceBehavior(.basedOnSize)
-        .scrollIndicators(.hidden)
-        .frame(height: max(0, height))
     }
 }

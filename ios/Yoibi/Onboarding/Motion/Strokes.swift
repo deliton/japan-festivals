@@ -7,7 +7,8 @@ struct Strokes {
         var path = Path()
     }
 
-    private var batches: [Int: Batch] = [:]
+    private var batches: [Batch] = []
+    private var places: [Int: Int] = [:]
 
     mutating func dot(_ centre: CGPoint, radius: Double, ink: Ink, alpha: Double) {
         guard radius > 0.05 else { return }
@@ -27,7 +28,7 @@ struct Strokes {
     }
 
     func draw(in context: GraphicsContext) {
-        for batch in batches.values {
+        for batch in batches {
             context.fill(batch.path, with: .color(batch.ink.color(batch.alpha)))
         }
     }
@@ -36,7 +37,13 @@ struct Strokes {
         let level = Int((Motion.clamp(alpha) * 10).rounded())
         guard level > 0 else { return }
         let key = ink.key << 4 | level
-        draw(&batches[key, default: Batch(ink: ink, alpha: Double(level) / 10)].path)
+        if let place = places[key] {
+            draw(&batches[place].path)
+        } else {
+            places[key] = batches.count
+            batches.append(Batch(ink: ink, alpha: Double(level) / 10))
+            draw(&batches[batches.count - 1].path)
+        }
     }
 
     private static func circle(_ centre: CGPoint, _ radius: Double) -> CGRect {
@@ -56,6 +63,6 @@ struct Strokes {
             left.append(CGPoint(x: points[index].x - across.dx, y: points[index].y - across.dy))
             right.append(CGPoint(x: points[index].x + across.dx, y: points[index].y + across.dy))
         }
-        return right + left.reversed()
+        return left + right.reversed()
     }
 }

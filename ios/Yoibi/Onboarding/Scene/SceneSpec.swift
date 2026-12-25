@@ -26,11 +26,6 @@ struct SceneSpec: Decodable {
         let glow: String?
         let figure: String?
         let marker: String?
-
-        private enum CodingKeys: String, CodingKey {
-            case outline = "d"
-            case bone, fill, stroke, width, alpha, glow, figure, marker
-        }
     }
 
     struct Lantern: Decodable {
@@ -38,13 +33,6 @@ struct SceneSpec: Decodable {
         let share: Double
         let across: Double
         let down: Double
-
-        private enum CodingKeys: String, CodingKey {
-            case bone
-            case share = "u"
-            case across = "x"
-            case down = "y"
-        }
     }
 
     struct LanternString: Decodable {

@@ -37,7 +37,7 @@ struct Show: Sendable {
     }
 
     private func phrase(_ number: Int) -> [Launch] {
-        var time = loopStart + Double(number) * Self.phrase + 0.9
+        var time = loopStart + Double(number) * Self.phrase + 1.4
         return (0..<5).map { index in
             let launch = verse(number, index, opens: time)
             let hasRest = index == 1 || index == 3

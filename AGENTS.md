@@ -9,7 +9,7 @@ git commit ...
 scripts/verify.sh
 ```
 
-It runs the same static checks as GitHub, on what your branch changed since `origin/main`, and prints one line per check. It installs its own pinned tools in `build/quality/` and the packages of the website the first time. `npm run format` repairs the format of the website, and `ruff format scripts/quality` that of the scripts. `scripts/verify.sh duplication` runs only one check; the names are in the docs.
+It runs the same static checks as GitHub, on what your branch changed since `origin/main`, and prints one line per check. It installs its own pinned tools in `build/quality/` and the packages of the website the first time. `npm run format` repairs the format of the website, and `build/quality/venv/bin/ruff format .` that of Python. `scripts/verify.sh duplication` runs only one check; the names are in the docs.
 
 - Exit code 0 means every check your change needs ran and passed. Anything else means the branch is not ready.
 - `NOT RUN` appears only for Swift format and SwiftLint on a machine without a Mac or Docker. Push, and read the result on GitHub.
@@ -26,7 +26,7 @@ It runs the same static checks as GitHub, on what your branch changed since `ori
 ## Code
 
 - No code comments, in any language, scripts and workflows included. Explanations go in the pull request or in `docs/`. This also means a rule cannot be switched off from inside a file.
-- A function stays at or under cyclomatic complexity 10, 40 lines and 5 parameters.
+- A function stays at or under cyclomatic complexity 10, 40 lines and 5 parameters, and a file at or under 300 lines.
 - Every text exists in Japanese and English, side by side in an object with `ja` and `en`, or in the app's string catalogue.
 - No duplicated block of 60 tokens and 6 lines.
 - No photo or video files. Keep a link with its author, page and licence. Vector drawings of our own are fine, and so are the app icons listed in `quality/config.json`.

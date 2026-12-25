@@ -1,10 +1,12 @@
 import subprocess
 import sys
 
-from settings import ROOT, load
+from settings import ROOT, load, tracked_files
+
+SUFFIX = {"swift": ".swift", "python": ".py"}
 
 
-def command(config: dict, language: str, folders: list[str]) -> list[str]:
+def command(config: dict, language: str, files: list[str]) -> list[str]:
     limits = config["complexity"]
     return [
         "lizard",
@@ -17,22 +19,29 @@ def command(config: dict, language: str, folders: list[str]) -> list[str]:
         "--arguments",
         str(limits["maxParameters"]),
         "--warnings_only",
-        *folders,
+        *files,
     ]
 
 
+def long_files(files: list[str], limit: int) -> list[str]:
+    sizes = {name: len((ROOT / name).read_text(encoding="utf-8").splitlines()) for name in files}
+    return [f"{name}: {size} lines, the limit is {limit}" for name, size in sizes.items() if size > limit]
+
+
 def main(argv: list[str]) -> int:
-    language, *folders = argv
-    gone = [folder for folder in folders if not (ROOT / folder).is_dir()]
-    if gone or not folders:
-        print(f"error: nothing to read in {gone}", file=sys.stderr)
+    language = argv[0]
+    config = load()
+    files = [name for name in tracked_files() if name.endswith(SUFFIX[language])]
+    if not files:
+        print(f"error: no {language} file to read", file=sys.stderr)
         return 1
-    cmd = command(load(), language, folders)
-    print("$ " + " ".join(cmd), flush=True)
-    code = subprocess.run(cmd, cwd=ROOT).returncode
-    if code == 0:
-        print("complexity within limits")
-    return code
+    errors = long_files(files, config["complexity"]["maxFileLines"])
+    for error in errors:
+        print(f"error: {error}", file=sys.stderr)
+    code = subprocess.run(command(config, language, files), cwd=ROOT).returncode
+    if code == 0 and not errors:
+        print(f"{len(files)} {language} files within the limits")
+    return 1 if errors else code
 
 
 if __name__ == "__main__":

@@ -22,6 +22,15 @@ def missing(item: dict, fields: tuple[str, ...]) -> list[str]:
     return [field for field in fields if not item.get(field)]
 
 
+def site_errors(image: dict, sources: dict[str, dict]) -> list[str]:
+    owners = {owner_of(image.get(field), sources) for field in ("page_url", "url")}
+    return [
+        f"it comes from {owner}, where only the name, the date and the place may be used"
+        for owner in sorted(owners - {None})
+        if use_of(owner, sources) == "facts_only"
+    ]
+
+
 def image_errors(images: list[dict], sources: dict[str, dict], config: dict) -> list[str]:
     errors = []
     for image in images:
@@ -33,12 +42,7 @@ def image_errors(images: list[dict], sources: dict[str, dict], config: dict) -> 
         if clearance == "licence" and image.get("licence") and not is_open(image["licence"], config):
             errors.append(f"image {image['id']}: '{image['licence']}' is not an accepted open licence")
         if clearance in ("licence", "site_terms"):
-            owners = {owner_of(image.get(field), sources) for field in ("page_url", "url")}
-            errors += [
-                f"image {image['id']}: it comes from {owner}, where only the name, the date and the place may be used"
-                for owner in sorted(owners - {None})
-                if use_of(owner, sources) == "facts_only"
-            ]
+            errors += [f"image {image['id']}: {error}" for error in site_errors(image, sources)]
     return errors
 
 

@@ -142,20 +142,17 @@ def is_sentence(key: str, value: object) -> bool:
     return not CODE.fullmatch(value)
 
 
+def sentences(row: dict, kind: str) -> list[str]:
+    return [key for key, value in row.items() if key in FACT_FIELDS[kind] and is_sentence(key, value)]
+
+
 def only_facts_errors(event: dict, place: dict) -> list[str]:
     inside = [(kind, row) for kind in ("occurrences", "past", "sources") for row in event.get(kind) or []]
-    rows = [("event", event), ("place", place), *inside]
-    extra = [f"{kind}.{key}" for kind, row in rows for key in filled(row, kind)]
-    sentences = [
-        f"{kind}.{key}"
-        for kind, row in rows
-        for key, value in row.items()
-        if key in FACT_FIELDS[kind] and is_sentence(key, value)
-    ]
-    return [
-        *(f"{field} is more than the name, the date and the place" for field in dict.fromkeys(extra)),
-        *(f"{field} is a sentence" for field in dict.fromkeys(sentences)),
-    ]
+    errors = []
+    for kind, row in [("event", event), ("place", place), *inside]:
+        errors += [f"{kind}.{key} is more than the name, the date and the place" for key in filled(row, kind)]
+        errors += [f"{kind}.{key} is a sentence" for key in sentences(row, kind)]
+    return errors
 
 
 def event_errors(events: list[dict], places: dict[int, dict], sources: dict[str, dict]) -> list[str]:

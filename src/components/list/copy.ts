@@ -160,7 +160,7 @@ export const LIST: Record<Lang, Words> = {
   en: {
     title: "Matsuri and fireworks",
     description: (count) =>
-      `${count} upcoming matsuri and fireworks in Japan. Filter by date, area, type and distance, and see how sure each date is.`,
+      `${count.toLocaleString("en")} upcoming matsuri and fireworks in Japan. Filter by date, area, type and distance, and see how sure each date is.`,
     search: "Search a festival or city",
     searchHint: "Festival or city",
     go: "Search",

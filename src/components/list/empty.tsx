@@ -65,7 +65,7 @@ function Offers({ lang, offers }: { lang: Lang; offers: ReturnType<typeof offers
   }
   return offers.map(({ label, address, count }, index) => (
     <Link key={label} href={hrefOf(lang, address)} className={index === 0 ? ui.primary : ui.secondary} prefetch={false}>
-      {lang === "ja" ? `${label}（${countText(count, lang)}）` : `${label} (${count})`}
+      {lang === "ja" ? `${label}（${countText(count, lang)}）` : `${label} (${count.toLocaleString("en")})`}
     </Link>
   ));
 }

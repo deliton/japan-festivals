@@ -1,6 +1,6 @@
 "use client";
 
-import { type ReactNode, type RefObject, useState } from "react";
+import { type ReactNode, type RefObject, useLayoutEffect, useState } from "react";
 import type { Lang } from "@/lib/dates";
 import { locate } from "../places/locate";
 import { Icon } from "../ui/icon";
@@ -22,7 +22,17 @@ function Credit({ lang }: { lang: Lang }) {
 
 type Search = "idle" | "busy" | "found" | "denied";
 
-function Controls({ engine, lang }: { engine: MapEngine; lang: Lang }) {
+function useFocusKept(frame: RefObject<HTMLDivElement | null>) {
+  useLayoutEffect(() => {
+    const element = frame.current;
+    return () => {
+      if (element?.contains(document.activeElement)) element.focus({ preventScroll: true });
+    };
+  }, [frame]);
+}
+
+function Controls({ engine, lang, frame }: { engine: MapEngine } & Pick<Props, "lang" | "frame">) {
+  useFocusKept(frame);
   const [search, setSearch] = useState<Search>("idle");
   const words = MAP[lang];
   const findMe = async () => {
@@ -109,7 +119,7 @@ export function MapFrame({ lang, frame, container, status, engine, art, onRetry,
         {MAP[lang].skip}
       </a>
       <div ref={container} className={styles.map} inert={engine === null} />
-      {engine && <Controls engine={engine} lang={lang} />}
+      {engine && <Controls engine={engine} lang={lang} frame={frame} />}
       {engine && children}
       <Panel status={status} lang={lang} art={art} onRetry={onRetry} drawn={engine !== null} />
       <Credit lang={lang} />

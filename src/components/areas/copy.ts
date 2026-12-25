@@ -105,14 +105,14 @@ export function pageHeading(name: string, lang: Lang, year: number, events: numb
 
 export function pageTitle(heading: string, lang: Lang, events: number): string {
   if (events === 0) return `${heading}${lang === "ja" ? "（準備中）" : " (not covered yet)"}`;
-  return lang === "ja" ? `${heading}（${events}件）` : `${heading} (${countText(events, lang)})`;
+  return lang === "ja" ? `${heading}（${countText(events, lang)}）` : `${heading} (${countText(events, lang)})`;
 }
 
 function statesText(events: readonly EventSummary[], lang: Lang): string {
   const counts = countStates(events);
   if (lang === "ja")
-    return `${counts.map((item) => `${STATE_LABEL[item.state].ja}が${item.events}件`).join("、")}です。`;
-  return `Dates: ${counts.map((item) => `${item.events} ${STATES_EN[item.state]}`).join(", ")}.`;
+    return `${counts.map((item) => `${STATE_LABEL[item.state].ja}が${countText(item.events, lang)}`).join("、")}です。`;
+  return `Dates: ${counts.map((item) => `${item.events.toLocaleString("en")} ${STATES_EN[item.state]}`).join(", ")}.`;
 }
 
 function busiestText(events: readonly EventSummary[], lang: Lang): string {
@@ -120,8 +120,8 @@ function busiestText(events: readonly EventSummary[], lang: Lang): string {
   if (!busiest) return "";
   const month = monthName(busiest.month, lang);
   return lang === "ja"
-    ? `いちばん多いのは${month}の${busiest.events}件です。`
-    : ` ${month} has the most, with ${busiest.events}.`;
+    ? `いちばん多いのは${month}の${countText(busiest.events, lang)}です。`
+    : ` ${month} has the most, with ${busiest.events.toLocaleString("en")}.`;
 }
 
 function announcedText(events: readonly EventSummary[], lang: Lang): string {

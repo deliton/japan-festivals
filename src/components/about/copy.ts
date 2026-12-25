@@ -69,14 +69,14 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     totals: "発表された日付と、そうでない日付",
     totalsText: ({ events, confirmed, year }) =>
-      `${year}年に掲載している${events.toLocaleString("ja")}件のうち、日付が発表されているのは${confirmed}件です。`,
+      `${year}年に掲載している${countText(events, "ja")}のうち、日付が発表されているのは${countText(confirmed, "ja")}です。`,
     coverage: "掲載している地域",
     coverageText: "いま掲載しているのは次の地域だけです。ほかの地域は準備中です。",
     areas: "地域から探す",
     missing: "まだ足りないもの",
     missingText: ({ exact, own_photo, place_photo }) => [
       "掲載している地域にも、まだ載っていない行事があります。載っていないことは、祭りがないという意味ではありません。",
-      `会場や神社の場所そのものが分かっているのは${exact}件です。ほかは近くの駅や町の中心など、おおよその位置か、位置が未確認です。`,
+      `会場や神社の場所そのものが分かっているのは${countText(exact, "ja")}です。ほかは近くの駅や町の中心など、おおよその位置か、位置が未確認です。`,
       `行事や主催者などの写真があるのは${own_photo}件、神社やお寺など会場の写真だけがあるのは${place_photo}件です。残りにはイラストを表示します。`,
     ],
     checks: "確認した日",
@@ -125,7 +125,7 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     totals: "Announced dates and the rest",
     totalsText: ({ events, confirmed, year }) =>
-      `Of the ${countText(events, "en")} we list in ${year}, ${confirmed} ${confirmed === 1 ? "has" : "have"} an announced date.`,
+      `Of the ${countText(events, "en")} we list in ${year}, ${confirmed.toLocaleString("en")} ${confirmed === 1 ? "has" : "have"} an announced date.`,
     coverage: "Areas covered",
     coverageText: "These are the only areas listed so far. The others are not covered yet.",
     areas: "Browse by area",

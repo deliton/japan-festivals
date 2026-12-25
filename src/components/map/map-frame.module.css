@@ -43,9 +43,9 @@
 }
 
 .note {
-  top: 0.75rem;
+  bottom: 2.5rem;
   left: 0.75rem;
-  z-index: 1;
+  max-width: calc(100% - 1.5rem);
   padding: 0.5rem 0.75rem;
   border-radius: 0.625rem;
   background: var(--surface);

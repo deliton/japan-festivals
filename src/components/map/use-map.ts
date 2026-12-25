@@ -24,7 +24,9 @@ function hasWebgl(): boolean {
 
 function loadEngine(trial?: Trial): Promise<EngineFile> {
   if (trial === "noscript") return Promise.reject(new Error("preview without the script"));
-  void fetch(WORKER).catch(() => undefined);
+  void fetch(WORKER)
+    .then((answer) => answer.arrayBuffer())
+    .catch(() => undefined);
   return import("./engine");
 }
 
@@ -130,8 +132,11 @@ export function useMap({ lang, search, places, trial }: Wanted) {
     engine: status.phase === "failed" ? null : engine,
     markers,
     points: current ? points : null,
-    area,
+    area: status.phase === "failed" ? null : area,
     clearArea: useCallback(() => setArea(null), [setArea]),
-    retry: useCallback(() => send("retry"), [send]),
+    retry: useCallback(() => {
+      setArea(null);
+      send("retry");
+    }, [send, setArea]),
   };
 }

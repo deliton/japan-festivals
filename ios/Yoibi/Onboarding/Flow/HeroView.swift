@@ -53,8 +53,9 @@ struct HeroView: View {
     }
 
     private func stillScene(hasCrossed: Bool) -> some View {
-        Canvas(opaque: true) { context, size in
-            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: model.festivalCrop, in: stage(context, size))
+        let crop = model.festivalCrop
+        return Canvas(opaque: true) { context, size in
+            HeroPainter.drawStill(hasCrossed: hasCrossed, crop: crop, in: stage(context, size))
         }
     }
 

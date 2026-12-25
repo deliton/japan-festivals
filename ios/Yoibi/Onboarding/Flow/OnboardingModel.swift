@@ -57,8 +57,8 @@ final class OnboardingModel {
         crossed = clock.now
         townState.arrival = crossed + Self.crossing
         town = TownState.show(arrival: townState.arrival, origin: onStage(startCentre))
-        fly(for: 2.2)
         animate(.timingCurve(0.5, 0, 0.15, 1, duration: 0.62)) {
+            fly(for: 2.2)
             hasCrossed = true
         }
     }
@@ -113,11 +113,11 @@ final class OnboardingModel {
         if searched == slot {
             closeSearch()
         }
-        if slot == .home {
-            stopLocating()
-        }
         celebrate(slot)
         animate(.snappy) {
+            if slot == .home {
+                stopLocating()
+            }
             places[slot] = place
             locationProblem = slot == .home ? nil : locationProblem
         }

@@ -61,12 +61,14 @@ struct OnboardingView: View {
                 .accessibilityHidden(model.searched != nil)
             if model.isFlying {
                 FlightOverlay(model: model, scale: frame.scale, isRunning: isRunning)
+                    .transition(.identity)
             }
             if let slot = model.searched {
                 SearchPanel(model: model, slot: slot)
                     .padding(.top, insets.top)
                     .padding(.bottom, insets.bottom)
                     .background(Color.ground)
+                    .accessibilityElement(children: .contain)
                     .accessibilityAddTraits(.isModal)
                     .transition(.offset(y: 28).combined(with: .opacity))
             }

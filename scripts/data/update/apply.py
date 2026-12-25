@@ -42,7 +42,7 @@ def date_doubt(event: dict, edition: dict, days: tuple[str, str], today: date) -
     usual = length(*ours) if ours else 1
     others = {(other["start"], other["end"]) for other in event["occurrences"] if other is not edition}
     reasons = {
-        "already_over": as_date(end) < today,
+        "already_over": as_date(end) <= today,
         "other_edition": days in others,
         "far_away": is_far(edition, start),
         "fewer_days": length(start, end) < usual,
@@ -103,10 +103,16 @@ def confirm(event: dict, edition: dict, start: str, end: str) -> str:
 def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: Outcome) -> bool:
     official = [item for item in seen if item["official"]]
     item = next(iter(official), seen[0])
-    noted = {"event": event["id"], "url": item["url"], "before": dict(edition)}
+    noted = {
+        "event": event["id"],
+        "url": item["url"],
+        "before": dict(edition),
+        "seen": [list(span) for span in sorted(spans_of(seen))],
+        "digests": sorted(row["digest"] for row in seen),
+    }
     reason = doubt(event, edition, seen, today)
     if reason:
-        outcome.held.append(noted | {"reason": reason, "seen": [list(span) for span in sorted(spans_of(seen))]})
+        outcome.held.append(noted | {"reason": reason})
         return False
     kind = ""
     if item["status"] == "cancelled" and edition["state"] != "cancelled":

@@ -84,7 +84,7 @@ class ReadingTests(unittest.TestCase):
     def test_the_next_heading_ends_the_part_about_a_festival(self):
         page = """<p>2027年度</p><h2>東の祭り大会</h2><p>内容は未定です</p>
         <h2>西の祭り大会</h2><p>2027年8月1日（日）</p><p>中止となりました</p>"""
-        self.assertEqual(reading(page, "東の祭り大会")[0], "not_found")
+        self.assertEqual(reading(page, "東の祭り大会"), ("unclear", None, "cancelled"))
         self.assertEqual(reading(page, "西の祭り大会"), ("unclear", "2027-08-01", "cancelled"))
 
     def test_notices(self):

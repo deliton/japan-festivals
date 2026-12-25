@@ -76,7 +76,7 @@ class Table:
 
 
 def plain(text: str) -> str:
-    return unicodedata.normalize("NFKC", text)
+    return unicodedata.normalize("NFKC", text).replace("\u301c", "~")
 
 
 def clean(text: str) -> str:
@@ -143,7 +143,7 @@ class Reader(HTMLParser):
         elif tag == "table" and self.tables:
             self.end_row()
             self.tables.pop()
-        elif tag in {"li", "title", *HEADINGS}:
+        elif tag in {"li", "ul", "ol", "title", *HEADINGS}:
             self.end_marked()
         elif tag in BLOCKS:
             self.break_line()

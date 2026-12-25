@@ -29,7 +29,7 @@ def is_fine(item: object, known: dict[int, set[str]]) -> bool:
         return False
     if item.get("event") not in known or item.get("url") not in known[item["event"]]:
         return False
-    return has_days(item) and (item.get("reason") == "" or is_word(item.get("reason")))
+    return has_days(item) and all(item.get(name) == "" or is_word(item.get(name)) for name in ("reason", "digest"))
 
 
 def known_only(numbers: list, known: dict[int, set[str]]) -> list[int]:

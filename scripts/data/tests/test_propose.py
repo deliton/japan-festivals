@@ -47,7 +47,7 @@ class ProposeTests(unittest.TestCase):
         self.git(self.work, "add", "-A")
         self.git(self.work, "-c", "user.name=a", "-c", f"user.email={email}", "commit", "-qm", "a")
 
-    def propose(self, draft: str = "false", news: str = "true") -> subprocess.CompletedProcess:
+    def propose(self, draft: str = "false", news: str = "true", partial: str = "false") -> subprocess.CompletedProcess:
         self.log.write_text("")
         environment = os.environ | {
             "PATH": f"{self.folder}:{os.environ['PATH']}",
@@ -56,6 +56,7 @@ class ProposeTests(unittest.TestCase):
             "BRANCH": BRANCH,
             "DRAFT": draft,
             "NEWS": news,
+            "PARTIAL": partial,
         }
         return subprocess.run(["bash", "propose.sh"], cwd=self.work, env=environment, capture_output=True, text=True)
 
@@ -100,6 +101,8 @@ class ProposeTests(unittest.TestCase):
         self.propose()
         self.git(self.work, "switch", "-q", "--detach", "origin/main")
         self.open.write_text("7\n")
+        self.assertEqual(self.propose(news="false", partial="true").returncode, 0)
+        self.assertNotIn("pr close", self.log.read_text())
         self.assertEqual(self.propose(news="false").returncode, 0)
         self.assertIn("pr close 7 --delete-branch", self.log.read_text())
         self.open.write_text("")

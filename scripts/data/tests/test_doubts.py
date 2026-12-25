@@ -57,9 +57,62 @@ class DoubtTests(RefreshCase):
         event = next(event for event in calendar.events if event["id"] == TAISHOSUJI)
         event["occurrences"][0]["checked_on"] = "2027-07-09"
         calendar.save()
-        self.assertEqual(self.held("2027-07-19"), {})
+        self.assertEqual(self.held("2027-07-15"), {})
         self.site.pages["/summer"] = page(("大正筋縁日", "7月24日（土）延期"))
         self.assertEqual(self.held("2027-07-22"), {TAISHOSUJI: "postponed"})
+
+    def look_at(self, number: int, day: str) -> None:
+        calendar = Calendar(self.data)
+        event = next(event for event in calendar.events if event["id"] == number)
+        event["occurrences"][0]["checked_on"] = day
+        calendar.save()
+
+    def test_an_answer_never_hides_a_new_notice(self):
+        self.listed("/summer", TAISHOSUJI)
+        plain = "<h1>大正筋縁日</h1><p>2027年7月24日(土)</p>"
+        self.site.pages["/summer"] = f"{plain}<p>昨年は中止となりましたが、今年は開催します。</p>"
+        self.assertEqual(self.held("2027-06-10"), {TAISHOSUJI: "cancelled"})
+        self.look_at(TAISHOSUJI, "2027-06-11")
+        self.assertEqual(self.held("2027-07-12"), {})
+        self.site.pages["/summer"] = f"{plain}<p>台風のため中止となりました。</p>"
+        self.assertEqual(self.held("2027-07-22"), {TAISHOSUJI: "cancelled"})
+
+    def test_a_quiet_run_is_not_an_answer(self):
+        self.listed("/summer", TAISHOSUJI)
+        doubtful = "<h1>大正筋縁日</h1><p>2027年7月24日(土)</p><p>中止を検討中</p>"
+        self.site.pages["/summer"] = doubtful
+        self.assertEqual(self.held("2027-07-05"), {TAISHOSUJI: "cancelled"})
+        self.site.pages["/summer"] = "<h1>別の祭り</h1>"
+        self.assertEqual(self.held("2027-07-08"), {})
+        self.site.pages["/summer"] = doubtful
+        self.assertEqual(self.held("2027-07-15"), {TAISHOSUJI: "cancelled"})
+
+    def test_a_change_that_was_refused_does_not_come_back(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月31日（土）"))
+        before = Calendar(self.data)
+        self.assertEqual(self.kinds(self.run_update("2027-07-05")), {TAISHOSUJI: "moved"})
+        self.assertIn("compare it with the table", self.pull_request)
+        before.save()
+        self.look_at(TAISHOSUJI, "2027-07-06")
+        self.assertEqual(self.held("2027-07-15"), {})
+        self.site.pages["/summer"] = page(("大正筋縁日", "8月7日（土）"))
+        self.assertEqual(self.kinds(self.run_update("2027-07-22")), {TAISHOSUJI: "moved"})
+
+    def test_a_date_that_replaces_a_confirmed_one_is_a_question(self):
+        self.listed("/summer", TAISHOSUJI)
+        event = next(event for event in self.calendar.events if event["id"] == TAISHOSUJI)
+        event["occurrences"][0]["state"] = "confirmed"
+        self.calendar.save()
+        moved = "<p>変更前 2027年7月24日(土)</p><p>変更後 2027年7月31日(土)</p>"
+        self.site.pages["/summer"] = f"<h1>大正筋縁日</h1>{moved}"
+        self.assertEqual(self.held("2027-07-12"), {TAISHOSUJI: "changed"})
+
+    def test_a_label_does_not_win_over_the_date_we_expect(self):
+        self.listed("/summer", TAISHOSUJI)
+        briefing = "<p>説明会</p><p>日時：2027年7月18日(日)14時</p>"
+        self.site.pages["/summer"] = f"<h1>大正筋縁日</h1><p>2027年7月24日(土)に開催します。</p>{briefing}"
+        self.assertEqual(self.held("2027-07-12"), {TAISHOSUJI: "several_dates"})
 
     def test_an_official_page_that_failed_keeps_the_festival_due(self):
         self.listed("/broken", TAISHOSUJI)
@@ -99,6 +152,7 @@ class PageTests(RefreshCase):
         self.assertEqual(self.reason("/odd"), "unknown_charset")
         self.assertEqual(self.reason("/large"), "too_large")
         self.assertEqual(self.reason("/missing"), "http_404")
+        self.assertEqual(self.reason("/祭り"), "http_404")
         self.assertEqual(self.reason("/", schemes=("https",)), "not_https")
         self.site.pages["/robots.txt"] = 503
         self.assertEqual(self.reason("/large"), "robots_unreadable")

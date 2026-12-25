@@ -23,8 +23,10 @@ fi
 number="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
 
 if [[ "$NEWS" != "true" || -z "$(git status --porcelain)" ]]; then
-    if [[ -n "$number" ]]; then
-        gh pr close "$number" --delete-branch --comment "The pages no longer show these changes."
+    if [[ -n "$number" && "$PARTIAL" == "true" ]]; then
+        echo "::warning::Some pages were not read, so the open pull request stays as it is."
+    elif [[ -n "$number" ]]; then
+        gh pr close "$number" --delete-branch --comment "This run read every page that was due and found nothing to change."
     fi
     if [[ "$NEWS" == "true" ]]; then
         echo "::warning::No date changed by itself, and something is left for a person. See the summary of this run."

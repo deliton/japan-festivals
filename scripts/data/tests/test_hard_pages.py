@@ -29,7 +29,7 @@ class NeighbourTests(unittest.TestCase):
             page = table(row("東まつり大会", cell), row("西まつり大会", "8月1日(日)", "中止となりました"))
             self.assertIn(reading(page, "東まつり大会")[0], {"not_found", "unclear"}, cell)
             self.assertIsNone(reading(page, "東まつり大会")[1], cell)
-        self.assertEqual(reading(page, "西まつり大会"), ("cancelled", "2027-08-01", "2027-08-01"))
+        self.assertEqual(reading(page, "西まつり大会"), ("unclear", "2027-08-01", "2027-08-01"))
 
     def test_a_cell_over_two_rows_belongs_to_both(self):
         page = table(
@@ -50,7 +50,7 @@ class NeighbourTests(unittest.TestCase):
         self.assertEqual(reading(page, "西まつり大会")[0], "not_found")
 
     def test_another_festival_under_a_smaller_heading(self):
-        page = "<h1>港の花火大会</h1><p>準備中です</p><h2>浜の盆踊り</h2><p>2027年8月1日(日)</p><p>中止となりました</p>"
+        page = "<h1>港の花火大会</h1><p>準備中です</p><h2>浜の盆踊り</h2><p>2027年8月1日(日)</p><p>雨天中止</p>"
         self.assertEqual(reading(page)[0], "not_found")
 
 
@@ -90,13 +90,47 @@ class NoticeTests(unittest.TestCase):
     def test_a_notice_about_something_else_is_a_question(self):
         for text in (
             "昨年は中止となりましたが、今年は開催します。",
-            "2020年から2022年は新型コロナウイルスのため中止となりました。",
             "露店の出店は中止となりました。",
             "なお、浜の盆踊りは中止となりました。",
             "中止のお知らせは市ホームページで行います。",
             "開催中止の判断は当日朝8時に行います。",
         ):
             self.assertEqual(reading(f"{PORT}<p>{text}</p>")[0], "unclear", text)
+
+    def test_a_notice_anywhere_on_the_page_is_never_ignored(self):
+        notice = "<h2>開催中止のお知らせ</h2><p>台風のため中止となりました</p>"
+        for page in (
+            f"{PORT}{notice}",
+            f"<p>【重要】台風7号のため本年は中止します</p>{PORT}",
+            f"{PORT}{'<p>港公園</p>' * 20}<p>本年は中止となりました</p>",
+            table(row("港の花火大会", "8月1日(日)")) + "<p>上記の行事はすべて中止となりました</p>",
+        ):
+            self.assertEqual(reading(page)[0], "unclear", page)
+
+    def test_other_words_for_not_held(self):
+        for text in (
+            "今年度は開催いたしません。",
+            "開催しないこととなりました。",
+            "開催を見合わせます。",
+            "中止することが決定しました。",
+            "台風接近のため、15時に中止を決定しました。",
+            "本日は雨天中止",
+            "開催日を変更します。",
+        ):
+            self.assertEqual(reading(f"{PORT}<p>{text}</p>")[0], "unclear", text)
+
+    def test_a_cell_about_the_weather_is_not_a_cancellation(self):
+        for cell in ("中止します", "中止となります", "中止", "【中止】"):
+            page = table(row("名称", "日時", "雨天時"), row("港の花火大会", "8月1日(日)", cell))
+            self.assertEqual(reading(page)[0], "unclear", cell)
+        page = "<h1>2027年</h1><ul><li>港の花火大会 8月1日(日) 荒天(中止)</li></ul>"
+        self.assertEqual(reading(page)[0], "unclear")
+
+    def test_years_long_gone_say_nothing(self):
+        page = f"{PORT}<p>2020年から2022年は新型コロナウイルスのため中止となりました。</p>"
+        self.assertEqual(reading(page)[0], "found")
+        page = f"{PORT}<p>2026年12月20日、次回の中止を決定しました。</p>"
+        self.assertEqual(reading(page)[0], "unclear")
 
     def test_a_notice_of_an_old_year_with_a_new_footer(self):
         page = "<h1>港の花火大会</h1><p>令和2年度は中止となりました</p><footer>最終更新日 2027年4月1日</footer>"
@@ -157,6 +191,42 @@ class OtherDateTests(unittest.TestCase):
     def test_months_and_digits(self):
         page = "<h1>港の花火大会</h1><p>日時：２０２７年１０月３０日（土）～１１月３日（水・祝）</p>"
         self.assertEqual(reading(page), ("found", "2027-10-30", "2027-11-03"))
+
+    def test_a_date_above_the_title_is_a_question(self):
+        page = """<p>2027年8月1日(日)</p><h3>港の花火大会</h3><p>港公園</p>
+        <p>2027年8月8日(日)</p><h3>浜の盆踊り</h3>"""
+        self.assertEqual(reading(page)[0], "unclear")
+
+    def test_a_list_without_closing_marks(self):
+        page = "<ul><li>西まつり大会<li>港の花火大会</ul><p>2027年7月31日(土) 休館します</p>"
+        self.assertEqual(reading(page)[0], "not_found")
+
+    def test_headings_that_say_when_and_where(self):
+        for heading in ("開催日・会場", "日時・場所", "1 開催日時及び場所"):
+            page = f"<h1>港の花火大会</h1><p>準備中</p><h2>{heading}</h2><p>2027年8月1日(日)</p>"
+            self.assertEqual(reading(page)[1], "2027-08-01", heading)
+
+    def test_a_sheet_with_the_name_in_one_row_and_the_date_in_another(self):
+        for page in (
+            "<h1>お知らせ</h1><table><tr><th>名称<td>港の花火大会<tr><th>日時<td>2027年8月1日(日)</table>",
+            "<dl><dt>名称</dt><dd>港の花火大会</dd><dt>日時</dt><dd>2027年8月1日(日)</dd></dl>",
+            "<p>港の花火大会<br>2027年8月1日(日)<br>港公園</p>",
+        ):
+            self.assertEqual(reading(page), ("found", "2027-08-01", "2027-08-01"), page)
+
+    def test_ranges(self):
+        for text, answer in (
+            ("2027年7月31日(土)〜8月1日(日)", "found"),
+            ("2027年7月31日(土)から8月1日(日)に変更しました", "unclear"),
+            ("2027年8月1日(日)、2日(月)予備日", "not_found"),
+            ("2027年8月7日(土)から8日間", "not_found"),
+        ):
+            self.assertEqual(reading(f"<h1>港の花火大会</h1><p>{text}</p>")[0], answer, text)
+
+    def test_what_happens_around_the_festival(self):
+        for text in ("港の花火大会に向けた清掃活動", "港の花火大会 前夜祭", "港の花火大会ボランティア説明会"):
+            page = f"<h1>2027年</h1><ul><li>{text} 7月25日(日)</li></ul>"
+            self.assertEqual(reading(page)[0], "not_found", text)
 
     def test_a_very_long_line_is_quick(self):
         page = "<h1>港の花火大会</h1><p>" + "2027年8月1日(日) " * 9000 + "</p>"

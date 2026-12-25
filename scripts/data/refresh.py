@@ -16,7 +16,7 @@ from update.due import is_overdue
 from update.following import add_following
 from update.look import LOOKED, addresses, links_of, look, readable_sources
 from update.pages import Pages
-from update.report import pull_request
+from update.report import TO_COMPARE, pull_request
 
 JAPAN = timezone(timedelta(hours=9))
 DOUBTS = "doubts.json"
@@ -37,23 +37,33 @@ def remember(calendar: Calendar, looked: dict[str, str], today: date) -> None:
             edition_now["checked_on"] = day
 
 
+def told(report: dict) -> list[dict]:
+    return [*report["held"], *(change for change in report["changes"] if change["kind"] != "next_year")]
+
+
+def checked_days(calendar: Calendar, today: date) -> dict[int, str]:
+    editions = {event["id"]: next_edition(event, today) for event in calendar.events}
+    return {number: edition_now["checked_on"] for number, edition_now in editions.items() if edition_now}
+
+
 def doubt_key(item: dict) -> str:
-    return json.dumps([item["reason"], item["url"], item["seen"]])
+    what = item.get("reason") or item["kind"]
+    return json.dumps([what, item["url"], item["before"]["year"], item["seen"], item["digests"]])
 
 
-def answered_doubts(doubts: dict[str, dict], held: list[dict]) -> list[int]:
-    known = {item["event"]: doubts.get(str(item["event"]), {}) for item in held}
+def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str]) -> list[int]:
+    known = {item["event"]: doubts.get(str(item["event"]), {}) for item in items}
     return [
         item["event"]
-        for item in held
+        for item in items
         if known[item["event"]].get("key") == doubt_key(item)
-        and item["before"]["checked_on"] >= known[item["event"]]["since"]
+        and checked.get(item["event"], "") >= known[item["event"]]["since"]
     ]
 
 
-def kept_doubts(doubts: dict[str, dict], held: list[dict], today: str) -> dict[str, dict]:
+def kept_doubts(doubts: dict[str, dict], items: list[dict], today: str) -> dict[str, dict]:
     asked = {}
-    for item in held:
+    for item in items:
         before = doubts.get(str(item["event"]), {})
         same = before.get("key") == doubt_key(item)
         asked[str(item["event"])] = before if same else {"key": doubt_key(item), "since": today}
@@ -65,13 +75,14 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
     before = copy.deepcopy(calendar.events)
     added = add_following(calendar.events, today)
     remember(calendar, given["looked"], today)
-    outcome = apply(calendar.events, given["observations"], official_urls(calendar, sources), today)
+    open_ones = [item for item in given["observations"] if item["event"] not in given["answered"]]
+    outcome = apply(calendar.events, open_ones, official_urls(calendar, sources), today)
     stops = guards.reasons_to_stop(given["observations"], outcome.changes) + guards.losses(before, calendar.events)
     return {
         "today": given["today"],
         "checked": len({item["event"] for item in given["observations"]}),
         "changes": [*outcome.changes, *added],
-        "held": [item for item in outcome.held if item["event"] not in given["answered"]],
+        "held": outcome.held,
         "quiet": outcome.quiet,
         "failed": guards.failed_urls(given["observations"]),
         "without_address": given["without_address"],
@@ -93,11 +104,14 @@ def look_command(
     add_following(calendar.events, today)
     given = look(calendar, sources, pages, today, everything=options.edition == "full") | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
-    looked = given["looked"] | {str(number): given["today"] for number in report["quiet"]}
-    doubts = tree.read_json(options.cache / DOUBTS, {})
-    answered = answered_doubts(doubts, report["held"])
+    items = told(report)
+    quiet = {str(number) for number in report["quiet"]}
+    kept = tree.read_json(options.cache / DOUBTS, {})
+    doubts = {number: doubt for number, doubt in kept.items() if number not in quiet}
+    answered = answered_doubts(doubts, items, checked_days(Calendar(calendar.data), today))
+    looked = given["looked"] | {str(number): given["today"] for number in [*quiet, *answered]}
     tree.write_json(options.cache / LOOKED, looked)
-    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, report["held"], given["today"]))
+    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, given["today"]))
     tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 
@@ -115,7 +129,13 @@ def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict
     tree.write_json(options.report / "report.json", report)
     (options.report / "pull-request.md").write_text(pull_request(report, names), encoding="utf-8")
     news = bool(report["changes"] or report["held"] or report["stops"])
-    outputs = f"news={str(news).lower()}\nstop={str(bool(report['stops'])).lower()}\n"
+    flags = {
+        "news": news,
+        "stop": bool(report["stops"]),
+        "draft": bool(report["stops"]) or any(change["kind"] in TO_COMPARE for change in report["changes"]),
+        "partial": bool(report["failed"] or report["waiting"]),
+    }
+    outputs = "".join(f"{name}={str(flag).lower()}\n" for name, flag in flags.items())
     print(json.dumps({key: len(report[key]) for key in ("changes", "held", "failed", "stops")}))
     if path := os.environ.get("GITHUB_OUTPUT"):
         with Path(path).open("a", encoding="utf-8") as file:

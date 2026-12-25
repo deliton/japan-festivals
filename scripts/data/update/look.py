@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
 
@@ -45,16 +45,20 @@ def addresses(event: dict, links: dict[int, list[tuple[str, str]]], readable: se
     return list(dict.fromkeys(url for url, source in [*own, *links.get(event["id"], [])] if source in readable))
 
 
-def still_there(reading: Reading, edition: dict) -> Reading:
-    if edition["state"] != "confirmed" or reading.reason != "several_dates":
+def beside_ours(reading: Reading, edition: dict) -> Reading:
+    if not edition["start"]:
         return reading
     ours = Span(as_date(edition["start"]), as_date(edition["end"]))
-    return Reading("found", ours) if ours in reading.seen else reading
+    if reading.status == "found" and reading.span != ours and ours in reading.seen:
+        return replace(reading, status="unclear", reason="several_dates")
+    if edition["state"] == "confirmed" and reading.reason == "several_dates" and ours in reading.seen:
+        return replace(reading, status="found", span=ours, reason="")
+    return reading
 
 
 def observation(event: dict, place: str, url: str, lines: list[Line], today: date) -> dict:
     edition = next_edition(event, today)
-    reading = still_there(read(lines, keys_of(event["name_ja"], place), edition["year"], today), edition)
+    reading = beside_ours(read(lines, keys_of(event["name_ja"], place), edition["year"], today), edition)
     return {
         "event": event["id"],
         "url": url,
@@ -63,11 +67,12 @@ def observation(event: dict, place: str, url: str, lines: list[Line], today: dat
         "start": reading.span.start.isoformat() if reading.span else None,
         "end": reading.span.end.isoformat() if reading.span else None,
         "reason": reading.reason,
+        "digest": reading.digest,
     }
 
 
 def failure(event: dict, url: str, reason: str, today: date) -> dict:
-    empty = {"status": "failed", "start": None, "end": None, "reason": reason}
+    empty = {"status": "failed", "start": None, "end": None, "reason": reason, "digest": ""}
     return {"event": event["id"], "url": url, "year": next_edition(event, today)["year"]} | empty
 
 

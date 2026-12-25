@@ -77,7 +77,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NEWS: ${{ steps.apply.outputs.news }}
-          DRAFT: ${{ steps.apply.outputs.stop }}
+          DRAFT: ${{ steps.apply.outputs.draft }}
+          PARTIAL: ${{ steps.apply.outputs.partial }}
         run: scripts/data/propose.sh
       - name: A change that looks wrong waits for a person
         if: steps.apply.outputs.stop == 'true'

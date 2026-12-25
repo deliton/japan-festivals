@@ -12,14 +12,16 @@ FIRST = re.compile(YEAR.format("a") + r"(?P<am>\d{1,2})月\s*(?P<ad>\d{1,2})日"
 REST = re.compile(
     r"\s*(?P<join>~|から|-|–|—|・|、|,|と|及び|および)\s*"
     + YEAR.format("b")
-    + r"(?:(?P<bm>\d{1,2})月)?\s*(?P<bd>\d{1,2})日"
+    + r"(?:(?P<bm>\d{1,2})月)?\s*(?P<bd>\d{1,2})日(?!間)"
     + WEEKDAY.format("b")
 )
 RANGE = {"~", "から", "-", "–", "—"}
 AFTER_ANOTHER_DAY = re.compile(r"\s*(?:現在|時点|更新|発表|公開|掲載|締切|締め切り|必着|消印|申込|応募|発売)")
+SPARE = re.compile(r"\s*[(:]?\s*(?:予備|に変更|へ変更)")
+OPEN_RANGE = re.compile(r"\s*(?:~|から|より)(?!\s*\d{1,2}(?::|時))")
 DEADLINE = re.compile(r"\s*(?:(?:\d{1,2}[:時]\d{0,2}分?)\s*)?(?:まで|より前)")
 BEFORE_ANOTHER_DAY = re.compile(
-    r"(?:更新日?|公開日?|掲載日?|掲載期間|締切日?|締め切り|期限|申込期間|申込|応募|募集|資料提供|発表日?|発売日?|販売期間?|受付期間?|予備日|順延日?)[^\d]{0,12}$"
+    r"(?:更新日?|公開日?|掲載日?|掲載期間|締切日?|締め切り|期限|申込期間|申込|応募|募集|資料提供|発表日?|発売日?|販売(?:期間|開始日?)?|受付期間?|予備日|順延日?)[^\d]{0,12}$"
 )
 YEARS = re.compile(r"(?P<y>\d{4})年|令和(?P<r>\d+|元)年")
 WITH_SLASHES = re.compile(r"(?<![\d/.])(\d{4})[/.](\d{1,2})[/.](\d{1,2})(?![\d/.])")
@@ -40,10 +42,12 @@ class Span:
 class Found:
     spans: set[Span] = field(default_factory=set)
     unsure: bool = False
+    others: frozenset[Span] = frozenset()
 
     def add(self, other: Found) -> None:
         self.spans |= other.spans
         self.unsure = self.unsure or other.unsure
+        self.others |= other.others
 
 
 def spelled(line: str) -> str:
@@ -122,7 +126,8 @@ def dates_in(text: str, on_page: set[int], today: date) -> Found:
         year = proven_year(found, on_page, today)
         start = day(year, found["am"], found["ad"], found["aw"]) if year else None
         end = last_day(start, steps) if start else None
-        if start and end:
+        cut_off = SPARE.match(line, at) or (not steps and OPEN_RANGE.match(line, at))
+        if start and end and not cut_off:
             result.spans.add(Span(start, end))
         else:
             result.unsure = True

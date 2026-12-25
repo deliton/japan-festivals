@@ -10,12 +10,13 @@ from email.message import Message
 from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.robotparser import RobotFileParser
 
 AGENT = "japan-festivals-dates"
 TIMEOUT = 20
+ADDRESS = "%/:=&?~#+!$,;'@()*[]"
 PAUSE = 1.0
 MOST_BYTES = 3_000_000
 NOT_MODIFIED = 304
@@ -67,7 +68,9 @@ class Pages:
         if wait > 0:
             self.sleep(wait)
         self.last[host] = self.clock()
-        request = Request(url, headers={"User-Agent": AGENT, "Accept-Language": "ja"} | (extra or {}))
+        request = Request(
+            quote(url, safe=ADDRESS), headers={"User-Agent": AGENT, "Accept-Language": "ja"} | (extra or {})
+        )
         with self.opener.open(request, timeout=TIMEOUT) as answer:
             content = answer.read(MOST_BYTES + 1)
             if len(content) > MOST_BYTES:
@@ -83,7 +86,7 @@ class Pages:
                 parser.parse(content.decode("utf-8", errors="replace").splitlines())
             except HTTPError as error:
                 parser = self.robots_after(error, parser)
-            except (URLError, OSError, HTTPException, PageError):
+            except (URLError, OSError, HTTPException, UnicodeError, PageError):
                 parser = None
             self.robots[site] = parser
         return self.robots[site]
@@ -122,5 +125,7 @@ class Pages:
             raise PageError("robots")
         try:
             return self.fetch(url)
+        except UnicodeError:
+            raise PageError("odd_address") from None
         except (URLError, OSError, HTTPException):
             raise PageError("unreachable") from None

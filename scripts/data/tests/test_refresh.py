@@ -157,7 +157,7 @@ class ObservationTests(unittest.TestCase):
         "status": "found",
         "start": "2027-08-01",
         "end": "2027-08-01",
-        "reason": "",
+        "reason": "", "digest": "",
     }
 
     def check(self, **change) -> dict:
@@ -173,6 +173,7 @@ class ObservationTests(unittest.TestCase):
             {"start": "2027-08-02"},
             {"start": None},
             {"end": "soon"},
+            {"digest": "a b"},
             {"reason": "[click](https://elsewhere.example)"},
         ):
             with self.assertRaises(ValueError, msg=str(change)):

@@ -15,6 +15,9 @@ COMMON = re.compile(
     r"|(?:納涼)?盆(?:踊り|おどり)(?:大会)?|(?:納涼)?花火大会|縁日"
 )
 LETTER = r"[0-9A-Za-zぁ-んァ-ヶー々〆一-龯]"
+BESIDE = re.compile(
+    r"[^|]{0,6}?(?:前夜祭|宵宮|後夜祭|関連|説明会|交通規制|清掃|ボランティア|出店|募集|に向け|に伴|にとも|の準備)"
+)
 MAY_PRECEDE = re.compile(r"(?:回|年|年度|年の|の|は|が|と|本年|今年|恒例)$")
 MAY_FOLLOW = re.compile(
     r"を|は|が|に|で|も|の(?!前|宵|後|関)|と(?!同)|について|開催|大会|会場|実施|中止|延期|休止|\d{4}"
@@ -50,7 +53,7 @@ def stands_alone(text: str, start: int, end: int) -> bool:
     before, after = text[max(0, start - 3) : start], text[end : end + 4]
     free_before = not re.search(f"{LETTER}$", before) or bool(MAY_PRECEDE.search(before))
     free_after = not re.match(LETTER, after) or bool(MAY_FOLLOW.match(after))
-    return free_before and free_after
+    return free_before and free_after and not BESIDE.match(text[end : end + 16])
 
 
 def inside(spot: tuple[int, int], blocks: list[tuple[int, int]]) -> bool:

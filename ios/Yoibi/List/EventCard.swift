@@ -103,6 +103,7 @@ struct EventThumb: View {
                     if let credit = photo.creditLine { Text(credit) }
                 }
                 .font(.caption).foregroundStyle(Color.inkSecondary).multilineTextAlignment(.center)
+                .accessibilitySortPriority(-1)
             }
             .frame(width: size)
         } else {

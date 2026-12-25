@@ -83,6 +83,8 @@ enum AppConfiguration {
         text("YoibiServerHost").flatMap { URL(string: "https://\($0)") }
     }
 
+    static var photoHost: String? { text("YoibiPhotoHost").flatMap { URL(string: "https://\($0)")?.host() } }
+
     static let photos: URL? = {
         #if DEBUG
             if let folder = UserDefaults.standard.string(forKey: "photos") { return URL(fileURLWithPath: folder) }

@@ -104,8 +104,9 @@ struct EventCarousel: View {
         return Set(lines).sorted().map { line in
             guard photos.count > 1 else { return line }
             let numbers = photos.indices.filter { photos[$0].creditLine == line }.map { String($0 + 1) }
+            let which = numbers.count == 1 ? "photo" : "photos"
             return language(
-                "\(line)（\(numbers.joined(separator: "、"))枚目）", "\(line) (photos \(numbers.joined(separator: ", ")))"
+                "\(line)（\(numbers.joined(separator: "、"))枚目）", "\(line) (\(which) \(numbers.joined(separator: ", ")))"
             )
         }
     }

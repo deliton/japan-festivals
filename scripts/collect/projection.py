@@ -12,6 +12,7 @@ NEXT_YEAR = 2027
 RECENT = 2025
 OLD = 2024
 EDGE = 3
+SHOWN = {"held": "confirmed", "announced": "confirmed", "cancelled": "cancelled"}
 NO_ALTERNATIVE = {"alternative_start": None, "alternative_end": None}
 
 
@@ -154,13 +155,15 @@ def called_off(edition: Edition, editions: list[Edition]) -> bool:
     return any(other.state == "cancelled" and overlap(edition, other) for other in editions)
 
 
+def official_this_year(evidence: Evidence) -> list[Edition]:
+    found = [item for item in evidence.editions if item.year == NEXT_YEAR - 1 and item.official and item.state in SHOWN]
+    return [item for item in found if item.state == "cancelled" or not called_off(item, found)]
+
+
 def this_year(evidence: Evidence, checked_on: str) -> list[dict]:
-    states = {"held": "confirmed", "announced": "confirmed", "cancelled": "cancelled"}
-    official = [item for item in evidence.editions if item.year == NEXT_YEAR - 1 and item.official]
-    known = [item for item in official if item.state in states]
-    shown = [item for item in known if item.state == "cancelled" or not called_off(item, known)]
-    longest = {item.start: item for item in sorted(shown, key=lambda item: (item.start, item.end))}
-    return [occurrence(item.start, item.end, states[item.state], checked_on) for item in longest.values()]
+    by_end = sorted(official_this_year(evidence), key=lambda item: (item.start, item.end))
+    longest = {item.start: item for item in by_end}
+    return [occurrence(item.start, item.end, SHOWN[item.state], checked_on) for item in longest.values()]
 
 
 def past(evidence: Evidence) -> list[dict]:

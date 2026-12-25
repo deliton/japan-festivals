@@ -17,6 +17,7 @@
   isolation: isolate;
   display: grid;
   place-items: center;
+  min-height: 20rem;
   padding: 3.5rem 1rem;
   overflow: hidden;
   background: #222b44;

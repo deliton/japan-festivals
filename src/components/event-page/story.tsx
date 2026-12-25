@@ -1,9 +1,7 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
 import { AdSlot } from "@/components/ad-slot";
 import type { Lang } from "@/lib/dates";
 import { FORMS_OPEN } from "../forms/open";
-import ui from "../ui/ui.module.css";
 import { EVENT_PAGE } from "./copy";
 import { unknownText } from "./facts";
 import { FactsList } from "./facts-list";
@@ -11,51 +9,8 @@ import styles from "./page.module.css";
 import { pastRows } from "./past";
 import { showsEvent } from "./photos";
 import { SourceList } from "./sources";
-import type { EventDetail, EventSummary } from "@/lib/types";
-
-function Part({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <section className={styles.part}>
-      <h2>{title}</h2>
-      {children}
-    </section>
-  );
-}
-
-function Paragraphs({ text }: { text: string }) {
-  return text
-    .split(/\n+/)
-    .filter(Boolean)
-    .map((paragraph) => <p key={paragraph}>{paragraph}</p>);
-}
-
-function placeTitle({ place_kind }: EventSummary, lang: Lang): string {
-  const { shrine, temple, venue } = EVENT_PAGE[lang].shrine;
-  if (place_kind === "shrine") return shrine;
-  return place_kind === "temple" ? temple : venue;
-}
-
-function Texts({ detail: { event, texts }, lang }: { detail: EventDetail; lang: Lang }) {
-  const words = EVENT_PAGE[lang];
-  const text = texts.find((item) => item.lang === lang);
-  if (!text) return null;
-  const isPlace = text.history_subject === "place";
-  return (
-    <>
-      {text.about && (
-        <Part title={event.type === "fireworks" ? words.aboutFireworks : words.about}>
-          <Paragraphs text={text.about} />
-        </Part>
-      )}
-      {text.history && (
-        <Part title={isPlace ? placeTitle(event, lang) : words.festival}>
-          {isPlace && <p className={ui.muted}>{words.shrineNote}</p>}
-          <Paragraphs text={text.history} />
-        </Part>
-      )}
-    </>
-  );
-}
+import { Part, Texts } from "./texts";
+import type { EventDetail } from "@/lib/types";
 
 function PhotoAsk({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];

@@ -98,7 +98,7 @@ Functions that read the database:
 | Address | Adds to the filters |
 | --- | --- |
 | `/api/v1/events` | `sort` (`date`, `best`, `distance`), `fold`, `limit`, `offset` |
-| `/api/v1/events/{id}` | One festival with rule, years, past dates, sources, texts, images, facts and Platinum criteria |
+| `/api/v1/events/{id}` | One festival with rule, years, past dates, sources, texts, `place_texts`, `kind` with its general texts, images, facts and Platinum criteria |
 | `/api/v1/days` | How many festivals each day has, `from` and `to` required |
 | `/api/v1/map` | `bbox` (west, south, east, north), `zoom`. Clusters when far, single festivals when near |
 | `/api/v1/search` | `q`: festivals and areas for the search field |

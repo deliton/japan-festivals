@@ -74,7 +74,7 @@ def place_row(place: dict) -> dict:
     }
 
 
-def event_row(event: dict) -> dict:
+def event_row(event: dict, texts_sha256: str | None) -> dict:
     return {
         "id": event["id"],
         "place_id": event["place"],
@@ -94,6 +94,8 @@ def event_row(event: dict) -> dict:
         "wikidata_id": event.get("wikidata"),
         "slug_ja": event["address"]["ja"],
         "slug_en": event["address"]["en"],
+        "festival_kind": event["festival_kind"],
+        "texts_sha256": texts_sha256,
     }
 
 

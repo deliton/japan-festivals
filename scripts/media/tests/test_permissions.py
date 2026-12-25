@@ -51,7 +51,36 @@ class PermissionsTest(unittest.TestCase):
         for key, value in wrong.items():
             with self.subTest(key=key):
                 self.assertEqual(len(errors(register(**{key: value}), SOURCE)), 1)
-        self.assertEqual(errors(register(state="asked"), SOURCE), ["Example City: the state needs its day"])
+        self.assertEqual(
+            errors(register(state="asked"), SOURCE),
+            ["Example City: asked, granted and refused need their day, and the other states have none"],
+        )
+
+    def test_empty_words_and_broken_days_are_named(self):
+        for change in (
+            {"want": " "},
+            {"reason": "a | b"},
+            {"ask": "someone@example.jp"},
+            {"festivals": "many"},
+            {"festivals": -1},
+            {"read_on": "25 December"},
+            {"state_on": "2027-01-01"},
+            {"state": "refused", "state_on": "2027-13-01"},
+        ):
+            with self.subTest(change=change):
+                self.assertEqual(len(errors(register(**change), SOURCE)), 1)
+
+    def test_what_is_shown_follows_the_use_of_the_source(self):
+        closed = SOURCE | {"example": {"use": "not_allowed"}}
+        message = "Example City: example is not_allowed, so shown cannot be facts"
+        self.assertEqual(errors(register(), closed), [message])
+        self.assertEqual(errors(register(shown="nothing"), closed), [])
+        self.assertEqual(len(errors(register(shown="text"), SOURCE)), 1)
+
+    def test_an_owner_and_a_source_are_there_once(self):
+        twice = register()
+        twice["owners"].append(copy.deepcopy(OWNER))
+        self.assertEqual(errors(twice, SOURCE), ["example is here more than once", "例市 is here more than once"])
 
     def test_a_missing_field_is_named(self):
         incomplete = register()
@@ -61,7 +90,7 @@ class PermissionsTest(unittest.TestCase):
     def test_the_page_tells_the_rule_the_day_and_the_state(self):
         text = page(register(state="granted", state_on="2027-03-02"))
         self.assertIn("Granted on 2 March 2027", text)
-        self.assertIn("([read here](https://example.jp/rule) on 25 December 2026)", text)
+        self.assertIn("([page read](https://example.jp/rule) on 25 December 2026)", text)
         self.assertIn("| 1 | 例市 · Example City | Reproduction needs permission | 3 |", text)
 
     def test_owners_follow_the_order_of_the_groups(self):
@@ -71,7 +100,7 @@ class PermissionsTest(unittest.TestCase):
         self.assertLess(text.index("First City"), text.index("Example City"))
 
     def test_a_rule_that_was_not_read_gets_no_day(self):
-        self.assertNotIn("read here", page(register(read_on=None)))
+        self.assertNotIn("page read", page(register(read_on=None)))
 
     def test_the_register_of_the_repository_is_right_and_its_page_is_current(self):
         found = read(REGISTER)

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import re
+from collections import Counter
 from datetime import date
 
 from region import ROOT, read
@@ -20,9 +21,11 @@ STATES = {
 ANSWERS = ("asked", "granted", "refused")
 SHOWN = {
     "nothing": "Nothing.",
-    "facts": "The name, the date and the place of a festival, with a link, as each one enters the catalogue.",
+    "facts": "The name, the date and the place of a festival, with a link to the page.",
     "text": "Facts from its pages, with the credit its licence asks for. No photo.",
 }
+ALLOWED = {"open": ("nothing", "facts", "text"), "facts_only": ("nothing", "facts"), "not_allowed": ("nothing",)}
+TEXTS = ("name_ja", "name_en", "reason", "want", "why", "ask")
 KEYS = (
     "name_ja",
     "name_en",
@@ -50,38 +53,82 @@ def ordered(register: dict) -> list[dict]:
 
 def address_errors(owner: dict) -> list[str]:
     links = [owner["rule_url"], owner["ask_url"], *(row["url"] for row in owner["examples"])]
-    return [f"{owner['name_en']}: {link} is not a web address" for link in links if link and not is_address(link)]
+    return [f"{link} is not a web address" for link in links if link and not is_address(link)]
 
 
 def is_address(link: str) -> bool:
     return re.fullmatch(r"https?://[^\s()<>|]+", link) is not None
 
 
-def owner_errors(owner: dict, groups: dict) -> list[str]:
-    name = owner.get("name_en", "an owner without a name")
-    missing = [f"{name}: {key} is missing" for key in KEYS if key not in owner]
-    if missing:
-        return missing
+def is_day(text: str) -> bool:
+    try:
+        return date.fromisoformat(text).isoformat() == text
+    except ValueError:
+        return False
+
+
+def text_errors(owner: dict) -> list[str]:
+    names = [f"the example {row['name']}" for row in owner["examples"] if not is_clean(row["name"])]
+    return [f"{key} is empty or holds | or @" for key in TEXTS if not is_clean(owner[key])] + names
+
+
+def is_clean(text: str) -> bool:
+    return bool(text.strip()) and not re.search(r"[|@\n]", text)
+
+
+def value_errors(owner: dict, groups: dict) -> list[str]:
+    count = owner["festivals"]
     checks = {
-        f"{name}: unknown group {owner['group']}": owner["group"] in groups,
-        f"{name}: unknown state {owner['state']}": owner["state"] in STATES,
-        f"{name}: unknown value of shown {owner['shown']}": owner["shown"] in SHOWN,
-        f"{name}: a rule that was read needs its page": owner["read_on"] is None or bool(owner["rule_url"]),
-        f"{name}: the state needs its day": owner["state"] not in ANSWERS or bool(owner["state_on"]),
+        f"unknown group {owner['group']}": owner["group"] in groups,
+        f"unknown state {owner['state']}": owner["state"] in STATES,
+        f"unknown value of shown {owner['shown']}": owner["shown"] in SHOWN,
+        f"{count} is not a count of festivals": count is None or (type(count) is int and count >= 0),
+        "a rule that was read needs its page": owner["read_on"] is None or bool(owner["rule_url"]),
     }
-    return [message for message, is_right in checks.items() if not is_right] + address_errors(owner)
+    return [message for message, is_right in checks.items() if not is_right]
+
+
+def day_errors(owner: dict) -> list[str]:
+    wrong = [f"{key} is not a day" for key in ("read_on", "state_on") if owner[key] and not is_day(owner[key])]
+    if (owner["state"] in ANSWERS) != bool(owner["state_on"]):
+        wrong.append("asked, granted and refused need their day, and the other states have none")
+    return wrong
+
+
+def owner_errors(owner: dict, groups: dict) -> list[str]:
+    found = [f"{key} is missing" for key in KEYS if key not in owner]
+    if not found:
+        found = [*text_errors(owner), *value_errors(owner, groups), *day_errors(owner), *address_errors(owner)]
+    return [f"{owner.get('name_en', 'an owner without a name')}: {error}" for error in found]
+
+
+def repeated(values: list[str]) -> list[str]:
+    return sorted(value for value, times in Counter(values).items() if times > 1)
 
 
 def source_errors(register: dict, sources: dict) -> list[str]:
-    named = {name for owner in register["owners"] for name in owner["sources"]}
+    named = [name for owner in register["owners"] for name in owner["sources"]]
     closed = {name for name, source in sources.items() if source["use"] != "open" and name != "other"}
-    unknown = [f"{name} is not in data/sources.json" for name in sorted(named - set(sources))]
-    return unknown + [f"{name} of data/sources.json has no owner here" for name in sorted(closed - named)]
+    names = [owner["name_ja"] for owner in register["owners"]]
+    return [
+        *(f"{name} is not in data/sources.json" for name in sorted(set(named) - set(sources))),
+        *(f"{name} of data/sources.json has no owner here" for name in sorted(closed - set(named))),
+        *(f"{name} is here more than once" for name in [*repeated(named), *repeated(names)]),
+    ]
+
+
+def use_errors(register: dict, sources: dict) -> list[str]:
+    return [
+        f"{owner['name_en']}: {name} is {sources[name]['use']}, so shown cannot be {owner['shown']}"
+        for owner in register["owners"]
+        for name in owner["sources"]
+        if name in sources and owner["shown"] not in ALLOWED[sources[name]["use"]]
+    ]
 
 
 def errors(register: dict, sources: dict) -> list[str]:
     found = [error for owner in register["owners"] for error in owner_errors(owner, register["groups"])]
-    return found or source_errors(register, sources)
+    return found or [*source_errors(register, sources), *use_errors(register, sources)]
 
 
 def day(text: str) -> str:
@@ -110,7 +157,7 @@ def table(owners: list[dict]) -> list[str]:
 def why(owner: dict) -> str:
     if owner["read_on"] is None:
         return owner["why"]
-    return f"{owner['why']} ({link('read here', owner['rule_url'])} on {day(owner['read_on'])})"
+    return f"{owner['why']} ({link('page read', owner['rule_url'])} on {day(owner['read_on'])})"
 
 
 def entry(number: int, owner: dict) -> list[str]:
@@ -121,9 +168,9 @@ def entry(number: int, owner: dict) -> list[str]:
         "",
         f"- **What we would like:** {owner['want']}",
         f"- **Pages:** {examples}" if examples else None,
-        f"- **Why not now:** {why(owner)}",
+        f"- **{'What its rule allows' if owner['state'] == 'not_needed' else 'Why not now'}:** {why(owner)}",
         f"- **Where to ask:** {asking}",
-        f"- **Shown from them today:** {SHOWN[owner['shown']]}",
+        f"- **What we show:** {SHOWN[owner['shown']]}",
         f"- **State:** {state_of(owner)}",
         "",
     ]

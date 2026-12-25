@@ -3,6 +3,8 @@ import { type Lang, LANGS } from "@/lib/dates";
 import { SITE_URL } from "@/lib/site";
 import { sitePages } from "./_data/site-pages";
 
+export const revalidate = 3600;
+
 export const generateSitemaps = async () => LANGS.map((id) => ({ id }));
 
 export default async function sitemap({ id }: { id: Promise<string> }): Promise<MetadataRoute.Sitemap> {

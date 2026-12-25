@@ -102,6 +102,12 @@ The code does not count requests: each function instance would only see its own 
 
 An address is stored in `data/addresses/`, not worked out from the name, so correcting a name leaves it alone. `python3 scripts/data/addresses.py --rename 1012` makes a new one and keeps the former in `old`, only ever adding to that list. The number of a festival, an old address and the address of the other language answer with a permanent redirect to the current one. In the code, write links with `eventPath` from `src/lib/site.ts`.
 
+## Pages of the weekend
+
+`/ja/this-weekend`, `/ja/areas/hyogo/this-weekend` and `/ja/areas/hyogo/kobe/this-weekend` keep their address, and what they show follows the date in Japan. The weekend is Saturday and Sunday with the public holidays beside them. They are made for each request, because a page kept for later could still show the weekend before to its first visitor.
+
+Search engines get the page of all Japan, of each prefecture with festivals and of each city with at least 150; smaller ones are empty on most weekends. Where a weekend is empty, the page says so, says that some festivals may be missing, and names the next one, and the next one with an announced or expected date. "This weekend" means the same days on the list, the map and the cards.
+
 ## Date states
 
 `confirmed` means the organiser published it. `expected` means a rule or past years give it. `uncertain` means only a registry has it, or past years disagree. `month_only` never shows a day. `cancelled` stays visible. The site always prints the state, and only `confirmed` and `cancelled` dates are given to search engines as event data. Pages that rest only on a registry are kept out of search engines.

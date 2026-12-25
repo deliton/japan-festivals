@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   poweredByHeader: false,
+  htmlLimitedBots: /.*/,
+  expireTime: 86_400,
   experimental: { globalNotFound: true },
   outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite"] },
   async headers() {

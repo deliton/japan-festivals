@@ -7,11 +7,10 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import client
-from copy_list import copy_all, copy_path
+from copy_list import WIDTHS, copy_all, copy_path
 from PIL import Image, ImageOps
 from thumbnails import thumbnail_address
 
-WIDTHS = (640, 1280)
 LARGEST = 300_000
 QUALITIES = (60, 50, 40, 30)
 
@@ -57,7 +56,10 @@ def main() -> None:
     parser.add_argument("region")
     parser.add_argument("--most", type=int)
     options = parser.parse_args()
-    print(json.dumps(copy_all(options.region, make, most=options.most)))
+    report = copy_all(options.region, make, most=options.most)
+    print(json.dumps(report))
+    if report["failed"]:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

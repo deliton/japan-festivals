@@ -1,6 +1,9 @@
 import tempfile
 import unittest
+from http.client import IncompleteRead
+from importlib.util import find_spec
 from pathlib import Path
+from unittest import mock
 
 from copy_list import copy_all, copy_path
 from region import read, write
@@ -30,7 +33,7 @@ class CopyTest(unittest.TestCase):
 
     def make(self, root, code, image):
         if image["page_url"] in self.broken:
-            raise OSError("no answer")
+            raise IncompleteRead(b"")
         self.made.append(image["id"])
         for width in (640, 1280):
             path = copy_path(root, code, image["id"], width)
@@ -84,3 +87,24 @@ class CopyTest(unittest.TestCase):
         write(self.root / "data" / "media" / "copies" / "27.json", {})
         take_down(2, "2026-12-25", self.root)
         self.assertEqual(self.files(), ["1-1280.webp", "1-640.webp"])
+
+    def test_an_entry_with_no_page_or_no_file_is_made_again(self):
+        self.copy()
+        write(self.root / "data" / "media" / "copies" / "27.json", {"1": SIZE, "2": self.listed()["2"]})
+        copy_path(self.root, "27", 2, 640).unlink()
+        self.made.clear()
+        self.assertEqual((self.copy()["left"], sorted(self.made)), (0, [1, 2]))
+
+
+@unittest.skipUnless(find_spec("PIL"), "needs Pillow")
+class PackedTest(unittest.TestCase):
+    def test_a_picture_too_heavy_for_the_limit_becomes_narrower(self):
+        import copies
+        from PIL import Image
+
+        noise = Image.effect_noise((320, 240), 200).convert("RGB")
+        with mock.patch.object(copies, "LARGEST", 12_000):
+            content, picture = copies.packed(noise)
+        self.assertLessEqual(len(content), 12_000)
+        self.assertLess(picture.width, 320)
+        self.assertAlmostEqual(picture.width / picture.height, 4 / 3, places=1)

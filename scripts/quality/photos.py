@@ -7,6 +7,7 @@ from settings import ROOT, load, tracked_files
 from sources import is_open
 
 WEBP = (b"RIFF", b"WEBP")
+WIDEST = 1280
 
 
 def photo_files(files: list[str], rules: dict) -> list[str]:
@@ -26,6 +27,8 @@ def file_errors(name: str, content: bytes, rules: dict) -> list[str]:
         errors.append(f"{name}: {len(content)} bytes, over the {rules['maxBytes']} of a light copy")
     if (content[:4], content[8:12]) != WEBP:
         errors.append(f"{name}: not a WebP picture")
+    elif int.from_bytes(content[4:8], "little") + 8 != len(content):
+        errors.append(f"{name}: cut short or damaged")
     return errors
 
 
@@ -44,13 +47,21 @@ def size_of(content: bytes) -> dict[str, int]:
     return {"width": width, "height": height}
 
 
+def fits(size: dict[str, int], copy: dict, widest: int) -> bool:
+    width, height = copy.get("width") or 0, copy.get("height") or 0
+    if widest == WIDEST:
+        return size == {"width": width, "height": height}
+    proportions = abs(size["width"] * height - size["height"] * width)
+    return size["width"] <= widest and proportions <= max(width, height)
+
+
 def copy_errors(name: str, content: bytes, copy: dict | None, image: dict | None) -> list[str]:
     if copy is None or image is None:
         return []
     errors = []
     if copy.get("page_url") != image.get("page_url"):
         errors.append(f"{name}: made from another page than the one its row credits, make the copy again")
-    if name.endswith("-1280.webp") and size_of(content) != {side: copy.get(side) for side in ("width", "height")}:
+    if not fits(size_of(content), copy, int(name.rsplit("-", 1)[1].removesuffix(".webp"))):
         errors.append(f"{name}: data/media/copies gives another size")
     return errors
 

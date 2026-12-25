@@ -98,7 +98,7 @@ A Wikidata item is used only when its name equals the shrine's, it lies within 1
 
 ## Photos
 
-In the public edition:
+For Akashi and Kobe, in the public edition:
 
 | Entries of the calendar | Photos |
 | --- | --- |

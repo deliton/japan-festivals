@@ -10,7 +10,7 @@ Everything here comes from Wikimedia Commons, Wikidata and the Japanese Wikipedi
 | `places/` | Wikidata items chosen by hand for places the catalogue has without one, by the id of the place |
 | `stories/` | Facts with article and revision, and our own text in Japanese and English written from them |
 | `numbers/` | The id given to each picture page, by municipality. An id is never given again, so this file only grows |
-| `copies/` | The pictures that have a copy in `public/photos`, with the size of the big one. Written by `copies.py` |
+| `copies/` | The pictures that have a copy in `public/photos`, with the page each was made from and the size of the big one. Written by `copies.py` |
 | `images/`, `texts/`, `facts/` | Written by `build.py` from the others, for the festivals and places the catalogue knows. Those of the private catalogue go to `private/data/media/` |
 
 A picture of a shrine is never a picture of its festival: it has the use `place` and is linked to the place alone. A picture with no named author or no open licence keeps an empty clearance and stays out of the database.

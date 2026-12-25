@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 from collections.abc import Callable
+from http.client import HTTPException
 from pathlib import Path
 
 from region import ROOT, read, write
 
 FOLDER = Path("public") / "photos"
+WIDTHS = (640, 1280)
 Maker = Callable[[Path, str, dict], dict[str, int]]
 
 
@@ -35,31 +37,36 @@ def forget(root: Path, code: str, number: int) -> list[str]:
     for copy in changed:
         copy.unlink()
     listed = read(path) if path.exists() else {}
-    if listed.pop(str(number), None):
-        write(path, listed)
+    if str(number) in listed:
+        write(path, {other: copy for other, copy in listed.items() if other != str(number)})
         changed.append(path)
     return [file.relative_to(root).as_posix() for file in changed]
 
 
-def still_right(listed: dict[str, dict], images: dict[str, dict]) -> dict[str, dict]:
+def still_right(root: Path, code: str, images: dict[str, dict]) -> dict[str, dict]:
+    path = list_path(root, code)
+    listed = read(path) if path.exists() else {}
+    in_folder = {file.name for file in (root / FOLDER / code).glob("*.webp")}
     return {
         number: copy
         for number, copy in listed.items()
-        if number in images and copy["page_url"] == images[number]["page_url"]
+        if number in images
+        and copy.get("page_url") == images[number]["page_url"]
+        and {f"{number}-{width}.webp" for width in WIDTHS} <= in_folder
     }
 
 
 def copy_all(code: str, make: Maker, root: Path = ROOT, most: int | None = None) -> dict[str, object]:
     listed_at = list_path(root, code)
     images = images_of(root, code)
-    listed = still_right(read(listed_at) if listed_at.exists() else {}, images)
+    listed = still_right(root, code, images)
     removed = remove_others(root, code, set(listed))
     waiting = sorted((number for number in images if number not in listed), key=lambda number: images[number]["kind"])
     failed = {}
     for number in waiting[:most]:
         try:
             size = make(root, code, images[number])
-        except OSError as error:
+        except (OSError, HTTPException, ValueError) as error:
             failed[number] = str(error)
             continue
         listed[number] = {"page_url": images[number]["page_url"], **size}

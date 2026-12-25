@@ -2,7 +2,7 @@
   --w: var(--phone, 17rem);
   flex: none;
   width: var(--w);
-  aspect-ratio: 600 / 1301;
+  aspect-ratio: 720 / 1561;
   padding: calc(var(--w) * 0.03);
   border-radius: calc(var(--w) * 0.155);
   background: #05070d;

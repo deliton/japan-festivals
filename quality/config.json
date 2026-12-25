@@ -45,7 +45,7 @@
       "webm",
       "webp"
     ],
-    "ownArtwork": ["ios/*.appiconset/*.png", "src/app/apple-icon.png", "src/app/icon.png"],
+    "ownArtwork": ["ios/*.appiconset/*.png", "src/app/apple-icon.png", "src/app/icon.png", "public/app/*.webp"],
     "copies": { "folder": "public/photos/", "widths": [640, 1280], "wide": 1920, "maxBytes": 300000 }
   },
   "openLicences": [

@@ -8,7 +8,8 @@ import { APP_HERO } from "@/components/app-page/hero";
 import { opening } from "@/components/home/slides";
 import { dateParts } from "@/components/landing/big-date";
 import { CAPTURED, captureOf } from "@/components/landing/phone";
-import { pageOf, type ShotName, SHOTS } from "@/components/landing/shots";
+import { SCREEN_PHOTOS } from "@/components/landing/screen-photos";
+import { commons, pageOf, type ShotName, SHOTS } from "@/components/landing/shots";
 import { photoAt, photoSet } from "@/components/landing/sizes";
 
 const at = (name: ShotName, start_date: string) => ({ name, event: { start_date } }) as unknown as Shown;
@@ -76,6 +77,13 @@ test("a phone is shown only with captures that exist", () => {
     LANGS.flatMap((lang) => (["light", "dark"] as const).map((mode) => `public${captureOf(screen, lang, mode)}`)),
   );
   expect(files.filter((path) => !existsSync(path))).toEqual([]);
+});
+
+test("every photo inside an app screen has its credit in the data", () => {
+  const known = rows.filter(({ author, licence }) => author && licence).map(({ page_url }) => page_url ?? "");
+  const pages = new Set(known.map((page) => decodeURIComponent(page)));
+  const files = Object.values(SCREEN_PHOTOS).flat();
+  expect(files.filter(({ file }) => !pages.has(decodeURIComponent(commons(file))))).toEqual([]);
 });
 
 test("the page opens on the wanted festival unless another is close", () => {

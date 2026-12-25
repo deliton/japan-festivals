@@ -136,7 +136,7 @@ struct UnknownFacts: View {
     }
 
     private var festival: [String] {
-        let isDescribed = detail.stories.values.contains { $0.about != nil }
+        let isDescribed = detail.stories.values.contains { $0.text.about != nil }
         return [
             missing(.hours, language("開始時刻", "start time")),
             isDescribed ? nil : missing(.mainMoments, language("行事の内容", "what happens")),

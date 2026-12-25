@@ -23,6 +23,25 @@ STORY = {
         "history": "This sample has no history. A text written from the sources goes here.",
     },
 }
+PLACE = {
+    "ja": {
+        "about": "この神社は実在しません。ここには、会場になる神社や寺の説明が入ります。",
+        "history": "見本の神社なので、由来もありません。",
+        "sources": [{"name": "見本の出典", "title": "見本天満宮", "url": "https://example.com/ja"}],
+    },
+    "en": {
+        "about": "This shrine does not exist. A description of the shrine or temple goes here.",
+        "history": "Being a sample, it has no history either.",
+        "sources": [{"name": "Sample source", "title": "Sample shrine", "url": "https://example.com/en"}],
+    },
+}
+
+
+def packed(text: dict) -> dict[str, object]:
+    content = json.dumps(text, ensure_ascii=False).encode()
+    packer = zlib.compressobj(9, zlib.DEFLATED, -15)
+    whole = packer.compress(content) + packer.flush()
+    return {"content": whole, "content_sha256": hashlib.sha256(content).hexdigest(), "origin": "own", "licence": "own"}
 
 
 class Sample:
@@ -71,19 +90,10 @@ class Sample:
 
     def story(self, event: int) -> None:
         for language, text in STORY.items():
-            content = json.dumps(text, ensure_ascii=False).encode()
-            packer = zlib.compressobj(9, zlib.DEFLATED, -15)
-            packed = packer.compress(content) + packer.flush()
-            self.add(
-                "event_text",
-                event_id=event,
-                lang=language,
-                history_subject="festival",
-                content=packed,
-                content_sha256=hashlib.sha256(content).hexdigest(),
-                origin="own",
-                licence="own",
-            )
+            self.add("event_text", event_id=event, lang=language, history_subject="festival", **packed(text))
+        for language, text in PLACE.items():
+            origin = {"source_name": "sample", "source_url": "https://example.com"}
+            self.add("place_text", place_id=event, lang=language, **origin, **packed(text))
 
     def facts(self, event: int, facts: dict[str, tuple[str, str]]) -> None:
         for key, value in facts.items():

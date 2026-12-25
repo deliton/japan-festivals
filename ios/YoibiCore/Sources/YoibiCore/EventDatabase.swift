@@ -2,7 +2,7 @@ import Foundation
 
 public final class EventDatabase {
     public static let schema = 3
-    private let connection: SQLiteDatabase
+    let connection: SQLiteDatabase
 
     public init(url: URL) throws {
         connection = try SQLiteDatabase(url: url)
@@ -39,6 +39,8 @@ public final class EventDatabase {
             past: try past(of: event),
             sources: try sources(of: event),
             stories: try stories(of: event),
+            placeTexts: try placeTexts(of: event),
+            kind: try kind(of: event),
             photos: try photosOf(event: event),
             platinum: try platinum(of: event),
             facts: try facts(of: event),
@@ -142,30 +144,6 @@ public final class EventDatabase {
             """,
             [.init(event)]
         ) { Self.source(from: $0) }
-    }
-
-    private struct PackedStory: Decodable {
-        let about: String?
-        let history: String?
-    }
-
-    private func stories(of event: Int) throws -> [Language: EventStory] {
-        var stories: [Language: EventStory] = [:]
-        try connection.forEach(
-            """
-            SELECT lang, history_subject, content, \(Self.creditColumns)
-            FROM event_text WHERE event_id = ?
-            """,
-            [.init(event)]
-        ) { row in
-            guard let language = Language(rawValue: row.text(0)) else { return }
-            let packed = try JSONDecoder().decode(PackedStory.self, from: Inflate.raw(row.blob(2)))
-            stories[language] = EventStory(
-                about: packed.about, history: packed.history, isAboutPlace: row.optionalText(1) == "place",
-                credit: Self.credit(from: row, at: 3)
-            )
-        }
-        return stories
     }
 
     private func photosOf(event: Int) throws -> [EventPhoto] {

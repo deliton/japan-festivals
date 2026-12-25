@@ -30,7 +30,7 @@ struct DatabaseTests {
         let detail = try #require(try database.detail(of: 11))
         #expect(detail.rule?.kind == "weekend_of_nth_sunday")
         #expect(detail.past.map(\.year) == [2026, 2025])
-        #expect(detail.stories[.japanese]?.about == "見本の文章です。")
+        #expect(detail.stories[.japanese]?.text.about == "見本の文章です。")
         #expect(detail.stories[.japanese]?.credit.origin == .adapted)
         #expect(detail.stories[.japanese]?.credit.sourceName == "見本百科")
         #expect(detail.photos.first?.author == "見本")
@@ -46,5 +46,17 @@ struct DatabaseTests {
         #expect(try database.photoCredits().count == 1)
         #expect(try database.textCredits().map(\.credit.sourceName) == ["見本百科"])
         #expect(try database.allSources().count == 1)
+    }
+
+    @Test func theTextsOfThePlaceAndOfTheKindAreRead() throws {
+        let database = try EventDatabase(url: sample().1)
+        let detail = try #require(try database.detail(of: 11))
+        #expect(detail.placeTexts[.japanese]?.history == "見本の由来です。")
+        #expect(detail.placeTexts[.english] == nil)
+        let kind = try #require(detail.kind)
+        #expect(kind.names[.japanese] == "見本の秋祭り")
+        let sources = try #require(kind.texts[.japanese]?.sources)
+        #expect(TextSource.labels(sources, .japanese) == ["見本百科「秋祭り」", "見本百科「秋祭り」 (2)", "見本市"])
+        #expect(TextSource.labels(sources, .english).first == "見本百科, “秋祭り”")
     }
 }

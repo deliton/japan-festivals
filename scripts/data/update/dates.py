@@ -6,7 +6,7 @@ from datetime import date
 
 WEEKDAYS = "月火水木金土日"
 REIWA = 2018
-YEAR = r"(?:(?P<{0}y>\d{{4}})年(?:\(令和[\d元]+年?\))?|令和(?P<{0}r>\d+|元)年(?:\(\d{{4}}年?\))?)?\s*"
+YEAR = r"(?:(?P<{0}y>\d{{4}})年(?:\(令和[\d元]+年?\))?|令和(?P<{0}r>\d{{1,2}}|元)年(?:\(\d{{4}}年?\))?)?\s*"
 WEEKDAY = r"\s*(?:\((?P<{0}w>[月火水木金土日])(?:曜日?)?(?:[・,、 ]?(?:祝日?|休日?|祭日?|振替休日))?\))?"
 FIRST = re.compile(YEAR.format("a") + r"(?P<am>\d{1,2})月\s*(?P<ad>\d{1,2})日" + WEEKDAY.format("a"))
 REST = re.compile(
@@ -23,7 +23,7 @@ DEADLINE = re.compile(r"\s*(?:(?:\d{1,2}[:時]\d{0,2}分?)\s*)?(?:まで|より�
 BEFORE_ANOTHER_DAY = re.compile(
     r"(?:更新日?|公開日?|掲載日?|掲載期間|締切日?|締め切り|期限|申込期間|申込|応募|募集|資料提供|発表日?|発売日?|販売(?:期間|開始日?)?|受付期間?|予備日|順延日?)[^\d]{0,12}$"
 )
-YEARS = re.compile(r"(?P<y>\d{4})年|令和(?P<r>\d+|元)年")
+YEARS = re.compile(r"(?P<y>\d{4})年|令和(?P<r>\d{1,2}|元)年")
 WITH_SLASHES = re.compile(r"(?<![\d/.])(\d{4})[/.](\d{1,2})[/.](\d{1,2})(?![\d/.])")
 SHORT_WITH_WEEKDAY = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})(?=\s*\([月火水木金土日][)曜・祝])")
 STRAY_DAY = re.compile(
@@ -42,12 +42,18 @@ class Span:
 class Found:
     spans: set[Span] = field(default_factory=set)
     unsure: bool = False
+    loose: set[int] = field(default_factory=set)
     others: frozenset[Span] = frozenset()
 
     def add(self, other: Found) -> None:
         self.spans |= other.spans
         self.unsure = self.unsure or other.unsure
+        self.loose |= other.loose
         self.others |= other.others
+
+    def doubt(self, years: set[int]) -> None:
+        self.unsure = True
+        self.loose |= years
 
 
 def spelled(line: str) -> str:
@@ -102,6 +108,12 @@ def last_day(start: date, steps: list[re.Match]) -> date | None:
     return reached
 
 
+def span_of(year: int, found: re.Match, steps: list[re.Match]) -> Span | None:
+    start = day(year, found["am"], found["ad"], found["aw"])
+    end = last_day(start, steps) if start else None
+    return Span(start, end) if start and end else None
+
+
 def steps_after(line: str, at: int) -> tuple[list[re.Match], int]:
     steps: list[re.Match] = []
     while more := REST.match(line, at):
@@ -128,12 +140,12 @@ def dates_in(text: str, on_page: set[int], today: date) -> Found:
         if is_another_day(line, found.start(), at, not steps):
             continue
         year = proven_year(found, on_page, today)
-        start = day(year, found["am"], found["ad"], found["aw"]) if year else None
-        end = last_day(start, steps) if start else None
-        if start and end and not is_cut_off(line, at, not steps):
-            result.spans.add(Span(start, end))
+        span = span_of(year, found, steps) if year else None
+        if span and not is_cut_off(line, at, not steps):
+            result.spans.add(span)
         else:
-            result.unsure = True
+            result.doubt({year} if year else set())
     rest.append(line[at:])
-    result.unsure = result.unsure or bool(STRAY_DAY.search(" ".join(rest)))
+    if STRAY_DAY.search(" ".join(rest)):
+        result.doubt({span.start.year for span in result.spans})
     return result

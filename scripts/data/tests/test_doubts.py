@@ -1,7 +1,8 @@
 import unittest
+from email.message import Message
 
 from update.calendar import Calendar
-from update.pages import PageError, Pages
+from update.pages import PageError, Pages, html_of
 
 from tests.refresh_case import KOMAGABAYASHI, MINATO, NAGATA, TAISHOSUJI, RefreshCase, page
 
@@ -76,6 +77,22 @@ class DoubtTests(RefreshCase):
         self.assertEqual(self.held("2027-07-12"), {})
         self.site.pages["/summer"] = f"{plain}<p>台風のため中止となりました。</p>"
         self.assertEqual(self.held("2027-07-22"), {TAISHOSUJI: "cancelled"})
+
+    def test_an_answer_never_hides_a_new_date(self):
+        self.listed("/summer", TAISHOSUJI)
+        words = "<h1>大正筋縁日</h1><p>2027年7月{}日(土)</p><p>昨年は中止となりましたが、今年は開催します。</p>"
+        self.site.pages["/summer"] = words.format(24)
+        self.held("2027-07-05")
+        self.look_at(TAISHOSUJI, "2027-07-06")
+        self.assertEqual(self.held("2027-07-12"), {})
+        self.site.pages["/summer"] = words.format(31)
+        self.assertEqual(self.held("2027-07-19"), {TAISHOSUJI: "cancelled"})
+
+    def test_a_date_without_a_proven_year_is_told(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = "<h1>大正筋縁日</h1><p>7月31日</p>"
+        self.assertEqual(self.held("2027-07-05"), {})
+        self.assertIn("a year that nothing proves: 大正筋縁日", self.pull_request)
 
     def test_a_quiet_run_is_not_an_answer(self):
         self.listed("/summer", TAISHOSUJI)
@@ -156,6 +173,13 @@ class PageTests(RefreshCase):
         self.assertEqual(self.reason("/", schemes=("https",)), "not_https")
         self.site.pages["/robots.txt"] = 503
         self.assertEqual(self.reason("/large"), "robots_unreadable")
+
+    def test_old_names_of_character_sets(self):
+        for named, written in (("x-sjis", "cp932"), ("Shift_JIS", "cp932"), ("x-euc-jp", "euc_jp")):
+            headers = Message()
+            headers["Content-Type"] = "text/html"
+            content = f'<meta charset="{named}">①祭り' if written == "cp932" else f'<meta charset="{named}">祭り'
+            self.assertTrue(html_of(content.encode(written), headers).endswith("祭り"), named)
 
     def test_one_host_is_asked_slowly(self):
         self.site.pages["/a"] = "a"

@@ -51,8 +51,6 @@ def beside_ours(reading: Reading, edition: dict) -> Reading:
     ours = Span(as_date(edition["start"]), as_date(edition["end"]))
     if reading.status == "found" and reading.span != ours and ours in reading.seen:
         return replace(reading, status="unclear", reason="several_dates")
-    if edition["state"] == "confirmed" and reading.reason == "several_dates" and ours in reading.seen:
-        return replace(reading, status="found", span=ours, reason="")
     return reading
 
 
@@ -89,6 +87,8 @@ class Reader:
                 self.read_once[url] = lines_of(self.pages.read(url))
             except PageError as error:
                 self.read_once[url] = str(error)
+            except (ValueError, ArithmeticError, RecursionError):
+                self.read_once[url] = "odd_page"
         return self.read_once[url]
 
     def observe(self, event: dict, urls: list[str]) -> list[dict]:

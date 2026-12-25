@@ -116,6 +116,17 @@ class NoticeTests(unittest.TestCase):
             "台風接近のため、15時に中止を決定しました。",
             "本日は雨天中止",
             "開催日を変更します。",
+            "中　止",
+            "中　止となりました",
+            "本年の開催はとりやめます",
+            "開催を取止めます",
+            "開催は致しません",
+            "今年の開催はありません",
+            "開催できません",
+            "開催を断念しました",
+            "本年はお休みします",
+            "台風接近時の安全を考え中止となりました",
+            "8月8日(日)に振り替えて開催します",
         ):
             self.assertEqual(reading(f"{PORT}<p>{text}</p>")[0], "unclear", text)
 
@@ -124,6 +135,27 @@ class NoticeTests(unittest.TestCase):
             page = table(row("名称", "日時", "雨天時"), row("港の花火大会", "8月1日(日)", cell))
             self.assertEqual(reading(page)[0], "unclear", cell)
         page = "<h1>2027年</h1><ul><li>港の花火大会 8月1日(日) 荒天(中止)</li></ul>"
+        self.assertEqual(reading(page)[0], "unclear")
+
+    def test_a_notice_in_a_table_or_a_list_about_the_festival(self):
+        when = "<tr><th>日時</th><td>2027年8月1日(日)</td></tr>"
+        notice = "<tr><th>備考</th><td>台風のため中止となりました</td></tr>"
+        for page in (
+            f"<h1>港の花火大会</h1><table>{when}{notice}</table>",
+            f"<h1>お知らせ</h1><table><tr><th>名称</th><td>港の花火大会</td></tr>{when}{notice}</table>",
+            f"{PORT}<ul><li>本年は中止となりました</li></ul>",
+            table(row("港の花火大会", "8月1日(日)"), '<tr><td colspan="2">台風のため中止となりました</td></tr>'),
+        ):
+            self.assertEqual(reading(page)[0], "unclear", page)
+
+    def test_a_notice_beside_a_list_counts_for_every_row(self):
+        rows = table(row("港の花火大会", "8月1日(日)"), row("浜の盆踊り", "8月8日(日)", "中止となりました"))
+        self.assertEqual(reading(rows)[0], "found")
+        for text in ("台風7号の接近が予想されるため、中止とします。", "花火大会は中止となりました。"):
+            self.assertEqual(reading(f"{rows}<p>{text}</p>")[0], "unclear", text)
+
+    def test_last_year_does_not_hide_this_year(self):
+        page = "<h1>港の花火大会</h1><p>2026年8月2日(日)に開催しました。</p><p>2027年は中止となりました。</p>"
         self.assertEqual(reading(page)[0], "unclear")
 
     def test_years_long_gone_say_nothing(self):
@@ -218,8 +250,9 @@ class OtherDateTests(unittest.TestCase):
         for text, answer in (
             ("2027年7月31日(土)〜8月1日(日)", "found"),
             ("2027年7月31日(土)から8月1日(日)に変更しました", "unclear"),
-            ("2027年8月1日(日)、2日(月)予備日", "not_found"),
-            ("2027年8月7日(土)から8日間", "not_found"),
+            ("2027年8月1日(日)、2日(月)予備日", "unclear"),
+            ("2027年8月7日(土)から8日間", "unclear"),
+            ("2027年7月31日(土)、8月7日(土)", "unclear"),
         ):
             self.assertEqual(reading(f"<h1>港の花火大会</h1><p>{text}</p>")[0], answer, text)
 

@@ -89,6 +89,10 @@ def person_lines(report: dict, names: dict[int, str]) -> list[str]:
 def open_lines(report: dict, names: dict[int, str]) -> list[str]:
     failed = [f"- Not read ({reason}): {url}" for url, reason in sorted(report["failed"].items())]
     late = [f"- Close, and not checked for over 30 days: {names[number]} ({number})" for number in report["overdue"]]
+    late += [
+        f"- Has a date on its page, with a year that nothing proves: {names[number]} ({number})"
+        for number in report["unproven"]
+    ]
     counts = {
         "Due, with no page that may be read here": len(report["without_address"]),
         "Due, left for the next run because the time was up": len(report["waiting"]),

@@ -7,7 +7,7 @@ from datetime import date
 
 from update.dates import FIRST, Found, Span, dates_in, spelled, years_in
 from update.names import places_of
-from update.notices import is_called_off, mentioned, names_another, without_harmless
+from update.notices import is_called_off, mentioned, without_harmless
 from update.text import Line
 
 BELOW = 12
@@ -112,14 +112,20 @@ def called_off(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year
     return False
 
 
-def dated_reading(found: Found, fitting: list[Span]) -> Reading:
+def why_nothing(found: Found, dated: bool) -> str:
+    if found.unsure and not found.loose:
+        return "unproven"
+    return "other_year" if dated or found.loose else "date"
+
+
+def dated_reading(found: Found, year: int) -> Reading:
+    fitting = [span for span in found.spans if span.start.year == year]
     seen = frozenset(found.spans) | found.others
     if len(fitting) == 1 and not found.unsure:
         return Reading("found", fitting[0], "", seen)
-    if fitting:
+    if fitting or year in found.loose:
         return Reading("unclear", None, "several_dates", seen)
-    reason = "unproven" if found.unsure else "other_year" if seen else "date"
-    return Reading("not_found", None, reason, seen)
+    return Reading("not_found", None, why_nothing(found, bool(seen)), seen)
 
 
 def of_year(text: str, year: int) -> bool:
@@ -131,15 +137,17 @@ def says_something(text: str, year: int) -> bool:
     return of_year(text, year) and bool(mentioned([text]))
 
 
-def said_elsewhere(lines: list[Line], blocks: dict[int, list[tuple[int, int]]]) -> list[str]:
-    others = [line.text for at, line in enumerate(lines) if line.kind not in {"row", "item"} and at not in blocks]
+def is_about_another(line: Line) -> bool:
+    if line.kind == "row":
+        return " | " in line.text
+    return line.kind == "item" and bool(FIRST.search(spelled(line.text)))
+
+
+def said(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> list[str]:
     in_list = all(lines[at].kind in ALONE for at in blocks)
-    return [text for text in others if not (in_list and names_another(text))]
-
-
-def notices(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> list[str]:
-    ours = [lines[at].text for at in blocks]
-    return [text for text in [*ours, *said_elsewhere(lines, blocks)] if says_something(text, year)]
+    ours = [line for at in blocks for line in passage(lines, at)]
+    heard = [line for line in lines if line in ours or not (in_list and is_about_another(line))]
+    return [line.text for line in heard if says_something(line.text, year)]
 
 
 def named(lines: list[Line], keys: list[str]) -> dict[int, list[tuple[int, int]]]:
@@ -155,16 +163,24 @@ def read(lines: list[Line], keys: list[str], year: int, today: date) -> Reading:
     for at, part in zip(blocks, parts, strict=True):
         found.add(dates_of(part, on_page, today))
         found.unsure = found.unsure or date_above(lines, at, on_page, today)
-    dated = dated_reading(found, [span for span in found.spans if span.start.year == year])
-    return with_notices(dated, lines, blocks, year)
+    dated = dated_reading(found, year)
+    facts = [lines[at].text for at in blocks] + sorted(map(str, [*dated.seen, *found.loose, found.unsure]))
+    return with_notices(dated, lines, blocks, year, facts)
 
 
-def with_notices(dated: Reading, lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> Reading:
-    said = notices(lines, blocks, year) if dated.reason != "other_year" else []
-    texts = [*(lines[at].text for at in blocks), *said]
-    digest = hashlib.sha256("\n".join(texts).encode()).hexdigest()[:12]
+def is_long_gone(dated: Reading, year: int) -> bool:
+    return bool(dated.seen) and max(span.end.year for span in dated.seen) < year - 1
+
+
+def with_notices(
+    dated: Reading, lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int, facts: list[str]
+) -> Reading:
+    heard = said(lines, blocks, year)
+    if is_long_gone(dated, year):
+        heard = [text for text in heard if years_in(text)]
+    digest = hashlib.sha256("\n".join([*facts, *heard]).encode()).hexdigest()[:12]
     if called_off(lines, blocks, year, set(dated.seen)):
         return Reading("cancelled", dated.span, "", dated.seen, digest)
-    if said:
-        return Reading("unclear", dated.span, mentioned(said), dated.seen, digest)
+    if heard:
+        return Reading("unclear", dated.span, mentioned(heard), dated.seen, digest)
     return replace(dated, digest=digest)

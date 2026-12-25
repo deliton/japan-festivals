@@ -72,7 +72,7 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(reading(LIST, "西小学校 ふれあい夏まつり"), ("found", "2027-07-24", ""))
         self.assertEqual(reading(LIST, "南盆おどり大会"), ("unclear", "2027-08-01", "cancelled"))
         self.assertEqual(reading(LIST, "北の盆祭り", place="北広場"), ("cancelled", "2027-08-07", ""))
-        self.assertEqual(reading(LIST, "中央盆おどり"), ("not_found", None, "unproven"))
+        self.assertEqual(reading(LIST, "中央盆おどり"), ("unclear", None, "several_dates"))
         self.assertEqual(reading(LIST, "東神社 秋祭り"), ("not_found", None, "name"))
 
     def test_a_page_for_one_festival(self):

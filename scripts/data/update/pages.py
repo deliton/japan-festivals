@@ -22,6 +22,7 @@ MOST_BYTES = 3_000_000
 NOT_MODIFIED = 304
 GONE = {404, 410}
 HTML = {"text/html", "application/xhtml+xml"}
+ALIASES = {"x-sjis": "cp932", "shift_jis": "cp932", "windows-31j": "cp932", "x-euc-jp": "euc_jp"}
 CHARSET = re.compile(rb"<meta[^>]+charset=[\"']?([\w-]+)", re.IGNORECASE)
 
 
@@ -43,7 +44,7 @@ def html_of(content: bytes, headers: Message) -> str:
     named = CHARSET.search(content[:2048])
     charset = headers.get_content_charset() or (named[1].decode("ascii", "replace") if named else "utf-8")
     try:
-        return content.decode(charset, errors="replace")
+        return content.decode(ALIASES.get(charset.lower(), charset), errors="replace")
     except (LookupError, UnicodeError):
         raise PageError("unknown_charset") from None
 

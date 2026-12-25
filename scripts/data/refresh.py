@@ -47,8 +47,7 @@ def checked_days(calendar: Calendar, today: date) -> dict[int, str]:
 
 
 def doubt_key(item: dict) -> str:
-    what = item.get("reason") or item["kind"]
-    return json.dumps([what, item["url"], item["before"]["year"], item["seen"], item["digests"]])
+    return json.dumps([item["url"], item["before"]["year"], item["seen"], item["digests"]])
 
 
 def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str]) -> list[int]:
@@ -85,6 +84,7 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "held": outcome.held,
         "quiet": outcome.quiet,
         "failed": guards.failed_urls(given["observations"]),
+        "unproven": sorted({item["event"] for item in open_ones if item["reason"] == "unproven"}),
         "without_address": given["without_address"],
         "waiting": given["waiting"],
         "overdue": [event["id"] for event in calendar.events if is_overdue(event, given["looked"], today)],

@@ -20,7 +20,8 @@ if [[ -n "$published" ]]; then
         exit 1
     fi
 fi
-number="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
+number="$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository \
+    --jq 'map(select(.isCrossRepository | not))[0].number // empty')"
 
 if [[ "$NEWS" != "true" || -z "$(git status --porcelain)" ]]; then
     if [[ -n "$number" && "$PARTIAL" == "true" ]]; then
@@ -29,7 +30,8 @@ if [[ "$NEWS" != "true" || -z "$(git status --porcelain)" ]]; then
         gh pr close "$number" --delete-branch --comment "This run read every page that was due and found nothing to change."
     fi
     if [[ "$NEWS" == "true" ]]; then
-        echo "::warning::No date changed by itself, and something is left for a person. See the summary of this run."
+        echo "::error::Nothing to change by itself, and something is left for a person. See the summary of this run." >&2
+        exit 1
     fi
     exit 0
 fi

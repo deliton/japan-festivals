@@ -13,10 +13,12 @@ struct RuleTextTests {
         #expect(japanese.text(rule) == "2年に一度、10月12日")
         #expect(english.text(rule) == "October 12, every 2 years")
         #expect(japanese.warning(Fixture.event(1), rule: rule)?.contains("2年に一度、10月12日に開かれます。") == true)
+        rule.length = 3
+        #expect(japanese.warning(Fixture.event(1), rule: rule)?.contains("10月12日から3日間開かれます。") == true)
         rule = DateRule(kind: "month_only", month: 11)
         rule.everyYears = 2
-        #expect(japanese.habit(rule) == "2年に一度、11月（日にちは未定）")
-        #expect(english.habit(rule) == "November, day not set, every 2 years")
+        #expect(japanese.habit(rule) == "2年に一度、11月")
+        #expect(english.habit(rule) == "November, every 2 years")
         #expect(english.warning(Fixture.event(1), rule: rule)?.contains("November") == false)
     }
 

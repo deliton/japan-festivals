@@ -25,12 +25,13 @@ public struct RuleText: Sendable {
 
     private func habitSentence(_ rule: DateRule) -> String? {
         guard rule.kind != "month_only", habit(rule) != nil, let base = base(rule) else { return nil }
-        let link = rule.kind == "fixed_date" && rule.length > 1 ? "for" : "on"
+        let isStretch = rule.kind == "fixed_date" && rule.length > 1
+        let link = isStretch ? "for" : "on"
         guard rule.everyYears > 1 else {
             return language("例年は\(base)です。", "It is usually held \(link) \(base). ")
         }
         return language(
-            "\(rule.everyYears)年に一度、\(base)に開かれます。",
+            "\(rule.everyYears)年に一度、\(base)\(isStretch ? "" : "に")開かれます。",
             "It is held every \(rule.everyYears) years, \(link) \(base). "
         )
     }
@@ -59,7 +60,7 @@ public struct RuleText: Sendable {
         case "first_horse_day":
             rule.month.map { language("\($0)月の初午の日", "the first Day of the Horse in \(month($0))") }
         case "month_only":
-            rule.month.map { language("\($0)月（日にちは未定）", "\(month($0)), day not set") }
+            rule.month.map { language("\($0)月", month($0)) }
         case "setsubun": language("節分の日", "Setsubun, the day before spring begins")
         default: nil
         }

@@ -12,14 +12,14 @@ function secondsLeftToday(): number {
 
 export async function GET(request: Request, { params }: RouteContext<"/[lang]/map/points">): Promise<Response> {
   const { lang } = await params;
-  const { period, type } = readQuery(Object.fromEntries(new URL(request.url).searchParams));
+  const { period, ...rest } = readQuery(Object.fromEntries(new URL(request.url).searchParams));
   if (!isLang(lang) || !period) {
     return Response.json(
       { error: "period must be weekend, month or all" },
       { status: 400, headers: { "X-Robots-Tag": "noindex" } },
     );
   }
-  const { events } = mapEventsFor({ period, type }, lang, todayInJapan());
+  const { events } = mapEventsFor({ period, ...rest }, lang, todayInJapan());
   const left = secondsLeftToday();
   return Response.json(toFile(events), {
     headers: {

@@ -4,6 +4,7 @@ import { type ReactNode, type RefObject, useState } from "react";
 import type { Lang } from "@/lib/dates";
 import { locate } from "../places/locate";
 import { Icon } from "../ui/icon";
+import ui from "../ui/ui.module.css";
 import { MAP } from "./copy";
 import type { MapEngine } from "./engine";
 import styles from "./map-frame.module.css";
@@ -19,7 +20,7 @@ function Credit({ lang }: { lang: Lang }) {
   );
 }
 
-type Search = "idle" | "busy" | "denied";
+type Search = "idle" | "busy" | "found" | "denied";
 
 function Controls({ engine, lang }: { engine: MapEngine; lang: Lang }) {
   const [search, setSearch] = useState<Search>("idle");
@@ -28,9 +29,9 @@ function Controls({ engine, lang }: { engine: MapEngine; lang: Lang }) {
     setSearch("busy");
     try {
       const spot = await locate();
-      engine.fix("here", { ...spot, data: null });
+      engine.showHere(spot);
       engine.goTo(spot);
-      setSearch("idle");
+      setSearch("found");
     } catch {
       setSearch("denied");
     }
@@ -48,8 +49,9 @@ function Controls({ engine, lang }: { engine: MapEngine; lang: Lang }) {
           <Icon name="locate" />
         </button>
       </div>
-      <p role="status" className={styles.message}>
+      <p role="status" className={search === "found" ? ui.visuallyHidden : styles.message}>
         {search === "busy" && words.locating}
+        {search === "found" && words.found}
         {search === "denied" && words.denied}
       </p>
     </>

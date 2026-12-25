@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SOURCES } from "@/components/sources/copy";
-import { PhotoList } from "@/components/sources/photo-list";
 import { ReferenceList, SourceList } from "@/components/sources/source-list";
 import styles from "@/components/sources/sources.module.css";
 import { Section } from "@/components/ui/section";
 import { TitledPage } from "@/components/ui/titled-page";
-import ui from "@/components/ui/ui.module.css";
 import { isLang } from "@/lib/dates";
 import { pageMetadata } from "../../_data/metadata";
 import { photoCredits, usedSources } from "../../_data/sources";
+import { PhotoSection } from "./photo-section";
 
 export const revalidate = 3600;
 
@@ -24,7 +23,6 @@ export default async function Page({ params }: PageProps<"/[lang]/sources">) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const words = SOURCES[lang];
-  const photos = photoCredits();
   return (
     <TitledPage lang={lang} title={words.title}>
       <p className={styles.text}>{words.credit}</p>
@@ -35,11 +33,7 @@ export default async function Page({ params }: PageProps<"/[lang]/sources">) {
       <Section title={words.positions}>
         <ReferenceList lang={lang} />
       </Section>
-      <Section title={words.photos}>
-        {photos.length > 0 ? <PhotoList photos={photos} lang={lang} /> : <p>{words.noPhotos}</p>}
-        <p className={ui.muted}>{words.photosNote}</p>
-        <p className={ui.muted}>{words.contact}</p>
-      </Section>
+      <PhotoSection lang={lang} found={photoCredits()} />
     </TitledPage>
   );
 }

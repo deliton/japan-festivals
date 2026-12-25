@@ -43,7 +43,7 @@ const SPOKEN = {
     platinum: (count: number) => `${count} Platinum`,
     fireworks: "fireworks",
     confirmed: "some dates confirmed",
-    uncertain: "no date confirmed",
+    uncertain: "every date marked not confirmed",
     holiday: "public holiday",
   },
 };

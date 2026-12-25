@@ -1,10 +1,6 @@
-import { cache } from "react";
-import { areas } from "@/lib/areas";
-import { todayInJapan } from "@/lib/dates";
-import { database } from "@/lib/db";
 import { distanceKm } from "@/lib/geo";
 import type { EventSummary } from "@/lib/types";
-import { dataYear } from "./area-events";
+import { areaCounts, perYear } from "./area-counts";
 import { type Area, buildAreas, prefecturePath } from "./area-tree";
 import type { Prefecture } from "./prefectures";
 
@@ -17,8 +13,8 @@ export interface PrefectureAreas extends Prefecture {
   cities: Area[];
 }
 
-export const prefectures = cache((): PrefectureAreas[] =>
-  areas(database(), dataYear(todayInJapan())).prefectures.map((prefecture) => {
+export const prefectures = perYear((): PrefectureAreas[] =>
+  areaCounts().prefectures.map((prefecture) => {
     const { code, name_ja, name_en, states, municipalities } = prefecture;
     const events = Object.values(states).reduce((sum, count) => sum + count, 0);
     const cities = buildAreas(prefecture, municipalities);
@@ -32,9 +28,12 @@ export function byEvents<Counted extends { events: number; code: string }>(count
 
 export const coveredPrefectures = (): PrefectureAreas[] => byEvents(prefectures().filter(({ events }) => events > 0));
 
-export const everyCity = (): Area[] => prefectures().flatMap(({ cities }) => cities);
+const everyCity = (): Area[] => prefectures().flatMap(({ cities }) => cities);
 
 export const coveredCities = (): Area[] => everyCity().filter(({ events }) => events > 0);
+
+export const coveredWards = (): Area[] =>
+  coveredCities().flatMap(({ wards }) => wards.filter(({ events }) => events > 0));
 
 export const findPrefecture = (slug: string): PrefectureAreas | undefined =>
   prefectures().find(({ path }) => path === `/areas/${slug}`);

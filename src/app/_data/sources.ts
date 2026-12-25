@@ -1,8 +1,7 @@
+import { SUMMARY } from "@/lib/clauses";
 import { all, database, first } from "@/lib/db";
-import { listEvents } from "@/lib/queries";
 import type { EventImage, EventSummary } from "@/lib/types";
 
-const ALL = 100_000;
 const PHOTO = "SELECT 1 FROM event_image JOIN image ON image.id = image_id WHERE event_id = event.id";
 
 export interface SourceRow {
@@ -32,22 +31,36 @@ export function usedSources(): SourceRow[] {
 
 export type Photo = Omit<EventImage, "taken_year" | "caption_ja" | "caption_en"> & { events: EventSummary[] };
 
-export function photoCredits(): Photo[] {
-  const photos = all<Omit<Photo, "events">>(
+export interface PhotoPage {
+  photos: Photo[];
+  page: number;
+  pages: number;
+}
+
+export function photoCredits(page = 1, size = 60): PhotoPage {
+  const rows = all<Omit<Photo, "events"> & { total: number }>(
     database(),
-    `SELECT id, kind, url, width, height, is_cropped, author, source_name, page_url, licence, licence_url, credit_line
-     FROM image WHERE kind <> 'illustration' ORDER BY id`,
+    `SELECT id, kind, url, width, height, is_cropped, author, source_name, page_url, licence, licence_url, credit_line,
+       count(*) OVER () AS total
+     FROM image WHERE kind <> 'illustration' AND EXISTS (SELECT 1 FROM event_image WHERE image_id = image.id)
+     ORDER BY id LIMIT ? OFFSET ?`,
+    [size, (page - 1) * size],
   );
-  const links = all<{ event_id: number; image_id: number }>(
+  const wanted = "SELECT event_id, image_id FROM event_image JOIN json_each(?) ON image_id = value";
+  const ids = [JSON.stringify(rows.map(({ id }) => id))];
+  const links = all<{ event_id: number; image_id: number }>(database(), `${wanted} ORDER BY event_id`, ids);
+  const events = all<EventSummary>(
     database(),
-    "SELECT event_id, image_id FROM event_image ORDER BY event_id",
+    `${SUMMARY} WHERE event.id IN (SELECT event_id FROM (${wanted})) GROUP BY event.id`,
+    ids,
   );
-  const events = new Map(listEvents(database(), {}, ALL).items.map((event) => [event.id, event]));
+  const byId = new Map(events.map((event) => [event.id, event]));
   const byImage = Map.groupBy(links, (link) => link.image_id);
-  return photos.flatMap((photo) => {
-    const shown = (byImage.get(photo.id) ?? []).flatMap(({ event_id }) => events.get(event_id) ?? []);
-    return shown.length > 0 ? [{ ...photo, events: shown }] : [];
-  });
+  const photos = rows.map((photo) => ({
+    ...photo,
+    events: (byImage.get(photo.id) ?? []).flatMap(({ event_id }) => byId.get(event_id) ?? []),
+  }));
+  return { photos, page, pages: Math.ceil((rows[0]?.total ?? 0) / size) };
 }
 
 interface DataFacts {

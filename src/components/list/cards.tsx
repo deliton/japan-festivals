@@ -31,7 +31,7 @@ function FoldRow({ lang, address, today, fold }: Pick<CardsProps, "lang" | "addr
   return (
     <li className={styles.row}>
       <Link
-        href={hrefOf(lang, { ...address, from: date, to: date, undated: false, offset: 0, page: 1 })}
+        href={hrefOf(lang, { ...address, from: date, to: date, undated: undefined, offset: 0, page: 1 })}
         className={styles.fold}
         prefetch={false}
       >

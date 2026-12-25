@@ -1,13 +1,11 @@
 import type { CardEvent } from "@/components/event/types";
-import { isNarrow, type ListAddress, PAGE_SIZE, sortOf } from "@/components/list/address";
-import { areas } from "@/lib/areas";
+import { isNarrow, type ListAddress, PAGE_SIZE, showsUndated, sortOf } from "@/components/list/address";
 import type { Filters } from "@/lib/clauses";
-import { todayInJapan } from "@/lib/dates";
 import { database } from "@/lib/db";
 import { countEvents } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
 import { rankingDay } from "@/lib/request";
-import { dataYear } from "./area-events";
+import { areaCounts, perYear } from "./area-counts";
 
 export interface Fold {
   date: string;
@@ -39,14 +37,14 @@ function pointOf(text: string): { lat: number; lon: number } {
 }
 
 function filtersOf(address: ListAddress, today: string): Filters {
-  const { from, to, type, states, undated, q, scales, platinum, near, radius, prefecture, city } = address;
+  const { from, to, type, states, q, scales, platinum, near, radius, prefecture, city } = address;
   const past = to !== undefined && to < today;
   return {
     from: from ?? (past ? undefined : today),
     to,
     type,
     states: [...states],
-    undated,
+    undated: showsUndated(address, today),
     query: q,
     scales: [...scales],
     platinum,
@@ -76,8 +74,8 @@ export function searchList(address: ListAddress, today: string): Found {
   };
 }
 
-export function coveredAreas(): CoveredPrefecture[] {
-  return areas(database(), dataYear(todayInJapan()))
+export const coveredAreas = perYear((): CoveredPrefecture[] =>
+  areaCounts()
     .prefectures.filter(({ events }) => events > 0)
     .map(({ code, name_ja, name_en, municipalities }) => ({
       code,
@@ -86,5 +84,5 @@ export function coveredAreas(): CoveredPrefecture[] {
       cities: municipalities
         .filter(({ events }) => events > 0)
         .map((city) => ({ code: city.code, name_ja: city.name_ja, name_en: city.name_en })),
-    }));
-}
+    })),
+);

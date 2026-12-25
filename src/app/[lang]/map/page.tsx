@@ -9,6 +9,7 @@ import { TroubleArt } from "@/components/map/trouble-art";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, todayInJapan } from "@/lib/dates";
 import { alternates } from "@/lib/site";
+import { areaNamed } from "../../_data/calendar-scope";
 import { mapEventsFor, shortestPeriod } from "../../_data/map";
 
 export async function generateMetadata({ params, searchParams }: PageProps<"/[lang]/map">): Promise<Metadata> {
@@ -30,8 +31,10 @@ export default async function Page({ params, searchParams }: PageProps<"/[lang]/
   if (!isLang(lang)) notFound();
   const values = await searchParams;
   const today = todayInJapan();
-  const { period, type } = readQuery(values);
-  const query: MapQuery = { period: period ?? shortestPeriod(type, today), type };
+  const asked = readQuery(values);
+  const area = asked.area ? areaNamed(asked.area) : undefined;
+  if (area === null) notFound();
+  const query: MapQuery = { ...asked, period: asked.period ?? shortestPeriod(asked, today) };
   const trial = process.env.NEXT_PUBLIC_PREVIEW === "1" ? oneOf(TRIALS, values.map) : undefined;
   return (
     <div className={ui.page}>
@@ -43,7 +46,7 @@ export default async function Page({ params, searchParams }: PageProps<"/[lang]/
         art={<TroubleArt />}
       >
         <h1>{MAP[lang].title}</h1>
-        <Filters lang={lang} query={query} />
+        <Filters lang={lang} query={query} area={area} />
       </MapExplorer>
     </div>
   );

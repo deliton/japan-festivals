@@ -81,9 +81,20 @@ export function countYear(spans: readonly Span[], year: string): { month: string
 }
 
 export function calendarRange(spans: readonly Span[], today: string): { first: string; last: string } {
-  const first = today.slice(0, 7);
-  const months = spans.map((span) => span.end_date?.slice(0, 7) ?? undatedMonth(span) ?? first);
-  return { first, last: months.reduce(later, first) };
+  const current = today.slice(0, 7);
+  const months = spans
+    .flatMap((span) => [span.start_date?.slice(0, 7) ?? undatedMonth(span), span.end_date?.slice(0, 7)])
+    .filter((month) => typeof month === "string");
+  return { first: months.reduce(earlier, current), last: months.reduce(later, current) };
+}
+
+export function monthsWithEvents(spans: readonly Span[], today: string): string[] {
+  const { first, last } = calendarRange(spans, today);
+  const months: string[] = [];
+  for (let month = first; month <= last; month = addMonths(month, 1)) {
+    if (spansOfMonth(spans, month).length > 0) months.push(month);
+  }
+  return months;
 }
 
 export function openingMonth(spans: readonly Span[], today: string): string {
@@ -97,7 +108,8 @@ export function openingMonth(spans: readonly Span[], today: string): string {
 }
 
 export function defaultDay(days: ReadonlyMap<string, DayCount>, month: string, today: string): string | null {
-  const open = [...days.keys()].filter((day) => day.startsWith(month) && day >= today);
+  const since = month < today.slice(0, 7) ? month : today;
+  const open = [...days.keys()].filter((day) => day.startsWith(month) && day >= since);
   return open.length > 0 ? open.reduce(earlier) : null;
 }
 
@@ -114,4 +126,15 @@ export function neighbours(
     previous: past.length > 0 ? past.reduce(later) : null,
     next: after.length > 0 ? after.reduce(earlier) : null,
   };
+}
+
+export function rowsToShow<Row extends { km: number | null }>(
+  ranked: readonly Row[],
+  scope: Scope,
+  most: number,
+): { shown: Row[]; rest: number } {
+  const isFar = ({ km }: Row) => scope.kind === "near" && (km === null || km > scope.radiusKm);
+  const listed = ranked.filter((row) => !isFar(row));
+  const first = new Set(listed.slice(0, most));
+  return { shown: ranked.filter((row) => first.has(row) || isFar(row)), rest: listed.length - first.size };
 }

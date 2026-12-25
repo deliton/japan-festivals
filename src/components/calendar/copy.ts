@@ -36,7 +36,7 @@ interface CalendarWords {
   cancelled: (count: number) => string;
   noDay: string;
   noDate: string;
-  onlyOne: (month: string) => string;
+  onlyOne: (month: string, area: string | null) => string;
   notConfirmed: string;
   noneThatDay: string;
   nextIs: (day: string, count: string) => string;
@@ -72,7 +72,7 @@ export const CALENDAR: Record<Lang, CalendarWords> = {
     cancelled: (count) => `中止${count}件`,
     noDay: "この月に、これからの予定はありません。",
     noDate: "日にちの決まった予定は、まだありません。",
-    onlyOne: (month) => `${month}の予定は、この1件だけです。`,
+    onlyOne: (month, area) => `${area ? `${area}の` : ""}${month}の予定は、この1件だけです。`,
     notConfirmed: "日程は未確認です。",
     noneThatDay: "この日の予定はありません。",
     nextIs: (day, count) => `次は${day}で、${count}あります。`,
@@ -106,7 +106,7 @@ export const CALENDAR: Record<Lang, CalendarWords> = {
     cancelled: (count) => `${count} cancelled`,
     noDay: "Nothing more is listed for this month.",
     noDate: "No event has a set day yet.",
-    onlyOne: (month) => `This is the only event listed for ${month}.`,
+    onlyOne: (month, area) => `This is the only event listed ${area ? `in ${area} ` : ""}for ${month}.`,
     notConfirmed: "Its date is not confirmed.",
     noneThatDay: "Nothing is listed on this day.",
     nextIs: (day, count) => `Next is ${day}, with ${count}.`,

@@ -16,6 +16,7 @@ export interface Listing {
   title: string;
   events: readonly MapEvent[];
   total: number;
+  more: string | null;
 }
 
 interface RowProps {
@@ -60,11 +61,12 @@ interface Props extends Pick<RowProps, "lang" | "places" | "ready" | "onShow"> {
   chosen: readonly MapPoint[];
   empty: ReactNode;
   unmapped: number;
+  listHref: string;
 }
 
-export function Results({ listing, lang, places, ready, chosen, onShow, empty, unmapped }: Props) {
+export function Results({ listing, lang, places, ready, chosen, onShow, empty, unmapped, listHref }: Props) {
   const words = MAP[lang];
-  const { title, events, total } = listing;
+  const { title, events, total, more } = listing;
   return (
     <section id="results" tabIndex={-1} aria-labelledby="results-title" className={styles.results}>
       <div className={styles.head} aria-live="polite">
@@ -86,9 +88,9 @@ export function Results({ listing, lang, places, ready, chosen, onShow, empty, u
               onShow={onShow}
             />
           ))}
-          {total > events.length && (
+          {more && (
             <li className={styles.more}>
-              <Link href={`/${lang}/list`}>{words.more(total - events.length)}</Link>
+              <Link href={listHref}>{more}</Link>
             </li>
           )}
           {unmapped > 0 && <li className={ui.muted}>{words.unmapped(unmapped)}</li>}

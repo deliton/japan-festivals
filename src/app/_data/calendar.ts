@@ -18,6 +18,7 @@ import {
   nearest,
   neighbours,
   openingMonth,
+  rowsToShow,
   type Scope,
   type Span,
   spansOfMonth,
@@ -41,17 +42,17 @@ function eventRows(filters: Filters, scope: Scope, day: string): RankedEvents {
       const km = nearest(event, points);
       return { event, km, value: score(event, day, km === null ? [] : [km]) };
     })
-    .toSorted((a, b) => b.value - a.value || a.event.id - b.event.id)
-    .slice(0, ROWS)
-    .map(({ event, km }): CardEvent => ({ ...event, distance_km: km }));
+    .toSorted((a, b) => b.value - a.value || a.event.id - b.event.id);
+  const { shown, rest } = rowsToShow(ranked, scope, ROWS);
+  const events = shown.map(({ event, km }): CardEvent => ({ ...event, distance_km: km }));
   const cancelled = inside.filter((event) => event.state === "cancelled").length;
-  return { events: ranked, total: inside.length - cancelled, cancelled };
+  return { events, total: inside.length - cancelled, cancelled, rest };
 }
 
 function openDay(spans: readonly Span[], day: string, scope: Scope, today: string): ChosenDay {
   return {
     date: day,
-    ...neighbours(spans, day, `${today.slice(0, 7)}-01`),
+    ...neighbours(spans, day, `${calendarRange(everySpan(), today).first}-01`),
     ...eventRows({ from: day, to: day, undated: false }, scope, day),
   };
 }

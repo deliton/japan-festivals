@@ -76,7 +76,7 @@ function Fields({ address, today, areas, ...field }: FieldProps & Pick<Props, "a
       <ScaleField {...field} />
       <StateField {...field} />
       <input type="hidden" name="sort" value={sortOf(wanted)} />
-      {!wanted.undated && <input type="hidden" name="undated" value="0" />}
+      {wanted.undated === false && <input type="hidden" name="undated" value="0" />}
     </>
   );
 }

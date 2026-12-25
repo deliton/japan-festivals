@@ -56,12 +56,11 @@ function Row({ event, lang }: { event: CardEvent; lang: Lang }) {
 interface Props {
   lang: Lang;
   events: readonly CardEvent[];
-  total: number;
+  rest: number;
   moreHref: string;
 }
 
-export function EventRows({ lang, events, total, moreHref }: Props) {
-  const rest = total - events.length;
+export function EventRows({ lang, events, rest, moreHref }: Props) {
   return (
     <>
       <ul className={styles.rows}>

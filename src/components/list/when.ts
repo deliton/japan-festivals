@@ -22,6 +22,12 @@ export function rangeOf(when: (typeof PRESETS)[number], today: string): Range {
   return { from: undefined, to: undefined };
 }
 
+export function coversMonth({ from, to }: Range): boolean {
+  if (!from || !to) return true;
+  const first = from.endsWith("-01") ? from : addDays(monthEnd(from), 1);
+  return monthEnd(first) <= to;
+}
+
 export function whenOf({ from, to }: Range, today: string): When {
   const same = PRESETS.find((when) => {
     const range = rangeOf(when, today);

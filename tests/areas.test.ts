@@ -1,7 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { buildAreas, type Municipality, slugOf } from "@/app/_data/area-tree";
 import { dataYear, eventsIn } from "@/app/_data/area-events";
-import { areaSteps, coveredPrefectures, findArea, nearbyAreas, prefectures } from "@/app/_data/areas";
+import {
+  areaSteps,
+  coveredCities,
+  coveredPrefectures,
+  coveredWards,
+  findArea,
+  nearbyAreas,
+  prefectures,
+} from "@/app/_data/areas";
+import { coveredAreas } from "@/app/_data/list";
 import { PREFECTURES } from "@/app/_data/prefectures";
 import { sitePages } from "@/app/_data/site-pages";
 import { photoCredits, usedSources } from "@/app/_data/sources";
@@ -73,6 +82,13 @@ describe("areas in the open data", () => {
     expect(findArea({ prefecture: "hyogo", city: "kobe", ward: "nowhere" })).toBeNull();
   });
 
+  it("reads the counts once and builds only covered pages", () => {
+    expect(prefectures()).toBe(prefectures());
+    expect(coveredAreas()).toBe(coveredAreas());
+    expect(coveredAreas().flatMap(({ cities }) => cities).length).toBe(coveredCities().length + coveredWards().length);
+    expect(coveredWards().every(({ path, events }) => events > 0 && path.startsWith("/areas/hyogo/kobe/"))).toBe(true);
+  });
+
   it("leads from the prefecture through the city to the ward", () => {
     expect(stepsTo("28108", "28100")).toEqual([
       ["兵庫県", "/areas/hyogo"],
@@ -122,7 +138,17 @@ it("lists only addresses with something on them in the sitemap", () => {
   expect(paths).not.toContain("/calendar/2027-03");
 });
 
+it("shows the photos in pages without losing one", () => {
+  const { photos } = photoCredits();
+  const single = photos.map((_, index) => photoCredits(index + 1, 1));
+  expect(single.map(({ pages }) => pages)).toEqual(photos.map(() => photos.length));
+  expect(single.flatMap((found) => found.photos.map(({ id }) => id))).toEqual(photos.map(({ id }) => id));
+  expect(photoCredits(photos.length + 1, 1)).toMatchObject({ photos: [], pages: 0 });
+});
+
 it("credits every source and photo", () => {
   expect(usedSources()).toMatchObject([{ id: "kobe-city", site: "https://www.city.kobe.lg.jp/", terms: "CC-BY-4.0" }]);
-  expect(photoCredits().every(({ author, licence, events }) => author && licence && events.length > 0)).toBe(true);
+  const { photos, pages } = photoCredits();
+  expect(pages).toBe(1);
+  expect(photos.every(({ author, licence, events }) => author && licence && events.length > 0)).toBe(true);
 });

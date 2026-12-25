@@ -9,6 +9,7 @@ import { CLUSTER_PROPERTIES, leaves } from "./markers";
 import type { MapPoint } from "./points";
 
 export const BASE = "base";
+export const HERE = "here";
 const EVENTS = "events";
 export const PLATINUM = "platinum";
 export const POINT_SOURCES = [EVENTS, PLATINUM] as const;
@@ -25,6 +26,7 @@ const LIGHT = {
   rail: "#aeb8cc",
   green: "#edf3ee",
   text: "#4a5369",
+  here: "#141b2e",
 };
 
 const DARK: typeof LIGHT = {
@@ -34,6 +36,7 @@ const DARK: typeof LIGHT = {
   rail: "#4a5678",
   green: "#22323f",
   text: "#aeb8cc",
+  here: "#f2f5f9",
 };
 
 type Colours = typeof LIGHT;
@@ -190,9 +193,32 @@ function carriers(): LayerSpecification[] {
   }));
 }
 
+function around({ here }: Colours): LayerSpecification {
+  return {
+    id: "around-here",
+    type: "circle",
+    source: HERE,
+    paint: {
+      "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 9.5, 8, 17, 1448],
+      "circle-color": here,
+      "circle-opacity": 0.16,
+      "circle-stroke-color": here,
+      "circle-stroke-opacity": 0.6,
+      "circle-stroke-width": 1.5,
+    },
+  };
+}
+
 export function layersOf(dark: boolean, lang: Lang): LayerSpecification[] {
   const colours = dark ? DARK : LIGHT;
-  return [...ground(colours), ...borders(colours), ...roads(colours), ...names(colours, lang), ...carriers()];
+  return [
+    ...ground(colours),
+    ...borders(colours),
+    ...roads(colours),
+    ...names(colours, lang),
+    around(colours),
+    ...carriers(),
+  ];
 }
 
 export const dataFor = (source: string, points: readonly MapPoint[]) =>
@@ -213,6 +239,7 @@ export function mapStyle(dark: boolean, lang: Lang, points: readonly MapPoint[],
     glyphs: GLYPHS,
     sources: {
       [BASE]: { type: "vector", url: tiles },
+      [HERE]: { type: "geojson", data: { type: "FeatureCollection", features: [] } },
       [EVENTS]: clustered(EVENTS),
       [PLATINUM]: clustered(PLATINUM),
     },

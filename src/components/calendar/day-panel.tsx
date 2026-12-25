@@ -8,6 +8,7 @@ import styles from "./calendar.module.css";
 import { CALENDAR, dayTitle, monthName } from "./copy";
 import { EventRows } from "./event-rows";
 import rows from "./event-rows.module.css";
+import type { LegendScope } from "./legend";
 import { Pending } from "./pending";
 import type { CalendarMonth, ChosenDay, DayCount } from "./types";
 
@@ -68,19 +69,16 @@ function OpenNext({
   );
 }
 
-function DayEvents({
-  lang,
-  calendar,
-  chosen,
-  addresses,
-}: {
+interface PanelProps {
   lang: Lang;
   calendar: CalendarMonth;
-  chosen: ChosenDay;
+  scope: LegendScope;
   addresses: Addresses;
-}) {
+}
+
+function DayEvents({ lang, calendar, chosen, scope, addresses }: PanelProps & { chosen: ChosenDay }) {
   const words = CALENDAR[lang];
-  const [only] = calendar.total === 1 ? chosen.events : [];
+  const [only] = calendar.total === 1 && scope.kind !== "near" ? chosen.events : [];
   return (
     <>
       {chosen.total === 0 && (
@@ -90,14 +88,15 @@ function DayEvents({
       )}
       {chosen.total === 1 && only && (
         <p>
-          {words.onlyOne(monthName(calendar.month, lang))} {only.state === "uncertain" && words.notConfirmed}
+          {words.onlyOne(monthName(calendar.month, lang), scope.kind === "area" ? scope.name : null)}{" "}
+          {only.state === "uncertain" && words.notConfirmed}
         </p>
       )}
       {chosen.events.length > 0 && (
         <EventRows
           lang={lang}
           events={chosen.events}
-          total={chosen.total + chosen.cancelled}
+          rest={chosen.rest}
           moreHref={addresses.list(chosen.date, chosen.date)}
         />
       )}
@@ -142,7 +141,8 @@ function NoDay({ lang, calendar, addresses }: { lang: Lang; calendar: CalendarMo
   );
 }
 
-export function DayPanel({ lang, calendar, addresses }: { lang: Lang; calendar: CalendarMonth; addresses: Addresses }) {
+export function DayPanel(props: PanelProps) {
+  const { lang, calendar, addresses } = props;
   const { chosen } = calendar;
   return (
     <section className={styles.day} aria-label={chosen ? dayTitle(chosen.date, lang) : monthName(calendar.month, lang)}>
@@ -150,7 +150,7 @@ export function DayPanel({ lang, calendar, addresses }: { lang: Lang; calendar: 
         <>
           <DayHead lang={lang} chosen={chosen} addresses={addresses} />
           <div className={styles.dayEvents}>
-            <DayEvents lang={lang} calendar={calendar} chosen={chosen} addresses={addresses} />
+            <DayEvents {...props} chosen={chosen} />
           </div>
         </>
       ) : (

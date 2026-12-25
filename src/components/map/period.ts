@@ -1,4 +1,5 @@
 import { thisWeekend } from "@/components/event/when";
+import type { Lang } from "@/lib/dates";
 import { TYPES, type EventType } from "@/lib/types";
 
 export const PERIODS = ["weekend", "month", "all"] as const;
@@ -10,7 +11,10 @@ export type Trial = (typeof TRIALS)[number];
 export interface MapQuery {
   period: Period;
   type?: EventType | undefined;
+  area?: string | undefined;
 }
+
+const AREA = /^(\d{2}|\d{5})$/;
 
 export function oneOf<Value extends string>(allowed: readonly Value[], text: unknown): Value | undefined {
   return allowed.find((value) => value === text);
@@ -18,16 +22,22 @@ export function oneOf<Value extends string>(allowed: readonly Value[], text: unk
 
 export function readQuery(values: Record<string, unknown>): Partial<MapQuery> {
   const period = oneOf(PERIODS, values.period);
-  return { ...(period && { period }), type: oneOf(TYPES, values.type) };
+  const area = [values.city, values.prefecture].find(
+    (code): code is string => typeof code === "string" && AREA.test(code),
+  );
+  return { ...(period && { period }), type: oneOf(TYPES, values.type), ...(area && { area }) };
 }
 
-export function searchOf({ period, type }: Partial<MapQuery>): string {
-  const search = new URLSearchParams();
-  if (period) search.set("period", period);
-  if (type) search.set("type", type);
-  const text = search.toString();
-  return text ? `?${text}` : "";
+function searchWith(period: Record<string, string | undefined>, { type, area }: Partial<MapQuery>): string {
+  const values = { ...period, type, [area?.length === 2 ? "prefecture" : "city"]: area };
+  const given = Object.entries(values).filter((entry): entry is [string, string] => Boolean(entry[1]));
+  return given.length > 0 ? `?${new URLSearchParams(given).toString()}` : "";
 }
+
+export const searchOf = (query: Partial<MapQuery>): string => searchWith({ period: query.period }, query);
+
+export const listAddress = (lang: Lang, query: MapQuery): string =>
+  `/${lang}/list${searchWith({ when: query.period === "all" ? undefined : query.period }, query)}`;
 
 function monthEnd(today: string): string {
   return new Date(Date.UTC(Number(today.slice(0, 4)), Number(today.slice(5, 7)), 0)).toISOString().slice(0, 10);

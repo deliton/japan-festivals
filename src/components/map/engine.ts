@@ -12,7 +12,7 @@ import type { Lang } from "@/lib/dates";
 import { type MarkerData, markerOf } from "./markers";
 import type { MapPoint } from "./points";
 import { type MapTrouble, type Signal, signalOf } from "./status";
-import { BASE, CLOSEST, dataFor, layersOf, mapStyle, PLATINUM, POINT_SOURCES } from "./style";
+import { BASE, CLOSEST, dataFor, HERE, layersOf, mapStyle, PLATINUM, POINT_SOURCES } from "./style";
 import { type Box, boxOf } from "./view";
 
 setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).href);
@@ -28,7 +28,7 @@ const DEPTH = { cluster: "1", pin: "2", platinum: "3", chosen: "4" };
 export interface PlacedMarker {
   key: string;
   element: HTMLElement;
-  data: MarkerData | null;
+  data: MarkerData;
 }
 
 export interface EngineOptions {
@@ -45,21 +45,19 @@ export interface EngineOptions {
   onArea: (area: Box) => void;
 }
 
-function depthOf(data: MarkerData | null): string {
-  if (!data || data.key === "chosen") return DEPTH.chosen;
+function depthOf(data: MarkerData): string {
+  if (data.key === "chosen") return DEPTH.chosen;
   return data.platinum ? DEPTH.platinum : DEPTH[data.kind];
 }
 
-function sameMarker(old: MarkerData | null, now: MarkerData | null | undefined): boolean {
-  if (!old || !now) return old === now;
-  return old.count === now.count && old.lon === now.lon && old.lat === now.lat;
-}
+const sameMarker = (old: MarkerData, now: MarkerData | undefined): boolean =>
+  old.count === now?.count && old.lon === now.lon && old.lat === now.lat;
 
 export class MapEngine {
   #map: MapLibre;
   #options: EngineOptions;
-  #placed = new Map<string, { marker: Marker; data: MarkerData | null }>();
-  #fixed = new Map<string, { lon: number; lat: number; data: MarkerData | null }>();
+  #placed = new Map<string, { marker: Marker; data: MarkerData }>();
+  #chosen: MarkerData | null = null;
   #points: readonly MapPoint[];
   #start: Box;
   #dark: boolean;
@@ -109,15 +107,15 @@ export class MapEngine {
     });
   }
 
-  #visible(): Map<string, { lon: number; lat: number; data: MarkerData | null }> | null {
-    const found = new Map(this.#fixed);
+  #visible(): Map<string, MarkerData> | null {
+    const found = new Map(this.#chosen && [["chosen", this.#chosen]]);
     const bounds = this.#map.getBounds();
     for (const source of POINT_SOURCES) {
       if (!this.#map.getSource(source) || !this.#map.isSourceLoaded(source)) return null;
       for (const { properties, geometry } of this.#map.querySourceFeatures(source)) {
         if (geometry.type !== "Point") continue;
         const data = markerOf(properties, geometry.coordinates, source, source === PLATINUM);
-        if (bounds.contains([data.lon, data.lat])) found.set(data.key, { lon: data.lon, lat: data.lat, data });
+        if (bounds.contains([data.lon, data.lat])) found.set(data.key, data);
       }
     }
     return found;
@@ -128,16 +126,16 @@ export class MapEngine {
     if (!found) return;
     let changed = false;
     for (const [key, { marker, data }] of this.#placed) {
-      if (sameMarker(data, found.get(key)?.data)) continue;
+      if (sameMarker(data, found.get(key))) continue;
       marker.remove();
       this.#placed.delete(key);
       changed = true;
     }
-    for (const [key, { lon, lat, data }] of found) {
+    for (const [key, data] of found) {
       if (this.#placed.has(key)) continue;
       const element = document.createElement("div");
       element.style.zIndex = depthOf(data);
-      this.#placed.set(key, { marker: new Marker({ element }).setLngLat([lon, lat]).addTo(this.#map), data });
+      this.#placed.set(key, { marker: new Marker({ element }).setLngLat([data.lon, data.lat]).addTo(this.#map), data });
       changed = true;
     }
     if (changed) this.#publish();
@@ -191,11 +189,14 @@ export class MapEngine {
     }
   }
 
-  fix(key: string, spot: { lon: number; lat: number; data: MarkerData | null } | null) {
-    this.#placed.get(key)?.marker.remove();
-    this.#placed.delete(key);
-    if (spot) this.#fixed.set(key, spot);
-    else this.#fixed.delete(key);
+  showHere({ lon, lat }: { lon: number; lat: number }) {
+    void this.#map.getSource<GeoJSONSource>(HERE)?.setData({ type: "Point", coordinates: [lon, lat] });
+  }
+
+  choose(data: MarkerData | null) {
+    this.#placed.get("chosen")?.marker.remove();
+    this.#placed.delete("chosen");
+    this.#chosen = data;
     this.#publish();
     this.#map.triggerRepaint();
   }

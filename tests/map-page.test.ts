@@ -1,6 +1,9 @@
 import { describe, expect, test } from "vitest";
+import { countList } from "@/app/_data/list";
+import { mapEventsFor } from "@/app/_data/map";
+import { readAddress } from "@/components/list/address";
 import { chosenMarker, countLabel, covers, labelOf, leaves, markerOf, ringOf, sizeOf } from "@/components/map/markers";
-import { rangeOf, readQuery, searchOf } from "@/components/map/period";
+import { listAddress, rangeOf, readQuery, searchOf } from "@/components/map/period";
 import { fromFile, isApproximate, type MapPoint, toFile } from "@/components/map/points";
 import { boxOf, inBox, nearestPlace, startBox } from "@/components/map/view";
 
@@ -29,11 +32,49 @@ describe("the address of the map", () => {
     expect(searchOf({})).toBe("");
   });
 
+  test("reads a city or a prefecture, and keeps it in every link", () => {
+    expect(readQuery({ period: "all", city: "28100" })).toMatchObject({ area: "28100" });
+    expect(readQuery({ city: "28" }).area).toBe("28");
+    expect(readQuery({ prefecture: "28" }).area).toBe("28");
+    expect(readQuery({ city: "kobe" }).area).toBeUndefined();
+    expect(searchOf({ period: "all", area: "28100" })).toBe("?period=all&city=28100");
+    expect(listAddress("ja", { period: "month", type: "fireworks", area: "28" })).toBe(
+      "/ja/list?when=month&type=fireworks&prefecture=28",
+    );
+    expect(listAddress("en", { period: "all" })).toBe("/en/list");
+  });
+
   test("a month ends on its last day, and the weekend on Sunday", () => {
     expect(rangeOf("month", "2027-02-10")).toEqual({ from: "2027-02-10", to: "2027-02-28" });
     expect(rangeOf("month", "2027-12-31")).toEqual({ from: "2027-12-31", to: "2027-12-31" });
     expect(rangeOf("weekend", "2026-12-25")).toEqual({ from: "2026-12-26", to: "2026-12-27" });
     expect(rangeOf("all", "2026-12-25")).toEqual({ from: "2026-12-25" });
+  });
+});
+
+describe("the events of the map", () => {
+  const TODAY = "2027-07-01";
+
+  test("are only those of the area, a city with its wards", () => {
+    const all = mapEventsFor({ period: "all" }, "ja", TODAY);
+    const tarumi = mapEventsFor({ period: "all", area: "28108" }, "ja", TODAY);
+    expect(tarumi.total).toBeGreaterThan(0);
+    expect(tarumi.total).toBeLessThan(all.total);
+    expect(mapEventsFor({ period: "all", area: "28100" }, "ja", TODAY).total).toBe(all.total);
+    expect(mapEventsFor({ period: "all", area: "28" }, "ja", TODAY).total).toBe(all.total);
+    expect(mapEventsFor({ period: "all", area: "13" }, "ja", TODAY).total).toBe(0);
+  });
+
+  test.each([
+    { period: "all" },
+    { period: "month" },
+    { period: "all", type: "fireworks" },
+    { period: "all", area: "28106" },
+  ] as const)("the link to the list opens the number it says for %j", (query) => {
+    const { events, rest } = mapEventsFor(query, "ja", TODAY, 1);
+    const { searchParams } = new URL(listAddress("ja", query), "http://x");
+    const { address } = readAddress(Object.fromEntries(searchParams), TODAY);
+    expect(rest).toBe(Math.max(0, countList(address, TODAY) - events.length));
   });
 });
 

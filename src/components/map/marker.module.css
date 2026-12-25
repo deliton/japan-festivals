@@ -107,13 +107,3 @@ circle.fireworks {
   line-height: 1.375rem;
   text-align: center;
 }
-
-.here {
-  display: block;
-  width: 1.125rem;
-  height: 1.125rem;
-  border: 3px solid #ffffff;
-  border-radius: 50%;
-  background: #141b2e;
-  box-shadow: 0 0 0 2px #141b2e;
-}

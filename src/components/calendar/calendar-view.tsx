@@ -25,7 +25,12 @@ function addressesOf({ lang, calendar: { month }, query, scope, onMonthPage }: P
     day: (day) => calendarHref(lang, onMonthPage || !day.startsWith(month) ? day.slice(0, 7) : null, query, day),
     month: (item) => calendarHref(lang, item, query),
     list: (from, to, state) =>
-      listHref(lang, query, [["from", from], ["to", to], ...(state ? [["state", state] as const] : [])]),
+      listHref(lang, query, [
+        ["from", from],
+        ["to", to],
+        ...(from === to ? [["undated", "0"] as const] : []),
+        ...(state ? [["state", state] as const] : []),
+      ]),
     everywhere: scope.kind === "near" ? calendarHref(lang, month, []) : null,
   };
 }
@@ -74,7 +79,7 @@ function Undated({ lang, calendar, addresses }: { lang: Lang; calendar: Calendar
       <EventRows
         lang={lang}
         events={undated.events}
-        total={undated.total}
+        rest={undated.rest}
         moreHref={addresses.list(`${month}-01`, every.at(-1) ?? month, "month_only")}
       />
     </details>
@@ -99,7 +104,7 @@ export function CalendarView(props: Props) {
         </div>
         <Undated lang={lang} calendar={calendar} addresses={addresses} />
       </div>
-      <DayPanel lang={lang} calendar={calendar} addresses={addresses} />
+      <DayPanel lang={lang} calendar={calendar} scope={scope} addresses={addresses} />
     </div>
   );
 }

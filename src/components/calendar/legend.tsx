@@ -20,7 +20,7 @@ const ENTRIES: readonly { ja: string; en: string; sign: ReactNode }[] = [
   { ja: "30件以上", en: "30 events or more", sign: <Lantern total={30} uncertain={0} /> },
   {
     ja: "輪郭だけ：その日はすべて日程未確認",
-    en: "Outline only: no date that day is confirmed",
+    en: "Outline only: every date that day is marked “Date not confirmed”",
     sign: <Lantern total={1} uncertain={1} />,
   },
   {

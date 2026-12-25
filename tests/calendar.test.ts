@@ -1,5 +1,8 @@
 import { describe, expect, test } from "vitest";
-import { areaOf, pointsOf } from "@/app/_data/calendar-scope";
+import { calendarMonth, openMonths } from "@/app/_data/calendar";
+import { areaOf, chosenScope, pointsOf } from "@/app/_data/calendar-scope";
+import { everySpan } from "@/app/_data/days";
+import { countList } from "@/app/_data/list";
 import {
   addMonths,
   calendarRange,
@@ -8,12 +11,16 @@ import {
   defaultDay,
   inScope,
   monthBounds,
+  monthsWithEvents,
   neighbours,
   openingMonth,
+  rowsToShow,
   type Scope,
   type Span,
 } from "@/app/_data/spans";
+import { listHref } from "@/components/calendar/links";
 import { lanternHeight } from "@/components/calendar/year-bar";
+import { readAddress } from "@/components/list/address";
 
 const span = (start: string | null, end = start, rest: Partial<Span> = {}): Span => ({
   start_date: start,
@@ -129,7 +136,12 @@ describe("months", () => {
     expect(totals).toEqual([1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]);
   });
 
-  test("the range goes from this month to the last month with data", () => {
+  test("the range goes from the first to the last month with data, and always holds this month", () => {
+    expect(calendarRange([span("2026-09-30", "2026-10-02")], "2026-12-25")).toEqual({
+      first: "2026-09",
+      last: "2026-12",
+    });
+
     expect(calendarRange([span("2027-08-29"), span(null)], "2026-12-25")).toEqual({
       first: "2026-12",
       last: "2027-10",
@@ -146,6 +158,51 @@ describe("months", () => {
   });
 });
 
+describe("months that are over", () => {
+  const AFTER = "2027-12-05";
+
+  test("still open when they have data, and the sitemap names only months that open", () => {
+    const months = monthsWithEvents(everySpan(), AFTER);
+    expect(months).toEqual(expect.arrayContaining(["2027-01", "2027-10"]));
+    expect(months).not.toContain("2027-03");
+    expect(months.every(openMonths(AFTER))).toBe(true);
+    expect(["2026-12", "2028-01", "2027-13"].some(openMonths(AFTER))).toBe(false);
+  });
+
+  test("open on their first day with events", () => {
+    const { chosen } = calendarMonth("2027-08", { scope: { kind: "all" }, query: [] }, {}, AFTER);
+    expect(chosen?.date.slice(0, 7)).toBe("2027-08");
+    expect(chosen?.total).toBeGreaterThan(0);
+  });
+});
+
+describe("the rows of a day", () => {
+  const rows = [{ km: 300 }, { km: 2 }, { km: 5 }, { km: null }, { km: 24 }];
+
+  test("near a place, Platinum from far away is always shown and never counted as more", () => {
+    expect(rowsToShow(rows, near(25), 2)).toEqual({
+      shown: [{ km: 300 }, { km: 2 }, { km: 5 }, { km: null }],
+      rest: 1,
+    });
+    expect(rowsToShow(rows, { kind: "all" }, 2)).toEqual({ shown: rows.slice(0, 2), rest: 3 });
+    expect(rowsToShow([], near(25), 2)).toEqual({ shown: [], rest: 0 });
+  });
+
+  test.each([{ near: "34.65,135.15" }, { near: "34.65,135.15", radius_km: "3" }, { city: "28106" }, {}])(
+    "the list opens with the shown and the remaining events for %j",
+    (params) => {
+      const chosen = chosenScope(params);
+      const day = "2027-10-10";
+      const shown = chosen && calendarMonth("2027-10", chosen, { ...params, day }, "2026-12-25").chosen;
+      const dates = [["from", day] as const, ["to", day] as const, ["undated", "0"] as const];
+      const { searchParams } = new URL(listHref("ja", chosen?.query ?? [], dates), "http://x");
+      expect(searchParams.get("radius_km")).toBe("near" in params ? (params.radius_km ?? "25") : null);
+      const { address } = readAddress(Object.fromEntries(searchParams), "2026-12-25");
+      expect(countList(address, "2026-12-25")).toBe((shown?.events.length ?? 0) + (shown?.rest ?? 0));
+    },
+  );
+});
+
 describe("the chosen day", () => {
   const spans = [span("2027-10-02"), span("2027-10-09", "2027-10-11"), span("2027-11-03")];
   const days = countSpans(spans, "2027-10-01", "2027-10-31");
@@ -155,6 +212,10 @@ describe("the chosen day", () => {
     expect(defaultDay(days, "2027-10", "2027-10-03")).toBe("2027-10-09");
     expect(defaultDay(days, "2027-10", "2027-08-01")).toBe("2027-10-02");
     expect(defaultDay(days, "2027-10", "2027-10-12")).toBeNull();
+  });
+
+  test("in a month that is over is its first day with events", () => {
+    expect(defaultDay(days, "2027-10", "2027-11-01")).toBe("2027-10-02");
   });
 
   test("has a previous and a next day with events, across months and never before the range", () => {

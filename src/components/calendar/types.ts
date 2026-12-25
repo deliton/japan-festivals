@@ -19,6 +19,7 @@ export interface RankedEvents {
   events: CardEvent[];
   total: number;
   cancelled: number;
+  rest: number;
 }
 
 export interface ChosenDay extends RankedEvents {

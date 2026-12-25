@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { type ReactNode, useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 import type { Lang } from "@/lib/dates";
-import { usePlaces } from "../places/store";
+import { type Places, usePlaces } from "../places/store";
 import ui from "../ui/ui.module.css";
 import { ChosenCard } from "./chosen-card";
 import { MAP } from "./copy";
@@ -12,29 +12,39 @@ import styles from "./explorer.module.css";
 import { MapFrame } from "./map-frame";
 import { Markers } from "./marker-layer";
 import { chosenMarker, type MarkerData } from "./markers";
-import { type MapQuery, searchOf, type Trial } from "./period";
+import { listAddress, type MapQuery, searchOf, type Trial } from "./period";
 import { type MapEvent, type MapPoint, ROWS } from "./points";
 import { type Listing, Results } from "./results";
 import { useMap } from "./use-map";
 import { type Box, inBox } from "./view";
 
 const NOBODY: readonly MapPoint[] = [];
+const NOWHERE: Places = [];
 
-function useChosen(search: string, engine: MapEngine | null, points: readonly MapPoint[]) {
+interface Choosing {
+  search: string;
+  engine: MapEngine | null;
+  points: readonly MapPoint[];
+  holdFocus: () => void;
+}
+
+function useChosen({ search, engine, points, holdFocus }: Choosing) {
   const [state, setState] = useState({ search, chosen: NOBODY });
   const chosen = state.search === search ? state.chosen : NOBODY;
   const choose = useCallback((next: readonly MapPoint[]) => setState({ search, chosen: next }), [search]);
   const press = useCallback(
     (marker: MarkerData) => {
-      if (marker.kind === "cluster" && engine?.open(marker)) return;
+      if (marker.kind === "cluster" && engine?.open(marker)) {
+        holdFocus();
+        return;
+      }
       choose(points.filter((point) => inBox(marker.box, point)));
       engine?.uncover(marker);
     },
-    [engine, points, choose],
+    [engine, points, choose, holdFocus],
   );
   useEffect(() => {
-    const data = chosenMarker(chosen);
-    engine?.fix("chosen", data && { lon: data.lon, lat: data.lat, data });
+    engine?.choose(chosenMarker(chosen));
   }, [engine, chosen]);
   return { chosen, choose, press };
 }
@@ -51,10 +61,12 @@ function useEscape(open: boolean, close: () => void) {
   }, [open]);
 }
 
-function listInside(area: Box | null, points: readonly MapPoint[] | null, title: string): Listing | null {
+function listInside(area: Box | null, points: readonly MapPoint[] | null, lang: Lang): Listing | null {
   if (!area || !points) return null;
   const inside = points.filter((point) => inBox(area, point));
-  return { title, events: inside.slice(0, ROWS), total: inside.length };
+  const { inView, wholeList } = MAP[lang];
+  const more = inside.length > ROWS ? wholeList : null;
+  return { title: inView, events: inside.slice(0, ROWS), total: inside.length, more };
 }
 
 function NothingInView({ lang, onWiden }: { lang: Lang; onWiden: () => void }) {
@@ -86,6 +98,7 @@ interface Props {
   events: readonly MapEvent[];
   total: number;
   unmapped: number;
+  rest: number;
   trial?: Trial | undefined;
   art: ReactNode;
   children: ReactNode;
@@ -95,11 +108,11 @@ function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "tri
   const search = searchOf(query);
   const frame = useRef<HTMLDivElement>(null);
   const places = usePlaces();
-  const { clearArea, retry, ...map } = useMap({ lang, search, places, trial });
+  const { clearArea, retry, ...map } = useMap({ lang, search, places: query.area ? NOWHERE : places, trial });
   const { engine } = map;
   const points = map.points ?? NOBODY;
-  const { chosen, choose, press } = useChosen(search, engine, points);
-  const holdFocus = () => frame.current?.focus({ preventScroll: true });
+  const holdFocus = useCallback(() => frame.current?.focus({ preventScroll: true }), []);
+  const { chosen, choose, press } = useChosen({ search, engine, points, holdFocus });
   const close = () => {
     holdFocus();
     choose(NOBODY);
@@ -112,7 +125,7 @@ function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "tri
     points,
     chosen,
     press,
-    inside: listInside(map.area, map.points, MAP[lang].inView),
+    inside: listInside(map.area, map.points, lang),
     close,
     tryAgain: () => {
       holdFocus();
@@ -124,15 +137,17 @@ function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "tri
       frame.current?.scrollIntoView({ block: "nearest" });
     },
     widen: () => {
+      holdFocus();
       engine?.showAll();
       clearArea();
     },
   };
 }
 
-export function MapExplorer({ lang, query, events, total, unmapped, trial, art, children }: Props) {
+export function MapExplorer({ lang, query, events, total, unmapped, rest, trial, art, children }: Props) {
   const map = useExplorer({ lang, query, trial });
   const { frame, container, status, engine, places, chosen, inside } = map;
+  const more = rest > 0 ? MAP[lang].more(rest) : null;
   return (
     <div className={styles.layout}>
       <div className={styles.head}>{children}</div>
@@ -141,7 +156,8 @@ export function MapExplorer({ lang, query, events, total, unmapped, trial, art, 
         <ChosenCard events={chosen} lang={lang} places={places} onClose={map.close} />
       </MapFrame>
       <Results
-        listing={inside ?? { title: MAP[lang].listOf[query.period], events, total }}
+        listing={inside ?? { title: MAP[lang].listOf[query.period], events, total, more }}
+        listHref={listAddress(lang, query)}
         lang={lang}
         places={places}
         ready={engine !== null}

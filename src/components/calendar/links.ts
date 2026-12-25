@@ -1,5 +1,7 @@
 import type { Lang } from "@/lib/dates";
 
+export const NEAR_KM = 25;
+
 export type Query = readonly (readonly [name: string, value: string])[];
 
 const withQuery = (path: string, query: Query) =>
@@ -10,5 +12,7 @@ export function calendarHref(lang: Lang, month: string | null, query: Query, day
 }
 
 export function listHref(lang: Lang, query: Query, dates: Query): string {
-  return withQuery(`/${lang}/list`, [...dates, ...query]);
+  const names = query.map(([name]) => name);
+  const radius: Query = names.includes("near") && !names.includes("radius_km") ? [["radius_km", String(NEAR_KM)]] : [];
+  return withQuery(`/${lang}/list`, [...dates, ...query, ...radius]);
 }

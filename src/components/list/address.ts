@@ -1,6 +1,6 @@
 import { isDate, type Lang } from "@/lib/dates";
 import { STATES, TYPES, type EventType, type Scale, type State } from "@/lib/types";
-import { rangeOf, WHENS } from "./when";
+import { coversMonth, rangeOf, WHENS } from "./when";
 
 export const SCALES: readonly Scale[] = ["neighbourhood", "regional", "national"];
 export const SORTS = ["best", "date", "distance"] as const;
@@ -40,7 +40,7 @@ export interface ListAddress {
   scales: readonly Scale[];
   platinum: boolean;
   states: readonly State[];
-  undated: boolean;
+  undated?: boolean | undefined;
   prefecture?: string | undefined;
   city?: string | undefined;
   near: readonly string[];
@@ -159,6 +159,11 @@ function readOrder(take: Take): Pick<ListAddress, "near" | "radius" | "sort"> {
 
 const flag = (text: string) => (text === "1" ? true : text === "0" ? false : undefined);
 
+export function showsUndated({ from, to, undated }: ListAddress, today: string): boolean {
+  const start = from ?? (to && to >= today ? today : undefined);
+  return undated ?? coversMonth({ from: start, to });
+}
+
 export function readAddress(raw: RawAddress, today: string): ReadAddress {
   const ignored: Name[] = [];
   const take = takeFrom(raw, ignored);
@@ -170,12 +175,13 @@ export function readAddress(raw: RawAddress, today: string): ReadAddress {
     scales: take("scale", someOf(SCALES)) ?? [],
     platinum: take("platinum", checked(flag)) ?? false,
     states: take("state", someOf(STATES)) ?? [],
-    undated: take("undated", checked(flag)) ?? true,
     ...readArea(take),
     ...readOrder(take),
     offset: take("offset", between(0, 10_000, true)) ?? 0,
     page: take("page", between(1, MAX_PAGES, true)) ?? 1,
   };
+  const undated = take("undated", checked(flag));
+  if (undated !== showsUndated(address, today)) address.undated = undated;
   return { address, ignored, filtered: NAMES.some((name) => textOf(raw, name) !== "") };
 }
 
@@ -193,7 +199,7 @@ function entries(address: ListAddress): [Name, string | undefined][] {
     ["scale", scales.join(",")],
     ["platinum", platinum ? "1" : undefined],
     ["state", states.join(",")],
-    ["undated", undated ? undefined : "0"],
+    ["undated", undated === undefined ? undefined : String(Number(undated))],
     ["prefecture", city ? undefined : prefecture],
     ["city", city],
     ["near", near.join(";")],
@@ -215,7 +221,8 @@ export function hrefOf(lang: Lang, address: ListAddress): string {
 }
 
 export function changed(address: ListAddress, patch: Partial<ListAddress>): ListAddress {
-  const next = { ...address, offset: 0, page: 1, ...patch };
+  const isMoved = "from" in patch || "to" in patch;
+  const next = { ...address, ...(isMoved && { undated: undefined }), offset: 0, page: 1, ...patch };
   if (next.near.length > 0) return next;
   return { ...next, radius: undefined, sort: next.sort === "distance" ? undefined : next.sort };
 }

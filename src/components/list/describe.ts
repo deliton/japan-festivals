@@ -36,7 +36,7 @@ export function conditionsOf(address: ListAddress, lang: Lang, areas: readonly C
     [platinum && words.platinum, { platinum: false }],
     [scales.map((scale) => words.scales[scale]).join(lang === "ja" ? "と" : ", "), { scales: [] }],
     [states.map((state) => STATE_LABEL[state][lang]).join(lang === "ja" ? "と" : ", "), { states: [] }],
-    [!undated && `${words.names.undated}${lang === "ja" ? "を除く" : " left out"}`, { undated: true }],
+    [undated === false && `${words.names.undated}${lang === "ja" ? "を除く" : " left out"}`, { undated: undefined }],
   ];
   return found.flatMap(([label, without]) => (label ? [{ label, without }] : []));
 }

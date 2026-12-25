@@ -19,6 +19,10 @@ interface Words {
   references: Reference[];
   photos: string;
   photosNote: string;
+  photoPages: string;
+  pageTitle: (page: number, pages: number) => string;
+  previous: string;
+  next: string;
   noPhotos: string;
   used: string;
   terms: string;
@@ -82,6 +86,10 @@ export const SOURCES: Record<Lang, Words> = {
       },
     ],
     photos: "写真の出典",
+    photoPages: "写真のページ",
+    pageTitle: (page, pages) => `写真の出典（${page}/${pages}ページ）`,
+    previous: "前のページ",
+    next: "次のページ",
     photosNote:
       "「イラスト」と書かれた絵は、よいびのために描いた図です。行事の写真ではありません。カードなどの小さい写真は、枠に合わせて端が隠れることがあります。",
     noPhotos: "写真はまだありません。",
@@ -134,6 +142,10 @@ export const SOURCES: Record<Lang, Words> = {
       },
     ],
     photos: "Photo credits",
+    photoPages: "Pages of photos",
+    pageTitle: (page, pages) => `Photo credits, page ${page} of ${pages}`,
+    previous: "Previous page",
+    next: "Next page",
     photosNote:
       "Pictures labelled “Illustration” were drawn for Yoibi. They are not photos of the event. Small photos, such as those on cards, may have their edges hidden to fit the frame.",
     noPhotos: "There are no photos yet.",

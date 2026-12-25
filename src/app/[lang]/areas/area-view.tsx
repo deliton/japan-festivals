@@ -87,7 +87,10 @@ function WholeYear({ found, lang, events, list }: EventsProps) {
   const { year } = load(found);
   const plan = planYear(events);
   return (
-    <Section title={words.year} more={{ href: `/${lang}/calendar`, label: words.calendar }}>
+    <Section
+      title={words.year}
+      more={{ href: `/${lang}/calendar?city=${(found.ward ?? found.city).code}`, label: words.calendar }}
+    >
       <YearChart counts={plan.months.map((month) => month.length)} lang={lang} hrefOf={(month) => `#m${month}`} />
       <MonthList
         plan={plan}

@@ -1,14 +1,24 @@
 import { describe, expect, it } from "vitest";
 import { countList, coveredAreas, searchList } from "@/app/_data/list";
-import { changed, hrefOf, isNarrow, queryOf, type RawAddress, readAddress, sortOf } from "@/components/list/address";
+import {
+  changed,
+  hrefOf,
+  isNarrow,
+  queryOf,
+  type RawAddress,
+  readAddress,
+  showsUndated,
+  sortOf,
+} from "@/components/list/address";
 import { conditionsOf } from "@/components/list/describe";
-import { rangeOf, whenOf } from "@/components/list/when";
+import { coversMonth, rangeOf, whenOf } from "@/components/list/when";
 
 const TODAY = "2026-12-25";
 const AKASHI = "34.65,134.99";
 const SANNOMIYA = "34.69,135.19";
 const read = (raw: RawAddress) => readAddress(raw, TODAY);
 const find = (raw: RawAddress) => searchList(read(raw).address, TODAY);
+const withUndated = (raw: RawAddress) => showsUndated(read(raw).address, TODAY);
 const countIn = (city: string) => countList(read({ city }).address, TODAY);
 describe("reading the address", () => {
   it("has nothing to say about a plain address", () => {
@@ -91,6 +101,36 @@ describe("changing the address", () => {
       true,
       true,
     ]);
+  });
+});
+
+describe("events with only a month", () => {
+  it("belong to ranges with a whole month in them", () => {
+    expect(coversMonth({ from: "2027-10-01", to: "2027-10-31" })).toBe(true);
+    expect(coversMonth({ from: "2027-01-15", to: "2027-02-28" })).toBe(true);
+    expect(coversMonth({ from: "2027-01-15", to: "2027-02-27" })).toBe(false);
+    expect(coversMonth({ from: "2027-10-01", to: "2027-10-30" })).toBe(false);
+    expect([{}, { from: "2027-10-09" }, { to: "2027-01-31" }].map(withUndated)).toEqual([true, true, true]);
+    expect([{ when: "today" }, { when: "weekend" }, { to: "2027-01-30" }].map(withUndated)).toEqual([
+      false,
+      false,
+      false,
+    ]);
+  });
+
+  it("come back when the address asks for them, until the dates change", () => {
+    const { address } = read({ from: "2027-10-10", to: "2027-10-10", undated: "1" });
+    expect(showsUndated(address, TODAY)).toBe(true);
+    expect(queryOf(address)).toBe("from=2027-10-10&to=2027-10-10&undated=1");
+    expect(queryOf(changed(address, { type: "fireworks" }))).toContain("undated=1");
+    expect(queryOf(changed(address, { to: "2027-10-11" }))).toBe("from=2027-10-10&to=2027-10-11");
+    expect(queryOf(read({ from: "2027-10-10", to: "2027-10-10", undated: "0" }).address)).not.toContain("undated");
+  });
+
+  it("are not counted on a single day", () => {
+    const day = { from: "2027-10-10", to: "2027-10-10" };
+    expect(find(day).events.every((event) => event.start_date)).toBe(true);
+    expect(find({ ...day, undated: "1" }).total).toBe(find(day).total + 1);
   });
 });
 

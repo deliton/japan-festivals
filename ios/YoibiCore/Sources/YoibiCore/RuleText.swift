@@ -54,8 +54,9 @@ public struct RuleText: Sendable {
         case "fixed_date": fixed(rule)
         case "nth_weekday": weekday(rule)
         case "weekend_of_nth_sunday": weekend(rule)
-        case "nearest_sunday": nearest(rule, withEve: false)
-        case "nearest_weekend": nearest(rule, withEve: true)
+        case "nearest_sunday": nearest(rule).map { span(rule, $0) }
+        case "nearest_weekend":
+            nearest(rule).map { language("\($0.japanese)とその前日", "\($0.english) and the day before") }
         case "sports_day": sportsDay(rule)
         case "first_horse_day":
             rule.month.map { language("\($0)月の初午の日", "the first Day of the Horse in \(month($0))") }
@@ -78,10 +79,35 @@ public struct RuleText: Sendable {
         guard let month = rule.month, let nth = rule.nth, let weekday = rule.weekday, (0...6).contains(weekday) else {
             return nil
         }
-        let japanese = "\(month)月の\(nthJa(nth))\(Self.weekdaysJa[weekday])曜"
-        let english = "the \(nthEn(nth)) \(Self.weekdaysEn[weekday]) of \(self.month(month))"
-        return rule.length == 2
-            ? language("\(japanese)とその翌日", "\(english) and the day after") : language(japanese, english)
+        return span(
+            rule,
+            (
+                "\(month)月の\(nthJa(nth))\(Self.weekdaysJa[weekday])曜",
+                "the \(nthEn(nth)) \(Self.weekdaysEn[weekday]) of \(self.month(month))"
+            )
+        )
+    }
+
+    private func span(_ rule: DateRule, _ day: Pair) -> String {
+        let before = -(rule.firstOffset ?? 0)
+        let isPair = rule.length == 2
+        if rule.length == 1, before == 0 { return language(day.japanese, day.english) }
+        if before == 0 {
+            return isPair
+                ? language("\(day.japanese)とその翌日", "\(day.english) and the day after")
+                : language("\(day.japanese)から\(rule.length)日間", "the \(rule.length) days from \(day.english)")
+        }
+        if before == rule.length - 1 {
+            return isPair
+                ? language("\(day.japanese)とその前日", "\(day.english) and the day before")
+                : language("\(day.japanese)までの\(rule.length)日間", "the \(rule.length) days up to \(day.english)")
+        }
+        let start = language(
+            "\(day.japanese)の\(before)日前",
+            before == 1 ? "the day before \(day.english)" : "\(before) days before \(day.english)"
+        )
+        guard rule.length > 1 else { return start }
+        return language("\(start)から\(rule.length)日間", "the \(rule.length) days from \(start)")
     }
 
     private func weekend(_ rule: DateRule) -> String? {
@@ -91,11 +117,13 @@ public struct RuleText: Sendable {
         )
     }
 
-    private func nearest(_ rule: DateRule, withEve: Bool) -> String? {
-        guard let month = rule.month, let day = rule.day else { return nil }
-        let japanese = "\(month)月\(day)日に近い日曜"
-        let english = "the Sunday nearest \(self.month(month)) \(day)"
-        return withEve ? language("\(japanese)とその前日", "\(english) and the day before") : language(japanese, english)
+    private func nearest(_ rule: DateRule) -> Pair? {
+        let weekday = rule.weekday ?? 6
+        guard let month = rule.month, let day = rule.day, (0...6).contains(weekday) else { return nil }
+        return (
+            "\(month)月\(day)日に近い\(Self.weekdaysJa[weekday])曜",
+            "the \(Self.weekdaysEn[weekday]) nearest \(self.month(month)) \(day)"
+        )
     }
 
     private func sportsDay(_ rule: DateRule) -> String? {

@@ -58,18 +58,23 @@ function Controls({ engine, lang }: { engine: MapEngine; lang: Lang }) {
   );
 }
 
-function Panel({ status, lang, art, onRetry }: { status: MapStatus; lang: Lang; art: ReactNode; onRetry: () => void }) {
+interface PanelProps extends Pick<Props, "status" | "lang" | "art" | "onRetry"> {
+  drawn: boolean;
+}
+
+function Panel({ status, lang, art, onRetry, drawn }: PanelProps) {
   const words = MAP[lang];
   const failed = status.phase === "failed";
+  const look = drawn ? styles.note : styles.panel;
   return (
     <div
       role="status"
-      className={status.phase === "ready" ? styles.noPanel : styles.panel}
+      className={status.phase === "ready" ? styles.noPanel : look}
       data-trouble={status.trouble ?? undefined}
     >
       {status.phase === "loading" && (
         <>
-          <Icon name="map" size={32} />
+          {!drawn && <Icon name="map" size={32} />}
           <p>{words.loading}</p>
         </>
       )}
@@ -103,10 +108,10 @@ export function MapFrame({ lang, frame, container, status, engine, art, onRetry,
       <a href="#results" className={styles.skip}>
         {MAP[lang].skip}
       </a>
-      <div ref={container} className={styles.map} inert={status.phase !== "ready"} />
+      <div ref={container} className={styles.map} inert={engine === null} />
       {engine && <Controls engine={engine} lang={lang} />}
       {engine && children}
-      <Panel status={status} lang={lang} art={art} onRetry={onRetry} />
+      <Panel status={status} lang={lang} art={art} onRetry={onRetry} drawn={engine !== null} />
       <Credit lang={lang} />
     </div>
   );

@@ -37,8 +37,20 @@
   max-width: 24rem;
 }
 
-.noPanel {
+.noPanel,
+.note {
   position: absolute;
+}
+
+.note {
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.625rem;
+  background: var(--surface);
+  font-size: 0.8125rem;
+  font-weight: 700;
 }
 
 .retry {

@@ -1,6 +1,7 @@
 import { type RefObject, useCallback, useEffect, useEffectEvent, useMemo, useReducer, useRef, useState } from "react";
 import type { Lang } from "@/lib/dates";
 import type { Places } from "../places/store";
+import { pointsAddress } from "./addresses";
 import { MAP } from "./copy";
 import type * as Engine from "./engine";
 import type { Trial } from "./period";
@@ -8,6 +9,7 @@ import { GIVE_UP_AFTER, nextStatus, type Signal, START } from "./status";
 import { useDark } from "./use-dark";
 import { usePoints } from "./use-points";
 import { type Box, startBox } from "./view";
+import { WORKER } from "./worker";
 
 type EngineFile = typeof Engine;
 type Send = (signal: Signal) => void;
@@ -20,8 +22,11 @@ function hasWebgl(): boolean {
   return context !== null;
 }
 
-const loadEngine = (trial?: Trial): Promise<EngineFile> =>
-  trial === "noscript" ? Promise.reject(new Error("preview without the script")) : import("./engine");
+function loadEngine(trial?: Trial): Promise<EngineFile> {
+  if (trial === "noscript") return Promise.reject(new Error("preview without the script"));
+  void fetch(WORKER).catch(() => undefined);
+  return import("./engine");
+}
 
 function useStatus() {
   const [status, report] = useReducer(nextStatus, START);
@@ -104,7 +109,7 @@ export function useMap({ lang, search, places, trial }: Wanted) {
   const { status, send } = useStatus();
   const simulated = status.attempt === START.attempt ? trial : undefined;
   const file = useEngineFile(send, simulated);
-  const { points, arrived, current } = usePoints(`/${lang}/map/points${search}`, send);
+  const { points, arrived, current } = usePoints(pointsAddress(lang, search), send);
   const [area, setArea] = useArea(search);
   const start = useMemo(() => startBox(points, places), [points, places]);
   const { engine, markers } = useEngine({
@@ -122,7 +127,7 @@ export function useMap({ lang, search, places, trial }: Wanted) {
   return {
     container,
     status,
-    engine: status.phase === "ready" ? engine : null,
+    engine: status.phase === "failed" ? null : engine,
     markers,
     points: current ? points : null,
     area,

@@ -30,11 +30,13 @@ def quality(script: str, *args: str) -> list[str]:
 
 
 def script_commands(_base: str) -> Commands:
-    shell = [name for name in tracked_files() if name.endswith(".sh")]
+    files = tracked_files()
+    shell = [name for name in files if name.endswith(".sh")]
+    python = [name for name in files if name.endswith(".py")]
     return [
-        ["ruff", "check", "--no-cache", "--config", "ruff.toml", "."],
-        ["ruff", "format", "--no-cache", "--config", "ruff.toml", "--check", "."],
-        quality("complexity.py", "python", "scripts", "bench"),
+        ["ruff", "check", "--no-cache", "--config", "ruff.toml", *python],
+        ["ruff", "format", "--no-cache", "--config", "ruff.toml", "--check", *python],
+        quality("complexity.py", "python"),
         [sys.executable, "-m", "unittest", "discover", "-s", "scripts/quality/tests", "-t", "scripts/quality"],
         ["shellcheck", *shell],
         ["actionlint"],
@@ -79,7 +81,7 @@ def swift_lint_commands(_base: str) -> Commands:
 
 
 def swift_complexity_commands(_base: str) -> Commands:
-    return [quality("complexity.py", "swift", "ios")]
+    return [quality("complexity.py", "swift")]
 
 
 CHECKS = {

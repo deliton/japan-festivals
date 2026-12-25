@@ -19,6 +19,7 @@ CHECK_SETTINGS = (
     ".prettierrc.json",
     ".prettierignore",
     "knip.json",
+    ".gitignore",
 )
 SWITCHES = (
     *CHECK_SETTINGS,
@@ -27,6 +28,8 @@ SWITCHES = (
     ".gitleaks.toml",
     ".gitleaksignore",
     ".swift-format-ignore",
+    ".ignore",
+    ".eslintignore",
 )
 SWIFT_FOLDER = "ios/"
 

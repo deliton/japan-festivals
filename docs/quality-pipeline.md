@@ -15,7 +15,7 @@ The static checks come from the owner's stations app, [jr-stations-map](https://
 | Website lint | `website` | TypeScript 7.1, oxlint 1.99, Prettier 3.10, knip 6.58 | a type error, a lint rule, a difference from the format, an unused file, export or package | the website, its tests or `bench/` changed |
 | Swift format | `swift-format` | `swift format lint --strict`, Swift 6.1 | any difference from `.swift-format` | `ios/` changed |
 | SwiftLint | `swift-lint` | SwiftLint 0.59.1, `--strict` | any rule in `.swiftlint.yml` | `ios/` changed |
-| Swift complexity | `swift-complexity` | lizard 1.26.2 | a function over complexity 10, 40 lines or 5 parameters | `ios/` changed |
+| Swift complexity | `swift-complexity` | lizard 1.26.2 | a function over complexity 10, 40 lines or 5 parameters, a file over 300 lines | `ios/` changed |
 | Branch name and PR description | | `pr_meta.py` | a wrong branch prefix, a template section missing or empty | every pull request |
 | Quality gate | | `gate.py` | any job above or the tests did not succeed, or a job was skipped although its files changed | always |
 

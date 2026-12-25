@@ -1,8 +1,7 @@
 from __future__ import annotations
 
 import re
-from collections.abc import Iterator
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 
 WEEKDAYS = "月火水木金土日"
@@ -17,20 +16,34 @@ REST = re.compile(
     + WEEKDAY.format("b")
 )
 RANGE = {"~", "から", "-", "–", "—"}
-AFTER_ANOTHER_DAY = re.compile(r"\s*(?:現在|時点|更新|発表|公開|掲載|締切|締め切り|必着|消印|申込|応募)")
-DEADLINE = re.compile(r"\s*(?:まで|より前)")
+AFTER_ANOTHER_DAY = re.compile(r"\s*(?:現在|時点|更新|発表|公開|掲載|締切|締め切り|必着|消印|申込|応募|発売)")
+DEADLINE = re.compile(r"\s*(?:(?:\d{1,2}[:時]\d{0,2}分?)\s*)?(?:まで|より前)")
 BEFORE_ANOTHER_DAY = re.compile(
-    r"(?:更新日|公開日|掲載日|締切|締め切り|期限|申込|応募|募集|資料提供|発表|販売|受付|予備日|順延)[^\d]{0,12}$"
+    r"(?:更新日?|公開日?|掲載日?|掲載期間|締切日?|締め切り|期限|申込期間|申込|応募|募集|資料提供|発表日?|発売日?|販売期間?|受付期間?|予備日|順延日?)[^\d]{0,12}$"
 )
-YEARS_ON_PAGE = re.compile(r"(?P<y>\d{4})年|令和(?P<r>\d+|元)年")
-WITH_SLASHES = re.compile(r"(?<!\d)(\d{4})[/.](\d{1,2})[/.](\d{1,2})(?!\d)")
+YEARS = re.compile(r"(?P<y>\d{4})年|令和(?P<r>\d+|元)年")
+WITH_SLASHES = re.compile(r"(?<![\d/.])(\d{4})[/.](\d{1,2})[/.](\d{1,2})(?![\d/.])")
 SHORT_WITH_WEEKDAY = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})(?=\s*\([月火水木金土日][)曜・祝])")
+STRAY_DAY = re.compile(
+    r"(?<!\d)\d{1,2}日(?![間目前後])|(?<!\d)\d{1,2}\s*\([月火水木金土日](?:曜日?)?\)|(?<!\d)\d{1,2}/\d{1,2}(?!\d)"
+)
+LONGEST_LINE = 2000
 
 
 @dataclass(frozen=True, order=True)
 class Span:
     start: date
     end: date
+
+
+@dataclass
+class Found:
+    spans: set[Span] = field(default_factory=set)
+    unsure: bool = False
+
+    def add(self, other: Found) -> None:
+        self.spans |= other.spans
+        self.unsure = self.unsure or other.unsure
 
 
 def spelled(line: str) -> str:
@@ -45,9 +58,8 @@ def year_of(western: str | None, reiwa: str | None) -> int | None:
     return None
 
 
-def years_on(lines: list[str]) -> set[int]:
-    found = (year_of(match["y"], match["r"]) for line in lines for match in YEARS_ON_PAGE.finditer(spelled(line)))
-    return {year for year in found if year}
+def years_in(text: str) -> set[int]:
+    return {year for match in YEARS.finditer(spelled(text)) if (year := year_of(match["y"], match["r"]))}
 
 
 def day(year: int, month: str, number: str, weekday: str | None) -> date | None:
@@ -86,26 +98,34 @@ def last_day(start: date, steps: list[re.Match]) -> date | None:
     return reached
 
 
-def steps_after(line: str, at: int, month: str) -> tuple[list[re.Match], int]:
+def steps_after(line: str, at: int) -> tuple[list[re.Match], int]:
     steps: list[re.Match] = []
-    while (more := REST.match(line, at)) and (more["join"] in RANGE or more["bm"] in (None, month)):
+    while more := REST.match(line, at):
         steps.append(more)
         at = more.end()
     return steps, at
 
 
 def is_another_day(line: str, start: int, end: int, alone: bool) -> bool:
-    if AFTER_ANOTHER_DAY.match(line, end) or BEFORE_ANOTHER_DAY.search(line[:start]):
+    if AFTER_ANOTHER_DAY.match(line, end) or BEFORE_ANOTHER_DAY.search(line[max(0, start - 30) : start]):
         return True
     return alone and bool(DEADLINE.match(line, end))
 
 
-def spans(text: str, on_page: set[int], today: date) -> Iterator[Span]:
-    line, at = spelled(text), 0
+def dates_in(text: str, on_page: set[int], today: date) -> Found:
+    line, at, rest, result = spelled(text[:LONGEST_LINE]), 0, [], Found()
     while found := FIRST.search(line, at):
-        steps, at = steps_after(line, found.end(), found["am"])
+        rest.append(line[at : found.start()])
+        steps, at = steps_after(line, found.end())
+        if is_another_day(line, found.start(), at, not steps):
+            continue
         year = proven_year(found, on_page, today)
         start = day(year, found["am"], found["ad"], found["aw"]) if year else None
         end = last_day(start, steps) if start else None
-        if start and end and not is_another_day(line, found.start(), at, not steps):
-            yield Span(start, end)
+        if start and end:
+            result.spans.add(Span(start, end))
+        else:
+            result.unsure = True
+    rest.append(line[at:])
+    result.unsure = result.unsure or bool(STRAY_DAY.search(" ".join(rest)))
+    return result

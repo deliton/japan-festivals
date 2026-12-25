@@ -18,6 +18,9 @@ REASONS = {
     "several_dates": "the page gives several dates",
     "cancelled": "the page mentions a cancellation, and it is not clear that it means this one",
     "postponed": "the page speaks of a postponement",
+    "already_over": "the date on the page is already over",
+    "other_edition": "the date on the page is the one of another edition",
+    "more_days": "the page names many more days than we have",
 }
 KINDS = {
     "confirmed": "date announced as expected",

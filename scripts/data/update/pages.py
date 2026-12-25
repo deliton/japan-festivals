@@ -40,10 +40,10 @@ def html_of(content: bytes, headers: Message) -> str:
     if headers.get_content_type() not in HTML:
         raise PageError("not_a_page")
     named = CHARSET.search(content[:2048])
-    charset = headers.get_content_charset() or (named[1].decode() if named else "utf-8")
+    charset = headers.get_content_charset() or (named[1].decode("ascii", "replace") if named else "utf-8")
     try:
         return content.decode(charset, errors="replace")
-    except LookupError:
+    except (LookupError, UnicodeError):
         raise PageError("unknown_charset") from None
 
 

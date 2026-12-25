@@ -44,9 +44,7 @@ class Site:
         request.send_response(page if isinstance(page, int) else 200)
         if page in (301, 302):
             request.send_header("Location", "https://elsewhere.example/")
-        request.send_header(
-            "Content-Type", "text/plain" if request.path == "/robots.txt" else "text/html; charset=utf-8"
-        )
+        request.send_header("Content-Type", "text/plain" if request.path == "/robots.txt" else "text/html")
         request.send_header("ETag", tag)
         request.end_headers()
         if isinstance(page, str):

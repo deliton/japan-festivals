@@ -9,11 +9,13 @@ from pathlib import Path
 import tree
 from editions import ROOT
 
-from update.calendar import Calendar, first_day, next_edition
+from update.calendar import Calendar, as_date, first_day, next_edition
+from update.dates import Span
 from update.due import is_due
+from update.names import keys_of
 from update.pages import PageError, Pages
-from update.read import keys_of, read
-from update.text import lines_of
+from update.read import Reading, read
+from update.text import Line, lines_of
 
 LOOKED = "looked.json"
 MOST_SECONDS = 1800
@@ -43,9 +45,16 @@ def addresses(event: dict, links: dict[int, list[tuple[str, str]]], readable: se
     return list(dict.fromkeys(url for url, source in [*own, *links.get(event["id"], [])] if source in readable))
 
 
-def observation(event: dict, place: str, url: str, lines: list[str], today: date) -> dict:
+def still_there(reading: Reading, edition: dict) -> Reading:
+    if edition["state"] != "confirmed" or reading.reason != "several_dates":
+        return reading
+    ours = Span(as_date(edition["start"]), as_date(edition["end"]))
+    return Reading("found", ours) if ours in reading.seen else reading
+
+
+def observation(event: dict, place: str, url: str, lines: list[Line], today: date) -> dict:
     edition = next_edition(event, today)
-    reading = read(lines, keys_of(event["name_ja"], place), edition["year"], today)
+    reading = still_there(read(lines, keys_of(event["name_ja"], place), edition["year"], today), edition)
     return {
         "event": event["id"],
         "url": url,
@@ -67,9 +76,9 @@ class Reader:
     pages: Pages
     names: dict[int, str]
     today: date
-    read_once: dict[str, list[str] | str] = field(default_factory=dict)
+    read_once: dict[str, list[Line] | str] = field(default_factory=dict)
 
-    def lines(self, url: str) -> list[str] | str:
+    def lines(self, url: str) -> list[Line] | str:
         if url not in self.read_once:
             try:
                 self.read_once[url] = lines_of(self.pages.read(url))

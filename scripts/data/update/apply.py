@@ -9,6 +9,7 @@ import rules
 from update.calendar import as_date, next_edition
 
 FAR = 45
+MORE_DAYS = 2
 WEAK_BASIS = {"registry", "none", "last_known_date"}
 
 
@@ -23,41 +24,54 @@ def spans_of(observations: list[dict]) -> set[tuple[str, str]]:
     return {(item["start"], item["end"]) for item in observations if item["status"] == "found"}
 
 
-def shorter(edition: dict, start: str, end: str) -> bool:
-    if not edition["start"] or (start, end) == (edition["start"], edition["end"]):
+def length(start: str, end: str) -> int:
+    return (as_date(end) - as_date(start)).days + 1
+
+
+def is_far(edition: dict, start: str) -> bool:
+    if edition["start"]:
+        return abs((as_date(start) - as_date(edition["start"])).days) > FAR
+    if not edition["month"]:
         return False
-    return edition["start"] <= start and end <= edition["end"]
+    return as_date(start).month != edition["month"] or as_date(start).year != edition["year"]
 
 
-def date_doubt(edition: dict, start: str, end: str, trusted: bool) -> str:
-    same = (start, end) == (edition["start"], edition["end"])
-    distance = abs((as_date(start) - as_date(edition["start"])).days) if edition["start"] else 0
+def date_doubt(event: dict, edition: dict, days: tuple[str, str], today: date) -> str:
+    start, end = days
+    ours = (edition["start"], edition["end"]) if edition["start"] else None
+    usual = length(*ours) if ours else 1
+    others = {(other["start"], other["end"]) for other in event["occurrences"] if other is not edition}
     reasons = {
-        "not_official": not same and not trusted,
-        "fewer_days": shorter(edition, start, end),
-        "far_away": distance > FAR,
+        "already_over": as_date(end) < today,
+        "other_edition": days in others,
+        "far_away": is_far(edition, start),
+        "fewer_days": length(start, end) < usual,
+        "more_days": length(start, end) > usual + MORE_DAYS,
     }
-    return next((name for name, true in reasons.items() if true), "")
+    return "" if days == ours else next((name for name, true in reasons.items() if true), "")
 
 
 def notice_doubt(seen: list[dict], official: list[dict]) -> str:
-    unsure = next((item for item in seen if item["status"] in {"postponed", "unclear"}), None)
+    unsure = next((item for item in seen if item["status"] == "unclear"), None)
     if unsure:
-        return unsure["reason"] or unsure["status"]
+        return unsure["reason"]
     if spans_of(seen):
         return "pages_disagree"
     return "" if any(item["status"] == "cancelled" for item in official) else "not_official"
 
 
-def doubt(edition: dict, seen: list[dict], official: list[dict]) -> str:
+def doubt(event: dict, edition: dict, seen: list[dict], today: date) -> str:
+    official = [item for item in seen if item["official"]]
     if any(item["status"] != "found" for item in seen):
         return notice_doubt(seen, official)
     if edition["state"] == "cancelled":
         return "was_cancelled"
     if len(spans_of(seen)) > 1:
         return "pages_disagree"
-    [(start, end)] = spans_of(seen)
-    return date_doubt(edition, start, end, trusted=bool(official))
+    [days] = spans_of(seen)
+    if not official and days != (edition["start"], edition["end"]):
+        return "not_official"
+    return date_doubt(event, edition, days, today)
 
 
 def learn(event: dict, edition: dict) -> None:
@@ -86,10 +100,11 @@ def confirm(event: dict, edition: dict, start: str, end: str) -> str:
     return kind
 
 
-def settle(event: dict, edition: dict, seen: list[dict], official: list[dict], outcome: Outcome) -> bool:
-    item = next((row for row in official if row["status"] in {"found", "cancelled"}), seen[0])
+def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: Outcome) -> bool:
+    official = [item for item in seen if item["official"]]
+    item = next(iter(official), seen[0])
     noted = {"event": event["id"], "url": item["url"], "before": dict(edition)}
-    reason = doubt(edition, seen, official)
+    reason = doubt(event, edition, seen, today)
     if reason:
         outcome.held.append(noted | {"reason": reason, "seen": [list(span) for span in sorted(spans_of(seen))]})
         return False
@@ -97,16 +112,16 @@ def settle(event: dict, edition: dict, seen: list[dict], official: list[dict], o
     if item["status"] == "cancelled" and edition["state"] != "cancelled":
         kind = "cancelled"
         edition["state"] = "cancelled"
-    elif item["status"] == "found" and is_news(edition, item, official):
+    elif item["status"] == "found" and is_news(edition, item):
         kind = confirm(event, edition, item["start"], item["end"])
     if kind:
         outcome.changes.append(noted | {"kind": kind, "after": edition})
     return True
 
 
-def is_news(edition: dict, item: dict, official: list[dict]) -> bool:
+def is_news(edition: dict, item: dict) -> bool:
     same = (item["start"], item["end"]) == (edition["start"], edition["end"])
-    return item in official and not (same and edition["state"] == "confirmed")
+    return item["official"] and not (same and edition["state"] == "confirmed")
 
 
 def mark(event: dict, edition: dict, urls: set[str], today: date) -> None:
@@ -116,29 +131,27 @@ def mark(event: dict, edition: dict, urls: set[str], today: date) -> None:
             source["checked_on"] = today.isoformat()
 
 
-def by_event(observations: list[dict]) -> dict[int, list[dict]]:
-    grouped = defaultdict(list)
-    for item in observations:
-        if item["status"] != "failed":
-            grouped[item["event"]].append(item)
-    return grouped
+def is_complete(reached: list[dict]) -> bool:
+    failed = [item for item in reached if item["status"] == "failed"]
+    return len(failed) < len(reached) and not any(item["official"] for item in failed)
 
 
-def judge(event: dict, reached: list[dict], official: set[str], today: date, outcome: Outcome) -> None:
+def judge(event: dict, reached: list[dict], today: date, outcome: Outcome) -> None:
     edition = next_edition(event, today)
-    seen = [item for item in reached if item["status"] != "not_found"]
-    trusted = [item for item in seen if item["url"] in official]
+    seen = [item for item in reached if item["status"] not in {"failed", "not_found"}]
     before = len(outcome.changes)
-    if seen and not settle(event, edition, seen, trusted, outcome):
+    if (seen and not settle(event, edition, seen, today, outcome)) or not is_complete(reached):
         return
-    mark(event, edition, {item["url"] for item in reached}, today)
+    mark(event, edition, {item["url"] for item in reached if item["status"] != "failed"}, today)
     if len(outcome.changes) == before:
         outcome.quiet.append(event["id"])
 
 
 def apply(events: list[dict], observations: list[dict], official: set[str], today: date) -> Outcome:
-    outcome, grouped = Outcome(), by_event(observations)
+    outcome, grouped = Outcome(), defaultdict(list)
+    for item in observations:
+        grouped[item["event"]].append(item | {"official": item["url"] in official})
     for event in events:
         if event["id"] in grouped and next_edition(event, today):
-            judge(event, grouped[event["id"]], official, today, outcome)
+            judge(event, grouped[event["id"]], today, outcome)
     return outcome

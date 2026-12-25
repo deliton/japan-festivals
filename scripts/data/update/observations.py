@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from datetime import date
 
-STATUSES = {"found", "cancelled", "postponed", "unclear", "not_found", "failed"}
+STATUSES = {"found", "cancelled", "unclear", "not_found", "failed"}
 WORD = 40
 
 
@@ -47,5 +47,6 @@ def checked(given: dict, known: dict[int, set[str]]) -> dict:
         "looked": {key: day for key, day in given.get("looked", {}).items() if key.isdigit() and is_day(day)},
         "without_address": known_only(given.get("without_address", []), known),
         "waiting": known_only(given.get("waiting", []), known),
+        "answered": known_only(given.get("answered", []), known),
         "observations": given["observations"],
     }

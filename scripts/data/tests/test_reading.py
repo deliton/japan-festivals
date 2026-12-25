@@ -1,8 +1,9 @@
 import unittest
 from datetime import date
 
-from update.dates import Span, spans, years_on
-from update.read import keys_of, read
+from update.dates import dates_in, years_in
+from update.names import keys_of
+from update.read import read
 from update.text import lines_of
 
 TODAY = date(2027, 7, 8)
@@ -20,7 +21,7 @@ LIST = """
 
 def found(line: str, on_page: set[int] | None = None) -> list[tuple[str, str]]:
     years = {2027} if on_page is None else on_page
-    return [(span.start.isoformat(), span.end.isoformat()) for span in spans(line, years, TODAY)]
+    return [(span.start.isoformat(), span.end.isoformat()) for span in sorted(dates_in(line, years, TODAY).spans)]
 
 
 def reading(html: str, name: str, year: int = 2027, today: date = TODAY, place: str = ""):
@@ -62,7 +63,7 @@ class DateTests(unittest.TestCase):
         self.assertEqual(found("7月14日(水)", {2021}), [])
         self.assertEqual(found("7月14日(火)", {2026}), [("2026-07-14", "2026-07-14")])
         self.assertEqual(found("1月10日(月)", {2027}), [("2028-01-10", "2028-01-10")])
-        self.assertEqual(years_on(["令和9年度", "2026.5.1 更新", "令和8年"]), {2026, 2027})
+        self.assertEqual(years_in("令和9年度 2026.5.1 更新 令和8年"), {2026, 2027})
 
 
 class ReadingTests(unittest.TestCase):
@@ -71,7 +72,7 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(reading(LIST, "西小学校 ふれあい夏まつり"), ("found", "2027-07-24", ""))
         self.assertEqual(reading(LIST, "南盆おどり大会"), ("unclear", "2027-08-01", "cancelled"))
         self.assertEqual(reading(LIST, "北の盆祭り", place="北広場"), ("cancelled", "2027-08-07", ""))
-        self.assertEqual(reading(LIST, "中央盆おどり"), ("not_found", None, "date"))
+        self.assertEqual(reading(LIST, "中央盆おどり"), ("not_found", None, "unproven"))
         self.assertEqual(reading(LIST, "東神社 秋祭り"), ("not_found", None, "name"))
 
     def test_a_page_for_one_festival(self):
@@ -84,16 +85,16 @@ class ReadingTests(unittest.TestCase):
         page = """<p>2027年度</p><h2>東の祭り大会</h2><p>内容は未定です</p>
         <h2>西の祭り大会</h2><p>2027年8月1日（日）</p><p>中止となりました</p>"""
         self.assertEqual(reading(page, "東の祭り大会")[0], "not_found")
-        self.assertEqual(reading(page, "西の祭り大会"), ("cancelled", "2027-08-01", ""))
+        self.assertEqual(reading(page, "西の祭り大会"), ("unclear", "2027-08-01", "cancelled"))
 
     def test_notices(self):
         page = "<h1>港の花火大会</h1><p>2027年8月1日（日）</p><p>{}</p>"
         for text, status in (
-            ("本年の開催は中止となりました。", "cancelled"),
+            ("本年の開催は中止となりました。", "unclear"),
             ("雨天の場合は中止となります。", "found"),
             ("荒天中止", "found"),
             ("中止または規模を縮小", "unclear"),
-            ("開催を延期します。", "postponed"),
+            ("開催を延期します。", "unclear"),
         ):
             self.assertEqual(reading(page.format(text), "港の花火大会")[0], status, text)
 
@@ -106,9 +107,6 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(keys_of("納涼盆おどり大会", "東公園"), ["納涼盆おどり大会", "東公園"])
         self.assertEqual(keys_of("第32回 光の祭典", "東公園"), ["光の祭典"])
         self.assertEqual(reading("<p>2027年8月1日（日）</p>", "回"), ("not_found", None, "name"))
-
-    def test_spans_are_ordered(self):
-        self.assertLess(Span(date(2027, 1, 1), date(2027, 1, 2)), Span(date(2027, 1, 3), date(2027, 1, 3)))
 
 
 if __name__ == "__main__":

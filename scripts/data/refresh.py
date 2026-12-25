@@ -19,6 +19,8 @@ from update.pages import Pages
 from update.report import pull_request
 
 JAPAN = timezone(timedelta(hours=9))
+DOUBTS = "doubts.json"
+OLDEST = timedelta(days=2)
 
 
 def official_urls(calendar: Calendar, sources: dict[str, dict]) -> set[str]:
@@ -35,6 +37,29 @@ def remember(calendar: Calendar, looked: dict[str, str], today: date) -> None:
             edition_now["checked_on"] = day
 
 
+def doubt_key(item: dict) -> str:
+    return json.dumps([item["reason"], item["url"], item["seen"]])
+
+
+def answered_doubts(doubts: dict[str, dict], held: list[dict]) -> list[int]:
+    known = {item["event"]: doubts.get(str(item["event"]), {}) for item in held}
+    return [
+        item["event"]
+        for item in held
+        if known[item["event"]].get("key") == doubt_key(item)
+        and item["before"]["checked_on"] >= known[item["event"]]["since"]
+    ]
+
+
+def kept_doubts(doubts: dict[str, dict], held: list[dict], today: str) -> dict[str, dict]:
+    asked = {}
+    for item in held:
+        before = doubts.get(str(item["event"]), {})
+        same = before.get("key") == doubt_key(item)
+        asked[str(item["event"])] = before if same else {"key": doubt_key(item), "since": today}
+    return doubts | asked
+
+
 def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
     today = as_date(given["today"])
     before = copy.deepcopy(calendar.events)
@@ -46,7 +71,7 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "today": given["today"],
         "checked": len({item["event"] for item in given["observations"]}),
         "changes": [*outcome.changes, *added],
-        "held": outcome.held,
+        "held": [item for item in outcome.held if item["event"] not in given["answered"]],
         "quiet": outcome.quiet,
         "failed": guards.failed_urls(given["observations"]),
         "without_address": given["without_address"],
@@ -56,17 +81,24 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
     }
 
 
+def today_of(options: argparse.Namespace) -> date:
+    return as_date(options.today) if options.today else datetime.now(JAPAN).date()
+
+
 def look_command(
     options: argparse.Namespace, calendar: Calendar, sources: dict[str, dict], pages: Pages | None = None
 ) -> None:
-    today = as_date(options.today) if options.today else datetime.now(JAPAN).date()
+    today = today_of(options)
     pages = pages or Pages(options.cache)
     add_following(calendar.events, today)
-    given = look(calendar, sources, pages, today, everything=options.edition == "full")
+    given = look(calendar, sources, pages, today, everything=options.edition == "full") | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     looked = given["looked"] | {str(number): given["today"] for number in report["quiet"]}
+    doubts = tree.read_json(options.cache / DOUBTS, {})
+    answered = answered_doubts(doubts, report["held"])
     tree.write_json(options.cache / LOOKED, looked)
-    tree.write_json(options.observations, given | {"looked": looked})
+    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, report["held"], given["today"]))
+    tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 
 
@@ -74,6 +106,8 @@ def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict
     links, readable = links_of(calendar.data), readable_sources(sources, options.edition == "full")
     known = {event["id"]: set(addresses(event, links, readable)) for event in calendar.events}
     given = observations.checked(tree.read_json(options.observations), known)
+    if not timedelta(0) <= today_of(options) - as_date(given["today"]) <= OLDEST:
+        raise ValueError(f"the observations are of {given['today']}")
     report = settle(calendar, given, sources)
     calendar.save()
     names = {event["id"]: event["name_ja"] for event in calendar.events}

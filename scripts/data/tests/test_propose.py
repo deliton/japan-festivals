@@ -47,7 +47,7 @@ class ProposeTests(unittest.TestCase):
         self.git(self.work, "add", "-A")
         self.git(self.work, "-c", "user.name=a", "-c", f"user.email={email}", "commit", "-qm", "a")
 
-    def propose(self, draft: str = "false") -> subprocess.CompletedProcess:
+    def propose(self, draft: str = "false", news: str = "true") -> subprocess.CompletedProcess:
         self.log.write_text("")
         environment = os.environ | {
             "PATH": f"{self.folder}:{os.environ['PATH']}",
@@ -55,6 +55,7 @@ class ProposeTests(unittest.TestCase):
             "GH_OPEN": str(self.open),
             "BRANCH": BRANCH,
             "DRAFT": draft,
+            "NEWS": news,
         }
         return subprocess.run(["bash", "propose.sh"], cwd=self.work, env=environment, capture_output=True, text=True)
 
@@ -94,8 +95,28 @@ class ProposeTests(unittest.TestCase):
         self.assertIn("Somebody added a commit", answer.stderr)
         self.assertEqual(self.git(self.remote, "show", f"{BRANCH}:data/catalog/a.json"), "by hand")
 
-    def test_other_files_and_empty_updates_are_refused(self):
-        self.assertIn("left for a person", self.propose().stderr)
+    def test_a_change_that_went_away_closes_the_pull_request(self):
+        self.change("two")
+        self.propose()
+        self.git(self.work, "switch", "-q", "--detach", "origin/main")
+        self.open.write_text("7\n")
+        self.assertEqual(self.propose(news="false").returncode, 0)
+        self.assertIn("pr close 7 --delete-branch", self.log.read_text())
+        self.open.write_text("")
+        self.change("looked at today")
+        self.assertEqual(self.propose(news="false").returncode, 0)
+        self.assertEqual(self.calls(), ["auth setup-git", "pr list"])
+
+    def test_no_answer_from_the_server_is_not_an_empty_branch(self):
+        self.change("two")
+        self.git(self.work, "remote", "set-url", "origin", str(self.folder / "nowhere"))
+        self.assertNotEqual(self.propose().returncode, 0)
+        self.assertEqual(self.calls(), ["auth setup-git"])
+
+    def test_other_files_are_refused_and_questions_alone_are_told(self):
+        answer = self.propose()
+        self.assertEqual((answer.returncode, self.calls()), (0, ["auth setup-git", "pr list"]))
+        self.assertIn("left for a person", answer.stdout)
         self.change("x", "other.txt")
         answer = self.propose()
         self.assertEqual((answer.returncode, self.calls()), (1, []))

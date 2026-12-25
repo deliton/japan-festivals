@@ -54,7 +54,6 @@ jobs:
       pull-requests: write
     env:
       BRANCH: feature/festival-dates
-      GH_TOKEN: ${{ github.token }}
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -74,9 +73,10 @@ jobs:
       - run: cat build/refresh/pull-request.md >> "$GITHUB_STEP_SUMMARY"
       - run: npm run test:data
       - run: npm run data:build
-      - name: Push and open or renew the pull request
-        if: steps.apply.outputs.news == 'true'
+      - name: Open, renew or close the pull request
         env:
+          GH_TOKEN: ${{ github.token }}
+          NEWS: ${{ steps.apply.outputs.news }}
           DRAFT: ${{ steps.apply.outputs.stop }}
         run: scripts/data/propose.sh
       - name: A change that looks wrong waits for a person

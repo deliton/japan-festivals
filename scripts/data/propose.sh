@@ -10,28 +10,35 @@ if [[ -n "$(git status --porcelain -- . ':!data/catalog')" ]]; then
     echo "::error::The update may only change data/catalog." >&2
     exit 1
 fi
-if [[ -z "$(git status --porcelain)" ]]; then
-    echo "::error::Nothing changed by itself, and something is left for a person. See the summary of this run." >&2
-    exit 1
-fi
 
 gh auth setup-git
-if git fetch --quiet --depth 1 origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" 2>/dev/null; then
-    if [[ "$(git log -1 --format=%ae "origin/$BRANCH")" != "$bot" ]]; then
-        echo "::error::Somebody added a commit to $BRANCH. Merge or close that pull request first." >&2
+published="$(git ls-remote origin "refs/heads/$BRANCH" | cut -f1)"
+if [[ -n "$published" ]]; then
+    git fetch --quiet --depth 1 origin "$published"
+    if [[ "$(git log -1 --format=%ae "$published")" != "$bot" ]]; then
+        echo "::error::Somebody added a commit to $BRANCH. Merge that pull request, or close it and delete the branch." >&2
         exit 1
     fi
+fi
+number="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
+
+if [[ "$NEWS" != "true" || -z "$(git status --porcelain)" ]]; then
+    if [[ -n "$number" ]]; then
+        gh pr close "$number" --delete-branch --comment "The pages no longer show these changes."
+    fi
+    if [[ "$NEWS" == "true" ]]; then
+        echo "::warning::No date changed by itself, and something is left for a person. See the summary of this run."
+    fi
+    exit 0
 fi
 
 git switch --quiet --force-create "$BRANCH"
 git add data/catalog
 git -c user.name="github-actions[bot]" -c user.email="$bot" commit --quiet --message "$title"
-
-number="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
 if [[ -n "$number" ]]; then
     gh pr edit "$number" --title "$title" --body-file "$body"
 fi
-git push --quiet --force origin "$BRANCH"
+git push --quiet --force-with-lease="refs/heads/$BRANCH:$published" origin "$BRANCH"
 if [[ -z "$number" ]]; then
     options=()
     if [[ "$DRAFT" == "true" ]]; then

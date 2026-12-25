@@ -1,0 +1,80 @@
+import argparse
+import contextlib
+import io
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+import refresh
+import tree
+from editions import SAMPLE
+from update.calendar import Calendar
+from update.pages import Pages
+
+from tests.festival_site import Site
+
+SOURCES = {
+    "city": {"name_ja": "市", "name_en": "City", "terms": "CC-BY-4.0", "attribution": None, "official": True},
+    "guide": {"name_ja": "案内", "name_en": "Guide", "terms": "CC-BY-4.0", "attribution": None},
+    "closed": {"name_ja": "新聞", "name_en": "Paper", "terms": "reserved", "attribution": None, "official": True},
+}
+KOMAGABAYASHI, TAISHOSUJI, NAGATA, SHINYO, MURO, MANO = 1158, 1174, 1177, 1189, 1192, 1193
+MINATO = 1423
+HOSHI, IKEDA, MYOSENJI, CHORAKU = 1204, 1207, 1213, 1214
+
+
+def page(*rows: tuple[str, str], year: int = 2027) -> str:
+    cells = "".join(f"<tr><td>{name}</td><td>{when}</td></tr>" for name, when in rows)
+    return f"<h1>夏祭り</h1><p>{year}年7月1日現在</p><table>{cells}</table>"
+
+
+class RefreshCase(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        self.data = self.root / "data"
+        shutil.copytree(SAMPLE / "data", self.data)
+        self.site = self.enterContext(Site())
+        self.site.pages["/robots.txt"] = "User-agent: *\nDisallow: /private/"
+        self.calendar = Calendar(self.data)
+        for event in self.calendar.events:
+            event["sources"] = []
+        self.calendar.save()
+
+    def event(self, number: int) -> dict:
+        return next(event for event in Calendar(self.data).events if event["id"] == number)
+
+    def edition(self, number: int) -> dict:
+        return self.event(number)["occurrences"][-1]
+
+    def listed(self, path: str, *numbers: int, source: str = "city") -> None:
+        for event in self.calendar.events:
+            if event["id"] in numbers:
+                event["sources"].append({"source": source, "url": self.site.url(path), "checked_on": "2026-12-25"})
+        self.calendar.save()
+
+    def look(self, today: str) -> dict:
+        options = argparse.Namespace(
+            today=today,
+            edition="open",
+            cache=self.root / "cache",
+            observations=self.root / "observations.json",
+            report=self.root / "report",
+        )
+        pages = Pages(options.cache, schemes=("http",), pause=0)
+        with contextlib.redirect_stdout(io.StringIO()):
+            refresh.look_command(options, Calendar(self.data), SOURCES, pages)
+        self.options = options
+        return tree.read_json(options.observations)
+
+    def run_update(self, today: str) -> dict:
+        self.look(today)
+        with contextlib.redirect_stdout(io.StringIO()):
+            refresh.apply_command(self.options, Calendar(self.data), SOURCES)
+        self.pull_request = (self.root / "report" / "pull-request.md").read_text("utf-8")
+        return tree.read_json(self.root / "report" / "report.json")
+
+    def kinds(self, report: dict) -> dict[int, str]:
+        return {change["event"]: change["kind"] for change in report["changes"] if change["kind"] != "next_year"}

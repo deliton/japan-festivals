@@ -79,7 +79,12 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
       </div>
       <Sureness lang={lang} />
       <AppBand lang={lang} today={today} />
-      <PhotoCredits shots={[...HERO_SHOTS, ...YEAR_SHOTS, BAND.day, BAND.night]} lang={lang} today={today} />
+      <PhotoCredits
+        shots={[...HERO_SHOTS, ...YEAR_SHOTS, BAND.day, BAND.night]}
+        screens={["calendar"]}
+        lang={lang}
+        today={today}
+      />
     </div>
   );
 }

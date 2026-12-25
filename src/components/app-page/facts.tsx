@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/dates";
+import { CAPTURED } from "../landing/phone";
 import { LandingSection } from "../landing/section";
 import { APP } from "./copy";
 import styles from "./facts.module.css";
@@ -15,7 +16,7 @@ export function Facts({ lang }: { lang: Lang }) {
           </li>
         ))}
       </ul>
-      <p className={styles.note}>{words.screens}</p>
+      {CAPTURED.length > 0 && <p className={styles.note}>{words.screens}</p>}
     </LandingSection>
   );
 }

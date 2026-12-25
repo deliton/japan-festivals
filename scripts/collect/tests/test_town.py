@@ -56,6 +56,19 @@ class TownTests(unittest.TestCase):
         event = self.compiled([festival(name_ja="秋祭り", dates=[held("2026-10-11")])]).events[0]
         self.assertEqual((event["name_ja"], event["title_en"]), ("例神社 秋祭り", "Autumn Festival"))
 
+    def test_the_title_is_what_follows_the_place_and_reads_alone(self):
+        for name, title in (
+            ("例神社 秋祭り", "秋祭り"),
+            ("例神社の秋祭り", "秋祭り"),
+            ("例神社（東町） 秋祭り", "秋祭り"),
+            ("例神社 とんど祭", "とんど祭"),
+            ("例神社 のぼり祭", "のぼり祭"),
+            ("例神社と茶まつり", None),
+            ("例神社祭", None),
+        ):
+            event = self.compiled([festival(name_ja=name, dates=[held("2026-10-11")])]).events[0]
+            self.assertEqual((event["name_ja"], event["title_ja"]), (name, title))
+
     def test_a_guessed_reading_and_its_english_name_stay_private(self):
         for source, reading, english in (
             ("mine", None, None),

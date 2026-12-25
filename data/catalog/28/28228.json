@@ -1,0 +1,702 @@
+{
+ "places": [
+  {
+   "id": 282280001,
+   "registry": null,
+   "name_ja": "東条湖特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "黒谷",
+   "town_en": "Kurodani",
+   "lat": 34.934437,
+   "lon": 135.067315,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282280002,
+   "registry": null,
+   "name_ja": "社中央公園ステラパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "社",
+   "town_en": "Yashiro",
+   "lat": 34.917355,
+   "lon": 134.967291,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282280003,
+   "registry": null,
+   "name_ja": "闘竜灘",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282280004,
+   "registry": null,
+   "name_ja": "光明寺",
+   "name_reading": "こうみょうじ",
+   "name_en": "Kōmyō-ji Temple",
+   "kind": "temple",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "光明寺",
+   "town_en": "Komyoji",
+   "lat": 34.948528,
+   "lon": 134.94725,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11388417"
+  },
+  {
+   "id": 282280005,
+   "registry": null,
+   "name_ja": "朝光寺",
+   "name_reading": null,
+   "name_en": "Chōkō-ji Temple",
+   "kind": "temple",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "畑",
+   "town_en": "Hata",
+   "lat": 34.932472,
+   "lon": 135.043869,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q2972137"
+  },
+  {
+   "id": 282280006,
+   "registry": null,
+   "name_ja": "秋津住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "秋津",
+   "town_en": "Akitsu",
+   "lat": 34.937822,
+   "lon": 135.088996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282280007,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "上鴨川",
+   "town_en": "Kamikamogawa",
+   "lat": 34.985955,
+   "lon": 135.062093,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282280008,
+   "registry": null,
+   "name_ja": "佐保神社",
+   "name_reading": "さほじんじゃ",
+   "name_en": "Saho Shrine",
+   "kind": "shrine",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "社",
+   "town_en": "Yashiro",
+   "lat": 34.916111,
+   "lon": 134.964722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11382936"
+  },
+  {
+   "id": 282280009,
+   "registry": null,
+   "name_ja": "東光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282280010,
+   "registry": null,
+   "name_ja": "清水寺",
+   "name_reading": null,
+   "name_en": "Kiyomizu-dera Temple",
+   "kind": "temple",
+   "municipality": "28228",
+   "address_ja": null,
+   "town_ja": "平木",
+   "town_en": "Hiraki",
+   "lat": 34.972494,
+   "lon": 135.081822,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11560913"
+  }
+ ],
+ "events": [
+  {
+   "id": 282280001,
+   "place": 282280001,
+   "name_ja": "加東市花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/14912.html",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-city",
+     "url": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/14912.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/75100",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280002,
+   "place": 282280002,
+   "name_ja": "加東市夏のおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/14912.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "SAT:8:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-city",
+     "url": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/14912.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/news-0-2-57/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280003,
+   "place": 282280003,
+   "name_ja": "鮎まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kato-kanko.jp/post-5941/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/post-5941/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/75100",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280004,
+   "place": 282280004,
+   "name_ja": "光明寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kato-kanko.jp/post-5941/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/post-5941/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/光明寺_(加東市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280005,
+   "place": 282280005,
+   "name_ja": "朝光寺 鬼追踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼追踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kato-kanko.jp/post-5837/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/post-5837/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/oniodori2024-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280006,
+   "place": 282280006,
+   "name_ja": "秋津百石踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kato-kanko.jp/post-5830/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/post-5830/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280007,
+   "place": 282280007,
+   "name_ja": "上鴨川住吉神社 神事舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.kato-kanko.jp/tourist_information/sumiyoshi-shrine/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/tourist_information/sumiyoshi-shrine/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/住吉神社_(加東市上鴨川)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280008,
+   "place": 282280008,
+   "name_ja": "佐保神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": "https://www.kato-kanko.jp/tourist_information/saho-akimatsuri/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/tourist_information/saho-akimatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hyogo-prefecture-site",
+     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/75100",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280009,
+   "place": 282280009,
+   "name_ja": "東光寺 大日祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大日祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kato-tourism",
+     "url": "https://www.kato-kanko.jp/tourist-information/traditional/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280010,
+   "place": 282280010,
+   "name_ja": "清水寺 無縁経法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "無縁経法要",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/清水寺_(加東市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282280012,
+   "place": 282280010,
+   "name_ja": "清水寺 二十六夜待法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "二十六夜待法要",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:26:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-26",
+     "end": "2027-08-26",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/清水寺_(加東市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

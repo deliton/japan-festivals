@@ -18,6 +18,7 @@ struct CoverArt: Hashable {
         asset = "\(names[abs(seed / 2) % names.count])-\(isInk ? "ink" : "tint")"
     }
 
+    var fillsFrame: Bool { ["rope", "shide", "motif-lantern", "motif-sea"].contains { asset.hasPrefix($0) } }
     var background: Color { isInk ? .nightCover : Self.tints(asset) }
 
     private static func tints(_ asset: String) -> Color {
@@ -40,11 +41,17 @@ struct CoverArt: Hashable {
 struct CoverView: View {
     let art: CoverArt
     var mode = ContentMode.fill
+    var clearance: CGFloat = 0
 
     var body: some View {
         art.background
-            .overlay { Image(decorative: art.asset).resizable().aspectRatio(contentMode: mode) }
+            .overlay {
+                Image(decorative: art.asset).resizable().aspectRatio(contentMode: isLowered ? .fit : mode)
+                    .padding(.top, isLowered ? clearance : 0)
+            }
             .clipped()
             .overlay(alignment: .bottomLeading) { IllustrationTag() }
     }
+
+    private var isLowered: Bool { clearance > 0 && !art.fillsFrame }
 }

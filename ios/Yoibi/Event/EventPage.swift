@@ -13,6 +13,7 @@ struct EventPage: View {
     @State private var isMissing = false
     @State private var sheet: EventSheet?
     @State private var picture = 0
+    @State private var statusBarHeight: CGFloat = 0
 
     var body: some View {
         ScreenScroll(jumps: jumps) {
@@ -25,9 +26,15 @@ struct EventPage: View {
                 Color.sunk.aspectRatio(4 / 3, contentMode: .fit)
             }
         }
+        .environment(\.statusBarHeight, statusBarHeight)
         .ignoresSafeArea(edges: .top)
         .background(Color.ground)
         .background(SwipeBack())
+        .onGeometryChange(for: CGFloat.self) {
+            $0.safeAreaInsets.top
+        } action: {
+            statusBarHeight = $0
+        }
         .overlay(alignment: .top) { StatusBarScrim() }
         .overlay(alignment: .topLeading) {
             RoundIconButton(icon: .chevronLeft, title: language("戻る", "Back")) { dismiss() }
@@ -114,7 +121,6 @@ struct EventSheetView: View {
 
 struct EventContent: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.language) private var language
     let detail: EventDetail
     @Binding var picture: Int
     @Binding var sheet: EventSheet?
@@ -132,7 +138,7 @@ struct EventContent: View {
                 EventFacts(detail: detail, today: model.today)
                 EventStorySections(detail: detail)
                 if model.options.sharesPhotos { SendPhotoCard(type: event.type) { sheet = .send } }
-                PastDates(detail: detail, today: model.today)
+                PastDates(detail: detail)
                 UnknownFacts(detail: detail)
                 AdSlot(size: .page).padding(.vertical, 2)
                 EventSources(detail: detail, today: model.today)

@@ -1,0 +1,360 @@
+{
+ "places": [
+  {
+   "id": 284810001,
+   "registry": null,
+   "name_ja": "千種川親水公園（上郡町役場対岸河川敷）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28481",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284810002,
+   "registry": null,
+   "name_ja": "船坂ふれあいの館（旧船坂幼稚園）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28481",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284810003,
+   "registry": null,
+   "name_ja": "上郡町赤松地区公民館・子育て学習センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28481",
+   "address_ja": null,
+   "town_ja": "苔縄",
+   "town_en": "Kokenawa",
+   "lat": 34.910235,
+   "lon": 134.342825,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284810005,
+   "registry": null,
+   "name_ja": "上郡町生涯学習支援センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28481",
+   "address_ja": null,
+   "town_ja": "上郡",
+   "town_en": "Kamigori",
+   "lat": 34.872959,
+   "lon": 134.366529,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 284810001,
+   "place": 284810001,
+   "name_ja": "“川の都”かみごおり川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kamigori.hyogo.jp/soshiki/chiiki/gyomuannai/1/kamigori_river_fes/index.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou_20250724-1.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kawamatsuri-2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://iju.town.kamigori.hyogo.jp/column/202605-kawamatsuri01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284810002,
+   "place": 284810002,
+   "name_ja": "船坂ふれあいフェスタ 太鼓まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou20261116_1.pdf",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-29",
+     "end": "2026-11-29",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-28",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou20251118_1.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou20261116_1.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/soshiki/chiiki/gyomuannai/1/8204.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284810003,
+   "place": 284810002,
+   "name_ja": "ふなさか縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou20260611_1.pdf",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "MON:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-20",
+     "end": "2026-07-20",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou_250710-2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou20260611_1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284810004,
+   "place": 284810003,
+   "name_ja": "赤松歴史まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kamigori.hyogo.jp/soshiki/chiiki/gyomuannai/7/akamatsu_historical_fes.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:23:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/kisyahappyou20261015_1.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/soshiki/chiiki/gyomuannai/1/8204.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284810006,
+   "place": 284810005,
+   "name_ja": "ぐんぐんフェスタかみごおり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kamigori.or.jp/gungun2026-2/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kamigori-chamber",
+     "url": "https://kamigori.or.jp/gungun2026-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamigori-town",
+     "url": "https://www.town.kamigori.hyogo.jp/soshiki/chiiki/gyomuannai/1/8204.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

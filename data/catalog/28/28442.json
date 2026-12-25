@@ -1,0 +1,231 @@
+{
+ "places": [
+  {
+   "id": 284420001,
+   "registry": null,
+   "name_ja": "市川町文化センター 芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28442",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 284420002,
+   "registry": null,
+   "name_ja": "甘地八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28442",
+   "address_ja": null,
+   "town_ja": "甘地",
+   "town_en": "Amaji",
+   "lat": 34.986648,
+   "lon": 134.760897,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 284420003,
+   "registry": null,
+   "name_ja": "市川町文化センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28442",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 284420001,
+   "place": 284420001,
+   "name_ja": "市川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "WD:7:-1:2:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-28",
+     "end": "2027-07-28",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://camp-fire.jp/projects/955908/view",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://harimarche.com/topics/89224_89224/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ichikawa-town",
+     "url": "https://www.town.ichikawa.lg.jp/info/136",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284420002,
+   "place": 284420002,
+   "name_ja": "甘地獅子舞奉納 9月",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ichikawa-town",
+     "url": "https://www.town.ichikawa.lg.jp/info/136",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284420003,
+   "place": 284420002,
+   "name_ja": "甘地獅子舞奉納 10月",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SD:-2:-2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ichikawa-town",
+     "url": "https://www.town.ichikawa.lg.jp/info/136",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 284420004,
+   "place": 284420003,
+   "name_ja": "商工会大寒祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ichikawa-town",
+     "url": "https://www.town.ichikawa.lg.jp/info/719",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

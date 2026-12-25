@@ -28,6 +28,7 @@ struct YoibiApp: App {
 
 extension EnvironmentValues {
     @Entry var language = Language.japanese
+    @Entry var statusBarHeight: CGFloat = 0
 }
 
 struct RootView: View {

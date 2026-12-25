@@ -15,12 +15,21 @@ from town import Compiled, compile_town
 DATA = ROOT / "data"
 
 
-def merged(known: list[dict], fresh: list[dict]) -> list[dict]:
-    return tree.by_id(list({row["id"]: row for row in [*known, *fresh]}.values()))
+def with_newer(known: dict | None, fresh: dict) -> dict:
+    looked = fresh["occurrences"][-1]["checked_on"]
+    later = {row["year"]: row for row in (known or fresh)["occurrences"] if row["checked_on"] > looked}
+    if not later:
+        return fresh
+    others = [row for row in fresh["occurrences"] if row["year"] not in later]
+    rows = [row for row in (known or fresh)["occurrences"] if row["year"] in later]
+    return fresh | {"occurrences": sorted([*others, *rows], key=lambda row: (row["year"], row["start"] or ""))}
 
 
 def write_town(code: str, done: Compiled, research: Path) -> None:
-    tables = {"places": tree.by_id(list(done.places.values())), "events": tree.by_id(done.events)}
+    before = tree.read_json(tree.town_file(DATA, "catalog", code), {"places": [], "events": []})
+    known = {event["id"]: event for event in before["events"]}
+    events = [with_newer(known.get(event["id"]), event) for event in done.events]
+    tables = {"places": tree.by_id(list(done.places.values())), "events": tree.by_id(events)}
     tree.write_json(tree.town_file(DATA, "catalog", code), tables)
     tree.write_json(tree.town_file(DATA, "links", code), done.links)
     tree.write_json(research / "notes" / f"{code}.json", done.notes)
@@ -66,10 +75,11 @@ def run(prefecture: str, research: Path, only: set[str]) -> None:
         town = Town(code, names[code], prefectures[code])
         seed = tree.read_json(research / "seed" / path.name)
         done = compile_town(found, seed, town, (ledger, positions, setting))
+        ledger.save()
+        tree.write_json(path, found)
         write_town(code, done, research)
         count(totals, done, sources)
         days[code] = found["checked_on"]
-    ledger.save()
     mark_surveyed(days)
     report(totals)
 

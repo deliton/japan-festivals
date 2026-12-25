@@ -11,7 +11,6 @@
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
 | `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
-| `links/<prefecture>/<municipality>.json` | Pages where a date can be checked: `id`, `url`, `source`, `events` | collectors and by hand |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
@@ -45,9 +44,9 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 
 ## How a prefecture is collected
 
-1. Somebody reads the pages of each municipality and writes one file for each, outside this repository: every page, and every festival with its dates, quotes, doubts and own words. `ledger.json` beside them keeps the ids, and it only grows.
+1. Somebody reads the pages of each municipality and writes one file for each, outside this repository: every page, and every festival with its dates, quotes, doubts and own words. `ledger.json` beside them keeps the ids, and it only grows. The first compile writes the id into that file too, so a festival or a place can be renamed there and keep it.
 2. `npm run collect:check -- <folder>/found` compares weekdays in the quotes with the calendar and the rule with every known year.
-3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here.
+3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here. An edition that the scheduled update looked at later than the collected file stays as the update left it.
 
 What the last step decides for the next year:
 
@@ -57,6 +56,7 @@ What the last step decides for the next year:
 | `expected` | The organiser or the city states the rule, two years agree with it, or an independent page states it and one recent year agrees |
 | `uncertain` | Only an encyclopedia or a registry gives it, an older year left the rule, or two rules fit the known years and give different days. The other day is in `alternative_start` |
 | `month_only` | One year is known, or the newest one left the rule. Within three days of the edge of a month, not even the month is said |
+| `cancelled` | An organiser or a city hall called the edition off |
 
 A reading, and an English name spelled from it, enter only when a page gives the reading. Guesses stay in the notes.
 

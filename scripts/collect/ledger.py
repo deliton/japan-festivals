@@ -31,39 +31,32 @@ class Ledger:
         taken = [n for name, n in self.ids.items() if name.startswith(prefix) and base < n < base + COUNTER]
         return max(taken, default=base) + 1
 
-    def id_of(self, code: str, kind: str, key: str) -> int:
-        full = f"{kind}|{code}|{plain(key)}"
-        if full not in self.ids:
-            self.ids[full] = self.next_id(kind, code)
-        return self.ids[full]
+    def id_of(self, code: str, kind: str, names: list[str], known: int | None = None) -> int:
+        keys = [f"{kind}|{code}|{name}" for name in names]
+        number = known or next((self.ids[key] for key in keys if key in self.ids), None)
+        number = number or self.next_id(kind, code)
+        for key in keys:
+            self.ids.setdefault(key, number)
+        return number
 
-    def adopt(self, code: str, name: str) -> str:
-        lasting = f"event|{code}|{plain(lasting_name(name))}"
-        dated = f"event|{code}|{plain(name)}"
-        if lasting not in self.ids and dated in self.ids:
-            self.ids[lasting] = self.ids[dated]
-        return lasting
-
-    def shared_name(self, code: str, key: str, place: str) -> int:
-        at_place = f"{key}@{plain(place)}"
-        owned = {number for name, number in self.ids.items() if name.startswith(f"{key}@")}
-        if at_place not in self.ids:
-            free = key in self.ids and self.ids[key] not in owned
-            self.ids[at_place] = self.ids[key] if free else self.next_id("event", code)
-            self.ids.setdefault(key, self.ids[at_place])
-        return self.ids[at_place]
+    def event_id(self, code: str, event: dict) -> int:
+        name = f"{plain(lasting_name(event['name_ja']))}@{plain(event['place']['name_ja'])}"
+        return self.id_of(code, "event", [name], event.get("id"))
 
     def event_ids(self, code: str, events: list[dict]) -> list[int]:
-        names = Counter(plain(lasting_name(event["name_ja"])) for event in events)
-        numbers = []
-        for event in events:
-            key = self.adopt(code, event["name_ja"])
-            if names[plain(lasting_name(event["name_ja"]))] > 1:
-                numbers.append(self.shared_name(code, key, event["place"]["name_ja"]))
-            else:
-                self.ids.setdefault(key, self.next_id("event", code))
-                numbers.append(self.ids[key])
-        return numbers
+        kept = [event for event in events if event.get("id")]
+        numbers = {id(event): self.event_id(code, event) for event in [*kept, *events]}
+        counts = Counter(numbers.values())
+        twice = [event["name_ja"] for event in events if counts[numbers[id(event)]] > 1]
+        if twice:
+            raise ValueError(f"{code}: give these festivals different names: {', '.join(twice)}")
+        return [numbers[id(event)] for event in events]
+
+    def place_id(self, code: str, place: dict) -> int:
+        spot = plain(place.get("town_ja") or place.get("address_ja") or "")
+        name = plain(place["name_ja"])
+        names = [place["qid"]] if place.get("qid") else [f"{name}@{spot}" if spot else name]
+        return self.id_of(code, "place", names, place.get("id"))
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)

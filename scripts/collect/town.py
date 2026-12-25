@@ -3,7 +3,7 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import dataclass, field
 
-from festival import Setting, Verdict, judge
+from festival import Setting, Verdict, judge, one_of
 from hosts import Hosts
 from ledger import Ledger, lasting_name
 from names import place_name
@@ -11,6 +11,28 @@ from positions import Positions, Town
 
 NO_POSITION = {"address_ja": None, "town_ja": None, "town_en": None, "lat": None, "lon": None}
 READ = ("ok", "stored_copy")
+GIVES = ("year", "rule", "both", "none")
+KINDS = tuple(
+    [
+        "city_events",
+        "city_tourism",
+        "city_culture",
+        "city_policy",
+        "open_data",
+        "tourism_association",
+        "shrine",
+        "temple",
+        "danjiri",
+        "preservation",
+        "fireworks",
+        "organiser",
+        "shopping_street",
+        "local_news",
+        "listing",
+        "wikipedia",
+        "other",
+    ]
+)
 PRIVATE = tuple(
     [
         "happens_ja",
@@ -61,11 +83,6 @@ def repeated(events: list[dict]) -> set[str]:
     return {name for name, count in names.items() if count > 1}
 
 
-def place_number(ledger: Ledger, town: Town, place: dict, qids: dict[str, str]) -> int:
-    place["qid"] = place.get("qid") or qids.get(place["name_ja"])
-    return ledger.id_of(town.code, "place", place["qid"] or place["name_ja"])
-
-
 def private_note(event: dict, verdict: Verdict) -> dict:
     return {
         "name_ja": event["name_ja"],
@@ -78,7 +95,8 @@ def add_event(done: Compiled, number: int, place: dict, verdict: Verdict) -> Non
     if verdict.held_because:
         done.held[verdict.held_because] += 1
         return
-    done.places[place["id"]] = place
+    known = done.places.get(place["id"])
+    done.places[place["id"]] = place if known is None or known["precision"] == "unknown" else known
     done.events.append({"id": number, "place": place["id"], **verdict.row})
 
 
@@ -88,12 +106,23 @@ def links_of(found: dict, numbers: dict[str, list[int]], hosts: Hosts) -> list[d
         source = hosts.source_of(link["url"])
         if source is None or link["status"] not in READ:
             continue
-        url = hosts.link_of(link["url"])
-        row = rows.setdefault(url, {"id": "", "url": url, "source": source, "events": [], "kind": link["kind"]})
+        url, kind = hosts.link_of(link["url"]), one_of(link["kind"], KINDS, "other")
+        row = rows.setdefault(url, {"id": "", "url": url, "source": source, "events": [], "kind": kind})
         row["events"] = sorted({*row["events"], *numbers.get(link["url"], [])})
-        row |= {"dates": link.get("dates"), "newest_year": link.get("newest_year"), "checked_on": found["checked_on"]}
+        row |= {
+            "dates": one_of(link.get("dates"), GIVES, "none"),
+            "newest_year": link.get("newest_year"),
+            "checked_on": found["checked_on"],
+        }
     ordered = sorted(rows.values(), key=lambda row: row["url"])
     return [row | {"id": f"{found['municipality']}-{index:03}"} for index, row in enumerate(ordered, start=1)]
+
+
+def spot_of(event: dict, qids: dict[str, str], code: str, ledger: Ledger) -> dict:
+    spot = event["place"]
+    spot["qid"] = spot.get("qid") or qids.get(spot["name_ja"])
+    spot["id"] = ledger.place_id(code, spot)
+    return spot
 
 
 def compile_town(found: dict, seed: dict, town: Town, tools: tuple[Ledger, Positions, Setting]) -> Compiled:
@@ -101,11 +130,12 @@ def compile_town(found: dict, seed: dict, town: Town, tools: tuple[Ledger, Posit
     done, pages = Compiled(), {}
     names = Counter(place["name"] for place in seed["places"])
     qids = {place["name"]: place["qid"] for place in seed["places"] if names[place["name"]] == 1}
-    ended = {row["name_ja"] for row in found.get("ended") or []}
+    ended = {lasting_name(row["name_ja"]) for row in found.get("ended") or []}
     twice = repeated(found["events"])
     for number, event in zip(ledger.event_ids(town.code, found["events"]), found["events"], strict=True):
         verdict = judge(event, ended, twice, setting)
-        place = place_row(place_number(ledger, town, event["place"], qids), event["place"], town, positions)
+        event["id"], spot = number, spot_of(event, qids, town.code, ledger)
+        place = place_row(spot["id"], spot, town, positions)
         add_event(done, number, place, verdict)
         done.notes[str(number)] = private_note(event, verdict)
         for url in [] if verdict.held_because else verdict.evidence.urls:

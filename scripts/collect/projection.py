@@ -1,10 +1,12 @@
 from __future__ import annotations
 
+from calendar import monthrange
 from dataclasses import dataclass
 from datetime import date
 
 import rules
-from evidence import Edition, Evidence
+from evidence import HAPPENED, Edition, Evidence
+from ledger import lasting_name
 
 NEXT_YEAR = 2027
 RECENT = 2025
@@ -34,9 +36,13 @@ def split(rule: rules.Rule, editions: list[Edition]) -> tuple[set[int], set[int]
     return fits, {edition.year for edition in editions} - fits
 
 
+def is_near_edge(day: date) -> bool:
+    return day.day <= EDGE or day.day > monthrange(day.year, day.month)[1] - EDGE
+
+
 def month_of(editions: list[Edition]) -> int | None:
     months = {edition.start.month for edition in editions}
-    near_edge = any(edition.start.day <= EDGE or edition.start.day > 31 - EDGE for edition in editions)
+    near_edge = any(is_near_edge(edition.start) for edition in editions)
     return None if len(months) != 1 or near_edge else months.pop()
 
 
@@ -57,7 +63,7 @@ def voice(evidence: Evidence) -> str:
 
 def rivals(code: str) -> list[str]:
     name, *rest = code.split(":")
-    if name not in ("S", "SAT", "SATSUN", "W"):
+    if name not in ("S", "SAT", "MON", "SATSUN", "W"):
         return []
     month, nth = rest
     swapped = {"4": "-1", "-1": "4"}.get(nth)
@@ -87,7 +93,7 @@ def agreed(code: str, days: tuple[date, date], evidence: Evidence, fits: set[int
         return Forecast(code, "past_dates", "unstable", "uncertain", days, other_days=other)
     if len(fits) >= 2:
         return Forecast(code, "past_dates", recent(fits), "expected", days)
-    if fits and evidence.listed:
+    if fits and evidence.listed and max(fits) >= OLD:
         return Forecast(code, "two_sources", recent(fits), "expected", days)
     if fits:
         return Forecast(code, "last_known_date", "single_year", "uncertain", days)
@@ -109,6 +115,8 @@ def by_rule(code: str, rule: rules.Rule, evidence: Evidence) -> Forecast:
 def announced(code: str | None, edition: Edition) -> Forecast:
     days = (edition.start, edition.end)
     code = code or f"M:{edition.start.month}"
+    if edition.state in ("cancelled", "not_held"):
+        return Forecast(code, "announcement", "announced", "cancelled", days)
     if edition.official:
         return Forecast(code, "announcement", "announced", "confirmed", days)
     return Forecast(code, "independent_list", "unchecked", "expected", days)
@@ -138,15 +146,25 @@ def next_occurrence(found: Forecast, checked_on: str) -> dict:
     return row | NO_ALTERNATIVE | {"checked_on": checked_on}
 
 
+def overlap(one: Edition, other: Edition) -> bool:
+    return one.start <= other.end and other.start <= one.end
+
+
 def this_year(evidence: Evidence, checked_on: str) -> list[dict]:
-    states = {"held": "confirmed", "announced": "confirmed", "cancelled": "cancelled"}
-    found: dict[date, dict] = {}
-    for edition in evidence.editions:
-        if edition.year == NEXT_YEAR - 1 and edition.official and edition.state in states:
-            known = found.get(edition.start)
-            if known is None or edition.state == "cancelled" or edition.end.isoformat() > known["end"]:
-                found[edition.start] = occurrence(edition.start, edition.end, states[edition.state], checked_on)
-    return [found[start] for start in sorted(found)]
+    official = [item for item in evidence.editions if item.year == NEXT_YEAR - 1 and item.official]
+    cancelled = [item for item in official if item.state == "cancelled"]
+    found: dict[date, Edition] = {item.start: item for item in cancelled}
+    for item in official:
+        known = found.get(item.start)
+        if item.state not in HAPPENED or any(overlap(item, other) for other in cancelled):
+            continue
+        if known is None or item.end > known.end:
+            found[item.start] = item
+    states = {"cancelled": "cancelled"}
+    return [
+        occurrence(item.start, item.end, states.get(item.state, "confirmed"), checked_on)
+        for _, item in sorted(found.items())
+    ]
 
 
 def past(evidence: Evidence) -> list[dict]:
@@ -158,7 +176,7 @@ def past(evidence: Evidence) -> list[dict]:
 def reason_to_hold(event: dict, evidence: Evidence, found: Forecast, ended: set[str]) -> str | None:
     last_year = max(evidence.last_year or 0, event.get("last_year_seen") or 0)
     checks = (
-        ("ended", event["name_ja"] in ended),
+        ("ended", lasting_name(event["name_ja"]) in ended),
         ("doubtful", event.get("visit") == "doubtful"),
         ("no page that may be used", not evidence.urls),
         ("no date, rule or month", found.days is None and found.month is None and not evidence.dated),

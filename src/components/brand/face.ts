@@ -1,0 +1,21 @@
+import { CREAM, INK, PINK } from "./colors";
+import { blob, line } from "./shapes";
+
+const LEFT_EAR = "M298 250L452 420L284 500Z";
+const RIGHT_EAR = "M726 250L740 500L572 420Z";
+const HEAD = "M256 562C256 420 368 376 512 376S768 420 768 562C768 698 640 784 512 784S256 698 256 562Z";
+
+export const FACE_OUTLINE = [blob(LEFT_EAR, INK, 104), blob(RIGHT_EAR, INK, 104), blob(HEAD, INK, 32)];
+
+export const FACE = [
+  blob(LEFT_EAR, CREAM, 72),
+  blob(RIGHT_EAR, CREAM, 72),
+  { d: HEAD, fill: CREAM },
+  blob("M318 322L396 410L312 446Z", PINK, 30),
+  blob("M706 322L712 446L628 410Z", PINK, 30),
+  blob("M742 462Q812 420 846 446L826 486Q800 470 758 500Z", INK, 18),
+  blob("M748 492Q820 500 828 556L784 560Q776 526 742 520Z", INK, 18),
+  line("M282 488Q512 390 742 488", INK, 58),
+];
+
+export const KNOT = { cx: 752, cy: 490, r: 34, fill: INK };

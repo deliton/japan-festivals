@@ -1,0 +1,33 @@
+.slot {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 0;
+}
+
+.slot small {
+  display: block;
+  height: 1.125rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.slot ins {
+  display: block;
+  width: 100%;
+  height: calc(100% - 1.125rem);
+  background: var(--sunk);
+  text-decoration: none;
+}
+
+.banner,
+.box {
+  width: 18.75rem;
+  height: 16.75rem;
+}
+
+@media (min-width: 60rem) {
+  .banner {
+    width: 45.5rem;
+    height: 6.75rem;
+  }
+}

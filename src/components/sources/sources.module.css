@@ -1,0 +1,99 @@
+.text {
+  max-width: 47.5rem;
+  line-height: 1.9;
+}
+
+.sources {
+  display: grid;
+  gap: 0 1.5rem;
+}
+
+.sources li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-width: 0;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.sources b {
+  font-size: 1.0625rem;
+}
+
+.sources a,
+.photos a {
+  padding-block: 0.125rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.photos {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.photos li {
+  display: flex;
+  gap: 0.75rem;
+  min-width: 0;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  background: var(--surface);
+}
+
+.photos img {
+  width: 5rem;
+  height: 3.75rem;
+  border-radius: 0.625rem;
+  background: var(--sunk);
+  object-fit: contain;
+}
+
+.photos li > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.photos b {
+  font-size: 0.9375rem;
+}
+
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.report {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--muted);
+}
+
+@media (min-width: 48rem) {
+  .sources,
+  .photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .photos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

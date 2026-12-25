@@ -52,7 +52,7 @@ bench/           Measurements
 
 ## Settings
 
-All are optional. See `.env.example`. The Python build reads the environment only, not `.env.local`.
+All are optional, and an empty value counts as none. See `.env.example`. The Python build reads the environment only, not `.env.local`.
 
 | Variable | Use |
 | --- | --- |
@@ -61,6 +61,10 @@ All are optional. See `.env.example`. The Python build reads the environment onl
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
 | `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |
 | `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent |
+| `NEXT_PUBLIC_CONTACT` | Email address, or an `https://` page, for questions and for owners who want a photo or text taken down. Without it the pages say that it is still to come |
+| `NEXT_PUBLIC_FORMS` | `1` opens the forms for photos, reports and organisers and shows the link to send a photo. Without it they say that they are not open yet. Sending itself is not built: open them only after it is, and change the texts of the about, support and privacy pages, which say that they are closed |
+| `NEXT_PUBLIC_PREVIEW` | `1` lets the map page show its error states with `?map=down`, `slow`, `noscript` or `nowebgl` |
+| `YOIBI_NOINDEX` | Any value asks search engines to leave the whole site out |
 
 ## API
 
@@ -71,6 +75,7 @@ Files made once at build, served without running code:
 | `/data/manifest.json` | Version of the data, the whole file and the deltas |
 | `/api/v1/areas` | The 47 prefectures and their municipalities, with counts |
 | `/api/v1/sources` | Sources, terms and credits |
+| `/places.json` | Middle of each municipality of `data/geo/towns.csv`, for "My places" on the site |
 
 Functions that read the database:
 
@@ -115,7 +120,7 @@ No image file is in this repository: the pages load them from Wikimedia Commons.
 2. **Reading.** Only pages listed in the festival's `sources` or in `data/links/`, and never one of a source marked `not_allowed`. The reader follows robots.txt and asks each site at most once a second. A page with an open licence is kept between runs, so an unchanged one is not downloaded again. No copy is kept of a `facts_only` page: a run takes only the date from it.
 3. **Finding the date.** The festival's name has to stand on one line of the page by itself, not inside a longer name. A row of a table and an item of a list count alone, unless they say 名称 and the next ones say 日時; under a heading the reader goes as far as the next heading, and a line that says 日時 or 開催日 wins over other dates. The year must be written, or proved by the weekday together with the year in the page's headings or its date of update. One date is an answer. Two, or a leftover day, are a question. A date whose year nothing proves is only listed in the report.
 4. **Changing.** Only an official source (`"official": true` in `data/sources.json`) changes a date. A date announced as we expected becomes `confirmed`. A new date, or a cancellation said right after or before the name, is written too, but the pull request is then a draft that asks a person to open the page and compare: a program can take the date of something else for the festival's. When a festival is over, its next edition is added from its rule, as `expected` or `uncertain`, never as confirmed.
-5. **Doubt goes to a person.** Any other word about a cancellation, a postponement or a change, wherever it stands on the page, is a question, except when it only says what happens in bad weather, names only years long gone, or stands in a row or an item with the date or the cells of another festival. The words are a fixed list, and a notice inside a picture is not seen. So are pages that disagree, a date that is over, more than 45 days away, or of another edition, a different number of days, and a date other than ours on a page that also gives ours. Questions are listed and not applied. To answer one, or to refuse a change, correct the festival, or only set `checked_on` to the day you looked: it does not come back until the page's date or notice changes.
+5. **Doubt goes to a person.** Any other word about a cancellation, a postponement or a change, wherever it stands on the page, is a question, except when it only says what happens in bad weather, names only years long gone, is about refunds, tickets or applications, marks another festival by name as 休止中 (with the part of the page under that name), or stands in a row or an item with the date or the cells of another festival. The words are a fixed list, and a notice inside a picture is not seen. So are pages that disagree, a date that is over, more than 45 days away, or of another edition, a different number of days, and a date other than ours on a page that also gives ours. Questions are listed and not applied. To answer one, or to refuse a change, correct the festival, or only set `checked_on` to the day you looked: it does not come back until the page's date or notice changes.
 6. **Stops.** Many unreadable pages, many moved dates, many cancellations, the same new date for several festivals of one page, or festivals that disappear make the run fail, and the pull request is a draft. A run with questions and no change to propose fails too, because a passing run tells nobody.
 
 The result is one pull request, renewed by each run until somebody merges it, and closed when a run that read every page finds nothing to change. A run that missed a page leaves it as it is when it has nothing new, and otherwise renews it with what the other pages say. What the missed page said comes back once it can be read. It lists every change with the page it came from, what is left for a person and which pages failed. Nothing merges by itself, so look at the page behind a change before you merge. GitHub holds the checks of a pull request opened by a workflow until somebody with write access presses "Approve workflows to run".

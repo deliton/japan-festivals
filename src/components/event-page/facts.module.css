@@ -1,0 +1,36 @@
+.facts,
+.stacked {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.facts > div {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.facts dt,
+.stacked dt {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.75rem;
+}
+
+.facts dt {
+  flex: none;
+  width: 6.5rem;
+}
+
+.facts dd,
+.stacked dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.facts small,
+.stacked small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}

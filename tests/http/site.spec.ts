@@ -142,27 +142,27 @@ it("sends the visitor to a language", async () => {
 });
 
 it("renders the list in both languages", async () => {
-  const ja = await html("/ja?from=2027-08-28&to=2027-08-28");
-  expect(ja).toContain('<html lang="ja">');
+  const ja = await html("/ja/list?from=2027-08-28&to=2027-08-28");
+  expect(ja).toContain('<html lang="ja"');
   expect(ja).toContain("例年の見込み");
   expect(ja).toContain('name="robots" content="noindex, follow"');
   const en = await html("/en");
   expect(en).toContain("<title>Yoibi: Matsuri &amp; Fireworks</title>");
   expect(en).toContain('hrefLang="ja"');
-  expect((await get("/ja?from=nonsense")).status).toBe(200);
+  expect((await get("/ja/list?from=nonsense")).status).toBe(200);
   expect((await get("/fr")).status).toBe(404);
 });
 
 it("renders an event with its warning, links and metadata", async () => {
   const ja = await html(`/ja/events/${shioya}`);
-  expect(ja).toContain("<title>塩屋 盆踊り 2027 | よいび</title>");
+  expect(ja).toContain("<title>塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み｜よいび</title>");
   expect(ja).toContain("主催者の発表はまだありません");
   expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${shioya}"`));
   expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${shioya}"`));
   expect(ja).not.toContain("application/ld+json");
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
-  expect(en).toContain('<html lang="en">');
+  expect(en).toContain('<html lang="en"');
   expect(en).toContain("Expected date");
   expect((await get("/ja/events/1")).status).toBe(404);
 });

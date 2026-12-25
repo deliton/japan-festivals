@@ -57,10 +57,6 @@ export function eventDetail(db: DatabaseSync, id: number, today: string): EventD
   };
 }
 
-export function cities(db: DatabaseSync): { code: string; name_ja: string; name_en: string }[] {
-  return all(db, "SELECT code, name_ja, name_en FROM municipality ORDER BY code");
-}
-
 export function indexableEvents(db: DatabaseSync): { id: number; checked_on: string }[] {
   return all(
     db,

@@ -78,7 +78,7 @@ jobs:
           path: build/refresh
       - id: apply
         run: python3 scripts/data/refresh.py apply
-      - run: cat build/refresh/pull-request.md >> "$GITHUB_STEP_SUMMARY"
+      - run: tee -a "$GITHUB_STEP_SUMMARY" < build/refresh/pull-request.md
       - run: npm run test:data
       - run: npm run data:build
       - name: Open, renew or close the pull request

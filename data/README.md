@@ -48,6 +48,8 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 2. `npm run collect:check -- <folder>/found` compares weekdays in the quotes with the calendar and the rule with every known year.
 3. `npm run collect:compile -- 27 <folder>` writes `catalog/`, `links/` and `surveyed_on` from them. Quotes, descriptions and doubts go to `<folder>/notes` and never here. An edition that the scheduled update looked at later than the collected file stays as the update left it.
 
+The same place name in the same town on the same day is taken for one festival entered twice, and `npm run test:data` stops. It passes when the registry or Wikipedia has a page for each: 明石市林二丁目 really has three 恵比須神社, and the registry gives each its own street address.
+
 What the last step decides for the next year:
 
 | State | When |

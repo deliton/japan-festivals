@@ -30,6 +30,16 @@ export function whenLoaded(run: () => void): () => void {
   };
 }
 
+export function whenSeen(canvas: HTMLCanvasElement, run: () => void): () => void {
+  const sight = new IntersectionObserver((entries) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    sight.disconnect();
+    run();
+  });
+  sight.observe(canvas);
+  return () => sight.disconnect();
+}
+
 export function wantsStill(): boolean {
   const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
   return matchMedia(REDUCED).matches || connection?.saveData === true;

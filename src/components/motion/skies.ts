@@ -10,11 +10,13 @@ export interface Sky {
   unit: number;
   ground: number;
   stage: Stage;
+  opening: readonly Cue[];
+  repeatsFrom: number;
 }
 
 type Cue = readonly [kind: ShellKind, opens: number, spot: number, colours: Colours];
 
-const OPENING: readonly Cue[] = [
+const APP_OPENING: readonly Cue[] = [
   ["kiku", 1.9, 0, COLOURS.coral],
   ["botan", 2.9, 1, COLOURS.sky],
   ["senrin", 3.7, 2, COLOURS.gold],
@@ -23,7 +25,15 @@ const OPENING: readonly Cue[] = [
   ["kitsune", 11.6, 0, COLOURS.coral],
 ];
 
-const REPEATS_FROM = 14.5;
+const HOME_OPENING: readonly Cue[] = [
+  ["kiku", 1.5, 0, COLOURS.coral],
+  ["botan", 2.2, 1, COLOURS.sky],
+  ["kiku", 3.1, 2, COLOURS.gold],
+  ["yanagi", 5.2, 0, COLOURS.willow],
+  ["kiku", 6.3, 1, COLOURS.pink],
+  ["senrin", 7.6, 2, COLOURS.sky],
+];
+
 const STARS = 80;
 
 function scaled(unit: number, floor: number, spots: readonly (readonly [number, number, number])[]): Stage {
@@ -43,6 +53,8 @@ export const SKIES: Record<SkyName, Sky> = {
       [1400, 160, 120],
       [760, 205, 105],
     ]),
+    opening: HOME_OPENING,
+    repeatsFrom: 8.6,
   },
   app: {
     size: [1600, 1000],
@@ -53,6 +65,8 @@ export const SKIES: Record<SkyName, Sky> = {
       [1300, 192, 156],
       [1150, 392, 92],
     ]),
+    opening: APP_OPENING,
+    repeatsFrom: 14.5,
   },
 };
 
@@ -72,11 +86,11 @@ export function stageBelow({ stage, ground }: Sky, top: number): Stage {
   };
 }
 
-export function skyShow(stage: Stage): Show {
+export function skyShow({ opening, repeatsFrom }: Sky, stage: Stage): Show {
   return new Show(
     stage,
-    OPENING.flatMap((cue, order) => cued(stage, cue, order)),
-    REPEATS_FROM,
+    opening.flatMap((cue, order) => cued(stage, cue, order)),
+    repeatsFrom,
   );
 }
 

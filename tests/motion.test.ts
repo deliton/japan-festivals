@@ -14,7 +14,7 @@ const shell = (opens: number, radius = 60): Launch =>
 const everySky: [string, Sky][] = Object.entries(SKIES);
 
 function tenMinutes(sky: Sky): Launch[] {
-  const show = skyShow(sky.stage);
+  const show = skyShow(sky, sky.stage);
   const found = new Set<Launch>(show.opening);
   for (let t = 0; t < 600; t += 5) for (const l of show.at(t)) found.add(l);
   return [...found].toSorted((a, b) => opensAt(a) - opensAt(b));
@@ -105,7 +105,7 @@ describe.each(everySky)("the show of the %s page", (_, sky) => {
   });
 
   it("shows every rocket from the moment it leaves the ground", () => {
-    const show = skyShow(sky.stage);
+    const show = skyShow(sky, sky.stage);
     for (const l of launches) expect(show.at(l.at + 0.001).some((o) => opensAt(o) === opensAt(l))).toBe(true);
   });
 

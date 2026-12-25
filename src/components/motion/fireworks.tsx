@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import ui from "../ui/ui.module.css";
 import styles from "./fireworks.module.css";
-import { mount, wantsStill, whenLoaded, type Mounted } from "./mount";
+import { mount, wantsStill, whenLoaded, whenSeen, type Mounted } from "./mount";
 import type { SkyName } from "./skies";
 
 const WORDS = {
@@ -23,21 +23,25 @@ function useFireworks(sky: SkyName) {
   const [mounted, setMounted] = useState<Mounted | null>(null);
 
   useEffect(() => {
-    if (wantsStill()) return undefined;
+    const element = canvas.current;
+    if (!element || wantsStill()) return undefined;
     let current: Mounted | undefined;
+    let unwatch: (() => void) | undefined;
     let gone = false;
     const begin = async () => {
-      if (!canvas.current) return;
-      current = await mount(canvas.current, sky);
+      current = await mount(element, sky);
       if (gone) current.stop();
       else setMounted(current);
     };
     const cancel = whenLoaded(() => {
-      begin().catch(() => setMounted(null));
+      unwatch = whenSeen(element, () => {
+        begin().catch(() => setMounted(null));
+      });
     });
     return () => {
       gone = true;
       cancel();
+      unwatch?.();
       current?.stop();
     };
   }, [sky]);

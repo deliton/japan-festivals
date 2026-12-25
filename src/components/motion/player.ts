@@ -50,7 +50,7 @@ export class Player {
     if (!ctx) throw new Error("this browser gave no canvas to draw on");
     this.ctx = ctx;
     this.sky = SKIES[name];
-    this.show = skyShow(this.sky.stage);
+    this.show = skyShow(this.sky, this.sky.stage);
     this.stars = starsOf(this.sky);
   }
 
@@ -78,7 +78,7 @@ export class Player {
   private keepBelow(top: number) {
     if (Math.abs(top - this.top) < 1) return;
     this.top = top;
-    this.show = skyShow(stageBelow(this.sky, top));
+    this.show = skyShow(this.sky, stageBelow(this.sky, top));
   }
 
   private readonly tick = (now: number) => {

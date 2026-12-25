@@ -26,8 +26,12 @@ const NO_POSITION = 1193;
 
 describe("the title and description", () => {
   it("name the town, the date and how sure it is", () => {
-    expect(pageTitle(detail(SHIOYA).event, "ja")).toBe("塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み");
-    expect(pageTitle(detail(LUMINARIE).event, "ja")).toBe("第32回 神戸ルミナリエ 2027（神戸市中央区）｜1月29日(金)〜2月7日(日)・日程確定");
+    expect(pageTitle(detail(SHIOYA).event, "ja")).toBe(
+      "塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み",
+    );
+    expect(pageTitle(detail(LUMINARIE).event, "ja")).toBe(
+      "第32回 神戸ルミナリエ 2027（神戸市中央区）｜1月29日(金)〜2月7日(日)・日程確定",
+    );
     expect(pageTitle(detail(HANABI).event, "en")).toBe("Minato HANABI 2027 (Chuo-ku, Kobe) | October, day not set");
   });
 
@@ -46,7 +50,10 @@ describe("the dates", () => {
   });
 
   it("are written large with the weekday beside them", () => {
-    expect(posterParts(detail(SHIOYA).event, "ja")).toEqual([{ big: "8.28", small: "(土)" }, { big: "– 8.29", small: "(日)" }]);
+    expect(posterParts(detail(SHIOYA).event, "ja")).toEqual([
+      { big: "8.28", small: "(土)" },
+      { big: "– 8.29", small: "(日)" },
+    ]);
     expect(posterParts(detail(HANABI).event, "en")).toEqual([{ big: "Oct", small: "" }]);
     expect(posterParts({ ...detail(HANABI).event, month: null }, "ja")).toEqual([]);
   });
@@ -63,7 +70,9 @@ describe("the facts", () => {
     const { event } = detail(SHIOYA);
     expect(factRows(detail(SHIOYA), "ja")[0]?.notes).toContain("位置はおおよそです。");
     expect(directionsUrl(event)).toMatch(/^https:\/\/www\.google\.com\/maps\/search\//);
-    expect(directionsUrl(detail(WATATSUMI).event)).toBe("https://www.google.com/maps/dir/?api=1&destination=34.628724,135.054257");
+    expect(directionsUrl(detail(WATATSUMI).event)).toBe(
+      "https://www.google.com/maps/dir/?api=1&destination=34.628724,135.054257",
+    );
     expect(directionsUrl(detail(NO_POSITION).event)).toBeNull();
   });
 
@@ -83,7 +92,11 @@ describe("the facts", () => {
   it("list as unknown only what is really empty", () => {
     const bare = detail(WATATSUMI);
     expect(unknownKeys(bare, TODAY)).toEqual(["announcement", "hours", "content", "stalls", "access", "official"]);
-    const known = { ...bare, facts: [{ key: "stalls", value_ja: "あり", value_en: "Yes" }], event: { ...bare.event, official_url: "https://example.org" } };
+    const known = {
+      ...bare,
+      facts: [{ key: "stalls", value_ja: "あり", value_en: "Yes" }],
+      event: { ...bare.event, official_url: "https://example.org" },
+    };
     expect(unknownKeys(known, TODAY)).toEqual(["announcement", "hours", "content", "access"]);
     expect(unknownKeys(bare, "2027-12-01")[0]).toBe("next");
     expect(unknownKeys(detail(NO_POSITION), TODAY)).toContain("position");
@@ -97,7 +110,14 @@ describe("the facts", () => {
       { year: 2024, main_day: "2024-08-24", state: "held" },
       { year: 2025, main_day: null, state: "cancelled" },
     ];
-    const edition = { month: 8, alternative_start: null, alternative_end: null, checked_on: TODAY, start_date: "2026-08-22", end_date: "2026-08-23" };
+    const edition = {
+      month: 8,
+      alternative_start: null,
+      alternative_end: null,
+      checked_on: TODAY,
+      start_date: "2026-08-22",
+      end_date: "2026-08-23",
+    };
     const occurrences: PageDetail["occurrences"] = [
       ...base.occurrences,
       { ...edition, year: 2026, state: "confirmed" },

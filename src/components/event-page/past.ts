@@ -34,7 +34,12 @@ function earlier({ event, occurrences, past }: PageDetail): Edition[] {
 }
 
 export function pastRows(detail: PageDetail, lang: Lang): PastRow[] {
-  const listed = detail.past.map(({ year, main_day, state }): Edition => ({ year, start: main_day, end: main_day, state }));
+  const listed = detail.past.map(({ year, main_day, state }): Edition => ({
+    year,
+    start: main_day,
+    end: main_day,
+    state,
+  }));
   return [...listed, ...earlier(detail)]
     .map((edition) => ({
       year: edition.year,

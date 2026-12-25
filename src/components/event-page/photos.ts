@@ -25,6 +25,7 @@ export function photoText(image: PageImage, event: PageEvent, lang: Lang): strin
   return label && label !== name ? `${label}${EVENT_PAGE[lang].colon}${name}` : name;
 }
 
-export const showsEvent = ({ images }: PageDetail): boolean => images.some(({ kind }) => ["event", "organiser", "visitor"].includes(kind));
+export const showsEvent = ({ images }: PageDetail): boolean =>
+  images.some(({ kind }) => ["event", "organiser", "visitor"].includes(kind));
 
 export const needsCover = ({ images }: PageDetail): boolean => images.every(({ kind }) => kind === "place");

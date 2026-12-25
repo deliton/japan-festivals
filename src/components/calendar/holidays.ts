@@ -36,15 +36,19 @@ function equinoxes(year: number): [string, string] {
 }
 
 function substitutes(named: ReadonlySet<string>): string[] {
-  return [...named].filter((day) => weekday(day) === 0).map((sunday) => {
-    let day = addDays(sunday, 1);
-    while (named.has(day)) day = addDays(day, 1);
-    return day;
-  });
+  return [...named]
+    .filter((day) => weekday(day) === 0)
+    .map((sunday) => {
+      let day = addDays(sunday, 1);
+      while (named.has(day)) day = addDays(day, 1);
+      return day;
+    });
 }
 
 function sandwiched(named: ReadonlySet<string>): string[] {
-  return [...named].map((day) => addDays(day, 1)).filter((day) => !named.has(day) && weekday(day) !== 0 && named.has(addDays(day, 1)));
+  return [...named]
+    .map((day) => addDays(day, 1))
+    .filter((day) => !named.has(day) && weekday(day) !== 0 && named.has(addDays(day, 1)));
 }
 
 const known = new Map<number, ReadonlySet<string>>();

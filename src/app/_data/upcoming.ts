@@ -18,7 +18,11 @@ export function fillCells(events: readonly CardEvent[], cells = CELLS): CardEven
 }
 
 export function upcoming(today: string): CardEvent[] {
-  const pool = listEvents(database(), { from: today, undated: false, states: ["confirmed", "expected", "uncertain"] }, POOL).items;
+  const pool = listEvents(
+    database(),
+    { from: today, undated: false, states: ["confirmed", "expected", "uncertain"] },
+    POOL,
+  ).items;
   const ranked = pool
     .map((event) => ({ event, value: score(event, today, 0) }))
     .sort((a, b) => b.value - a.value || a.event.id - b.event.id)

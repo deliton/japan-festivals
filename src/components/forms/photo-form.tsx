@@ -24,9 +24,21 @@ export function PhotoForm({ lang, event }: { lang: Lang; event: number | null })
     if (ready) void submit(action.currentTarget, photos);
   };
   return (
-    <form className={styles.form} onSubmit={start} onChange={({ currentTarget }) => setAgreed(!currentTarget.querySelector("[type=checkbox]:not(:checked)"))}>
+    <form
+      className={styles.form}
+      onSubmit={start}
+      onChange={({ currentTarget }) => setAgreed(!currentTarget.querySelector("[type=checkbox]:not(:checked)"))}
+    >
       <PhotoPicker lang={lang} label={words.photos} photos={photos} onChange={setPhotos} />
-      <Field name="year" label={words.year} inputMode="numeric" pattern="(19|20)[0-9]{2}" maxLength={4} title={words.yearHint} placeholder={words.yearHint} />
+      <Field
+        name="year"
+        label={words.year}
+        inputMode="numeric"
+        pattern="(19|20)[0-9]{2}"
+        maxLength={4}
+        title={words.yearHint}
+        placeholder={words.yearHint}
+      />
       <Field name="credit" label={words.credit} placeholder={words.creditHint} maxLength={80} />
       <Check name="own">{words.own}</Check>
       <Check name="faces">{words.faces}</Check>

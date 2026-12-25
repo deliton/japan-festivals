@@ -5,7 +5,8 @@ import type { Lang } from "@/lib/dates";
 import { loadMunicipalities } from "./municipalities";
 import type { Place } from "./store";
 
-type Loading = { state: "idle" | "loading" | "failed"; all: readonly Place[] } | { state: "ready"; all: readonly Place[] };
+type Loading =
+  { state: "idle" | "loading" | "failed"; all: readonly Place[] } | { state: "ready"; all: readonly Place[] };
 
 export function useMunicipalities(lang: Lang) {
   const [loading, setLoading] = useState<Loading>({ state: "idle", all: [] });

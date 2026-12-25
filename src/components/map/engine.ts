@@ -49,7 +49,9 @@ function depthOf(data: MarkerData | null): string {
 }
 
 function sameMarker(old: MarkerData | null, now: MarkerData | null | undefined): boolean {
-  return old === now || (old?.count === now?.count && old?.lon === now?.lon && old?.lat === now?.lat && now !== undefined);
+  return (
+    old === now || (old?.count === now?.count && old?.lon === now?.lon && old?.lat === now?.lat && now !== undefined)
+  );
 }
 
 export class MapEngine {
@@ -162,7 +164,8 @@ export class MapEngine {
     if (points !== this.#points) {
       this.#points = points;
       this.#whenStyled(() => {
-        for (const source of POINT_SOURCES) void this.#map.getSource<GeoJSONSource>(source)?.setData(dataFor(source, points));
+        for (const source of POINT_SOURCES)
+          void this.#map.getSource<GeoJSONSource>(source)?.setData(dataFor(source, points));
       });
       this.#clear();
       this.#publish();

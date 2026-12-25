@@ -20,7 +20,17 @@ export interface Addresses {
   everywhere: string | null;
 }
 
-export function StepLink({ href, label, icon, kind }: { href: string | null; label: string; icon: IconName; kind: "day" | "month" }) {
+export function StepLink({
+  href,
+  label,
+  icon,
+  kind,
+}: {
+  href: string | null;
+  label: string;
+  icon: IconName;
+  kind: "day" | "month";
+}) {
   if (!href) return <span className={styles.stepOff} />;
   return (
     <Link href={href} scroll={false} prefetch={false} className={styles.step} aria-label={label}>
@@ -30,7 +40,17 @@ export function StepLink({ href, label, icon, kind }: { href: string | null; lab
   );
 }
 
-function OpenNext({ lang, upcoming, hrefOf, children }: { lang: Lang; upcoming: DayCount | null; hrefOf: Addresses["day"]; children: ReactNode }) {
+function OpenNext({
+  lang,
+  upcoming,
+  hrefOf,
+  children,
+}: {
+  lang: Lang;
+  upcoming: DayCount | null;
+  hrefOf: Addresses["day"];
+  children: ReactNode;
+}) {
   const words = CALENDAR[lang];
   const day = upcoming && dayTitle(upcoming.date, lang);
   return (
@@ -48,7 +68,17 @@ function OpenNext({ lang, upcoming, hrefOf, children }: { lang: Lang; upcoming: 
   );
 }
 
-function DayEvents({ lang, calendar, chosen, addresses }: { lang: Lang; calendar: CalendarMonth; chosen: ChosenDay; addresses: Addresses }) {
+function DayEvents({
+  lang,
+  calendar,
+  chosen,
+  addresses,
+}: {
+  lang: Lang;
+  calendar: CalendarMonth;
+  chosen: ChosenDay;
+  addresses: Addresses;
+}) {
   const words = CALENDAR[lang];
   const [only] = calendar.total === 1 ? chosen.events : [];
   return (

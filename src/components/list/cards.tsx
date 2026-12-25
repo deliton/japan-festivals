@@ -54,7 +54,13 @@ export function Cards({ lang, address, today, events, folds, origins }: CardsPro
         return (
           <Fragment key={event.occurrence_id}>
             <li id={isStart ? anchorOf(index) : undefined} className={event.is_platinum ? grid.wide : undefined}>
-              <EventCard event={event} lang={lang} today={today} origins={origins} withReason={hasReason(event, lang, today)} />
+              <EventCard
+                event={event}
+                lang={lang}
+                today={today}
+                origins={origins}
+                withReason={hasReason(event, lang, today)}
+              />
             </li>
             {fold && <FoldRow lang={lang} address={address} today={today} fold={fold} />}
             {index === AD_AFTER - 1 && hasAd("list") && (

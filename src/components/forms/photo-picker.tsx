@@ -16,7 +16,9 @@ function Preview({ file, label }: { file: File; label: string }) {
     return () => URL.revokeObjectURL(address);
   }, [file]);
   if (failed) return <span className={styles.preview}>{label}</span>;
-  return <img ref={image} alt={label} width={96} height={96} className={styles.preview} onError={() => setFailed(true)} />;
+  return (
+    <img ref={image} alt={label} width={96} height={96} className={styles.preview} onError={() => setFailed(true)} />
+  );
 }
 
 function problemText(problem: PhotoProblem, lang: Lang): string {

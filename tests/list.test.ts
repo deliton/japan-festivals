@@ -38,8 +38,17 @@ describe("reading the address", () => {
 
   it("reads what a plain form sends", () => {
     const { address, ignored } = read({
-      q: "", type: ["matsuri", "fireworks"], when: "weekend", from: "", to: "", near: [AKASHI, SANNOMIYA], radius_km: "", city: "28",
-      scale: ["neighbourhood", "regional", "national"], state: ["confirmed,expected,month_only,cancelled", "uncertain"], sort: "best",
+      q: "",
+      type: ["matsuri", "fireworks"],
+      when: "weekend",
+      from: "",
+      to: "",
+      near: [AKASHI, SANNOMIYA],
+      radius_km: "",
+      city: "28",
+      scale: ["neighbourhood", "regional", "national"],
+      state: ["confirmed,expected,month_only,cancelled", "uncertain"],
+      sort: "best",
     });
     expect(ignored).toEqual([]);
     expect(queryOf(address)).toBe(`from=2026-12-26&to=2026-12-27&prefecture=28&near=${AKASHI};${SANNOMIYA}`);
@@ -70,15 +79,23 @@ describe("reading the address", () => {
 
   it("goes back to the first page when a filter changes, and drops what needs places", () => {
     const { address } = read({ near: AKASHI, radius_km: "30", sort: "distance", page: "3" });
-    expect(queryOf(changed(address, { type: "fireworks" }))).toBe(`type=fireworks&near=${AKASHI}&radius_km=30&sort=distance`);
+    expect(queryOf(changed(address, { type: "fireworks" }))).toBe(
+      `type=fireworks&near=${AKASHI}&radius_km=30&sort=distance`,
+    );
     expect(queryOf(changed(address, { near: [] }))).toBe("");
   });
 
   it("knows which filters are narrow", () => {
-    expect([{}, { type: "fireworks" }, { prefecture: "28" }, { from: "2027-01-01" }].map((raw) => isNarrow(read(raw).address))).toEqual([
-      false, false, false, false,
+    expect(
+      [{}, { type: "fireworks" }, { prefecture: "28" }, { from: "2027-01-01" }].map((raw) =>
+        isNarrow(read(raw).address),
+      ),
+    ).toEqual([false, false, false, false]);
+    expect([{ q: "祭" }, { city: "28108" }, { when: "today" }].map((raw) => isNarrow(read(raw).address))).toEqual([
+      true,
+      true,
+      true,
     ]);
-    expect([{ q: "祭" }, { city: "28108" }, { when: "today" }].map((raw) => isNarrow(read(raw).address))).toEqual([true, true, true]);
   });
 });
 
@@ -89,7 +106,8 @@ describe("the choices of when", () => {
   });
 
   it("recognises a range it offers", () => {
-    for (const when of ["any", "today", "weekend", "month"] as const) expect(whenOf(rangeOf(when, TODAY), TODAY)).toBe(when);
+    for (const when of ["any", "today", "weekend", "month"] as const)
+      expect(whenOf(rangeOf(when, TODAY), TODAY)).toBe(when);
     expect(whenOf({ from: "2027-01-01" }, TODAY)).toBe("dates");
   });
 });

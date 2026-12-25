@@ -23,7 +23,12 @@ function reasons(detail: PageDetail, lang: Lang): Fact[] {
     ...(usual ? [{ key: "rule", label: words.rule, value: usual }] : []),
     { key: "date", label: usual ? words.applied(event.year) : words.announced, value: whenText(event, lang) },
     ...(alternative ? [{ key: "alternative", label: words.alternative, value: alternative }] : []),
-    { key: "evidence", label: words.evidence, value: BASIS_TEXT[event.basis]?.[lang] ?? event.basis, notes: stability ? [stability] : [] },
+    {
+      key: "evidence",
+      label: words.evidence,
+      value: BASIS_TEXT[event.basis]?.[lang] ?? event.basis,
+      notes: stability ? [stability] : [],
+    },
   ];
 }
 

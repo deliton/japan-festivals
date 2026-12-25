@@ -18,7 +18,8 @@ export const loadEvent = cache((id: string): PageDetail | null =>
 
 function around(event: EventSummary, from: string, to: string, today: string): EventSummary[] {
   const filters = { from, to, states: STATES, undated: false };
-  if (event.lat === null || event.lon === null) return listEvents(database(), { ...filters, city: event.city_code }, LIMIT + 1).items;
+  if (event.lat === null || event.lon === null)
+    return listEvents(database(), { ...filters, city: event.city_code }, LIMIT + 1).items;
   const point = { lat: event.lat, lon: event.lon, radiusKm: RADIUS_KM };
   return nearEvents(database(), { ...filters, ...point, today, sort: "distance", limit: LIMIT + 1 });
 }

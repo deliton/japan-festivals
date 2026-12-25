@@ -1,7 +1,15 @@
 import type { Metadata } from "next";
 import { AreaRows } from "@/components/areas/area-rows";
 import styles from "@/components/areas/areas.module.css";
-import { areaDescription, AREAS, localName, notCoveredText, pageHeading, pageTitle, yearText } from "@/components/areas/copy";
+import {
+  areaDescription,
+  AREAS,
+  localName,
+  notCoveredText,
+  pageHeading,
+  pageTitle,
+  yearText,
+} from "@/components/areas/copy";
 import { MonthList } from "@/components/areas/month-list";
 import { MoreLink } from "@/components/areas/more-link";
 import { Trail } from "@/components/areas/trail";

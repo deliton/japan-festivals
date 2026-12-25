@@ -12,8 +12,8 @@ import type { MapStatus } from "./status";
 function Credit({ lang }: { lang: Lang }) {
   return (
     <p className={styles.credit} aria-label={MAP[lang].credit} lang="en">
-      <a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> Data from{" "}
-      <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
+      <a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> Data
+      from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
     </p>
   );
 }
@@ -59,7 +59,11 @@ function Panel({ status, lang, art, onRetry }: { status: MapStatus; lang: Lang; 
   const words = MAP[lang];
   const failed = status.phase === "failed";
   return (
-    <div role="status" className={status.phase === "ready" ? styles.noPanel : styles.panel} data-trouble={status.trouble ?? undefined}>
+    <div
+      role="status"
+      className={status.phase === "ready" ? styles.noPanel : styles.panel}
+      data-trouble={status.trouble ?? undefined}
+    >
       {status.phase === "loading" && (
         <>
           <Icon name="map" size={32} />

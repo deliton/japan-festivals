@@ -20,7 +20,9 @@ function SmallLantern({ id, height }: { id: string; height: number }) {
         <rect x="1" y="2" width="18" height={FULL} rx="8" />
       </clipPath>
       <rect x="1" y="2" width="18" height={FULL} rx="8" className={styles.paper} />
-      {height > 0 && <rect clipPath={`url(#${id})`} y={BOTTOM - height} width="20" height={height} className={styles.light} />}
+      {height > 0 && (
+        <rect clipPath={`url(#${id})`} y={BOTTOM - height} width="20" height={height} className={styles.light} />
+      )}
       <path d="M6 0h8v2H6zM6 28h8v2H6z" className={styles.caps} />
     </svg>
   );
@@ -49,7 +51,13 @@ export function YearBar({ lang, entries, current, hrefOf }: Props) {
           return (
             <li key={month}>
               {open ? (
-                <Link href={hrefOf(month)} scroll={false} prefetch={false} aria-label={label} aria-current={month === current ? "page" : undefined}>
+                <Link
+                  href={hrefOf(month)}
+                  scroll={false}
+                  prefetch={false}
+                  aria-label={label}
+                  aria-current={month === current ? "page" : undefined}
+                >
                   {content}
                   <Pending kind="month" />
                 </Link>

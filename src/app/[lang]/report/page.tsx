@@ -16,5 +16,7 @@ export default async function Page({ params, searchParams }: Props) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const event = formEvent((await searchParams).event, lang);
-  return <FormPage lang={lang} kind="report" event={event} form={<ReportForm lang={lang} event={event?.id ?? null} />} />;
+  return (
+    <FormPage lang={lang} kind="report" event={event} form={<ReportForm lang={lang} event={event?.id ?? null} />} />
+  );
 }

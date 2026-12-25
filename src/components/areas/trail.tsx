@@ -19,7 +19,10 @@ export function Trail({ lang, trail, path }: { lang: Lang; trail: Crumb[]; path:
   };
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
+      />
       <Breadcrumb lang={lang} trail={trail} />
     </>
   );

@@ -16,7 +16,9 @@ export function generateStaticParams() {
   });
 }
 
-export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[prefecture]/[city]/[ward]">): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: PageProps<"/[lang]/areas/[prefecture]/[city]/[ward]">): Promise<Metadata> {
   const { lang, ...slugs } = await params;
   const found = findArea(slugs);
   return found && isLang(lang) ? areaMetadata(found, lang) : {};

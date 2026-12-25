@@ -40,7 +40,8 @@ export const PLACES: Record<
     locating: "Checking…",
     here: "Current location",
     clear: "Clear",
-    saved: "Your places are saved in this browser. Only to sort by distance, the site receives them rounded to about 1 km.",
+    saved:
+      "Your places are saved in this browser. Only to sort by distance, the site receives them rounded to about 1 km.",
     unknown: "Choose a city or town from the suggestions.",
     denied: "We could not use your location. You can choose a city instead.",
     failed: "The list of cities could not be loaded.",

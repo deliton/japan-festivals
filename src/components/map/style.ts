@@ -1,4 +1,9 @@
-import type { DataDrivenPropertyValueSpecification, ExpressionSpecification, LayerSpecification, StyleSpecification } from "maplibre-gl";
+import type {
+  DataDrivenPropertyValueSpecification,
+  ExpressionSpecification,
+  LayerSpecification,
+  StyleSpecification,
+} from "maplibre-gl";
 import type { Lang } from "@/lib/dates";
 import { CLUSTER_PROPERTIES, leaves } from "./markers";
 import type { MapPoint } from "./points";
@@ -50,7 +55,14 @@ function ground({ land, sea, green }: Colours): LayerSpecification[] {
       filter: isClass("wood", "grass"),
       paint: { "fill-color": green },
     },
-    { id: "water", type: "fill", source: BASE, "source-layer": "water", filter: overGround, paint: { "fill-color": sea } },
+    {
+      id: "water",
+      type: "fill",
+      source: BASE,
+      "source-layer": "water",
+      filter: overGround,
+      paint: { "fill-color": sea },
+    },
     {
       id: "river",
       type: "line",
@@ -128,8 +140,24 @@ const LABELS: readonly LabelRule[] = [
     size: 12,
   },
   { id: "town-name", layer: "place", from: 11, to: 24, filter: isClass("village", "suburb", "quarter"), size: 12 },
-  { id: "city-name", layer: "place", from: 6, to: 15, filter: isClass("city", "town", "borough"), size: growing(6, 12, 12, 16), strong: true },
-  { id: "prefecture-name", layer: "place", from: 4.5, to: 7, filter: isClass("state", "province"), size: 13, strong: true },
+  {
+    id: "city-name",
+    layer: "place",
+    from: 6,
+    to: 15,
+    filter: isClass("city", "town", "borough"),
+    size: growing(6, 12, 12, 16),
+    strong: true,
+  },
+  {
+    id: "prefecture-name",
+    layer: "place",
+    from: 4.5,
+    to: 7,
+    filter: isClass("state", "province"),
+    size: 13,
+    strong: true,
+  },
 ];
 
 function names({ text, land }: Colours, lang: Lang): LayerSpecification[] {

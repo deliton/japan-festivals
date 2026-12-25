@@ -81,7 +81,9 @@ export function nearbyAreas({ city, ward }: FoundArea): Area[] {
   const others = coveredAreas().filter(({ code }) => code !== city.code);
   const siblings = ward ? city.wards.filter(({ code, events }) => code !== ward.code && events > 0) : [];
   return [...siblings, ...others]
-    .flatMap((area) => (area.point ? [{ area, km: distanceKm(from.lat, from.lon, area.point.lat, area.point.lon) }] : []))
+    .flatMap((area) =>
+      area.point ? [{ area, km: distanceKm(from.lat, from.lon, area.point.lat, area.point.lon) }] : [],
+    )
     .filter(({ km }) => km <= NEARBY_KM)
     .sort((a, b) => a.km - b.km)
     .slice(0, NEARBY_LIMIT)

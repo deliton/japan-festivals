@@ -22,12 +22,28 @@ interface CardProps {
 
 function Picture({ picture, label }: Pick<CardProps, "picture" | "label">) {
   return (
-    <div style={{ display: "flex", position: "relative", width: COVER_SIZE, height: COVER_SIZE, borderRadius: 24, overflow: "hidden" }}>
+    <div
+      style={{
+        display: "flex",
+        position: "relative",
+        width: COVER_SIZE,
+        height: COVER_SIZE,
+        borderRadius: 24,
+        overflow: "hidden",
+      }}
+    >
       <img src={picture} width={COVER_SIZE} height={COVER_SIZE} alt="" />
       {label && (
         <span
           style={{
-            position: "absolute", left: 14, bottom: 14, padding: "2px 12px", borderRadius: 8, background: "#ffffff", fontSize: 22, fontWeight: 700,
+            position: "absolute",
+            left: 14,
+            bottom: 14,
+            padding: "2px 12px",
+            borderRadius: 8,
+            background: "#ffffff",
+            fontSize: 22,
+            fontWeight: 700,
           }}
         >
           {label}
@@ -39,7 +55,19 @@ function Picture({ picture, label }: Pick<CardProps, "picture" | "label">) {
 
 function Card({ picture, label, lang, children }: CardProps) {
   return (
-    <div style={{ display: "flex", gap: 48, width: "100%", height: "100%", padding: 48, background: GROUND, color: INK, fontFamily: "Zen", fontWeight: 700 }}>
+    <div
+      style={{
+        display: "flex",
+        gap: 48,
+        width: "100%",
+        height: "100%",
+        padding: 48,
+        background: GROUND,
+        color: INK,
+        fontFamily: "Zen",
+        fontWeight: 700,
+      }}
+    >
       <Picture picture={picture} label={label} />
       <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", width: 522 }}>
         {children}
@@ -54,7 +82,17 @@ function Card({ picture, label, lang, children }: CardProps) {
 
 function Wordless({ picture }: Pick<CardProps, "picture">) {
   return (
-    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 96, width: "100%", height: "100%", background: GROUND }}>
+    <div
+      style={{
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        gap: 96,
+        width: "100%",
+        height: "100%",
+        background: GROUND,
+      }}
+    >
       <Picture picture={picture} label="" />
       <Symbol size={240} />
     </div>

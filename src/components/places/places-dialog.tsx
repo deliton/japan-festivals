@@ -28,7 +28,13 @@ export function PlacesDialog({ lang }: { lang: Lang }) {
     >
       <div className={styles.head}>
         <h2 id="places-title">{words.title}</h2>
-        <button type="button" popoverTarget="places" popoverTargetAction="hide" className={ui.round} aria-label={words.close}>
+        <button
+          type="button"
+          popoverTarget="places"
+          popoverTargetAction="hide"
+          className={ui.round}
+          aria-label={words.close}
+        >
           <Icon name="close" />
         </button>
       </div>

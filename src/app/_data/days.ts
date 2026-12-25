@@ -14,7 +14,15 @@ export function everySpan(): readonly Span[] {
 }
 
 export function countDays(from: string, to: string, area = ""): Map<string, DayCount> {
-  return countSpans(everySpan().filter((span) => span.city_code.startsWith(area)), from, to);
+  return countSpans(
+    everySpan().filter((span) => span.city_code.startsWith(area)),
+    from,
+    to,
+  );
 }
 
-export const nextMonthWithEvents = (today: string): string => openingMonth(everySpan().filter((span) => span.start_date), today);
+export const nextMonthWithEvents = (today: string): string =>
+  openingMonth(
+    everySpan().filter((span) => span.start_date),
+    today,
+  );

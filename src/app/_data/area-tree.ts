@@ -22,8 +22,26 @@ export interface Area {
 }
 
 const CITIES_WITH_WARDS = [
-  "01100", "04100", "11100", "12100", "14100", "14130", "14150", "15100", "22100", "22130",
-  "23100", "26100", "27100", "27140", "28100", "33100", "34100", "40100", "40130", "43100",
+  "01100",
+  "04100",
+  "11100",
+  "12100",
+  "14100",
+  "14130",
+  "14150",
+  "15100",
+  "22100",
+  "22130",
+  "23100",
+  "26100",
+  "27100",
+  "27140",
+  "28100",
+  "33100",
+  "34100",
+  "40100",
+  "40130",
+  "43100",
 ];
 const ENDING = /[-\s](?:ku|shi|cho|machi|mura|son)$/;
 
@@ -37,11 +55,17 @@ export function parentCode(code: string): string | null {
 
 export function slugOf(name: string): string {
   const plain = name.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
-  return plain.replace(ENDING, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return plain
+    .replace(ENDING, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
 }
 
 function cityName(row: Municipality): Pick<Municipality, "name_ja" | "name_en"> {
-  return { name_ja: row.name_ja.replace(/^(.+?市).+区$/, "$1"), name_en: row.name_en.split(", ").at(-1) ?? row.name_en };
+  return {
+    name_ja: row.name_ja.replace(/^(.+?市).+区$/, "$1"),
+    name_en: row.name_en.split(", ").at(-1) ?? row.name_en,
+  };
 }
 
 function wardName(row: Municipality): Pick<Municipality, "name_ja" | "name_en"> {

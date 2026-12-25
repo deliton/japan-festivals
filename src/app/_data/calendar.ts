@@ -43,7 +43,9 @@ function eventRows(filters: Filters, scope: Scope, day: string): RankedEvents {
     })
     .sort((a, b) => b.value - a.value || a.event.id - b.event.id)
     .slice(0, ROWS)
-    .map(({ event, km }): EventSummary & { distance_km?: number } => (km === null ? event : { ...event, distance_km: km }));
+    .map(({ event, km }): EventSummary & { distance_km?: number } =>
+      km === null ? event : { ...event, distance_km: km },
+    );
   const cancelled = inside.filter((event) => event.state === "cancelled").length;
   return { events: withImages(ranked), total: inside.length - cancelled, cancelled };
 }
@@ -95,5 +97,7 @@ export function calendarMonth(month: string, { scope }: Chosen, params: SearchPa
 
 export function stateCounts(scope: Scope, month: string): { state: State; count: number }[] {
   const spans = spansOfMonth(spansIn(scope), month);
-  return STATES.map((state) => ({ state, count: spans.filter((span) => span.state === state).length })).filter(({ count }) => count > 0);
+  return STATES.map((state) => ({ state, count: spans.filter((span) => span.state === state).length })).filter(
+    ({ count }) => count > 0,
+  );
 }

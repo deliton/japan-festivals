@@ -1,15 +1,7 @@
 export type Trouble = "tiles" | "slow" | "webgl" | "script" | "points";
 
 export type Signal =
-  | "tile"
-  | "tileError"
-  | "settled"
-  | "serverDown"
-  | "noWebgl"
-  | "scriptError"
-  | "pointsError"
-  | "timeout"
-  | "retry";
+  "tile" | "tileError" | "settled" | "serverDown" | "noWebgl" | "scriptError" | "pointsError" | "timeout" | "retry";
 
 export interface MapStatus {
   phase: "loading" | "ready" | "failed";

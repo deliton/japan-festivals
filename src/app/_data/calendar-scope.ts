@@ -33,7 +33,9 @@ export function areaOf(rows: readonly Municipality[], code: string): Extract<Sco
   if (code.length === 2) {
     const inside = rows.filter((row) => row.code.startsWith(code));
     const [first] = inside;
-    return first ? { kind: "area", codes: codes(inside), name_ja: first.prefecture_ja, name_en: first.prefecture_en } : null;
+    return first
+      ? { kind: "area", codes: codes(inside), name_ja: first.prefecture_ja, name_en: first.prefecture_en }
+      : null;
   }
   const exact = rows.find((row) => row.code === code);
   const family = exact?.name_ja ?? familyOf(rows, code);
@@ -69,9 +71,13 @@ function near(text: string, radius: string | undefined): Chosen {
 }
 
 const municipalities = () =>
-  all<Municipality>(database(), "SELECT code, name_ja, name_en, prefecture_ja, prefecture_en FROM municipality ORDER BY code");
+  all<Municipality>(
+    database(),
+    "SELECT code, name_ja, name_en, prefecture_ja, prefecture_en FROM municipality ORDER BY code",
+  );
 
-export const single = (value: string | string[] | undefined): string | undefined => (Array.isArray(value) ? value[0] : value);
+export const single = (value: string | string[] | undefined): string | undefined =>
+  Array.isArray(value) ? value[0] : value;
 
 export function chosenScope(params: SearchParams): Chosen | null {
   const city = single(params.city);

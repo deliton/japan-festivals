@@ -54,7 +54,9 @@ test("trying again starts over and ignores what the old attempt still sends", ()
 test("an error of the map is read by where it comes from", () => {
   expect(signalOf({ sourceId: "base" }, "base")).toBe("serverDown");
   expect(signalOf({ sourceId: "base", tile: {} }, "base")).toBe("tileError");
-  expect(signalOf({ message: "Worker failed to load. Check that the worker URL is correct." }, "base")).toBe("scriptError");
+  expect(signalOf({ message: "Worker failed to load. Check that the worker URL is correct." }, "base")).toBe(
+    "scriptError",
+  );
   expect(signalOf({ sourceId: "events" }, "base")).toBeNull();
   expect(signalOf({ message: "a glyph is missing" }, "base")).toBeNull();
 });

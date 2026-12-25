@@ -50,7 +50,8 @@ interface Words {
 export const ABOUT: Record<Lang, Words> = {
   ja: {
     title: "データについて",
-    description: "よいびの日付の調べ方、5つの表示の意味、確認した日、まだ足りないもの、間違いの知らせ方、ライセンスをまとめています。",
+    description:
+      "よいびの日付の調べ方、5つの表示の意味、確認した日、まだ足りないもの、間違いの知らせ方、ライセンスをまとめています。",
     lead: "日付には、どのくらい確かかを必ず表示します。表示は次の5つです。",
     states: {
       confirmed: "主催者などの発表で日付が分かっています。",
@@ -78,7 +79,9 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     checks: "確認した日",
     checksText: (from, to) => [
-      from === to ? `いまのデータは、すべて${to}に確認しました。` : `いまのデータは、${from}から${to}の間に確認しました。`,
+      from === to
+        ? `いまのデータは、すべて${to}に確認しました。`
+        : `いまのデータは、${from}から${to}の間に確認しました。`,
       "確認した日は、行事ごとのページにも書いています。決まった間隔で自動で確認し直すしくみは、まだありません。",
     ],
     official: "出かける前に、公式の情報を確認してください。",
@@ -92,14 +95,16 @@ export const ABOUT: Record<Lang, Words> = {
     codeLicence: "コードのライセンス",
     codeTerms: "非営利の目的で動かすことができます。配布、変更、これをもとにした制作には許可が必要です。",
     dataLicence: "データのライセンス",
-    dataTerms: "ほかの方の資料をもとにした部分は、それぞれの出典の条件のままです。よいびが自分で書いた部分は、コードと同じライセンスです。",
+    dataTerms:
+      "ほかの方の資料をもとにした部分は、それぞれの出典の条件のままです。よいびが自分で書いた部分は、コードと同じライセンスです。",
     others: "ほかの方の写真",
     othersText: "それぞれのライセンスのままです。",
     sources: "出典と写真の一覧",
   },
   en: {
     title: "About the data",
-    description: "How Yoibi finds festival dates, what the five date labels mean, when we checked, what is missing, how to report a mistake, and the licences.",
+    description:
+      "How Yoibi finds festival dates, what the five date labels mean, when we checked, what is missing, how to report a mistake, and the licences.",
     lead: "Every date says how sure it is. There are five labels.",
     states: {
       confirmed: "The organiser or another official source has announced the date.",
@@ -114,7 +119,8 @@ export const ABOUT: Record<Lang, Words> = {
       "Each event page says what its date is based on.",
     ],
     totals: "Announced dates and the rest",
-    totalsText: ({ events, confirmed, year }) => `Of the ${countText(events, "en")} we list in ${year}, ${confirmed} ${confirmed === 1 ? "has" : "have"} an announced date.`,
+    totalsText: ({ events, confirmed, year }) =>
+      `Of the ${countText(events, "en")} we list in ${year}, ${confirmed} ${confirmed === 1 ? "has" : "have"} an announced date.`,
     coverage: "Areas covered",
     coverageText: "These are the only areas listed so far. The others are not covered yet.",
     areas: "Browse by area",
@@ -126,7 +132,9 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     checks: "When we checked",
     checksText: (from, to) => [
-      from === to ? `All the current data was checked on ${to}.` : `The current data was checked between ${from} and ${to}.`,
+      from === to
+        ? `All the current data was checked on ${to}.`
+        : `The current data was checked between ${from} and ${to}.`,
       "Each event page also shows when it was checked. There is no automatic check at fixed intervals yet.",
     ],
     official: "Check official information before you go.",
@@ -138,9 +146,11 @@ export const ABOUT: Record<Lang, Words> = {
     codeText: "The code of this site is public, and anyone can read it.",
     codeLink: "See it on GitHub",
     codeLicence: "Code licence",
-    codeTerms: "You may run it for noncommercial purposes. Distributing it, changing it or making new works from it needs permission.",
+    codeTerms:
+      "You may run it for noncommercial purposes. Distributing it, changing it or making new works from it needs permission.",
     dataLicence: "Data licence",
-    dataTerms: "Parts based on other people's material keep the terms of their source. Parts that Yoibi wrote itself have the same licence as the code.",
+    dataTerms:
+      "Parts based on other people's material keep the terms of their source. Parts that Yoibi wrote itself have the same licence as the code.",
     others: "Other people's photos",
     othersText: "Each photo keeps its own licence.",
     sources: "All sources and photos",

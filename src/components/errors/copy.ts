@@ -7,7 +7,7 @@ interface Message {
 
 export const ERRORS: Record<
   Lang,
-  { missing: Message; broken: Message; offline: Message; retry: string; list: string; areas: string; home: string; }
+  { missing: Message; broken: Message; offline: Message; retry: string; list: string; areas: string; home: string }
 > = {
   ja: {
     missing: { title: "ページが見つかりません", text: "アドレスが変わったか、まだないページです。" },

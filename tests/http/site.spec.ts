@@ -101,7 +101,7 @@ it("sends the visitor to a language", async () => {
 
 it("renders the list in both languages", async () => {
   const ja = await html("/ja?from=2027-08-28&to=2027-08-28");
-  expect(ja).toContain('<html lang="ja">');
+  expect(ja).toContain('<html lang="ja"');
   expect(ja).toContain("例年の見込み");
   expect(ja).toContain('name="robots" content="noindex, follow"');
   const en = await html("/en");
@@ -120,7 +120,7 @@ it("renders an event with its warning, links and metadata", async () => {
   expect(ja).not.toContain("application/ld+json");
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
-  expect(en).toContain('<html lang="en">');
+  expect(en).toContain('<html lang="en"');
   expect(en).toContain("Expected date");
   expect((await get("/ja/events/1")).status).toBe(404);
 });

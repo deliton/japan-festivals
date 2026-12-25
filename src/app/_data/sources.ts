@@ -38,7 +38,10 @@ export function photoCredits(): Photo[] {
     `SELECT id, kind, url, width, height, is_cropped, author, source_name, page_url, licence, licence_url, credit_line
      FROM image WHERE kind <> 'illustration' ORDER BY id`,
   );
-  const links = all<{ event_id: number; image_id: number }>(database(), "SELECT event_id, image_id FROM event_image ORDER BY event_id");
+  const links = all<{ event_id: number; image_id: number }>(
+    database(),
+    "SELECT event_id, image_id FROM event_image ORDER BY event_id",
+  );
   const events = new Map(listEvents(database(), {}, ALL).items.map((event) => [event.id, event]));
   const byImage = Map.groupBy(links, (link) => link.image_id);
   return photos.flatMap((photo) => {

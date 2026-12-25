@@ -9,7 +9,12 @@ import type { Stage } from "./use-sending";
 
 const nothing = () => () => {};
 
-const useHydrated = () => useSyncExternalStore(nothing, () => true, () => false);
+const useHydrated = () =>
+  useSyncExternalStore(
+    nothing,
+    () => true,
+    () => false,
+  );
 
 interface Props {
   lang: Lang;

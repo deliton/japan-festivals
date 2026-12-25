@@ -5,7 +5,13 @@ import { placeLights } from "@/components/app-page/lights";
 const size = { width: 300, height: 330, margin: 30 };
 
 test("lights keep north up, east right and stay inside the margin", () => {
-  const [west, east] = placeLights([{ lat: 34.6, lon: 135, events: 1 }, { lat: 34.7, lon: 135.25, events: 4 }], size);
+  const [west, east] = placeLights(
+    [
+      { lat: 34.6, lon: 135, events: 1 },
+      { lat: 34.7, lon: 135.25, events: 4 },
+    ],
+    size,
+  );
   expect(west).toMatchObject({ x: 30, events: 1 });
   expect(east).toMatchObject({ x: 270, events: 4 });
   expect(east?.y).toBeLessThan(west?.y ?? 0);

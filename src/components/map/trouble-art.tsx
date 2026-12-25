@@ -17,7 +17,13 @@ function Lantern({ x, y, colour }: (typeof LANTERNS)[number]) {
       <circle cy="13" r="21" fill={colour} opacity="0.18" className={styles.glow} />
       <path d="M-4 0h8v3h-8zM-4 23h8v3h-8z" fill="#0c1120" />
       <ellipse cy="13" rx="11" ry="10.5" fill={colour} />
-      <path d="M-10 9.500Q0 11.500 10 9.500M-10 16.500Q0 18.500 10 16.500" fill="none" stroke="#141b2e" strokeWidth="1.2" opacity="0.45" />
+      <path
+        d="M-10 9.500Q0 11.500 10 9.500M-10 16.500Q0 18.500 10 16.500"
+        fill="none"
+        stroke="#141b2e"
+        strokeWidth="1.2"
+        opacity="0.45"
+      />
     </g>
   );
 }
@@ -32,9 +38,27 @@ function PaperMap() {
       <path d="M0 66Q22 56 42 62v22L0 96z" fill="#cbd9ea" />
       <path d="M42 62Q62 72 84 66v30L42 84z" fill="#a9bbd3" />
       <path d="M10 30 42 20l42 20 34-14M22 6.500 30 58M100 8 96 62" fill="none" stroke="#aeb8cc" strokeWidth="2.5" />
-      <path d="M14 50Q30 34 46 46T80 46" fill="none" stroke="#b4320f" strokeWidth="3" strokeDasharray="1 7" strokeLinecap="round" />
-      <path d="M96 62s-13-11-13-21a13 13 0 0 1 26 0c0 10-13 21-13 21z" fill="#b4320f" stroke="#fff6ec" strokeWidth="2" />
-      <path d="M92.500 37.500a3.600 3.600 0 1 1 5 3.300c-1 .5-1.500 1.200-1.500 2.400M96 47h.01" fill="none" stroke="#fff6ec" strokeWidth="2.4" strokeLinecap="round" />
+      <path
+        d="M14 50Q30 34 46 46T80 46"
+        fill="none"
+        stroke="#b4320f"
+        strokeWidth="3"
+        strokeDasharray="1 7"
+        strokeLinecap="round"
+      />
+      <path
+        d="M96 62s-13-11-13-21a13 13 0 0 1 26 0c0 10-13 21-13 21z"
+        fill="#b4320f"
+        stroke="#fff6ec"
+        strokeWidth="2"
+      />
+      <path
+        d="M92.500 37.500a3.600 3.600 0 1 1 5 3.300c-1 .5-1.500 1.200-1.500 2.400M96 47h.01"
+        fill="none"
+        stroke="#fff6ec"
+        strokeWidth="2.4"
+        strokeLinecap="round"
+      />
     </g>
   );
 }

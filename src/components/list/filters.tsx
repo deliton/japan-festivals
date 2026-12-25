@@ -53,7 +53,13 @@ function Head({ lang }: { lang: Lang }) {
   return (
     <div className={styles.head}>
       <h2 id="filters-title">{words.filters}</h2>
-      <button type="button" popoverTarget="filters" popoverTargetAction="hide" className={ui.round} aria-label={words.close}>
+      <button
+        type="button"
+        popoverTarget="filters"
+        popoverTargetAction="hide"
+        className={ui.round}
+        aria-label={words.close}
+      >
         <Icon name="close" />
       </button>
     </div>
@@ -92,7 +98,13 @@ export function Filters({ lang, address, today, total, areas }: Props) {
   };
   return (
     <div>
-      <SearchField lang={lang} form={FORM} value={draft.address.q} change={edit} clear={() => change({ q: undefined })} />
+      <SearchField
+        lang={lang}
+        form={FORM}
+        value={draft.address.q}
+        change={edit}
+        clear={() => change({ q: undefined })}
+      />
       <aside
         ref={sheet}
         id="filters"

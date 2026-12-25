@@ -97,7 +97,8 @@ export const FORMS: Record<Lang, FormCopy> = {
     sending: "送信中です…",
     again: "もう一度送る",
     offline: "接続できません。選んだ写真と入力した内容は残っています。",
-    unavailable: "送信できませんでした。受け付けの準備ができていないため、写真も入力した内容も、どこにも送られていません。このページには残っています。",
+    unavailable:
+      "送信できませんでした。受け付けの準備ができていないため、写真も入力した内容も、どこにも送られていません。このページには残っています。",
     photos: `写真（${MAX_PHOTOS}枚まで）`,
     photosOptional: `写真（任意・${MAX_PHOTOS}枚まで）`,
     choose: "写真を選ぶ",
@@ -171,7 +172,9 @@ export const FORMS: Record<Lang, FormCopy> = {
         title: "Shrines and organisers",
         description: "For shrines and organisers: send Yoibi photos of your festival and its next date.",
         closed: "This page is not taking messages yet",
-        closedText: ["When it opens, you will be able to send photos of your festival and its next date from here. We will check them before they appear."],
+        closedText: [
+          "When it opens, you will be able to send photos of your festival and its next date from here. We will check them before they appear.",
+        ],
       },
     },
     back: "Back to the event",
@@ -181,7 +184,8 @@ export const FORMS: Record<Lang, FormCopy> = {
     sending: "Sending…",
     again: "Try again",
     offline: "No connection. Your photos and what you wrote are still here.",
-    unavailable: "Not sent. We are not ready to receive this yet, so your photos and what you wrote have not gone anywhere. They are still on this page.",
+    unavailable:
+      "Not sent. We are not ready to receive this yet, so your photos and what you wrote have not gone anywhere. They are still on this page.",
     photos: `Photos (up to ${MAX_PHOTOS})`,
     photosOptional: `Photos (optional, up to ${MAX_PHOTOS})`,
     choose: "Choose photos",
@@ -220,7 +224,8 @@ export const FORMS: Record<Lang, FormCopy> = {
     proofHint: "https://",
     noContact: "No name or contact details needed.",
     report: "Send report",
-    organisersLead: "If you are a shrine or an organiser, send us photos of your festival and its next date. We check them before they appear.",
+    organisersLead:
+      "If you are a shrine or an organiser, send us photos of your festival and its next date. We check them before they appear.",
     festival: "Name of the festival",
     group: "Name of your group",
     contact: "How to reach you (email or phone)",

@@ -48,7 +48,8 @@ export const TERMS: Record<string, { name: string; url: string }> = {
 export const SOURCES: Record<Lang, Words> = {
   ja: {
     title: "出典と写真",
-    description: "よいびが使っている情報と写真の出典の一覧です。利用条件、件数、最終確認日、写真の撮影者とライセンスを載せています。",
+    description:
+      "よいびが使っている情報と写真の出典の一覧です。利用条件、件数、最終確認日、写真の撮影者とライセンスを載せています。",
     lead: "行事ごとに見たページは、それぞれの行事のページの「出典」にあります。",
     festivals: "祭りの情報",
     festivalsUsed: "祭りの名前、場所、日付",
@@ -63,10 +64,17 @@ export const SOURCES: Record<Lang, Words> = {
         terms: "CC BY 4.0",
         terms_url: CC_BY,
       },
-      { name: "Wikidata", url: WIKIDATA, used: "神社、お寺、会場の位置、読み方、英語名", terms: "CC0 1.0", terms_url: CC0 },
+      {
+        name: "Wikidata",
+        url: WIKIDATA,
+        used: "神社、お寺、会場の位置、読み方、英語名",
+        terms: "CC0 1.0",
+        terms_url: CC0,
+      },
     ],
     photos: "写真の出典",
-    photosNote: "「イラスト」と書かれた絵は、よいびのために描いた図です。行事の写真ではありません。カードなどの小さい写真は、枠に合わせて端が隠れることがあります。",
+    photosNote:
+      "「イラスト」と書かれた絵は、よいびのために描いた図です。行事の写真ではありません。カードなどの小さい写真は、枠に合わせて端が隠れることがあります。",
     noPhotos: "写真はまだありません。",
     used: "使った内容",
     terms: "利用条件",
@@ -85,7 +93,8 @@ export const SOURCES: Record<Lang, Words> = {
   },
   en: {
     title: "Sources and photos",
-    description: "Every source and photo Yoibi uses, with its terms, number of events, last check, photographer and licence.",
+    description:
+      "Every source and photo Yoibi uses, with its terms, number of events, last check, photographer and licence.",
     lead: "The exact pages we read for an event are under “Sources” on its own page.",
     festivals: "Festival information",
     festivalsUsed: "festival names, places and dates",
@@ -100,10 +109,17 @@ export const SOURCES: Record<Lang, Words> = {
         terms: "CC BY 4.0",
         terms_url: CC_BY,
       },
-      { name: "Wikidata", url: WIKIDATA, used: "positions, readings and English names of shrines, temples and venues", terms: "CC0 1.0", terms_url: CC0 },
+      {
+        name: "Wikidata",
+        url: WIKIDATA,
+        used: "positions, readings and English names of shrines, temples and venues",
+        terms: "CC0 1.0",
+        terms_url: CC0,
+      },
     ],
     photos: "Photo credits",
-    photosNote: "Pictures labelled “Illustration” were drawn for Yoibi. They are not photos of the event. Small photos, such as those on cards, may have their edges hidden to fit the frame.",
+    photosNote:
+      "Pictures labelled “Illustration” were drawn for Yoibi. They are not photos of the event. Small photos, such as those on cards, may have their edges hidden to fit the frame.",
     noPhotos: "There are no photos yet.",
     used: "Used for",
     terms: "Terms",

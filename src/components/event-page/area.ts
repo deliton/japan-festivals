@@ -21,11 +21,13 @@ function cityCrumbs({ city_ja, city_en }: Placed, lang: Lang): { label: string; 
 }
 
 export function areaCrumbs(event: Placed, lang: Lang): (Crumb & { href: string })[] {
-  const prefecture = { label: lang === "ja" ? event.prefecture_ja : event.prefecture_en, part: slug(event.prefecture_en) };
+  const prefecture = {
+    label: lang === "ja" ? event.prefecture_ja : event.prefecture_en,
+    part: slug(event.prefecture_en),
+  };
   let path = `/${lang}/areas`;
   return [prefecture, ...cityCrumbs(event, lang)].map(({ label, part }) => {
     path = `${path}/${part}`;
     return { label, href: path };
   });
 }
-

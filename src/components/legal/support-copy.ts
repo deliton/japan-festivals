@@ -22,7 +22,8 @@ interface SupportCopy {
 export const SUPPORT: Record<Lang, SupportCopy> = {
   ja: {
     title: "サポート",
-    description: "祭りと花火の「よいび」のサポート。「例年の見込み」の意味、載っていない祭り、マイ場所と言語の変え方、圏外での使い方、広告、間違いの報告について。",
+    description:
+      "祭りと花火の「よいび」のサポート。「例年の見込み」の意味、載っていない祭り、マイ場所と言語の変え方、圏外での使い方、広告、間違いの報告について。",
     lead: "「よいび」のサイトと、準備中のiPhoneアプリについての、よくある質問です。",
     contact: "お問い合わせ",
     contactText: "ここに答えがないときは、こちらへ。",
@@ -53,7 +54,9 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "wrong",
             question: "日付や場所が間違っています",
-            answer: ["ごめんなさい。報告を受け付けるページを準備しています。それまでは、行事ページの出典から公式の情報を確かめてください。"],
+            answer: [
+              "ごめんなさい。報告を受け付けるページを準備しています。それまでは、行事ページの出典から公式の情報を確かめてください。",
+            ],
             link: { path: "/report", label: "写真や間違いを報告" },
           },
         ],
@@ -86,12 +89,16 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "language",
             question: "言語を変えたい",
-            answer: ["サイトの上と下にある「日本語 / English」で切り替えます。アプリも両方の言葉で使えるようにします。"],
+            answer: [
+              "サイトの上と下にある「日本語 / English」で切り替えます。アプリも両方の言葉で使えるようにします。",
+            ],
           },
           {
             id: "offline",
             question: "圏外でも使えますか？",
-            answer: ["サイトを見るには通信が必要です。準備中のアプリは、祭りのデータをアプリの中に入れるので、圏外でも日付と場所を見られるようになります。"],
+            answer: [
+              "サイトを見るには通信が必要です。準備中のアプリは、祭りのデータをアプリの中に入れるので、圏外でも日付と場所を見られるようになります。",
+            ],
           },
         ],
       },
@@ -107,7 +114,9 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "ads",
             question: "広告は出ますか？",
-            answer: ["いまのサイトに広告はありません。アプリは無料で使えて、広告が少し入ります。広告のない有料版も用意する予定です。"],
+            answer: [
+              "いまのサイトに広告はありません。アプリは無料で使えて、広告が少し入ります。広告のない有料版も用意する予定です。",
+            ],
           },
         ],
       },
@@ -115,7 +124,8 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
   },
   en: {
     title: "Support",
-    description: "Help with Yoibi, the matsuri and fireworks guide: what an expected date is, why a festival is missing, changing places and language, offline use, ads and mistakes.",
+    description:
+      "Help with Yoibi, the matsuri and fireworks guide: what an expected date is, why a festival is missing, changing places and language, offline use, ads and mistakes.",
     lead: "Common questions about the Yoibi website and the iPhone app that is on its way.",
     contact: "Contact",
     contactText: "For anything this page does not answer.",
@@ -146,7 +156,9 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "wrong",
             question: "A date or place is wrong",
-            answer: ["Sorry about that. We are preparing a page to report mistakes. Until then, check the official information listed under the sources of the event."],
+            answer: [
+              "Sorry about that. We are preparing a page to report mistakes. Until then, check the official information listed under the sources of the event.",
+            ],
             link: { path: "/report", label: "Report a photo or a mistake" },
           },
         ],
@@ -179,12 +191,16 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "language",
             question: "How do I change the language?",
-            answer: ["Use “日本語 / English” at the top or bottom of the site. The app will work in both languages too."],
+            answer: [
+              "Use “日本語 / English” at the top or bottom of the site. The app will work in both languages too.",
+            ],
           },
           {
             id: "offline",
             question: "Does it work offline?",
-            answer: ["The website needs a connection. The app will carry the festival data inside it, so you will be able to see dates and places with no signal."],
+            answer: [
+              "The website needs a connection. The app will carry the festival data inside it, so you will be able to see dates and places with no signal.",
+            ],
           },
         ],
       },
@@ -200,7 +216,9 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "ads",
             question: "Are there ads?",
-            answer: ["There are no ads on the website today. The app will be free with a few ads, and a paid version without them is planned."],
+            answer: [
+              "There are no ads on the website today. The app will be free with a few ads, and a paid version without them is planned.",
+            ],
           },
         ],
       },

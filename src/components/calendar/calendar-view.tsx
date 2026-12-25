@@ -24,7 +24,8 @@ function addressesOf({ lang, calendar: { month }, query, scope, onMonthPage }: P
   return {
     day: (day) => calendarHref(lang, onMonthPage || !day.startsWith(month) ? day.slice(0, 7) : null, query, day),
     month: (item) => calendarHref(lang, item, query),
-    list: (from, to, state) => listHref(lang, query, [["from", from], ["to", to], ...(state ? [["state", state] as const] : [])]),
+    list: (from, to, state) =>
+      listHref(lang, query, [["from", from], ["to", to], ...(state ? [["state", state] as const] : [])]),
     everywhere: scope.kind === "near" ? calendarHref(lang, month, []) : null,
   };
 }
@@ -47,7 +48,12 @@ function Controls({ lang, calendar, scope, query, addresses }: Omit<Props, "onMo
           icon="previous"
           kind="month"
         />
-        <StepLink href={next && addresses.month(next)} label={next ? words.nextMonth(fullMonth(next, lang)) : ""} icon="next" kind="month" />
+        <StepLink
+          href={next && addresses.month(next)}
+          label={next ? words.nextMonth(fullMonth(next, lang)) : ""}
+          icon="next"
+          kind="month"
+        />
         <Legend lang={lang} scope={scope} />
       </div>
     </div>

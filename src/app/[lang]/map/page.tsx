@@ -35,7 +35,13 @@ export default async function Page({ params, searchParams }: PageProps<"/[lang]/
   const trial = process.env.NEXT_PUBLIC_PREVIEW === "1" ? oneOf(TRIALS, values.map) : undefined;
   return (
     <div className={ui.page}>
-      <MapExplorer lang={lang} query={query} {...mapEventsFor(query, lang, today, ROWS)} trial={trial} art={<TroubleArt />}>
+      <MapExplorer
+        lang={lang}
+        query={query}
+        {...mapEventsFor(query, lang, today, ROWS)}
+        trial={trial}
+        art={<TroubleArt />}
+      >
         <h1>{MAP[lang].title}</h1>
         <Filters lang={lang} query={query} />
       </MapExplorer>

@@ -14,7 +14,13 @@ export function Filters({ lang, query }: { lang: Lang; query: MapQuery }) {
     <div className={styles.filters}>
       <nav aria-label={words.period} className={styles.periods}>
         {PERIODS.map((period) => (
-          <Link key={period} href={to({ period })} aria-current={period === query.period} scroll={false} prefetch={false}>
+          <Link
+            key={period}
+            href={to({ period })}
+            aria-current={period === query.period}
+            scroll={false}
+            prefetch={false}
+          >
             {words.periods[period]}
           </Link>
         ))}
@@ -23,7 +29,13 @@ export function Filters({ lang, query }: { lang: Lang; query: MapQuery }) {
         {TYPES.map((type) => {
           const active = type === query.type;
           return (
-            <Link key={type} href={to({ type: active ? undefined : type })} aria-current={active} scroll={false} prefetch={false}>
+            <Link
+              key={type}
+              href={to({ type: active ? undefined : type })}
+              aria-current={active}
+              scroll={false}
+              prefetch={false}
+            >
               <TypeIcon type={type} size={16} />
               {TYPE_LABEL[type][lang]}
             </Link>

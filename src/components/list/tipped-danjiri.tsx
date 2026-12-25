@@ -42,7 +42,13 @@ export function TippedDanjiri() {
         <path d="M-15 -4H15M-15 7H15" stroke="var(--ground)" strokeWidth="3" />
         <rect x="-10" y="17" width="20" height="7" fill="var(--ink)" />
       </g>
-      <path d="M352 172q18 4 26 20M330 160q10-6 22-2M70 78q-18 8-24 26M96 60q-10 2-18 10" fill="none" stroke="var(--muted)" strokeWidth="5" strokeLinecap="round" />
+      <path
+        d="M352 172q18 4 26 20M330 160q10-6 22-2M70 78q-18 8-24 26M96 60q-10 2-18 10"
+        fill="none"
+        stroke="var(--muted)"
+        strokeWidth="5"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }

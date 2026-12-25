@@ -137,7 +137,8 @@ interface RingShares {
 export function ringOf(size: number, share: number): RingShares {
   const radius = size / 2 - 3;
   const whole = 2 * Math.PI * radius;
-  if (share === 0 || share === 1) return { radius, whole, matsuri: whole * share, fireworks: whole * (1 - share), turn: 0 };
+  if (share === 0 || share === 1)
+    return { radius, whole, matsuri: whole * share, fireworks: whole * (1 - share), turn: 0 };
   const matsuri = Math.min(Math.max(share * whole, 3 * GAP), whole - 3 * GAP);
   return { radius, whole, matsuri: matsuri - GAP, fireworks: whole - matsuri - GAP, turn: matsuri };
 }
@@ -147,7 +148,11 @@ export function labelOf(marker: MarkerData, points: ReadonlyMap<number, MapPoint
   const count = marker.count.toLocaleString(lang);
   const point = marker.id === null ? undefined : points.get(marker.id);
   if (marker.kind === "cluster") {
-    return words.cluster(count, marker.matsuri.toLocaleString(lang), (marker.count - marker.matsuri).toLocaleString(lang));
+    return words.cluster(
+      count,
+      marker.matsuri.toLocaleString(lang),
+      (marker.count - marker.matsuri).toLocaleString(lang),
+    );
   }
   const parts = [
     point ? `${point.name}${words.comma}${point.when}` : words.together(count),

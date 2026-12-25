@@ -11,7 +11,9 @@ const ALL = 100_000;
 
 export function dataYear(today: string): number {
   const wanted = Number(today.slice(0, 4)) + Number(today.slice(5, 7) >= "10");
-  const row = first<{ year: number | null }>(database(), "SELECT max(year) AS year FROM occurrence WHERE year <= ?", [wanted]);
+  const row = first<{ year: number | null }>(database(), "SELECT max(year) AS year FROM occurrence WHERE year <= ?", [
+    wanted,
+  ]);
   return row?.year ?? wanted;
 }
 

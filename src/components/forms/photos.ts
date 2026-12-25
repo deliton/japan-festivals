@@ -12,7 +12,10 @@ export function isPhoto({ name, type }: Pick<FileFacts, "name" | "type">): boole
   return type ? ACCEPTED.split(",").includes(type) : /\.(heic|heif)$/i.test(name);
 }
 
-export function addPhotos<Photo extends FileFacts>(held: readonly Photo[], picked: readonly Photo[]): { photos: Photo[]; dropped: boolean } {
+export function addPhotos<Photo extends FileFacts>(
+  held: readonly Photo[],
+  picked: readonly Photo[],
+): { photos: Photo[]; dropped: boolean } {
   const every = [...new Map([...held, ...picked].map((photo) => [photoKey(photo), photo])).values()];
   return { photos: every.slice(0, MAX_PHOTOS), dropped: every.length > MAX_PHOTOS };
 }

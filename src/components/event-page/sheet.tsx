@@ -17,7 +17,13 @@ export function Sheet({ id, title, lang, children }: Props) {
     <div id={id} popover="auto" role="dialog" aria-labelledby={`${id}-title`} className={styles.sheet}>
       <div className={styles.head}>
         <h2 id={`${id}-title`}>{title}</h2>
-        <button type="button" popoverTarget={id} popoverTargetAction="hide" className={ui.round} aria-label={EVENT_PAGE[lang].close}>
+        <button
+          type="button"
+          popoverTarget={id}
+          popoverTargetAction="hide"
+          className={ui.round}
+          aria-label={EVENT_PAGE[lang].close}
+        >
           <Icon name="close" />
         </button>
       </div>

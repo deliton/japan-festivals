@@ -20,7 +20,8 @@ export type Scope =
   | { kind: "near"; points: readonly Point[]; radiusKm: number }
   | { kind: "area"; codes: ReadonlySet<string>; name_ja: string; name_en: string };
 
-const isLit = (span: Span): span is Dated => span.start_date !== null && span.end_date !== null && span.state !== "cancelled";
+const isLit = (span: Span): span is Dated =>
+  span.start_date !== null && span.end_date !== null && span.state !== "cancelled";
 
 const later = (a: string, b: string) => (a > b ? a : b);
 const earlier = (a: string, b: string) => (a < b ? a : b);
@@ -72,7 +73,9 @@ export function countSpans(spans: readonly Span[], from: string, to: string): Ma
 
 export function spansOfMonth(spans: readonly Span[], month: string): Span[] {
   const { from, to } = monthBounds(month);
-  return spans.filter((span) => (isLit(span) ? span.start_date <= to && span.end_date >= from : undatedMonth(span) === month));
+  return spans.filter((span) =>
+    isLit(span) ? span.start_date <= to && span.end_date >= from : undatedMonth(span) === month,
+  );
 }
 
 export function countYear(spans: readonly Span[], year: string): { month: string; total: number }[] {
@@ -92,7 +95,9 @@ export function openingMonth(spans: readonly Span[], today: string): string {
   const current = today.slice(0, 7);
   const dated = spans.filter(isLit).filter((span) => span.end_date >= today);
   const undated = spans.map(undatedMonth).filter((month) => month !== null && month >= current);
-  const months = [...dated.map((span) => later(span.start_date, today).slice(0, 7)), ...undated].filter((month) => month !== null);
+  const months = [...dated.map((span) => later(span.start_date, today).slice(0, 7)), ...undated].filter(
+    (month) => month !== null,
+  );
   return months.length > 0 ? months.reduce(earlier) : current;
 }
 
@@ -101,7 +106,11 @@ export function defaultDay(days: ReadonlyMap<string, DayCount>, month: string, t
   return open.length > 0 ? open.reduce(earlier) : null;
 }
 
-export function neighbours(spans: readonly Span[], day: string, floor: string): { previous: string | null; next: string | null } {
+export function neighbours(
+  spans: readonly Span[],
+  day: string,
+  floor: string,
+): { previous: string | null; next: string | null } {
   const lit = spans.filter(isLit);
   const before = lit.filter((span) => span.start_date < day).map((span) => earlier(span.end_date, addDays(day, -1)));
   const after = lit.filter((span) => span.end_date > day).map((span) => later(span.start_date, addDays(day, 1)));

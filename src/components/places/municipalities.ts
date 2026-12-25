@@ -23,7 +23,9 @@ export async function loadMunicipalities(lang: Lang): Promise<Place[]> {
   const { prefectures } = (await answer.json()) as { prefectures: Prefecture[] };
   return prefectures.flatMap((prefecture) =>
     prefecture.municipalities.flatMap((area) =>
-      area.lat === null || area.lon === null ? [] : [{ name: fullName(area, prefecture, lang), lat: area.lat, lon: area.lon }],
+      area.lat === null || area.lon === null
+        ? []
+        : [{ name: fullName(area, prefecture, lang), lat: area.lat, lon: area.lon }],
     ),
   );
 }

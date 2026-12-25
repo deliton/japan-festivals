@@ -27,7 +27,8 @@ export interface CoveredPrefecture extends Area {
 function cityTest(city: string): (code: string) => boolean {
   if (!/^\d{2}1[0345]0$/.test(city)) return (code) => code === city;
   const wards = city.endsWith("100") ? 29 : 10;
-  return (code) => code.slice(0, 2) === city.slice(0, 2) && Number(code) >= Number(city) && Number(code) <= Number(city) + wards;
+  return (code) =>
+    code.slice(0, 2) === city.slice(0, 2) && Number(code) >= Number(city) && Number(code) <= Number(city) + wards;
 }
 
 function matching(address: ListAddress, today: string): CardEvent[] {
@@ -72,7 +73,12 @@ export function coveredAreas(): CoveredPrefecture[] {
   const prefectures = new Map<string, CoveredPrefecture>();
   for (const { code, name_ja, name_en, prefecture_ja, prefecture_en } of cities) {
     const key = code.slice(0, 2);
-    const prefecture = prefectures.get(key) ?? { code: key, name_ja: prefecture_ja, name_en: prefecture_en, cities: [] };
+    const prefecture = prefectures.get(key) ?? {
+      code: key,
+      name_ja: prefecture_ja,
+      name_en: prefecture_en,
+      cities: [],
+    };
     const whole = cityOfWard({ code, name_ja, name_en });
     if (whole && !prefecture.cities.some((city) => city.code === whole.code)) prefecture.cities.push(whole);
     prefecture.cities.push({ code, name_ja, name_en });

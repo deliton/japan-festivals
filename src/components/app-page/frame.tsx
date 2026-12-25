@@ -31,7 +31,14 @@ export function Frame(props: Props) {
   if (!picture) return <Idea {...props} />;
   return (
     <figure className={styles.figure}>
-      <img src={picture[lang]} alt={APP[lang].screens[screen]} {...SCREEN_SIZE} loading="lazy" decoding="async" className={styles.picture} />
+      <img
+        src={picture[lang]}
+        alt={APP[lang].screens[screen]}
+        {...SCREEN_SIZE}
+        loading="lazy"
+        decoding="async"
+        className={styles.picture}
+      />
     </figure>
   );
 }

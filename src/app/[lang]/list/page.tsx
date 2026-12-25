@@ -42,7 +42,8 @@ function summaryOf(lang: Lang, address: ListAddress, today: string, areas: Retur
 export async function generateMetadata(props: PageProps<"/[lang]/list">): Promise<Metadata> {
   const { lang, today, areas, address, filtered, total } = await open(props);
   const words = LIST[lang];
-  if (!filtered) return { title: words.title, description: words.description(total), alternates: alternates(lang, "/list") };
+  if (!filtered)
+    return { title: words.title, description: words.description(total), alternates: alternates(lang, "/list") };
   const summary = summaryOf(lang, address, today, areas);
   return {
     title: `${words.title}${lang === "ja" ? "｜" : ": "}${summary}`,

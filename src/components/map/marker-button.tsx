@@ -15,7 +15,15 @@ function Ring({ marker }: { marker: MarkerData }) {
     <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} aria-hidden="true">
       <circle cx={middle} cy={middle} r={middle - 1} className={styles.plate} />
       <g fill="none" strokeWidth="5" transform={`rotate(-90 ${middle} ${middle})`}>
-        {matsuri > 0 && <circle cx={middle} cy={middle} r={radius} className={styles.matsuri} strokeDasharray={`${matsuri} ${whole}`} />}
+        {matsuri > 0 && (
+          <circle
+            cx={middle}
+            cy={middle}
+            r={radius}
+            className={styles.matsuri}
+            strokeDasharray={`${matsuri} ${whole}`}
+          />
+        )}
         {fireworks > 0 && (
           <circle
             cx={middle}

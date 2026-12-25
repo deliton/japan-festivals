@@ -19,7 +19,8 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
     title: "プライバシー",
     description: "「よいび」のサイトとアプリが、位置情報や保存した場所、通信の記録をどう扱うかの説明（下書き）。",
     draft: "下書き",
-    draftText: "この文書はまだ効力がありません。いまのサイトの動きと、アプリの予定を書いたものです。印の付いたところは、これから決めます。",
+    draftText:
+      "この文書はまだ効力がありません。いまのサイトの動きと、アプリの予定を書いたものです。印の付いたところは、これから決めます。",
     short: {
       title: "短く言うと",
       text: [
@@ -94,9 +95,11 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
   },
   en: {
     title: "Privacy",
-    description: "How the Yoibi website and app handle your location, your saved places and connection records. A draft.",
+    description:
+      "How the Yoibi website and app handle your location, your saved places and connection records. A draft.",
     draft: "Draft, not in force yet",
-    draftText: "This text has no effect yet. It describes what the website does today and what the app is planned to do. The marked parts are still to be decided.",
+    draftText:
+      "This text has no effect yet. It describes what the website does today and what the app is planned to do. The marked parts are still to be decided.",
     short: {
       title: "In short",
       text: [

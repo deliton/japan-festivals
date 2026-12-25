@@ -15,7 +15,8 @@ import { STATE_LABEL } from "@/lib/text";
 
 const today = cache(() => todayInJapan());
 
-const nameOf = (scope: Scope, lang: Lang) => (scope.kind === "area" ? (lang === "ja" ? scope.name_ja : scope.name_en) : null);
+const nameOf = (scope: Scope, lang: Lang) =>
+  scope.kind === "area" ? (lang === "ja" ? scope.name_ja : scope.name_en) : null;
 
 function shown(scope: Scope, lang: Lang): LegendScope {
   const name = nameOf(scope, lang);
@@ -45,7 +46,12 @@ export function calendarMetadata(asked: Asked): Metadata {
   const total = counts.reduce((sum, { count }) => sum + count, 0);
   const name = nameOf(chosen.scope, lang);
   const title = CALENDAR[lang].title(fullMonth(month, lang), name);
-  const description = CALENDAR[lang].description(fullMonth(month, lang), name, countText(total, lang), statesText(states, lang));
+  const description = CALENDAR[lang].description(
+    fullMonth(month, lang),
+    name,
+    countText(total, lang),
+    statesText(states, lang),
+  );
   const path = `/calendar/${month}`;
   const indexable = Object.keys(asked.params).length === 0 && total > 0;
   return {

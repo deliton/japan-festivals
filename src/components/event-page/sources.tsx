@@ -21,7 +21,11 @@ export function SourceList({ sources, lang }: { sources: PageDetail["sources"]; 
           </span>
           {source.terms === "CC-BY-4.0" && (
             <span>
-              <span lang="ja">{source.attribution}</span> (<a href={CC_BY} rel="license noopener">CC BY 4.0</a>)
+              <span lang="ja">{source.attribution}</span> (
+              <a href={CC_BY} rel="license noopener">
+                CC BY 4.0
+              </a>
+              )
             </span>
           )}
         </li>

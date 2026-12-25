@@ -15,7 +15,14 @@ export function Hero({ lang }: { lang: Lang }) {
         <form action={`/${lang}/list`} role="search" className={styles.search}>
           <label>
             <Icon name="search" />
-            <input type="search" name="q" aria-label={words.search} placeholder={words.searchHint} autoComplete="off" enterKeyHint="search" />
+            <input
+              type="search"
+              name="q"
+              aria-label={words.search}
+              placeholder={words.searchHint}
+              autoComplete="off"
+              enterKeyHint="search"
+            />
           </label>
           <NearMe lang={lang} />
         </form>

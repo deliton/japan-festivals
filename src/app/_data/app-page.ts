@@ -12,7 +12,8 @@ import { withImages } from "./cards";
 const POOL = 200;
 const SHOWN_STATES: readonly State[] = ["confirmed", "expected", "uncertain", "month_only"];
 
-const pool = (today: string): EventSummary[] => listEvents(database(), { from: today, to: addDays(today, 365) }, POOL).items;
+const pool = (today: string): EventSummary[] =>
+  listEvents(database(), { from: today, to: addDays(today, 365) }, POOL).items;
 
 function nearest({ lat, lon }: EventSummary): { near_index: number; distance_km: number } | null {
   if (lat === null || lon === null) return null;
@@ -61,6 +62,8 @@ export function kobeVenues(): Venue[] {
 }
 
 export function pickedInKobe(today: string): CardEvent | null {
-  const found = pool(today).find((event) => event.state === "confirmed" && event.lat !== null && event.city_code.startsWith("281"));
+  const found = pool(today).find(
+    (event) => event.state === "confirmed" && event.lat !== null && event.city_code.startsWith("281"),
+  );
   return found ? (withImages([found])[0] ?? null) : null;
 }

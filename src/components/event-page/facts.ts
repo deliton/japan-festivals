@@ -22,7 +22,9 @@ function addressBeside(event: PageEvent): string {
 }
 
 function placeValue(event: PageEvent, lang: Lang): string {
-  return lang === "ja" ? `${event.place_ja}（${addressBeside(event)}）` : `${event.place_en ?? event.place_ja} (${placeText(event, lang)})`;
+  return lang === "ja"
+    ? `${event.place_ja}（${addressBeside(event)}）`
+    : `${event.place_en ?? event.place_ja} (${placeText(event, lang)})`;
 }
 
 function placeNotes(event: PageEvent, lang: Lang): string[] {
@@ -57,7 +59,9 @@ function ownRows(detail: PageDetail, lang: Lang): (Row | null)[] {
     { key: "place", label: words.place, value: placeValue(event, lang), notes: placeNotes(event, lang) },
     daysRow(detail, lang),
     alternative ? { key: "alternative", label: words.alternative, value: alternative } : null,
-    event.highlight_ja ? { key: "highlight", label: words.highlight, value: event.highlight_ja, lang: lang === "en" ? "ja" : undefined } : null,
+    event.highlight_ja
+      ? { key: "highlight", label: words.highlight, value: event.highlight_ja, lang: lang === "en" ? "ja" : undefined }
+      : null,
     isMatsuri && event.has_fireworks ? { key: "fireworks", label: words.fireworks, value: words.withFireworks } : null,
     isMatsuri ? { key: "scale", label: words.scale, value: SCALE_LABEL[event.scale][lang] } : null,
   ];
@@ -70,12 +74,20 @@ function sourcedRow(fact: EventFact, lang: Lang): Row | null {
   if (!label || !value) return null;
   const source = lang === "ja" ? fact.source_ja : fact.source_en;
   const words = EVENT_PAGE[lang];
-  return { key: fact.key, label, value, lang: lang === "en" && !own ? "ja" : undefined, notes: source ? [`${words.source}${words.colon}${source}`] : [] };
+  return {
+    key: fact.key,
+    label,
+    value,
+    lang: lang === "en" && !own ? "ja" : undefined,
+    notes: source ? [`${words.source}${words.colon}${source}`] : [],
+  };
 }
 
 export function factRows(detail: PageDetail, lang: Lang): FactRow[] {
   const facts = detail.facts ?? [];
-  const sourced = Object.keys(FACT_LABEL).flatMap((key) => facts.filter((fact) => fact.key === key).map((fact) => sourcedRow(fact, lang)));
+  const sourced = Object.keys(FACT_LABEL).flatMap((key) =>
+    facts.filter((fact) => fact.key === key).map((fact) => sourcedRow(fact, lang)),
+  );
   return [...ownRows(detail, lang), ...sourced].filter((row) => row !== null).map((row) => ({ notes: [], ...row }));
 }
 

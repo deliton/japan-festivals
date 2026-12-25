@@ -10,7 +10,8 @@ interface SitePage {
 
 const FIXED = ["", "/list", "/map", "/areas", "/about", "/sources", "/app"];
 
-const nextMonth = (month: string): string => new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5, 7)), 1)).toISOString().slice(0, 7);
+const nextMonth = (month: string): string =>
+  new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5, 7)), 1)).toISOString().slice(0, 7);
 
 function monthsWithEvents(): string[] {
   const spans = all<{ first_month: string; last_month: string }>(
@@ -33,11 +34,17 @@ function areaPages(): SitePage[] {
      FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id GROUP BY 1`,
   );
   const latest = (matches: (code: string) => boolean) =>
-    rows.reduce<string | undefined>((max, row) => (matches(row.code) && (!max || row.checked > max) ? row.checked : max), undefined);
+    rows.reduce<string | undefined>(
+      (max, row) => (matches(row.code) && (!max || row.checked > max) ? row.checked : max),
+      undefined,
+    );
   const prefectures = prefectureCounts().filter(({ events }) => events > 0);
   const areas = coveredAreas().flatMap((city) => [city, ...city.wards.filter(({ events }) => events > 0)]);
   return [
-    ...prefectures.map((item) => ({ path: `/areas/${prefectureSlug(item)}`, checked: latest((code) => code.startsWith(item.code)) })),
+    ...prefectures.map((item) => ({
+      path: `/areas/${prefectureSlug(item)}`,
+      checked: latest((code) => code.startsWith(item.code)),
+    })),
     ...areas.map(({ path, codes }) => ({ path, checked: latest((code) => codes.includes(code)) })),
   ];
 }

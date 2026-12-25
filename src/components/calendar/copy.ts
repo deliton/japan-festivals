@@ -6,7 +6,8 @@ export const monthName = (month: string, lang: Lang): string => {
   return lang === "ja" ? `${number}月` : (MONTHS_EN[number - 1] ?? month);
 };
 
-export const fullMonth = (month: string, lang: Lang): string => monthText(Number(month.slice(0, 4)), Number(month.slice(5)), lang);
+export const fullMonth = (month: string, lang: Lang): string =>
+  monthText(Number(month.slice(0, 4)), Number(month.slice(5)), lang);
 
 export const dayTitle = (day: string, lang: Lang): string => withoutYear(rangeText(day, day, lang), lang);
 
@@ -82,7 +83,8 @@ export const CALENDAR: Record<Lang, CalendarWords> = {
   en: {
     heading: (month, area) => `${area ? `${area}: ` : ""}${month} matsuri and fireworks`,
     title: (month, area) => `${area ? `${area} matsuri` : "Matsuri"} and fireworks calendar, ${month}`,
-    description: (month, area, count, states) => `Matsuri and fireworks${area ? ` in ${area}` : ""} in ${month}, day by day: ${count} listed. ${states}`,
+    description: (month, area, count, states) =>
+      `Matsuri and fireworks${area ? ` in ${area}` : ""} in ${month}, day by day: ${count} listed. ${states}`,
     scope: "Area shown",
     near: "Near me",
     all: "All Japan",

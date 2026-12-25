@@ -2,7 +2,16 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AreaRows } from "@/components/areas/area-rows";
 import styles from "@/components/areas/areas.module.css";
-import { areaDescription, AREAS, busiestLine, coverageText, localName, notCoveredText, pageHeading, pageTitle } from "@/components/areas/copy";
+import {
+  areaDescription,
+  AREAS,
+  busiestLine,
+  coverageText,
+  localName,
+  notCoveredText,
+  pageHeading,
+  pageTitle,
+} from "@/components/areas/copy";
 import { Trail } from "@/components/areas/trail";
 import { planYear } from "@/components/areas/year";
 import { YearChart } from "@/components/areas/year-chart";
@@ -60,7 +69,13 @@ function Covered({ prefecture, lang }: { prefecture: Prefecture; lang: Lang }) {
   return (
     <>
       <p className={styles.year}>{year}</p>
-      <p className={styles.lead}>{coverageText(areas.filter((area) => area.events > 0), events.length, lang)}</p>
+      <p className={styles.lead}>
+        {coverageText(
+          areas.filter((area) => area.events > 0),
+          events.length,
+          lang,
+        )}
+      </p>
       <Section title={words.cities}>
         <AreaRows columns={2} lang={lang} items={areas} />
       </Section>
@@ -85,7 +100,11 @@ export default async function Page({ params }: PageProps<"/[lang]/areas/[prefect
     <div className={ui.page}>
       <Trail lang={lang} trail={[{ label: name }]} path={`/areas/${slug}`} />
       <h1>{lang === "ja" ? `${name}の祭り・花火` : `Matsuri and fireworks in ${name}`}</h1>
-      {covered ? <Covered prefecture={prefecture} lang={lang} /> : <NotCovered lang={lang} name={name} prefecture={prefecture.code} />}
+      {covered ? (
+        <Covered prefecture={prefecture} lang={lang} />
+      ) : (
+        <NotCovered lang={lang} name={name} prefecture={prefecture.code} />
+      )}
       <AppNote lang={lang} />
     </div>
   );

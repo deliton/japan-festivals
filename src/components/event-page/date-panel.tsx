@@ -8,7 +8,10 @@ import { isOver, posterParts, posterYear } from "./dates";
 import styles from "./date-panel.module.css";
 import type { PageDetail, PageEvent } from "./types";
 
-const AROUND: Record<Lang, { before: string; after: string }> = { ja: { before: "", after: "ごろ" }, en: { before: "around", after: "" } };
+const AROUND: Record<Lang, { before: string; after: string }> = {
+  ja: { before: "", after: "ごろ" },
+  en: { before: "around", after: "" },
+};
 
 function Poster({ event, lang }: { event: PageEvent; lang: Lang }) {
   const parts = posterParts(event, lang);

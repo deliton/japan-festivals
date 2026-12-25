@@ -10,8 +10,22 @@ export const MAX_PAGES = 5;
 
 const MAX_PLACES = 3;
 const NAMES = [
-  "q", "when", "from", "to", "type", "scale", "platinum", "state", "undated", "prefecture", "city", "near", "radius_km",
-  "sort", "offset", "page",
+  "q",
+  "when",
+  "from",
+  "to",
+  "type",
+  "scale",
+  "platinum",
+  "state",
+  "undated",
+  "prefecture",
+  "city",
+  "near",
+  "radius_km",
+  "sort",
+  "offset",
+  "page",
 ] as const;
 
 export type Name = (typeof NAMES)[number];
@@ -52,7 +66,10 @@ const POINT = /^(-?\d{1,2}(?:\.\d+)?),(-?\d{1,3}(?:\.\d+)?)$/;
 function textOf(raw: RawAddress, name: Name): string {
   const value = raw[name];
   if (typeof value === "string") return value.trim();
-  return (value ?? []).filter(Boolean).join(name === "near" ? ";" : ",").trim();
+  return (value ?? [])
+    .filter(Boolean)
+    .join(name === "near" ? ";" : ",")
+    .trim();
 }
 
 function takeFrom(raw: RawAddress, ignored: Name[]): Take {
@@ -73,7 +90,8 @@ function checked<Value>(read: (text: string) => Value | undefined): Convert<Valu
   };
 }
 
-const oneOf = <Value extends string>(allowed: readonly Value[]) => checked((text) => allowed.find((item) => item === text));
+const oneOf = <Value extends string>(allowed: readonly Value[]) =>
+  checked((text) => allowed.find((item) => item === text));
 
 const date = checked((text) => (isDate(text) ? text : undefined));
 
@@ -110,12 +128,18 @@ function readDates(take: Take, today: string): Pick<ListAddress, "from" | "to"> 
   const when = take("when", oneOf(WHENS));
   if (when && when !== "dates") return rangeOf(when, today);
   const from = take("from", date);
-  const to = take("to", checked((text) => (isDate(text) && (!from || text >= from) ? text : undefined)));
+  const to = take(
+    "to",
+    checked((text) => (isDate(text) && (!from || text >= from) ? text : undefined)),
+  );
   return { from, to };
 }
 
 function readArea(take: Take): Pick<ListAddress, "prefecture" | "city"> {
-  const prefecture = take("prefecture", checked((text) => (PREFECTURE.test(text) ? text : undefined)));
+  const prefecture = take(
+    "prefecture",
+    checked((text) => (PREFECTURE.test(text) ? text : undefined)),
+  );
   const city = take(
     "city",
     checked((text) => {
@@ -158,7 +182,8 @@ export function readAddress(raw: RawAddress, today: string): ReadAddress {
 export const sortOf = ({ sort, near }: ListAddress): Sort => sort ?? (near.length > 0 ? "best" : "date");
 
 function entries(address: ListAddress): [Name, string | undefined][] {
-  const { q, from, to, type, scales, platinum, states, undated, prefecture, city, near, radius, offset, page } = address;
+  const { q, from, to, type, scales, platinum, states, undated, prefecture, city, near, radius, offset, page } =
+    address;
   const sort = sortOf(address);
   return [
     ["q", q],

@@ -18,7 +18,8 @@ const EARLIEST = "2000";
 
 const isTyped = (day?: string) => !day || day >= EARLIEST;
 
-export const isReady = ({ from, to }: ListAddress): boolean => isTyped(from) && isTyped(to) && (!from || !to || from <= to);
+export const isReady = ({ from, to }: ListAddress): boolean =>
+  isTyped(from) && isTyped(to) && (!from || !to || from <= to);
 
 export function useDraft(lang: Lang, address: ListAddress, today: string) {
   const base = hrefOf(lang, address);

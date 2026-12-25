@@ -24,8 +24,20 @@ interface Props {
 }
 
 const WORDS = {
-  ja: { illustration: "イラスト", place: "会場の写真", visitor: "みんなの写真", organiser: "主催者提供", famous: "全国的に有名" },
-  en: { illustration: "Illustration", place: "The place", visitor: "Visitor photo", organiser: "Organiser", famous: "Famous nationwide" },
+  ja: {
+    illustration: "イラスト",
+    place: "会場の写真",
+    visitor: "みんなの写真",
+    organiser: "主催者提供",
+    famous: "全国的に有名",
+  },
+  en: {
+    illustration: "Illustration",
+    place: "The place",
+    visitor: "Visitor photo",
+    organiser: "Organiser",
+    famous: "Famous nationwide",
+  },
 } as const;
 
 type Pictured = Pick<CardEvent, "id" | "motif" | "type" | "is_platinum" | "image_url" | "image_kind">;
@@ -56,7 +68,10 @@ function Name({ event, lang }: { event: CardEvent; lang: Lang }) {
 }
 
 function reason(event: CardEvent, lang: Lang, today: string): string {
-  const parts = [event.is_platinum || event.scale === "national" ? WORDS[lang].famous : null, soonText(event, lang, today)];
+  const parts = [
+    event.is_platinum || event.scale === "national" ? WORDS[lang].famous : null,
+    soonText(event, lang, today),
+  ];
   return parts.filter(Boolean).join(lang === "ja" ? "・" : " · ");
 }
 

@@ -29,7 +29,20 @@ function StatePill({ state, label }: { state: State; label: string }) {
   const { color, border, background } = PILL[state];
   const padding = state === "confirmed" ? "2px 0" : "2px 18px 2px 12px";
   return (
-    <div style={{ display: "flex", alignSelf: "flex-start", alignItems: "center", gap: 8, padding, borderRadius: 99, border, background, color, fontSize: 30 }}>
+    <div
+      style={{
+        display: "flex",
+        alignSelf: "flex-start",
+        alignItems: "center",
+        gap: 8,
+        padding,
+        borderRadius: 99,
+        border,
+        background,
+        color,
+        fontSize: 30,
+      }}
+    >
       <Icon name={state} size={34} weight={2} />
       {label}
     </div>
@@ -40,8 +53,16 @@ function Platinum({ label }: { label: string }) {
   return (
     <div
       style={{
-        display: "flex", alignSelf: "flex-start", alignItems: "center", gap: 8, height: 54, padding: "0 18px 0 6px", borderRadius: 99,
-        border: "1px solid #7c8a9c", background: "#e6ebf1", fontSize: 26,
+        display: "flex",
+        alignSelf: "flex-start",
+        alignItems: "center",
+        gap: 8,
+        height: 54,
+        padding: "0 18px 0 6px",
+        borderRadius: 99,
+        border: "1px solid #7c8a9c",
+        background: "#e6ebf1",
+        fontSize: 26,
       }}
     >
       <PlatinumMark size={41} />
@@ -77,7 +98,9 @@ export function eventShare(event: EventSummary, lang: Lang): Promise<ImageRespon
           </div>
           <div style={{ display: "block", width: 468, lineClamp: 3 }}>{name}</div>
         </div>
-        <div style={{ display: "flex", fontSize: when.length > 24 ? 36 : 44, lineHeight: 1.3, ...cancelled }}>{when}</div>
+        <div style={{ display: "flex", fontSize: when.length > 24 ? 36 : 44, lineHeight: 1.3, ...cancelled }}>
+          {when}
+        </div>
         <StatePill state={event.state} label={state} />
         <div style={{ display: "flex", color: "#4a5369", fontSize: 30 }}>{place}</div>
       </Lines>

@@ -23,7 +23,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas">): 
   const covered = prefectureCounts().filter(({ events }) => events > 0);
   const events = covered.reduce((sum, prefecture) => sum + prefecture.events, 0);
   const words = AREAS[lang];
-  return pageMetadata(lang, "/areas", { title: words.indexTitle, description: words.indexDescription(events, covered.map((item) => localName(item, lang))) });
+  return pageMetadata(lang, "/areas", {
+    title: words.indexTitle,
+    description: words.indexDescription(
+      events,
+      covered.map((item) => localName(item, lang)),
+    ),
+  });
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/areas">) {

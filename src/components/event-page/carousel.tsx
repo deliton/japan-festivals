@@ -46,7 +46,13 @@ function Controls({ slides, previous, next, strip, current, show }: ControlsProp
       </button>
       <div ref={strip} className={styles.thumbs}>
         {slides.map(({ id, label, small }, index) => (
-          <a key={id} href={`#${id}`} aria-label={label} aria-current={index === current} onClick={(event) => jump(event, index)}>
+          <a
+            key={id}
+            href={`#${id}`}
+            aria-label={label}
+            aria-current={index === current}
+            onClick={(event) => jump(event, index)}
+          >
             {small}
           </a>
         ))}
@@ -81,7 +87,13 @@ export function Carousel({ slides, label, previous, next }: Props) {
   return (
     <div role="group" aria-roledescription="carousel" aria-label={label} className={styles.carousel}>
       <div className={styles.view}>
-        <ul ref={track} className={styles.track} tabIndex={0} aria-label={label} onScroll={({ currentTarget }) => follow(currentTarget)}>
+        <ul
+          ref={track}
+          className={styles.track}
+          tabIndex={0}
+          aria-label={label}
+          onScroll={({ currentTarget }) => follow(currentTarget)}
+        >
           {slides.map(({ id, picture }) => (
             <li key={id} id={id}>
               {picture}

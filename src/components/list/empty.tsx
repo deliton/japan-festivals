@@ -32,9 +32,13 @@ function widerAddresses({ lang, address, today }: Props, conditions: readonly Co
 }
 
 function citiesText(lang: Lang, { cities }: CoveredPrefecture): string {
-  const smallest = cities.filter((city) => !cities.some((other) => other !== city && other.name_ja.startsWith(city.name_ja)));
+  const smallest = cities.filter(
+    (city) => !cities.some((other) => other !== city && other.name_ja.startsWith(city.name_ja)),
+  );
   if (smallest.length > NAMED_CITIES) return LIST[lang].cities(smallest.length);
-  return lang === "ja" ? smallest.map((city) => city.name_ja).join("、") : smallest.map((city) => city.name_en).join("; ");
+  return lang === "ja"
+    ? smallest.map((city) => city.name_ja).join("、")
+    : smallest.map((city) => city.name_en).join("; ");
 }
 
 function coverText(lang: Lang, areas: readonly CoveredPrefecture[]): string {
@@ -59,7 +63,12 @@ export function Empty(props: Props) {
       actions={
         offers.length > 0 ? (
           offers.map((offer, index) => (
-            <Link key={offer.label} href={hrefOf(lang, offer.address)} className={index === 0 ? ui.primary : ui.secondary} prefetch={false}>
+            <Link
+              key={offer.label}
+              href={hrefOf(lang, offer.address)}
+              className={index === 0 ? ui.primary : ui.secondary}
+              prefetch={false}
+            >
               {lang === "ja" ? `${offer.label}（${countText(offer.count, lang)}）` : `${offer.label} (${offer.count})`}
             </Link>
           ))
@@ -70,7 +79,16 @@ export function Empty(props: Props) {
         )
       }
     >
-      <p>{conditions.length > 0 ? words.noneFor(joined(conditions.map((condition) => condition.label), lang)) : words.noneYet}</p>
+      <p>
+        {conditions.length > 0
+          ? words.noneFor(
+              joined(
+                conditions.map((condition) => condition.label),
+                lang,
+              ),
+            )
+          : words.noneYet}
+      </p>
       {areas.length > 0 && <p>{coverText(lang, areas)}</p>}
     </Message>
   );

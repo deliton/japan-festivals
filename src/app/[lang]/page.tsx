@@ -40,7 +40,12 @@ function Calendar({ lang, today }: { lang: Lang; today: string }) {
   const path = `/${lang}/calendar/${month}`;
   return (
     <Section title={words.calendar(Number(month.slice(5)))} more={{ href: path, label: words.wholeCalendar }}>
-      <MonthGrid lang={lang} month={month} days={countDays(`${month}-01`, every.at(-1) ?? month)} hrefOf={(day) => `${path}?day=${day}`} />
+      <MonthGrid
+        lang={lang}
+        month={month}
+        days={countDays(`${month}-01`, every.at(-1) ?? month)}
+        hrefOf={(day) => `${path}?day=${day}`}
+      />
     </Section>
   );
 }

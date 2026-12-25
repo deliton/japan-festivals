@@ -11,7 +11,11 @@ function MoreLink({ lang, address }: { lang: Lang; address: ListAddress }) {
   const { offset, page } = address;
   if (page === MAX_PAGES) {
     return (
-      <Link href={hrefOf(lang, { ...address, offset: offset + MAX_PAGES * PAGE_SIZE, page: 1 })} className={styles.more} prefetch={false}>
+      <Link
+        href={hrefOf(lang, { ...address, offset: offset + MAX_PAGES * PAGE_SIZE, page: 1 })}
+        className={styles.more}
+        prefetch={false}
+      >
         {words.next}
       </Link>
     );

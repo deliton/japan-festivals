@@ -12,7 +12,14 @@ export function MissingNotice({ lang }: { lang: Lang }) {
     <Notice {...ERRORS[lang].missing}>
       <form action={`/${lang}/list`} role="search" className={styles.search}>
         <Icon name="search" />
-        <input type="search" name="q" aria-label={words.search} placeholder={words.searchHint} autoComplete="off" enterKeyHint="search" />
+        <input
+          type="search"
+          name="q"
+          aria-label={words.search}
+          placeholder={words.searchHint}
+          autoComplete="off"
+          enterKeyHint="search"
+        />
       </form>
       <WaysBack lang={lang} />
     </Notice>

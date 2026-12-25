@@ -16,11 +16,25 @@ export function LightsMap({ venues, picked, lang }: Props) {
   const lights = placeLights(venues, SIZE);
   const chosen = lights[venues.findIndex(({ lat, lon }) => lat === picked?.lat && lon === picked?.lon)];
   return (
-    <svg viewBox={`0 0 ${SIZE.width} ${SIZE.height}`} width={SIZE.width} height={SIZE.height} role="img" aria-label={words.lights} className={styles.lights}>
+    <svg
+      viewBox={`0 0 ${SIZE.width} ${SIZE.height}`}
+      width={SIZE.width}
+      height={SIZE.height}
+      role="img"
+      aria-label={words.lights}
+      className={styles.lights}
+    >
       <text x="16" y="34" className={styles.city}>
         {words.city}
       </text>
-      <path d="M276 40V20M270.5 26L276 19L281.5 26" fill="none" stroke="#aeb8cc" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path
+        d="M276 40V20M270.5 26L276 19L281.5 26"
+        fill="none"
+        stroke="#aeb8cc"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
       {lights.map(({ x, y, events }) => (
         <g key={`${x},${y}`} transform={`translate(${x} ${y})`}>
           <circle r={11 + 2 * Math.min(events, 6)} fill="#ffc857" opacity="0.18" />

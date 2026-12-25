@@ -54,9 +54,16 @@ function Credit({ image, number, event, lang }: CreditProps) {
           {number}. {photoName(image, event, lang)}
         </strong>
         {label && <p>{label}</p>}
-        <p>{image.credit_line ?? `${words.author}${image.author} · ${words.source}${words.colon}${image.source_name}`}</p>
+        <p>
+          {image.credit_line ?? `${words.author}${image.author} · ${words.source}${words.colon}${image.source_name}`}
+        </p>
         <Rights image={image} lang={lang} />
-        <Link href={`/${lang}/report?event=${event.id}&photo=${image.id}`} rel="nofollow" prefetch={false} className={styles.report}>
+        <Link
+          href={`/${lang}/report?event=${event.id}&photo=${image.id}`}
+          rel="nofollow"
+          prefetch={false}
+          className={styles.report}
+        >
           {words.reportPhoto}
         </Link>
       </div>
@@ -66,7 +73,9 @@ function Credit({ image, number, event, lang }: CreditProps) {
 
 function PhotoCredits({ detail: { event, images }, lang }: { detail: PageDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];
-  const items = images.map((image, index) => <Credit key={image.id} image={image} number={index + 1} event={event} lang={lang} />);
+  const items = images.map((image, index) => (
+    <Credit key={image.id} image={image} number={index + 1} event={event} lang={lang} />
+  ));
   if (items.length === 0) return null;
   return (
     <section className={styles.credits}>

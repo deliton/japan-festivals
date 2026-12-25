@@ -5,7 +5,8 @@ export const MAP = {
   ja: {
     title: "地図で探す",
     pageTitle: "祭りと花火の地図",
-    description: "掲載中の祭りと花火を地図と一覧で探せます。今週末、今月、すべての期間から選べて、日程が確定か見込みかも分かります。",
+    description:
+      "掲載中の祭りと花火を地図と一覧で探せます。今週末、今月、すべての期間から選べて、日程が確定か見込みかも分かります。",
     period: "期間",
     periods: { weekend: "今週末", month: "今月", all: "すべて" } satisfies Record<Period, string>,
     type: "種類",
@@ -43,7 +44,8 @@ export const MAP = {
   en: {
     title: "Search the map",
     pageTitle: "Map of matsuri and fireworks",
-    description: "See the listed matsuri and fireworks on a map and in a list. Choose this weekend, this month or all dates, and check how sure each date is.",
+    description:
+      "See the listed matsuri and fireworks on a map and in a list. Choose this weekend, this month or all dates, and check how sure each date is.",
     period: "Dates",
     periods: { weekend: "This weekend", month: "This month", all: "All" } satisfies Record<Period, string>,
     type: "Type",
@@ -86,7 +88,8 @@ export const MAP = {
 export const MARKERS = {
   ja: {
     comma: "、",
-    cluster: (total: string, matsuri: string, fireworks: string) => `${total}件のまとまり。祭り${matsuri}、花火${fireworks}`,
+    cluster: (total: string, matsuri: string, fireworks: string) =>
+      `${total}件のまとまり。祭り${matsuri}、花火${fireworks}`,
     together: (total: string) => `同じ場所の予定${total}件`,
     platinum: "プラチナ",
     unconfirmed: "日程は未確定",

@@ -96,11 +96,20 @@ export function MonthGrid({ lang, month, days, hrefOf, selected, linkEmpty = fal
           const holiday = free.has(day);
           const label = spoken(count, holiday, lang);
           const cell = <Cell count={count} holiday={holiday} lang={lang} />;
-          const place = { "--order": index, gridColumnStart: index === 0 ? weekday(day) + 1 : undefined } as CSSProperties;
+          const place = {
+            "--order": index,
+            gridColumnStart: index === 0 ? weekday(day) + 1 : undefined,
+          } as CSSProperties;
           return (
             <li key={day} style={place}>
               {linkEmpty || count.total > 0 ? (
-                <Link href={hrefOf(day)} scroll={false} prefetch={false} aria-label={label} aria-current={day === selected ? "date" : undefined}>
+                <Link
+                  href={hrefOf(day)}
+                  scroll={false}
+                  prefetch={false}
+                  aria-label={label}
+                  aria-current={day === selected ? "date" : undefined}
+                >
                   {cell}
                   <Pending kind="day" />
                 </Link>

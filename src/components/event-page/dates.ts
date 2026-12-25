@@ -17,14 +17,16 @@ function dropYear(text: string, lang: Lang): string {
 
 const shorten = (text: string, lang: Lang): string => dropYear(text, lang).replace(/^(\d+)月(.+〜)\1月/, "$1月$2");
 
-export const plainRange = (start: string, end: string, lang: Lang): string => shorten(rangeText(start, end, lang), lang);
+export const plainRange = (start: string, end: string, lang: Lang): string =>
+  shorten(rangeText(start, end, lang), lang);
 
 export const plainWhen = (event: EventSummary, lang: Lang): string => shorten(whenText(event, lang), lang);
 
 export function calendarDay(day: string, lang: Lang): string {
-  return new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : "en-US", { dateStyle: lang === "ja" ? "long" : "medium", timeZone: "UTC" }).format(
-    new Date(`${day}T00:00:00Z`),
-  );
+  return new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : "en-US", {
+    dateStyle: lang === "ja" ? "long" : "medium",
+    timeZone: "UTC",
+  }).format(new Date(`${day}T00:00:00Z`));
 }
 
 export interface PosterPart {
@@ -34,12 +36,16 @@ export interface PosterPart {
 
 function dayPart(day: string, lang: Lang): PosterPart {
   const [, month, date] = day.split("-").map(Number);
-  const weekday = new Intl.DateTimeFormat(lang, { weekday: "short", timeZone: "UTC" }).format(new Date(`${day}T00:00:00Z`));
+  const weekday = new Intl.DateTimeFormat(lang, { weekday: "short", timeZone: "UTC" }).format(
+    new Date(`${day}T00:00:00Z`),
+  );
   return { big: `${month}.${date}`, small: lang === "ja" ? `(${weekday})` : weekday };
 }
 
 function monthPart(month: number, lang: Lang): PosterPart {
-  return lang === "ja" ? { big: String(month), small: "月" } : { big: (MONTHS_EN[month - 1] ?? "").slice(0, 3), small: "" };
+  return lang === "ja"
+    ? { big: String(month), small: "月" }
+    : { big: (MONTHS_EN[month - 1] ?? "").slice(0, 3), small: "" };
 }
 
 export function posterParts({ start_date, end_date, month }: Dated, lang: Lang): PosterPart[] {

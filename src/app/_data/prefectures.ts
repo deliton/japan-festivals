@@ -34,8 +34,16 @@ export const REGIONS: readonly Region[] = [
     "Chubu",
     "15:新潟県:Niigata 16:富山県:Toyama 17:石川県:Ishikawa 18:福井県:Fukui 19:山梨県:Yamanashi 20:長野県:Nagano 21:岐阜県:Gifu 22:静岡県:Shizuoka 23:愛知県:Aichi",
   ),
-  region("近畿", "Kinki (Kansai)", "24:三重県:Mie 25:滋賀県:Shiga 26:京都府:Kyoto 27:大阪府:Osaka 28:兵庫県:Hyogo 29:奈良県:Nara 30:和歌山県:Wakayama"),
-  region("中国", "Chugoku", "31:鳥取県:Tottori 32:島根県:Shimane 33:岡山県:Okayama 34:広島県:Hiroshima 35:山口県:Yamaguchi"),
+  region(
+    "近畿",
+    "Kinki (Kansai)",
+    "24:三重県:Mie 25:滋賀県:Shiga 26:京都府:Kyoto 27:大阪府:Osaka 28:兵庫県:Hyogo 29:奈良県:Nara 30:和歌山県:Wakayama",
+  ),
+  region(
+    "中国",
+    "Chugoku",
+    "31:鳥取県:Tottori 32:島根県:Shimane 33:岡山県:Okayama 34:広島県:Hiroshima 35:山口県:Yamaguchi",
+  ),
   region("四国", "Shikoku", "36:徳島県:Tokushima 37:香川県:Kagawa 38:愛媛県:Ehime 39:高知県:Kochi"),
   region(
     "九州・沖縄",

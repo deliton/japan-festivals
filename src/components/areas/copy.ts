@@ -35,7 +35,8 @@ export const AREAS: Record<Lang, Words> = {
   ja: {
     index: "地域から探す",
     indexTitle: "47都道府県の祭り・花火を地域から探す",
-    indexLead: "都道府県ごとの掲載件数です。「準備中」の地域は、まだ掲載がありません。祭りがないという意味ではありません。",
+    indexLead:
+      "都道府県ごとの掲載件数です。「準備中」の地域は、まだ掲載がありません。祭りがないという意味ではありません。",
     indexDescription: (events, prefectures) =>
       `祭りと花火を都道府県と市区町村から探せます。いまは${prefectures.length > LISTED_NAMES ? `${prefectures.length}都道府県` : prefectures.join("と")}の${events}件を掲載しています。`,
     notCovered: "準備中",
@@ -60,7 +61,8 @@ export const AREAS: Record<Lang, Words> = {
   en: {
     index: "Browse by area",
     indexTitle: "Matsuri and fireworks in Japan by area",
-    indexLead: "Events listed in each prefecture. “Not covered yet” means we have no listings there so far. It does not mean there are no festivals.",
+    indexLead:
+      "Events listed in each prefecture. “Not covered yet” means we have no listings there so far. It does not mean there are no festivals.",
     indexDescription: (events, prefectures) =>
       `Find matsuri and fireworks by prefecture and city. So far we list ${countText(events, "en")} in ${prefectures.length > LISTED_NAMES ? `${prefectures.length} of 47 prefectures` : prefectures.join(" and ")}.`,
     notCovered: "Not covered yet",
@@ -92,10 +94,12 @@ const STATES_EN: Record<State, string> = {
   cancelled: "cancelled",
 };
 
-export const localName = (area: { name_ja: string; name_en: string }, lang: Lang) => (lang === "ja" ? area.name_ja : area.name_en);
+export const localName = (area: { name_ja: string; name_en: string }, lang: Lang) =>
+  lang === "ja" ? area.name_ja : area.name_en;
 
 export function pageHeading(name: string, lang: Lang, year: number, events: number): string {
-  if (lang === "en") return events > 1 ? `${name} matsuri and fireworks calendar ${year}` : `${name} matsuri and fireworks`;
+  if (lang === "en")
+    return events > 1 ? `${name} matsuri and fireworks calendar ${year}` : `${name} matsuri and fireworks`;
   return events > 1 ? `${name}の祭り・花火カレンダー ${year}` : `${name}の祭り・花火${events === 1 ? ` ${year}` : ""}`;
 }
 
@@ -106,7 +110,8 @@ export function pageTitle(heading: string, lang: Lang, events: number): string {
 
 function statesText(events: readonly EventSummary[], lang: Lang): string {
   const counts = countStates(events);
-  if (lang === "ja") return `${counts.map((item) => `${STATE_LABEL[item.state].ja}が${item.events}件`).join("、")}です。`;
+  if (lang === "ja")
+    return `${counts.map((item) => `${STATE_LABEL[item.state].ja}が${item.events}件`).join("、")}です。`;
   return `Dates: ${counts.map((item) => `${item.events} ${STATES_EN[item.state]}`).join(", ")}.`;
 }
 
@@ -114,7 +119,9 @@ function busiestText(events: readonly EventSummary[], lang: Lang): string {
   const busiest = busiestMonth(planYear(events).months.map((month) => month.length));
   if (!busiest) return "";
   const month = monthName(busiest.month, lang);
-  return lang === "ja" ? `いちばん多いのは${month}の${busiest.events}件です。` : ` ${month} has the most, with ${busiest.events}.`;
+  return lang === "ja"
+    ? `いちばん多いのは${month}の${busiest.events}件です。`
+    : ` ${month} has the most, with ${busiest.events}.`;
 }
 
 function announcedText(events: readonly EventSummary[], lang: Lang): string {
@@ -129,22 +136,29 @@ export function yearText(events: readonly EventSummary[], year: number, lang: La
 }
 
 export function areaDescription(name: string, events: readonly EventSummary[], year: number, lang: Lang): string {
-  if (lang === "ja") return `${name}の祭り・花火を${events.length}件掲載。${year}年の予定を月ごとに、日付の確かさとあわせて見られます。${statesText(events, lang)}`;
+  if (lang === "ja")
+    return `${name}の祭り・花火を${events.length}件掲載。${year}年の予定を月ごとに、日付の確かさとあわせて見られます。${statesText(events, lang)}`;
   return `${countText(events.length, lang)} in ${name}: matsuri and fireworks in ${year}, month by month, with how certain each date is. ${statesText(events, lang)}`;
 }
 
 export function notCoveredText(name: string, lang: Lang): string {
-  if (lang === "ja") return `${name}はまだ準備中です。掲載している行事はありません。祭りがないという意味ではありません。`;
+  if (lang === "ja")
+    return `${name}はまだ準備中です。掲載している行事はありません。祭りがないという意味ではありません。`;
   return `${name} is not covered yet, so no events are listed. It does not mean there are no festivals here.`;
 }
 
-export function coverageText(cities: readonly { name_ja: string; name_en: string }[], events: number, lang: Lang): string {
+export function coverageText(
+  cities: readonly { name_ja: string; name_en: string }[],
+  events: number,
+  lang: Lang,
+): string {
   const names = cities.map((city) => localName(city, lang));
   if (lang === "ja") {
     const where = names.length > LISTED_NAMES ? `${names.length}市区町村` : names.join("と");
     return `いまは${where}の${events}件を掲載しています。`;
   }
-  const where = names.length > LISTED_NAMES ? `${names.length} cities and towns` : new Intl.ListFormat("en").format(names);
+  const where =
+    names.length > LISTED_NAMES ? `${names.length} cities and towns` : new Intl.ListFormat("en").format(names);
   return `So far we list ${countText(events, lang)} in ${where}.`;
 }
 

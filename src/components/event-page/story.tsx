@@ -59,7 +59,12 @@ function Texts({ detail: { event, texts }, lang }: { detail: PageDetail; lang: L
 function PhotoAsk({ detail, lang }: { detail: PageDetail; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const link = (
-    <Link href={`/${lang}/photos/send?event=${detail.event.id}`} rel="nofollow" prefetch={false} className={showsEvent(detail) ? styles.textLink : styles.wide}>
+    <Link
+      href={`/${lang}/photos/send?event=${detail.event.id}`}
+      rel="nofollow"
+      prefetch={false}
+      className={showsEvent(detail) ? styles.textLink : styles.wide}
+    >
       {words.sendPhoto}
     </Link>
   );
@@ -93,7 +98,12 @@ export function Story({ detail, lang, today }: { detail: PageDetail; lang: Lang;
       <AdSlot lang={lang} slot="event" shape="box" />
       <Part title={words.sources}>
         <SourceList sources={detail.sources} lang={lang} />
-        <Link href={`/${lang}/report?event=${detail.event.id}`} rel="nofollow" prefetch={false} className={styles.textLink}>
+        <Link
+          href={`/${lang}/report?event=${detail.event.id}`}
+          rel="nofollow"
+          prefetch={false}
+          className={styles.textLink}
+        >
           {words.report}
         </Link>
       </Part>

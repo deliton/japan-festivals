@@ -35,7 +35,11 @@ export function Chips({ lang, address, today }: Props) {
   const isNear = address.radius !== undefined;
   const chips = [
     { label: words.weekend, on: inWeekend, patch: inWeekend ? rangeOf("any", today) : weekend },
-    { label: TYPE_LABEL.fireworks[lang], on: inFireworks, patch: { type: inFireworks ? undefined : ("fireworks" as const) } },
+    {
+      label: TYPE_LABEL.fireworks[lang],
+      on: inFireworks,
+      patch: { type: inFireworks ? undefined : ("fireworks" as const) },
+    },
     { label: words.platinum, on: address.platinum, patch: { platinum: !address.platinum } },
   ];
   const [first, ...others] = chips.map(({ label, on, patch }) => (

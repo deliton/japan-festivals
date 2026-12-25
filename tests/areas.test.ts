@@ -8,7 +8,13 @@ import { photoCredits, usedSources } from "@/app/_data/sources";
 import { busiestMonth, planYear } from "@/components/areas/year";
 
 const row = (code: string, name_ja: string, name_en: string, events = 1): Municipality => ({
-  code, name_ja, name_en, events, located: 0, lat: null, lon: null,
+  code,
+  name_ja,
+  name_en,
+  events,
+  located: 0,
+  lat: null,
+  lon: null,
 });
 const osaka = { code: "27", name_ja: "大阪府", name_en: "Osaka" };
 
@@ -20,14 +26,24 @@ describe("the area tree", () => {
   });
 
   it.each([
-    ["Akashi", "akashi"], ["Tarumi-ku", "tarumi"], ["Taishi-cho", "taishi"], ["Chihayaakasaka-mura", "chihayaakasaka"],
-    ["Ōtsu-shi", "otsu"], ["Higashi Osaka", "higashi-osaka"],
+    ["Akashi", "akashi"],
+    ["Tarumi-ku", "tarumi"],
+    ["Taishi-cho", "taishi"],
+    ["Chihayaakasaka-mura", "chihayaakasaka"],
+    ["Ōtsu-shi", "otsu"],
+    ["Higashi Osaka", "higashi-osaka"],
   ])("turns %s into %s", (name, slug) => {
     expect(slugOf(name)).toBe(slug);
   });
 
   it.each([
-    ["28108", "28100"], ["27128", "27100"], ["27141", "27140"], ["27140", null], ["28203", null], ["13104", null], ["40133", "40130"],
+    ["28108", "28100"],
+    ["27128", "27100"],
+    ["27141", "27140"],
+    ["27140", null],
+    ["28203", null],
+    ["13104", null],
+    ["40133", "40130"],
   ])("finds the city of %s", (code, city) => {
     expect(parentCode(code)).toBe(city);
   });
@@ -50,7 +66,10 @@ describe("the area tree", () => {
   });
 
   it("uses the city's own row when there is one", () => {
-    const [city] = buildAreas(osaka, [row("27100", "大阪市", "Osaka", 2), row("27127", "大阪市北区", "Kita-ku, Osaka", 3)]);
+    const [city] = buildAreas(osaka, [
+      row("27100", "大阪市", "Osaka", 2),
+      row("27127", "大阪市北区", "Kita-ku, Osaka", 3),
+    ]);
     expect(city).toMatchObject({ code: "27100", events: 5, codes: ["27100", "27127"] });
     expect(city?.wards).toHaveLength(1);
   });
@@ -81,7 +100,9 @@ describe("areas in the open data", () => {
   it("puts an event that has only a month in that month", () => {
     const events = eventsIn("28110");
     expect(planYear(events).months[9]?.map(({ state }) => state)).toContain("month_only");
-    expect(planYear(events.map((event) => ({ ...event, start_date: null, month: null }))).unknown).toHaveLength(events.length);
+    expect(planYear(events.map((event) => ({ ...event, start_date: null, month: null }))).unknown).toHaveLength(
+      events.length,
+    );
   });
 
   it("names a busiest month only when there is one", () => {
@@ -99,7 +120,9 @@ describe("areas in the open data", () => {
 it("lists only addresses with something on them in the sitemap", () => {
   const paths = sitePages().map(({ path }) => path);
   expect(new Set(paths).size).toBe(paths.length);
-  expect(paths).toEqual(expect.arrayContaining(["/areas/hyogo/kobe/tarumi", "/calendar/2027-02", "/calendar/2027-10", "/events/1212"]));
+  expect(paths).toEqual(
+    expect.arrayContaining(["/areas/hyogo/kobe/tarumi", "/calendar/2027-02", "/calendar/2027-10", "/events/1212"]),
+  );
   expect(paths).not.toContain("/areas/hyogo/akashi");
   expect(paths).not.toContain("/areas/osaka");
   expect(paths).not.toContain("/calendar/2027-03");

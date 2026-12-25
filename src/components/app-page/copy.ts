@@ -97,11 +97,20 @@ export const APP: Record<Lang, AppCopy> = {
     },
     rack: "気軽に使えるように",
     plaques: [
-      { title: "圏外でも使える", text: "祭りのデータは、まるごとアプリの中に入ります。人混みや山の中で電波がなくても、日付と場所を確かめられます。" },
+      {
+        title: "圏外でも使える",
+        text: "祭りのデータは、まるごとアプリの中に入ります。人混みや山の中で電波がなくても、日付と場所を確かめられます。",
+      },
       { title: "登録はいらない", text: "アカウントは作りません。開いたらすぐに使えます。" },
       { title: "日本語と英語", text: "二つの言葉で使えます。祭りの名前は、英語表示でも日本語を一緒に出します。" },
-      { title: "プラチナの印", text: "全国に知られた祭りと花火には、プラチナの印が付きます。遠くても、旅の目的になる行事です。" },
-      { title: "無料で使える", text: "お金はかかりません。そのかわり、広告が少し入ります。広告のない有料版も用意します。" },
+      {
+        title: "プラチナの印",
+        text: "全国に知られた祭りと花火には、プラチナの印が付きます。遠くても、旅の目的になる行事です。",
+      },
+      {
+        title: "無料で使える",
+        text: "お金はかかりません。そのかわり、広告が少し入ります。広告のない有料版も用意します。",
+      },
     ],
     now: "アプリを待つあいだも、祭りは来ます",
     nowText: "同じデータを、このサイトで見られます。掲載する地域は、いま少しずつ増やしています。",
@@ -165,11 +174,23 @@ export const APP: Record<Lang, AppCopy> = {
     },
     rack: "Easy to use",
     plaques: [
-      { title: "Works offline", text: "All the festival data is inside the app. In a crowd or up a mountain with no signal, you can still check the date and the place." },
+      {
+        title: "Works offline",
+        text: "All the festival data is inside the app. In a crowd or up a mountain with no signal, you can still check the date and the place.",
+      },
       { title: "No account", text: "There is nothing to sign up for. Open it and use it." },
-      { title: "Japanese and English", text: "Use it in either language. In English, festival names keep the Japanese beside them, so you can read the signs." },
-      { title: "Platinum festivals", text: "Festivals and fireworks known all over Japan carry a Platinum mark. They are worth a trip even from far away." },
-      { title: "Free, or without ads", text: "Free to use, with a few ads. There will also be a paid version without them." },
+      {
+        title: "Japanese and English",
+        text: "Use it in either language. In English, festival names keep the Japanese beside them, so you can read the signs.",
+      },
+      {
+        title: "Platinum festivals",
+        text: "Festivals and fireworks known all over Japan carry a Platinum mark. They are worth a trip even from far away.",
+      },
+      {
+        title: "Free, or without ads",
+        text: "Free to use, with a few ads. There will also be a paid version without them.",
+      },
     ],
     now: "Festivals won’t wait for the app",
     nowText: "The same data is on this website. We are adding areas little by little.",

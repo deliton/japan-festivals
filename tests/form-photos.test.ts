@@ -4,7 +4,10 @@ import { addPhotos, findProblem, isPhoto, MAX_MEGABYTES, MAX_PHOTOS } from "@/co
 const photo = (name: string, size = 1000, type = "image/jpeg") => ({ name, size, type, lastModified: 1 });
 
 test("choosing the same photo twice keeps one, and a sixth photo is dropped", () => {
-  expect(addPhotos([photo("a.jpg")], [photo("a.jpg"), photo("b.jpg")])).toEqual({ photos: [photo("a.jpg"), photo("b.jpg")], dropped: false });
+  expect(addPhotos([photo("a.jpg")], [photo("a.jpg"), photo("b.jpg")])).toEqual({
+    photos: [photo("a.jpg"), photo("b.jpg")],
+    dropped: false,
+  });
   const many = Array.from({ length: MAX_PHOTOS + 1 }, (_, index) => photo(`${index}.jpg`));
   expect(addPhotos([], many)).toEqual({ photos: many.slice(0, MAX_PHOTOS), dropped: true });
 });

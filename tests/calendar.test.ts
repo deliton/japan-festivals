@@ -49,7 +49,12 @@ describe("counting days", () => {
       span("2027-10-09", "2027-10-09", { state: "confirmed" }),
       span("2027-10-09", "2027-10-09", { state: "uncertain", is_platinum: 1 }),
     ];
-    expect(countSpans(spans, "2027-10-09", "2027-10-09").get("2027-10-09")).toMatchObject({ total: 2, confirmed: 1, uncertain: 1, platinum: 1 });
+    expect(countSpans(spans, "2027-10-09", "2027-10-09").get("2027-10-09")).toMatchObject({
+      total: 2,
+      confirmed: 1,
+      uncertain: 1,
+      platinum: 1,
+    });
   });
 });
 
@@ -62,7 +67,10 @@ describe("the area shown", () => {
   });
 
   test("points are rounded, and a broken list counts as none", () => {
-    expect(pointsOf("34.64912,134.99321;35.01,135.77")).toEqual([{ lat: 34.65, lon: 134.99 }, { lat: 35.01, lon: 135.77 }]);
+    expect(pointsOf("34.64912,134.99321;35.01,135.77")).toEqual([
+      { lat: 34.65, lon: 134.99 },
+      { lat: 35.01, lon: 135.77 },
+    ]);
     expect(pointsOf("")).toEqual([]);
     expect(pointsOf("34.65,134.99;x")).toEqual([]);
     expect(pointsOf("1,1;2,2;3,3;4,4")).toEqual([]);
@@ -70,13 +78,23 @@ describe("the area shown", () => {
   });
 
   test("a city with wards includes them, a ward stands alone, an unknown code is nothing", () => {
-    const row = (code: string, name_ja: string, name_en: string) => ({ code, name_ja, name_en, prefecture_ja: "兵庫県", prefecture_en: "Hyogo" });
+    const row = (code: string, name_ja: string, name_en: string) => ({
+      code,
+      name_ja,
+      name_en,
+      prefecture_ja: "兵庫県",
+      prefecture_en: "Hyogo",
+    });
     const rows = [
       row("28101", "神戸市東灘区", "Higashinada-ku, Kobe"),
       row("28108", "神戸市垂水区", "Tarumi-ku, Kobe"),
       row("28203", "明石市", "Akashi"),
     ];
-    expect(areaOf(rows, "28100")).toMatchObject({ codes: new Set(["28101", "28108"]), name_ja: "神戸市", name_en: "Kobe" });
+    expect(areaOf(rows, "28100")).toMatchObject({
+      codes: new Set(["28101", "28108"]),
+      name_ja: "神戸市",
+      name_en: "Kobe",
+    });
     expect(areaOf(rows, "28108")).toMatchObject({ codes: new Set(["28108"]), name_ja: "神戸市垂水区" });
     expect(areaOf(rows, "28203")).toMatchObject({ codes: new Set(["28203"]), name_en: "Akashi" });
     expect(areaOf(rows, "28")).toMatchObject({ name_ja: "兵庫県", codes: new Set(["28101", "28108", "28203"]) });
@@ -94,13 +112,20 @@ describe("months", () => {
   });
 
   test("a month counts what happens in it, with month-only events and without cancelled ones", () => {
-    const spans = [span("2027-01-29", "2027-02-07"), span(null), span("2027-10-09", "2027-10-09", { state: "cancelled" })];
+    const spans = [
+      span("2027-01-29", "2027-02-07"),
+      span(null),
+      span("2027-10-09", "2027-10-09", { state: "cancelled" }),
+    ];
     const totals = countYear(spans, "2027").map((entry) => entry.total);
     expect(totals).toEqual([1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]);
   });
 
   test("the range goes from this month to the last month with data", () => {
-    expect(calendarRange([span("2027-08-29"), span(null)], "2026-12-25")).toEqual({ first: "2026-12", last: "2027-10" });
+    expect(calendarRange([span("2027-08-29"), span(null)], "2026-12-25")).toEqual({
+      first: "2026-12",
+      last: "2027-10",
+    });
     expect(calendarRange([], "2026-12-25")).toEqual({ first: "2026-12", last: "2026-12" });
   });
 

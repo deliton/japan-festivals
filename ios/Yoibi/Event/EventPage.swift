@@ -16,7 +16,7 @@ struct EventPage: View {
     @State private var statusBarHeight: CGFloat = 0
 
     var body: some View {
-        ScreenScroll(jumps: jumps) {
+        ScreenScroll(jumps: jumps, hidesUnderStatusBar: false) {
             if let detail {
                 EventContent(detail: detail, picture: $picture, sheet: $sheet, show: show)
             } else if isMissing {

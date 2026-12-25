@@ -7,12 +7,19 @@ struct ScreenScroll<Content: View>: View {
     @Environment(\.accessibilityReduceMotion) private var reducesMotion
     @State private var position = ScrollPosition()
     var jumps = 0
+    var hidesUnderStatusBar = true
     @ViewBuilder let content: Content
 
     var body: some View {
         ScrollView { content.frame(maxWidth: .infinity, alignment: .leading) }
             .scrollPosition($position)
             .background(Color.ground)
+            .overlay(alignment: .top) {
+                if hidesUnderStatusBar {
+                    Color.clear.frame(height: 0).background(Color.ground, ignoresSafeAreaEdges: .top)
+                        .allowsHitTesting(false).accessibilityHidden(true)
+                }
+            }
             .toolbar(.hidden, for: .navigationBar)
             .onChange(of: jumps) {
                 withAnimation(reducesMotion ? nil : .snappy) { position.scrollTo(edge: .top) }

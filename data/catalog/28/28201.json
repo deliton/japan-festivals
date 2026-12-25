@@ -1,0 +1,5308 @@
+{
+ "places": [
+  {
+   "id": 282010001,
+   "registry": null,
+   "name_ja": "松原八幡神社",
+   "name_reading": "まつばらはちまんじんじゃ",
+   "name_en": "Matsubara Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "白浜町",
+   "town_en": "Shirahamacho",
+   "lat": 34.785519,
+   "lon": 134.706189,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11529360"
+  },
+  {
+   "id": 282010002,
+   "registry": null,
+   "name_ja": "魚吹八幡神社",
+   "name_reading": "うすきはちまんじんじゃ",
+   "name_en": "Usuki Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "網干区宮内",
+   "town_en": "Aboshiku Miyauchi",
+   "lat": 34.796472,
+   "lon": 134.590444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11673954"
+  },
+  {
+   "id": 282010003,
+   "registry": null,
+   "name_ja": "大塩天満宮",
+   "name_reading": "おおしおてんまんぐう",
+   "name_en": "Ōshio Tenmangū",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "大塩町汐咲一丁目",
+   "town_en": "Oshiocho Shiosaki 1",
+   "lat": 34.778167,
+   "lon": 134.757361,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11434132"
+  },
+  {
+   "id": 282010004,
+   "registry": null,
+   "name_ja": "恵美酒宮天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "飾磨区恵美酒",
+   "town_en": "Shikamaku Ebisu",
+   "lat": 34.802515,
+   "lon": 134.672927,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010005,
+   "registry": null,
+   "name_ja": "浜の宮天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "飾磨区須加",
+   "town_en": "Shikamaku Suka",
+   "lat": 34.792378,
+   "lon": 134.666186,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010006,
+   "registry": null,
+   "name_ja": "英賀神社",
+   "name_reading": "あがじんじゃ",
+   "name_en": "Aga Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "飾磨区英賀宮町二丁目",
+   "town_en": "Shikamaku Agamiyacho 2",
+   "lat": 34.806222,
+   "lon": 134.639722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616983"
+  },
+  {
+   "id": 282010007,
+   "registry": null,
+   "name_ja": "荒川神社",
+   "name_reading": "あらかわじんじゃ",
+   "name_en": "Arakawa Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "井ノ口",
+   "town_en": "Inoguchi",
+   "lat": 34.825528,
+   "lon": 134.660528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11618605"
+  },
+  {
+   "id": 282010008,
+   "registry": null,
+   "name_ja": "廣畑天満宮",
+   "name_reading": "ひろはたてんまんぐう",
+   "name_en": "Hirohata-tenmangū",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "広畑区北野町二丁目",
+   "town_en": "Hirohataku Kitanocho 2",
+   "lat": 34.807222,
+   "lon": 134.633972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11486445"
+  },
+  {
+   "id": 282010009,
+   "registry": null,
+   "name_ja": "湊神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "的形町的形",
+   "town_en": "Matogatacho Matogata",
+   "lat": 34.783794,
+   "lon": 134.739493,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010010,
+   "registry": null,
+   "name_ja": "甲八幡神社",
+   "name_reading": null,
+   "name_en": "Kabuto-hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "豊富町豊富",
+   "town_en": "Toyotomicho Toyotomi",
+   "lat": 34.898778,
+   "lon": 134.7435,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q127427418"
+  },
+  {
+   "id": 282010011,
+   "registry": null,
+   "name_ja": "高岳神社",
+   "name_reading": "たかみくらじんじゃ",
+   "name_en": "Takamikura Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "西今宿八丁目",
+   "town_en": "Nishiimajuku 8",
+   "lat": 34.848256,
+   "lon": 134.662101,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135041151"
+  },
+  {
+   "id": 282010012,
+   "registry": null,
+   "name_ja": "正八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "船津町",
+   "town_en": "Funatsucho",
+   "lat": 34.917928,
+   "lon": 134.756148,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010013,
+   "registry": null,
+   "name_ja": "中島天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "飾磨区中島",
+   "town_en": "Shikamaku Nakashima",
+   "lat": 34.785484,
+   "lon": 134.674115,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010014,
+   "registry": null,
+   "name_ja": "津田天満神社",
+   "name_reading": "つだてんまじんじゃ",
+   "name_en": "Tsuda Tenma Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "飾磨区構",
+   "town_en": "Shikamaku Kamae",
+   "lat": 34.799167,
+   "lon": 134.6585,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11556272"
+  },
+  {
+   "id": 282010015,
+   "registry": null,
+   "name_ja": "生矢神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "手柄",
+   "town_en": "Tegara",
+   "lat": 34.815812,
+   "lon": 134.67742,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010016,
+   "registry": null,
+   "name_ja": "蒲田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "広畑区蒲田",
+   "town_en": "Hirohataku Kamada",
+   "lat": 34.829642,
+   "lon": 134.648996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010017,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010018,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010019,
+   "registry": null,
+   "name_ja": "竹の宮神社",
+   "name_reading": "たけのみやじんじゃ",
+   "name_en": "Takenomiya Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "山田町南山田",
+   "town_en": "Yamadacho Minamiyamada",
+   "lat": 34.910139,
+   "lon": 134.787611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11598633"
+  },
+  {
+   "id": 282010020,
+   "registry": null,
+   "name_ja": "白國神社",
+   "name_reading": "しらくにのじんじゃ",
+   "name_en": "Shirakunino Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "白国五丁目",
+   "town_en": "Shirakuni 5",
+   "lat": 34.864391,
+   "lon": 134.703841,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135041150"
+  },
+  {
+   "id": 282010021,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "香寺町岩部",
+   "town_en": "Koderacho Iwabe",
+   "lat": 34.919017,
+   "lon": 134.740791,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010022,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "香寺町犬飼",
+   "town_en": "Koderacho Inukai",
+   "lat": 34.898468,
+   "lon": 134.734534,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010023,
+   "registry": null,
+   "name_ja": "大年神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "香寺町土師",
+   "town_en": "Koderacho Haze",
+   "lat": 34.926,
+   "lon": 134.736754,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010024,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "御国野町深志野",
+   "town_en": "Mikuninocho Fukashino",
+   "lat": 34.826896,
+   "lon": 134.746404,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010027,
+   "registry": null,
+   "name_ja": "家島神社",
+   "name_reading": null,
+   "name_en": "Iheshimano Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "家島町宮",
+   "town_en": "Ieshimacho Miya",
+   "lat": 34.679165,
+   "lon": 134.54554,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135041155"
+  },
+  {
+   "id": 282010028,
+   "registry": null,
+   "name_ja": "射楯兵主神社",
+   "name_reading": "いたてひょうずじんじゃ",
+   "name_en": "Itatehyōzu Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "総社本町",
+   "town_en": "Soshahommachi",
+   "lat": 34.833874,
+   "lon": 134.696961,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11458547"
+  },
+  {
+   "id": 282010029,
+   "registry": null,
+   "name_ja": "八葉寺",
+   "name_reading": "はちようじ",
+   "name_en": "Hachiyo-ji Temple",
+   "kind": "temple",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "香寺町相坂",
+   "town_en": "Koderacho Aisaka",
+   "lat": 34.919306,
+   "lon": 134.708778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17218750"
+  },
+  {
+   "id": 282010030,
+   "registry": null,
+   "name_ja": "圓教寺",
+   "name_reading": null,
+   "name_en": "Engyō-ji Temple",
+   "kind": "temple",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "書写",
+   "town_en": "Shosha",
+   "lat": 34.891139,
+   "lon": 134.658139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3054354"
+  },
+  {
+   "id": 282010031,
+   "registry": null,
+   "name_ja": "随願寺",
+   "name_reading": "ずいがんじ",
+   "name_en": "Zuigan-ji Temple",
+   "kind": "temple",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "白国",
+   "town_en": "Shirakuni",
+   "lat": 34.872158,
+   "lon": 134.712742,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11658953"
+  },
+  {
+   "id": 282010032,
+   "registry": null,
+   "name_ja": "姫路神社",
+   "name_reading": "ひめじじんじゃ",
+   "name_en": "Himeji Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.84,
+   "lon": 134.695833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11447563"
+  },
+  {
+   "id": 282010033,
+   "registry": null,
+   "name_ja": "広峯神社",
+   "name_reading": "ひろみねじんじゃ",
+   "name_en": "Hiromine Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "広嶺山",
+   "town_en": "Hiromineyama",
+   "lat": 34.873778,
+   "lon": 134.700333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11484399"
+  },
+  {
+   "id": 282010034,
+   "registry": null,
+   "name_ja": "龍門寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "網干区浜田",
+   "town_en": "Aboshiku Hamada",
+   "lat": 34.780306,
+   "lon": 134.575528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11679419"
+  },
+  {
+   "id": 282010035,
+   "registry": null,
+   "name_ja": "大覚寺",
+   "name_reading": null,
+   "name_en": "Daikaku-ji Temple",
+   "kind": "temple",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "網干区興浜",
+   "town_en": "Aboshiku Okinohama",
+   "lat": 34.778778,
+   "lon": 134.585833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438955"
+  },
+  {
+   "id": 282010036,
+   "registry": null,
+   "name_ja": "慶雲寺",
+   "name_reading": null,
+   "name_en": "Keiun-ji Temple",
+   "kind": "temple",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "大野町",
+   "town_en": "Onomachi",
+   "lat": 34.845806,
+   "lon": 134.702444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11495200"
+  },
+  {
+   "id": 282010037,
+   "registry": null,
+   "name_ja": "十二所神社",
+   "name_reading": "じゅうにしょじんじゃ",
+   "name_en": "Junisho Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "忍町",
+   "town_en": "Shinobumachi",
+   "lat": 34.830028,
+   "lon": 134.68625,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17214620"
+  },
+  {
+   "id": 282010038,
+   "registry": null,
+   "name_ja": "木庭神社",
+   "name_reading": "きにわじんじゃ",
+   "name_en": "Kiniwa Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "木場",
+   "town_en": "Kiba",
+   "lat": 34.772014,
+   "lon": 134.725878,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11518405"
+  },
+  {
+   "id": 282010039,
+   "registry": null,
+   "name_ja": "武大神社",
+   "name_reading": "ぶだいじんじゃ",
+   "name_en": "Budai Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "網干区坂出",
+   "town_en": "Aboshiku Sakade",
+   "lat": 34.806208,
+   "lon": 134.585849,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852703"
+  },
+  {
+   "id": 282010040,
+   "registry": null,
+   "name_ja": "兵庫縣姫路護國神社",
+   "name_reading": null,
+   "name_en": "Himeji Gokoku Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.835722,
+   "lon": 134.694611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11393652"
+  },
+  {
+   "id": 282010041,
+   "registry": null,
+   "name_ja": "大手前通り・大手前公園・姫路城三の丸広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.837911,
+   "lon": 134.693807,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010042,
+   "registry": null,
+   "name_ja": "大手前公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.837911,
+   "lon": 134.693807,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010043,
+   "registry": null,
+   "name_ja": "長壁神社",
+   "name_reading": "おさかべじんじゃ",
+   "name_en": "Osakabe Shrine",
+   "kind": "shrine",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "立町",
+   "town_en": "Tatemachi",
+   "lat": 34.831472,
+   "lon": 134.689972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11651657"
+  },
+  {
+   "id": 282010044,
+   "registry": null,
+   "name_ja": "姫路港（飾磨地区）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010045,
+   "registry": null,
+   "name_ja": "夢前川河川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "夢前町前之庄",
+   "town_en": "Yumesakicho Maenosho",
+   "lat": 34.970454,
+   "lon": 134.687613,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010046,
+   "registry": null,
+   "name_ja": "坊勢スポーツセンター前の港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "家島町坊勢",
+   "town_en": "Ieshimacho Boze",
+   "lat": 34.647703,
+   "lon": 134.507434,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010047,
+   "registry": null,
+   "name_ja": "姫路城三の丸広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.837911,
+   "lon": 134.693807,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010048,
+   "registry": null,
+   "name_ja": "好古園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.837911,
+   "lon": 134.693807,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010049,
+   "registry": null,
+   "name_ja": "ゆめさきの森公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010051,
+   "registry": null,
+   "name_ja": "的形海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.778292,
+   "lon": 134.736775,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010052,
+   "registry": null,
+   "name_ja": "網干じばさんひろば魚吹津",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010053,
+   "registry": null,
+   "name_ja": "中仁野芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "香寺町中仁野",
+   "town_en": "Koderacho Nakanino",
+   "lat": 34.905353,
+   "lon": 134.740342,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010055,
+   "registry": null,
+   "name_ja": "白浜海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "白浜町",
+   "town_en": "Shirahamacho",
+   "lat": 34.78338,
+   "lon": 134.701907,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010056,
+   "registry": null,
+   "name_ja": "莇野公民館前 芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010057,
+   "registry": null,
+   "name_ja": "置塩城跡山麓公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010058,
+   "registry": null,
+   "name_ja": "グリーンステーション鹿ケ壺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010060,
+   "registry": null,
+   "name_ja": "三左衛門堀",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.818839,
+   "lon": 134.689714,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282010061,
+   "registry": null,
+   "name_ja": "夢前川河川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 282010063,
+   "registry": null,
+   "name_ja": "姫路城三の丸 千姫ぼたん園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28201",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.837911,
+   "lon": 134.693807,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 282010001,
+   "place": 282010001,
+   "name_ja": "灘のけんか祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "F:10:14:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%8E%9F%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010002,
+   "place": 282010002,
+   "name_ja": "魚吹八幡神社 提灯祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "提灯祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:10:21:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-21",
+     "end": "2027-10-22",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010003,
+   "place": 282010003,
+   "name_ja": "大塩天満宮 秋季例大祭（毛獅子の舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭（毛獅子の舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:10:14:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010004,
+   "place": 282010004,
+   "name_ja": "恵美酒宮天満神社 秋祭り（台場練り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（台場練り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:10:8:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010005,
+   "place": 282010005,
+   "name_ja": "浜の宮天満宮 秋祭り（台場差し）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（台場差し）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:10:8:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010006,
+   "place": 282010006,
+   "name_ja": "英賀神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:10:17:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%B3%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010007,
+   "place": 282010007,
+   "name_ja": "荒川神社 小芋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "小芋祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010008,
+   "place": 282010008,
+   "name_ja": "廣畑天満宮 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010009,
+   "place": 282010009,
+   "name_ja": "湊神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "F:10:13:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010010,
+   "place": 282010010,
+   "name_ja": "甲八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010011,
+   "place": 282010011,
+   "name_ja": "高岳神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010012,
+   "place": 282010012,
+   "name_ja": "正八幡神社 秋祭り（龍王舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（龍王舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010013,
+   "place": 282010013,
+   "name_ja": "中島天満宮 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010014,
+   "place": 282010014,
+   "name_ja": "津田天満神社 秋祭り（津田の一気差し）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（津田の一気差し）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010015,
+   "place": 282010015,
+   "name_ja": "生矢神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010016,
+   "place": 282010016,
+   "name_ja": "蒲田神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010017,
+   "place": 282010017,
+   "name_ja": "別所日吉神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12936721208.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010018,
+   "place": 282010018,
+   "name_ja": "天神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/agabun-1985/entry-12980524309.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010019,
+   "place": 282010019,
+   "name_ja": "竹の宮神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuo-shokai",
+     "url": "https://www.matsuo-s.jp/himeji/akimatsuri",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E3%81%AE%E5%AE%AE%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010020,
+   "place": 282010020,
+   "name_ja": "白國神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6316005.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010021,
+   "place": 282010021,
+   "name_ja": "大歳神社 岩部の樽かき",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "岩部の樽かき",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010022,
+   "place": 282010022,
+   "name_ja": "神明神社 犬飼の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "犬飼の獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010023,
+   "place": 282010023,
+   "name_ja": "大年神社 土師の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "土師の獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010024,
+   "place": 282010024,
+   "name_ja": "大歳神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SD:-2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010027,
+   "place": 282010027,
+   "name_ja": "家島天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:7:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hyogo-jinjacho",
+     "url": "https://www.hyogo-jinjacho.com/data/6316258.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-tourism",
+     "url": "https://www.himeji-kanko.jp/feature/17/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/kanko/0000000099.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010028,
+   "place": 282010028,
+   "name_ja": "播磨国総社 初ゑびす祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:14:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-16",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010029,
+   "place": 282010028,
+   "name_ja": "播磨国総社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010030,
+   "place": 282010028,
+   "name_ja": "播磨国総社 厄神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:18:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-18",
+     "end": "2027-02-19",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010031,
+   "place": 282010028,
+   "name_ja": "播磨国総社 輪ぬけ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010032,
+   "place": 282010028,
+   "name_ja": "播磨国総社 夏祭（湯立祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:7:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010033,
+   "place": 282010028,
+   "name_ja": "播磨国総社 霜月大祭（ひめじ祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:13:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-13",
+     "end": "2027-11-16",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010034,
+   "place": 282010028,
+   "name_ja": "播磨国総社 大晦日の輪ぬけ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.sohsha.jp/under04.php",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:31:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2027-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itatehyozu-shrine",
+     "url": "https://www.sohsha.jp/under04.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010036,
+   "place": 282010029,
+   "name_ja": "八葉寺 鬼会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:7:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010037,
+   "place": 282010030,
+   "name_ja": "書写の鬼追い（修正会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "http://www.shosha.or.jp/schedules2.cgi",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:18:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-18",
+     "end": "2027-01-18",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "engyoji",
+     "url": "http://www.shosha.or.jp/schedules2.cgi",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010038,
+   "place": 282010031,
+   "name_ja": "随願寺 鬼追い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼追い",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9A%8F%E9%A1%98%E5%AF%BA",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010039,
+   "place": 282010030,
+   "name_ja": "圓教寺 節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "http://www.shosha.or.jp/schedules2.cgi",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "engyoji",
+     "url": "http://www.shosha.or.jp/schedules2.cgi",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010040,
+   "place": 282010032,
+   "name_ja": "姫路神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010041,
+   "place": 282010033,
+   "name_ja": "広峯神社 節分・立春厄除大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分・立春厄除大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010042,
+   "place": 282010033,
+   "name_ja": "広峯神社 御田植祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御田植祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010043,
+   "place": 282010033,
+   "name_ja": "広峯神社 祈穀祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祈穀祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:18:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010044,
+   "place": 282010033,
+   "name_ja": "広峯神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010045,
+   "place": 282010033,
+   "name_ja": "広峯神社 御柱祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御柱祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010046,
+   "place": 282010034,
+   "name_ja": "龍門寺 献茶祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "献茶祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "W:4:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010047,
+   "place": 282010034,
+   "name_ja": "龍門寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E9%96%80%E5%AF%BA_%28%E5%A7%AB%E8%B7%AF%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010048,
+   "place": 282010035,
+   "name_ja": "大覚寺 荒神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "荒神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:6:26:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-26",
+     "end": "2027-06-28",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010049,
+   "place": 282010036,
+   "name_ja": "お夏・清十郎まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:9:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%9B%B2%E5%AF%BA_%28%E5%A7%AB%E8%B7%AF%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010050,
+   "place": 282010036,
+   "name_ja": "慶雲寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%9B%B2%E5%AF%BA_%28%E5%A7%AB%E8%B7%AF%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010051,
+   "place": 282010030,
+   "name_ja": "圓教寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%93%E6%95%99%E5%AF%BA_%28%E5%A7%AB%E8%B7%AF%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010052,
+   "place": 282010001,
+   "name_ja": "松原八幡神社 厄除大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄除大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:18:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-18",
+     "end": "2027-02-19",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%8E%9F%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010053,
+   "place": 282010001,
+   "name_ja": "松原八幡神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%8E%9F%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010054,
+   "place": 282010003,
+   "name_ja": "大塩天満宮 とんど祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%A9%E5%A4%A9%E6%BA%80%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010055,
+   "place": 282010003,
+   "name_ja": "大塩天満宮 初天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初天神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-25",
+     "end": "2027-01-25",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%A9%E5%A4%A9%E6%BA%80%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010056,
+   "place": 282010003,
+   "name_ja": "大塩天満宮 天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%A9%E5%A4%A9%E6%BA%80%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010057,
+   "place": 282010002,
+   "name_ja": "魚吹八幡神社 武神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "武神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:3:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-27",
+     "end": "2027-03-27",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E5%90%B9%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010058,
+   "place": 282010002,
+   "name_ja": "魚吹八幡神社 千燈祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "千燈祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E5%90%B9%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010059,
+   "place": 282010006,
+   "name_ja": "英賀神社 とんど祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%B3%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010060,
+   "place": 282010006,
+   "name_ja": "英賀神社 恵美須祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "恵美須祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%B3%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010061,
+   "place": 282010006,
+   "name_ja": "英賀神社 輪抜け祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "輪抜け祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%B3%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010062,
+   "place": 282010006,
+   "name_ja": "英賀神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:24:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%B3%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010063,
+   "place": 282010008,
+   "name_ja": "廣畑天満宮 蛭子祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "蛭子祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%A3%E7%95%91%E5%A4%A9%E6%BA%80%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010064,
+   "place": 282010008,
+   "name_ja": "廣畑天満宮 夏祭（千燈祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭（千燈祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%A3%E7%95%91%E5%A4%A9%E6%BA%80%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010065,
+   "place": 282010007,
+   "name_ja": "荒川神社 湯立て祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯立て祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010066,
+   "place": 282010037,
+   "name_ja": "十二所神社 お菊祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お菊祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E6%89%80%E7%A5%9E%E7%A4%BE_%28%E5%A7%AB%E8%B7%AF%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010067,
+   "place": 282010038,
+   "name_ja": "木庭神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%BA%AD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010068,
+   "place": 282010014,
+   "name_ja": "津田天満神社 弁天まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "弁天まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E7%94%B0%E5%A4%A9%E6%BA%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010069,
+   "place": 282010039,
+   "name_ja": "武大神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%A4%A7%E7%A5%9E%E7%A4%BE_%28%E5%A7%AB%E8%B7%AF%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010070,
+   "place": 282010040,
+   "name_ja": "姫路護國神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-02",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%B8%A3%E5%A7%AB%E8%B7%AF%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010071,
+   "place": 282010040,
+   "name_ja": "姫路護國神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-02",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%B8%A3%E5%A7%AB%E8%B7%AF%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010072,
+   "place": 282010041,
+   "name_ja": "姫路お城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.himeji.lg.jp/shisei/0000034547.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-22",
+     "end": "2026-05-24",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000034547.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000033044.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010073,
+   "place": 282010042,
+   "name_ja": "ひめじ良さ恋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-24",
+     "end": "2026-05-24",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000034547.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000033044.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010074,
+   "place": 282010043,
+   "name_ja": "姫路ゆかたまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.himeji.lg.jp/kanko/0000030686.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SATSUN:6:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-20",
+     "end": "2026-06-21",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-19",
+     "end": "2027-06-20",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/kanko/0000030686.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010075,
+   "place": 282010044,
+   "name_ja": "姫路みなと祭海上花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.himeji-kanko.jp/event/1932/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "NEAR:9:17:6:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-tourism",
+     "url": "https://www.himeji-kanko.jp/event/1932/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/sangyo/0000030666.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010076,
+   "place": 282010045,
+   "name_ja": "夢さきふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tohgei-co.jp/blog/2026/08/post-784/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tohgei-co.jp/blog/2025/08/post-680/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010077,
+   "place": 282010046,
+   "name_ja": "ぼうぜペーロンフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.himeji.lg.jp/shisei/0000033640.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/kanko/0000000099.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000033640.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010078,
+   "place": 282010047,
+   "name_ja": "姫路城観月会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-tourism",
+     "url": "https://www.himeji-kanko.jp/feature/17/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010079,
+   "place": 282010048,
+   "name_ja": "好古園観月会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観月会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010080,
+   "place": 282010047,
+   "name_ja": "姫路城観桜会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-tourism",
+     "url": "https://www.himeji-kanko.jp/feature/17/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007131.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010081,
+   "place": 282010030,
+   "name_ja": "書写山新緑まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010082,
+   "place": 282010030,
+   "name_ja": "書写山もみじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010083,
+   "place": 282010049,
+   "name_ja": "ゆめさきの森公園 新緑まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新緑まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:4:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010084,
+   "place": 282010049,
+   "name_ja": "ゆめさきの森まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010086,
+   "place": 282010042,
+   "name_ja": "姫路夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://himeji-natsu-matsuri.net/index.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SATSUN:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://himeji-natsu-matsuri.net/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010087,
+   "place": 282010042,
+   "name_ja": "姫路城下祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010088,
+   "place": 282010051,
+   "name_ja": "SHIRASAGI花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kokokara-manika.com/blogs/post/B262402",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010089,
+   "place": 282010052,
+   "name_ja": "網干川まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/aboshi-kawamatsuri-2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010090,
+   "place": 282010053,
+   "name_ja": "中仁野の花火「昔懐かし秋の風物詩」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010092,
+   "place": 282010055,
+   "name_ja": "海の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://himeji-shiohigari.jp/news/%E3%80%908%E6%9C%888%E6%97%A5%E9%96%8B%E5%82%AC%E3%80%91%E7%99%BD%E6%B5%9C%E6%B5%B7%E5%B2%B8%E3%80%8C%E6%B5%B7%E3%81%AE%E7%9B%86%E8%B8%8A%E3%82%8A%E3%80%8D/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010093,
+   "place": 282010056,
+   "name_ja": "あぞの地区 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://plaza.rakuten.co.jp/happyblog8888/diary/202608130000/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010094,
+   "place": 282010057,
+   "name_ja": "置塩城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010095,
+   "place": 282010058,
+   "name_ja": "森と湖と炎のまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/event-calendar-2025/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010097,
+   "place": 282010060,
+   "name_ja": "三左衛門堀 川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "川まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010098,
+   "place": 282010061,
+   "name_ja": "夢前川 川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 282010100,
+   "place": 282010063,
+   "name_ja": "千姫ぼたん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "budou-chan",
+     "url": "https://budou-chan.jp/himeji-event-calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

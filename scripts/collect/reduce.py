@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -10,7 +11,8 @@ from hosts import Hosts
 from ledger import lasting_name
 
 DATA = ROOT / "data"
-STATED = ("shrine", "ward_office", "two_sources")
+STATED = ("shrine", "ward_office")
+EDITION = re.compile(r"^\d+(st|nd|rd|th) ")
 FROM_DATES = ("past_dates", "last_known_date", "announcement")
 EVENT = [
     "id",
@@ -69,8 +71,8 @@ def weaker(event: dict) -> dict:
 
 def facts_only(event: dict, sources: list[dict]) -> dict:
     kept = event if len(sources) == len(event["sources"]) else weaker(event)
-    row = {key: kept.get(key) for key in EVENT}
-    return row | {"name_ja": lasting_name(event["name_ja"]), "highlight_ja": None, "sources": sources}
+    names = {"name_ja": lasting_name(event["name_ja"]), "name_en": EDITION.sub("", event.get("name_en") or "") or None}
+    return {key: kept.get(key) for key in EVENT} | names | {"highlight_ja": None, "sources": sources}
 
 
 def may_enter(event: dict, sources: list[dict]) -> bool:

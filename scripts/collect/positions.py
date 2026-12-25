@@ -85,11 +85,10 @@ class Positions:
         }
 
     def written(self, town: Town, place: dict) -> dict | None:
-        for text in (place.get("address_ja"), place.get("town_ja")):
-            found = self.from_address(town, text) if text else None
-            if found:
-                return found
-        return None
+        texts = (place.get("address_ja"), place.get("town_ja"))
+        found = [position for text in texts if text and (position := self.from_address(town, text))]
+        exact = [position for position in found if position["precision"] == "town"]
+        return next(iter([*exact, *found]), None)
 
     def locate(self, town: Town, place: dict) -> dict:
         written = self.written(town, place)

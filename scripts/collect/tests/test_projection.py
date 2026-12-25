@@ -61,10 +61,18 @@ class StateTests(unittest.TestCase):
         city = held("2027-10-10", state="cancelled")
         self.assertEqual(next_year(rule="S:10:2", dates=[*dates, city])[0]["state"], "cancelled")
 
-    def test_an_anchor_does_not_make_another_article(self):
-        sources = [{"url": f"{ARTICLE}#祭事", "from": "encyclopedia", "gives": ["date"]}]
-        row, _ = next_year(rule="F:10:15", sources=sources, dates=[held("2026-10-15", url=ARTICLE)])
-        self.assertEqual(row["state"], "uncertain")
+    def test_a_festival_moved_to_another_day_shows_the_new_day(self):
+        off, new = held("2027-10-10", state="cancelled"), held("2027-10-17", state="announced")
+        for more in ({"dates": [off, new]}, {"dates": [off], "date_2027": new}):
+            row, _ = next_year(rule="S:10:2", **more)
+            self.assertEqual((row["start"], row["state"]), ("2027-10-17", "confirmed"))
+
+    def test_another_address_of_one_article_is_not_another_article(self):
+        mobile = ARTICLE.replace("https://ja.", "http://ja.m.")
+        for url in (f"{ARTICLE}#祭事", f"{ARTICLE}?oldid=1", mobile):
+            sources = [{"url": url, "from": "encyclopedia", "gives": ["date"]}]
+            row, _ = next_year(rule="F:10:15", sources=sources, dates=[held("2026-10-15", url=ARTICLE)])
+            self.assertEqual(row["state"], "uncertain", url)
 
     def test_the_organiser_stating_the_rule_is_enough(self):
         row, found = next_year(rule="F:5:18", rule_text="毎年5月18日", rule_url=CITY)

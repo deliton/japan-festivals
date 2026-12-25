@@ -131,7 +131,8 @@ def seed_items(seed: dict, events: list[dict]) -> dict[str, dict]:
 
 
 def is_same(item: dict, spot: dict) -> bool:
-    return not item["shared"] or bool(spot.get("town_ja") and (item.get("town") or "").startswith(spot["town_ja"]))
+    known, written = ((text or "").removeprefix("大字") for text in (item.get("town"), spot.get("town_ja")))
+    return not item["shared"] or bool(written and known.startswith(written))
 
 
 def spot_of(event: dict, items: dict[str, dict], code: str, ledger: Ledger) -> dict:

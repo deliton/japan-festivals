@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from datetime import date
 
 import rules
-from evidence import Edition, Evidence
+from evidence import Edition, Evidence, overlap
 from ledger import lasting_name
 
 NEXT_YEAR = 2027
@@ -146,10 +146,6 @@ def next_occurrence(found: Forecast, checked_on: str) -> dict:
         return row | dict(zip(NO_ALTERNATIVE, other, strict=False))
     row = {"year": NEXT_YEAR, "start": None, "end": None, "month": found.month, "state": "month_only"}
     return row | NO_ALTERNATIVE | {"checked_on": checked_on}
-
-
-def overlap(one: Edition, other: Edition) -> bool:
-    return one.start <= other.end and other.start <= one.end
 
 
 def called_off(edition: Edition, editions: list[Edition]) -> bool:

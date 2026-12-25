@@ -7,12 +7,11 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
-import context
 import build_db
 import delta
 import rules
 import tree
-from editions import edition
+from editions import ROOT, edition
 from search_text import tokens
 
 PRIVATE = (edition("full").data / "catalog").exists()
@@ -29,7 +28,7 @@ def built(catalog: dict, reference: dict, folder: str, name: str = "a.sqlite") -
 class FullEditionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.catalog, cls.reference = build_db.load("full", context.ROOT)
+        cls.catalog, cls.reference = build_db.load("full")
         cls.occurrences = [(event, item) for event in cls.catalog["events"] for item in event["occurrences"]]
 
     def test_rules_explain_the_past_dates_of_expected_events(self):
@@ -54,7 +53,7 @@ class FullEditionTests(unittest.TestCase):
 class OpenEditionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.catalog, cls.reference = build_db.load("open", context.ROOT)
+        cls.catalog, cls.reference = build_db.load("open")
 
     def test_every_event_rests_on_openly_licensed_sources(self):
         terms = {source["id"]: source["terms"] for source in self.reference["sources"]}
@@ -80,7 +79,9 @@ class OpenEditionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             tree.write_events(Path(folder), self.catalog)
             for path in tree.town_files(edition("open").data, "catalog"):
-                self.assertEqual(path.read_text("utf-8"), tree.town_file(Path(folder), "catalog", path.stem).read_text("utf-8"))
+                self.assertEqual(
+                    path.read_text("utf-8"), tree.town_file(Path(folder), "catalog", path.stem).read_text("utf-8")
+                )
 
     def test_every_shown_photo_is_cleared_credited_and_looked_at(self):
         for image in self.catalog["images"]:
@@ -88,7 +89,10 @@ class OpenEditionTests(unittest.TestCase):
                 for field in ("author", "licence", "licence_url", "page_url"):
                     self.assertTrue(image[field], (image["id"], field))
         with tempfile.TemporaryDirectory() as folder:
-            shown = {row[0] for row in sqlite3.connect(built(self.catalog, self.reference, folder)).execute("SELECT id FROM image")}
+            shown = {
+                row[0]
+                for row in sqlite3.connect(built(self.catalog, self.reference, folder)).execute("SELECT id FROM image")
+            }
         ready = {image["id"] for image in self.catalog["images"] if image["clearance"] and image["looked_on"]}
         self.assertEqual(shown, ready)
 
@@ -106,7 +110,11 @@ class OpenEditionTests(unittest.TestCase):
     def test_photos_of_the_event_come_before_photos_of_the_place(self):
         event = self.catalog["events"][0]
         first = self.catalog["images"][0] | {"looked_on": TODAY, "events": [event["id"]], "places": []}
-        images = [first | {"id": 1, "kind": "place"}, first | {"id": 2, "kind": "visitor"}, first | {"id": 3, "kind": "event"}]
+        images = [
+            first | {"id": 1, "kind": "place"},
+            first | {"id": 2, "kind": "visitor"},
+            first | {"id": 3, "kind": "event"},
+        ]
         with tempfile.TemporaryDirectory() as folder:
             path = built(self.catalog | {"images": images}, self.reference, folder)
             order = [row[0] for row in sqlite3.connect(path).execute("SELECT image_id FROM event_image ORDER BY id")]
@@ -119,7 +127,7 @@ class OpenEditionTests(unittest.TestCase):
             self.assertEqual(first.read_bytes(), again.read_bytes())
 
     def test_search_tokens(self):
-        for case in json.loads((context.ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
+        for case in json.loads((ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
             self.assertEqual(tokens(case["text"]), case["tokens"])
 
 
@@ -152,7 +160,14 @@ class TreeTests(unittest.TestCase):
 
 class DeltaChainTests(unittest.TestCase):
     def step(self, folder: Path, old: str, new: str, schema: int = 2) -> None:
-        change = {"format": delta.FORMAT, "schema_version": schema, "from": old, "to": new, "updated_on": TODAY, "tables": {}}
+        change = {
+            "format": delta.FORMAT,
+            "schema_version": schema,
+            "from": old,
+            "to": new,
+            "updated_on": TODAY,
+            "tables": {},
+        }
         (folder / f"delta-{old}-{new}.json.gz").write_bytes(delta.pack(json.dumps(change).encode()))
 
     def test_the_chain_ends_in_the_published_content(self):
@@ -161,7 +176,9 @@ class DeltaChainTests(unittest.TestCase):
             for old, new in (("a", "b"), ("b", "c"), ("x", "y")):
                 self.step(folder, old, new)
             self.step(folder, "z", "a", schema=1)
-            self.assertEqual([(step["from"], step["to"]) for step in delta.chain(folder, "c", 2)], [("a", "b"), ("b", "c")])
+            self.assertEqual(
+                [(step["from"], step["to"]) for step in delta.chain(folder, "c", 2)], [("a", "b"), ("b", "c")]
+            )
             self.assertEqual(delta.chain(folder, "unknown", 2), [])
 
     def test_a_circle_ends(self):

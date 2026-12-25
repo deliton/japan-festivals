@@ -12,9 +12,24 @@ from editions import ROOT
 NOTE = "SYNTHETIC COPIES FOR MEASUREMENT ONLY. NOT REAL FESTIVALS."
 FIRST_ID = 990000001
 CENTRES = (
-    (43.06, 141.35), (38.27, 140.87), (35.68, 139.77), (35.86, 139.65), (35.44, 139.64), (36.56, 136.65), (35.18, 136.91),
-    (34.98, 138.38), (35.01, 135.77), (34.69, 135.50), (34.69, 135.19), (34.65, 134.99), (34.39, 132.46), (34.07, 134.55),
-    (33.59, 130.40), (32.80, 130.71), (31.60, 130.56), (26.21, 127.68),
+    (43.06, 141.35),
+    (38.27, 140.87),
+    (35.68, 139.77),
+    (35.86, 139.65),
+    (35.44, 139.64),
+    (36.56, 136.65),
+    (35.18, 136.91),
+    (34.98, 138.38),
+    (35.01, 135.77),
+    (34.69, 135.50),
+    (34.69, 135.19),
+    (34.65, 134.99),
+    (34.39, 132.46),
+    (34.07, 134.55),
+    (33.59, 130.40),
+    (32.80, 130.71),
+    (31.60, 130.56),
+    (26.21, 127.68),
 )
 SPREAD_DEGREES = 0.45
 
@@ -32,7 +47,9 @@ class Writer:
     def text(self, lang: str, size: int) -> str:
         parts, length = [], 0
         while length < size:
-            part = self.random.choice(self.words[lang]) + (self.random.choice("のはがをにで、。") if lang == "ja" else " ")
+            part = self.random.choice(self.words[lang]) + (
+                self.random.choice("のはがをにで、。") if lang == "ja" else " "
+            )
             parts.append(part)
             length += len(part.encode())
         return "".join(parts)
@@ -40,7 +57,8 @@ class Writer:
     def position(self) -> dict:
         lat, lon = self.random.choice(CENTRES)
         return {
-            "lat": round(self.random.gauss(lat, SPREAD_DEGREES), 6), "lon": round(self.random.gauss(lon, SPREAD_DEGREES), 6),
+            "lat": round(self.random.gauss(lat, SPREAD_DEGREES), 6),
+            "lon": round(self.random.gauss(lon, SPREAD_DEGREES), 6),
         }
 
     def event(self, model: tuple[dict, dict], number: int, bytes_each: int) -> tuple[dict, dict]:
@@ -49,10 +67,16 @@ class Writer:
         place |= self.position()
         event |= {"id": number, "place": number, "texts": []}
         for lang in ("ja", "en") if bytes_each else ():
-            event["texts"].append({
-                "lang": lang, "about": self.text(lang, bytes_each // 4), "history": self.text(lang, bytes_each // 4),
-                "history_subject": "place", "origin": "own", "licence": "synthetic",
-            })
+            event["texts"].append(
+                {
+                    "lang": lang,
+                    "about": self.text(lang, bytes_each // 4),
+                    "history": self.text(lang, bytes_each // 4),
+                    "history_subject": "place",
+                    "origin": "own",
+                    "licence": "synthetic",
+                }
+            )
         return event, place
 
 

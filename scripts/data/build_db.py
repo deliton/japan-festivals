@@ -14,13 +14,42 @@ from search_text import indexed
 
 SCHEMA_VERSION = 2
 CONTENT_TABLES = (
-    "municipality", "source", "place", "event", "event_text", "event_fact", "rule", "occurrence",
-    "past_date", "event_source", "image", "event_image", "platinum_criterion",
+    "municipality",
+    "source",
+    "place",
+    "event",
+    "event_text",
+    "event_fact",
+    "rule",
+    "occurrence",
+    "past_date",
+    "event_source",
+    "image",
+    "event_image",
+    "platinum_criterion",
 )
 IMAGE_KINDS = ("event", "organiser", "visitor", "place", "illustration")
 IMAGE_FIELDS = (
-    "id", "kind", "motif", "url", "width", "height", "taken_year", "taken_on", "changes", "caption_ja", "caption_en",
-    "author", "source_name", "page_url", "licence", "licence_url", "credit_line", "clearance", "cleared_on", "looked_on",
+    "id",
+    "kind",
+    "motif",
+    "url",
+    "width",
+    "height",
+    "taken_year",
+    "taken_on",
+    "changes",
+    "caption_ja",
+    "caption_en",
+    "author",
+    "source_name",
+    "page_url",
+    "licence",
+    "licence_url",
+    "credit_line",
+    "clearance",
+    "cleared_on",
+    "looked_on",
 )
 
 
@@ -41,8 +70,12 @@ def municipality_rows(municipalities: list[dict]) -> list[dict]:
     parents_first = sorted(municipalities, key=lambda item: (item["parent"] is not None, item["code"]))
     return [
         {
-            "code": item["code"], "parent_code": item["parent"], "prefecture_ja": item["prefecture_ja"],
-            "prefecture_en": item["prefecture_en"], "name_ja": item["name_ja"], "name_en": item["name_en"],
+            "code": item["code"],
+            "parent_code": item["parent"],
+            "prefecture_ja": item["prefecture_ja"],
+            "prefecture_en": item["prefecture_en"],
+            "name_ja": item["name_ja"],
+            "name_en": item["name_en"],
             "surveyed_on": item["surveyed_on"],
         }
         for item in parents_first
@@ -51,32 +84,59 @@ def municipality_rows(municipalities: list[dict]) -> list[dict]:
 
 def place_row(place: dict) -> dict:
     return {
-        "id": place["id"], "registry_id": place["registry"], "name_ja": place["name_ja"],
-        "name_reading": place["name_reading"], "name_en": place["name_en"], "kind": place["kind"],
-        "municipality_code": place["municipality"], "address_ja": place["address_ja"],
-        "town_ja": place["town_ja"], "town_en": place["town_en"], "lat": rounded(place["lat"]), "lon": rounded(place["lon"]),
-        "position_precision": place["precision"], "position_source": place["position_source"],
+        "id": place["id"],
+        "registry_id": place["registry"],
+        "name_ja": place["name_ja"],
+        "name_reading": place["name_reading"],
+        "name_en": place["name_en"],
+        "kind": place["kind"],
+        "municipality_code": place["municipality"],
+        "address_ja": place["address_ja"],
+        "town_ja": place["town_ja"],
+        "town_en": place["town_en"],
+        "lat": rounded(place["lat"]),
+        "lon": rounded(place["lon"]),
+        "position_precision": place["precision"],
+        "position_source": place["position_source"],
         "wikidata_id": place["wikidata"],
     }
 
 
 def event_row(event: dict) -> dict:
     return {
-        "id": event["id"], "place_id": event["place"], "name_ja": event["name_ja"],
-        "name_reading": event.get("name_reading"), "name_en": event["name_en"],
-        "title_ja": event["title_ja"], "title_en": event["title_en"], "highlight_ja": event["highlight_ja"],
-        "type": event["type"], "has_fireworks": int(event["has_fireworks"]), "category": event["category"],
-        "scale": event["scale"], "motif": event["motif"], "is_platinum": int(len(event.get("platinum", [])) >= 2),
-        "official_url": event.get("official_url"), "wikidata_id": event.get("wikidata"),
+        "id": event["id"],
+        "place_id": event["place"],
+        "name_ja": event["name_ja"],
+        "name_reading": event.get("name_reading"),
+        "name_en": event["name_en"],
+        "title_ja": event["title_ja"],
+        "title_en": event["title_en"],
+        "highlight_ja": event["highlight_ja"],
+        "type": event["type"],
+        "has_fireworks": int(event["has_fireworks"]),
+        "category": event["category"],
+        "scale": event["scale"],
+        "motif": event["motif"],
+        "is_platinum": int(len(event.get("platinum", [])) >= 2),
+        "official_url": event.get("official_url"),
+        "wikidata_id": event.get("wikidata"),
     }
 
 
 def rule_row(event: dict) -> dict:
     rule = rules.parse(event["rule"] or "") or rules.Rule("none")
     return {
-        "event_id": event["id"], "kind": rule.kind, "month": rule.month, "day": rule.day, "nth": rule.nth,
-        "weekday": rule.weekday, "first_offset": rule.first_offset, "length": rule.length,
-        "every_years": event["every_years"], "basis": event["basis"], "stability": event["stability"],
+        "event_id": event["id"],
+        "kind": rule.kind,
+        "month": rule.month,
+        "day": rule.day,
+        "nth": rule.nth,
+        "weekday": rule.weekday,
+        "first_offset": rule.first_offset,
+        "length": rule.length,
+        "every_years": event["every_years"],
+        "basis": event["basis"],
+        "stability": event["stability"],
     }
 
 
@@ -88,10 +148,16 @@ def packed(text: dict) -> bytes:
 
 def text_row(event: dict, index: int, text: dict) -> dict:
     return {
-        "id": event["id"] * 100 + index, "event_id": event["id"], "lang": text["lang"],
-        "history_subject": text["history_subject"], "content": packed(text), "origin": text["origin"],
-        "source_name": text.get("source_name"), "source_url": text.get("source_url"),
-        "source_revision": text.get("source_revision"), "licence": text["licence"],
+        "id": event["id"] * 100 + index,
+        "event_id": event["id"],
+        "lang": text["lang"],
+        "history_subject": text["history_subject"],
+        "content": packed(text),
+        "origin": text["origin"],
+        "source_name": text.get("source_name"),
+        "source_url": text.get("source_url"),
+        "source_revision": text.get("source_revision"),
+        "licence": text["licence"],
         "licence_url": text.get("licence_url"),
     }
 
@@ -99,12 +165,20 @@ def text_row(event: dict, index: int, text: dict) -> dict:
 def occurrence_rows(event: dict) -> list[dict]:
     rows, seen = [], Counter()
     for item in event["occurrences"]:
-        rows.append({
-            "id": event["id"] * 1000000 + item["year"] * 10 + seen[item["year"]], "event_id": event["id"],
-            "year": item["year"], "start_date": item["start"], "end_date": item["end"], "month": item["month"],
-            "state": item["state"], "alternative_start": item["alternative_start"],
-            "alternative_end": item["alternative_end"], "checked_on": item["checked_on"],
-        })
+        rows.append(
+            {
+                "id": event["id"] * 1000000 + item["year"] * 10 + seen[item["year"]],
+                "event_id": event["id"],
+                "year": item["year"],
+                "start_date": item["start"],
+                "end_date": item["end"],
+                "month": item["month"],
+                "state": item["state"],
+                "alternative_start": item["alternative_start"],
+                "alternative_end": item["alternative_end"],
+                "checked_on": item["checked_on"],
+            }
+        )
         seen[item["year"]] += 1
     return rows
 
@@ -115,22 +189,32 @@ def child_rows(event: dict) -> dict[str, list[dict]]:
         "event_text": [text_row(event, index, text) for index, text in enumerate(event.get("texts", []))],
         "event_fact": [
             {
-                "id": first + index, "event_id": event["id"], "key": item["key"], "value_ja": item["ja"],
-                "value_en": item["en"], "source_id": item["source"],
+                "id": first + index,
+                "event_id": event["id"],
+                "key": item["key"],
+                "value_ja": item["ja"],
+                "value_en": item["en"],
+                "source_id": item["source"],
             }
             for index, item in enumerate(event.get("facts", []))
         ],
         "occurrence": occurrence_rows(event),
         "past_date": [
             {
-                "id": first + index, "event_id": event["id"], "year": item["year"], "main_day": item["day"],
+                "id": first + index,
+                "event_id": event["id"],
+                "year": item["year"],
+                "main_day": item["day"],
                 "state": item["state"],
             }
             for index, item in enumerate(event["past"])
         ],
         "event_source": [
             {
-                "id": first + index, "event_id": event["id"], "source_id": item["source"], "url": item["url"],
+                "id": first + index,
+                "event_id": event["id"],
+                "source_id": item["source"],
+                "url": item["url"],
                 "checked_on": item["checked_on"],
             }
             for index, item in enumerate(event["sources"])
@@ -177,7 +261,8 @@ def fill_indexes(connection: sqlite3.Connection, bodies: dict[int, str]) -> None
         "JOIN place ON place.id = place_id WHERE lat IS NOT NULL ORDER BY event.id"
     )
     query = (
-        "SELECT event.id, event.name_ja, event.name_reading, event.name_en, event.title_ja, event.title_en, event.highlight_ja, "
+        "SELECT event.id, event.name_ja, event.name_reading, event.name_en, event.title_ja, event.title_en, "
+        "event.highlight_ja, "
         "place.name_ja, place.name_reading, place.name_en, place.town_ja, place.town_en, "
         "municipality.name_ja, municipality.name_en FROM event JOIN place ON place.id = place_id "
         "JOIN municipality ON code = municipality_code ORDER BY event.id"
@@ -241,7 +326,10 @@ def build(catalog: dict, reference: dict, database: Path, with_body: bool = Fals
     fill_indexes(connection, bodies_of(catalog["events"]) if with_body else {})
     digest = content_hash(connection)
     meta = {
-        "schema_version": SCHEMA_VERSION, "content_sha256": digest, "updated_on": updated_on(catalog), "synthetic": note,
+        "schema_version": SCHEMA_VERSION,
+        "content_sha256": digest,
+        "updated_on": updated_on(catalog),
+        "synthetic": note,
     }
     insert(connection, "meta", [{"key": key, "value": str(value)} for key, value in meta.items()])
     connection.commit()

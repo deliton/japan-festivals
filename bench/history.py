@@ -5,18 +5,15 @@ import json
 import shutil
 import sqlite3
 import subprocess
-import sys
 import tempfile
 import time
 from pathlib import Path
-
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts" / "data"))
 
 import build_db
 import delta
 import synthetic
 import tree
+from editions import ROOT
 
 CHANGED = 500
 ADDED = 200
@@ -86,48 +83,61 @@ def add_events(catalog: dict, original: dict, writer: synthetic.Writer) -> set[s
     return towns
 
 
-def keep(path: Path, name: str) -> None:
-    folder = ROOT / "bench" / "out"
-    folder.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(path, folder / name)
+class History:
+    def __init__(self, work: Path, reference: dict):
+        self.work, self.reference = work, reference
+        self.binary, self.readable = repository(work / "binary"), repository(work / "readable")
+        self.previous: Path | None = None
+
+    def commit(self, what: str, catalog: dict, towns: set[str]) -> dict:
+        database = self.work / f"{time.time_ns()}.sqlite"
+        start = time.perf_counter()
+        build_db.build(catalog, self.reference, database, note=synthetic.NOTE)
+        seconds = time.perf_counter() - start
+        shutil.copyfile(database, self.binary / "yoibi.sqlite")
+        packed = self.binary / "yoibi.sqlite.gz"
+        packed.write_bytes(delta.pack(database.read_bytes()))
+        write_sources(self.readable, catalog, towns)
+        change = delta.write_delta(self.previous, database, self.readable / "deltas") if self.previous else None
+        self.previous = database
+        return {
+            "change": what,
+            "database_bytes": database.stat().st_size,
+            "download_bytes": packed.stat().st_size,
+            "delta_bytes": change.stat().st_size if change else None,
+            "build_seconds": round(seconds, 1),
+            "git_with_database_bytes": committed_bytes(self.binary, what),
+            "git_with_readable_files_bytes": committed_bytes(self.readable, what),
+        }
+
+    def keep_for_apply(self, count: int, first: Path) -> None:
+        folder = ROOT / "bench" / "out"
+        folder.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(first, folder / f"synthetic-{count}.sqlite")
+        change = next((self.readable / "deltas").glob("*.gz"))
+        shutil.copyfile(change, folder / f"delta-{count}.json.gz")
 
 
 def measure(count: int, work: Path) -> dict:
     original, reference = build_db.load("open")
     writer = synthetic.Writer(20261225)
     catalog = synthetic.multiply(original, count, 3000, writer)
-    binary, readable = repository(work / "binary"), repository(work / "readable")
-    steps, previous = [], None
-    for release, what in enumerate(("first", "dates", "dates", "dates", "new festivals")):
-        towns = {town_of(event) for event in catalog["events"]}
-        if what == "dates":
-            towns = change_dates(catalog, writer, release)
-        elif what == "new festivals":
-            towns = add_events(catalog, original, writer)
-        database = work / f"{release}.sqlite"
-        start = time.perf_counter()
-        build_db.build(catalog, reference, database, note=synthetic.NOTE)
-        seconds = time.perf_counter() - start
-        shutil.copyfile(database, binary / "yoibi.sqlite")
-        (binary / "yoibi.sqlite.gz").write_bytes(delta.pack(database.read_bytes()))
-        write_sources(readable, catalog, towns)
-        change = delta.write_delta(previous, database, readable / "deltas") if previous else None
-        steps.append({
-            "change": what,
-            "database_bytes": database.stat().st_size,
-            "download_bytes": (binary / "yoibi.sqlite.gz").stat().st_size,
-            "delta_bytes": change.stat().st_size if change else None,
-            "build_seconds": round(seconds, 1),
-            "git_with_database_bytes": committed_bytes(binary, what),
-            "git_with_readable_files_bytes": committed_bytes(readable, what),
-        })
-        if release <= 1:
-            keep(database if release == 0 else change, f"synthetic-{count}.sqlite" if release == 0 else f"delta-{count}.json.gz")
-        previous = database
-    files = [path for path in readable.rglob("*.json") if ".git" not in path.parts]
+    history = History(work, reference)
+    steps = [history.commit("first", catalog, {town_of(event) for event in catalog["events"]})]
+    first = history.previous
+    steps.append(history.commit("dates", catalog, change_dates(catalog, writer, 1)))
+    history.keep_for_apply(count, first)
+    for release in (2, 3):
+        steps.append(history.commit("dates", catalog, change_dates(catalog, writer, release)))
+    steps.append(history.commit("new festivals", catalog, add_events(catalog, original, writer)))
+    files = [path for path in history.readable.rglob("*.json") if ".git" not in path.parts]
     return {
-        "events": count, "changed_dates": CHANGED, "added_events": ADDED, "readable_files": len(files),
-        "largest_readable_file_bytes": max(path.stat().st_size for path in files), "steps": steps,
+        "events": count,
+        "changed_dates": CHANGED,
+        "added_events": ADDED,
+        "readable_files": len(files),
+        "largest_readable_file_bytes": max(path.stat().st_size for path in files),
+        "steps": steps,
     }
 
 

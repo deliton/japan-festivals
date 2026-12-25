@@ -71,6 +71,4 @@ def write_events(data: Path, catalog: dict) -> list[Path]:
         towns[place["municipality"]]["places"].append(place)
     for event in by_id(catalog["events"]):
         towns[town_of[event["place"]]]["events"].append({key: value for key, value in event.items() if key != "texts"})
-    return [
-        path for code, town in sorted(towns.items()) if write_json(path := town_file(data, "catalog", code), town)
-    ]
+    return [path for code, town in sorted(towns.items()) if write_json(path := town_file(data, "catalog", code), town)]

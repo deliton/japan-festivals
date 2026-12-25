@@ -6,7 +6,6 @@ import sys
 from itertools import pairwise
 from pathlib import Path
 
-import context
 import build_db
 import delta
 
@@ -19,9 +18,16 @@ def second(catalog: dict) -> dict:
     changed = copy.deepcopy(catalog)
     confirmed = event_named(changed, "塩屋 盆踊り")
     confirmed["occurrences"][0]["state"] = "confirmed"
-    confirmed["texts"] = [{
-        "lang": "ja", "about": "試験用の文章です。", "history": None, "history_subject": None, "origin": "own", "licence": "own",
-    }]
+    confirmed["texts"] = [
+        {
+            "lang": "ja",
+            "about": "試験用の文章です。",
+            "history": None,
+            "history_subject": None,
+            "origin": "own",
+            "licence": "own",
+        }
+    ]
     event_named(changed, "真陽盆おどり大会")["occurrences"][0]["state"] = "cancelled"
     return changed
 
@@ -38,7 +44,7 @@ def third(catalog: dict) -> dict:
 
 
 def make(folder: Path) -> None:
-    catalog, reference = build_db.load("open", context.ROOT)
+    catalog, reference = build_db.load("open")
     databases = []
     for version, content in enumerate((catalog, second(catalog), third(catalog)), start=1):
         databases.append(folder / f"v{version}.sqlite")

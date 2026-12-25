@@ -1,7 +1,6 @@
 import unittest
 from datetime import date
 
-import context
 import rules
 
 

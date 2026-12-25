@@ -8,15 +8,18 @@ import tarfile
 import tempfile
 from pathlib import Path
 
-import build
 import build_db
 import delta
 from editions import ROOT, edition
 
+import build
+
 
 def checked_out(reference: str, folder: Path) -> Path:
     archive = subprocess.run(
-        ["git", "-C", str(ROOT), "archive", reference, "data"], check=True, capture_output=True,
+        ["git", "-C", str(ROOT), "archive", reference, "data"],
+        check=True,
+        capture_output=True,
     ).stdout
     with tarfile.open(fileobj=io.BytesIO(archive)) as packed:
         packed.extractall(folder, filter="data")

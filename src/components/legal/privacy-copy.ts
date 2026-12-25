@@ -25,7 +25,7 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       title: "短く言うと",
       text: [
         "アカウントはありません。名前もメールアドレスも聞きません。",
-        "選んだ場所は、お使いのブラウザに保存します。近い順に並べるときだけ、約1kmに丸めた位置をサイトに送ります。",
+        "選んだ場所は、お使いのブラウザに保存します。近くの予定を出すため、トップページを開くたびに、約1kmに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも、この位置が入ります。",
         "いまのサイトには、アクセス解析も広告もありません。",
       ],
     },
@@ -34,15 +34,15 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
         title: "マイ場所と現在地",
         text: [
           "選んだ場所（最大3つ）は、名前とおおよその位置を、お使いのブラウザに保存します（保存名は yoibi.places）。「マイ場所」の「消す」か、ブラウザのサイトデータの削除で消せます。",
-          "現在地は、ボタンを押し、ブラウザで許可したときだけ使います。受け取った位置は、保存する前にブラウザの中で小数点以下2桁（約1km）に丸めます。",
-          "近い順に並べるときは、丸めた位置をサイトに送ります。位置はページのアドレスに入るので、ブラウザの履歴や、下に書いた通信の記録に残ることがあります。場所の名前は送りません。",
+          "現在地は、ボタンを押し、ブラウザで許可したときだけ使います。受け取った位置は、保存する前にブラウザの中で小数点以下2桁（約1km）に丸めます。トップページのボタンで使った現在地は、そのタブを閉じるまで残ります（保存名は yoibi.here）。「マイ場所」で自宅に設定した現在地は、消すまで残ります。",
+          "場所を選ぶか現在地を使うと、近くの予定を出すために、トップページを開くたびに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも同じ位置が入り、開くとサイトに送られます。日本の外の位置は送りません。位置はアドレスに入るので、ブラウザの履歴や、下に書いた通信の記録に残ることがあります。場所の名前は送りません。",
         ],
       },
       {
         title: "検索と地図",
         text: [
-          "検索した言葉と、選んだ絞り込みは、結果を出すためにサイトへ送られます。地図では、表示している範囲も送られます。",
-          "地図の絵は OpenFreeMap から直接読み込みます。地図を開くと、IPアドレスと、読み込む地図の範囲が OpenFreeMap のサーバーに伝わります。",
+          "検索した言葉と、選んだ絞り込みは、結果を出すためにサイトへ送られます。",
+          "地図の絵は OpenFreeMap から直接読み込みます。地図を開くと、IPアドレスと、読み込む地図の範囲が OpenFreeMap のサーバーに伝わります。この範囲には、選んだ場所や現在地のまわりが含まれます。",
         ],
       },
       {
@@ -104,7 +104,7 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       title: "In short",
       text: [
         "There are no accounts. We do not ask for your name or email address.",
-        "The places you choose are saved in your browser. Only to sort by distance, the site receives them rounded to about 1 km.",
+        "The places you choose are saved in your browser. To show what is near, the home page sends them to the site on every visit, rounded to about 1 km, and the links to the list and the calendar carry them.",
         "The website has no analytics and no ads today.",
       ],
     },
@@ -113,15 +113,15 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
         title: "Your places and your location",
         text: [
           "The places you choose, up to three, are saved in your browser with their name and rough position (under the name yoibi.places). Remove them with “Clear” in My places, or by deleting the site’s data in your browser.",
-          "Your current location is used only when you tap the button and allow it in your browser. Before it is saved, it is rounded inside your browser to two decimal places, about 1 km.",
-          "To sort events by distance, the rounded positions are sent to the site. They are part of the page address, so they can stay in your browser history and in the connection records described below. The names of your places are not sent.",
+          "Your current location is used only when you tap the button and allow it in your browser. Before it is saved, it is rounded inside your browser to two decimal places, about 1 km. A location used with the button on the home page is kept until you close the tab (under the name yoibi.here). One you set as Home in My places stays until you clear it.",
+          "Once you choose a place or use your current location, the home page sends the rounded position to the site on every visit, to show what is near. The links to the list and the calendar carry it too, and it is sent when you open them. A position outside Japan is not sent. Positions are part of the address, so they can stay in your browser history and in the connection records described below. The names of your places are not sent.",
         ],
       },
       {
         title: "Search and map",
         text: [
-          "The words you search for and the filters you choose are sent to the site to find results. On the map, the area you are looking at is sent too.",
-          "The map itself is loaded straight from OpenFreeMap. When you open it, OpenFreeMap’s servers see your IP address and which parts of the map you load.",
+          "The words you search for and the filters you choose are sent to the site to find results.",
+          "The map itself is loaded straight from OpenFreeMap. When you open it, OpenFreeMap’s servers see your IP address and which parts of the map you load. Those parts include the area around your places or your current location.",
         ],
       },
       {

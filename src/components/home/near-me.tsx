@@ -2,9 +2,8 @@
 
 import { useState } from "react";
 import type { Lang } from "@/lib/dates";
-import { PLACES } from "../places/copy";
 import { locate } from "../places/locate";
-import { savePlace } from "../places/store";
+import { visitFrom } from "../places/store";
 import { Icon } from "../ui/icon";
 import { HOME } from "./copy";
 import styles from "./hero.module.css";
@@ -17,7 +16,7 @@ export function NearMe({ lang }: { lang: Lang }) {
   const start = async () => {
     setProgress("busy");
     try {
-      savePlace(0, { name: PLACES[lang].here, ...(await locate()) });
+      visitFrom(await locate());
       setProgress("idle");
     } catch {
       setProgress("denied");

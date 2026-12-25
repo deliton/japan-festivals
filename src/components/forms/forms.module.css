@@ -11,6 +11,19 @@
   font-weight: 700;
 }
 
+.reported {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+}
+
+.reported img {
+  flex: none;
+  border-radius: 0.625rem;
+  object-fit: cover;
+}
+
 .form {
   display: flex;
   flex-direction: column;

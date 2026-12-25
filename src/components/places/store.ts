@@ -1,77 +1,90 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { isLang } from "@/lib/dates";
+import type { Point } from "@/lib/geo";
+import { PLACES } from "./copy";
+import { keep } from "./keep";
 
-export interface Place {
+export interface Place extends Point {
   name: string;
-  lat: number;
-  lon: number;
 }
 
 export type Places = readonly (Place | null)[];
 
-const KEY = "yoibi.places";
+export interface Origin extends Place {
+  slot: number;
+}
+
 const EMPTY: Places = [null, null, null];
+const HERE_SLOT = EMPTY.length;
+const HERE_NAMES: readonly string[] = [PLACES.ja.here, PLACES.en.here];
 
-const listeners = new Set<() => void>();
-let known: { raw: string | null; places: Places } = { raw: null, places: EMPTY };
-
-function isPlace(value: unknown): value is Place {
-  if (typeof value !== "object" || value === null) return false;
-  const { name, lat, lon } = value as Partial<Place>;
-  return typeof name === "string" && Number.isFinite(lat) && Number.isFinite(lon);
+function hereName(): string {
+  const { lang } = document.documentElement;
+  return PLACES[isLang(lang) ? lang : "ja"].here;
 }
 
-function parse(raw: string | null): Places {
-  if (!raw) return EMPTY;
+function pointOf(value: unknown): Point | null {
+  if (typeof value !== "object" || value === null) return null;
+  const { lat, lon } = value as Partial<Point>;
+  return typeof lat === "number" && typeof lon === "number" ? { lat, lon } : null;
+}
+
+function placeOf(value: unknown): Place | null {
+  const point = pointOf(value);
+  const name = point && (value as Partial<Place>).name;
+  if (typeof name !== "string") return null;
+  return point && { name: HERE_NAMES.includes(name) ? hereName() : name, ...point };
+}
+
+function json(raw: string | null): unknown {
   try {
-    const values: unknown = JSON.parse(raw);
-    return Array.isArray(values) ? EMPTY.map((_, slot) => (isPlace(values[slot]) ? values[slot] : null)) : EMPTY;
+    return JSON.parse(raw ?? "null");
   } catch {
-    return EMPTY;
+    return null;
   }
 }
 
-function read(): string | null {
-  try {
-    return window.localStorage.getItem(KEY);
-  } catch {
-    return known.raw;
-  }
+function parsePlaces(raw: string | null): Places {
+  const values = json(raw);
+  return Array.isArray(values) ? EMPTY.map((_, slot) => placeOf(values[slot])) : EMPTY;
 }
 
-function snapshot(): Places {
-  const raw = read();
-  if (raw !== known.raw) known = { raw, places: parse(raw) };
-  return known.places;
+function parseHere(raw: string | null): Place | null {
+  const point = pointOf(json(raw));
+  return point && { name: hereName(), ...point };
 }
 
-function subscribe(listener: () => void) {
-  listeners.add(listener);
-  window.addEventListener("storage", listener);
-  return () => {
-    listeners.delete(listener);
-    window.removeEventListener("storage", listener);
-  };
+const saved = keep(() => window.localStorage, "yoibi.places", parsePlaces);
+const visit = keep(() => window.sessionStorage, "yoibi.here", parseHere);
+
+export const readPlaces = saved.read;
+
+export const usePlaces = (): Places => useSyncExternalStore(saved.subscribe, readPlaces, () => EMPTY);
+
+export function useOrigins(): readonly Origin[] {
+  const places = usePlaces();
+  const here = useSyncExternalStore(visit.subscribe, visit.read, () => null);
+  if (here) return [{ slot: HERE_SLOT, ...here }];
+  return places.flatMap((place, slot) => (place ? [{ slot, ...place }] : []));
+}
+
+export function visitFrom(point: Point | null) {
+  visit.write(point && JSON.stringify(point), point && { name: hereName(), ...point });
 }
 
 export function savePlace(slot: number, place: Place | null) {
-  const places = snapshot().map((old, index) => (index === slot ? place : old));
-  const raw = places.some(Boolean) ? JSON.stringify(places) : null;
-  known = { raw, places };
-  try {
-    if (raw) window.localStorage.setItem(KEY, raw);
-    else window.localStorage.removeItem(KEY);
-  } catch {
-    known = { raw: null, places };
-  }
-  for (const listener of listeners) listener();
+  const places = readPlaces().map((old, index) => (index === slot ? place : old));
+  saved.write(places.some(Boolean) ? JSON.stringify(places) : null, places);
+  visitFrom(null);
 }
 
-export const usePlaces = (): Places => useSyncExternalStore(subscribe, snapshot, () => EMPTY);
+export const isInJapan = ({ lat, lon }: Point): boolean => lat >= 20 && lat <= 46.5 && lon >= 122 && lon <= 154;
 
 export const nearParameter = (places: Places): string =>
   places
     .filter((place) => place !== null)
+    .filter(isInJapan)
     .map(({ lat, lon }) => `${lat.toFixed(2)},${lon.toFixed(2)}`)
     .join(";");

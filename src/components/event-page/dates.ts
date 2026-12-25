@@ -4,9 +4,14 @@ import type { EventSummary } from "@/lib/types";
 
 type Dated = Pick<EventSummary, "start_date" | "end_date" | "month" | "year" | "state">;
 
-export function isOver({ start_date, end_date, month, year }: Dated, today: string): boolean {
-  if (start_date && end_date) return end_date < today;
-  return month !== null && `${year}-${String(month).padStart(2, "0")}` < today.slice(0, 7);
+export function lastDay({ start_date, end_date, month, year }: Dated): string | null {
+  if (start_date && end_date) return end_date;
+  return month === null ? null : `${year}-${String(month).padStart(2, "0")}-31`;
+}
+
+export function isOver(event: Dated, today: string): boolean {
+  const last = lastDay(event);
+  return last !== null && last < today;
 }
 
 function dropYear(text: string, lang: Lang): string {

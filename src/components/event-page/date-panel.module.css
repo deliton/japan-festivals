@@ -102,6 +102,18 @@
   font-weight: 700;
 }
 
+.replaced {
+  display: grid;
+}
+
+.replaced > span {
+  grid-area: 1 / 1;
+}
+
+.replaced > [aria-hidden] {
+  visibility: hidden;
+}
+
 .more {
   display: flex;
   align-items: center;

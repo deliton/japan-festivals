@@ -22,8 +22,8 @@ function Reasons({ title, reasons }: { title: string; reasons: readonly (readonl
   );
 }
 
-export function ReportForm({ lang, event }: { lang: Lang; event: number | null }) {
-  const { stage, submit } = useSending({ kind: "report", lang, event });
+export function ReportForm({ lang, event, photo }: { lang: Lang; event: number | null; photo: number | null }) {
+  const { stage, submit } = useSending({ kind: "report", lang, event, photo });
   const words = FORMS[lang];
   if (stage === "sent") return <Sent lang={lang} text={words.sentReport} event={event} />;
   return (

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { FormPage, formMetadata } from "@/components/forms/form-page";
 import { ReportForm } from "@/components/forms/report-form";
 import { isLang } from "@/lib/dates";
-import { formEvent } from "../../_data/form-event";
+import { formEvent, formPhoto } from "../../_data/form-event";
 
 type Props = PageProps<"/[lang]/report">;
 
@@ -15,8 +15,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params, searchParams }: Props) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
-  const event = formEvent((await searchParams).event, lang);
-  return (
-    <FormPage lang={lang} kind="report" event={event} form={<ReportForm lang={lang} event={event?.id ?? null} />} />
-  );
+  const asked = await searchParams;
+  const event = formEvent(asked.event, lang);
+  const photo = formPhoto(asked.event, asked.photo, lang);
+  const form = <ReportForm lang={lang} event={event?.id ?? null} photo={photo?.id ?? null} />;
+  return <FormPage lang={lang} kind="report" event={event} photo={photo} form={form} />;
 }

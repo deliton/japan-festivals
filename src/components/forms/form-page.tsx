@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import type { Lang } from "@/lib/dates";
 import { alternates } from "@/lib/site";
 import { UnlitLantern } from "../app-page/unlit-lantern";
+import { thumb } from "../event/thumb";
 import { Breadcrumb } from "../ui/breadcrumb";
 import ui from "../ui/ui.module.css";
 import { FORMS } from "./copy";
@@ -13,6 +14,12 @@ import type { FormKind } from "./send";
 
 export interface FormEventName {
   id: number;
+  name: string;
+}
+
+export interface FormPhoto {
+  id: number;
+  url: string;
   name: string;
 }
 
@@ -42,11 +49,12 @@ interface Props {
   lang: Lang;
   kind: FormKind;
   event: FormEventName | null;
+  photo?: FormPhoto | null | undefined;
   form: ReactNode;
   after?: ReactNode | undefined;
 }
 
-export function FormPage({ lang, kind, event, form, after }: Props) {
+export function FormPage({ lang, kind, event, photo, form, after }: Props) {
   const { title } = FORMS[lang].pages[kind];
   return (
     <div className={ui.page}>
@@ -54,6 +62,12 @@ export function FormPage({ lang, kind, event, form, after }: Props) {
       <div className={styles.column}>
         <h1>{title}</h1>
         {event && <p className={styles.event}>{event.name}</p>}
+        {photo && (
+          <p className={styles.reported}>
+            <img src={thumb(photo.url, 330)} alt="" width={128} height={96} decoding="async" />
+            {photo.name}
+          </p>
+        )}
         {FORMS_OPEN ? form : <Closed lang={lang} kind={kind} event={event} />}
         {after}
       </div>

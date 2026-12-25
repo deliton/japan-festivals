@@ -44,9 +44,7 @@ type Row = Omit<FactRow, "notes"> & { notes?: string[] };
 function daysRow({ rule }: EventDetail, lang: Lang): Row | null {
   const words = EVENT_PAGE[lang];
   const usual = rule && ruleText(rule, lang);
-  if (!usual) return null;
-  const notes = rule.every_years > 1 ? [words.everyYears(rule.every_years)] : [];
-  return { key: "days", label: words.days, value: words.usually(usual), notes };
+  return usual ? { key: "days", label: words.days, value: words.usually(usual) } : null;
 }
 
 export function alternativeText({ event, occurrences }: EventDetail, lang: Lang): string | null {
@@ -98,7 +96,18 @@ export function factRows(detail: EventDetail, lang: Lang): FactRow[] {
 
 const ASKED: Record<EventSummary["type"], readonly string[]> = {
   matsuri: ["hours", "content", "stalls", "position", "access", "official"],
-  fireworks: ["launch_time", "shells", "viewing_areas", "paid_seats", "rain_policy", "position", "access", "official"],
+  fireworks: [
+    "launch_time",
+    "launch_length",
+    "shells",
+    "launch_site",
+    "viewing_areas",
+    "paid_seats",
+    "rain_policy",
+    "position",
+    "access",
+    "official",
+  ],
 };
 
 function knownKeys({ event, facts, texts }: EventDetail): Set<string> {

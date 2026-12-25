@@ -41,6 +41,7 @@ interface Words {
   codeLicence: string;
   codeLicenceName: string;
   codeTerms: string;
+  mapCode: string;
   dataLicence: string;
   dataTerms: string;
   others: string;
@@ -52,7 +53,7 @@ export const ABOUT: Record<Lang, Words> = {
   ja: {
     title: "データについて",
     description:
-      "よいびの日付の調べ方、5つの表示の意味、確認した日、まだ足りないもの、間違いの知らせ方、ライセンスをまとめています。",
+      "よいびの日付の調べ方、5つの表示の意味、確認した日、まだ足りないもの、間違いを見つけたとき、ライセンスをまとめています。",
     lead: "日付には、どのくらい確かかを必ず表示します。表示は次の5つです。",
     states: {
       confirmed: "主催者などの発表で日付が分かっています。",
@@ -87,7 +88,8 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     official: "出かける前に、公式の情報を確認してください。",
     mistakes: "間違いを見つけたら",
-    mistakesText: "日付の間違いや中止の情報は、次のページから知らせることができます。",
+    mistakesText:
+      "間違いの報告を受け付けるページを準備しています。それまでは、行事ページの出典から公式の情報を確かめてください。",
     report: "間違いを知らせる",
     contact: "そのほかの連絡先：[連絡先は準備中]",
     code: "公開コード",
@@ -96,6 +98,7 @@ export const ABOUT: Record<Lang, Words> = {
     codeLicence: "コードのライセンス",
     codeLicenceName: "PolyForm Strict 1.0.0",
     codeTerms: "非営利の目的で動かすことができます。配布、変更、これをもとにした制作には許可が必要です。",
+    mapCode: "地図を動かす MapLibre GL JS のライセンス（英語）",
     dataLicence: "データのライセンス",
     dataTerms:
       "ほかの方の資料をもとにした部分は、それぞれの出典の条件のままです。よいびが自分で書いた部分は、コードと同じライセンスです。",
@@ -106,7 +109,7 @@ export const ABOUT: Record<Lang, Words> = {
   en: {
     title: "About the data",
     description:
-      "How Yoibi finds festival dates, what the five date labels mean, when we checked, what is missing, how to report a mistake, and the licences.",
+      "How Yoibi finds festival dates, what the five date labels mean, when we checked, what is missing, what to do about a mistake, and the licences.",
     lead: "Every date says how sure it is. There are five labels.",
     states: {
       confirmed: "The organiser or another official source has announced the date.",
@@ -141,7 +144,8 @@ export const ABOUT: Record<Lang, Words> = {
     ],
     official: "Check official information before you go.",
     mistakes: "If you find a mistake",
-    mistakesText: "You can tell us about a wrong date or a cancellation on this page:",
+    mistakesText:
+      "We are preparing a page to report mistakes. Until then, check the official information listed under the sources of the event.",
     report: "Report a mistake",
     contact: "Other contact: [contact address to come]",
     code: "Public code",
@@ -151,6 +155,7 @@ export const ABOUT: Record<Lang, Words> = {
     codeLicenceName: "PolyForm Strict 1.0.0",
     codeTerms:
       "You may run it for noncommercial purposes. Distributing it, changing it or making new works from it needs permission.",
+    mapCode: "Licence of MapLibre GL JS, which draws the map",
     dataLicence: "Data licence",
     dataTerms:
       "Parts based on other people's material keep the terms of their source. Parts that Yoibi wrote itself have the same licence as the code.",

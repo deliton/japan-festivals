@@ -12,7 +12,8 @@ export const PLACES: Record<
     here: string;
     clear: string;
     saved: string;
-    unknown: string;
+    unclear: string;
+    uncovered: string;
     denied: string;
     failed: string;
   }
@@ -26,8 +27,10 @@ export const PLACES: Record<
     locating: "確認中…",
     here: "現在地",
     clear: "消す",
-    saved: "場所はこのブラウザに保存されます。近い順に並べるときだけ、約1kmに丸めた位置をサイトに送ります。",
-    unknown: "候補から市区町村を選んでください。",
+    saved:
+      "場所はこのブラウザに保存されます。近くの予定を出すため、トップページを開くたびに、約1kmに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも、この位置が入ります。",
+    unclear: "候補から市区町村を選んでください。",
+    uncovered: "この市区町村には、まだ対応していません。「現在地を使う」は使えます。",
     denied: "現在地を使えませんでした。市区町村で選べます。",
     failed: "市区町村の一覧を読み込めませんでした。",
   },
@@ -41,8 +44,9 @@ export const PLACES: Record<
     here: "Current location",
     clear: "Clear",
     saved:
-      "Your places are saved in this browser. Only to sort by distance, the site receives them rounded to about 1 km.",
-    unknown: "Choose a city or town from the suggestions.",
+      "Your places are saved in this browser. To show what is near, the home page sends them to the site on every visit, rounded to about 1 km, and the links to the list and the calendar carry them.",
+    unclear: "Choose a city or town from the suggestions.",
+    uncovered: "This town is not covered yet. “Use current location” works.",
     denied: "We could not use your location. You can choose a city instead.",
     failed: "The list of cities could not be loaded.",
   },

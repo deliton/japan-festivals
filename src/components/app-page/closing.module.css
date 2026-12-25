@@ -1,0 +1,17 @@
+.links,
+.more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1.25rem;
+}
+
+.more {
+  gap: 0 1.75rem;
+}
+
+.more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}

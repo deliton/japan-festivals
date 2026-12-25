@@ -1,33 +1,18 @@
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
-import ui from "../ui/ui.module.css";
+import { DayNight, type Pair } from "../landing/day-night";
+import { Phone } from "../landing/phone";
 import { APP } from "./copy";
 import styles from "./hero.module.css";
-import { Sky } from "./sky";
-import { UnlitLantern } from "./unlit-lantern";
 
-function Status({ lang }: { lang: Lang }) {
-  const words = APP[lang];
-  return (
-    <div className={styles.status}>
-      <UnlitLantern />
-      <p>
-        <strong>{words.status}</strong>
-        <span>{words.statusMore}</span>
-      </p>
-    </div>
-  );
-}
+export const APP_HERO: Pair = { day: "castle", night: "tsukuno" };
 
-export function AppHero({ lang }: { lang: Lang }) {
+export function AppHero({ lang, today }: { lang: Lang; today: string }) {
   const words = APP[lang];
   return (
     <div className={styles.hero} data-night="">
-      <div className={styles.scene}>
-        <Sky />
-        <img src="/art/app-road.svg" alt="" width={1600} height={1000} className={styles.road} fetchPriority="high" />
-      </div>
-      <div className={styles.inner}>
+      <DayNight {...APP_HERO} today={today} fills="screen" first />
+      <div className={styles.words}>
         <h1>
           <span className={styles.product}>{words.product}</span>
           {words.headline.map((line) => (
@@ -38,16 +23,10 @@ export function AppHero({ lang }: { lang: Lang }) {
           ))}
         </h1>
         <p className={styles.lead}>{words.lead}</p>
-        <Status lang={lang} />
-        <div className={styles.actions}>
-          <Link href={`/${lang}/list`} className={ui.primary}>
-            {words.site}
-          </Link>
-          <a href="#tour" className={ui.secondary}>
-            {words.tour}
-          </a>
-        </div>
+        <p className={styles.status}>{words.status}</p>
+        <Link href={`/${lang}`}>{words.site}</Link>
       </div>
+      <Phone screen="calendar" lang={lang} first />
     </div>
   );
 }

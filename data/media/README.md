@@ -47,3 +47,7 @@ The first picture of a festival keeps the lowest number, and the lowest number i
 7. `python3 scripts/media/build.py 28 2026-12-25` writes the final files. Run it again whenever the catalogue grows.
 
 Requests go one at a time, wait as long as the server asks and are cached outside the repository, in `MEDIA_CACHE`. Work files and thumbnails go to `MEDIA_WORK`.
+
+## Owners to ask
+
+[docs/permissions.md](../../docs/permissions.md) lists the owners whose photos or words stay out, why, and where to ask them. It is made from `docs/permissions.json` by `python3 scripts/media/permissions.py`, and `npm run test:data` fails when the two differ or when a closed source of `data/sources.json` has no owner there.

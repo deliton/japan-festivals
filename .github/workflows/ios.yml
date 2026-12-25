@@ -12,10 +12,6 @@ on:
         description: Number of a finished run whose pictures are saved again, or empty to take new ones
         type: string
         default: ""
-      saved_names:
-        description: Only the pictures whose name fits this pattern, or empty for all of them
-        type: string
-        default: ""
 
 permissions:
   contents: read
@@ -135,8 +131,8 @@ jobs:
     name: Save the pictures in their branch
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    needs: prints
-    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.saved_run || needs.prints.result == 'success') }}
+    needs: [screens, landing, prints]
+    if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.saved_run || !contains(join(needs.*.result), 'failure')) }}
     concurrency:
       group: ios-save-prints
       cancel-in-progress: false
@@ -147,10 +143,9 @@ jobs:
       GH_REPO: ${{ github.repository }}
       GH_TOKEN: ${{ github.token }}
       RUN: ${{ inputs.saved_run || github.run_id }}
-      NAMES: ${{ inputs.saved_names }}
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - run: ios/scripts/save_prints.sh "$RUN" feature/ios-screens "$NAMES"
+      - run: ios/scripts/save_prints.sh "$RUN" feature/ios-screens

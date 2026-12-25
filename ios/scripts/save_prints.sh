@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-run="${1:?usage: save_prints.sh <run id> <branch> [names]}"
-branch="${2:?usage: save_prints.sh <run id> <branch> [names]}"
-names="${3:-}"
+run="${1:?usage: save_prints.sh <run id> <branch>}"
+branch="${2:?usage: save_prints.sh <run id> <branch>}"
 
 if [[ ! "$run" =~ ^[0-9]+$ ]]; then
     echo "The run is a number, as in the address of the run." >&2
@@ -11,6 +10,12 @@ if [[ ! "$run" =~ ^[0-9]+$ ]]; then
 fi
 if [[ "$branch" != "feature/ios-screens" ]]; then
     echo "Pictures are only saved in feature/ios-screens." >&2
+    exit 1
+fi
+
+commit="$(gh api "repos/{owner}/{repo}/actions/runs/$run" --jq .head_sha)"
+if ! gh api "repos/{owner}/{repo}/contents/ios/scripts/own_photos.py?ref=$commit" --silent; then
+    echo "The pictures of this run may show photos that have to stay on the site of their owner." >&2
     exit 1
 fi
 
@@ -24,13 +29,9 @@ git worktree add --quiet --detach "$work/branch" FETCH_HEAD
 rm -rf "$work/branch/prints"
 for part in design landing; do
     mkdir -p "$work/branch/prints/$part"
-    for picture in "$work/prints/$part"/*.jpg "$work/prints/$part"/*.tsv; do
-        name="$(basename "${picture%.*}")"
-        if [[ -f "$picture" && "$name" =~ $names ]]; then
-            cp "$picture" "$work/branch/prints/$part/"
-        fi
-    done
+    cp "$work/prints/$part"/*.jpg "$work/branch/prints/$part/"
 done
+cp "$work/prints/landing/credits.tsv" "$work/branch/prints/landing/"
 
 cd "$work/branch"
 git add --all prints

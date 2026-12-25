@@ -6,7 +6,7 @@ from pathlib import Path
 
 TOWN_TABLES = ("places", "events")
 ATTACHED = ("texts", "address", "festival_kind", "story")
-COPY = "/photos/{code}/{number}-1280.webp"
+COPY = "/photos/{code}/{number}-{width}.webp"
 RESIZED = "縮小 / Resized"
 
 
@@ -44,7 +44,7 @@ def resized(changes: str | None) -> str:
 def with_copy(image: dict, code: str, size: dict | None) -> dict:
     if size is None:
         return image
-    url = COPY.format(code=code, number=image["id"])
+    url = COPY.format(code=code, number=image["id"], width=640 if size.get("small") else 1280)
     return image | size | {"url": url, "changes": resized(image.get("changes"))}
 
 

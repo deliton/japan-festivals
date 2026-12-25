@@ -7,12 +7,13 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import client
-from copy_list import WIDE, WIDTHS, copy_all, copy_path, widen
+from copy_list import SMALL, WIDE, WIDTHS, copy_all, copy_path, widen, widths_for
 from details import details_of
 from PIL import Image, ImageOps
 from thumbnails import thumbnail_address
 
 LARGEST = 300_000
+FETCHED = {SMALL: 960, max(WIDTHS): max(WIDTHS)}
 QUALITIES = (60, 50, 40, 30)
 
 
@@ -34,9 +35,9 @@ def resized(original: bytes, width: int) -> Image.Image:
     return picture if picture.width <= width else resized_to(picture, width)
 
 
-def fetched(image: dict) -> bytes:
-    narrower = image["width"] if image["width"] >= max(WIDTHS) else image["width"] - 1
-    return client.request_bytes(thumbnail_address(title_of(image), min(max(WIDTHS), narrower)))
+def fetched(image: dict, width: int) -> bytes:
+    narrower = image["width"] if image["width"] >= width else image["width"] - 1
+    return client.request_bytes(thumbnail_address(title_of(image), min(width, narrower)))
 
 
 def title_of(image: dict) -> str:
@@ -58,9 +59,11 @@ def make_wide(root: Path, code: str, image: dict) -> dict[str, int]:
     return saved(root, code, image["id"], WIDE, original)
 
 
-def make(root: Path, code: str, image: dict) -> dict[str, int]:
-    original = fetched(image)
-    return [saved(root, code, image["id"], width, original) for width in WIDTHS][-1]
+def make(root: Path, code: str, image: dict) -> dict[str, int | bool]:
+    widths = widths_for(image["kind"])
+    original = fetched(image, FETCHED[max(widths)])
+    size = [saved(root, code, image["id"], width, original) for width in widths][-1]
+    return size | {"small": True} if widths == (SMALL,) else size
 
 
 def main() -> None:

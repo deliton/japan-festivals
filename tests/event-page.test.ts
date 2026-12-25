@@ -227,5 +227,11 @@ describe("the photos", () => {
     expect(sourceSet({ url, width: 1280 })).toBe(`/photos/27/271270001-640.webp 640w, ${url} 1280w`);
     expect(sourceSet({ url, width: 600 })).toBeUndefined();
     expect([thumb(url, 330), thumb(url, 960)]).toEqual(["/photos/27/271270001-640.webp", url]);
+    const small = "/photos/40/401300001-640.webp";
+    expect([sourceSet({ url: small, width: 640 }), thumb(small, 330), thumb(small, 960)]).toEqual([
+      undefined,
+      small,
+      small,
+    ]);
   });
 });

@@ -11,6 +11,8 @@ WIDEST = 1280
 
 
 def widths_of(copy: dict, rules: dict) -> list[int]:
+    if copy.get("small"):
+        return [min(rules["widths"])]
     return [*rules["widths"], rules["wide"]] if "wide" in copy else rules["widths"]
 
 
@@ -53,7 +55,7 @@ def size_of(content: bytes) -> dict[str, int]:
 
 def fits(size: dict[str, int], copy: dict, widest: int) -> bool:
     width, height = copy.get("width") or 0, copy.get("height") or 0
-    if widest == WIDEST:
+    if widest == WIDEST or copy.get("small"):
         return size == {"width": width, "height": height}
     if widest > WIDEST and size != copy.get("wide"):
         return False

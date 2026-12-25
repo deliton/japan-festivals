@@ -60,10 +60,29 @@ class TwoPlacesTests(unittest.TestCase):
 
 
 class OnePlaceTests(unittest.TestCase):
-    def test_two_rites_of_one_day_stay_and_two_names_of_one_do_not(self):
-        for other, twice in (("恵比須神社 初午祭", False), ("節分祭", True), ("恵比須神社 節分まつり", True)):
-            pair = event(1, CITY, name="恵比須神社 節分祭"), event(2, CITY, name=other, at=1)
-            self.assertEqual(found(*pair), twice, other)
+    def pair(self, name: str, other: str, *moved: dict) -> bool:
+        one = event(1, CITY, name=f"恵比須神社 {name}")
+        return found(one, event(2, CITY, name=f"恵比須神社 {other}", at=1) | dict(*moved))
+
+    def test_one_rite_in_two_spellings_is_found(self):
+        for name, other in (("節分祭", "節分まつり"), ("秋祭", "秋季大祭"), ("盆踊り", "盆おどり"), ("例祭", "祭り")):
+            self.assertTrue(self.pair(name, other), other)
+
+    def test_two_rites_that_meet_on_one_day_stay(self):
+        for name, other in (("節分祭", "初午祭"), ("春木だんじり祭", "例祭")):
+            self.assertFalse(self.pair(name, other), other)
+
+    def test_a_first_day_written_one_day_later_is_the_same(self):
+        self.assertTrue(self.pair("秋祭", "秋祭り", {"past": [{"day": "2026-04-16"}]}))
+
+    def test_two_that_meet_in_one_year_and_not_in_another_stay(self):
+        self.assertFalse(self.pair("秋祭", "秋祭り", {"past": [{"day": "2026-04-20"}]}))
+
+    def test_a_school_and_its_grounds_are_one_place(self):
+        names = ("林小学校", "林小学校グラウンド")
+        places = [place(number, name=name) for number, name in enumerate(names, start=1)]
+        events = [event(number, CITY, name="盆踊り") for number in (1, 2)]
+        self.assertEqual(twins({"places": places, "events": events}), [(1, 2)])
 
 
 class FireworksTests(unittest.TestCase):

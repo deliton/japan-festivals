@@ -29,7 +29,9 @@ export default async function Layout({ children, params }: LayoutProps<"/[lang]"
       <body>
         <header>
           <a href={`/${lang}`}>{SITE[lang].name}</a>
-          <a href={`/${other}`} hrefLang={other} lang={other}>{other === "ja" ? "日本語" : "English"}</a>
+          <a href={`/${other}`} hrefLang={other} lang={other}>
+            {other === "ja" ? "日本語" : "English"}
+          </a>
         </header>
         <main>{children}</main>
         <footer className="muted">

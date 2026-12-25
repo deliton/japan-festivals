@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   poweredByHeader: false,
-  outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite", "./public/data/manifest.json"] },
+  outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite"] },
   async headers() {
     return [
       {

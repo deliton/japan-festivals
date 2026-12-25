@@ -11,9 +11,7 @@ def fold(text: str) -> str:
     text = unicodedata.normalize("NFKC", text).lower()
     text = "".join(chr(ord(char) - 0x60) if "\u30a1" <= char <= "\u30f6" else char for char in text)
     decomposed = unicodedata.normalize("NFD", text)
-    kept = "".join(
-        char for char in decomposed if unicodedata.category(char) != "Mn" or char in "\u3099\u309a"
-    )
+    kept = "".join(char for char in decomposed if unicodedata.category(char) != "Mn" or char in "\u3099\u309a")
     return unicodedata.normalize("NFC", kept)
 
 

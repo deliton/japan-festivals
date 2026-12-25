@@ -2,20 +2,21 @@
 
 | File | Content | Written by |
 | --- | --- | --- |
-| `catalog/places.json`, `catalog/events.json`, `catalog/images.json` | The open edition the database is built from | `open_edition.py` |
+| `catalog/<prefecture>/<municipality>.json` | Places and festivals of one municipality | by hand, collectors and the scheduled update |
+| `media/images/<prefecture>/<municipality>.json` | Photos: links, authors, licences | collectors, looked at by a person |
+| `media/texts/<prefecture>/<municipality>.json` | Descriptions and histories, by festival | by hand |
+| `prefectures.json` | The 47 prefectures and their regions | by hand |
+| `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
 | `sources.json` | Each source, its terms and the credit it needs | by hand |
-| `municipalities.json` | Municipality codes and names | by hand, checked against `geo/towns.csv` |
 | `geo/towns.csv` | Town points of Kobe and Akashi, cut from Geolonia's `latest.csv` | Geolonia, CC BY 4.0 |
 | `geo/wikidata.json` | Shrines, temples and venues of the area, from the Wikidata Query Service | Wikidata, CC0 1.0 |
 | `geo/venues.json` | Which Wikidata item stands for a venue without a street address | by hand |
 | `search-cases.json` | Search tokens that the Python, TypeScript and Swift code must all agree on | by hand |
 
-The full edition lives in `private/data` and is not in this repository. It adds the study itself, hand corrections, the ledger of ids and the photos picked by hand. Ids are the same in both editions, and the ledger only grows, so an id never changes meaning.
+New ids are the municipality code times 10,000 plus a counter. An id never changes meaning and is never used again. A festival enters this repository only when every source it names is openly licensed; the others stay in the private edition, which has the same tree and repeats nothing from here. An address that came from the shrine registry is left empty, and the town stays.
 
-The open edition takes an event only when every source it names is openly licensed. An address that came from the shrine registry is left empty, and the town stays.
-
-The numbers below are for the full edition.
+The numbers below are for both editions together, on 25 December 2026.
 
 ## Date states
 

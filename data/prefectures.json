@@ -1,0 +1,284 @@
+[
+ {
+  "code": "01",
+  "name_ja": "北海道",
+  "name_en": "Hokkaido",
+  "region": "hokkaido"
+ },
+ {
+  "code": "02",
+  "name_ja": "青森県",
+  "name_en": "Aomori",
+  "region": "tohoku"
+ },
+ {
+  "code": "03",
+  "name_ja": "岩手県",
+  "name_en": "Iwate",
+  "region": "tohoku"
+ },
+ {
+  "code": "04",
+  "name_ja": "宮城県",
+  "name_en": "Miyagi",
+  "region": "tohoku"
+ },
+ {
+  "code": "05",
+  "name_ja": "秋田県",
+  "name_en": "Akita",
+  "region": "tohoku"
+ },
+ {
+  "code": "06",
+  "name_ja": "山形県",
+  "name_en": "Yamagata",
+  "region": "tohoku"
+ },
+ {
+  "code": "07",
+  "name_ja": "福島県",
+  "name_en": "Fukushima",
+  "region": "tohoku"
+ },
+ {
+  "code": "08",
+  "name_ja": "茨城県",
+  "name_en": "Ibaraki",
+  "region": "kanto"
+ },
+ {
+  "code": "09",
+  "name_ja": "栃木県",
+  "name_en": "Tochigi",
+  "region": "kanto"
+ },
+ {
+  "code": "10",
+  "name_ja": "群馬県",
+  "name_en": "Gunma",
+  "region": "kanto"
+ },
+ {
+  "code": "11",
+  "name_ja": "埼玉県",
+  "name_en": "Saitama",
+  "region": "kanto"
+ },
+ {
+  "code": "12",
+  "name_ja": "千葉県",
+  "name_en": "Chiba",
+  "region": "kanto"
+ },
+ {
+  "code": "13",
+  "name_ja": "東京都",
+  "name_en": "Tokyo",
+  "region": "kanto"
+ },
+ {
+  "code": "14",
+  "name_ja": "神奈川県",
+  "name_en": "Kanagawa",
+  "region": "kanto"
+ },
+ {
+  "code": "15",
+  "name_ja": "新潟県",
+  "name_en": "Niigata",
+  "region": "chubu"
+ },
+ {
+  "code": "16",
+  "name_ja": "富山県",
+  "name_en": "Toyama",
+  "region": "chubu"
+ },
+ {
+  "code": "17",
+  "name_ja": "石川県",
+  "name_en": "Ishikawa",
+  "region": "chubu"
+ },
+ {
+  "code": "18",
+  "name_ja": "福井県",
+  "name_en": "Fukui",
+  "region": "chubu"
+ },
+ {
+  "code": "19",
+  "name_ja": "山梨県",
+  "name_en": "Yamanashi",
+  "region": "chubu"
+ },
+ {
+  "code": "20",
+  "name_ja": "長野県",
+  "name_en": "Nagano",
+  "region": "chubu"
+ },
+ {
+  "code": "21",
+  "name_ja": "岐阜県",
+  "name_en": "Gifu",
+  "region": "chubu"
+ },
+ {
+  "code": "22",
+  "name_ja": "静岡県",
+  "name_en": "Shizuoka",
+  "region": "chubu"
+ },
+ {
+  "code": "23",
+  "name_ja": "愛知県",
+  "name_en": "Aichi",
+  "region": "chubu"
+ },
+ {
+  "code": "24",
+  "name_ja": "三重県",
+  "name_en": "Mie",
+  "region": "kansai"
+ },
+ {
+  "code": "25",
+  "name_ja": "滋賀県",
+  "name_en": "Shiga",
+  "region": "kansai"
+ },
+ {
+  "code": "26",
+  "name_ja": "京都府",
+  "name_en": "Kyoto",
+  "region": "kansai"
+ },
+ {
+  "code": "27",
+  "name_ja": "大阪府",
+  "name_en": "Osaka",
+  "region": "kansai"
+ },
+ {
+  "code": "28",
+  "name_ja": "兵庫県",
+  "name_en": "Hyogo",
+  "region": "kansai"
+ },
+ {
+  "code": "29",
+  "name_ja": "奈良県",
+  "name_en": "Nara",
+  "region": "kansai"
+ },
+ {
+  "code": "30",
+  "name_ja": "和歌山県",
+  "name_en": "Wakayama",
+  "region": "kansai"
+ },
+ {
+  "code": "31",
+  "name_ja": "鳥取県",
+  "name_en": "Tottori",
+  "region": "chugoku"
+ },
+ {
+  "code": "32",
+  "name_ja": "島根県",
+  "name_en": "Shimane",
+  "region": "chugoku"
+ },
+ {
+  "code": "33",
+  "name_ja": "岡山県",
+  "name_en": "Okayama",
+  "region": "chugoku"
+ },
+ {
+  "code": "34",
+  "name_ja": "広島県",
+  "name_en": "Hiroshima",
+  "region": "chugoku"
+ },
+ {
+  "code": "35",
+  "name_ja": "山口県",
+  "name_en": "Yamaguchi",
+  "region": "chugoku"
+ },
+ {
+  "code": "36",
+  "name_ja": "徳島県",
+  "name_en": "Tokushima",
+  "region": "shikoku"
+ },
+ {
+  "code": "37",
+  "name_ja": "香川県",
+  "name_en": "Kagawa",
+  "region": "shikoku"
+ },
+ {
+  "code": "38",
+  "name_ja": "愛媛県",
+  "name_en": "Ehime",
+  "region": "shikoku"
+ },
+ {
+  "code": "39",
+  "name_ja": "高知県",
+  "name_en": "Kochi",
+  "region": "shikoku"
+ },
+ {
+  "code": "40",
+  "name_ja": "福岡県",
+  "name_en": "Fukuoka",
+  "region": "kyushu"
+ },
+ {
+  "code": "41",
+  "name_ja": "佐賀県",
+  "name_en": "Saga",
+  "region": "kyushu"
+ },
+ {
+  "code": "42",
+  "name_ja": "長崎県",
+  "name_en": "Nagasaki",
+  "region": "kyushu"
+ },
+ {
+  "code": "43",
+  "name_ja": "熊本県",
+  "name_en": "Kumamoto",
+  "region": "kyushu"
+ },
+ {
+  "code": "44",
+  "name_ja": "大分県",
+  "name_en": "Oita",
+  "region": "kyushu"
+ },
+ {
+  "code": "45",
+  "name_ja": "宮崎県",
+  "name_en": "Miyazaki",
+  "region": "kyushu"
+ },
+ {
+  "code": "46",
+  "name_ja": "鹿児島県",
+  "name_en": "Kagoshima",
+  "region": "kyushu"
+ },
+ {
+  "code": "47",
+  "name_ja": "沖縄県",
+  "name_en": "Okinawa",
+  "region": "kyushu"
+ }
+]

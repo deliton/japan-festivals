@@ -88,7 +88,22 @@ def install_swiftlint() -> None:
     finish("swiftlint", SWIFTLINT)
 
 
-INSTALLERS = {"python": install_python, "gitleaks": install_gitleaks, "swiftlint": install_swiftlint}
+def install_node() -> None:
+    lock = (ROOT / "package-lock.json").read_bytes()
+    stamp = ROOT / "node_modules" / ".quality-lock"
+    wanted = hashlib.sha256(lock).hexdigest()
+    if stamp.exists() and stamp.read_text(encoding="utf-8") == wanted:
+        return
+    subprocess.run(["npm", "ci", "--no-audit", "--no-fund"], cwd=ROOT, check=True)
+    stamp.write_text(wanted, encoding="utf-8")
+
+
+INSTALLERS = {
+    "python": install_python,
+    "node": install_node,
+    "gitleaks": install_gitleaks,
+    "swiftlint": install_swiftlint,
+}
 
 
 def docker_answers() -> bool:

@@ -1,18 +1,25 @@
 import { database } from "@/lib/db";
-import { todayInJapan } from "@/lib/dates";
-import { mapEvents } from "@/lib/queries";
-import { BadRequest, filters, integer, respond } from "@/lib/request";
+import type { Bounds } from "@/lib/geo";
+import { mapEvents, tooWide } from "@/lib/map";
+import { answer, FILTER_NAMES, integer, RequestError, upcoming } from "@/lib/request";
+
+const KNOWN = [...FILTER_NAMES, "bbox", "zoom"];
+
+function area(text: string): Bounds {
+  const values = text.split(",").map((part) => (part.trim() === "" ? Number.NaN : Number(part)));
+  const [west, south, east, north] = values as [number, number, number, number];
+  const complete = values.length === 4 && values.every(Number.isFinite);
+  const onEarth = west >= -180 && east <= 180 && south >= -90 && north <= 90;
+  if (!complete || !onEarth || west >= east || south >= north) {
+    throw new RequestError("bad_parameter", "bbox must be west,south,east,north", "bbox");
+  }
+  return { west, south, east, north };
+}
 
 export function GET(request: Request): Response {
-  return respond(request, (params) => {
-    const [west, south, east, north, ...rest] = (params.get("bbox") ?? "").split(",").map(Number);
-    const valid = [west, south, east, north].every((value) => value !== undefined && Number.isFinite(value));
-    if (!valid || rest.length > 0 || west! >= east! || south! >= north! || south! < -90 || north! > 90) {
-      throw new BadRequest("bbox must be west,south,east,north");
-    }
-    const wanted = filters(params);
-    if (!wanted.from && !wanted.to) wanted.from = todayInJapan();
-    const bounds = { west: west!, south: south!, east: east!, north: north! };
-    return mapEvents(database(), bounds, integer(params, "zoom", 0, 20), wanted);
+  return answer(request, KNOWN, (params, today) => {
+    const [bounds, zoom] = [area(params.get("bbox") ?? ""), integer(params, "zoom", 0, 20)];
+    if (tooWide(bounds, zoom)) throw new RequestError("bad_parameter", "bbox is too large for this zoom", "bbox");
+    return mapEvents(database(), bounds, zoom, upcoming(params, today));
   });
 }

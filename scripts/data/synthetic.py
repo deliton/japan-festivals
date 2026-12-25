@@ -3,7 +3,6 @@ from __future__ import annotations
 import argparse
 import copy
 import csv
-import json
 import random
 from pathlib import Path
 
@@ -11,83 +10,93 @@ import build_db
 from editions import ROOT
 
 NOTE = "SYNTHETIC COPIES FOR MEASUREMENT ONLY. NOT REAL FESTIVALS."
+FIRST_ID = 990000001
+CENTRES = (
+    (43.06, 141.35),
+    (38.27, 140.87),
+    (35.68, 139.77),
+    (35.86, 139.65),
+    (35.44, 139.64),
+    (36.56, 136.65),
+    (35.18, 136.91),
+    (34.98, 138.38),
+    (35.01, 135.77),
+    (34.69, 135.50),
+    (34.69, 135.19),
+    (34.65, 134.99),
+    (34.39, 132.46),
+    (34.07, 134.55),
+    (33.59, 130.40),
+    (32.80, 130.71),
+    (31.60, 130.56),
+    (26.21, 127.68),
+)
+SPREAD_DEGREES = 0.45
 
 
-def sentences(folder: Path, limit: int, rng: random.Random) -> dict[str, list[str]]:
-    found: dict[str, set[str]] = {"ja": set(), "en": set()}
+class Writer:
+    def __init__(self, seed: int):
+        self.random = random.Random(seed)
+        with (ROOT / "data/geo/towns.csv").open(encoding="utf-8") as file:
+            rows = list(csv.DictReader(file))
+        self.words = {
+            "ja": sorted({row["town_ja"] for row in rows if row["town_ja"]}),
+            "en": sorted({row["town_romaji"].lower() for row in rows if row["town_romaji"]}),
+        }
 
-    def visit(value) -> None:
-        if isinstance(value, dict):
-            for key, item in value.items():
-                if key in found and isinstance(item, str) and 20 <= len(item) <= 400:
-                    found[key].add(item.strip())
-                elif key in ("ja", "en") and isinstance(item, list):
-                    found[key].update(text for text in item if isinstance(text, str) and len(text) >= 20)
-                else:
-                    visit(item)
-        elif isinstance(value, list):
-            for item in value:
-                visit(item)
+    def text(self, lang: str, size: int) -> str:
+        parts, length = [], 0
+        while length < size:
+            part = self.random.choice(self.words[lang]) + (
+                self.random.choice("のはがをにで、。") if lang == "ja" else " "
+            )
+            parts.append(part)
+            length += len(part.encode())
+        return "".join(parts)
 
-    files = sorted(folder.rglob("*.json"))
-    rng.shuffle(files)
-    for path in files[:limit]:
-        visit(json.loads(path.read_text(encoding="utf-8")))
-    return {lang: sorted(texts) for lang, texts in found.items()}
+    def position(self) -> dict:
+        lat, lon = self.random.choice(CENTRES)
+        return {
+            "lat": round(self.random.gauss(lat, SPREAD_DEGREES), 6),
+            "lon": round(self.random.gauss(lon, SPREAD_DEGREES), 6),
+        }
 
-
-def text_of(pool: list[str], target: int, rng: random.Random) -> str:
-    parts, size = [], 0
-    while size < target:
-        sentence = rng.choice(pool)
-        parts.append(sentence)
-        size += len(sentence.encode()) + 1
-    return " ".join(parts).encode()[:target].decode(errors="ignore")
-
-
-def positions(path: Path) -> list[tuple[float, float]]:
-    with path.open(encoding="utf-8") as file:
-        return [(float(row["緯度"]), float(row["経度"])) for row in csv.DictReader(file) if row["緯度"]]
-
-
-def multiply(catalog: dict, count: int, points: list, pool: dict, bytes_each: int, rng: random.Random) -> dict:
-    places, events = [], []
-    by_id = {place["id"]: place for place in catalog["places"]}
-    for index in range(count):
-        event = copy.deepcopy(catalog["events"][index % len(catalog["events"])])
-        place = dict(by_id[event["place"]])
-        number = 100000 + index
-        lat, lon = rng.choice(points)
-        place |= {"id": number, "registry": None, "wikidata": None, "lat": round(lat + rng.uniform(-0.005, 0.005), 6)}
-        place |= {"lon": round(lon + rng.uniform(-0.005, 0.005), 6), "precision": "town", "position_source": "geolonia"}
+    def event(self, model: tuple[dict, dict], number: int, bytes_each: int) -> tuple[dict, dict]:
+        event, place = copy.deepcopy(model[0]), dict(model[1])
+        place |= {"id": number, "registry": None, "wikidata": None, "precision": "town", "position_source": "geolonia"}
+        place |= self.position()
         event |= {"id": number, "place": number, "texts": []}
         for lang in ("ja", "en") if bytes_each else ():
-            half = bytes_each // 4
-            event["texts"].append({
-                "lang": lang, "about": text_of(pool[lang], half, rng), "history": text_of(pool[lang], half, rng),
-                "history_subject": "place", "licence": "synthetic",
-            })
-        places.append(place)
-        events.append(event)
-    return {"places": places, "events": events, "images": []}
+            event["texts"].append(
+                {
+                    "lang": lang,
+                    "about": self.text(lang, bytes_each // 4),
+                    "history": self.text(lang, bytes_each // 4),
+                    "history_subject": "place",
+                    "origin": "own",
+                    "licence": "synthetic",
+                }
+            )
+        return event, place
+
+
+def multiply(catalog: dict, count: int, bytes_each: int, writer: Writer) -> dict:
+    by_id = {place["id"]: place for place in catalog["places"]}
+    models = [(event, by_id[event["place"]]) for event in catalog["events"]]
+    made = [writer.event(models[index % len(models)], FIRST_ID + index, bytes_each) for index in range(count)]
+    return {"places": [place for _, place in made], "events": [event for event, _ in made], "images": []}
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--count", type=int, required=True)
     parser.add_argument("--bytes-each", type=int, default=3000)
-    parser.add_argument("--corpus", type=Path, required=True)
-    parser.add_argument("--positions", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--body-search", action="store_true")
     options = parser.parse_args()
-    rng = random.Random(20261225)
-    catalog, reference = build_db.load(ROOT, "full")
-    pool = sentences(options.corpus, 4000, rng)
-    larger = multiply(catalog, options.count, positions(options.positions), pool, options.bytes_each, rng)
-    build_db.build(larger, reference, options.out, 1, options.body_search, NOTE)
-    print(options.out.name, options.count, "events", options.out.stat().st_size, "bytes",
-          "pool", {lang: len(texts) for lang, texts in pool.items()})
+    catalog, reference = build_db.load("open")
+    larger = multiply(catalog, options.count, options.bytes_each, Writer(20261225))
+    build_db.build(larger, reference, options.out, options.body_search, NOTE)
 
 
 if __name__ == "__main__":

@@ -19,7 +19,7 @@
 .control {
   position: absolute;
   right: var(--control-right, 0.5rem);
-  bottom: 0.5rem;
+  bottom: var(--control-bottom, 0.5rem);
   z-index: 2;
   display: grid;
   place-items: center;

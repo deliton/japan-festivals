@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>pick</title><style>body{margin:8px;background:#222;color:#fff;font:11px/1.25 system-ui}#g{display:grid;grid-template-columns:repeat(var(--c,6),1fr);gap:6px}figure{margin:0}img{width:100%;height:var(--h,150px);object-fit:cover;display:block}</style><div id=g aria-hidden=true></div>
+<script>
+const p=new URLSearchParams(location.search),g=document.getElementById('g');
+g.style.setProperty('--c',p.get('c')||6);g.style.setProperty('--h',(p.get('h')||150)+'px');
+const q=p.get('q'),cat=p.get('cat'),t=p.get('t');
+const base='https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth='+(p.get('w')||500)+'&iiextmetadatafilter=LicenseShortName|Artist&';
+const src=t?'titles='+encodeURIComponent(t.split('|').map(x=>'File:'+x).join('|')):cat?'generator=categorymembers&gcmtype=file&gcmlimit='+(p.get('n')||36)+'&gcmtitle='+encodeURIComponent('Category:'+cat):'generator=search&gsrnamespace=6&gsrlimit='+(p.get('n')||36)+'&gsrsearch='+encodeURIComponent(q+' filetype:bitmap fileres:>'+(p.get('r')||1900));
+fetch(base+src).then(r=>r.json()).then(d=>{const l=Object.values(d.query?.pages||{}).sort((a,b)=>(a.index||0)-(b.index||0));for(const x of l){const i=x.imageinfo?.[0];if(!i)continue;const f=document.createElement('figure');const a=document.createElement('div');a.innerHTML=i.extmetadata.Artist?.value||'';f.innerHTML='<img src="'+i.thumburl+'"><div></div>';f.lastChild.textContent=x.title.slice(5)+' · '+i.width+'x'+i.height+' · '+(i.extmetadata.LicenseShortName?.value||'?')+' · '+a.textContent.trim().slice(0,40);g.append(f)}document.title='ok '+l.length}).catch(e=>document.title='err '+e)
+</script>

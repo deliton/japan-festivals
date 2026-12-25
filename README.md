@@ -62,8 +62,9 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
 | `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |
-| `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent |
+| `NEXT_PUBLIC_AD_CLIENT`, `NEXT_PUBLIC_AD_UNIT_LIST`, `NEXT_PUBLIC_AD_UNIT_EVENT` | Ad ids. Without them no ad code is sent. Before setting them, change the privacy and support pages, which say that there are no ads |
 | `NEXT_PUBLIC_CONTACT` | Email address, or an `https://` page, for questions and for owners who want a photo or text taken down. Without it the pages say that it is still to come |
+| `YOIBI_OPERATOR`, `YOIBI_PRIVACY_SINCE` | Name of whoever runs the site, and the day (`2027-01-31`) the privacy page takes effect. The page says that it is a draft until both and `NEXT_PUBLIC_CONTACT` are set |
 | `NEXT_PUBLIC_FORMS` | `1` opens the forms for photos, reports and organisers and shows the link to send a photo. Without it they say that they are not open yet. Sending itself is not built: open them only after it is, and change the texts of the about, support and privacy pages, which say that they are closed |
 | `NEXT_PUBLIC_PREVIEW` | `1` lets the map page show its error states with `?map=down`, `slow`, `noscript` or `nowebgl` |
 | `YOIBI_NOINDEX` | Any value asks search engines to leave the whole site out |

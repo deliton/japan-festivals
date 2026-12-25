@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date
-from urllib.parse import unquote, urldefrag
+from urllib.parse import unquote, urlsplit
 
 from hosts import Hosts
 
@@ -52,11 +52,18 @@ def edition_of(item: dict, hosts: Hosts) -> Edition | None:
     return Edition(start.year, start, max(start, end), state, url, hosts.is_official(url))
 
 
+def overlap(one: Edition, other: Edition) -> bool:
+    return one.start <= other.end and other.start <= one.end
+
+
 def announced_next(event: dict, hosts: Hosts, year: int) -> Edition | None:
     listed = [event.get("date_2027") or {}, *(event.get("dates") or [])]
     found = [edition for item in listed if (edition := edition_of(item, hosts)) and edition.year == year]
-    usable = [edition for edition in found if edition.official or edition.state in HAPPENED]
-    return min(usable, key=lambda edition: (edition.state in HAPPENED, not edition.official), default=None)
+    off = [edition for edition in found if edition.official and edition.state not in HAPPENED]
+    on = [edition for edition in found if edition.state in HAPPENED]
+    standing = [edition for edition in on if not any(overlap(edition, other) for other in off)]
+    ordered = [*(edition for edition in standing if edition.official), *off, *standing]
+    return ordered[0] if ordered else None
 
 
 def editions_of(event: dict, hosts: Hosts) -> list[Edition]:
@@ -78,7 +85,8 @@ def stated_by(event: dict, hosts: Hosts) -> str | None:
 
 
 def page_of(url: str | None) -> str:
-    return unquote(urldefrag(url or "").url).rstrip("/")
+    parts = urlsplit(url or "")
+    return unquote(f"{(parts.hostname or '').replace('.m.', '.')}{parts.path}").rstrip("/")
 
 
 def gives_day(source: dict) -> bool:

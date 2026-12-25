@@ -18,7 +18,7 @@ struct CoverArt: Hashable {
         asset = "\(names[abs(seed / 2) % names.count])-\(isInk ? "ink" : "tint")"
     }
 
-    var fillsFrame: Bool { ["rope", "shide"].contains { asset.hasPrefix($0) } }
+    var fillsFrame: Bool { ["rope", "shide", "motif-lantern", "motif-sea"].contains { asset.hasPrefix($0) } }
     var background: Color { isInk ? .nightCover : Self.tints(asset) }
 
     private static func tints(_ asset: String) -> Color {

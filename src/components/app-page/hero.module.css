@@ -137,6 +137,11 @@
     max-width: 30rem;
   }
 
+  .inner > .lead,
+  .inner > .status {
+    max-width: 24rem;
+  }
+
   .inner h1 {
     max-width: 34rem;
     font-size: 4rem;

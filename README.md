@@ -106,7 +106,7 @@ An address is stored in `data/addresses/`, not worked out from the name, so corr
 
 `/ja/this-weekend`, `/ja/areas/hyogo/this-weekend` and `/ja/areas/hyogo/kobe/this-weekend` keep their address, and what they show follows the date in Japan. The weekend is Saturday and Sunday with the public holidays beside them. They are made for each request, because a page kept for later could still show the weekend before to its first visitor.
 
-Search engines get the page of all Japan, of each prefecture with festivals and of each city with at least 150. With the festivals of 25 December 2026, a city with 97 had nothing on 35 of 52 weekends. Where a weekend is empty, the page says so, says that some festivals may be missing, and names the next one.
+Search engines get the page of all Japan, of each prefecture with festivals and of each city with at least 150; smaller ones are empty on most weekends. Where a weekend is empty, the page says so, says that some festivals may be missing, and names the next one, and the next one with an announced or expected date. "This weekend" means the same days on the list, the map and the cards.
 
 ## Date states
 

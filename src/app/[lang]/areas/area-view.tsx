@@ -25,7 +25,6 @@ import type { EventSummary } from "@/lib/types";
 import { dataYear, eventsIn, isAhead, nextCards } from "../../_data/area-events";
 import { byEvents, type FoundArea, nearbyAreas } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
-import { hasWeekendPage } from "../../_data/weekend";
 import { monthHref } from "./month-href";
 import { NotCovered } from "./not-covered";
 
@@ -79,7 +78,7 @@ function Coming({ found, lang, events, list }: EventsProps) {
       <div className={cards.length === 1 ? styles.single : undefined}>
         <EventGrid events={cards} lang={lang} today={today} />
       </div>
-      {!found.ward && hasWeekendPage(found.city) && <WeekendLink lang={lang} path={found.city.path} />}
+      {!found.ward && <WeekendLink lang={lang} path={found.city.path} />}
       {ahead > cards.length && <MoreLink href={list} label={words.allEvents(ahead)} />}
     </Section>
   );

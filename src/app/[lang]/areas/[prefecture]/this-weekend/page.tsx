@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { coverageText, localName, notCoveredText } from "@/components/areas/copy";
 import { isLang, type Lang } from "@/lib/dates";
 import { findPrefecture } from "../../../../_data/areas";
-import { hasWeekendPage } from "../../../../_data/weekend";
+import { isForSearch } from "../../../../_data/weekend";
 import { type Place, weekendMetadata, WeekendView } from "../../../this-weekend/weekend-view";
 
 export const dynamic = "force-dynamic";
@@ -20,7 +20,7 @@ function placeAt(slug: string, lang: Lang): Place | null {
     path,
     coverage: events > 0 ? coverageText(covered, events, lang) : notCoveredText(name, lang),
     trail: [{ label: name, href: `/${lang}${path}` }],
-    listed: hasWeekendPage(prefecture),
+    listed: isForSearch(prefecture),
   };
 }
 

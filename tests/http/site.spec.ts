@@ -204,6 +204,9 @@ it("answers what is on this weekend, for every reader, in the first answer of th
     expect(page.indexOf("<title>")).toBeLessThan(page.indexOf("</head>"));
     expect(page).toMatch(path.startsWith("/ja") ? /<h1>.*今週末の祭り・花火<\/h1>/ : /<h1>.* this weekend<\/h1>/);
   }
+  const hyogo = await html("/ja/areas/hyogo/this-weekend");
+  expect(hyogo).not.toContain('name="robots"');
+  expect(hyogo).toMatch(/<main[^]*\d{4}年\d+月\d+日\([^)]\)[^<]*、兵庫県の祭り・花火の掲載は/);
   expect(await html("/ja/areas/tokyo/this-weekend")).toContain('content="noindex, follow"');
   expect(await html("/sitemap/ja.xml")).toContain("/ja/areas/hyogo/this-weekend<");
 });

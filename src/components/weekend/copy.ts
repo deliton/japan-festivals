@@ -1,4 +1,4 @@
-import { type Lang, rangeText } from "@/lib/dates";
+import { type Lang, monthText, rangeText } from "@/lib/dates";
 import { eventName, STATE_LABEL, whenText } from "@/lib/text";
 import type { EventSummary, State } from "@/lib/types";
 import { countStates } from "../areas/year";
@@ -10,6 +10,7 @@ interface Words {
   trail: string;
   link: string;
   heading: (place: string) => string;
+  before: string;
   highlights: string;
   all: (count: number) => string;
   next: string;
@@ -28,6 +29,7 @@ export const WEEKEND: Record<Lang, Words> = {
     trail: "今週末",
     link: "今週末の祭り・花火",
     heading: (place) => `${place}の今週末の祭り・花火`,
+    before: "週末の前",
     highlights: "今週末の予定",
     all: (count) => `${count}件を日付順に`,
     next: "次の週末",
@@ -44,6 +46,7 @@ export const WEEKEND: Record<Lang, Words> = {
     trail: "This weekend",
     link: "Matsuri and fireworks this weekend",
     heading: (place) => `Matsuri and fireworks in ${place} this weekend`,
+    before: "Before the weekend",
     highlights: "On this weekend",
     all: (count) => `All ${count} by date`,
     next: "Next weekend",
@@ -95,10 +98,43 @@ export function weekendText(place: string, days: Days, events: readonly EventSum
   return `We list ${countText(events.length, lang)} in ${place} for ${when}: ${statesText(events, lang)}`;
 }
 
-export function nearestText(event: EventSummary, lang: Lang): string {
-  const name = eventName(event, lang);
-  const state = STATE_LABEL[event.state][lang];
-  const when = whenText(event, lang);
-  if (lang === "ja") return `この先でいちばん近いのは、${when}の「${name}」（${event.city_ja}・${state}）です。`;
-  return `The next one listed is ${name} in ${event.city_en}, ${when} (${state.toLowerCase()}).`;
+const LIKELY: Record<Lang, string> = {
+  ja: "発表か例年の見込みがあるものでは、",
+  en: "The next one with an announced or expected date is ",
+};
+const FIRST: Record<Lang, string> = { ja: "この先でいちばん近いのは、", en: "The next one listed is " };
+
+interface Sentence {
+  id: number;
+  before: string;
+  name: string;
+  isJapanese: boolean;
+  after: string;
+}
+
+export function nearestSentences(events: readonly EventSummary[], lang: Lang): Sentence[] {
+  return events.map((event, index) => {
+    const start = (index === 0 ? FIRST : LIKELY)[lang];
+    const name = eventName(event, lang);
+    const state = STATE_LABEL[event.state][lang];
+    const when = whenText(event, lang);
+    const said =
+      lang === "ja"
+        ? { before: `${start}${when}の「`, after: `」（${event.city_ja}・${state}）です。` }
+        : { before: start, after: ` in ${event.city_en}, ${when} (${state.toLowerCase()}).` };
+    return { id: event.occurrence_id, name, isJapanese: lang === "ja" || name === event.name_ja, ...said };
+  });
+}
+
+export const nearestText = (events: readonly EventSummary[], lang: Lang): string =>
+  nearestSentences(events, lang)
+    .map(({ before, name, after }) => `${before}${name}${after}`)
+    .join(lang === "ja" ? "" : " ");
+
+export function monthsText({ from, to }: Days, lang: Lang): string {
+  const [first, last] = [from, to].map((day) => monthText(Number(day.slice(0, 4)), Number(day.slice(5, 7)), lang)) as [
+    string,
+    string,
+  ];
+  return first === last ? first : `${first}${lang === "ja" ? "か" : " or "}${last}`;
 }

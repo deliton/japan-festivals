@@ -4,7 +4,7 @@ import { localName, notCoveredText, yearText } from "@/components/areas/copy";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { dataYear, eventsIn } from "../../../../../_data/area-events";
 import { findArea } from "../../../../../_data/areas";
-import { hasWeekendPage } from "../../../../../_data/weekend";
+import { isForSearch } from "../../../../../_data/weekend";
 import { type Place, weekendMetadata, WeekendView } from "../../../../this-weekend/weekend-view";
 
 export const dynamic = "force-dynamic";
@@ -25,7 +25,7 @@ function placeAt(slugs: { prefecture: string; city: string }, lang: Lang): Place
       { label: localName(prefecture, lang), href: `/${lang}${prefecture.path}` },
       { label: name, href: `/${lang}${city.path}` },
     ],
-    listed: hasWeekendPage(city),
+    listed: isForSearch(city),
   };
 }
 

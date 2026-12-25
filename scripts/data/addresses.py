@@ -17,7 +17,9 @@ APOSTROPHES = re.compile(r"['\u2019\u02bc]")
 OTHER = re.compile(r"[\W_]+")
 WARD = re.compile(r"-ku\b")
 NUMBER = r"\s*(?:\d+|[元〇一二三四五六七八九十百]+)\s*"
-EDITION = re.compile(rf"第{NUMBER}回(?!目)|(?:令和|平成){NUMBER}年度?|(?<!\d)20[2-4]\d(?:\s*年度?(?!祭)|(?=\s|$))")
+EDITION = re.compile(
+    rf"第{NUMBER}回(?!目)|(?:令和|平成){NUMBER}年度?|(?<!\d)20[2-4]\d(?:\s*年(?:度|(?!度|祭))|(?=\s|$))"
+)
 ORDINAL = re.compile(r"^\d+(?:st|nd|rd|th)\s+")
 
 
@@ -97,7 +99,9 @@ def rename(catalog: dict, municipalities: list[dict], held: dict[str, dict], num
     others = {key: value for key, value in held.items() if key != number}
     event = [event for event in catalog["events"] if str(event["id"]) == number]
     after = give({"places": catalog["places"], "events": event}, municipalities, others)[number]
-    return after | {"old": with_old(before["old"], before, {after["ja"], after["en"]} | taken(others))}
+    used = taken(others)
+    kept = [value for value in before["old"] if value not in used]
+    return after | {"old": with_old(kept, before, {after["ja"], after["en"]} | used)}
 
 
 def with_old(old: list[str], left: dict, not_these: set[str]) -> list[str]:
@@ -128,13 +132,16 @@ def load(*folders: Path) -> dict[str, dict]:
 def refuse_broken(held: dict[str, dict]) -> None:
     owners: dict[str, list[str]] = {}
     for number, item in held.items():
-        for value in {item["ja"], item["en"], *item["old"]}:
+        for value in dict.fromkeys((item["ja"], item["en"], *item["old"])):
             if value != slug(value):
-                raise ValueError(f"{number} has an address that no page can answer: {value}")
+                raise ValueError(
+                    f"{number} has an address that no page can answer: {value}. It should be {slug(value)}"
+                )
             owners.setdefault(value, []).append(number)
     for value, numbers in owners.items():
         if len(numbers) > 1:
-            command = f"python3 scripts/data/addresses.py --rename {numbers[-1]}"
+            shown = [number for number in numbers if value in (held[number]["ja"], held[number]["en"])]
+            command = f"python3 scripts/data/addresses.py --edition full --rename {(shown or numbers)[-1]}"
             raise ValueError(f"{value} belongs to two festivals: {', '.join(numbers)}. Run: {command}")
 
 
@@ -183,11 +190,13 @@ def visible_from(folders: list[Path], data: Path) -> dict:
 
 def rename_one(folders: list[Path], municipalities: list[dict], number: str) -> None:
     data, code = home_of(folders, number)
-    held = load(*folders)
-    held[number] = rename(visible_from(folders, data), municipalities, held, number)
-    refuse_broken(held)
-    write(data, code, {number: held[number]})
-    print(f"{number}: {held[number]['ja']}, {held[number]['en']}")
+    catalog = visible_from(folders, data)
+    if number not in {str(event["id"]) for event in catalog["events"]}:
+        raise SystemExit(f"error: {number} is no longer in the catalogue, so it keeps its address")
+    held = load(*folders) | {number: load_folder(data)[number]}
+    changed = rename(catalog, municipalities, held, number)
+    write(data, code, {number: changed})
+    print(f"{number}: {changed['ja']}, {changed['en']}")
 
 
 def give_all(folders: list[Path], municipalities: list[dict]) -> None:

@@ -61,6 +61,7 @@ class AddressTests(unittest.TestCase):
             ("令和元年度 夏祭り", "夏祭り"),
             ("神戸まつり2027", "神戸まつり"),
             ("２０２７年神戸まつり", "神戸まつり"),
+            ("2027年度祭り", "祭り"),
             ("2000本の灯り", "2000本の灯り"),
             ("鎮座2030年祭", "鎮座2030年祭"),
             ("第10回目の夏まつり", "第10回目の夏まつり"),
@@ -130,7 +131,7 @@ class TwoEditionTests(unittest.TestCase):
         same = {"ja": "秋祭り-神戸市垂水区", "en": "秋祭り-tarumi-kobe", "old": []}
         self.hold(0, {"1": same}, event(1, name_ja="秋祭り"))
         self.hold(1, {"2": same}, event(2, place=2, name_ja="秋祭り"))
-        with self.assertRaisesRegex(ValueError, "1, 2. Run: .*--rename 2"):
+        with self.assertRaisesRegex(ValueError, "1, 2. Run: .*--edition full --rename 2"):
             addresses.read(*self.folders)
         addresses.rename_one(self.folders, TOWNS, "2")
         self.assertEqual(
@@ -143,6 +144,31 @@ class TwoEditionTests(unittest.TestCase):
         self.hold(0, {"1": {"ja": "新", "en": "new", "old": ["旧"]}}, event(1, name_ja="新"))
         self.hold(1, {"1": {"ja": "前", "en": "new", "old": []}})
         self.assertEqual(addresses.read(*self.folders)["1"], {"ja": "新", "en": "new", "old": ["旧", "前"]})
+
+    def test_two_shared_addresses_are_repaired_one_after_the_other(self):
+        held = {
+            "1": {"ja": "a", "en": "b", "old": []},
+            "2": {"ja": "a", "en": "c", "old": []},
+            "3": {"ja": "d", "en": "e", "old": []},
+            "4": {"ja": "f", "en": "g", "old": ["d"]},
+        }
+        self.hold(0, held, *(event(int(number), name_ja=f"祭{number}") for number in held))
+        for number in ("2", "3"):
+            with self.assertRaisesRegex(ValueError, f"--rename {number}"):
+                addresses.read(self.folders[0])
+            addresses.rename_one(self.folders, TOWNS, number)
+        self.assertEqual(addresses.read(self.folders[0])["4"], held["4"])
+
+    def test_a_rename_leaves_the_private_address_in_the_private_folder(self):
+        self.hold(0, {"1": {"ja": "前", "en": "before", "old": []}}, event(1, name_ja="公開"))
+        self.hold(1, {"1": {"ja": "非公開", "en": "private", "old": []}})
+        addresses.rename_one(self.folders, TOWNS, "1")
+        self.assertEqual(self.stored(0)["1"]["old"], ["前", "before"])
+
+    def test_a_festival_that_left_the_catalogue_keeps_its_address(self):
+        self.hold(0, {"1": {"ja": "a", "en": "b", "old": []}})
+        with self.assertRaisesRegex(SystemExit, "no longer"):
+            addresses.rename_one(self.folders, TOWNS, "1")
 
     def test_a_private_name_never_reaches_the_open_folder(self):
         self.hold(0, {}, event(1, name_ja="公開"))

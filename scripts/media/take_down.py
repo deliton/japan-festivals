@@ -21,15 +21,18 @@ def take_out(path: Path, page: str) -> None:
         path.unlink()
 
 
+def remember(listed_at: Path, picture: dict) -> None:
+    listed = read(listed_at) if listed_at.exists() else []
+    if picture["page_url"] not in {row["page_url"] for row in listed}:
+        write(listed_at, [*listed, picture])
+
+
 def take_down(number: int, day: str, root: Path = ROOT) -> dict:
     rows = rows_of(root)
     page = next((row["page_url"] for _, row in rows if row["id"] == number), None)
     if page is None:
         raise SystemExit(f"no picture has the id {number}")
-    listed_at = root / "data" / "media" / "taken_down.json"
-    listed = read(listed_at) if listed_at.exists() else []
-    if page not in {row["page_url"] for row in listed}:
-        write(listed_at, [*listed, {"id": number, "page_url": page, "taken_down_on": day}])
+    remember(root / "data" / "media" / "taken_down.json", {"id": number, "page_url": page, "taken_down_on": day})
     changed = sorted({path for path, row in rows if row["page_url"] == page})
     for path in changed:
         take_out(path, page)

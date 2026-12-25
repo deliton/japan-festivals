@@ -25,13 +25,12 @@ public struct RuleText: Sendable {
 
     private func habitSentence(_ rule: DateRule) -> String? {
         guard rule.kind != "month_only", habit(rule) != nil, let base = base(rule) else { return nil }
-        let isStretch = rule.kind == "fixed_date" && rule.length > 1
-        let link = isStretch ? "for" : "on"
+        let link = rule.kind == "fixed_date" && rule.length > 1 ? "for" : "on"
         guard rule.everyYears > 1 else {
             return language("例年は\(base)です。", "It is usually held \(link) \(base). ")
         }
         return language(
-            "\(rule.everyYears)年に一度、\(base)\(isStretch ? "" : "に")開かれます。",
+            "\(rule.everyYears)年に一度、\(base)\(base.hasSuffix("日間") ? "" : "に")開かれます。",
             "It is held every \(rule.everyYears) years, \(link) \(base). "
         )
     }
@@ -102,12 +101,18 @@ public struct RuleText: Sendable {
                 ? language("\(day.japanese)とその前日", "\(day.english) and the day before")
                 : language("\(day.japanese)までの\(rule.length)日間", "the \(rule.length) days up to \(day.english)")
         }
-        let start = language(
-            "\(day.japanese)の\(before)日前",
-            before == 1 ? "the day before \(day.english)" : "\(before) days before \(day.english)"
-        )
+        let start = away(before, from: day)
         guard rule.length > 1 else { return start }
         return language("\(start)から\(rule.length)日間", "the \(rule.length) days from \(start)")
+    }
+
+    private func away(_ before: Int, from day: Pair) -> String {
+        let count = abs(before)
+        let side = before > 0 ? "before" : "after"
+        return language(
+            "\(day.japanese)の\(count)日\(before > 0 ? "前" : "後")",
+            "\(count == 1 ? "the day" : "\(count) days") \(side) \(day.english)"
+        )
     }
 
     private func weekend(_ rule: DateRule) -> String? {

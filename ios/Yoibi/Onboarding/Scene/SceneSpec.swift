@@ -45,7 +45,6 @@ struct SceneSpec: Decodable {
         let string: Int
     }
 
-    let size: [Double]
     let stars: [[Double]]
     let foxBase: [Double]
     let bones: [Bone]

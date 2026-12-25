@@ -154,6 +154,23 @@
    "wikidata": null
   },
   {
+   "id": 272130015,
+   "registry": null,
+   "name_ja": "つばさ通り商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 272130016,
    "registry": null,
    "name_ja": "泉佐野センタービル周辺",
@@ -792,6 +809,72 @@
    ]
   },
   {
+   "id": 272130010,
+   "place": 272130015,
+   "name_ja": "つばさ通り商店街 夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夜市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "izumisano-city",
+     "url": "https://www.city.izumisano.lg.jp/material/files/group/19/202605.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumisano-city",
+     "url": "https://www.city.izumisano.lg.jp/material/files/group/19/202608.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 272130011,
    "place": 272130016,
    "name_ja": "ザ・まつり in IZUMISANO",
@@ -993,6 +1076,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/大阪芸術花火",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o140050/prs_49552.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1079,6 +1167,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/泉州YOSAKOIゑぇじゃないか祭り",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o140050/prs_49552.html",
      "checked_on": "2026-12-25"
     }
    ]

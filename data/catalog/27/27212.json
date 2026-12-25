@@ -426,6 +426,23 @@
    "wikidata": null
   },
   {
+   "id": 272120058,
+   "registry": null,
+   "name_ja": "陸上自衛隊八尾駐屯地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 272120059,
    "registry": null,
    "name_ja": "太川神社",
@@ -608,23 +625,6 @@
    "town_en": null,
    "lat": 34.644952,
    "lon": 135.621506,
-   "precision": "town_group",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
-   "id": 272120070,
-   "registry": null,
-   "name_ja": "八王子神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "27212",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 34.601221,
-   "lon": 135.627826,
    "precision": "town_group",
    "position_source": "geolonia",
    "wikidata": null
@@ -868,10 +868,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "futon_daiko",
-   "rule": "M:7",
+   "rule": "W:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -885,16 +885,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2023,
+     "day": "2023-07-15",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-07-18",
@@ -920,6 +925,11 @@
     {
      "source": "yao-city",
      "url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/014/056/map2025ura.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yao-city",
+     "url": "https://www.city.yao.osaka.jp/yaokibun/0000070157.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1545,6 +1555,53 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E6%81%A9%E6%99%BA%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272120016,
+   "place": 272120058,
+   "name_ja": "八尾駐屯地 盆踊り・花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yao-city",
+     "url": "https://www.city.yao.osaka.jp/bunka_sports_event/yaopromotion_banpaku/1011560/1014348.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2664,12 +2721,12 @@
   },
   {
    "id": 272120036,
-   "place": 272120070,
+   "place": 272120032,
    "name_ja": "八王子神社 夏祭り",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "夏祭り",
-   "title_en": "Summer Festival",
+   "title_ja": null,
+   "title_en": null,
    "highlight_ja": null,
    "official_url": null,
    "wikidata": null,

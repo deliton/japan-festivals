@@ -305,6 +305,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 272070045,
+   "registry": null,
+   "name_ja": "安満遺跡公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272070046,
+   "registry": null,
+   "name_ja": "今城塚古墳",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -797,6 +831,167 @@
     {
      "source": "takatsuki-city",
      "url": "https://www.citybus.city.takatsuki.osaka.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272070009,
+   "place": 272070045,
+   "name_ja": "安満遺跡青銅祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takatsuki-tourism",
+     "url": "https://www.takatsuki-kankou.org/about/r07jigyou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272070010,
+   "place": 272070046,
+   "name_ja": "古墳フェス come come＊はにコット",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://hanicotto.com/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-28",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takatsuki-tourism",
+     "url": "https://www.takatsuki-kankou.org/about/r07jigyou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takatsuki-tourism",
+     "url": "https://www.takatsuki-kankou.org/info/s1/c1/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272070011,
+   "place": 272070045,
+   "name_ja": "あま弥生の観月会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takatsuki-tourism",
+     "url": "https://www.takatsuki-kankou.org/about/r07jigyou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takatsuki-city",
+     "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/69296.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -533,7 +533,7 @@
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -561,6 +561,11 @@
     {
      "source": "izumi-city",
      "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/10/kohoizumi26-07.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumi-city",
+     "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/10/kohoizumi25-07.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -966,6 +971,11 @@
     {
      "source": "izumi-city",
      "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/r5_shityounougoki_1/20644.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "izumi-city",
+     "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/10/kohoizumi25-07.pdf",
      "checked_on": "2026-12-25"
     }
    ]

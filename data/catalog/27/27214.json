@@ -780,10 +780,10 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:12",
+   "rule": "S:12:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -797,10 +797,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-12-26",
+     "end": "2027-12-26",
      "month": 12,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -995,10 +995,10 @@
    "category": "community",
    "scale": "regional",
    "motif": "lantern",
-   "rule": "M:8",
+   "rule": "SAT:8:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1012,16 +1012,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tondabayashi-city",
@@ -1036,6 +1042,11 @@
     {
      "source": "tondabayashi-city",
      "url": "https://www.city.tondabayashi.lg.jp/uploaded/attachment/115095.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tondabayashi-city",
+     "url": "https://www.city.tondabayashi.lg.jp/uploaded/attachment/108686.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1056,10 +1067,10 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:3",
+   "rule": "W:3:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1073,16 +1084,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-13",
+     "end": "2027-03-14",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-03-08",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tondabayashi-city",
@@ -1092,6 +1109,11 @@
     {
      "source": "tondabayashi-city",
      "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/142425.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tondabayashi-city",
+     "url": "https://www.city.tondabayashi.lg.jp/site/schedule/108404.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1112,10 +1134,10 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "SAT:10:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1129,16 +1151,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-12",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tondabayashi-city",
@@ -1148,6 +1176,11 @@
     {
      "source": "tondabayashi-city",
      "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/142425.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tondabayashi-city",
+     "url": "https://www.city.tondabayashi.lg.jp/site/schedule/108404.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1240,7 +1273,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-02",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tondabayashi-city",
@@ -1250,6 +1289,11 @@
     {
      "source": "tondabayashi-city",
      "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/142425.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tondabayashi-city",
+     "url": "https://www.city.tondabayashi.lg.jp/site/schedule/108404.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1270,10 +1314,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:5:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1287,16 +1331,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-05-04",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tondabayashi-city",
@@ -1306,6 +1356,11 @@
     {
      "source": "tondabayashi-city",
      "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/142425.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tondabayashi-city",
+     "url": "https://www.city.tondabayashi.lg.jp/site/schedule/108404.html",
      "checked_on": "2026-12-25"
     }
    ]

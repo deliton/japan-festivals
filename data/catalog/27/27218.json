@@ -118,6 +118,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 272180016,
+   "registry": null,
+   "name_ja": "いいもりぷらざ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -130,7 +147,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.nozakikannon.or.jp/nozakimairi/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -139,7 +156,7 @@
    "motif": "general",
    "rule": "F:5:1:8",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -163,6 +180,11 @@
     {
      "source": "daito-city",
      "url": "https://www.city.daito.lg.jp/soshiki/55/44722.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nozaki-kannon",
+     "url": "https://www.nozakikannon.or.jp/nozakimairi/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -304,7 +326,7 @@
    "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -329,6 +351,11 @@
    ],
    "past": [
     {
+     "year": 2025,
+     "day": "2025-10-04",
+     "state": "held"
+    },
+    {
      "year": 2026,
      "day": "2026-10-04",
      "state": "held"
@@ -338,6 +365,11 @@
     {
      "source": "daito-city",
      "url": "https://www.city.daito.lg.jp/site/shicyounoheya/73528.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/64940.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -722,6 +754,73 @@
    ]
   },
   {
+   "id": 272180019,
+   "place": 272180016,
+   "name_ja": "北条ふれ愛フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:11:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-14",
+     "end": "2026-11-14",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-11-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/74289.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/65454.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 272180021,
    "place": 272180005,
    "name_ja": "農業まつり",
@@ -737,10 +836,10 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "S:11:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -754,16 +853,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-11-28",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-30",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-11-29",
@@ -779,6 +883,11 @@
     {
      "source": "daito-city",
      "url": "https://www.city.daito.lg.jp/site/iju/68665.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daito-city",
+     "url": "https://www.city.daito.lg.jp/site/shicyounoheya/65454.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1639,10 +1639,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SATSUN:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1656,20 +1656,41 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-27",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-07-26",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ikeda-city",
      "url": "https://www.city.ikeda.osaka.jp/soshiki/siminseikatsu/citypro/event/17018.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ikeda-city",
+     "url": "https://www.city.ikeda.osaka.jp/ikedamoyo/18498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ikeda-city",
+     "url": "https://www.city.ikeda.osaka.jp/ikedamoyo/20030.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1841,7 +1862,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://kureha-shrine.com/schedule/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -1850,15 +1871,15 @@
    "motif": "ebisu",
    "rule": "F:1:9:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-09",
      "end": "2027-01-11",
      "month": 1,
-     "state": "uncertain",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1869,6 +1890,16 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/呉服神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kureha-shrine",
+     "url": "https://kureha-shrine.com/information/20261223_1.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kureha-shrine",
+     "url": "https://kureha-shrine.com/schedule/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2156,6 +2187,93 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/八坂神社_(池田市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272040035,
+   "place": 272040017,
+   "name_ja": "呉服神社 とんど祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kureha-shrine.com/information/20261223_1.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kureha-shrine",
+     "url": "https://kureha-shrine.com/information/20261223_1.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kureha-shrine",
+     "url": "https://kureha-shrine.com/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272040036,
+   "place": 272040017,
+   "name_ja": "呉服神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kureha-shrine.com/schedule/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kureha-shrine",
+     "url": "https://kureha-shrine.com/schedule/",
      "checked_on": "2026-12-25"
     }
    ]

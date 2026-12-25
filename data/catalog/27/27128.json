@@ -800,10 +800,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SATSUN:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -817,12 +817,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -843,6 +843,11 @@
      "source": "osaka-chushin",
      "url": "https://osaka-chushin.jp/event/64605",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/chuo/page/0000660383.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -862,10 +867,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "WD:8:1:1:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -879,10 +884,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-03",
+     "end": "2027-08-04",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -904,6 +909,11 @@
     {
      "source": "osaka-chushin",
      "url": "https://osaka-chushin.jp/event/64605",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/chuo/page/0000660383.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1588,10 +1598,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1605,16 +1615,27 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-10-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
@@ -1624,6 +1645,21 @@
     {
      "source": "osaka-chushin",
      "url": "https://osaka-chushin.jp/event/65135",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R5kuminmaturi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2139,16 +2175,16 @@
    "title_ja": "献梅祭",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://kouzu.or.jp/gyouji/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:2:11",
+   "rule": "F:2:11:1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -2156,7 +2192,7 @@
      "start": "2027-02-11",
      "end": "2027-02-11",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2167,6 +2203,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%B4%A5%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kozu-shrine",
+     "url": "https://kouzu.or.jp/gyouji/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2333,7 +2374,7 @@
    "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -2346,11 +2387,32 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-12",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-04",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-chushin",
      "url": "https://osaka-chushin.jp/event/65138",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/o170010/gikai_giji/event/061012.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/o170010/gikai_giji/event/071004_2.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2412,17 +2474,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "ebisu",
-   "rule": "M:1",
+   "rule": "F:1:10:1",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
      "month": 1,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

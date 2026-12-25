@@ -732,10 +732,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "WD:7:4:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -749,20 +749,31 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-26",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/kurashi/1018566/1018569/1044761.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1034014/1034337.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -951,10 +962,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "WD:8:1:5:-1:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -968,20 +979,41 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-06",
+     "end": "2027-08-06",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-04",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-08-02",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/kurashi/1018566/1018569/1044761.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1027230/1028996.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1034014/1034338.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1114,10 +1146,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1131,20 +1163,41 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-08-03",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/kurashi/1018566/1018569/1044761.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1027230/1028996.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1034014/1034338.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1221,10 +1274,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SATSUN:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1238,20 +1291,31 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-03",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/kurashi/1018566/1018569/1044761.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1034014/1034338.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2092,27 +2156,48 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "WD:8:1:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-08-03",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/kurashi/1018566/1018569/1039470.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1027230/1028996.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1034014/1034338.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2177,7 +2262,7 @@
    "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -2190,11 +2275,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-12",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/kurashi/1018566/1018569/1039470.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018782/1018801/1019124/1027230/1028996.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2215,7 +2311,7 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": "SATSUN:7:4",
+   "rule": "W:7:-1",
    "every_years": 1,
    "basis": "past_dates",
    "stability": "unstable",
@@ -2257,6 +2353,16 @@
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/shisei/1018880/1018881/1041420/1044683/1044687.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/sangyo/1018028/1023038/1018355/1030051/1028346.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/sangyo/1018028/1023038/1018355/1030051/1035693.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2276,10 +2382,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "danjiri",
-   "rule": "M:7",
+   "rule": "S:7:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2293,10 +2399,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2307,6 +2413,11 @@
     {
      "source": "suita-city",
      "url": "https://www.city.suita.osaka.jp/shisei/1018880/1018881/1041420/1044683/1044687.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "suita-city",
+     "url": "https://www.city.suita.osaka.jp/shisei/1018880/1018881/1037358/1039646/1039653.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2450,19 +2561,19 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:11",
+   "rule": "NEAR:11:23:5:0:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-20",
+     "end": "2027-11-20",
      "month": 11,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-11-27",
+     "alternative_end": "2027-11-27",
      "checked_on": "2026-12-25"
     }
    ],
@@ -2471,6 +2582,11 @@
     {
      "source": "other",
      "url": "https://koubo.jp/press-release/prtimes/c109281_r21",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://prtimes.com/main/html/rd/p/000000077.000087924.html",
      "checked_on": "2026-12-25"
     }
    ]

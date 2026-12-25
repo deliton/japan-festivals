@@ -154,6 +154,23 @@
    "wikidata": null
   },
   {
+   "id": 272150015,
+   "registry": null,
+   "name_ja": "寝屋川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27215",
+   "address_ja": null,
+   "town_ja": "寝屋川公園",
+   "town_en": "Neyagawakoen",
+   "lat": 34.762309,
+   "lon": 135.653646,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 272150016,
    "registry": null,
    "name_ja": "市立望が丘小学校・中学校",
@@ -400,17 +417,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "WD:1:2:0:-1:-1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -421,6 +438,11 @@
     {
      "source": "neyagawa-city",
      "url": "https://www.city.neyagawa.osaka.jp/organization_list/keieikikaku/kikakusanka/kouhou/koho/kohoneyagwatext/r06/24491.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "neyagawa-city",
+     "url": "https://www.city.neyagawa.osaka.jp/kanko/bunka/bunkazai/namesagasu/ma/11530.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -678,6 +700,47 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/54772",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272150013,
+   "place": 272150015,
+   "name_ja": "寝屋川公園フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "フェスティバル",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://neyagawa.osaka-park.or.jp/17158",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://neyagawa.osaka-park.or.jp/17158",
      "checked_on": "2026-12-25"
     }
    ]

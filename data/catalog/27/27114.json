@@ -960,7 +960,7 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "unstable",
@@ -979,7 +979,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 11,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -987,6 +987,11 @@
     }
    ],
    "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-14",
+     "state": "held"
+    },
     {
      "year": 2025,
      "day": "2025-11-24",
@@ -1008,6 +1013,11 @@
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1027,10 +1037,10 @@
    "category": "community",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:10",
+   "rule": "S:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1044,16 +1054,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-05",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-10-04",
@@ -1069,6 +1084,11 @@
     {
      "source": "higayodo-matsuri",
      "url": "https://higayodomatsuri.com/past-festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higayodo-matsuri",
+     "url": "https://higayodomatsuri.com/past-festival/2024/11/2024.html",
      "checked_on": "2026-12-25"
     }
    ]

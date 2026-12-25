@@ -1391,7 +1391,7 @@
    "category": "temple",
    "scale": "regional",
    "motif": "fire",
-   "rule": "F:2:11",
+   "rule": "F:2:11:1",
    "every_years": 1,
    "basis": "shrine",
    "stability": "unchecked",
@@ -1412,6 +1412,11 @@
     {
      "source": "nose-myoken",
      "url": "https://www.myoken.org/year_event/205/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nose-myoken",
+     "url": "https://www.myoken.org/year_event/year_event_cat/event-february/",
      "checked_on": "2026-12-25"
     }
    ]

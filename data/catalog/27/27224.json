@@ -580,10 +580,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "S:5:2",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -597,16 +597,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-11",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "settsu-city",
@@ -621,6 +627,11 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/68419",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "settsu-city",
+     "url": "https://www.city.settsu.osaka.jp/material/files/group/55/04_4_ibento.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -644,7 +655,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -667,7 +678,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-15",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "settsu-city",
@@ -682,6 +699,11 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/68419",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "settsu-city",
+     "url": "https://www.city.settsu.osaka.jp/material/files/group/55/04_4_ibento.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -702,10 +724,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "SAT:11:2",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -719,16 +741,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-09",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "settsu-city",
@@ -743,6 +771,11 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/68419",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "settsu-city",
+     "url": "https://www.city.settsu.osaka.jp/soshiki/shichoukoushitsu/hishoka/shichonoheya/message/r06_11/25242.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -188,6 +188,23 @@
    "wikidata": null
   },
   {
+   "id": 271270084,
+   "registry": null,
+   "name_ja": "天神橋筋商店街（天神橋二〜三丁目）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27127",
+   "address_ja": null,
+   "town_ja": "天神橋二丁目",
+   "town_en": "Tenjimbashi 2",
+   "lat": 34.696499,
+   "lon": 135.512382,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 271270085,
    "registry": null,
    "name_ja": "中之島公園一帯",
@@ -378,6 +395,23 @@
    "id": 271270097,
    "registry": null,
    "name_ja": "大淀小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27127",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271270098,
+   "registry": null,
+   "name_ja": "滝川公園",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
@@ -589,7 +623,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://osakatemmangu.or.jp/saijireki/tjm",
    "wikidata": null,
    "type": "fireworks",
    "has_fireworks": true,
@@ -598,15 +632,15 @@
    "motif": "fireworks",
    "rule": "F:7:25",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-25",
      "end": "2027-07-25",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -617,6 +651,67 @@
     {
      "source": "other",
      "url": "https://yodogawawatch.osaka.jp/archives/1419",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-temmangu",
+     "url": "https://osakatemmangu.or.jp/saijireki/tjm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271270003,
+   "place": 271270084,
+   "name_ja": "天神祭女性御神輿（ギャルみこし）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://galmikoshi.com/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:23",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-23",
+     "end": "2026-07-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-23",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gal-mikoshi",
+     "url": "https://galmikoshi.com/contents_2.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gal-mikoshi",
+     "url": "https://www.galmikoshi.com/contents_61.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1286,6 +1381,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E3%81%BE%E3%81%A4%E3%82%8A",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nakanoshima-style",
+     "url": "https://www.nakanoshima-style.com/walk/nakanosima-matsuri/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1298,17 +1398,17 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://umeda-connect.jp/yukata/matsuri2026/umeda-de-bonodori/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "community",
    "scale": "regional",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1324,7 +1424,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 7,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -1336,6 +1436,11 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000681200.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "grandfront-osaka",
+     "url": "https://www.grandfront-osaka.jp/files/20250625/aff6d639a1659d674e3bb9c0c254ea8b573f4e9b.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1881,6 +1986,57 @@
    ]
   },
   {
+   "id": 271270030,
+   "place": 271270098,
+   "name_ja": "滝川 さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-04",
+     "end": "2026-04-04",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/kita/page/0000677530.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 271270031,
    "place": 271270099,
    "name_ja": "堀川まつり",
@@ -1998,10 +2154,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2015,16 +2171,27 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-20",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-19",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
@@ -2034,6 +2201,72 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271270041,
+   "place": 271270023,
+   "name_ja": "露天神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": "https://tuyutenjin.com/event/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:7:3:4:0:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-17",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsuyunoten-shrine",
+     "url": "https://tuyutenjin.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tsuyunoten-shrine",
+     "url": "https://tuyutenjin.com/r8_daireisai/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2088,7 +2321,7 @@
    "title_ja": "節分祭",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://tuyutenjin.com/event/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -2097,15 +2330,25 @@
    "motif": "setsubun",
    "rule": "SETSU",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-03",
+     "end": "2026-02-03",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-02-03",
      "end": "2027-02-03",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2116,6 +2359,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E9%9C%B2%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tsuyunoten-shrine",
+     "url": "https://tuyutenjin.com/setsubun2602/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2416,7 +2664,7 @@
    "title_ja": "十日戎",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.horikawa-ebisu.or.jp/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -2425,7 +2673,7 @@
    "motif": "ebisu",
    "rule": "F:1:9:3",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -2433,7 +2681,7 @@
      "start": "2027-01-09",
      "end": "2027-01-11",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2444,6 +2692,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%B7%9D%E6%88%8E%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "horikawa-ebisu",
+     "url": "https://www.horikawa-ebisu.or.jp/toka_ebisu.htm",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2936,6 +3189,47 @@
     {
      "source": "uemachiweb",
      "url": "https://uemachiweb.com/news/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%89%EF%BC%98%E6%9C%88%E9%96%8B%E5%82%AC%E3%80%8C%E7%9B%86%E8%B8%8A%E3%82%8A%E3%83%BB%E5%A4%8F%E7%A5%AD%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271270066,
+   "place": 271270023,
+   "name_ja": "露天神社 とんど",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "とんど",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://tuyutenjin.com/event/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsuyunoten-shrine",
+     "url": "https://tuyutenjin.com/event/",
      "checked_on": "2026-12-25"
     }
    ]

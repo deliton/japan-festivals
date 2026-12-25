@@ -503,10 +503,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "F:5:5:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -520,16 +520,26 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2024,
+     "day": "2024-05-05",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-05-05",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-05-05",
@@ -540,6 +550,16 @@
     {
      "source": "habikino-city",
      "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/17619.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "habikino-city",
+     "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa6/15386.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "habikino-city",
+     "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa7/16892.html",
      "checked_on": "2026-12-25"
     }
    ]

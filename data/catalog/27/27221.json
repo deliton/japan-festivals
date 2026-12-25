@@ -441,6 +441,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 272210038,
+   "registry": null,
+   "name_ja": "長瀬川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -2088,7 +2105,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-02",
+     "state": "cancelled"
+    }
+   ],
    "sources": [
     {
      "source": "kashiwara-city",
@@ -2108,6 +2131,67 @@
     {
      "source": "kashiwara-city",
      "url": "https://www.city.kashiwara.lg.jp/_files/00316699/h2610koho.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kashiwara-city",
+     "url": "https://www.city.kashiwara.lg.jp/docs/2024080200011/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272210029,
+   "place": 272210038,
+   "name_ja": "灯篭流し KASHIWARA",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kashiwara-city",
+     "url": "https://www.city.kashiwara.lg.jp/public-relations/2025121800016/file_contents/0807kouhou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kashiwara-city",
+     "url": "https://www.city.kashiwara.lg.jp/_files/00390583/201808kouhou.pdf",
      "checked_on": "2026-12-25"
     }
    ]

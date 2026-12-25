@@ -39,16 +39,16 @@ function useChosen(search: string, engine: MapEngine | null, points: readonly Ma
   return { chosen, choose, press };
 }
 
-function useEscape(frame: RefObject<HTMLElement | null>, close: () => void) {
+function useEscape(open: boolean, close: () => void) {
   const leave = useEffectEvent((event: KeyboardEvent) => {
-    if (event.key === "Escape") close();
+    if (event.key === "Escape" && !document.querySelector(":popover-open")) close();
   });
   useEffect(() => {
-    const element = frame.current;
+    if (!open) return undefined;
     const listen = (event: KeyboardEvent) => leave(event);
-    element?.addEventListener("keydown", listen);
-    return () => element?.removeEventListener("keydown", listen);
-  }, [frame]);
+    document.addEventListener("keydown", listen);
+    return () => document.removeEventListener("keydown", listen);
+  }, [open]);
 }
 
 function listInside(area: Box | null, points: readonly MapPoint[] | null, title: string): Listing | null {
@@ -101,10 +101,10 @@ function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "tri
   const { chosen, choose, press } = useChosen(search, engine, points);
   const holdFocus = () => frame.current?.focus({ preventScroll: true });
   const close = () => {
-    if (chosen.length > 0) holdFocus();
+    holdFocus();
     choose(NOBODY);
   };
-  useEscape(frame, close);
+  useEscape(chosen.length > 0, close);
   return {
     ...map,
     frame,

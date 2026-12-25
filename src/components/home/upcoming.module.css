@@ -3,7 +3,11 @@
 }
 
 .cards ul {
-  grid-auto-rows: 12.25rem;
+  grid-auto-rows: 11.75rem;
+}
+
+.cards:lang(en) ul {
+  grid-auto-rows: 13.25rem;
 }
 
 .cards li:nth-child(n + 7) {
@@ -24,7 +28,6 @@
   }
 
   .cards ul {
-    grid-auto-rows: 12rem;
     grid-auto-flow: dense;
   }
 }

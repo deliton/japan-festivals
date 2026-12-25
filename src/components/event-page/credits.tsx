@@ -93,7 +93,9 @@ function PhotoCredits({ detail: { event, images }, lang }: { detail: EventDetail
 
 function TextCredits({ texts, lang }: { texts: readonly EventText[]; lang: Lang }) {
   const words = EVENT_PAGE[lang];
-  const borrowed = texts.filter((text) => text.lang === lang && text.source_name && text.source_url);
+  const borrowed = texts.filter(
+    (text) => text.lang === lang && text.origin !== "own" && text.source_name && text.source_url,
+  );
   if (borrowed.length === 0) return null;
   return (
     <section className={styles.credits}>

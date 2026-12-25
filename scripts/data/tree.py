@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 
 TOWN_TABLES = ("places", "events")
-ATTACHED = ("texts", "address")
+ATTACHED = ("texts", "address", "festival_kind", "story")
 COPY = "/photos/{code}/{number}-1280.webp"
 RESIZED = "縮小 / Resized"
 
@@ -64,14 +64,14 @@ def read_rows(data: Path) -> dict[str, list[dict]]:
     return tables
 
 
-def read_texts(data: Path) -> dict[str, list[dict]]:
-    texts: dict[str, list[dict]] = {}
-    for path in town_files(data, "media/texts"):
+def read_numbered(data: Path, folder: str) -> dict:
+    found = {}
+    for path in town_files(data, folder):
         town = read_json(path)
-        if twice := sorted(texts.keys() & town.keys()):
-            raise ValueError(f"texts of an event are in two files: {twice[:5]}")
-        texts |= town
-    return texts
+        if twice := sorted(found.keys() & town.keys()):
+            raise ValueError(f"an id is in two files of {folder}: {twice[:5]}")
+        found |= town
+    return found
 
 
 def read_tree(*folders: Path) -> dict:
@@ -80,7 +80,7 @@ def read_tree(*folders: Path) -> dict:
     for data in folders:
         for table, rows in read_rows(data).items():
             found[table] |= {row["id"]: row for row in rows}
-        texts |= read_texts(data)
+        texts |= read_numbered(data, "media/texts")
     catalog = {table: by_id(list(rows.values())) for table, rows in found.items()}
     for event in catalog["events"]:
         if str(event["id"]) in texts:
@@ -105,13 +105,15 @@ def read_named(*folders: Path) -> dict:
     return catalog
 
 
+def own_fields(row: dict) -> dict:
+    return {key: value for key, value in row.items() if key not in ATTACHED}
+
+
 def write_events(data: Path, catalog: dict) -> list[Path]:
     town_of = {place["id"]: place["municipality"] for place in catalog["places"]}
     towns: dict[str, dict] = defaultdict(lambda: {table: [] for table in TOWN_TABLES})
     for place in by_id(catalog["places"]):
-        towns[place["municipality"]]["places"].append(place)
+        towns[place["municipality"]]["places"].append(own_fields(place))
     for event in by_id(catalog["events"]):
-        towns[town_of[event["place"]]]["events"].append(
-            {key: value for key, value in event.items() if key not in ATTACHED}
-        )
+        towns[town_of[event["place"]]]["events"].append(own_fields(event))
     return [path for code, town in sorted(towns.items()) if write_json(path := town_file(data, "catalog", code), town)]

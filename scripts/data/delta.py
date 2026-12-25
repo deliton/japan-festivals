@@ -8,7 +8,7 @@ import sqlite3
 from contextlib import closing
 from pathlib import Path
 
-from build_db import CONTENT_TABLES, hashed_columns
+from build_db import DELTA_TABLES, hashed_columns
 
 FORMAT = 2
 KEEP_DELTAS = 24
@@ -48,7 +48,7 @@ def difference(old: sqlite3.Connection, new: sqlite3.Connection) -> dict:
     if before["schema_version"] != after["schema_version"]:
         raise ValueError("a schema change needs a full download")
     tables = {}
-    for table in CONTENT_TABLES:
+    for table in DELTA_TABLES:
         old_rows, new_rows = seen_rows(old, table), seen_rows(new, table)
         columns, whole = rows_of(new, table)
         upsert = [portable(row) for key, row in whole.items() if old_rows.get(key) != new_rows[key]]

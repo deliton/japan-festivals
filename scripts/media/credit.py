@@ -19,7 +19,7 @@ NOT_A_NAME = (
     re.compile(r"\s*(?:\(\s*(?:talk|トーク)\s*\)|（投稿者本人撮影）)"),
     re.compile(r"\s+at (?:ja\.wikipedia|Japanese Wikipedia)\.?$"),
     re.compile(r"\s*/\s*cc-by[-\w.]*$", re.IGNORECASE),
-    re.compile(r"^(?:日:\s*|I, |Photo by |Creator:|ja:利用者:|ja:|user:)"),
+    re.compile(r"^(?:日:\s*|I, |Photo by |Creator:|ja:利用者:|ja:|[Uu]ser:|Original uploader was )"),
 )
 NOBODY = re.compile(r"(?:the poster|投稿者.*|own work|自ら撮影|不明)[.。]?", re.IGNORECASE)
 ORIGINAL_UPLOAD = "original upload date"

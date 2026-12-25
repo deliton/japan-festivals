@@ -10,10 +10,12 @@ find "$raw" -name '*.mp4' | while read -r video; do
     ./shrink "$video" "$store/build/out/$name" "$rate" </dev/null
 done
 find "$raw" -name '*.txt' -size -200k -exec cp {} "$store/build/out/" \;
-ls -lh "$store/build/out"
+
 cd "$store"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-git add build/out
+rm -f build/out/*.sb-*
+git add -f build/out
 git commit -qm "Keep the recordings of the onboarding"
+ls -lh build/out
 git push -q origin HEAD:feature/onboarding-video

@@ -14,33 +14,46 @@ mkdir -p "$out"
 DEVELOPER_DIR="$("$root/scripts/find_xcode.sh")"
 export DEVELOPER_DIR
 
-device="$(xcrun simctl create yoibi-screens "$device_type")"
-trap 'xcrun simctl shutdown "$device" >/dev/null 2>&1; xcrun simctl delete "$device"' EXIT
-xcrun simctl boot "$device"
-xcrun simctl bootstatus "$device" -b >/dev/null
-xcrun simctl status_bar "$device" override --time 9:41 --batteryState discharging \
-    --batteryLevel 100 --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4
-xcrun simctl install "$device" "$app"
+sim() {
+    perl -e 'alarm shift; exec @ARGV' "$1" xcrun simctl "${@:2}"
+}
+
+start() {
+    sim 60 shutdown "$device" 2>/dev/null || true
+    sim 120 boot "$device"
+    sim 600 bootstatus "$device" -b >/dev/null
+    sim 60 status_bar "$device" override --time 9:41 --batteryState discharging \
+        --batteryLevel 100 --dataNetwork wifi --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4
+}
 
 shoot() {
     local name="$1" look="$2" size="$3" pause="$4" running
     shift 4
-    if [ -n "$wanted" ] && [[ ! "$name" =~ $wanted ]]; then return; fi
-    xcrun simctl ui "$device" appearance "$look"
-    xcrun simctl ui "$device" content_size "$size"
-    xcrun simctl launch --terminate-running-process "$device" "$bundle" "${common[@]}" "$@" >/dev/null
+    sim 60 ui "$device" appearance "$look" || return 1
+    sim 60 ui "$device" content_size "$size" || return 1
+    sim 120 launch --terminate-running-process "$device" "$bundle" "${common[@]}" "$@" >/dev/null || return 1
     sleep "$((pause * ${SCREENS_PATIENCE:-1}))"
-    xcrun simctl io "$device" screenshot --type=png "$out/$name.png" >/dev/null 2>&1
-    running="$(xcrun simctl spawn "$device" launchctl list)"
+    sim 60 io "$device" screenshot --type=png "$out/$name.png" >/dev/null 2>&1 || return 1
+    running="$(sim 60 spawn "$device" launchctl list)" || return 1
     if [[ "$running" != *"$bundle"* ]]; then
         echo "error: the app is not running after $name" >&2
-        return 1
+        exit 1
     fi
     echo "$name"
 }
 
+device="$(xcrun simctl create yoibi-screens "$device_type")"
+trap 'sim 60 shutdown "$device" >/dev/null 2>&1; sim 60 delete "$device"' EXIT
+start
+sim 300 install "$device" "$app"
+
 while IFS='|' read -r name look size pause arguments; do
-    [ -n "$name" ] || continue
+    if [[ -z "$name" ]] || [[ -n "$wanted" && ! "$name" =~ $wanted ]]; then continue; fi
     read -r -a extra <<<"${arguments/-database sample/-database $root/build/sample.sqlite}"
-    shoot "$name" "$look" "$size" "$pause" ${extra[@]+"${extra[@]}"} </dev/null
+    picture=("$name" "$look" "$size" "$pause" ${extra[@]+"${extra[@]}"})
+    if ! shoot "${picture[@]}" </dev/null; then
+        echo "The simulator did not answer at $name, it starts again." >&2
+        start </dev/null
+        shoot "${picture[@]}" </dev/null
+    fi
 done <"$list"

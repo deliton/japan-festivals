@@ -9,9 +9,9 @@ export function Removal({ lang, photo }: { lang: Lang; photo?: number | undefine
     <section id="removal" className={styles.removal}>
       <h2>{words.removal}</h2>
       <p>{words.removalText}</p>
-      {photo && <p>{words.photoNumber(photo)}</p>}
+      {photo !== undefined && <p>{words.photoNumber(photo)}</p>}
       <p>
-        <Contact lang={lang} subject={photo && words.removalSubject(photo)} />
+        <Contact lang={lang} subject={photo === undefined ? photo : words.removalSubject(photo)} />
       </p>
     </section>
   );

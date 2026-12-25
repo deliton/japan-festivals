@@ -38,6 +38,7 @@ interface Words {
   source: string;
   licence: string;
   original: string;
+  photoNumber: (id: number) => string;
   cropped: string;
   uncropped: string;
   report: string;
@@ -110,6 +111,7 @@ export const SOURCES: Record<Lang, Words> = {
     source: "出典",
     licence: "ライセンス",
     original: "元の写真",
+    photoNumber: (id) => `写真番号：${id}`,
     cropped: "トリミングあり",
     uncropped: "トリミングなし",
     report: "この写真を報告",
@@ -169,6 +171,7 @@ export const SOURCES: Record<Lang, Words> = {
     source: "Source",
     licence: "Licence",
     original: "Original photo",
+    photoNumber: (id) => `Photo number: ${id}`,
     cropped: "Cropped",
     uncropped: "Not cropped",
     report: "Report this photo",

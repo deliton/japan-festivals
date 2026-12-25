@@ -63,6 +63,7 @@ function PhotoItem({ photo, lang }: { photo: Photo; lang: Lang }) {
         <EventLinks photo={photo} lang={lang} />
         {label && <span>{label}</span>}
         <Credit photo={photo} lang={lang} />
+        <small className={styles.muted}>{SOURCES[lang].photoNumber(photo.id)}</small>
         {event && (
           <Link href={`/${lang}/report?event=${event.id}&photo=${photo.id}`} className={styles.report} prefetch={false}>
             {SOURCES[lang].report}

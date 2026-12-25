@@ -25,7 +25,9 @@ export function MapStop({ lang, today, venues, picked }: Props) {
       {picked && (
         <>
           <p className={styles.pickedTitle}>{words.picked}</p>
-          <EventCard event={picked} lang={lang} today={today} />
+          <div>
+            <EventCard event={picked} lang={lang} today={today} />
+          </div>
         </>
       )}
     </Frame>

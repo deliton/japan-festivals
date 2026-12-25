@@ -18,6 +18,7 @@ struct DatabaseTests {
         let first = try #require(summaries.first)
         #expect(first.place.coordinate == Coordinate(latitude: 34.65, longitude: 135))
         #expect(first.type == .matsuri)
+        #expect(summaries.map(\.reading) == ["みほんじんじゃあきまつり", nil])
         #expect(first.state == .expected)
         #expect(first.place.nameJa == "見本神社")
         #expect(first.place.townJa == "見本町一丁目")

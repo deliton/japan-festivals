@@ -3,7 +3,8 @@ import Foundation
 extension EventDatabase {
     static let summary = """
         SELECT occurrence.id, event.id, event.name_ja, event.name_en, title_ja, title_en, type,
-          has_fireworks, category, scale, motif, is_platinum, year, start_date, end_date, occurrence.month, state,
+          has_fireworks, event.name_reading, scale, motif, is_platinum, year, start_date, end_date,
+          occurrence.month, state,
           place.name_ja, place.name_en, place.name_reading, place.kind, address_ja, town_en,
           municipality.name_ja, municipality.name_en, prefecture_ja, prefecture_en, lat, lon,
           position_precision, town_ja, official_url
@@ -31,10 +32,11 @@ extension EventDatabase {
 
     static func summary(from row: SQLiteRow, photos: [Int: CardPhoto]) -> EventSummary {
         EventSummary(
-            id: row.integer(0), eventID: row.integer(1), nameJa: row.text(2), nameEn: row.optionalText(3),
+            id: row.integer(0), eventID: row.integer(1), nameJa: row.text(2),
+            reading: row.optionalText(8), nameEn: row.optionalText(3),
             titleJa: row.optionalText(4), titleEn: row.optionalText(5),
             type: EventType(rawValue: row.text(6)) ?? .matsuri, hasFireworks: row.integer(7) == 1,
-            category: row.text(8), scale: EventScale(rawValue: row.text(9)) ?? .neighbourhood,
+            scale: EventScale(rawValue: row.text(9)) ?? .neighbourhood,
             motif: Motif(rawValue: row.text(10)) ?? .general, isPlatinum: row.integer(11) == 1,
             place: place(from: row), year: row.integer(12), start: row.optionalText(13).flatMap { Day($0) },
             end: row.optionalText(14).flatMap { Day($0) }, month: row.optionalInteger(15),

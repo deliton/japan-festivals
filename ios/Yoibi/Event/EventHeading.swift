@@ -34,11 +34,14 @@ struct EventTitle: View {
         }
     }
 
-    private var readingLine: some View { Text(reading).font(.caption).foregroundStyle(Color.inkSecondary) }
+    @ViewBuilder private var readingLine: some View {
+        if let reading {
+            Text(reading).font(.caption).foregroundStyle(Color.inkSecondary)
+        }
+    }
 
-    private var reading: String {
-        if event.category == "shrine", let reading = event.place.reading { return reading }
-        return language("読み方は未確認", "Reading not verified")
+    private var reading: String? {
+        event.reading ?? (event.isUnread ? language("読み方は未確認", "Reading not verified") : nil)
     }
 }
 

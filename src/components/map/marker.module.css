@@ -1,0 +1,119 @@
+.marker,
+.chosen {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border-radius: 50%;
+  font-family: var(--font-ui);
+}
+
+.marker:hover,
+.marker:focus-visible {
+  transform: scale(1.08);
+}
+
+.chosen {
+  transform: scale(1.25);
+}
+
+.marker:focus-visible,
+.chosen:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--surface);
+}
+
+.plate {
+  fill: var(--surface);
+}
+
+.matsuri {
+  --pin: #b4320f;
+}
+
+.fireworks {
+  --pin: #2746c7;
+}
+
+circle.matsuri {
+  stroke: var(--matsuri);
+}
+
+circle.fireworks {
+  stroke: var(--fireworks);
+}
+
+.disc {
+  fill: var(--pin);
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.chosenDisc {
+  fill: #141b2e;
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.core {
+  fill: var(--pin);
+}
+
+.glyph svg {
+  color: #ffffff;
+}
+
+.area,
+.chosenArea {
+  fill: color-mix(in srgb, var(--pin) 26%, transparent);
+}
+
+.chosenArea {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+
+.softGlyph svg {
+  color: light-dark(var(--pin), #ffffff);
+}
+
+.count {
+  position: absolute;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+[data-size="36"] .count {
+  font-size: 0.8125rem;
+}
+
+.together {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 1.375rem;
+  height: 1.375rem;
+  padding: 0 0.3125rem;
+  border-radius: 0.6875rem;
+  background: #141b2e;
+  color: #f2f5f9;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+  text-align: center;
+}
+
+.here {
+  display: block;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #141b2e;
+  box-shadow: 0 0 0 2px #141b2e;
+}

@@ -1,0 +1,38 @@
+import { thisWeekend } from "@/components/event/when";
+import { TYPES, type EventType } from "@/lib/types";
+
+export const PERIODS = ["weekend", "month", "all"] as const;
+export type Period = (typeof PERIODS)[number];
+
+export const TRIALS = ["down", "slow", "nowebgl", "noscript"] as const;
+export type Trial = (typeof TRIALS)[number];
+
+export interface MapQuery {
+  period: Period;
+  type?: EventType;
+}
+
+export function oneOf<Value extends string>(allowed: readonly Value[], text: unknown): Value | undefined {
+  return allowed.find((value) => value === text);
+}
+
+export function readQuery(values: Record<string, unknown>): Partial<MapQuery> {
+  return { period: oneOf(PERIODS, values.period), type: oneOf(TYPES, values.type) };
+}
+
+export function searchOf({ period, type }: Partial<MapQuery>): string {
+  const search = new URLSearchParams();
+  if (period) search.set("period", period);
+  if (type) search.set("type", type);
+  const text = search.toString();
+  return text ? `?${text}` : "";
+}
+
+function monthEnd(today: string): string {
+  return new Date(Date.UTC(Number(today.slice(0, 4)), Number(today.slice(5, 7)), 0)).toISOString().slice(0, 10);
+}
+
+export function rangeOf(period: Period, today: string): { from: string; to?: string } {
+  if (period === "weekend") return thisWeekend(today);
+  return period === "month" ? { from: today, to: monthEnd(today) } : { from: today };
+}

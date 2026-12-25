@@ -1,0 +1,117 @@
+import { describe, expect, test } from "vitest";
+import { chosenMarker, countLabel, covers, labelOf, leaves, markerOf, ringOf, sizeOf } from "@/components/map/markers";
+import { rangeOf, readQuery, searchOf } from "@/components/map/period";
+import { fromFile, isApproximate, type MapPoint, toFile } from "@/components/map/points";
+import { boxOf, inBox, nearestPlace, startBox } from "@/components/map/view";
+
+const point = (changed: Partial<MapPoint> = {}): MapPoint => ({
+  id: 1,
+  name: "稲爪神社 秋祭り",
+  when: "10月9日(土)",
+  place: "明石市大蔵本町",
+  type: "matsuri",
+  state: "expected",
+  motif: "general",
+  is_platinum: 0,
+  position_precision: "point",
+  lat: 34.65,
+  lon: 135,
+  ...changed,
+});
+
+const HOME = { name: "明石市", lat: 34.64, lon: 134.99 };
+
+describe("the address of the map", () => {
+  test("keeps only the values it knows", () => {
+    expect(readQuery({ period: "month", type: "fireworks" })).toEqual({ period: "month", type: "fireworks" });
+    expect(readQuery({ period: "year", type: ["matsuri"] })).toEqual({ period: undefined, type: undefined });
+    expect(searchOf({ period: "all", type: "matsuri" })).toBe("?period=all&type=matsuri");
+    expect(searchOf({})).toBe("");
+  });
+
+  test("a month ends on its last day, and the weekend on Sunday", () => {
+    expect(rangeOf("month", "2027-02-10")).toEqual({ from: "2027-02-10", to: "2027-02-28" });
+    expect(rangeOf("month", "2027-12-31")).toEqual({ from: "2027-12-31", to: "2027-12-31" });
+    expect(rangeOf("weekend", "2026-12-25")).toEqual({ from: "2026-12-26", to: "2026-12-27" });
+    expect(rangeOf("all", "2026-12-25")).toEqual({ from: "2026-12-25" });
+  });
+});
+
+test("the file of points leaves out unknown positions and comes back the same", () => {
+  const file = toFile([point(), point({ id: 2, original: "x" }), { ...point({ id: 3 }), lat: null, lon: null }]);
+  expect(fromFile(JSON.parse(JSON.stringify(file)))).toEqual([point(), point({ id: 2, original: "x" })]);
+});
+
+test("only a point or a venue counts as an exact position", () => {
+  const known = (["point", "venue", "nearby", "town", "town_group"] as const).map((position_precision) =>
+    isApproximate({ position_precision }),
+  );
+  expect(known).toEqual([false, false, true, true, true]);
+});
+
+describe("markers", () => {
+  const cluster = { cluster: true, cluster_id: 7, point_count: 12, matsuri: 9, fireworks: 3, unsure: 4, rough: 0 };
+
+  test("events apart from each other make a cluster, events at one place make a pin with a number", () => {
+    const apart = markerOf({ ...cluster, west: 135, south: 34, east: 135.2, north: 34.5 }, [135.1, 34.2], "events", false);
+    expect(apart).toMatchObject({ kind: "cluster", count: 12, matsuri: 9, id: null, lon: 135.1 });
+    expect(labelOf(apart, new Map(), "ja")).toBe("12件のまとまり。祭り9、花火3");
+    const together = markerOf({ ...cluster, west: 135, south: 34, east: 135, north: 34 }, [135.1, 34.2], "events", false);
+    expect(together).toMatchObject({ kind: "pin", count: 12, lon: 135, lat: 34 });
+  });
+
+  test("a single event keeps its name, its date and what is not certain", () => {
+    const rough = point({ position_precision: "town" });
+    const [leaf] = leaves([rough]).features;
+    const marker = markerOf({ ...leaf?.properties }, [135, 34.65], "events", false);
+    expect(marker).toMatchObject({ kind: "pin", id: 1, unconfirmed: true, approximate: true, type: "matsuri" });
+    expect(covers(marker, rough)).toBe(true);
+    expect(labelOf(marker, new Map([[1, rough]]), "ja")).toBe(
+      "稲爪神社 秋祭り、10月9日(土)、日程は未確定、位置はおおよそ",
+    );
+  });
+
+  test("the chosen marker says what its events are", () => {
+    expect(chosenMarker([])).toBeNull();
+    expect(chosenMarker([point({ type: "fireworks" }), point({ id: 2, type: "fireworks", is_platinum: 1 })])).toMatchObject({
+      type: "fireworks",
+      platinum: true,
+      count: 2,
+      id: null,
+    });
+  });
+
+  test("clusters grow at 10 and 100, and English shortens thousands", () => {
+    expect([2, 9, 10, 99, 100].map(sizeOf)).toEqual([36, 36, 44, 44, 56]);
+    expect(countLabel(1290, "ja")).toBe("1,290");
+    expect(countLabel(1290, "en")).toBe("1.2k");
+  });
+
+  test("the ring closes for one type and leaves two gaps for both", () => {
+    const one = ringOf(44, 1);
+    expect(one).toMatchObject({ matsuri: one.whole, fireworks: 0 });
+    const both = ringOf(44, 0.75);
+    expect(both.matsuri + both.fireworks + 6).toBeCloseTo(both.whole);
+    expect(ringOf(56, 0.001).matsuri).toBeGreaterThan(0);
+  });
+});
+
+describe("where the map starts", () => {
+  const far = point({ id: 9, lat: 43, lon: 141.3 });
+
+  test("around a saved place when something is near it, otherwise around everything", () => {
+    expect(startBox([point(), far], [HOME, null, null])).toEqual([134.99, 34.64, 135, 34.65]);
+    expect(startBox([point(), far], [{ name: "那覇市", lat: 26.2, lon: 127.7 }, null, null])).toEqual([135, 34.65, 141.3, 43]);
+  });
+
+  test("all of Japan when there is nothing to show", () => {
+    expect(inBox(boxOf([]), HOME)).toBe(true);
+    expect(inBox(boxOf([]), { lat: 0, lon: 0 })).toBe(false);
+  });
+
+  test("the distance is from the closest saved place", () => {
+    const places = [{ name: "札幌市", lat: 43.06, lon: 141.35 }, null, HOME];
+    expect(nearestPlace(point(), places)).toMatchObject({ slot: 2, name: "明石市" });
+    expect(nearestPlace({ lat: null, lon: null }, places)).toBeNull();
+  });
+});

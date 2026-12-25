@@ -49,12 +49,27 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
     }
 
     private static func search(_ query: String, _ language: Language) async throws -> [PlaceResult] {
+        async let towns = found(query, .address, language)
+        async let stations = found(query, .pointOfInterest, language)
+        let answers = await [try? towns, try? stations]
+        guard answers.contains(where: { $0 != nil }) else { throw PlaceError.unavailable }
+        let wantsStation = query.hasSuffix("駅") || query.lowercased().hasSuffix("station")
+        let ordered = (wantsStation ? answers.reversed() : answers).compactMap { $0 }.joined()
+        var seen: Set<String> = []
+        return ordered.filter { seen.insert("\($0.name) \($0.area)").inserted }
+    }
+
+    private static func found(
+        _ query: String, _ kind: MKLocalSearch.ResultType, _ language: Language
+    ) async throws -> [PlaceResult] {
         let request = MKLocalSearch.Request()
         request.naturalLanguageQuery = query
         request.region = japan
         request.regionPriority = .required
-        request.resultTypes = [.address, .pointOfInterest]
-        request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.publicTransport])
+        request.resultTypes = kind
+        if kind == .pointOfInterest {
+            request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.publicTransport])
+        }
         let search = MKLocalSearch(request: request)
         return try await withCheckedThrowingContinuation { waiting in
             search.start { answer, error in

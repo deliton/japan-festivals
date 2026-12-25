@@ -73,7 +73,7 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 
 Once the Vercel project is linked to this repository, every push to `main` is built and published. `vercel.json` keeps the other branches from building. Vercel does not wait for the checks of `main`, so only a green pull request is merged. If a build fails, the last good one stays up.
 
-Pages that count days are made again on the first visit after an hour, and never served more than two hours old, whether or not something is published. The browser counts the days on the home page and on the cards again.
+Pages that count days are made again on the first visit after an hour, and never served more than two hours old, whether or not something is published. The browser counts the days on the home page and in the list again.
 
 ## API
 
@@ -83,14 +83,14 @@ Files made once at build, served without running code:
 | --- | --- |
 | `/data/manifest.json` | Version of the data, the whole file and the deltas |
 | `/api/v1/sources` | Sources, terms and credits |
-| `/llms.txt` | Main pages and what the date states mean, for AI assistants. No search engine is known to need it |
 | `/places.json` | Middle of each municipality of `data/geo/towns.csv`, for "My places" on the site |
 
-Made again after an hour, because the year it counts changes on 1 October:
+Made again after an hour:
 
 | Address | Content |
 | --- | --- |
-| `/api/v1/areas` | The 47 prefectures and their municipalities, with counts |
+| `/api/v1/areas` | The 47 prefectures and their municipalities, with counts. The year it counts changes on 1 October |
+| `/llms.txt` | Main pages and what the date states mean, for AI assistants. No search engine is known to need it |
 
 Functions that read the database:
 

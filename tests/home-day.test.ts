@@ -5,12 +5,16 @@ import { openDatabase } from "@/lib/db";
 import { must } from "@/lib/must";
 import { listEvents } from "@/lib/queries";
 
-const events = listEvents(openDatabase("tests/sample/db/yoibi.sqlite"), { from: "2027-01-01", undated: false }, 5).items;
+const events = listEvents(
+  openDatabase("tests/sample/db/yoibi.sqlite"),
+  { from: "2027-01-01", undated: false },
+  5,
+).items;
 
-it("drops a festival from the home page the day after it ends", () => {
-  const last = must(must(events[0]).end_date);
-  expect(notOver(events, last)).toContain(events[0]);
-  expect(notOver(events, "2100-01-01")).toEqual([]);
+it("keeps a festival of several days until its last one", () => {
+  const event = { ...must(events[0]), start_date: "2027-10-16", end_date: "2027-10-17" };
+  const isShown = (today: string) => notOver([event], today).length === 1;
+  expect(["2027-10-15", "2027-10-16", "2027-10-17", "2027-10-18"].map(isShown)).toEqual([true, true, true, false]);
 });
 
 it("counts the days of a slide from the day it is read", () => {

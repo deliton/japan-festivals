@@ -1,16 +1,87 @@
 [
  {
   "id": "28221-001",
+  "url": "https://ja.wikipedia.org/wiki/宗玄寺",
+  "source": "wikipedia",
+  "events": [
+   282210072,
+   282210073,
+   282210074,
+   282210075
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宗玄寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-002",
+  "url": "https://ja.wikipedia.org/wiki/東窟寺",
+  "source": "wikipedia",
+  "events": [
+   282210079
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/東窟寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-003",
+  "url": "https://ja.wikipedia.org/wiki/波々伯部神社",
+  "source": "wikipedia",
+  "events": [
+   282210004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/波々伯部神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-004",
+  "url": "https://ja.wikipedia.org/wiki/西方寺_(丹波篠山市)",
+  "source": "wikipedia",
+  "events": [
+   282210080
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/西方寺_(丹波篠山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-005",
+  "url": "https://ja.wikipedia.org/wiki/龍蔵寺_(丹波篠山市)",
+  "source": "wikipedia",
+  "events": [
+   282210076,
+   282210077,
+   282210078
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/龍蔵寺_(丹波篠山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-006",
   "url": "https://tourism.sasayama.jp/category/event/",
   "source": "tambasasayama-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://tourism.sasayama.jp/category/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-002",
+  "id": "28221-007",
   "url": "https://tourism.sasayama.jp/dekansho/",
   "source": "tambasasayama-tourism",
   "events": [
@@ -19,10 +90,11 @@
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://tourism.sasayama.jp/dekansho/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-003",
+  "id": "28221-008",
   "url": "https://tourism.sasayama.jp/event/",
   "source": "tambasasayama-tourism",
   "events": [
@@ -34,10 +106,11 @@
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://tourism.sasayama.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-004",
+  "id": "28221-009",
   "url": "https://tourism.sasayama.jp/kasugajinja_syureisai/",
   "source": "tambasasayama-tourism",
   "events": [
@@ -46,10 +119,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://tourism.sasayama.jp/kasugajinja_syureisai/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-005",
+  "id": "28221-010",
   "url": "https://tourism.sasayama.jp/okinahounou/",
   "source": "tambasasayama-tourism",
   "events": [
@@ -58,20 +132,22 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://tourism.sasayama.jp/okinahounou/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-006",
+  "id": "28221-011",
   "url": "https://tourism.sasayama.jp/upcoming",
   "source": "tambasasayama-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://tourism.sasayama.jp/upcoming",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-007",
+  "id": "28221-012",
   "url": "https://www.burari-tambaji.com/sairei/mv04/",
   "source": "burari-tambaji",
   "events": [
@@ -80,10 +156,45 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.burari-tambaji.com/sairei/mv04/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-008",
+  "id": "28221-013",
+  "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/koho_hodou/kohosasayama/11835.html",
+  "source": "tambasasayama-city",
+  "events": [
+   282210001,
+   282210002,
+   282210005,
+   282210006,
+   282210007,
+   282210008,
+   282210013,
+   282210014,
+   282210016,
+   282210017,
+   282210018,
+   282210019,
+   282210020,
+   282210021,
+   282210022,
+   282210023,
+   282210024,
+   282210025,
+   282210026,
+   282210027,
+   282210028,
+   282210029
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/koho_hodou/kohosasayama/11835.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-014",
   "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/2025/10/29587.html",
   "source": "tambasasayama-city",
   "events": [
@@ -94,10 +205,26 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-009",
+  "id": "28221-015",
+  "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/index.html",
+  "source": "tambasasayama-city",
+  "events": [
+   282210002,
+   282210025,
+   282210026
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-016",
   "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/2026/10/31930.html",
   "source": "tambasasayama-city",
   "events": [
@@ -110,10 +237,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-010",
+  "id": "28221-017",
   "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/2026/8/index.html",
   "source": "tambasasayama-city",
   "events": [
@@ -122,20 +250,40 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-011",
+  "id": "28221-018",
   "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/2026/index.html",
   "source": "tambasasayama-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-012",
+  "id": "28221-019",
+  "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/index.html",
+  "source": "tambasasayama-city",
+  "events": [
+   282210001,
+   282210002,
+   282210024,
+   282210025,
+   282210026,
+   282210027
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-020",
   "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0710p4-11.pdf",
   "source": "tambasasayama-city",
   "events": [
@@ -164,10 +312,25 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/koho_hodou/kohosasayama/11835.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28221-013",
+  "id": "28221-021",
+  "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0810p2-7.pdf",
+  "source": "tambasasayama-city",
+  "events": [
+   282210027,
+   282210028
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tambasasayama.lg.jp/gyoseijoho/koho_hodou/kohosasayama/11835.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28221-022",
   "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/03minzoku.pdf",
   "source": "tambasasayama-city",
   "events": [
@@ -220,6 +383,7 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2009,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

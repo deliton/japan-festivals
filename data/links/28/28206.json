@@ -9,6 +9,7 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ashiya-hanabi.com/summercarnival/",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "danjiri",
   "dates": "none",
   "newest_year": null,
+  "index": "https://ashiyadanjiri.jimdofree.com/だんじり巡行コース/",
   "checked_on": "2026-12-25"
  },
  {
@@ -33,10 +35,67 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "28206-004",
+  "url": "https://ja.wikipedia.org/wiki/三条八幡神社",
+  "source": "wikipedia",
+  "events": [
+   282060031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三条八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28206-005",
+  "url": "https://ja.wikipedia.org/wiki/打出天神社",
+  "source": "wikipedia",
+  "events": [
+   282060027,
+   282060028,
+   282060029,
+   282060030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/打出天神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28206-006",
+  "url": "https://ja.wikipedia.org/wiki/芦屋サマーカーニバル",
+  "source": "wikipedia",
+  "events": [
+   282060001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/芦屋サマーカーニバル",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28206-007",
+  "url": "https://ja.wikipedia.org/wiki/芦屋神社",
+  "source": "wikipedia",
+  "events": [
+   282060025,
+   282060026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/芦屋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28206-008",
   "url": "https://local-media.heteml.net/archives/67735",
   "source": "localog",
   "events": [
@@ -53,10 +112,11 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-005",
+  "id": "28206-009",
   "url": "https://local-media.heteml.net/archives/67751",
   "source": "localog",
   "events": [
@@ -68,20 +128,33 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-006",
+  "id": "28206-010",
+  "url": "https://www.ashiyajinja.or.jp/matsuri/",
+  "source": "other",
+  "events": [],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.ashiyajinja.or.jp/matsuri/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28206-011",
   "url": "https://www.city.ashiya.lg.jp/hisho/202308kouhan.html",
   "source": "ashiya-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-007",
+  "id": "28206-012",
   "url": "https://www.city.ashiya.lg.jp/hisho/202408kouhan2.html",
   "source": "ashiya-city",
   "events": [
@@ -90,20 +163,22 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-008",
+  "id": "28206-013",
   "url": "https://www.city.ashiya.lg.jp/hisho/r8/202607kouhan.html",
   "source": "ashiya-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-009",
+  "id": "28206-014",
   "url": "https://www.city.ashiya.lg.jp/hisho/r8/202608kouhan.html",
   "source": "ashiya-city",
   "events": [
@@ -112,10 +187,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-010",
+  "id": "28206-015",
   "url": "https://www.city.ashiya.lg.jp/hisho/r8/202608zenhan.html",
   "source": "ashiya-city",
   "events": [
@@ -124,20 +200,36 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-011",
+  "id": "28206-016",
   "url": "https://www.city.ashiya.lg.jp/hisho/shisei/shichou/photo08.html",
   "source": "ashiya-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-012",
+  "id": "28206-017",
+  "url": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
+  "source": "ashiya-city",
+  "events": [
+   282060001,
+   282060009
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ashiya.lg.jp/hisho/sichoufoto2023.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28206-018",
   "url": "https://www.city.ashiya.lg.jp/keizai/ashiyamatsuri/37akimatsuri.html",
   "source": "ashiya-city",
   "events": [
@@ -147,42 +239,47 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.ashiya.lg.jp/keizai/ashiyamatsuri/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-013",
+  "id": "28206-019",
   "url": "https://www.city.ashiya.lg.jp/keizai/ashiyamatsuri/index.html",
   "source": "ashiya-city",
   "events": [
-   282060002
+   282060002,
+   282060003
   ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ashiya.lg.jp/keizai/ashiyamatsuri/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-014",
+  "id": "28206-020",
   "url": "https://www.city.ashiya.lg.jp/keizai/ashiyamatsuri/kakoakimatsuri.html",
   "source": "ashiya-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.ashiya.lg.jp/keizai/ashiyamatsuri/kakoakimatsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-015",
+  "id": "28206-021",
   "url": "https://www.city.ashiya.lg.jp/kouhou/on_line/documents/25-06-asy_w_09.pdf",
   "source": "ashiya-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-016",
+  "id": "28206-022",
   "url": "https://www.city.ashiya.lg.jp/sankaku/sakura/sakura.html",
   "source": "ashiya-city",
   "events": [
@@ -191,10 +288,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ashiya.lg.jp/sankaku/sakura/sakura.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-017",
+  "id": "28206-023",
   "url": "https://www.city.ashiya.lg.jp/sankaku/sakura/sakuramatsuri37.html",
   "source": "ashiya-city",
   "events": [
@@ -203,10 +301,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.ashiya.lg.jp/sankaku/sakura/sakura.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28206-018",
+  "id": "28206-024",
   "url": "https://www.fukui-minako.com/activityreport/%E5%9C%B0%E5%9F%9F%E3%81%AB%E7%AC%91%E9%A1%94%E3%81%8C%E5%BA%83%E3%81%8C%E3%82%8B%E5%A4%8F%E3%81%BE%E3%81%A4%E3%82%8A/",
   "source": "other",
   "events": [
@@ -215,6 +314,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

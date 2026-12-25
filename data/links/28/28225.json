@@ -7,10 +7,24 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.ikuno-kankou.jp/information/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28225-002",
+  "url": "https://asago-kanko.com/?post_type=topics&s=",
+  "source": "asago-tourism",
+  "events": [
+   282250014
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://asago-kanko.com/?post_type=topics&s=",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-003",
   "url": "https://asago-kanko.com/event",
   "source": "asago-tourism",
   "events": [
@@ -22,10 +36,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://asago-kanko.com/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-003",
+  "id": "28225-004",
   "url": "https://asago-kanko.com/topics/13617",
   "source": "asago-tourism",
   "events": [
@@ -34,10 +49,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://asago-kanko.com/?post_type=topics&s=",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-004",
+  "id": "28225-005",
   "url": "https://asago-kanko.com/topics/14075",
   "source": "asago-tourism",
   "events": [
@@ -46,20 +62,22 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://asago-kanko.com/?post_type=topics&s=",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-005",
+  "id": "28225-006",
   "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%B1%B1%E5%9C%B0%E8%94%B5%E7%A5%AD",
   "source": "wikipedia",
   "events": [],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%B1%B1%E5%9C%B0%E8%94%B5%E7%A5%AD",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-006",
+  "id": "28225-007",
   "url": "https://ja.wikipedia.org/wiki/%E7%B2%9F%E9%B9%BF%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -70,10 +88,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%B2%9F%E9%B9%BF%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-007",
+  "id": "28225-008",
   "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%80%89%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -82,10 +101,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%80%89%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-008",
+  "id": "28225-009",
   "url": "https://local-media.heteml.net/archives/75230",
   "source": "localog",
   "events": [
@@ -94,32 +114,40 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-009",
+  "id": "28225-010",
   "url": "https://www.city.asago.hyogo.jp/life/3/26/137/",
   "source": "asago-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2024,
-  "checked_on": "2026-12-25"
- },
- {
-  "id": "28225-010",
-  "url": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
-  "source": "asago-city",
-  "events": [
-   282250012
-  ],
-  "kind": "city_events",
-  "dates": "year",
-  "newest_year": 2026,
+  "index": "https://www.city.asago.hyogo.jp/life/3/26/137/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28225-011",
+  "url": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
+  "source": "asago-city",
+  "events": [
+   282250003,
+   282250008,
+   282250009,
+   282250010,
+   282250012,
+   282250013
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-012",
   "url": "https://www.city.asago.hyogo.jp/soshiki/2/18038.html",
   "source": "asago-city",
   "events": [
@@ -128,10 +156,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-012",
+  "id": "28225-013",
   "url": "https://www.city.asago.hyogo.jp/uploaded/attachment/15878.pdf",
   "source": "asago-city",
   "events": [
@@ -142,10 +171,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-013",
+  "id": "28225-014",
   "url": "https://www.city.asago.hyogo.jp/uploaded/attachment/18504.pdf",
   "source": "asago-city",
   "events": [
@@ -154,10 +184,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-014",
+  "id": "28225-015",
   "url": "https://www.city.asago.hyogo.jp/uploaded/attachment/19657.pdf",
   "source": "asago-city",
   "events": [
@@ -168,10 +199,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-015",
+  "id": "28225-016",
   "url": "https://www.city.asago.hyogo.jp/uploaded/attachment/19949.pdf",
   "source": "asago-city",
   "events": [
@@ -180,10 +212,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-016",
+  "id": "28225-017",
   "url": "https://www.city.asago.hyogo.jp/uploaded/attachment/19951.pdf",
   "source": "asago-city",
   "events": [
@@ -192,20 +225,33 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.asago.hyogo.jp/soshiki/2/15589.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-017",
+  "id": "28225-018",
+  "url": "https://www.ikuno-kankou.jp/information/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.ikuno-kankou.jp/information/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-019",
   "url": "https://www.ikuno-kankou.jp/information/akimatsuri2024/",
   "source": "other",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.ikuno-kankou.jp/information/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-018",
+  "id": "28225-020",
   "url": "https://www.tajima.or.jp/category/event/traditional-event/",
   "source": "tajima-region",
   "events": [
@@ -217,10 +263,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/category/event/traditional-event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-019",
+  "id": "28225-021",
   "url": "https://www.tajima.or.jp/event/189546/",
   "source": "tajima-region",
   "events": [
@@ -229,10 +276,11 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2022,
+  "index": "https://www.tajima.or.jp/tag/%e3%81%96%e3%82%93%e3%81%96%e3%81%8b%e8%b8%8a%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-020",
+  "id": "28225-022",
   "url": "https://www.tajima.or.jp/event/203307/",
   "source": "tajima-region",
   "events": [
@@ -241,10 +289,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-021",
+  "id": "28225-023",
   "url": "https://www.tajima.or.jp/event/209941/",
   "source": "tajima-region",
   "events": [
@@ -254,10 +303,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-022",
+  "id": "28225-024",
   "url": "https://www.tajima.or.jp/event/218693/",
   "source": "tajima-region",
   "events": [
@@ -268,10 +318,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-023",
+  "id": "28225-025",
   "url": "https://www.tajima.or.jp/event/222330/",
   "source": "tajima-region",
   "events": [
@@ -280,10 +331,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-024",
+  "id": "28225-026",
   "url": "https://www.tajima.or.jp/event/225636/",
   "source": "tajima-region",
   "events": [
@@ -292,10 +344,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/tag/%e3%81%b8%e3%81%84%e3%81%8f%e3%82%8d%e3%81%86%e7%a5%ad%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-025",
+  "id": "28225-027",
   "url": "https://www.tajima.or.jp/event/227320/",
   "source": "tajima-region",
   "events": [
@@ -306,10 +359,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-026",
+  "id": "28225-028",
   "url": "https://www.tajima.or.jp/event/230131/",
   "source": "tajima-region",
   "events": [
@@ -318,10 +372,67 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28225-027",
+  "id": "28225-029",
+  "url": "https://www.tajima.or.jp/tag/%e3%81%96%e3%82%93%e3%81%96%e3%81%8b%e8%b8%8a%e3%82%8a/",
+  "source": "tajima-region",
+  "events": [
+   282250007
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/tag/%e3%81%96%e3%82%93%e3%81%96%e3%81%8b%e8%b8%8a%e3%82%8a/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-030",
+  "url": "https://www.tajima.or.jp/tag/%e3%81%b8%e3%81%84%e3%81%8f%e3%82%8d%e3%81%86%e7%a5%ad%e3%82%8a/",
+  "source": "tajima-region",
+  "events": [
+   282250004
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/tag/%e3%81%b8%e3%81%84%e3%81%8f%e3%82%8d%e3%81%86%e7%a5%ad%e3%82%8a/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-031",
+  "url": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
+  "source": "tajima-region",
+  "events": [
+   282250001,
+   282250014
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/tag/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%be%e3%81%a8%e3%82%81/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-032",
+  "url": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
+  "source": "tajima-region",
+  "events": [
+   282250006,
+   282250007,
+   282250008,
+   282250010
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tajima.or.jp/tag/%e5%a4%8f%e7%a5%ad%e3%82%8a/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28225-033",
   "url": "https://yumetajima.jp/area/%E6%9C%9D%E6%9D%A5%E5%B8%82",
   "source": "yumetajima",
   "events": [
@@ -335,6 +446,7 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2022,
+  "index": "https://yumetajima.jp/area/%E6%9C%9D%E6%9D%A5%E5%B8%82",
   "checked_on": "2026-12-25"
  }
 ]

@@ -1,6 +1,50 @@
 [
  {
   "id": "28227-001",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%92%8C%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282270001,
+   282270002,
+   282270003,
+   282270005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%92%8C%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28227-002",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BA%AD%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282270009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BA%AD%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28227-003",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%BD%A2%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282270006,
+   282270007,
+   282270008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%BD%A2%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28227-004",
   "url": "https://www.city.shiso.lg.jp/kanko/event/17231.html",
   "source": "shiso-city",
   "events": [
@@ -10,20 +54,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/kanko/event/17231.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-002",
+  "id": "28227-005",
   "url": "https://www.city.shiso.lg.jp/kanko/event/17492.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/kanko/event/17492.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-003",
+  "id": "28227-006",
   "url": "https://www.city.shiso.lg.jp/kanko/event/17493.html",
   "source": "shiso-city",
   "events": [
@@ -36,10 +82,11 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/kanko/event/17493.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-004",
+  "id": "28227-007",
   "url": "https://www.city.shiso.lg.jp/kanko/event/17494.html",
   "source": "shiso-city",
   "events": [
@@ -48,20 +95,22 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/kanko/event/17494.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-005",
+  "id": "28227-008",
   "url": "https://www.city.shiso.lg.jp/kanko/event/index.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2020,
+  "index": "https://www.city.shiso.lg.jp/kanko/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-006",
+  "id": "28227-009",
   "url": "https://www.city.shiso.lg.jp/material/files/group/1/20251017pressreleasephoto14.pdf",
   "source": "shiso-city",
   "events": [
@@ -73,20 +122,41 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-007",
+  "id": "28227-010",
+  "url": "https://www.city.shiso.lg.jp/photo/old/index.html",
+  "source": "shiso-city",
+  "events": [
+   282270006,
+   282270011,
+   282270012,
+   282270013,
+   282270015,
+   282270016,
+   282270021
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.shiso.lg.jp/photo/old/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28227-011",
   "url": "https://www.city.shiso.lg.jp/photo/old/reiwa4nendo/15461.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2022,
+  "index": "https://www.city.shiso.lg.jp/photo/old/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-008",
+  "id": "28227-012",
   "url": "https://www.city.shiso.lg.jp/photo/old/reiwa5nendo/index.html",
   "source": "shiso-city",
   "events": [
@@ -97,10 +167,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/photo/old/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-009",
+  "id": "28227-013",
   "url": "https://www.city.shiso.lg.jp/photo/old/reiwa6nendo/18885.html",
   "source": "shiso-city",
   "events": [
@@ -109,10 +180,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.shiso.lg.jp/photo/old/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-010",
+  "id": "28227-014",
   "url": "https://www.city.shiso.lg.jp/photo/old/reiwa7nendo/20517.html",
   "source": "shiso-city",
   "events": [
@@ -121,10 +193,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.shiso.lg.jp/photo/old/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-011",
+  "id": "28227-015",
   "url": "https://www.city.shiso.lg.jp/photo/old/reiwa7nendo/index.html",
   "source": "shiso-city",
   "events": [
@@ -137,10 +210,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.shiso.lg.jp/photo/old/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-012",
+  "id": "28227-016",
   "url": "https://www.city.shiso.lg.jp/shichoshitsu/shichoshitsukara/18359.html",
   "source": "shiso-city",
   "events": [
@@ -149,60 +223,84 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.shiso.lg.jp/shichoshitsu/shichoshitsukara/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-013",
+  "id": "28227-017",
+  "url": "https://www.city.shiso.lg.jp/shichoshitsu/shichoshitsukara/index.html",
+  "source": "shiso-city",
+  "events": [
+   282270019
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.shiso.lg.jp/shichoshitsu/shichoshitsukara/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28227-018",
   "url": "https://www.city.shiso.lg.jp/soshiki/sangyo/machinigiwai/tantojoho/kisetsunohubutsushi/1386905575151.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/soshiki/sangyo/machinigiwai/tantojoho/kisetsunohubutsushi/1386905575151.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-014",
+  "id": "28227-019",
   "url": "https://www.city.shiso.lg.jp/soshiki/sangyo/machinigiwai/tantojoho/kisetsunohubutsushi/1386906573226.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2023,
+  "index": "https://www.city.shiso.lg.jp/soshiki/sangyo/machinigiwai/tantojoho/kisetsunohubutsushi/1386906573226.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-015",
+  "id": "28227-020",
   "url": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/R8pressrelease/21833.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-016",
+  "id": "28227-021",
   "url": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/R8pressrelease/22829.html",
   "source": "shiso-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-017",
+  "id": "28227-022",
   "url": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/index.html",
   "source": "shiso-city",
-  "events": [],
+  "events": [
+   282270012,
+   282270018,
+   282270019,
+   282270020
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.shiso.lg.jp/soshiki/shichokoshitsu/hishokoho/tantojoho/kisyahappyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-018",
+  "id": "28227-023",
   "url": "https://www.nishiharima.jp/cate/event",
   "source": "nishiharima",
   "events": [
@@ -212,10 +310,11 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.nishiharima.jp/cate/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-019",
+  "id": "28227-024",
   "url": "https://www.nishiharima.jp/spot/2488",
   "source": "nishiharima",
   "events": [
@@ -224,16 +323,18 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.nishiharima.jp/spot/2488",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28227-020",
+  "id": "28227-025",
   "url": "https://www.shinkin.co.jp/nisisin/_news/contents/21268/ilovepdf_merged.pdf",
   "source": "other",
   "events": [],
   "kind": "other",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

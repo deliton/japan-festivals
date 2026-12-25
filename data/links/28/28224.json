@@ -14,6 +14,7 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://awajidanjiri.jimdofree.com/",
   "checked_on": "2026-12-25"
  },
  {
@@ -42,10 +43,39 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://awajidanjiri.jimdofree.com/%E6%B7%A1%E8%B7%AF%E3%81%A0%E3%82%93%E3%81%98%E3%82%8A%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28224-003",
+  "url": "https://ja.wikipedia.org/wiki/大和大国魂神社",
+  "source": "wikipedia",
+  "events": [
+   282240028,
+   282240029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大和大国魂神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-004",
+  "url": "https://ja.wikipedia.org/wiki/自凝島神社",
+  "source": "wikipedia",
+  "events": [
+   282240030,
+   282240031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/自凝島神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-005",
   "url": "https://keino-hanabi.com/",
   "source": "other",
   "events": [
@@ -54,10 +84,24 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://keino-hanabi.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-004",
+  "id": "28224-006",
+  "url": "https://m-awaji.jp/info/",
+  "source": "other",
+  "events": [
+   282240032
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://m-awaji.jp/info/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-007",
   "url": "https://m-awaji.jp/info/1038/",
   "source": "other",
   "events": [
@@ -66,10 +110,48 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://m-awaji.jp/info/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-005",
+  "id": "28224-008",
+  "url": "https://m-awaji.jp/report/",
+  "source": "other",
+  "events": [
+   282240032
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://m-awaji.jp/report/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-009",
+  "url": "https://m-awaji.jp/report/1106/",
+  "source": "other",
+  "events": [
+   282240032
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://m-awaji.jp/report/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-010",
+  "url": "https://web.pref.hyogo.lg.jp/ac02/dayori.html",
+  "source": "hyogo-prefecture-site",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/ac02/dayori.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-011",
   "url": "https://web.pref.hyogo.lg.jp/awk01/awaji/documents/000128238.pdf",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -87,20 +169,22 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2003,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-006",
+  "id": "28224-012",
   "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2604/documents/8-awaji.pdf",
   "source": "hyogo-prefecture-site",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://web.pref.hyogo.lg.jp/ac02/dayori.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-007",
+  "id": "28224-013",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2025_au/11/",
   "source": "awajishima-tourism",
   "events": [
@@ -109,10 +193,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-008",
+  "id": "28224-014",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2025_sp/10/",
   "source": "awajishima-tourism",
   "events": [
@@ -121,10 +206,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-009",
+  "id": "28224-015",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2025_su/11/",
   "source": "awajishima-tourism",
   "events": [
@@ -133,70 +219,170 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-010",
+  "id": "28224-016",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2026_sp/10/",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-011",
+  "id": "28224-017",
   "url": "https://www.awajishima-kanko.jp/images/panflet/buratto2026_wi/",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-012",
+  "id": "28224-018",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=104",
+  "source": "awajishima-tourism",
+  "events": [
+   282240030
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=104",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-019",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=111",
+  "source": "awajishima-tourism",
+  "events": [
+   282240028
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=111",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-020",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=207",
+  "source": "awajishima-tourism",
+  "events": [
+   282240012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=207",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-021",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=210",
+  "source": "awajishima-tourism",
+  "events": [
+   282240002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=210",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-022",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=3",
+  "source": "awajishima-tourism",
+  "events": [
+   282240011
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=3",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-023",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=33",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=33",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-013",
+  "id": "28224-024",
   "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=40",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=40",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-014",
+  "id": "28224-025",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=45",
+  "source": "awajishima-tourism",
+  "events": [
+   282240010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=45",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-026",
+  "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=7",
+  "source": "awajishima-tourism",
+  "events": [
+   282240036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/detail.html?bid=7",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-027",
   "url": "https://www.awajishima-kanko.jp/manual/index-history.html",
   "source": "awajishima-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.awajishima-kanko.jp/manual/index-history.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-015",
+  "id": "28224-028",
   "url": "https://www.awajishima-kanko.jp/news/",
   "source": "awajishima-tourism",
-  "events": [],
+  "events": [
+   282240033
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-016",
+  "id": "28224-029",
   "url": "https://www.awajishima-kanko.jp/news/detail.html?id=1766",
   "source": "awajishima-tourism",
   "events": [
@@ -205,20 +391,26 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.awajishima-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-017",
+  "id": "28224-030",
   "url": "https://www.awajishima-kanko.jp/panflet.html",
   "source": "awajishima-tourism",
-  "events": [],
+  "events": [
+   282240002,
+   282240004,
+   282240034
+  ],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.awajishima-kanko.jp/panflet.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-018",
+  "id": "28224-031",
   "url": "https://www.city.minamiawaji.hyogo.jp/bunkaisan/bunkazai/r-7.html",
   "source": "minamiawaji-city",
   "events": [
@@ -227,90 +419,149 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.minamiawaji.hyogo.jp/bunkaisan/bunkazai/r-7.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-019",
+  "id": "28224-032",
+  "url": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
+  "source": "minamiawaji-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-033",
   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/cna/r0606machitopi.html",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-020",
+  "id": "28224-034",
   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/jyouhou/r0105machitopi.html",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-021",
+  "id": "28224-035",
   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/jyouhou/r0506machitopi.html",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-022",
+  "id": "28224-036",
   "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/shakai/danjiriphoto.html",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://www.city.minamiawaji.hyogo.jp/soshiki/shakai/danjiriphoto.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-023",
+  "id": "28224-037",
   "url": "https://www.city.minamiawaji.hyogo.jp/uploaded/attachment/300850.pdf",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2018,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-024",
+  "id": "28224-038",
   "url": "https://www.city.minamiawaji.hyogo.jp/uploaded/attachment/303370.pdf",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-025",
+  "id": "28224-039",
   "url": "https://www.city.minamiawaji.hyogo.jp/uploaded/attachment/321390.pdf",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-026",
+  "id": "28224-040",
   "url": "https://www.city.minamiawaji.hyogo.jp/uploaded/attachment/325532.pdf",
   "source": "minamiawaji-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.minamiawaji.hyogo.jp/site/kouhou/list193.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28224-027",
+  "id": "28224-041",
+  "url": "https://www.city.minamiawaji.hyogo.jp/uploaded/attachment/5245.pdf",
+  "source": "minamiawaji-city",
+  "events": [
+   282240038
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-042",
+  "url": "https://www.city.minamiawaji.hyogo.jp/uploaded/attachment/9078.pdf",
+  "source": "minamiawaji-city",
+  "events": [
+   282240036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-043",
+  "url": "https://www.uzu-shio.com/event",
+  "source": "other",
+  "events": [
+   282240033
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.uzu-shio.com/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28224-044",
   "url": "https://www.uzu-shio.com/event/15572",
   "source": "other",
   "events": [
@@ -319,6 +570,7 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.uzu-shio.com/event",
   "checked_on": "2026-12-25"
  }
 ]

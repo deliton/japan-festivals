@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/住吉神社_(小野市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/近津神社_(小野市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -33,20 +35,35 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鈴之宮神社",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28218-004",
+  "url": "https://ono-navi.jp/news/",
+  "source": "ono-navi",
+  "events": [
+   282180001
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ono-navi.jp/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28218-005",
   "url": "https://ono-navi.jp/news/2026/09/7147/",
   "source": "ono-navi",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://ono-navi.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-005",
+  "id": "28218-006",
   "url": "https://ono-navi.jp/ono_wp/wp-content/uploads/2024/07/88196b16fba01155d3f6b73cff1a7dc5.pdf",
   "source": "ono-navi",
   "events": [
@@ -55,40 +72,44 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://ono-navi.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-006",
+  "id": "28218-007",
   "url": "https://ono-navi.jp/ono_wp/wp-content/uploads/2025/09/43cef6203a5c33bdf692c5e9c924053d.pdf",
   "source": "ono-navi",
   "events": [],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://ono-navi.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-007",
+  "id": "28218-008",
   "url": "https://ono-navi.jp/ono_wp/wp-content/uploads/2026/09/e420e46a1308657bdf540a1305dd156e.pdf",
   "source": "ono-navi",
   "events": [],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://ono-navi.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-008",
+  "id": "28218-009",
   "url": "https://ono-navi.jp/spot/1308/",
   "source": "ono-navi",
   "events": [],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ono-navi.jp/spot/1308/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-009",
+  "id": "28218-010",
   "url": "https://ono-navi.jp/spot/2172/",
   "source": "ono-navi",
   "events": [
@@ -99,10 +120,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ono-navi.jp/spot/2172/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-010",
+  "id": "28218-011",
   "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/4onosi.pdf",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -114,10 +136,27 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-011",
+  "id": "28218-012",
+  "url": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "source": "hyogo-prefecture-site",
+  "events": [
+   282180003,
+   282180006,
+   282180007,
+   282180008
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28218-013",
   "url": "https://www.city.ono.hyogo.jp/material/files/group/32/keikakusoan1.pdf",
   "source": "ono-city",
   "events": [
@@ -129,10 +168,11 @@
   "kind": "city_policy",
   "dates": "rule",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-012",
+  "id": "28218-014",
   "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/chiikishinkobu_kankokoryusuishinka/gyomuannai/2/6/10349.html",
   "source": "ono-city",
   "events": [
@@ -141,10 +181,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.ono.hyogo.jp/soshikikarasagasu/chiikishinkobu_kankokoryusuishinka/gyomuannai/2/6/10349.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-013",
+  "id": "28218-015",
   "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/23/11914.html",
   "source": "ono-city",
   "events": [
@@ -153,10 +194,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-014",
+  "id": "28218-016",
   "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/25/14241.html",
   "source": "ono-city",
   "events": [
@@ -166,10 +208,25 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-015",
+  "id": "28218-017",
+  "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/index.html",
+  "source": "ono-city",
+  "events": [
+   282180001,
+   282180019
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.ono.hyogo.jp/soshikikarasagasu/hishoka/gyomuannai/1/1/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28218-018",
   "url": "https://www.hyogo-jinjacho.com/data/6311014.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -178,10 +235,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6311014.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-016",
+  "id": "28218-019",
   "url": "https://www.hyogo-jinjacho.com/data/6311068.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -190,10 +248,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6311068.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-017",
+  "id": "28218-020",
   "url": "https://www.ksks-arche.jp/maturi/maturitop.html",
   "source": "ono-festival",
   "events": [
@@ -202,10 +261,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.ksks-arche.jp/maturi/maturitop.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28218-018",
+  "id": "28218-021",
   "url": "https://www.ksks-arche.jp/maturi/schedule.htm",
   "source": "ono-festival",
   "events": [
@@ -214,6 +274,7 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.ksks-arche.jp/maturi/schedule.htm",
   "checked_on": "2026-12-25"
  }
 ]

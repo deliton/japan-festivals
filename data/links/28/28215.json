@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三木金物まつり",
   "checked_on": "2026-12-25"
  },
  {
@@ -24,6 +25,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伽耶院",
   "checked_on": "2026-12-25"
  },
  {
@@ -36,6 +38,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大宮八幡宮_(三木市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -49,6 +52,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御坂神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -61,6 +65,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/戎神社_(三木市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -73,6 +78,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/播州の秋祭り",
   "checked_on": "2026-12-25"
  },
  {
@@ -85,6 +91,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/雲龍寺_(三木市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -95,6 +102,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17-1964.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -107,20 +115,89 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17-1964.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28215-010",
   "url": "https://www.city.miki.lg.jp/site/kohomiki/list17-1964.html",
   "source": "miki-city",
-  "events": [],
+  "events": [
+   282150001,
+   282150002,
+   282150003,
+   282150004,
+   282150005,
+   282150006,
+   282150007,
+   282150008,
+   282150009,
+   282150010,
+   282150011,
+   282150012,
+   282150013,
+   282150014,
+   282150015,
+   282150016,
+   282150017,
+   282150018,
+   282150019,
+   282150020,
+   282150021,
+   282150022,
+   282150023,
+   282150024,
+   282150043
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28215-011",
+  "url": "https://www.city.miki.lg.jp/site/kohomiki/list17.html",
+  "source": "miki-city",
+  "events": [
+   282150001,
+   282150002,
+   282150003,
+   282150004,
+   282150005,
+   282150006,
+   282150007,
+   282150008,
+   282150009,
+   282150010,
+   282150011,
+   282150012,
+   282150013,
+   282150014,
+   282150015,
+   282150016,
+   282150017,
+   282150018,
+   282150019,
+   282150020,
+   282150021,
+   282150022,
+   282150023,
+   282150024,
+   282150025,
+   282150026,
+   282150027,
+   282150041,
+   282150043
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28215-012",
   "url": "https://www.city.miki.lg.jp/site/natsumatsuri/",
   "source": "miki-city",
   "events": [
@@ -129,10 +206,11 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.miki.lg.jp/site/natsumatsuri/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-012",
+  "id": "28215-013",
   "url": "https://www.city.miki.lg.jp/site/yokawachokominkan/72077.html",
   "source": "miki-city",
   "events": [
@@ -141,10 +219,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-013",
+  "id": "28215-014",
   "url": "https://www.city.miki.lg.jp/soshiki/33/3055.html",
   "source": "miki-city",
   "events": [
@@ -166,10 +245,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2019,
+  "index": "https://www.city.miki.lg.jp/soshiki/33/3055.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-014",
+  "id": "28215-015",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/32996.pdf",
   "source": "miki-city",
   "events": [
@@ -178,10 +258,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2022,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-015",
+  "id": "28215-016",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/46369.pdf",
   "source": "miki-city",
   "events": [
@@ -207,10 +288,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-016",
+  "id": "28215-017",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/46980.pdf",
   "source": "miki-city",
   "events": [
@@ -231,10 +313,11 @@
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-017",
+  "id": "28215-018",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/47937.pdf",
   "source": "miki-city",
   "events": [
@@ -246,10 +329,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-018",
+  "id": "28215-019",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/52059.pdf",
   "source": "miki-city",
   "events": [
@@ -258,20 +342,22 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-019",
+  "id": "28215-020",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/54845.pdf",
   "source": "miki-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-020",
+  "id": "28215-021",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/56945.pdf",
   "source": "miki-city",
   "events": [
@@ -284,10 +370,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17-1964.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28215-021",
+  "id": "28215-022",
   "url": "https://www.city.miki.lg.jp/uploaded/attachment/59132.pdf",
   "source": "miki-city",
   "events": [
@@ -314,6 +401,20 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17-1964.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28215-023",
+  "url": "https://www.city.miki.lg.jp/uploaded/attachment/59144.pdf",
+  "source": "miki-city",
+  "events": [
+   282150043
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.miki.lg.jp/site/kohomiki/list17-1964.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -16,6 +16,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +35,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -44,30 +46,127 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28207-004",
+  "url": "http://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/event/index.html",
+  "source": "itami-city",
+  "events": [
+   282070012,
+   282070013,
+   282070014,
+   282070015,
+   282070016,
+   282070017,
+   282070018,
+   282070019,
+   282070020,
+   282070021
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "http://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/event/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28207-005",
+  "url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E5%90%8D%E9%87%8E%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282070002,
+   282070058,
+   282070059,
+   282070060,
+   282070061,
+   282070062,
+   282070063
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E5%90%8D%E9%87%8E%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28207-006",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%BD%90%E7%94%B7%E7%A5%9E%E7%A4%BE_%28%E4%BC%8A%E4%B8%B9%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282070064,
+   282070065
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%BD%90%E7%94%B7%E7%A5%9E%E7%A4%BE_%28%E4%BC%8A%E4%B8%B9%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28207-007",
+  "url": "https://ja.wikipedia.org/wiki/%E9%B4%BB%E6%B1%A0%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   282070006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%B4%BB%E6%B1%A0%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28207-008",
   "url": "https://www.city.itami.lg.jp/KOHO_ITAMI/reiwa_8/50186.html",
   "source": "itami-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-005",
+  "id": "28207-009",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "source": "itami-city",
-  "events": [],
+  "events": [
+   282070001,
+   282070002,
+   282070003,
+   282070004,
+   282070005,
+   282070006,
+   282070008,
+   282070010,
+   282070011,
+   282070013,
+   282070014,
+   282070015,
+   282070016,
+   282070017,
+   282070018,
+   282070019,
+   282070020,
+   282070028,
+   282070029,
+   282070033,
+   282070036,
+   282070037,
+   282070044,
+   282070046,
+   282070048
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-006",
+  "id": "28207-010",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa7/44796.html",
   "source": "itami-city",
   "events": [
@@ -83,30 +182,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-007",
+  "id": "28207-011",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa7/index.html",
   "source": "itami-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-008",
+  "id": "28207-012",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa8/48757.html",
   "source": "itami-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-009",
+  "id": "28207-013",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa8/49573.html",
   "source": "itami-city",
   "events": [
@@ -117,10 +219,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-010",
+  "id": "28207-014",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa8/49753.html",
   "source": "itami-city",
   "events": [
@@ -132,10 +235,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-011",
+  "id": "28207-015",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa8/50394.html",
   "source": "itami-city",
   "events": [
@@ -149,20 +253,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-012",
+  "id": "28207-016",
   "url": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/reiwa8/index.html",
   "source": "itami-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SHITYO/PHOTO_GALLERY/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-013",
+  "id": "28207-017",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/hana/1607921876152.html",
   "source": "itami-city",
   "events": [
@@ -171,20 +277,30 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-014",
+  "id": "28207-018",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "source": "itami-city",
-  "events": [],
+  "events": [
+   282070004,
+   282070028,
+   282070033,
+   282070036,
+   282070037,
+   282070044,
+   282070048
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-015",
+  "id": "28207-019",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/kamitsu/45149.html",
   "source": "itami-city",
   "events": [
@@ -193,20 +309,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-016",
+  "id": "28207-020",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/minami/36214.html",
   "source": "itami-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-017",
+  "id": "28207-021",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/mizuho/36027.html",
   "source": "itami-city",
   "events": [
@@ -215,10 +333,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-018",
+  "id": "28207-022",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/sakura/35994.html",
   "source": "itami-city",
   "events": [
@@ -227,10 +346,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-019",
+  "id": "28207-023",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/sakura/45296.html",
   "source": "itami-city",
   "events": [
@@ -239,10 +359,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-020",
+  "id": "28207-024",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/setsuyo/1502668510626.html",
   "source": "itami-city",
   "events": [
@@ -251,10 +372,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-021",
+  "id": "28207-025",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/tenjin/30404.html",
   "source": "itami-city",
   "events": [
@@ -263,10 +385,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/ZITIKAI_RENGO/katsudou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-022",
+  "id": "28207-026",
   "url": "https://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/event/48892.html",
   "source": "itami-city",
   "events": [
@@ -284,10 +407,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "http://www.city.itami.lg.jp/SOSIKI/SHIMIN/MACHI/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-023",
+  "id": "28207-027",
   "url": "https://www.city.itami.lg.jp/SOSIKI/TOSHIKATSURYOKU/TOSID/itamihanabitaikai/47626.html",
   "source": "itami-city",
   "events": [
@@ -296,10 +420,24 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/TOSHIKATSURYOKU/TOSID/itamihanabitaikai/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28207-024",
+  "id": "28207-028",
+  "url": "https://www.city.itami.lg.jp/SOSIKI/TOSHIKATSURYOKU/TOSID/itamihanabitaikai/index.html",
+  "source": "itami-city",
+  "events": [
+   282070001
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.itami.lg.jp/SOSIKI/TOSHIKATSURYOKU/TOSID/itamihanabitaikai/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28207-029",
   "url": "https://www.city.itami.lg.jp/mirai/asobu/21193.html",
   "source": "itami-city",
   "events": [
@@ -308,6 +446,7 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.itami.lg.jp/mirai/asobu/21193.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -9,10 +9,24 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://harimarche.com/topics/category/event-info-nakaharima/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28446-002",
+  "url": "https://harimarche.com/topics/category/event-info-nakaharima/",
+  "source": "other",
+  "events": [
+   284460001
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://harimarche.com/topics/category/event-info-nakaharima/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28446-003",
   "url": "https://www.kamikawa-navi.jp/event",
   "source": "kamikawa-tourism",
   "events": [
@@ -30,10 +44,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.kamikawa-navi.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-003",
+  "id": "28446-004",
   "url": "https://www.kamikawa-navi.jp/town/schedule",
   "source": "kamikawa-tourism",
   "events": [
@@ -47,10 +62,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.kamikawa-navi.jp/town/schedule",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-004",
+  "id": "28446-005",
   "url": "https://www.town.kamikawa.hyogo.jp/0000003601.html",
   "source": "kamikawa-town",
   "events": [
@@ -60,10 +76,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-005",
+  "id": "28446-006",
   "url": "https://www.town.kamikawa.hyogo.jp/0000003695.html",
   "source": "kamikawa-town",
   "events": [
@@ -73,10 +90,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-5-7-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-006",
+  "id": "28446-007",
   "url": "https://www.town.kamikawa.hyogo.jp/0000004026.html",
   "source": "kamikawa-town",
   "events": [
@@ -87,10 +105,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-007",
+  "id": "28446-008",
   "url": "https://www.town.kamikawa.hyogo.jp/0000004061.html",
   "source": "kamikawa-town",
   "events": [
@@ -100,10 +119,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-008",
+  "id": "28446-009",
   "url": "https://www.town.kamikawa.hyogo.jp/0000004124.html",
   "source": "kamikawa-town",
   "events": [
@@ -112,10 +132,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-5-7-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-009",
+  "id": "28446-010",
   "url": "https://www.town.kamikawa.hyogo.jp/0000004164.html",
   "source": "kamikawa-town",
   "events": [
@@ -124,16 +145,49 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28446-010",
+  "id": "28446-011",
+  "url": "https://www.town.kamikawa.hyogo.jp/category/5-5-7-0-0-0-0-0-0-0.html",
+  "source": "kamikawa-town",
+  "events": [
+   284460008,
+   284460011
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-5-7-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28446-012",
+  "url": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
+  "source": "kamikawa-town",
+  "events": [
+   284460001,
+   284460002,
+   284460003,
+   284460006,
+   284460017
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28446-013",
   "url": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-18-0-0-0-0-0-0.html",
   "source": "kamikawa-town",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.kamikawa.hyogo.jp/category/5-6-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  }
 ]

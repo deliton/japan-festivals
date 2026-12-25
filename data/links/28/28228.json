@@ -1,6 +1,46 @@
 [
  {
   "id": "28228-001",
+  "url": "https://ja.wikipedia.org/wiki/住吉神社_(加東市上鴨川)",
+  "source": "wikipedia",
+  "events": [
+   282280007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/住吉神社_(加東市上鴨川)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28228-002",
+  "url": "https://ja.wikipedia.org/wiki/光明寺_(加東市)",
+  "source": "wikipedia",
+  "events": [
+   282280004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/光明寺_(加東市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28228-003",
+  "url": "https://ja.wikipedia.org/wiki/清水寺_(加東市)",
+  "source": "wikipedia",
+  "events": [
+   282280010,
+   282280012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/清水寺_(加東市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28228-004",
   "url": "https://local-media.heteml.net/archives/75100",
   "source": "localog",
   "events": [
@@ -11,20 +51,22 @@
   "kind": "local_news",
   "dates": "both",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-002",
+  "id": "28228-005",
   "url": "https://resemom.jp/release/prtimes/20260220/172069.html",
   "source": "other",
   "events": [],
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-003",
+  "id": "28228-006",
   "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/6katousi.pdf",
   "source": "hyogo-prefecture-site",
   "events": [
@@ -38,10 +80,29 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-004",
+  "id": "28228-007",
+  "url": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "source": "hyogo-prefecture-site",
+  "events": [
+   282280003,
+   282280004,
+   282280005,
+   282280006,
+   282280007,
+   282280008
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://web.pref.hyogo.lg.jp/nhk02/kitaharima-vision-matsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28228-008",
   "url": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/14912.html",
   "source": "kato-city",
   "events": [
@@ -51,20 +112,25 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-005",
+  "id": "28228-009",
   "url": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/index.html",
   "source": "kato-city",
-  "events": [],
+  "events": [
+   282280001,
+   282280002
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kato.lg.jp/kakukanogoannai/sangyoushinkoubu/shokokankoka/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-006",
+  "id": "28228-010",
   "url": "https://www.kato-kanko.jp/news-0-2-57/",
   "source": "kato-tourism",
   "events": [
@@ -73,30 +139,39 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-007",
+  "id": "28228-011",
   "url": "https://www.kato-kanko.jp/news/",
   "source": "kato-tourism",
-  "events": [],
+  "events": [
+   282280002,
+   282280003,
+   282280004,
+   282280005,
+   282280006
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-008",
+  "id": "28228-012",
   "url": "https://www.kato-kanko.jp/news/?lcp_page0=2",
   "source": "kato-tourism",
   "events": [],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-009",
+  "id": "28228-013",
   "url": "https://www.kato-kanko.jp/oniodori2024-2/",
   "source": "kato-tourism",
   "events": [
@@ -105,10 +180,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-010",
+  "id": "28228-014",
   "url": "https://www.kato-kanko.jp/post-5830/",
   "source": "kato-tourism",
   "events": [
@@ -117,10 +193,11 @@
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-011",
+  "id": "28228-015",
   "url": "https://www.kato-kanko.jp/post-5837/",
   "source": "kato-tourism",
   "events": [
@@ -129,10 +206,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-012",
+  "id": "28228-016",
   "url": "https://www.kato-kanko.jp/post-5941/",
   "source": "kato-tourism",
   "events": [
@@ -142,10 +220,11 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.kato-kanko.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-013",
+  "id": "28228-017",
   "url": "https://www.kato-kanko.jp/tourist-information/traditional/",
   "source": "kato-tourism",
   "events": [
@@ -154,10 +233,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.kato-kanko.jp/tourist-information/traditional/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-014",
+  "id": "28228-018",
   "url": "https://www.kato-kanko.jp/tourist_information/saho-akimatsuri/",
   "source": "kato-tourism",
   "events": [
@@ -166,10 +246,11 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.kato-kanko.jp/tourist_information/saho-akimatsuri/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28228-015",
+  "id": "28228-019",
   "url": "https://www.kato-kanko.jp/tourist_information/sumiyoshi-shrine/",
   "source": "kato-tourism",
   "events": [
@@ -178,6 +259,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.kato-kanko.jp/tourist_information/sumiyoshi-shrine/",
   "checked_on": "2026-12-25"
  }
 ]

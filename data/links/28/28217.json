@@ -5,12 +5,14 @@
   "source": "hokuryo-community",
   "events": [
    282170014,
+   282170015,
    282170017,
    282170018
   ],
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://hokuryo-community.info/event",
   "checked_on": "2026-12-25"
  },
  {
@@ -23,6 +25,7 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://hokuryo-community.info/event",
   "checked_on": "2026-12-25"
  },
  {
@@ -35,10 +38,38 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://hokuryo-community.info/event",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28217-004",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%88%B8%E7%A5%9E%E7%A4%BE%20%28%E5%B7%9D%E8%A5%BF%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282170031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%88%B8%E7%A5%9E%E7%A4%BE%20%28%E5%B7%9D%E8%A5%BF%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28217-005",
+  "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E7%A5%9E%E7%A4%BE%20%28%E5%B7%9D%E8%A5%BF%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   282170034,
+   282170035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E7%A5%9E%E7%A4%BE%20%28%E5%B7%9D%E8%A5%BF%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28217-006",
   "url": "https://local-media.heteml.net/archives/58763",
   "source": "localog",
   "events": [
@@ -55,20 +86,22 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-005",
+  "id": "28217-007",
   "url": "https://noseden.hankyu.co.jp/guide/spot/9lu67dz07q/",
   "source": "other",
   "events": [],
   "kind": "other",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://noseden.hankyu.co.jp/guide/spot/9lu67dz07q/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-006",
+  "id": "28217-008",
   "url": "https://tadajinjya.or.jp/event/",
   "source": "tada-shrine",
   "events": [
@@ -85,10 +118,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://tadajinjya.or.jp/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-007",
+  "id": "28217-009",
   "url": "https://tadajinjya.or.jp/event/mantoue/",
   "source": "tada-shrine",
   "events": [
@@ -97,10 +131,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://tadajinjya.or.jp/event/mantoue/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-008",
+  "id": "28217-010",
   "url": "https://www.city.kawanishi.hyogo.jp/_res/projects/default_project/_page_/001/003/144/2908_1-32.pdf",
   "source": "kawanishi-city",
   "events": [
@@ -110,20 +145,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-009",
+  "id": "28217-011",
   "url": "https://www.city.kawanishi.hyogo.jp/_res/projects/default_project/_page_/001/007/816/2018.12_38-39.pdf",
   "source": "kawanishi-city",
   "events": [],
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2018,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-010",
+  "id": "28217-012",
   "url": "https://www.city.kawanishi.hyogo.jp/_res/projects/default_project/_page_/001/022/524/07-2.pdf",
   "source": "kawanishi-city",
   "events": [
@@ -140,10 +177,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-011",
+  "id": "28217-013",
   "url": "https://www.city.kawanishi.hyogo.jp/_res/projects/default_project/_page_/001/024/648/2026.06.30.pdf",
   "source": "kawanishi-city",
   "events": [
@@ -161,10 +199,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-012",
+  "id": "28217-014",
   "url": "https://www.city.kawanishi.hyogo.jp/kurashi/shimin/koumin/higasidani_ko/1009408.html",
   "source": "kawanishi-city",
   "events": [
@@ -173,10 +212,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-013",
+  "id": "28217-015",
   "url": "https://www.city.kawanishi.hyogo.jp/mayor/1007888.html",
   "source": "kawanishi-city",
   "events": [
@@ -185,10 +225,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/mayor/1007888.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-014",
+  "id": "28217-016",
   "url": "https://www.city.kawanishi.hyogo.jp/mayor/1007911/1024227.html",
   "source": "kawanishi-city",
   "events": [
@@ -198,50 +239,81 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/mayor/1007911/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-015",
+  "id": "28217-017",
+  "url": "https://www.city.kawanishi.hyogo.jp/mayor/1007911/index.html",
+  "source": "kawanishi-city",
+  "events": [
+   282170001,
+   282170002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kawanishi.hyogo.jp/mayor/1007911/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28217-018",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/1007418/1017710/1022162/1022174.html",
   "source": "kawanishi-city",
   "events": [],
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-016",
+  "id": "28217-019",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/1024648.html",
   "source": "kawanishi-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-017",
+  "id": "28217-020",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/1025604.html",
   "source": "kawanishi-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-018",
+  "id": "28217-021",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "source": "kawanishi-city",
-  "events": [],
+  "events": [
+   282170003,
+   282170005,
+   282170006,
+   282170007,
+   282170008,
+   282170009,
+   282170010,
+   282170011,
+   282170012,
+   282170013,
+   282170017
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/koho/1017495/koho_kawanishi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-019",
+  "id": "28217-022",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kisetu/1023346.html",
   "source": "kawanishi-city",
   "events": [
@@ -250,10 +322,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kisetu/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-020",
+  "id": "28217-023",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kisetu/1026007.html",
   "source": "kawanishi-city",
   "events": [
@@ -262,20 +335,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kisetu/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-021",
+  "id": "28217-024",
   "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kisetu/index.html",
   "source": "kawanishi-city",
-  "events": [],
+  "events": [
+   282170001
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kisetu/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-022",
+  "id": "28217-025",
   "url": "https://www.hyogo-jinjacho.com/data/6305029.html",
   "source": "hyogo-jinjacho",
   "events": [
@@ -284,16 +361,18 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.hyogo-jinjacho.com/data/6305029.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28217-023",
+  "id": "28217-026",
   "url": "https://www.hyogo-jinjacho.com/data/6305034.html",
   "source": "hyogo-jinjacho",
   "events": [],
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.hyogo-jinjacho.com/data/6305034.html",
   "checked_on": "2026-12-25"
  }
 ]

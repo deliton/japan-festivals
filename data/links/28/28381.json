@@ -12,6 +12,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E7%A5%9E%E7%A4%BE_(%E7%A8%B2%E7%BE%8E%E7%94%BA)",
   "checked_on": "2026-12-25"
  },
  {
@@ -22,6 +23,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +36,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.hyogo-jinjacho.com/data/6314122.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -49,6 +52,7 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.town.hyogo-inami.lg.jp/0000002949.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -61,6 +65,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.hyogo-inami.lg.jp/category/4-10-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -73,6 +78,7 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.town.hyogo-inami.lg.jp/0000007051.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -88,6 +94,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -98,6 +105,7 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -113,10 +121,35 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.hyogo-inami.lg.jp/0000007582.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "28381-010",
+  "url": "https://www.town.hyogo-inami.lg.jp/category/2-23-1-0-0-0-0-0-0-0.html",
+  "source": "inami-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.hyogo-inami.lg.jp/category/2-23-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28381-011",
+  "url": "https://www.town.hyogo-inami.lg.jp/category/4-10-0-0-0-0-0-0-0-0.html",
+  "source": "inami-town",
+  "events": [
+   283810010
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.hyogo-inami.lg.jp/category/4-10-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "28381-012",
   "url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000007/7582/4minami.pdf",
   "source": "inami-town",
   "events": [
@@ -125,16 +158,18 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.hyogo-inami.lg.jp/0000007582.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "28381-011",
+  "id": "28381-013",
   "url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000007/7582/5higasi.pdf",
   "source": "inami-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.town.hyogo-inami.lg.jp/0000007582.html",
   "checked_on": "2026-12-25"
  }
 ]

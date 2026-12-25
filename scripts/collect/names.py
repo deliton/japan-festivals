@@ -27,8 +27,8 @@ def name_of(event: dict, twice: set[str]) -> tuple[str, str | None]:
 
 
 def place_name(name: str) -> str:
-    first, *others = re.split(r"[、,]", name)
-    return f"{first.removesuffix('ほか').strip()}ほか" if others else name
+    first, *others = re.split(r"[、,](?![^（(]*[）)])", name)
+    return f"{first.removesuffix('ほか').strip()}ほか" if others else name.replace("、", "・")
 
 
 def readable(event: dict, hosts: Hosts) -> str | None:

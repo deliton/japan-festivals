@@ -93,9 +93,10 @@ class TownTests(unittest.TestCase):
         self.assertEqual([row["precision"] for row in done.places.values()], ["unknown"])
 
     def test_a_list_of_places_is_named_by_the_first(self):
-        place = {"name_ja": "本町通り、駅前広場", "kind": "venue", "address_ja": None, "town_ja": None}
-        done = self.compiled([festival(name_ja="市まつり", place=place, dates=[held("2026-10-11")])])
-        self.assertEqual([row["name_ja"] for row in done.places.values()], ["本町通りほか"])
+        for name, shown in (("本町通り、駅前広場", "本町通りほか"), ("駅前（東口、西口）", "駅前（東口・西口）")):
+            place = {"name_ja": name, "kind": "venue", "address_ja": None, "town_ja": None}
+            done = self.compiled([festival(name_ja=f"{shown}まつり", place=place, dates=[held("2026-10-11")])])
+            self.assertEqual([row["name_ja"] for row in done.places.values()], [shown])
 
     def test_a_link_knows_its_festivals_and_a_listing_is_no_link(self):
         page = {"kind": "city_events", "status": "ok", "dates": "year", "newest_year": 2026}

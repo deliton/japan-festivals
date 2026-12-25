@@ -15,12 +15,6 @@ struct MapMove: Equatable {
     let target: Target
 }
 
-struct MapContent: Hashable {
-    let revision: Int?
-    let grouping: Int?
-    let language: Language
-}
-
 struct EventMap: UIViewRepresentable {
     @Environment(\.language) private var language
     let grouping: MapGrouping?
@@ -64,7 +58,7 @@ struct EventMap: UIViewRepresentable {
         if map.showsUserLocation != showsUser { map.showsUserLocation = showsUser }
         coordinator.follow(picked, on: map)
         coordinator.show(
-            grouping, as: MapContent(revision: revision, grouping: grouping?.id, language: language), on: map
+            grouping, as: [revision.map(String.init), grouping.map { String($0.id) }, language.rawValue], on: map
         )
         coordinator.show(places, on: map)
         if let move, coordinator.lastMove != move.id {

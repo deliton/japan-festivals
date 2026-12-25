@@ -23,7 +23,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     let report = MapReport()
     var lastMove: UUID?
     private var grouping: MapGrouping?
-    private var content: MapContent?
+    private var content: [String?] = []
     private var levels: [Int: [MapGroup]] = [:]
     private var shown: [String: EventAnnotation] = [:]
     private var placePins: [PlaceAnnotation] = []
@@ -39,7 +39,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         deselectAll(map)
     }
 
-    func show(_ grouping: MapGrouping?, as content: MapContent, on map: MKMapView) {
+    func show(_ grouping: MapGrouping?, as content: [String?], on map: MKMapView) {
         guard content != self.content else { return }
         self.content = content
         self.grouping = grouping

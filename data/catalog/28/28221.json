@@ -968,6 +968,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11628336"
+  },
+  {
+   "id": 282210073,
+   "registry": null,
+   "name_ja": "草山温泉やまもりの湯 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28221",
+   "address_ja": null,
+   "town_ja": "本郷",
+   "town_en": "Hongo",
+   "lat": 35.151829,
+   "lon": 135.252255,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1792,7 +1809,7 @@
    "name_ja": "八柱神社祭",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "祭",
+   "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
@@ -2163,6 +2180,68 @@
    ]
   },
   {
+   "id": 282210027,
+   "place": 282210073,
+   "name_ja": "味覚フェア 楽市楽座",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tambasasayama-city",
+     "url": "https://www.city.tambasasayama.lg.jp/gyoseijoho/shichonoheya/shichonikki/kako/2026/10/31930.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tambasasayama-city",
+     "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0810p2-7.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 282210028,
    "place": 282210025,
    "name_ja": "うまいぜ グウ お酒まつり",
@@ -2178,17 +2257,27 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "SD:-2:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
      "month": 10,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2199,6 +2288,11 @@
     {
      "source": "tambasasayama-city",
      "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0710p4-11.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tambasasayama-city",
+     "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0810p2-7.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2332,7 +2426,7 @@
    "name_ja": "大国寺と丹波茶まつり",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "と丹波茶まつり",
+   "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
    "official_url": "https://tourism.sasayama.jp/daikokuji_tanbacha/",
@@ -2742,8 +2836,8 @@
    "name_ja": "天満神社（尾崎天神） 夏祭り",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "（尾崎天神） 夏祭り",
-   "title_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
    "highlight_ja": null,
    "official_url": null,
    "wikidata": null,

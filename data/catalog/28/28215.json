@@ -562,23 +562,6 @@
    "wikidata": null
   },
   {
-   "id": 282150035,
-   "registry": null,
-   "name_ja": "三木市役所周辺",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "28215",
-   "address_ja": null,
-   "town_ja": "上の丸町",
-   "town_en": "Uenomarucho",
-   "lat": 34.797726,
-   "lon": 134.9894,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 282150036,
    "registry": null,
    "name_ja": "吉川総合公園",
@@ -593,6 +576,23 @@
    "lon": 135.115419,
    "precision": "town",
    "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 282150038,
+   "registry": null,
+   "name_ja": "三木山総合公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "28215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
    "wikidata": null
   }
  ],
@@ -2761,7 +2761,7 @@
   },
   {
    "id": 282150043,
-   "place": 282150035,
+   "place": 282150038,
    "name_ja": "三木金物まつり",
    "name_reading": null,
    "name_en": null,
@@ -2782,7 +2782,7 @@
    "occurrences": [
     {
      "year": 2026,
-     "start": "2026-11-08",
+     "start": "2026-11-07",
      "end": "2026-11-08",
      "month": 11,
      "state": "confirmed",
@@ -2811,6 +2811,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/三木金物まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miki-city",
+     "url": "https://www.city.miki.lg.jp/uploaded/attachment/59144.pdf",
      "checked_on": "2026-12-25"
     }
    ]

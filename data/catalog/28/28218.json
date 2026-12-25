@@ -18,23 +18,6 @@
    "wikidata": null
   },
   {
-   "id": 282180002,
-   "registry": null,
-   "name_ja": "若一神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "28218",
-   "address_ja": null,
-   "town_ja": "阿形町",
-   "town_en": "Agatacho",
-   "lat": 34.848322,
-   "lon": 134.900273,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 282180003,
    "registry": null,
    "name_ja": "住吉神社",
@@ -311,57 +294,6 @@
    ]
   },
   {
-   "id": 282180002,
-   "place": 282180002,
-   "name_ja": "西脇獅子舞（若一神社 秋祭り）",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "regional",
-   "motif": "lion_dance",
-   "rule": "S:10:2",
-   "every_years": 1,
-   "basis": "shrine",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-10",
-     "end": "2027-10-10",
-     "month": 10,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "hyogo-prefecture-site",
-     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/4onosi.pdf",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "ono-navi",
-     "url": "https://ono-navi.jp/spot/1308/",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "ono-city",
-     "url": "https://www.city.ono.hyogo.jp/material/files/group/32/keikakusoan1.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
    "id": 282180003,
    "place": 282180003,
    "name_ja": "住吉神社 例大祭",
@@ -379,7 +311,7 @@
    "motif": "mikoshi",
    "rule": "SD:-1:-1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -387,7 +319,7 @@
      "start": "2027-10-10",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -512,7 +444,7 @@
    "motif": "mikoshi",
    "rule": "S:10:2",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -520,7 +452,7 @@
      "start": "2027-10-10",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -558,7 +490,7 @@
    "motif": "lion_dance",
    "rule": "W:10:-1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -566,7 +498,7 @@
      "start": "2027-10-30",
      "end": "2027-10-31",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -599,7 +531,7 @@
    "motif": "general",
    "rule": "F:1:2:6",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -607,7 +539,7 @@
      "start": "2027-01-02",
      "end": "2027-01-07",
      "month": 1,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

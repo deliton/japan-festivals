@@ -241,7 +241,7 @@
    "motif": "mikoshi",
    "rule": "SATSUN:4:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -374,7 +374,7 @@
    "motif": "fire",
    "rule": "F:1:8:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "two_sources",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -569,7 +569,7 @@
    "motif": "mikoshi",
    "rule": "S:10:2",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -577,7 +577,7 @@
      "start": "2027-10-10",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -661,7 +661,7 @@
    "motif": "mikoshi",
    "rule": "S:10:2",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -669,7 +669,7 @@
      "start": "2027-10-10",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -707,7 +707,7 @@
    "motif": "futon_daiko",
    "rule": "S:10:2",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -715,7 +715,7 @@
      "start": "2027-10-10",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

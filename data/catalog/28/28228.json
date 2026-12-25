@@ -188,7 +188,7 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "SAT:3:1",
+   "rule": "M:3",
    "every_years": 1,
    "basis": "announcement",
    "stability": "announced",
@@ -292,7 +292,7 @@
    "motif": "fireworks",
    "rule": "F:5:3:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "two_sources",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -343,7 +343,7 @@
    "motif": "general",
    "rule": "F:5:3:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "two_sources",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -394,7 +394,7 @@
    "motif": "fire",
    "rule": "F:5:5:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -445,15 +445,15 @@
    "motif": "general",
    "rule": "F:4:29:1",
    "every_years": 1,
-   "basis": "shrine",
-   "stability": "matched_recent_year",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-04-29",
      "end": "2027-04-29",
      "month": 4,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -491,7 +491,7 @@
    "motif": "kagura",
    "rule": "SATSUN:10:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -499,7 +499,7 @@
      "start": "2027-10-02",
      "end": "2027-10-03",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -542,7 +542,7 @@
    "motif": "futon_daiko",
    "rule": "SD:-2:-1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -550,7 +550,7 @@
      "start": "2027-10-09",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

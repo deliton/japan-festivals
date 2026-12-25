@@ -269,7 +269,7 @@
    "motif": "general",
    "rule": "NS:7:15",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -277,7 +277,7 @@
      "start": "2027-07-18",
      "end": "2027-07-18",
      "month": 7,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -356,7 +356,7 @@
    "motif": "general",
    "rule": "F:1:1:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -364,7 +364,7 @@
      "start": "2027-01-01",
      "end": "2027-01-01",
      "month": 1,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -402,7 +402,7 @@
    "motif": "kagura",
    "rule": "SATSUN:10:2",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -410,7 +410,7 @@
      "start": "2027-10-09",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -443,7 +443,7 @@
    "motif": "futon_daiko",
    "rule": "SATSUN:10:2",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -451,7 +451,7 @@
      "start": "2027-10-09",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

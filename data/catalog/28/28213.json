@@ -222,40 +222,6 @@
    "wikidata": "Q135041168"
   },
   {
-   "id": 282130016,
-   "registry": null,
-   "name_ja": "八幡神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "28213",
-   "address_ja": null,
-   "town_ja": "下戸田",
-   "town_en": "Shimotoda",
-   "lat": 34.984817,
-   "lon": 134.982911,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
-   "id": 282130017,
-   "registry": null,
-   "name_ja": "石上神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "28213",
-   "address_ja": null,
-   "town_ja": "板波町",
-   "town_en": "Itabacho",
-   "lat": 34.961508,
-   "lon": 134.96629,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 282130023,
    "registry": null,
    "name_ja": "荘厳寺",
@@ -579,7 +545,7 @@
    "motif": "general",
    "rule": "F:1:4:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -587,7 +553,7 @@
      "start": "2027-01-04",
      "end": "2027-01-04",
      "month": 1,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -789,7 +755,7 @@
    "motif": "general",
    "rule": "F:4:29:1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -797,7 +763,7 @@
      "start": "2027-04-29",
      "end": "2027-04-29",
      "month": 4,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1069,195 +1035,6 @@
     {
      "source": "nishiwaki-tourism",
      "url": "https://www.nishiwaki-kanko.jp/event/",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 282130020,
-   "place": 282130016,
-   "name_ja": "お笑い神事",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "regional",
-   "motif": "general",
-   "rule": "SD:-1:-1",
-   "every_years": 1,
-   "basis": "shrine",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-10",
-     "end": "2027-10-10",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "hyogo-prefecture-site",
-     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/2nisiwakisi.pdf",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/event/",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2019/09/20190930.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2018/09/20180914.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2017/09/20170921.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 282130021,
-   "place": 282130017,
-   "name_ja": "石上神社 なまずおさえ神事",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "なまずおさえ神事",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "regional",
-   "motif": "general",
-   "rule": "SD:-1:-1",
-   "every_years": 1,
-   "basis": "shrine",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-10",
-     "end": "2027-10-10",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "hyogo-prefecture-site",
-     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/2nisiwakisi.pdf",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/event/",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2019/09/20190930.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2018/09/20180914.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2017/09/20170921.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 282130022,
-   "place": 282130013,
-   "name_ja": "兵主神社 秋祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "秋祭り",
-   "title_en": "Autumn Festival",
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "regional",
-   "motif": "futon_daiko",
-   "rule": "W:10:2",
-   "every_years": 1,
-   "basis": "shrine",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-09",
-     "end": "2027-10-10",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2011,
-     "day": "2011-10-09",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "hyogo-prefecture-site",
-     "url": "https://web.pref.hyogo.lg.jp/nhk02/documents/2nisiwakisi.pdf",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/兵主神社_(西脇市)",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2019/09/20190930.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2018/09/20180914.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishiwaki-tourism",
-     "url": "https://www.nishiwaki-kanko.jp/blog/2017/09/20170921.html",
      "checked_on": "2026-12-25"
     }
    ]

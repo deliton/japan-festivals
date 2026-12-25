@@ -170,7 +170,7 @@ it("renders an event with its warning, links and metadata", async () => {
 });
 
 it("leads every other address of a festival to the current one for good", async () => {
-  const others = [`${shioya}`, encodeURIComponent(EN)];
+  const others = [`${shioya}`, encodeURIComponent(EN), encodeURIComponent("塩屋音頭の夕べ-神戸市垂水区")];
   for (const address of others) {
     const answer = await get(`/ja/events/${address}`);
     expect(answer.status, address).toBe(308);

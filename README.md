@@ -98,9 +98,9 @@ The code does not count requests: each function instance would only see its own 
 
 ## Addresses of the pages
 
-`/ja/events/海神社-盆踊り-神戸市垂水区` and `/en/events/watatsumi-shrine-bon-dance-tarumi-kobe`: the name as the page shows it, then the town, in the language of the page. Where the reading of a name is not verified, the English address keeps the Japanese name, because Latin letters would state a reading that nobody checked. Festivals that would share an address get the place, then the street, then a number.
+`/ja/events/海神社-盆踊り-神戸市垂水区` and `/en/events/watatsumi-shrine-bon-dance-tarumi-kobe`: the name of the festival, then the town, in the language of the page. An English page says "Reading not verified" beside a name that nobody checked, and an address cannot say that, so there it keeps the name of the place in Japanese. Festivals that would share an address get the place, then the street, then a number.
 
-An address is stored in `data/addresses/`, not worked out from the name, so correcting a name leaves it alone. `python3 scripts/data/addresses.py --rename 1012` makes a new one and keeps the former in `old`, only ever adding to that list. The number of a festival, an old address and the address of the other language answer with a permanent redirect to the current one. In the code, `eventPath` in `src/lib/site.ts` makes every link.
+An address is stored in `data/addresses/`, not worked out from the name, so correcting a name leaves it alone. `python3 scripts/data/addresses.py --rename 1012` makes a new one and keeps the former in `old`, only ever adding to that list. The number of a festival, an old address and the address of the other language answer with a permanent redirect to the current one. In the code, write links with `eventPath` from `src/lib/site.ts`.
 
 ## Date states
 

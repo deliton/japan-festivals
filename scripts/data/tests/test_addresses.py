@@ -52,9 +52,23 @@ class AddressTests(unittest.TestCase):
             self.one(name_ja="第32回 神戸ルミナリエ", name_en="32nd Kōbe's Luminarie"),
             ("神戸ルミナリエ-神戸市垂水区", "kobes-luminarie-tarumi-kobe"),
         )
-        self.assertEqual(
-            self.one({"municipality": "27141"}, name_ja="堺まつり", name_en="Sakai Matsuri")[1][-6:], "-sakai"
-        )
+        sakai = self.one({"municipality": "27141"}, name_ja="堺まつり", name_en="Sakai Matsuri")
+        self.assertEqual(sakai[1], "sakai-matsuri-sakai")
+
+    def test_only_the_edition_and_its_year_are_cut_from_a_name(self):
+        for name, kept in (
+            ("第 5 回夏まつり", "夏まつり"),
+            ("令和元年度 夏祭り", "夏祭り"),
+            ("神戸まつり2027", "神戸まつり"),
+            ("２０２７年神戸まつり", "神戸まつり"),
+            ("2000本の灯り", "2000本の灯り"),
+            ("鎮座2030年祭", "鎮座2030年祭"),
+            ("第10回目の夏まつり", "第10回目の夏まつり"),
+            ("第52回", "第52回"),
+            ("☆☆", "塩屋神社"),
+        ):
+            self.assertEqual(self.one(name_ja=name)[0], f"{kept}-神戸市垂水区", name)
+        self.assertEqual(self.one(name_ja="八夜祭", name_en="8th Night Festival")[1], "8th-night-festival-tarumi-kobe")
 
     def test_a_shared_name_gets_the_place_then_the_street_then_a_number(self):
         places = [place(number, name_ja=name) for number, name in enumerate(("甲神社", "乙神社", "乙神社"), start=1)]
@@ -90,18 +104,55 @@ class StoredAddressTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, r"addresses\.py --edition full"):
             addresses.attach(catalog, {}, "full")
 
-    def test_an_address_belongs_to_one_festival(self):
-        with tempfile.TemporaryDirectory() as folder:
-            data = Path(folder)
-            town = {"1": {"ja": "a", "en": "b", "old": []}, "2": {"ja": "c", "en": "a", "old": []}}
-            tree.write_json(tree.town_file(data, "addresses", "28108"), town)
-            with self.assertRaisesRegex(ValueError, "two festivals"):
-                addresses.read(data)
-
     def test_the_stored_ones_are_what_the_script_makes_for_new_festivals(self):
         catalog, reference = build_db.load("open", SAMPLE)
         made = addresses.give(catalog, reference["municipalities"], {})
-        self.assertEqual(made, addresses.read(edition("open", SAMPLE).data))
+        stored = addresses.read(edition("open", SAMPLE).data)
+        self.assertEqual(made, {number: item | {"old": []} for number, item in stored.items()})
+
+
+class TwoEditionTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.folders = [Path(folder.name, "open"), Path(folder.name, "private")]
+
+    def hold(self, folder: int, held: dict, *events: dict) -> None:
+        full = {"type": "matsuri", "occurrences": []}
+        town = {"places": [place(event["place"]) for event in events], "events": [event | full for event in events]}
+        tree.write_json(tree.town_file(self.folders[folder], "catalog", "28108"), town)
+        tree.write_json(tree.town_file(self.folders[folder], "addresses", "28108"), held)
+
+    def stored(self, folder: int) -> dict:
+        return tree.read_json(tree.town_file(self.folders[folder], "addresses", "28108"))
+
+    def test_an_address_given_twice_names_the_command_that_repairs_it(self):
+        same = {"ja": "秋祭り-神戸市垂水区", "en": "秋祭り-tarumi-kobe", "old": []}
+        self.hold(0, {"1": same}, event(1, name_ja="秋祭り"))
+        self.hold(1, {"2": same}, event(2, place=2, name_ja="秋祭り"))
+        with self.assertRaisesRegex(ValueError, "1, 2. Run: .*--rename 2"):
+            addresses.read(*self.folders)
+        addresses.rename_one(self.folders, TOWNS, "2")
+        self.assertEqual(
+            self.stored(1)["2"],
+            {"ja": "秋祭り-塩屋神社-神戸市垂水区", "en": "秋祭り-shioya-shrine-tarumi-kobe", "old": []},
+        )
+        self.assertEqual(addresses.read(*self.folders)["1"], same)
+
+    def test_a_festival_that_moved_to_the_open_edition_keeps_both_addresses(self):
+        self.hold(0, {"1": {"ja": "新", "en": "new", "old": ["旧"]}}, event(1, name_ja="新"))
+        self.hold(1, {"1": {"ja": "前", "en": "new", "old": []}})
+        self.assertEqual(addresses.read(*self.folders)["1"], {"ja": "新", "en": "new", "old": ["旧", "前"]})
+
+    def test_a_private_name_never_reaches_the_open_folder(self):
+        self.hold(0, {}, event(1, name_ja="公開"))
+        self.hold(1, {}, event(1, name_ja="非公開"))
+        addresses.give_all(self.folders, TOWNS)
+        self.assertEqual(self.stored(0)["1"]["ja"], "公開-神戸市垂水区")
+
+    def test_an_address_that_no_page_can_answer_stops_the_build(self):
+        with self.assertRaisesRegex(ValueError, "Kobe-Luminarie"):
+            addresses.refuse_broken({"1": {"ja": "a", "en": "Kobe-Luminarie", "old": []}})
 
 
 if __name__ == "__main__":

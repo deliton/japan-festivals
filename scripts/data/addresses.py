@@ -16,7 +16,9 @@ LATIN_MARKS = re.compile(r"[\u0300-\u036f]")
 APOSTROPHES = re.compile(r"['\u2019\u02bc]")
 OTHER = re.compile(r"[\W_]+")
 WARD = re.compile(r"-ku\b")
-EDITION = re.compile(r"第[\d一二三四五六七八九十百]+回|(?:令和|平成)\d+年度?|\b(?:19|20)\d\d年?|\b\d+(?:st|nd|rd|th)\b")
+NUMBER = r"\s*(?:\d+|[元〇一二三四五六七八九十百]+)\s*"
+EDITION = re.compile(rf"第{NUMBER}回(?!目)|(?:令和|平成){NUMBER}年度?|(?<!\d)20[2-4]\d(?:\s*年度?(?!祭)|(?=\s|$))")
+ORDINAL = re.compile(r"^\d+(?:st|nd|rd|th)\s+")
 
 
 def slug(*parts: str | None) -> str:
@@ -48,8 +50,16 @@ def town_name(town: dict, lang: str) -> str:
     return " ".join(dict.fromkeys(WARD.sub("", town["name_en"]).split(", "))) if lang == "en" else town["name_ja"]
 
 
+def lasting_name(event: dict, place: dict, lang: str) -> str:
+    whole = unicodedata.normalize("NFKC", event_name(event, place, lang))
+    name = EDITION.sub("", whole)
+    if EDITION.search(event["name_ja"]):
+        name = ORDINAL.sub("", name)
+    return next((words for words in (name, whole) if slug(words)), place_name(event, place, lang))
+
+
 def candidates(event: dict, place: dict, town: dict, lang: str) -> Iterator[str]:
-    name = EDITION.sub("", event_name(event, place, lang))
+    name = lasting_name(event, place, lang)
     where = town_name(town, lang)
     held_at = "" if slug(place_name(event, place, lang)) in slug(name) else place_name(event, place, lang)
     yield slug(name, where)
@@ -87,21 +97,50 @@ def rename(catalog: dict, municipalities: list[dict], held: dict[str, dict], num
     others = {key: value for key, value in held.items() if key != number}
     event = [event for event in catalog["events"] if str(event["id"]) == number]
     after = give({"places": catalog["places"], "events": event}, municipalities, others)[number]
-    left = [before[lang] for lang in LANGS if before[lang] != after[lang] and before[lang] not in before["old"]]
-    return after | {"old": [*before["old"], *dict.fromkeys(left)]}
+    return after | {"old": with_old(before["old"], before, {after["ja"], after["en"]} | taken(others))}
 
 
-def read(*folders: Path) -> dict[str, dict]:
+def with_old(old: list[str], left: dict, not_these: set[str]) -> list[str]:
+    values = dict.fromkeys((left["ja"], left["en"], *left["old"]))
+    return [*old, *(value for value in values if value not in not_these and value not in old)]
+
+
+def load_folder(data: Path) -> dict[str, dict]:
     held: dict[str, dict] = {}
-    for path in (path for data in folders for path in tree.town_files(data, "addresses")):
+    for path in tree.town_files(data, "addresses"):
         town = tree.read_json(path)
         if twice := sorted(held.keys() & town.keys()):
             raise ValueError(f"a festival has its address in two files: {twice[:5]}")
         held |= town
-    values = [value for item in held.values() for value in {item["ja"], item["en"], *item["old"]}]
-    if len(values) != len(set(values)):
-        repeated = sorted({value for value in values if values.count(value) > 1})
-        raise ValueError(f"an address belongs to two festivals: {repeated[:5]}")
+    return held
+
+
+def load(*folders: Path) -> dict[str, dict]:
+    held: dict[str, dict] = {}
+    for data in folders:
+        for number, item in load_folder(data).items():
+            first = held.setdefault(number, item)
+            if first is not item:
+                held[number] = first | {"old": with_old(first["old"], item, {first["ja"], first["en"]})}
+    return held
+
+
+def refuse_broken(held: dict[str, dict]) -> None:
+    owners: dict[str, list[str]] = {}
+    for number, item in held.items():
+        for value in {item["ja"], item["en"], *item["old"]}:
+            if value != slug(value):
+                raise ValueError(f"{number} has an address that no page can answer: {value}")
+            owners.setdefault(value, []).append(number)
+    for value, numbers in owners.items():
+        if len(numbers) > 1:
+            command = f"python3 scripts/data/addresses.py --rename {numbers[-1]}"
+            raise ValueError(f"{value} belongs to two festivals: {', '.join(numbers)}. Run: {command}")
+
+
+def read(*folders: Path) -> dict[str, dict]:
+    held = load(*folders)
+    refuse_broken(held)
     return held
 
 
@@ -132,7 +171,35 @@ def save(data: Path, catalog: dict, given: dict[str, dict]) -> None:
 
 def home_of(folders: list[Path], number: str) -> tuple[Path, str]:
     paths = ((data, path) for data in folders for path in tree.town_files(data, "addresses"))
-    return next((data, path.stem) for data, path in paths if number in tree.read_json(path))
+    found = next(((data, path.stem) for data, path in paths if number in tree.read_json(path)), None)
+    if not found:
+        raise SystemExit(f"error: {number} has no address yet")
+    return found
+
+
+def visible_from(folders: list[Path], data: Path) -> dict:
+    return tree.read_tree(*folders[: folders.index(data) + 1])
+
+
+def rename_one(folders: list[Path], municipalities: list[dict], number: str) -> None:
+    data, code = home_of(folders, number)
+    held = load(*folders)
+    held[number] = rename(visible_from(folders, data), municipalities, held, number)
+    refuse_broken(held)
+    write(data, code, {number: held[number]})
+    print(f"{number}: {held[number]['ja']}, {held[number]['en']}")
+
+
+def give_all(folders: list[Path], municipalities: list[dict]) -> None:
+    held = read(*folders)
+    for data in folders:
+        mine = {event["id"] for event in tree.read_rows(data)["events"]}
+        catalog = visible_from(folders, data)
+        catalog["events"] = [event for event in catalog["events"] if event["id"] in mine]
+        given = give(catalog, municipalities, held)
+        save(data, catalog, given)
+        held |= given
+        print(f"{len(given)} new addresses in {data}")
 
 
 def main() -> None:
@@ -142,21 +209,11 @@ def main() -> None:
     parser.add_argument("--rename", metavar="ID")
     options = parser.parse_args()
     folders = list(dict.fromkeys((edition("open", options.root).data, edition(options.edition, options.root).data)))
-    catalog = tree.read_tree(*folders)
     municipalities = tree.read_json(folders[0] / "municipalities.json")
-    held = read(*folders)
     if options.rename:
-        changed = rename(catalog, municipalities, held, options.rename)
-        write(*home_of(folders, options.rename), {options.rename: changed})
-        print(f"{options.rename}: {changed['ja']}, {changed['en']}")
-        return
-    for data in folders:
-        mine = {event["id"] for event in tree.read_rows(data)["events"]}
-        part = {"places": catalog["places"], "events": [event for event in catalog["events"] if event["id"] in mine]}
-        given = give(part, municipalities, held)
-        save(data, part, given)
-        held |= given
-        print(f"{len(given)} new addresses in {data}")
+        rename_one(folders, municipalities, options.rename)
+    else:
+        give_all(folders, municipalities)
 
 
 if __name__ == "__main__":

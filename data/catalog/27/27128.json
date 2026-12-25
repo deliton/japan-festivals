@@ -9,8 +9,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "大阪城",
+   "town_en": "Osakajo",
    "lat": 34.684167,
    "lon": 135.526944,
    "precision": "point",
@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "久太郎町四丁目",
+   "town_en": "Kyutaromachi 4",
    "lat": 34.680936,
    "lon": 135.49877,
    "precision": "point",
@@ -43,8 +43,8 @@
    "kind": "temple",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "高津一丁目",
+   "town_en": "Kozu 1",
    "lat": 34.667139,
    "lon": 135.513611,
    "precision": "point",
@@ -60,8 +60,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "西心斎橋二丁目",
+   "town_en": "Nishishinsaibashi 2",
    "lat": 34.671417,
    "lon": 135.499278,
    "precision": "point",
@@ -77,8 +77,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "平野町四丁目",
+   "town_en": "Hiranomachi 4",
    "lat": 34.687417,
    "lon": 135.499167,
    "precision": "point",
@@ -145,8 +145,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "道修町二丁目",
+   "town_en": "Doshomachi 2",
    "lat": 34.688611,
    "lon": 135.505972,
    "precision": "point",
@@ -162,8 +162,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "南久宝寺町四丁目",
+   "town_en": "Minamikyuhojimachi 4",
    "lat": 34.678972,
    "lon": 135.499556,
    "precision": "point",
@@ -179,8 +179,8 @@
    "kind": "shrine",
    "municipality": "27128",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "高津一丁目",
+   "town_en": "Kozu 1",
    "lat": 34.668861,
    "lon": 135.513861,
    "precision": "point",
@@ -219,23 +219,6 @@
    "lon": 135.527473,
    "precision": "town",
    "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
-   "id": 271280026,
-   "registry": null,
-   "name_ja": "会場不明",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "27128",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
    "wikidata": null
   },
   {
@@ -476,98 +459,6 @@
     {
      "source": "osaka-chushin",
      "url": "https://osaka-chushin.jp/event/64605",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 271280003,
-   "place": 271280026,
-   "name_ja": "令和OSAKA天の川伝説",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "regional",
-   "motif": "tanabata",
-   "rule": "F:7:7",
-   "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-07-07",
-     "end": "2027-07-07",
-     "month": 7,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "osaka-chushin",
-     "url": "https://osaka-chushin.jp/event/64605",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "osaka-chushin",
-     "url": "https://osaka-chushin.jp/event/62339",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 271280004,
-   "place": 271280026,
-   "name_ja": "大阪ミナミ夏祭り＆にぎわいスクエア",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "regional",
-   "motif": "summer_night",
-   "rule": "SATSUN:7:2",
-   "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-07-10",
-     "end": "2027-07-11",
-     "month": 7,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "osaka-chushin",
-     "url": "https://osaka-chushin.jp/event/64605",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "osaka-chushin",
-     "url": "https://osaka-chushin.jp/event/62339",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1041,47 +932,6 @@
     {
      "source": "uemachiweb",
      "url": "https://uemachiweb.com/news/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%89%EF%BC%98%E6%9C%88%E9%96%8B%E5%82%AC%E3%80%8C%E7%9B%86%E8%B8%8A%E3%82%8A%E3%83%BB%E5%A4%8F%E7%A5%AD%E3%82%8A/",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 271280013,
-   "place": 271280026,
-   "name_ja": "高津わいわい祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "summer_night",
-   "rule": "M:8",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "osaka-chushin",
-     "url": "https://osaka-chushin.jp/event/64605",
      "checked_on": "2026-12-25"
     }
    ]

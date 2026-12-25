@@ -4,18 +4,18 @@
    "id": 273830001,
    "registry": null,
    "name_ja": "建水分神社",
-   "name_reading": "たけみくまりじんじゃ",
-   "name_en": "Takemikumari Shrine",
+   "name_reading": null,
+   "name_en": null,
    "kind": "shrine",
    "municipality": "27383",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字水分",
    "town_en": null,
-   "lat": 34.46028,
-   "lon": 135.631691,
-   "precision": "point",
-   "position_source": "wikidata",
-   "wikidata": "Q11486674"
+   "lat": 34.447798,
+   "lon": 135.651934,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   },
   {
    "id": 273830002,
@@ -26,7 +26,7 @@
    "kind": "shrine",
    "municipality": "27383",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字千早",
    "town_en": null,
    "lat": 34.416917,
    "lon": 135.648667,
@@ -52,23 +52,6 @@
    "wikidata": null
   },
   {
-   "id": 273830004,
-   "registry": null,
-   "name_ja": "中津神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "27383",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 273830006,
    "registry": null,
    "name_ja": "千早小吹台小学校運動場",
@@ -77,29 +60,12 @@
    "kind": "venue",
    "municipality": "27383",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字小吹",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
-   "id": 273830011,
-   "registry": null,
-   "name_ja": "くすのきホール駐車場",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "27383",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.437739,
+   "lon": 135.611804,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -326,73 +292,6 @@
    ]
   },
   {
-   "id": 273830005,
-   "place": 273830004,
-   "name_ja": "中津神社 秋祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "秋祭り",
-   "title_en": "Autumn Festival",
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "lion_dance",
-   "rule": "M:10",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
-   "occurrences": [
-    {
-     "year": 2026,
-     "start": "2026-10-16",
-     "end": "2026-10-18",
-     "month": 10,
-     "state": "confirmed",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    },
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 10,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [
-    {
-     "year": 2023,
-     "day": "2023-10-21",
-     "state": "held"
-    },
-    {
-     "year": 2026,
-     "day": "2026-10-16",
-     "state": "held"
-    }
-   ],
-   "sources": [
-    {
-     "source": "chihayaakasaka-village",
-     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1327.pdf",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "chihayaakasaka-village",
-     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/202312.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
    "id": 273830007,
    "place": 273830006,
    "name_ja": "小吹台夏祭り",
@@ -434,13 +333,7 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [
-    {
-     "year": 2026,
-     "day": "2026-08-15",
-     "state": "held"
-    }
-   ],
+   "past": [],
    "sources": [
     {
      "source": "chihayaakasaka-village",
@@ -455,57 +348,6 @@
     {
      "source": "chihayaakasaka-village",
      "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/9271.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 273830012,
-   "place": 273830011,
-   "name_ja": "千早赤阪村 村制施行70周年記念地車曳行",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "city",
-   "scale": "neighbourhood",
-   "motif": "danjiri",
-   "rule": "M:11",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2026,
-     "start": "2026-11-22",
-     "end": "2026-11-22",
-     "month": 11,
-     "state": "confirmed",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    },
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 11,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "chihayaakasaka-village",
-     "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1327.pdf",
      "checked_on": "2026-12-25"
     }
    ]

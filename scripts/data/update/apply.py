@@ -116,7 +116,7 @@ def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: O
         "url": item["url"],
         "before": dict(edition),
         "seen": [list(span) for span in sorted(spans_of(seen))],
-        "digests": sorted(row["digest"] for row in seen),
+        "pages": {row["url"]: row["digest"] for row in seen},
     }
     reason = doubt(event, edition, seen, today)
     if reason:

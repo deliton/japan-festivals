@@ -60,14 +60,18 @@ def rest_of_sheet(lines: list[Line], at: int) -> list[Line]:
     return rest[: next(ends, len(rest))]
 
 
-def passage(lines: list[Line], at: int) -> list[Line]:
+def opens_row(line: Line, spots: list[tuple[int, int]]) -> bool:
+    return line.level == 0 and " | " not in line.text[: spots[0][0]]
+
+
+def passage(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Line]:
     own = lines[at]
     if own.kind == "heading":
         return [own, *below(lines, at)]
     if NAMED.match(own.text) or (at and NAMED.fullmatch(lines[at - 1].text)):
         return [own, *rest_of_sheet(lines, at)]
     if own.kind == "row":
-        return [own, *takewhile(goes_on, lines[at + 1 :])]
+        return [own, *(takewhile(goes_on, lines[at + 1 :]) if opens_row(own, spots) else [])]
     following = lines[at + 1 : at + 2]
     if own.kind not in ALONE and following and following[0].kind == "text" and says_when(following[0].text):
         return [own, *following]
@@ -102,7 +106,8 @@ def found_in(lines: list[Line], on_page: set[int], today: date) -> Found:
 
 
 def dates_of(part: list[Line], on_page: set[int], today: date) -> Found:
-    own = found_in([line for line in part if line == part[0] or goes_on(line)], on_page, today)
+    is_one_row = part[0].kind == "row" and all(goes_on(line) for line in part[1:])
+    own = found_in(part if is_one_row else part[:1], on_page, today)
     if own.spans or own.unsure:
         return own
     labelled = found_in(when_lines(part), on_page, today)
@@ -156,7 +161,7 @@ def is_about_another(line: Line) -> bool:
 
 def said(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> list[str]:
     in_list = all(lines[at].kind in ALONE for at in blocks)
-    ours = [line for at in blocks for line in passage(lines, at)]
+    ours = [line for at, spots in blocks.items() for line in passage(lines, at, spots)]
     heard = [line for line in lines if line in ours or not (in_list and is_about_another(line))]
     return [line.text for line in heard if says_something(line.text, year)]
 
@@ -170,7 +175,7 @@ def read(lines: list[Line], keys: list[str], year: int, today: date) -> Reading:
     if not blocks:
         return Reading("not_found", reason="name")
     on_page, found = years_of(lines), Found()
-    parts = [passage(lines, at) for at in blocks]
+    parts = [passage(lines, at, spots) for at, spots in blocks.items()]
     for at, part in zip(blocks, parts, strict=True):
         found.add(dates_of(part, on_page, today))
         found.unsure = found.unsure or date_above(lines, at, on_page, today)

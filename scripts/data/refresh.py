@@ -46,27 +46,33 @@ def checked_days(calendar: Calendar, today: date) -> dict[int, str]:
     return {number: edition_now["checked_on"] for number, edition_now in editions.items() if edition_now}
 
 
-def doubt_key(item: dict) -> str:
-    return json.dumps([item["url"], item["before"]["year"], item["seen"], item["digests"]])
+def is_known(doubt: dict, item: dict) -> bool:
+    same_year = doubt.get("year") == item["before"]["year"]
+    return same_year and item["pages"].items() <= doubt["pages"].items()
 
 
 def answered_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, str]) -> list[int]:
-    known = {item["event"]: doubts.get(str(item["event"]), {}) for item in items}
+    known = [(item["event"], doubts.get(str(item["event"]), {}), item) for item in items]
     return [
-        item["event"]
-        for item in items
-        if known[item["event"]].get("key") == doubt_key(item)
-        and checked.get(item["event"], "") >= known[item["event"]]["since"]
+        number for number, doubt, item in known if is_known(doubt, item) and checked.get(number, "") >= doubt["since"]
     ]
 
 
 def kept_doubts(doubts: dict[str, dict], items: list[dict], today: str) -> dict[str, dict]:
     asked = {}
     for item in items:
-        before = doubts.get(str(item["event"]), {})
-        same = before.get("key") == doubt_key(item)
-        asked[str(item["event"])] = before if same else {"key": doubt_key(item), "since": today}
+        number, year = str(item["event"]), item["before"]["year"]
+        before = doubts.get(number, {})
+        earlier = before["pages"] if before.get("year") == year else {}
+        asked[number] = (
+            before if is_known(before, item) else {"year": year, "pages": earlier | item["pages"], "since": today}
+        )
     return doubts | asked
+
+
+def without_date(given: list[dict]) -> list[int]:
+    told = {item["event"] for item in given if item["status"] != "not_found" or item["reason"] == "unproven"}
+    return sorted({item["event"] for item in given} - told)
 
 
 def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
@@ -84,7 +90,7 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "held": outcome.held,
         "quiet": outcome.quiet,
         "failed": guards.failed_urls(given["observations"]),
-        "nothing": sorted({item["event"] for item in open_ones if item["reason"] in {"name", "date", "other_year"}}),
+        "nothing": without_date(open_ones),
         "unproven": sorted({item["event"] for item in open_ones if item["reason"] == "unproven"}),
         "without_address": given["without_address"],
         "waiting": given["waiting"],
@@ -106,15 +112,13 @@ def look_command(
     given = look(calendar, sources, pages, today, everything=options.edition == "full") | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     items = told(report)
-    broken = {item["event"] for item in given["observations"] if item["status"] == "failed"}
-    whole = [item for item in items if item["event"] not in broken]
     quiet = {str(number) for number in report["quiet"]}
     kept = tree.read_json(options.cache / DOUBTS, {})
     doubts = {number: doubt for number, doubt in kept.items() if number not in quiet}
     answered = answered_doubts(doubts, items, checked_days(Calendar(calendar.data), today))
     looked = given["looked"] | {str(number): given["today"] for number in [*quiet, *answered]}
     tree.write_json(options.cache / LOOKED, looked)
-    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, whole, given["today"]))
+    tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, given["today"]))
     tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 

@@ -63,6 +63,8 @@ class NoticeTests(unittest.TestCase):
             "台風接近時の安全を考え中止とします",
             "荒天の場合を考慮し、中止とさせていただきます",
             "荒天中止を決定しました",
+            "警備員不足を背景に、開催日を変更します",
+            "特色ある祭りとするため会場を変更します",
         ):
             self.assertEqual(reading(f"{PORT}<p>{text}</p>")[0], "unclear", text)
 

@@ -100,6 +100,15 @@ class DoubtTests(RefreshCase):
         self.site.pages["/other"] = doubtful
         self.assertEqual(self.held("2027-07-12"), {})
 
+    def test_a_page_that_always_fails_does_not_repeat_the_question(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.listed("/gone", TAISHOSUJI)
+        self.site.pages["/summer"] = "<h1>大正筋縁日</h1><p>2027年7月24日(土)</p><p>中止を検討中</p>"
+        self.assertEqual(self.held("2027-07-05"), {TAISHOSUJI: "cancelled"})
+        self.look_at(TAISHOSUJI, "2027-07-06")
+        self.assertEqual(self.held("2027-07-12"), {})
+        self.assertEqual(self.held("2027-07-19"), {})
+
     def test_a_date_without_a_proven_year_is_told(self):
         self.listed("/summer", TAISHOSUJI)
         self.site.pages["/summer"] = "<h1>大正筋縁日</h1><p>7月31日</p>"

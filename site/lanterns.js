@@ -43,10 +43,10 @@ window.Lanterns=function(cv,o={}){
   const gl=x.createRadialGradient(px,py,0,px,py,R*1.25);gl.addColorStop(0,`rgba(${rgb},${.3*Math.exp(-age*1.3)+.05*fade})`);gl.addColorStop(1,`rgba(${rgb},0)`);x.fillStyle=gl;x.fillRect(px-R*1.3,py-R*1.3,R*2.6,R*2.6);
   for(let ring=0;ring<3;ring++){const n=[46,30,16][ring],k=[1,.68,.36][ring],c=ring===2?'255,248,230':rgb;
    for(let i=0;i<n;i++){const A=(i+rnd(seed+ring,i)*.55)/n*6.283,v=R*k*(.9+.16*rnd(i,seed+ring*7));
-    for(let j=0;j<9;j++){const q=age-j*.055*(1+age*.5);if(q<=0)break;const d=v*ease(q*.62),X=px+Math.cos(A)*d,Y=py+Math.sin(A)*d+fall(q),tw=j===0?1:(.75*(1-j/9)),fl=age>1.5?.55+.45*Math.sin(age*26+i*9+j):1;
-     x.fillStyle=`rgba(${j===0&&age<1.4?'255,250,235':c},${fade*tw*fl})`;x.beginPath();x.arc(X,Y,Math.max(.7,R*.0105*(1-j*.07)*(j===0?1.25:1)),0,7);x.fill()}}}}
+    for(let j=0;j<15;j++){const q=age-j*.05*(1+age*.5);if(q<=0)break;const d=v*ease(q*.62),X=px+Math.cos(A)*d,Y=py+Math.sin(A)*d+fall(q),tw=j===0?1:(.75*(1-j/15)),fl=age>1.5?.55+.45*Math.sin(age*26+i*9+j):1;
+     x.fillStyle=`rgba(${j===0&&age<.55?'255,250,235':c},${fade*tw*fl})`;x.beginPath();x.arc(X,Y,Math.max(.7,R*.0105*(1-j*.045)*(j===0?1.25:1)),0,7);x.fill()}}}}
  function sky(t){x.save();x.globalCompositeOperation='lighter';SKY.forEach(([a,b,r,c,d],i)=>{const P=5.4,u=t+3.4-d,n=Math.floor(u/P);boom(W*(a+(rnd(i,n)-.5)*.05),H*b,Math.min(W*.42,H*r*.95),c,u-n*P-.9,i*17+n)});x.restore()}
- function frame(now){const t=(still?+(Q.get('st')||6):(now-born)/1000);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
+ function frame(now){const t=(still?+(Q.get('st')||4.5):(now-born)/1000);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
   if(dark){const g=x.createRadialGradient(W/2,H*(o.vy||.6),0,W/2,H*(o.vy||.6),W*.42);g.addColorStop(0,'rgba(255,140,60,.34)');g.addColorStop(.4,'rgba(220,80,50,.12)');g.addColorStop(1,'rgba(200,60,60,0)');x.save();x.translate(0,H*(o.vy||.6)*.5);x.scale(1,.5);x.fillStyle=g;x.fillRect(0,-H,W,H*4);x.restore()}
   if(fire)sky(t)
   const z0=3.6,s0=Math.min(W/6.9,H*.3),f=s0*z0,vy=H*(o.vy||.6),top=-(vy-H*(o.top||.15))/s0,cx=W*(o.cx||.5),gap=1.12;

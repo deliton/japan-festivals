@@ -14,12 +14,12 @@ enum FestivalStage {
         Show(
             stage: stage,
             opening: [
-                Launch(.kiku, opens: 1.75, at: Spot(104, 166, 70), floor: 292, seed: 7, colours: .coral),
-                Launch(.botan, opens: 2.7, at: Spot(288, 156, 58), floor: 280, seed: 19, colours: .sky),
-                Launch(.senrin, opens: 3.35, at: Spot(208, 196, 34), floor: 262, seed: 23, colours: .gold),
-                Launch(.yanagi, opens: 6.1, at: Spot(296, 138, 68), floor: 280, seed: 31, colours: .willow),
-                Launch(.kiku, opens: 7.3, at: Spot(76, 150, 46), floor: 292, seed: 37, colours: .pink),
-                Launch(.kitsune, opens: 10.4, at: Spot(200, 166, 56), floor: 262, seed: 43, colours: .coral),
+                Launch(Recipe(.kiku, .coral, seed: 7), opens: 1.75, at: Spot(104, 166, 70), floor: 292),
+                Launch(Recipe(.botan, .sky, seed: 19), opens: 2.7, at: Spot(288, 156, 58), floor: 280),
+                Launch(Recipe(.senrin, .gold, seed: 23), opens: 3.35, at: Spot(208, 196, 34), floor: 262),
+                Launch(Recipe(.yanagi, .willow, seed: 31), opens: 6.1, at: Spot(296, 138, 68), floor: 280),
+                Launch(Recipe(.kiku, .pink, seed: 37), opens: 7.3, at: Spot(76, 150, 46), floor: 292),
+                Launch(Recipe(.kitsune, .coral, seed: 43), opens: 10.4, at: Spot(200, 166, 56), floor: 262),
             ],
             loopStart: 13
         )
@@ -27,8 +27,8 @@ enum FestivalStage {
 
     static let stillTime = 20.0
     static let still = [
-        Launch(.kiku, opens: stillTime - 0.72, at: Spot(104, 166, 64), floor: 292, seed: 7, colours: .coral),
-        Launch(.botan, opens: stillTime - 0.42, at: Spot(288, 156, 54), floor: 280, seed: 19, colours: .sky),
-        Launch(.kiku, opens: stillTime - 0.6, at: Spot(208, 204, 30), floor: 262, seed: 23, colours: .gold),
+        Launch(Recipe(.kiku, .coral, seed: 7), opens: stillTime - 0.72, at: Spot(104, 166, 64), floor: 292),
+        Launch(Recipe(.botan, .sky, seed: 19), opens: stillTime - 0.42, at: Spot(288, 156, 54), floor: 280),
+        Launch(Recipe(.kiku, .gold, seed: 23), opens: stillTime - 0.6, at: Spot(208, 204, 30), floor: 262),
     ]
 }

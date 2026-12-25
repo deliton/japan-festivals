@@ -158,8 +158,8 @@ final class OnboardingModel {
         let spot = Spot(TownState.sky.x, TownState.sky.y, 27)
         _ = town.add(
             Launch(
-                .kiku, opens: now + TownState.spark + 0.95, at: spot, floor: TownState.floor,
-                seed: Int(now * 60), colours: colours[index]
+                Recipe(.kiku, colours[index], seed: Int(now * 60)), opens: now + TownState.spark + 0.95,
+                at: spot, floor: TownState.floor
             )
         )
     }
@@ -174,8 +174,9 @@ extension OnboardingModel {
         let colours: [ShellColours] = [.coral, .sky, .gold]
         let pick = Int(now * 7)
         var launch = Launch(
-            kinds[pick % kinds.count], opens: now + 1, at: Spot(point.x, point.y, hasCrossed ? 20 : 46),
-            floor: hasCrossed ? TownState.floor : FestivalStage.stage.floor, seed: pick, colours: colours[pick % 3]
+            Recipe(kinds[pick % kinds.count], colours[pick % 3], seed: pick), opens: now + 1,
+            at: Spot(point.x, point.y, hasCrossed ? 20 : 46),
+            floor: hasCrossed ? TownState.floor : FestivalStage.stage.floor
         )
         launch.start = now
         launch.rise = 0.92

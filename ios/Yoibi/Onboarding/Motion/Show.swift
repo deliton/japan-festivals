@@ -57,6 +57,6 @@ struct Show: Sendable {
             place.centre.y + (Motion.hash(seed, 6) - 0.5) * 18,
             place.radius * (0.84 + 0.3 * Motion.hash(seed, 3)) * (kind == .yanagi ? 1.12 : 1)
         )
-        return Launch(kind, opens: opens, at: spot, floor: stage.floor, seed: seed, colours: colours)
+        return Launch(Recipe(kind, colours, seed: seed), opens: opens, at: spot, floor: stage.floor)
     }
 }

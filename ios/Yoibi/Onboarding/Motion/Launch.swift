@@ -16,6 +16,18 @@ struct ShellColours: Sendable {
     static let willow = Self(outer: .gold, core: .gold)
 }
 
+struct Recipe: Sendable {
+    let kind: ShellKind
+    let colours: ShellColours
+    let seed: Int
+
+    init(_ kind: ShellKind, _ colours: ShellColours, seed: Int) {
+        self.kind = kind
+        self.colours = colours
+        self.seed = seed
+    }
+}
+
 struct Launch: Sendable {
     static let pause = 0.08
 
@@ -31,15 +43,15 @@ struct Launch: Sendable {
     var isHanded = false
     let shell: Shell
 
-    init(_ kind: ShellKind, opens: Double, at spot: Spot, floor: Double, seed: Int, colours: ShellColours) {
-        self.kind = kind
+    init(_ recipe: Recipe, opens: Double, at spot: Spot, floor: Double) {
+        kind = recipe.kind
+        seed = recipe.seed
+        colours = recipe.colours
         centre = spot.centre
         radius = spot.radius
         rise = 0.75 + 0.5 * min(1, (floor - spot.centre.y) / 170)
         start = opens - rise - Self.pause
         origin = CGPoint(x: spot.centre.x + (Motion.hash(seed, 4) - 0.5) * 14, y: floor)
-        self.seed = seed
-        self.colours = colours
         hasCompanions = kind == .yanagi
         shell = ShellFactory(radius: spot.radius, seed: seed, colours: colours).make(kind)
     }

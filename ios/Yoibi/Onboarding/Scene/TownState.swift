@@ -33,7 +33,7 @@ struct TownState {
 
     static func show(arrival: Double, origin: CGPoint) -> Show {
         var first = Launch(
-            .kiku, opens: arrival, at: Spot(sky.x, sky.y, 25), floor: floor, seed: 3, colours: .coral
+            Recipe(.kiku, .coral, seed: 3), opens: arrival, at: Spot(sky.x, sky.y, 25), floor: floor
         )
         first.origin = origin
         first.rise = 1.02
@@ -44,8 +44,8 @@ struct TownState {
 
     static let stillTime = 20.0
     static let still = [
-        Launch(.kiku, opens: stillTime - 0.62, at: Spot(sky.x, sky.y, 25), floor: floor, seed: 3, colours: .coral),
-        Launch(.botan, opens: stillTime - 0.42, at: Spot(282, 22, 14), floor: floor, seed: 5, colours: .sky),
+        Launch(Recipe(.kiku, .coral, seed: 3), opens: stillTime - 0.62, at: Spot(sky.x, sky.y, 25), floor: floor),
+        Launch(Recipe(.botan, .sky, seed: 5), opens: stillTime - 0.42, at: Spot(282, 22, 14), floor: floor),
     ]
 
     private static func quiet(after arrival: Double) -> [Launch] {
@@ -58,9 +58,10 @@ struct TownState {
                 (isLeft ? 26 : 34) + (Motion.hash(seed, 3) - 0.5) * 8,
                 isLeft ? 15 : 23
             )
+            let colours: ShellColours = index % 4 == 2 ? .willow : isLeft ? .sky : .coral
             return Launch(
-                kinds[index % 4], opens: arrival + 4.6 + Double(index) * 5.2 + Motion.hash(seed, 1) * 1.6,
-                at: spot, floor: floor, seed: seed, colours: index % 4 == 2 ? .willow : isLeft ? .sky : .coral
+                Recipe(kinds[index % 4], colours, seed: seed),
+                opens: arrival + 4.6 + Double(index) * 5.2 + Motion.hash(seed, 1) * 1.6, at: spot, floor: floor
             )
         }
     }

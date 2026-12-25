@@ -50,7 +50,7 @@ struct AnnotationLook {
     private func dress(_ view: MKAnnotationView, _ annotation: EventAnnotation, isSelected: Bool) {
         let group = annotation.group
         view.clusteringIdentifier = group.isPlatinum ? "platinum" : "event"
-        view.displayPriority = group.isPlatinum ? .required : .defaultHigh
+        view.displayPriority = .required
         guard annotation.isSpot, let first = group.events.first else { return dressCluster(view, group.events) }
         var style = PinStyle(first, among: group.events)
         style.isSelected = isSelected
@@ -69,7 +69,7 @@ struct AnnotationLook {
             )
         )
         view.centerOffset = isPlatinum ? CGPoint(x: 0, y: -2) : .zero
-        view.displayPriority = isPlatinum ? .required : .defaultHigh
+        view.displayPriority = .required
         view.zPriority = isPlatinum ? .defaultSelected : .defaultUnselected
         view.accessibilityLabel = label(events)
     }

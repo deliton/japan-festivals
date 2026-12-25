@@ -71,7 +71,7 @@ struct RemoveAdsPage: View {
         VStack(spacing: 24) {
             Image("festival-night").resizable().scaledToFit().clipShape(.rect(cornerRadius: 24))
                 .accessibilityLabel(language("花火の夜の祭り屋台と提灯", "A festival float and lanterns on a fireworks night"))
-            Text(language("広告は表示されません。ありがとうございます。", "No more ads. Thank you.")).font(.zenBlack(20))
+            Text(language("広告は表示されません。\nありがとうございます。", "No more ads. Thank you.")).font(.zenBlack(20))
                 .multilineTextAlignment(.center)
             Button(language("閉じる", "Close")) { dismiss() }.buttonStyle(PrimaryButtonStyle())
         }

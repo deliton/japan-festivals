@@ -41,9 +41,9 @@ struct CalendarScreen: View {
         let shown = month ?? model.today.yearMonth
         RoutedStack(path: $path) {
             ScreenScroll {
-                VStack(alignment: .leading, spacing: 10) {
+                VStack(alignment: .leading, spacing: 8) {
                     CalendarHeader(
-                        month: shown, years: planner?.years, motif: plan?.motif, show: show,
+                        month: shown, years: planner?.years, motif: plan.map { $0.motif ?? .general }, show: show,
                         perform: perform
                     )
                     YearBar(month: shown, counts: plan?.yearCounts ?? [], show: show)
@@ -53,7 +53,7 @@ struct CalendarScreen: View {
                         CalendarFooter(plan: plan, planner: planner, selection: $selection, open: open)
                     }
                 }
-                .padding(.top, 8).padding(.bottom, 24)
+                .padding(.bottom, 24)
             }
         }
         .task(id: MonthRequest(calendar: request, month: shown)) { await compute(shown) }
@@ -134,7 +134,7 @@ struct CalendarHeader: View {
     let perform: (Action) -> Void
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .bottom, spacing: 8) {
                 title
                 Spacer(minLength: 0)
@@ -170,7 +170,8 @@ struct CalendarHeader: View {
     private var title: some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
             if language == .japanese {
-                Text("\(month.month)").font(.poster(72)).lineLimit(1).minimumScaleFactor(0.6)
+                Text("\(month.month)").font(.poster(72)).lineLimit(1).minimumScaleFactor(isLargeText ? 0.6 : 1)
+                    .fixedSize(horizontal: !isLargeText, vertical: true)
                 Text("月").font(.zenBlack(24))
             } else {
                 Text(EventText.months[month.month - 1]).font(.poster(56)).lineLimit(1).minimumScaleFactor(0.6)
@@ -178,13 +179,13 @@ struct CalendarHeader: View {
             yearChoice.padding(.leading, 4)
         }
         .foregroundStyle(Color.ink)
-        .frame(minHeight: 68, alignment: .bottom)
+        .frame(height: isLargeText ? nil : 68, alignment: .bottom)
         .accessibilityElement(children: .contain)
         .accessibilityAddTraits(.isHeader)
     }
 
     @ViewBuilder private var yearChoice: some View {
-        let label = Text(String(month.year)).font(.footnote).foregroundStyle(Color.inkSecondary)
+        let label = Text(String(month.year)).font(.footnote).lineLimit(1).fixedSize().foregroundStyle(Color.inkSecondary)
         if let years, years.count > 1 {
             Menu {
                 ForEach(years, id: \.self) { year in

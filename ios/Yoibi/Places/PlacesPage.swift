@@ -76,6 +76,7 @@ struct PlacesPage: View {
     @ViewBuilder private func actions(_ row: PlaceRow) -> some View {
         if let place = row.place {
             LinkButton(title: language("編集・改名", "Edit or rename")) { editing = row.slot }
+                .fixedSize(horizontal: !isLargeText, vertical: false)
             RowButton(icon: .close, title: language("\(place.name)を削除", "Delete \(place.name)")) {
                 model.places.removeAll { $0.slot == row.slot }
             }

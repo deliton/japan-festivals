@@ -19,7 +19,6 @@ struct ReportPhotoSheet: View {
                 form
             }
         }
-        .presentationDetents([.medium, .large])
     }
 
     @ViewBuilder private var form: some View {

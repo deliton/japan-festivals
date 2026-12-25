@@ -19,7 +19,7 @@ struct PlaceEditor: View {
     }
 
     var body: some View {
-        SheetScaffold(title: slot.title(language)) {
+        SheetScaffold(title: slot.title(language), fitsContent: false) {
             if saved != nil, slot != .home {
                 NameField(title: language("表示する名前（任意）", "Name to show (optional)"), text: $label)
                 Button(language("保存", "Save"), action: rename).buttonStyle(PrimaryButtonStyle())

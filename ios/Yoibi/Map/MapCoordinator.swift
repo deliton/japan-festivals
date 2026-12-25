@@ -13,6 +13,11 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         span: MKCoordinateSpan(latitudeDelta: 23.4, longitudeDelta: 27)
     )
 
+    static let mainIslands = MKCoordinateRegion(
+        center: CLLocationCoordinate2D(latitude: 38, longitude: 137.6),
+        span: MKCoordinateSpan(latitudeDelta: 15.5, longitudeDelta: 17.5)
+    )
+
     let images = PinImages()
     var look: AnnotationLook?
     let report = MapReport()
@@ -60,7 +65,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     func perform(_ target: MapMove.Target, on map: MKMapView, places: [SavedPlace]) {
         switch target {
         case .places: map.setRegion(Self.region(around: places), animated: isAnimated)
-        case .japan: map.setRegion(Self.japan, animated: isAnimated)
+        case .japan: map.setRegion(Self.mainIslands, animated: isAnimated)
         case .event(let event): pick(event, on: map)
         case .user(let place):
             let center = CLLocationCoordinate2D(latitude: place.latitude, longitude: place.longitude)
@@ -102,6 +107,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         if let event = view.annotation as? EventAnnotation, event.isSpot {
             look?.dress(view, isSelected: true)
             report.tell(picked: event.group.events)
+            uncover(event, on: map)
             return
         }
         let events = members(of: view.annotation)
@@ -112,6 +118,15 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         } else {
             zoom(map, to: events)
         }
+    }
+
+    private func uncover(_ annotation: EventAnnotation, on map: MKMapView) {
+        let covered: CGFloat = annotation.group.events.count == 1 ? 320 : 460
+        let place = map.convert(annotation.coordinate, toPointTo: map)
+        let hidden = place.y - (map.bounds.height - covered)
+        guard hidden > 0 else { return }
+        let middle = CGPoint(x: map.bounds.midX, y: map.bounds.midY + hidden)
+        map.setCenter(map.convert(middle, toCoordinateFrom: map), animated: isAnimated)
     }
 
     func mapView(_ map: MKMapView, didDeselect view: MKAnnotationView) {
@@ -174,7 +189,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     }
 
     static func region(around places: [SavedPlace]) -> MKCoordinateRegion {
-        guard let home = places.first else { return japan }
+        guard let home = places.first else { return mainIslands }
         return MKCoordinateRegion(
             center: CLLocationCoordinate2D(latitude: home.latitude, longitude: home.longitude),
             latitudinalMeters: 16_000, longitudinalMeters: 16_000

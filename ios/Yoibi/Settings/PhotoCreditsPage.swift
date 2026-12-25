@@ -134,6 +134,7 @@ struct CreditRow<Content: View>: View {
             Text(title).font(.subheadline.weight(.bold)).padding(.top, 14)
             content
         }
+        .padding(.bottom, 12)
         .frame(maxWidth: .infinity, alignment: .leading)
         .overlay(alignment: .bottom) { Rectangle().fill(Color.hairline).frame(height: 1) }
     }

@@ -18,29 +18,30 @@ event-platinum|light|large|4|-screen event -event 900004
 event-fireworks|light|large|4|-screen event -event 900005
 event-month-only|light|large|4|-screen event -event 900006
 event-cancelled|light|large|4|-screen event -event 900007
-event-photo|light|large|7|-screen event -event 1205020270 -today 2027-01-02
-event-photo-credits|light|large|7|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
+event-photo|light|large|12|-screen event -event 1205020270 -today 2027-01-02
+event-photo-credits|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
 event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en
 basis|light|large|5|-screen basis -event 900001
 platinum|light|large|5|-screen platinum -event 900004
 send|light|large|5|-screen send -event 900001 -photoSharing YES
-report|light|large|7|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
+report|light|large|12|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
 calendar|light|large|5|-screen calendar
 calendar-dark|dark|large|5|-screen calendar
 calendar-day|light|large|5|-screen calendar -day 2027-10-10 -scroll 500
 calendar-empty-day|light|large|5|-screen calendar -day 2027-10-13 -scroll 300
 calendar-march|light|large|5|-screen calendar -day 2027-03-01
 calendar-english|light|large|5|-screen calendar -yoibiLanguage en
+calendar-year|light|large|5|-screen calendar -today 2027-01-05
 calendar-large-text|light|accessibility-extra-large|5|-screen calendar
 legend|light|large|5|-screen legend
-map|light|large|8|-screen map
-map-japan|light|large|8|-screen map -japan YES
-map-japan-dark|dark|large|8|-screen map -japan YES
-map-pin|light|large|9|-screen map -pick 900001
-map-same-spot|light|large|9|-screen map -pick 900002
-map-empty|light|large|8|-screen map -today 2027-12-20 -mapPeriod weekend
-map-offline|light|large|8|-screen map -offline YES
-map-denied|light|large|8|-screen map -locationDenied YES
+map|light|large|14|-screen map
+map-japan|light|large|14|-screen map -japan YES
+map-japan-dark|dark|large|14|-screen map -japan YES
+map-pin|light|large|14|-screen map -pick 900001
+map-same-spot|light|large|14|-screen map -pick 900002
+map-empty|light|large|14|-screen map -today 2027-12-20 -mapPeriod weekend
+map-offline|light|large|14|-screen map -offline YES
+map-denied|light|large|14|-screen map -locationDenied YES
 filter|light|large|5|-screen filter
 filter-below|light|large|5|-screen filter -chips weekend,nearby
 filter-english|light|large|5|-screen filter -yoibiLanguage en

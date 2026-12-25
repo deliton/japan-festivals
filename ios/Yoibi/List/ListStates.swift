@@ -78,7 +78,7 @@ struct QuietWeek: View {
                 ForEach(0..<7, id: \.self) { _ in Lantern(level: 0, look: .paper).frame(width: 36, height: 32) }
             }
             .accessibilityHidden(true)
-            Text(language("今週、近くに分かっている予定はありません", "No known events near you this week")).font(.zenBlack(20))
+            Text(language("今週、近くに予定は見つかりません", "No known events near you this week")).font(.zenBlack(20))
             if let next {
                 Text(language("次の予定はこちらです。", "This is the next one.")).font(.subheadline)
                     .foregroundStyle(Color.inkSecondary)

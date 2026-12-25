@@ -110,7 +110,7 @@ struct EventDateBlock: View {
             switch event.state {
             case .confirmed:
                 Button(action: explain) {
-                    StatusPill(state: .confirmed).frame(minWidth: 44, minHeight: 44).contentShape(.rect)
+                    StatusPill(state: .confirmed, size: .large).frame(minWidth: 44, minHeight: 44).contentShape(.rect)
                 }
                 .buttonStyle(PressableStyle())
             case .cancelled: box

@@ -34,7 +34,7 @@ window.Lanterns=function(cv,o={}){
  let W,H,dpr;const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr};size();addEventListener('resize',size);
  const weeks=Math.floor(DAYS.length/7);let cam=0,born=performance.now();
  const still=o.still||matchMedia('(prefers-reduced-motion:reduce)').matches;
- let show=null;if(dark&&window.Hanabi&&o.fire!==false){const vy=()=>H*(o.vy||.6);const mk=()=>{const r=Math.min(W*.3,H*.225);return new Hanabi.Show({spots:[{x:W*.1,y:H*.42,radius:r},{x:W*.89,y:H*.4,radius:r*1.05},{x:W*.2,y:H*.46,radius:r*.8},{x:W*.8,y:H*.47,radius:r*.75},{x:W*.93,y:H*.3,radius:r*.7},{x:W*.05,y:H*.3,radius:r*.7}],floor:vy()},[],{from:-3,launches:9,rest:.5})};show=mk();addEventListener('resize',()=>show=mk())}
+ let show=null;if(dark&&window.Hanabi&&o.fire!==false){const vy=()=>H*(o.vy||.6);const mk=()=>{const r=Math.min(W*.34,H*.32);return new Hanabi.Show({spots:[{x:W*.12,y:H*.37,radius:r},{x:W*.88,y:H*.36,radius:r*1.05},{x:W*.25,y:H*.45,radius:r*.7},{x:W*.76,y:H*.46,radius:r*.7},{x:W*.95,y:H*.25,radius:r*.8},{x:W*.04,y:H*.27,radius:r*.8}],floor:vy()},[],{from:-3,launches:14,rest:.4})};show=mk();addEventListener('resize',()=>show=mk())}
  function frame(now){const t=(still?+(Q.get('st')||6):(now-born)/1000);x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
   if(dark){const g=x.createRadialGradient(W/2,H*(o.vy||.6),0,W/2,H*(o.vy||.6),W*.42);g.addColorStop(0,'rgba(255,140,60,.34)');g.addColorStop(.4,'rgba(220,80,50,.12)');g.addColorStop(1,'rgba(200,60,60,0)');x.save();x.translate(0,H*(o.vy||.6)*.5);x.scale(1,.5);x.fillStyle=g;x.fillRect(0,-H,W,H*4);x.restore()}
   if(show){Hanabi.drawHanabi(x,show.at(t),t)}

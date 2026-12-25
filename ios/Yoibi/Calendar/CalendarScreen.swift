@@ -8,7 +8,7 @@ struct CalendarRequest: Hashable, Sendable {
     let places: [SavedPlace]
     let today: Day
 
-    func planner() async -> CalendarPlanner {
+    func planner() -> CalendarPlanner {
         CalendarPlanner(
             events: snapshot?.events ?? [], filter: filter, scope: scope, places: places, today: today
         )
@@ -19,7 +19,10 @@ struct MonthRequest: Hashable, Sendable {
     let calendar: CalendarRequest
     let month: YearMonth
 
-    func plan(_ planner: CalendarPlanner) async -> MonthPlan { planner.plan(for: month) }
+    func compute() async -> (planner: CalendarPlanner, plan: MonthPlan) {
+        let planner = calendar.planner()
+        return (planner, planner.plan(for: month))
+    }
 }
 
 enum CalendarSelection: Hashable {
@@ -78,12 +81,10 @@ struct CalendarScreen: View {
 
     private func compute(_ shown: YearMonth) async {
         guard model.snapshot != nil else { return }
-        let request = request
-        let made = await request.planner()
-        let monthPlan = await MonthRequest(calendar: request, month: shown).plan(made)
+        let made = await MonthRequest(calendar: request, month: shown).compute()
         guard !Task.isCancelled else { return }
-        planner = made
-        plan = monthPlan
+        planner = made.planner
+        plan = made.plan
     }
 
     private func show(_ target: YearMonth) {

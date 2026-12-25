@@ -19,8 +19,6 @@ public struct MapGroup: Identifiable, Hashable, Sendable {
         return events.allSatisfy { $0.place.coordinate == first }
     }
 
-    public var fireworks: Int { events.filter { $0.type == .fireworks }.count }
-    public var matsuri: Int { events.count - fireworks }
     public var isPlatinum: Bool { events.first?.isPlatinum ?? false }
 }
 

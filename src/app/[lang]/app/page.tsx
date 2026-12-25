@@ -37,21 +37,17 @@ export default async function Page({ params }: PageProps<"/[lang]/app">) {
   const month = liveliestMonth(today);
   const picked = pickedInKobe(today);
   return (
-    <>
+    <div className={ui.page}>
       <AppHero lang={lang} />
-      <div id="tour" className={styles.tour}>
-        <div className={ui.page}>
-          <p className={styles.plan}>{APP[lang].plan}</p>
-          <NearStop lang={lang} today={today} events={nearExamples(today, 4)} />
-          <SureStop lang={lang} examples={stateExamples(today)} />
-          <CalendarStop lang={lang} month={month} days={dayCounts(`${month}-01`, daysOf(month).at(-1) ?? month)} />
-          <MapStop lang={lang} today={today} venues={kobeVenues(picked)} picked={picked} />
-        </div>
-      </div>
+      <p id="tour" className={styles.plan}>
+        {APP[lang].plan}
+      </p>
+      <NearStop lang={lang} today={today} events={nearExamples(today, 4)} />
+      <SureStop lang={lang} examples={stateExamples(today)} />
+      <CalendarStop lang={lang} month={month} days={dayCounts(`${month}-01`, daysOf(month).at(-1) ?? month)} />
+      <MapStop lang={lang} today={today} venues={kobeVenues(picked)} picked={picked} />
       <Rack lang={lang} />
-      <div className={ui.page}>
-        <Closing lang={lang} />
-      </div>
-    </>
+      <Closing lang={lang} />
+    </div>
   );
 }

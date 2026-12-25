@@ -9,8 +9,7 @@ export const WIND = 3.2;
 
 function youth(kind: ShellKind, age: number): number {
   if (kind === "yashi" || kind === "yanagi") return 1;
-  const isRound = kind === "botan" || kind === "kitsune";
-  return isRound ? smooth(0.3, 0.6, age) : smooth(0.1, 0.9, age);
+  return kind === "botan" ? smooth(0.3, 0.6, age) : smooth(0.1, 0.9, age);
 }
 
 export class Bloom {

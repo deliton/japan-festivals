@@ -1,8 +1,7 @@
-import { FOX_SHELL } from "./fox-shell";
 import { INK } from "./ink";
 import { clamp, hash, mix, smooth, TAU, type Rgb } from "./maths";
 
-export type ShellKind = "kiku" | "botan" | "yanagi" | "yashi" | "senrin" | "kitsune";
+export type ShellKind = "kiku" | "botan" | "yanagi" | "yashi" | "senrin";
 
 export interface ShellPlan {
   radius: number;
@@ -136,29 +135,7 @@ const senrin = (plan: ShellPlan): Shell => ({
   fades: [steady(plan.outer), steady(plan.core), { from: INK.cream, to: INK.sky }],
 });
 
-const kitsune = ({ seed, outer, core }: ShellPlan): Shell => ({
-  sparks: FOX_SHELL.map(([x, y, group], i) => ({
-    x: x * (0.985 + 0.03 * hash(seed, i)),
-    y: y * (0.985 + 0.03 * hash(seed, i + 200)),
-    z: 0.1,
-    life: 1 - 0.24 * hash(seed, i + 400),
-    delay: 0,
-    width: group === 3 ? 1.15 : 1,
-    group,
-  })),
-  drag: 3.4,
-  gravity: 8,
-  trail: 0.12,
-  life: 3.5,
-  fades: [
-    { from: INK.cream, to: INK.sky },
-    { from: outer, to: mix(outer, INK.ember, 0.4) },
-    steady(core),
-    steady(INK.cream),
-  ],
-});
-
-const MAKERS: Record<ShellKind, (plan: ShellPlan) => Shell> = { kiku, botan, yanagi, yashi, senrin, kitsune };
+const MAKERS: Record<ShellKind, (plan: ShellPlan) => Shell> = { kiku, botan, yanagi, yashi, senrin };
 
 export const makeShell = (kind: ShellKind, plan: ShellPlan) => MAKERS[kind](plan);
 

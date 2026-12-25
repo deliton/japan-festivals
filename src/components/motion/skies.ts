@@ -22,7 +22,7 @@ const APP_OPENING: readonly Cue[] = [
   ["senrin", 3.7, 2, COLOURS.gold],
   ["yanagi", 7, 0, COLOURS.willow],
   ["kiku", 8.1, 1, COLOURS.pink],
-  ["kitsune", 11.6, 0, COLOURS.coral],
+  ["senrin", 10.4, 2, COLOURS.sky],
 ];
 
 const HOME_OPENING: readonly Cue[] = [
@@ -58,15 +58,15 @@ export const SKIES: Record<SkyName, Sky> = {
   },
   app: {
     size: [1600, 1000],
-    unit: 2.6,
-    ground: 560 / 2.6,
-    stage: scaled(2.6, 640, [
-      [970, 226, 206],
-      [1300, 192, 156],
-      [1150, 392, 92],
+    unit: 4,
+    ground: 780 / 4,
+    stage: scaled(4, 820, [
+      [840, 330, 260],
+      [1270, 260, 200],
+      [470, 430, 170],
     ]),
     opening: APP_OPENING,
-    rhythm: { from: 14.5, launches: 5, rest: 3.1 },
+    rhythm: { from: 12.4, launches: 7, rest: 2.1 },
   },
 };
 

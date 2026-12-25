@@ -1,23 +1,17 @@
 import type { ReactNode } from "react";
 import styles from "./app-page.module.css";
-import { PaperLantern } from "./paper-lantern";
 
 interface Props {
-  words: { kanji: string; gloss: string | null; title: string; text: readonly string[] };
-  id?: string | undefined;
+  words: { title: string; text: readonly string[] };
   side?: "left" | "right" | "below" | undefined;
   visual: ReactNode;
   children?: ReactNode | undefined;
 }
 
-export function Stop({ words, id, side = "right", visual, children }: Props) {
+export function Stop({ words, side = "right", visual, children }: Props) {
   return (
-    <section id={id} className={`${styles.stop} ${styles[side]}`}>
+    <section className={`${styles.stop} ${styles[side]}`}>
       <div className={styles.words}>
-        <div className={styles.hang}>
-          <PaperLantern kanji={words.kanji} />
-          {words.gloss && <span>{words.gloss}</span>}
-        </div>
         <h2>{words.title}</h2>
         <div className={styles.text}>
           {words.text.map((line) => (

@@ -1,115 +1,47 @@
 .rack {
-  position: relative;
-  margin-top: 5rem;
-  background: #141b2e url("/art/app-garland.svg") 50% 0 / 35rem 4.5rem repeat-x;
-  color: var(--on-night);
-}
-
-.inner {
-  max-width: calc(var(--page) + 2 * var(--gutter));
-  margin: 0 auto;
-  padding: 7rem var(--gutter) 4rem;
-}
-
-.inner h2 {
-  margin-bottom: 2rem;
-  font-size: 1.625rem;
-}
-
-.inner ul {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 1.25rem;
-  padding-top: 0.75rem;
-  border-top: 0.5rem solid #b4320f;
+  margin-top: 4rem;
 }
 
-.inner li {
-  position: relative;
+.rack h2 {
+  font-size: 1.5rem;
+}
+
+.rack ul {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 1.25rem;
-  align-items: center;
-  padding: 1.75rem 1.25rem 1.25rem;
-  border-radius: 0.375rem;
-  background: #fff6ec;
-  color: #141b2e;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 0.75rem;
 }
 
-.inner li::before {
-  content: "";
-  position: absolute;
-  top: -1.25rem;
-  left: calc(50% - 1.5px);
-  width: 3px;
-  height: 2.125rem;
-  background: #b4320f;
+.rack li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: var(--surface);
 }
 
-.inner li::after {
-  content: "";
-  position: absolute;
-  top: 0.75rem;
-  left: calc(50% - 0.3125rem);
-  width: 0.625rem;
-  height: 0.625rem;
-  border: 2px solid #b4320f;
-  border-radius: 50%;
-}
-
-.inner h3 {
+.rack h3 {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  font-size: 1.375rem;
-  line-height: 1.3;
-}
-
-.inner h3:lang(ja) {
-  min-height: 11.5rem;
-  writing-mode: vertical-rl;
-  letter-spacing: 0.06em;
-  overflow-wrap: normal;
-  white-space: nowrap;
-}
-
-.inner li p {
-  font-size: 0.9375rem;
-  line-height: 1.75;
-}
-
-.inner li:lang(en) {
-  grid-template-columns: minmax(0, 1fr);
   gap: 0.5rem;
+  font-size: 1.0625rem;
+}
+
+.rack p {
+  color: var(--muted);
+  font-size: 0.9375rem;
 }
 
 @media (min-width: 60rem) {
-  .inner {
-    padding-top: 8rem;
-    padding-bottom: 5.5rem;
+  .rack {
+    margin-top: 6rem;
   }
 
-  .inner h2 {
-    font-size: 2rem;
-  }
-
-  .inner ul {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-
-  .inner li {
-    grid-template-columns: minmax(0, 1fr);
-    align-content: start;
-    padding: 2.5rem 1.25rem 1.5rem;
-  }
-
-  .inner li:lang(ja) h3 {
-    justify-self: center;
-    min-height: 13.5rem;
-    font-size: 1.625rem;
-  }
-
-  .inner li:lang(en) h3 {
-    min-height: 4.5rem;
-    align-items: flex-start;
+  .rack h2 {
+    font-size: 1.75rem;
   }
 }

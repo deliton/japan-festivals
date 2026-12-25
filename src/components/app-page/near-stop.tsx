@@ -14,7 +14,7 @@ export function NearStop({ lang, today, events }: { lang: Lang; today: string; e
   const words = APP[lang].near;
   const origins = EXAMPLE_PLACES.map((place) => ({ slot: place.slot, name: place[lang] }));
   const visual = (
-    <Frame screen="list" lang={lang}>
+    <Frame title={APP[lang].screens.list} lang={lang}>
       <ul className={styles.cards}>
         {events.map((event) => (
           <li key={event.occurrence_id}>

@@ -10,7 +10,7 @@ export function Closing({ lang }: { lang: Lang }) {
   const words = APP[lang];
   return (
     <section className={styles.closing}>
-      <Mascot size={208} />
+      <Mascot size={96} />
       <div>
         <h2>{words.now}</h2>
         <p>{words.nowText}</p>

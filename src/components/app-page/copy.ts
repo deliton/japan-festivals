@@ -1,9 +1,6 @@
 import type { Lang } from "@/lib/dates";
-import type { ScreenKey } from "./screens";
 
 interface Stop {
-  kanji: string;
-  gloss: string | null;
   title: string;
   text: readonly string[];
 }
@@ -24,9 +21,8 @@ interface AppCopy {
   site: string;
   tour: string;
   plan: string;
-  comingScreen: string;
   frameNote: string;
-  screens: Record<ScreenKey, string>;
+  screens: { list: string; map: string };
   near: Stop & { places: string; slots: readonly [string, string, string] };
   sure: Stop & { basis: string };
   calendar: Stop & { legend: string; fills: readonly string[]; unsure: string; dot: string };
@@ -52,12 +48,9 @@ export const APP: Record<Lang, AppCopy> = {
     site: "いまはサイトで探す",
     tour: "どんなアプリ？",
     plan: "まだ作っている途中です。こういうアプリになります。",
-    comingScreen: "画面は準備中",
     frameNote: "サイトの部品と実際のデータで組んだイメージです。アプリの画面写真ではありません。",
-    screens: { list: "これからの予定", calendar: "カレンダー", map: "地図" },
+    screens: { list: "これからの予定", map: "地図" },
     near: {
-      kanji: "近",
-      gloss: null,
       title: "家と、あと2つの場所から近い順に",
       text: [
         "登録できる場所は3つまで。自宅のほかに、職場や実家など、よく行く場所を2つ選べます。",
@@ -67,8 +60,6 @@ export const APP: Record<Lang, AppCopy> = {
       slots: ["自宅", "場所2", "場所3"],
     },
     sure: {
-      kanji: "確",
-      gloss: null,
       title: "その日付、どのくらい確か？",
       text: [
         "町の祭りは、次の日程が発表されないまま近づくことがよくあります。",
@@ -77,8 +68,6 @@ export const APP: Record<Lang, AppCopy> = {
       basis: "日付の根拠：",
     },
     calendar: {
-      kanji: "暦",
-      gloss: null,
       title: "祭りの多い日ほど、灯りが高くなる",
       text: ["ひと月が、ちょうちんの並ぶ壁になります。週末の予定を決める前に、にぎやかな日がひと目で分かります。"],
       legend: "ちょうちんの見かた",
@@ -87,8 +76,6 @@ export const APP: Record<Lang, AppCopy> = {
       dot: "日程確定が1件以上",
     },
     map: {
-      kanji: "図",
-      gloss: null,
       title: "知らない道の先にも、祭りがある",
       text: ["地図を動かすと、そのあたりの祭りと花火が出てきます。印を押せば、日付と場所が分かります。"],
       city: "神戸市",
@@ -129,12 +116,9 @@ export const APP: Record<Lang, AppCopy> = {
     site: "Use the website now",
     tour: "What will it do?",
     plan: "It is still being made. This is what it will do.",
-    comingScreen: "Screens to come",
     frameNote: "Put together from parts of this site and real data. Not a picture of the app.",
-    screens: { list: "Coming up", calendar: "Calendar", map: "Map" },
+    screens: { list: "Coming up", map: "Map" },
     near: {
-      kanji: "近",
-      gloss: "near",
       title: "Sorted from home and two more places",
       text: [
         "Save up to three places: home, and two others you often go to, like work or your family’s town.",
@@ -144,8 +128,6 @@ export const APP: Record<Lang, AppCopy> = {
       slots: ["Home", "Place 2", "Place 3"],
     },
     sure: {
-      kanji: "確",
-      gloss: "certain",
       title: "How sure is that date?",
       text: [
         "Many small festivals come close before anyone announces the day.",
@@ -154,8 +136,6 @@ export const APP: Record<Lang, AppCopy> = {
       basis: "Where this date comes from: ",
     },
     calendar: {
-      kanji: "暦",
-      gloss: "calendar",
       title: "The busier the day, the higher the light",
       text: ["A month becomes a wall of paper lanterns, so you can spot the lively days before you plan a weekend."],
       legend: "How to read the lanterns",
@@ -164,8 +144,6 @@ export const APP: Record<Lang, AppCopy> = {
       dot: "At least one date confirmed",
     },
     map: {
-      kanji: "図",
-      gloss: "map",
       title: "There is a festival down a street you don’t know",
       text: ["Move the map and the matsuri and fireworks of that area appear. Tap one for its date and place."],
       city: "Kobe",

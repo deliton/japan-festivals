@@ -1,9 +1,9 @@
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
+import { Scene } from "../scene/scene";
 import ui from "../ui/ui.module.css";
 import { APP } from "./copy";
 import styles from "./hero.module.css";
-import { Sky } from "./sky";
 import { UnlitLantern } from "./unlit-lantern";
 
 function Status({ lang }: { lang: Lang }) {
@@ -22,12 +22,8 @@ function Status({ lang }: { lang: Lang }) {
 export function AppHero({ lang }: { lang: Lang }) {
   const words = APP[lang];
   return (
-    <div className={styles.hero} data-night="">
-      <div className={styles.scene}>
-        <Sky lang={lang} />
-        <img src="/art/app-road.svg" alt="" width={1600} height={1000} className={styles.road} fetchPriority="high" />
-      </div>
-      <div className={styles.inner}>
+    <div className={styles.hero}>
+      <div className={styles.words}>
         <h1>
           <span className={styles.product}>{words.product}</span>
           {words.headline.map((line) => (
@@ -48,6 +44,7 @@ export function AppHero({ lang }: { lang: Lang }) {
           </a>
         </div>
       </div>
+      <Scene lang={lang} name="app" className={styles.scene} />
     </div>
   );
 }

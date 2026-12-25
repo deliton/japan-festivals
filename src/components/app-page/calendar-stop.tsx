@@ -47,8 +47,7 @@ export function CalendarStop({ lang, month, days }: Props) {
   const words = APP[lang].calendar;
   const [year = 0, number = 1] = month.split("-").map(Number);
   const visual = (
-    <Frame screen="calendar" lang={lang}>
-      <p className={styles.month}>{monthText(year, number, lang)}</p>
+    <Frame title={monthText(year, number, lang)} lang={lang}>
       <MonthGrid lang={lang} month={month} days={days} hrefOf={(day) => `/${lang}/calendar/${month}?day=${day}`} />
     </Frame>
   );

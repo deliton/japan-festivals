@@ -1,5 +1,5 @@
 import type { Lang } from "@/lib/dates";
-import { Fireworks } from "../motion/fireworks";
+import { Scene } from "../scene/scene";
 import { Icon } from "../ui/icon";
 import { HOME } from "./copy";
 import styles from "./hero.module.css";
@@ -26,15 +26,7 @@ export function Hero({ lang }: { lang: Lang }) {
           <NearMe lang={lang} />
         </form>
       </div>
-      <div className={styles.scene}>
-        <img src="/art/home-day.svg" alt="" width={1600} height={480} loading="lazy" className={styles.day} />
-        <div className={styles.night}>
-          <Fireworks lang={lang} sky="home" className={styles.sky}>
-            <img src="/art/home-sky.svg" alt="" width={1600} height={480} loading="lazy" />
-          </Fireworks>
-          <img src="/art/home-skyline.svg" alt="" width={1600} height={480} loading="lazy" className={styles.skyline} />
-        </div>
-      </div>
+      <Scene lang={lang} name="home" className={styles.scene} />
     </div>
   );
 }

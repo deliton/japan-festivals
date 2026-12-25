@@ -61,7 +61,7 @@ describe("a shell", () => {
     expect(at(3.6)).toBeGreaterThan(at(4.6));
   });
 
-  it.each(["kiku", "botan", "senrin", "kitsune"] as const)("of kind %s opens as dots, never as rays", (kind) => {
+  it.each(["kiku", "botan", "senrin"] as const)("of kind %s opens as dots, never as rays", (kind) => {
     for (const seed of [1, 7, 19, 43, 88, 200, 512]) {
       for (const age of [0.05, 0.1, 0.15, 0.2]) expect(Math.max(...streaksOf(kind, seed, age))).toBeLessThan(3.5);
     }

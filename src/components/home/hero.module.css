@@ -5,40 +5,8 @@
 }
 
 .scene {
-  position: relative;
-  isolation: isolate;
   order: -1;
-  overflow: hidden;
   aspect-ratio: 16 / 5;
-  border-radius: 1rem;
-  background: light-dark(#d7e3fa, #141b2e);
-}
-
-.day,
-.night,
-.sky,
-.sky img,
-.skyline {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.day,
-.sky img,
-.sky canvas,
-.skyline {
-  object-fit: cover;
-  object-position: 100% 100%;
-}
-
-.skyline {
-  pointer-events: none;
-}
-
-.night {
-  display: none;
 }
 
 .find {
@@ -137,15 +105,5 @@
 
   .scene {
     height: 10rem;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .day {
-    display: none;
-  }
-
-  .night {
-    display: block;
   }
 }

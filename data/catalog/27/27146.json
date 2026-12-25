@@ -639,30 +639,51 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.sakaihamono.or.jp/matsuri/index.html",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "SATSUN:4:2",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-04-12",
      "month": 4,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-04-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-04-11",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "sakai-city",
@@ -672,6 +693,16 @@
     {
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-hamono",
+     "url": "https://www.sakaihamono.or.jp/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-hamono",
+     "url": "https://www.sakaihamono.or.jp/matsuri/matsuri_2023.html",
      "checked_on": "2026-12-25"
     }
    ]

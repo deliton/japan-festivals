@@ -207,7 +207,7 @@
    "rule": "M:5",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -230,6 +230,11 @@
     {
      "source": "matsubara-city",
      "url": "https://www.city.matsubara.lg.jp/docs/2615393.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://matsubara-city.note.jp/n/n7ab7975670f6?gs=850f16fb5ac8",
      "checked_on": "2026-12-25"
     }
    ]

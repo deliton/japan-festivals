@@ -426,24 +426,24 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://chikatsu-asuka.jp/news/7528/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:5:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -454,6 +454,11 @@
     {
      "source": "kanan-town",
      "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202405ko.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-prefecture",
+     "url": "https://www.pref.osaka.lg.jp/o180010/kyoikusomu/news/276-6.html",
      "checked_on": "2026-12-25"
     }
    ]

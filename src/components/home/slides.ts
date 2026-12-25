@@ -3,7 +3,7 @@ import { eventPath } from "@/lib/site";
 import { eventName } from "@/lib/text";
 import type { State } from "@/lib/types";
 import type { Shown } from "@/app/_data/landing";
-import { shortWhen, soonText } from "../event/when";
+import { type Counted, shortWhen, soonText } from "../event/when";
 import { type DateParts, dateParts } from "../landing/big-date";
 import type { Pictured } from "../landing/photo";
 import { type ShotName, SHOTS } from "../landing/shots";
@@ -17,7 +17,8 @@ export interface Slide {
   title: string;
   city: string;
   when: string;
-  kick: string;
+  kind: string;
+  dates: Counted;
   parts: DateParts;
   short: DateParts;
   state: State;
@@ -29,8 +30,6 @@ export interface Slide {
 
 export function slideOf({ name, image, event }: Shown, lang: Lang, today: string): Slide {
   const words = HOME[lang];
-  const kind = event.type === "fireworks" ? words.fireworks : words.matsuri;
-  const soon = soonText(event, lang, today);
   const { url, width, height, author, licence } = image;
   return {
     key: name,
@@ -38,7 +37,8 @@ export function slideOf({ name, image, event }: Shown, lang: Lang, today: string
     title: eventName(event, lang),
     city: lang === "ja" ? event.city_ja : event.city_en,
     when: shortWhen(event, lang, today),
-    kick: soon ? `${kind} · ${soon}` : kind,
+    kind: event.type === "fireworks" ? words.fireworks : words.matsuri,
+    dates: { start_date: event.start_date, end_date: event.end_date, state: event.state },
     parts: dateParts(event, lang),
     short: dateParts({ ...event, state: "expected" }, lang),
     state: event.state,
@@ -47,6 +47,11 @@ export function slideOf({ name, image, event }: Shown, lang: Lang, today: string
     focus: SHOTS[name],
     credit: `${words.photo}${author} · ${licence}`,
   };
+}
+
+export function kickOf({ kind, dates }: Pick<Slide, "kind" | "dates">, lang: Lang, today: string): string {
+  const soon = soonText(dates, lang, today);
+  return soon ? `${kind} · ${soon}` : kind;
 }
 
 export function opening(shown: readonly Shown[], wanted: ShotName | undefined, today: string): number {

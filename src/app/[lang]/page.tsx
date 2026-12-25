@@ -64,7 +64,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
       <JsonLd data={siteData(lang)} />
       <Hero lang={lang} today={today} />
       <LandingSection title={words.coming} more={{ href: `/${lang}/list`, label: words.all }}>
-        {events.length > 0 ? <Upcoming lang={lang} today={today} events={events} /> : <p>{words.empty}</p>}
+        {events.length > 0 ? <Upcoming lang={lang} built={today} events={events} /> : <p>{words.empty}</p>}
         <AdSlot lang={lang} slot="list" shape="banner" />
       </LandingSection>
       <YearWalk lang={lang} today={today} />

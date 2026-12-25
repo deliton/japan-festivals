@@ -1,27 +1,29 @@
 name: Onboarding recording
 
 on:
-  push:
-    branches: [feature/onboarding-recording-b]
+  workflow_dispatch:
+    inputs:
+      run:
+        description: A finished run whose videos are saved instead of recording again
+        default: ""
 
 permissions:
   contents: read
 
 concurrency:
   group: onboarding-recording-b
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   record:
+    if: inputs.run == ''
     runs-on: macos-26
     timeout-minutes: 60
     steps:
-      - name: Checkout 7.0.1
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Record
-        run: bash tour/on_mac.sh
+      - run: bash tour/on_mac.sh
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -30,3 +32,24 @@ jobs:
             build/out
             build/*.log
           retention-days: 14
+
+  save:
+    needs: record
+    if: always() && !cancelled() && needs.record.result != 'failure'
+    runs-on: macos-26
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: feature/onboarding-video
+          path: store
+      - run: gh run download "$RUN" --repo "$GITHUB_REPOSITORY" --name recording --dir raw
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.run || github.run_id }}
+      - run: bash tour/save.sh raw store

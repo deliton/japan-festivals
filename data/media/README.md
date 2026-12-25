@@ -29,7 +29,7 @@ Push the change: the next build of the website and the next update of the app no
 
 - `file`: its title on Commons
 - `use`: `event`, `place`, `spare` (good, but shows what another one shows) or `dropped`, with the `reason`
-- `of`: the short name of the festival, or the Wikidata item of the place
+- `of`: the short name of the festival, the Wikidata item of the place, or `place:` and the id of a place that has no item
 - `rank`: the lowest comes first. Twelve pictures of a festival are used at most
 - `focus`, `caption_ja`, `caption_en`, `looked_on`
 - `taken_year`, `taken_on`: only to correct a wrong date on Commons
@@ -53,7 +53,7 @@ The first picture of a festival keeps the lowest number, and the lowest number i
 
 ## When the catalogue grows
 
-Run `match.py`, `build.py` and `copies.py` again. `match.py` prints what it linked, the festivals left with the closest names of their town, so a person writes the right id in `subjects/`, the ids that are gone, and the shrines and temples with no picture yet. For those with a Wikidata item, `discover.py` and `details.py` bring the pictures to look at.
+Run `match.py`, `build.py` and `copies.py` again. `match.py` prints what it linked, the festivals left with the closest names of their town, so a person writes the right id in `subjects/`, the ids that are gone, and the shrines and temples with no picture yet. For those with a Wikidata item, `discover.py` and `details.py` bring the pictures to look at. For those with none, search Commons by name, and use a picture only when its description, category or position names the same town.
 
 Requests go one at a time, wait as long as the server asks and are cached outside the repository, in `MEDIA_CACHE`. Work files and thumbnails go to `MEDIA_WORK`.
 

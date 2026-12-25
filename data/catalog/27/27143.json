@@ -342,10 +342,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "S:5:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -359,16 +359,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-11",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-05-10",
@@ -379,6 +384,11 @@
     {
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/higashi/torikumi/machitorikumi/machizukuri/r8/dainizyuikkaihigashikuminmaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sakai-city",
+     "url": "https://www.city.sakai.lg.jp/higashi/torikumi/machitorikumi/machizukuri/r7/dainizyukkaikuminmaturi.html",
      "checked_on": "2026-12-25"
     }
    ]

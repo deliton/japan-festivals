@@ -3,7 +3,7 @@ import { siteShare } from "@/components/share/site-share";
 import { isLang, LANGS } from "@/lib/dates";
 import { SITE } from "@/lib/site";
 
-export const revalidate = 86400;
+export const revalidate = 3600;
 
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
 

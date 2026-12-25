@@ -2193,6 +2193,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/西江寺_(箕面市)",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minoh-tourism",
+     "url": "https://minohkankou.net/sights/events/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -3228,10 +3233,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3245,10 +3250,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3259,6 +3264,11 @@
     {
      "source": "minoh-city",
      "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minoh-city",
+     "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2411/documents/09.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3279,10 +3289,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3296,10 +3306,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3310,6 +3320,11 @@
     {
      "source": "minoh-city",
      "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minoh-city",
+     "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2411/documents/09.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3330,10 +3345,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3347,10 +3362,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3361,6 +3376,11 @@
     {
      "source": "minoh-city",
      "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minoh-city",
+     "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2411/documents/09.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3381,10 +3401,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3398,10 +3418,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3412,6 +3432,11 @@
     {
      "source": "minoh-city",
      "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minoh-city",
+     "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2411/documents/09.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3432,10 +3457,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3449,10 +3474,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-28",
+     "end": "2027-11-28",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3463,6 +3488,11 @@
     {
      "source": "minoh-city",
      "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minoh-city",
+     "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2411/documents/09.pdf",
      "checked_on": "2026-12-25"
     }
    ]

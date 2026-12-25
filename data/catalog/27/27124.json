@@ -256,17 +256,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SATSUN:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -282,6 +282,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28062723.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -302,17 +307,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SATSUN:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -328,6 +333,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28062699.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -348,19 +358,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "WD:7:4:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -374,6 +384,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28112001.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -394,19 +409,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "WD:7:4:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -420,6 +435,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28111972.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -440,19 +460,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SATSUN:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -466,6 +486,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28112024.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -486,19 +511,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SATSUN:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -512,6 +537,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28112016.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -588,10 +618,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SATSUN:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -605,12 +635,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -619,6 +649,11 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000675/675658/R8_12_keikaku.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000653/653089/R7_12_keikaku.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -639,16 +674,16 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 8,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -665,6 +700,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/en/area/osaka",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dai2keihan-blog",
+     "url": "https://dai2keihan.blog.jp/archives/28140564.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -758,6 +798,11 @@
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000675/675658/R8_03_keikaku.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000653/653089/R7_03_keikaku.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -777,10 +822,10 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -794,20 +839,41 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-06",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/tsurumi/page/0000652587.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
      "checked_on": "2026-12-25"
     }
    ]

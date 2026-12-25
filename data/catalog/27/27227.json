@@ -442,7 +442,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-01-09",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "higashiosaka-city",
@@ -452,6 +458,16 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/49979",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiosaka-city",
+     "url": "https://www.city.higashiosaka.lg.jp/0000038120.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiosaka-city",
+     "url": "https://www.city.higashiosaka.lg.jp/0000014444.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -678,7 +694,7 @@
    "motif": "general",
    "rule": "UMA:2",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -686,17 +702,28 @@
      "start": "2027-02-08",
      "end": "2027-02-08",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-02-12",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/49979",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiosaka-city",
+     "url": "https://www.city.higashiosaka.lg.jp/0000038323.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1801,17 +1828,27 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:12",
+   "rule": "S:12:3",
    "every_years": 1,
    "basis": "shrine",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-12-20",
+     "end": "2026-12-20",
      "month": 12,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-19",
+     "end": "2027-12-19",
+     "month": 12,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1843,6 +1880,11 @@
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/49979",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiraoka-shrine",
+     "url": "https://hiraoka-jinja.org/special/owarai-shinji.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1869,7 +1911,7 @@
    "occurrences": [
     {
      "year": 2026,
-     "start": "2026-07-25",
+     "start": "2026-07-24",
      "end": "2026-07-26",
      "month": 7,
      "state": "confirmed",
@@ -1894,6 +1936,11 @@
      "source": "ishikiri-shrine",
      "url": "https://ishikiri.or.jp/gyouji/detail/55/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ishikiri-shrine",
+     "url": "https://www.ishikiri.or.jp/news/detail/?p=1783",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1913,23 +1960,28 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SATSUN:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-19",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-07-18",
@@ -1950,6 +2002,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/song/%E6%B1%9F%E5%B7%9E%E9%9F%B3%E9%A0%AD",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/bisho-e/entry-12918002829.html",
      "checked_on": "2026-12-25"
     }
    ]

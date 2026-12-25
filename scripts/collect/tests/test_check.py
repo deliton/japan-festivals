@@ -26,6 +26,11 @@ class CheckTests(unittest.TestCase):
         self.assertIn("gives 2026-10-11", problems(rule="S:10:2", dates=[held("2026-10-04")])[0])
         self.assertIn("unknown", problems(rule="LUNAR:1")[0])
 
+    def test_a_year_before_the_rule_began_is_not_a_slip(self):
+        dates = [held("2024-12-23"), held("2026-12-20")]
+        self.assertEqual(len(problems(rule="S:12:3", dates=dates)), 1)
+        self.assertEqual(problems(rule="S:12:3", rule_since=2026, dates=dates), [])
+
 
 def row(number, urls, **more):
     names = {CITY: "example-city", ARTICLE: "wikipedia"}

@@ -443,6 +443,23 @@
    "wikidata": null
   },
   {
+   "id": 272110042,
+   "registry": null,
+   "name_ja": "葦原多世代交流センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 272110044,
    "registry": null,
    "name_ja": "彌勒堂",
@@ -1041,7 +1058,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://ibarakijinja.or.jp/event/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -1617,6 +1634,57 @@
    ]
   },
   {
+   "id": 272110015,
+   "place": 272110042,
+   "name_ja": "あしたせ夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/material/files/group/1/ibaraki2608_20-31.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 272110016,
    "place": 272110015,
    "name_ja": "総持寺 庖丁式",
@@ -1914,27 +1982,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:5",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 5,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/66149.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1955,27 +2034,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1996,27 +2086,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 7,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2037,27 +2138,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2078,27 +2190,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-27",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2119,27 +2242,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-27",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2160,27 +2294,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2201,27 +2346,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2242,27 +2398,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2442,7 +2609,7 @@
    "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -2455,11 +2622,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2480,27 +2658,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 8,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2718,27 +2907,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:9",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 9,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa6nen/65325.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2759,27 +2959,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:9",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 9,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2800,27 +3011,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "SAT:9:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-09-09",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62275.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2882,27 +3104,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:9",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 9,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62108.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2923,27 +3156,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "SAT:9:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-09-16",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ibaraki-city",
      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/59/R7furusatomatsuri0901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibaraki-city",
+     "url": "https://www.city.ibaraki.osaka.jp/shisei_info/heya/backnumber/reiwa5nen/62275.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -58,11 +58,8 @@ struct PlaceCard: View {
 
     private var title: String {
         if let label = model.labels[slot] { return label }
-        switch slot {
-        case .home: return language("自宅", "Home")
-        case .second: return place == nil ? language("場所2（任意）", "Place 2 (optional)") : language("場所2", "Place 2")
-        case .third: return place == nil ? language("場所3（任意）", "Place 3 (optional)") : language("場所3", "Place 3")
-        }
+        let isOptional = slot != .home && place == nil
+        return slot.title(language) + (isOptional ? language("（任意）", " (optional)") : "")
     }
 
     private var lead: some View {
@@ -96,7 +93,7 @@ struct PlaceCard: View {
                 .transition(.offset(y: 12).combined(with: .opacity))
         } else {
             HStack(spacing: 6) {
-                LineIcon(name: "search", size: 16)
+                YoibiIcon(.search, size: 16)
                 Text(language("駅・市区町村・郵便番号", "Station, city or postcode")).font(.subheadline)
             }
             .foregroundStyle(Color.inkSecondary)

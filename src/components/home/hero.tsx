@@ -62,8 +62,8 @@ export function Hero({ lang, today }: { lang: Lang; today: string }) {
       <div className={styles.shade} />
       <Find lang={lang} />
       {(day.length === 0 || night.length === 0) && <Plain today={today} />}
-      <Stage lang={lang} theme="day" slides={slides(day)} start={opening(day, undefined, today)} />
-      <Stage lang={lang} theme="night" slides={slides(night)} start={opening(night, "yodogawa", today)} />
+      <Stage lang={lang} theme="day" slides={slides(day)} start={opening(day, undefined, today)} built={today} />
+      <Stage lang={lang} theme="night" slides={slides(night)} start={opening(night, "yodogawa", today)} built={today} />
     </div>
   );
 }

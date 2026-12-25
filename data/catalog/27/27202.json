@@ -18,6 +18,23 @@
    "wikidata": "Q11431309"
   },
   {
+   "id": 272020002,
+   "registry": null,
+   "name_ja": "大威徳寺",
+   "name_reading": "だいいとくじ",
+   "name_en": "Dai-Itoku-ji Temple",
+   "kind": "temple",
+   "municipality": "27202",
+   "address_ja": null,
+   "town_ja": "大沢町",
+   "town_en": "Osawacho",
+   "lat": 34.371139,
+   "lon": 135.448611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11434218"
+  },
+  {
    "id": 272020003,
    "registry": null,
    "name_ja": "意賀美神社",
@@ -1211,10 +1228,10 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "S:10:4",
+   "rule": "S:10:-1",
    "every_years": 1,
    "basis": "past_dates",
-   "stability": "unstable",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1228,12 +1245,12 @@
     },
     {
      "year": 2027,
-     "start": "2027-10-24",
-     "end": "2027-10-24",
+     "start": "2027-10-31",
+     "end": "2027-10-31",
      "month": 10,
-     "state": "uncertain",
-     "alternative_start": "2027-10-31",
-     "alternative_end": "2027-10-31",
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
@@ -1261,8 +1278,13 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "tonboike-park",
      "url": "https://tonboike-osakap.com/event/event_event/entry-759.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tonboike-park",
+     "url": "https://tonboike-osakap.com/event/event_event/entry-185.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1285,7 +1307,7 @@
    "motif": "ebisu",
    "rule": "F:1:9:3",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -2242,23 +2264,44 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-01-03",
+     "end": "2026-01-03",
      "month": 1,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-01-03",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-01-03",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kishiwada-city",
@@ -2268,6 +2311,58 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20240103senbondukikumedadera.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272020037,
+   "place": 272020002,
+   "name_ja": "牛滝山もみじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:23",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kishiwada-city",
+     "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20241117momijidaiitokuji.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kishiwada-city",
+     "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202511p9.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2288,10 +2383,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:3",
+   "rule": "F:3:25:15",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2305,10 +2400,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-25",
+     "end": "2027-04-08",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2330,6 +2425,11 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2026040405oshiromatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kishiwada-city",
+     "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202503p8.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2459,17 +2559,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "F:11:23",
+   "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-11-23",
-     "end": "2027-11-23",
+     "start": null,
+     "end": null,
      "month": 11,
-     "state": "uncertain",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2506,17 +2606,27 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "SAT:12:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-12-05",
+     "end": "2026-12-05",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 11,
-     "state": "month_only",
+     "start": "2027-12-04",
+     "end": "2027-12-04",
+     "month": 12,
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2526,6 +2636,16 @@
     {
      "year": 2023,
      "day": "2023-11-26",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-12-06",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-12-05",
      "state": "held"
     }
    ],
@@ -2538,6 +2658,11 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20261205takematsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kishiwada-city",
+     "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20251206-takematsuri.html",
      "checked_on": "2026-12-25"
     }
    ]

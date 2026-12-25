@@ -6,7 +6,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from region import MEDIA, ROOT, TREES, Region, catalogue, items_of_places, load_region, read, write
+from region import MEDIA, ROOT, TREES, Region, catalogue, items_of_places, load_region, names_of_place, read, write
 
 BRACKETS = re.compile(r"[（(].*?[）)]")
 SPACES = re.compile(r"[\s・「」『』~〜-]")
@@ -75,7 +75,7 @@ def without_picture(known: dict[str, list[dict]], items: dict[int, str], reviews
     return [
         f"{place['id']} {place['name_ja']} {items.get(place['id'], 'no item')}"
         for place in known["places"]
-        if place["kind"] != "venue" and items.get(place["id"]) not in seen
+        if place["kind"] != "venue" and seen.isdisjoint(names_of_place(place["id"], items))
     ]
 
 

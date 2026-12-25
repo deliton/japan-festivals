@@ -850,7 +850,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-14",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "osaka-city",
@@ -865,6 +871,11 @@
     {
      "source": "osaka-city",
      "url": "https://www.city.osaka.lg.jp/abeno/cmsfiles/contents/0000680/680010/202607.txt",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1092,7 +1103,7 @@
    "motif": "tanabata",
    "rule": "F:7:7:1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1100,7 +1111,7 @@
      "start": "2027-07-07",
      "end": "2027-07-07",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1109,7 +1120,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "abe-seimei-shrine",
      "url": "https://abeseimeijinjya.jp/event/",
      "checked_on": "2026-12-25"
     }
@@ -1133,7 +1144,7 @@
    "motif": "kagura",
    "rule": "F:9:26:1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1141,7 +1152,7 @@
      "start": "2027-09-26",
      "end": "2027-09-26",
      "month": 9,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1150,7 +1161,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "abe-seimei-shrine",
      "url": "https://abeseimeijinjya.jp/event/",
      "checked_on": "2026-12-25"
     }

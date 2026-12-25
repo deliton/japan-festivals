@@ -307,6 +307,23 @@
    "wikidata": null
   },
   {
+   "id": 271210026,
+   "registry": null,
+   "name_ja": "公園南小公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27121",
+   "address_ja": null,
+   "town_ja": "公園南矢田二丁目",
+   "town_en": "Koemminamiyata 2",
+   "lat": 34.603909,
+   "lon": 135.524938,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 271210029,
    "registry": null,
    "name_ja": "賽の神社（矢田の道祖神）",
@@ -1159,6 +1176,52 @@
    ]
   },
   {
+   "id": 271210014,
+   "place": 271210026,
+   "name_ja": "矢田西ふれあい盆おどり・花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000623/623718/20240702.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/higashisumiyoshi/cmsfiles/contents/0000595/595943/2p.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 271210016,
    "place": 271210005,
    "name_ja": "中井神社 夏祭り",
@@ -1633,7 +1696,7 @@
    "title_ja": "節分（厄除星祭）",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "http://www.horakuji.com/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -1642,7 +1705,7 @@
    "motif": "setsubun",
    "rule": "F:2:1:7",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1650,7 +1713,7 @@
      "start": "2027-02-01",
      "end": "2027-02-07",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1661,6 +1724,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E6%A5%BD%E5%AF%BA_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "horakuji",
+     "url": "http://www.horakuji.com/",
      "checked_on": "2026-12-25"
     }
    ]

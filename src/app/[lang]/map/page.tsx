@@ -39,7 +39,6 @@ export default async function Page({ params, searchParams }: PageProps<"/[lang]/
   const query: MapQuery = { ...asked, period: asked.period ?? shortestPeriod(asked, today) };
   const trial = process.env.NEXT_PUBLIC_PREVIEW === "1" ? oneOf(TRIALS, values.map) : undefined;
   preconnect(TILES, { crossOrigin: "anonymous" });
-  preload(TILES, { as: "fetch", crossOrigin: "anonymous" });
   preload(pointsAddress(lang, searchOf(query)), { as: "fetch", crossOrigin: "anonymous" });
   return (
     <div className={ui.page}>

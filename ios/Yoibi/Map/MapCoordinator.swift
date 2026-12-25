@@ -97,6 +97,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         guard edges != self.edges else { return }
         self.edges = edges
         map.layoutMargins = edges.margins
+        refresh(map)
         clear(map)
     }
 
@@ -112,15 +113,23 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     private func clear(_ map: MKMapView) {
         let window = MapWindow(map, edges: edges)
         for annotation in map.annotations where !(annotation is MKUserLocation) {
-            guard let view = map.view(for: annotation), view.cluster == nil else { continue }
-            view.alpha = view.isSelected || window.shows(view) ? 1 : 0
+            guard let view = map.view(for: annotation) else { continue }
+            Self.show(view, view.isSelected || window.shows(MapWindow.mark(of: view)))
         }
+    }
+
+    private static func show(_ view: MKAnnotationView, _ isShown: Bool) {
+        guard view.isEnabled != isShown else { return }
+        view.isEnabled = isShown
+        view.isAccessibilityElement = isShown
+        view.layer.mask = isShown ? nil : CALayer()
     }
 
     func mapView(_ map: MKMapView, viewFor annotation: any MKAnnotation) -> MKAnnotationView? {
         if annotation is MKUserLocation { return nil }
         let view = map.dequeueReusableAnnotationView(withIdentifier: Self.identifier(for: annotation), for: annotation)
         look?.dress(view, isSelected: false)
+        Self.show(view, true)
         return view
     }
 
@@ -155,6 +164,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         guard let event = view.annotation as? EventAnnotation, event.isSpot else { return }
         look?.dress(view, isSelected: false)
         report.tell(picked: [])
+        clear(map)
     }
 
     private func refresh(_ map: MKMapView) {
@@ -170,8 +180,8 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
         let important = Self.mostImportant(near)
         let missing = near.filter { selected.contains($0.id) && !important.contains($0) }
         replace(important + missing, on: map)
-        let seen = MapWindow(map, edges: edges).area(of: map)
-        report.tell(isEmpty: !groups.contains { seen.contains($0.mapPoint) })
+        let window = MapWindow(map, edges: edges)
+        report.tell(isEmpty: !near.contains { window.shows(MapWindow.mark(of: $0, on: map)) })
     }
 
     private func replace(_ groups: [MapGroup], on map: MKMapView) {

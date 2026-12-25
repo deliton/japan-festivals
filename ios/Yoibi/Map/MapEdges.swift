@@ -1,5 +1,6 @@
 import MapKit
 import UIKit
+import YoibiCore
 
 struct MapEdges: Equatable {
     var top: CGFloat = 50
@@ -25,18 +26,20 @@ struct MapWindow {
         ]
     }
 
-    func shows(_ view: MKAnnotationView) -> Bool {
-        let edge: CGFloat = view.frame.width > 60 ? 12 : 2
-        let mark = view.frame.insetBy(dx: edge, dy: edge)
-        return mark.minY >= open.minY && mark.maxY <= open.maxY && !taken.contains { $0.intersects(mark) }
+    func shows(_ mark: CGRect) -> Bool {
+        mark.minY >= open.minY && mark.maxY <= open.maxY && !taken.contains { $0.intersects(mark) }
     }
 
-    func area(of map: MKMapView) -> MKMapRect {
+    static func mark(of view: MKAnnotationView) -> CGRect {
+        let edge: CGFloat = view.frame.width > 60 ? 12 : 2
+        return view.frame.insetBy(dx: edge, dy: edge)
+    }
+
+    static func mark(of group: MapGroup, on map: MKMapView) -> CGRect {
         let visible = map.visibleMapRect
-        let scale = visible.width / Double(max(map.bounds.width, 1))
-        return MKMapRect(
-            x: visible.minX, y: visible.minY + scale * Double(open.minY), width: visible.width,
-            height: scale * Double(max(open.height, 0))
-        )
+        let scale = Double(map.bounds.width) / max(visible.width, 1)
+        let across = scale * (group.mapPoint.x - visible.minX)
+        let down = scale * (group.mapPoint.y - visible.minY)
+        return CGRect(x: across - 20, y: down - 20, width: 40, height: 40)
     }
 }

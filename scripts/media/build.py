@@ -129,21 +129,28 @@ def present(folder: Path) -> dict[str, object]:
     return {path.stem: read(path) for path in sorted(folder.glob("*.json"))}
 
 
-def write_images(folder: Path, towns: dict[str, list[dict]], sources: Sources) -> int:
-    before = {
-        town: [row for row in rows if unquote(row["page_url"]) not in sources.gone]
-        for town, rows in present(folder).items()
+def still_there(folder: Path, gone: set[str]) -> dict[str, list[dict]]:
+    return {
+        town: [row for row in rows if unquote(row["page_url"]) not in gone] for town, rows in present(folder).items()
     }
+
+
+def town_images(images: list[dict], before: list[dict], numbers: dict[str, int], town: str) -> list[dict]:
+    by_hand = {row["page_url"]: row for row in before if row["page_url"] not in numbers}
+    numbers |= {
+        image["page_url"]: by_hand.pop(image["page_url"])["id"] for image in images if image["page_url"] in by_hand
+    }
+    rows = with_first_dates(numbered(images, numbers, town), before)
+    return sorted([*by_hand.values(), *rows], key=lambda image: image["id"])
+
+
+def write_images(folder: Path, towns: dict[str, list[dict]], sources: Sources) -> int:
+    before = still_there(folder, sources.gone)
     files = {}
     for town in sorted({*before, *towns}):
         numbers = sources.numbers.get(town, {})
-        by_hand = {row["page_url"]: row for row in before.get(town, []) if row["page_url"] not in numbers}
         images = joined([image_of(row, sources) for row in towns.get(town, [])])
-        numbers |= {
-            image["page_url"]: by_hand.pop(image["page_url"])["id"] for image in images if image["page_url"] in by_hand
-        }
-        images = with_first_dates(numbered(images, numbers, town), before.get(town, []))
-        files[town] = sorted([*by_hand.values(), *images], key=lambda image: image["id"])
+        files[town] = town_images(images, before.get(town, []), numbers, town)
         if numbers:
             sources.numbers[town] = numbers
     replace_files(folder, files)

@@ -2,24 +2,26 @@
 
 import { useEffect, useState } from "react";
 import type { Lang } from "@/lib/dates";
-import { fillCells } from "../event/fill";
-import { EventGrid } from "../event/event-grid";
 import type { CardEvent } from "../event/types";
 import { isInJapan, nearParameter, type Origin, useOrigins, useVisit } from "../places/store";
-import ui from "../ui/ui.module.css";
 import { HOME } from "./copy";
+import { DateRow } from "./date-row";
 import styles from "./upcoming.module.css";
+
+const ROWS = 7;
 
 type Answer = { near: string; events: CardEvent[] | null };
 
 async function loadNear(near: string): Promise<CardEvent[]> {
   const answer = await fetch(
-    `/api/v1/events?near=${near}&radius_km=100&undated=0&state=confirmed,expected,uncertain&limit=12`,
+    `/api/v1/events?near=${near}&radius_km=100&undated=0&state=confirmed,expected,uncertain&limit=${ROWS}`,
   );
   if (!answer.ok) throw new Error(`events answered ${answer.status}`);
-  return ((await answer.json()) as { items: CardEvent[] }).items;
+  const { items } = (await answer.json()) as { items: CardEvent[] };
+  return items.toSorted((a, b) => (a.start_date ?? "").localeCompare(b.start_date ?? ""));
 }
 
+const NO_ORIGINS: readonly Origin[] = [];
 const NOWHERE: Answer = { near: "", events: [] };
 
 function useNearby(near: string): Answer | null {
@@ -54,15 +56,23 @@ export function Upcoming({ lang, today, events }: { lang: Lang; today: string; e
   const isAbroad = visit ? !isInJapan(visit) : places.length > 0 && !near;
   const answer = isAbroad ? NOWHERE : loaded;
   const origins = places.filter(isInJapan);
-  const nearby = answer?.events?.length ? fillCells(answer.events) : null;
+  const nearby = answer?.events?.length ? answer.events : null;
   return (
     <>
-      <p className={`${ui.muted} ${styles.caption}`} aria-live="polite">
+      <p className={styles.caption} aria-live="polite">
         {captionOf(answer, origins, lang)}
       </p>
-      <div className={styles.cards} aria-busy={Boolean(near) && !answer}>
-        <EventGrid events={nearby ?? events} lang={lang} today={today} origins={nearby ? origins : []} withReason />
-      </div>
+      <ol className={styles.rows} aria-busy={Boolean(near) && !answer}>
+        {(nearby ?? events).map((event) => (
+          <DateRow
+            key={event.occurrence_id}
+            event={event}
+            lang={lang}
+            today={today}
+            origins={nearby ? origins : NO_ORIGINS}
+          />
+        ))}
+      </ol>
     </>
   );
 }

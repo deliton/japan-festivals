@@ -20,7 +20,7 @@ STATES = {
 ANSWERS = ("asked", "granted", "refused")
 SHOWN = {
     "nothing": "Nothing.",
-    "facts": "Only the name, the date and the place of a festival, with a link to the page, as each one enters the catalogue.",
+    "facts": "The name, the date and the place of a festival, with a link, as each one enters the catalogue.",
     "text": "Facts from its pages, with the credit its licence asks for. No photo.",
 }
 KEYS = (
@@ -110,7 +110,7 @@ def table(owners: list[dict]) -> list[str]:
 def why(owner: dict) -> str:
     if owner["read_on"] is None:
         return owner["why"]
-    return f"{owner['why']} ({link('its rule', owner['rule_url'])}, read on {day(owner['read_on'])})"
+    return f"{owner['why']} ({link('read here', owner['rule_url'])} on {day(owner['read_on'])})"
 
 
 def entry(number: int, owner: dict) -> list[str]:

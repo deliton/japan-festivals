@@ -1,6 +1,6 @@
 {
   "introduction": [
-    "Owners whose photos or words the project leaves out, or uses only as facts, and what to ask each of them. The requests go out after the launch, and nobody here has been contacted before the state says so.",
+    "Owners whose photos or words the project leaves out, or uses only as facts, and what to ask each of them. The requests go out after the launch. An owner has been contacted only if its state says so.",
     "",
     "The count of festivals says how many entries were read on pages of that owner. It covers Kobe and Akashi (436 festivals) and the 26 municipalities of Osaka read by 25 December 2026 (833 festivals, of 72 municipalities), so it will grow, and new owners will come. A festival can count for several owners.",
     "",
@@ -58,7 +58,7 @@
           "url": "https://osaka-info.jp/spot/hinejinja/"
         }
       ],
-      "why": "Photos are free only to promote tourism to Osaka, and each use needs its own application. The rules speak of brochures, news, advertising and websites, not of apps. Passing a photo on to others is not allowed, and a paid version without ads may count as selling.",
+      "why": "Photos are free only to promote tourism to Osaka, and each use needs its own application. The rules speak of brochures, news, advertising and websites, not of apps. Passing a photo on to others and selling it are not allowed, so it is not clear whether an app with ads and a paid version fits.",
       "rule_url": "https://photo.osaka-info.jp/guide/",
       "read_on": "2026-12-25",
       "ask": "Ask first whether an app with ads and a paid version counts, then one application per photo",
@@ -178,7 +178,7 @@
       "group": "photos",
       "reason": "Tourism promotion only, nothing said of apps",
       "sources": [],
-      "want": "Photos of the festivals of the six prefectures of Tohoku and Niigata, for when the catalogue reaches them.",
+      "want": "Photos of the festivals of Tohoku, for when the catalogue reaches it.",
       "examples": [],
       "why": "Photos are free to promote tourism to Tohoku, with no application and no credit. The page of each photo forbids reproduction without permission, and nothing is said of apps, ads or paid versions, so the use has to be confirmed.",
       "rule_url": "https://www.tohokukanko.jp/photos/index_1________2.html",
@@ -231,9 +231,7 @@
       "name_en": "Hyogo Shrine Association",
       "group": "guides",
       "reason": "No licence stated",
-      "sources": [
-        "hyogo-jinjacho"
-      ],
+      "sources": ["hyogo-jinjacho"],
       "want": "The page of each shrine in its register: history, deities and festival days.",
       "examples": [
         {
@@ -260,9 +258,7 @@
       "name_en": "Survey of floats and danjiri (personal site)",
       "group": "guides",
       "reason": "No licence stated",
-      "sources": [
-        "iwanee"
-      ],
+      "sources": ["iwanee"],
       "want": "Its notes on the floats of each district, and its photos.",
       "examples": [
         {
@@ -290,14 +286,14 @@
       "group": "guides",
       "reason": "No licence stated",
       "sources": [],
-      "want": "Its descriptions of the school district festivals of Hirakata and Katano.",
+      "want": "Its descriptions of small neighbourhood festivals.",
       "examples": [
         {
           "name": "枚方の夏祭り",
           "url": "https://local-media.heteml.net/?p=51234"
         }
       ],
-      "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
+      "why": "No rule on reuse was found. Without a licence, words and photos need a yes.",
       "rule_url": "https://local-media.heteml.net/",
       "read_on": "2026-12-25",
       "ask": "Contact page",
@@ -312,9 +308,7 @@
       "name_en": "Saa Akashi",
       "group": "guides",
       "reason": "No licence stated",
-      "sources": [
-        "akashi-ganbaro"
-      ],
+      "sources": ["akashi-ganbaro"],
       "want": "Its photos and descriptions of the summer festivals of the neighbourhoods of Akashi.",
       "examples": [
         {
@@ -337,9 +331,7 @@
       "name_en": "Akashi Journal",
       "group": "guides",
       "reason": "No licence stated",
-      "sources": [
-        "akashi-journal"
-      ],
+      "sources": ["akashi-journal"],
       "want": "Its photos and reports of the autumn festivals of Akashi.",
       "examples": [
         {
@@ -362,9 +354,7 @@
       "name_en": "Akashi Towns",
       "group": "guides",
       "reason": "No licence stated",
-      "sources": [
-        "akashi-towns"
-      ],
+      "sources": ["akashi-towns"],
       "want": "Its photos and reports of the festivals of Akashi.",
       "examples": [
         {
@@ -392,7 +382,7 @@
       "group": "guides",
       "reason": "Permission in advance, commercial use is paid",
       "sources": [],
-      "want": "Its photos and reports of danjiri and Bon dances in Kishiwada, Kaizuka, Yao and Kobe.",
+      "want": "Its photos and reports of danjiri and Bon dances, town by town.",
       "examples": [
         {
           "name": "八木地区だんじり祭",
@@ -831,9 +821,7 @@
       "name_en": "Nagata Shrine",
       "group": "organisers",
       "reason": "No licence stated",
-      "sources": [
-        "nagata-shrine"
-      ],
+      "sources": ["nagata-shrine"],
       "want": "Photos of its own festivals, and a line of its own words on their history.",
       "examples": [
         {
@@ -856,9 +844,7 @@
       "name_en": "Yanagihara Ebisu Shrine",
       "group": "organisers",
       "reason": "No licence stated",
-      "sources": [
-        "yanagihara-ebisu"
-      ],
+      "sources": ["yanagihara-ebisu"],
       "want": "Photos of its own festivals, and a line of its own words on their history.",
       "examples": [],
       "why": "No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes.",
@@ -876,9 +862,7 @@
       "name_en": "Kobe Festival association",
       "group": "organisers",
       "reason": "No licence stated",
-      "sources": [
-        "kobe-matsuri"
-      ],
+      "sources": ["kobe-matsuri"],
       "want": "Photos of its own festivals, and a line of its own words on their history.",
       "examples": [
         {
@@ -901,9 +885,7 @@
       "name_en": "Nankinmachi Shopping Street association",
       "group": "organisers",
       "reason": "No licence stated",
-      "sources": [
-        "nankinmachi"
-      ],
+      "sources": ["nankinmachi"],
       "want": "Photos of its own festivals, and a line of its own words on their history.",
       "examples": [
         {
@@ -938,8 +920,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:%E6%B3%89%E5%8D%97%E5%B8%82%E7%A5%AD%E7%A4%BC%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89.jpg"
         }
       ],
-      "why": "The licence of the file asks for the name of its author, and the page names none, so the credit cannot be written.",
-      "rule_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "why": "The page of the file names no author, so there is no name for the credit and nobody who confirms the licence.",
+      "rule_url": "https://commons.wikimedia.org/wiki/File:Ichibainari_YAGURA.JPG",
       "read_on": "2026-12-25",
       "ask": "Ask on the talk page of the file, or of the account that uploaded it",
       "ask_url": "https://commons.wikimedia.org/wiki/File:Ichibainari_YAGURA.JPG",
@@ -961,8 +943,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg"
         }
       ],
-      "why": "The licence of the file asks for the name of its author, and the page names none, so the credit cannot be written.",
-      "rule_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "why": "The page of the file names no author, so there is no name for the credit and nobody who confirms the licence.",
+      "rule_url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg",
       "read_on": "2026-12-25",
       "ask": "Ask on the talk page of the file, or of the account that uploaded it",
       "ask_url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg",
@@ -984,8 +966,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E7%94%B0%E7%A5%9E%E7%A4%BE.JPG"
         }
       ],
-      "why": "The licence of the file asks for the name of its author, and the page names none, so the credit cannot be written.",
-      "rule_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "why": "The page of the file names no author, so there is no name for the credit and nobody who confirms the licence.",
+      "rule_url": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E7%94%B0%E7%A5%9E%E7%A4%BE.JPG",
       "read_on": "2026-12-25",
       "ask": "Ask on the talk page of the file, or of the account that uploaded it",
       "ask_url": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E7%94%B0%E7%A5%9E%E7%A4%BE.JPG",
@@ -1007,8 +989,8 @@
           "url": "https://commons.wikimedia.org/wiki/File:Minatogawajinja-shomen.jpg"
         }
       ],
-      "why": "The licence of the file asks for the name of its author, and the page names none, so the credit cannot be written.",
-      "rule_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "why": "The page of the file names no author, so there is no name for the credit and nobody who confirms the licence.",
+      "rule_url": "https://commons.wikimedia.org/wiki/File:Minatogawajinja-shomen.jpg",
       "read_on": "2026-12-25",
       "ask": "Ask on the talk page of the file, or of the account that uploaded it",
       "ask_url": "https://commons.wikimedia.org/wiki/File:Minatogawajinja-shomen.jpg",
@@ -1091,9 +1073,7 @@
       "name_en": "Walkerplus, KADOKAWA",
       "group": "listings",
       "reason": "Private use only, links need approval too",
-      "sources": [
-        "walkerplus"
-      ],
+      "sources": ["walkerplus"],
       "want": "Its national lists of fireworks and festivals, as facts to check dates against.",
       "examples": [],
       "why": "Only private use is allowed. Copying, changing and publishing need permission, and so do links, which may cost a fee.",
@@ -1111,9 +1091,7 @@
       "name_en": "Jorudan",
       "group": "listings",
       "reason": "Reproduction forbidden",
-      "sources": [
-        "jorudan"
-      ],
+      "sources": ["jorudan"],
       "want": "Its national list of fireworks, as facts to check dates against.",
       "examples": [],
       "why": "Reproducing, copying or changing its content is forbidden. Part of the data comes from another company, MAPPLE.",

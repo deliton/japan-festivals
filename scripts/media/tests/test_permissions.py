@@ -61,7 +61,7 @@ class PermissionsTest(unittest.TestCase):
     def test_the_page_tells_the_rule_the_day_and_the_state(self):
         text = page(register(state="granted", state_on="2027-03-02"))
         self.assertIn("Granted on 2 March 2027", text)
-        self.assertIn("([its rule](https://example.jp/rule), read on 25 December 2026)", text)
+        self.assertIn("([read here](https://example.jp/rule) on 25 December 2026)", text)
         self.assertIn("| 1 | 例市 · Example City | Reproduction needs permission | 3 |", text)
 
     def test_owners_follow_the_order_of_the_groups(self):
@@ -71,7 +71,7 @@ class PermissionsTest(unittest.TestCase):
         self.assertLess(text.index("First City"), text.index("Example City"))
 
     def test_a_rule_that_was_not_read_gets_no_day(self):
-        self.assertNotIn("read on", page(register(read_on=None)))
+        self.assertNotIn("read here", page(register(read_on=None)))
 
     def test_the_register_of_the_repository_is_right_and_its_page_is_current(self):
         found = read(REGISTER)

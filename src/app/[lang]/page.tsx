@@ -57,26 +57,24 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
   const words = HOME[lang];
   const events = upcoming(today);
   return (
-    <>
+    <div className={ui.page}>
       <Hero lang={lang} />
-      <div className={ui.page}>
-        <div className={styles.columns}>
-          <div>
-            <Section title={words.coming} more={{ href: `/${lang}/list`, label: words.all }}>
-              {events.length > 0 ? <Upcoming lang={lang} today={today} events={events} /> : <p>{words.empty}</p>}
-            </Section>
-            <AdSlot lang={lang} slot="list" shape="banner" />
-          </div>
-          <div>
-            <Calendar lang={lang} today={today} />
-            <Section title={words.areas} more={{ href: `/${lang}/areas`, label: words.allAreas }}>
-              <AreaList areas={coveredPrefectures().slice(0, 7)} lang={lang} />
-            </Section>
-          </div>
+      <div className={styles.columns}>
+        <div>
+          <Section title={words.coming} more={{ href: `/${lang}/list`, label: words.all }}>
+            {events.length > 0 ? <Upcoming lang={lang} today={today} events={events} /> : <p>{words.empty}</p>}
+          </Section>
+          <AdSlot lang={lang} slot="list" shape="banner" />
         </div>
-        <StateLegend lang={lang} />
-        <AppNote lang={lang} />
+        <div>
+          <Calendar lang={lang} today={today} />
+          <Section title={words.areas} more={{ href: `/${lang}/areas`, label: words.allAreas }}>
+            <AreaList areas={coveredPrefectures().slice(0, 7)} lang={lang} />
+          </Section>
+        </div>
       </div>
-    </>
+      <StateLegend lang={lang} />
+      <AppNote lang={lang} />
+    </div>
   );
 }

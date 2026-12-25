@@ -4,7 +4,6 @@ export const HOME: Record<
   Lang,
   {
     title: string;
-    lead: string;
     search: string;
     searchHint: string;
     go: string;
@@ -30,7 +29,6 @@ export const HOME: Record<
 > = {
   ja: {
     title: "近くの祭りと花火が見つかる",
-    lead: "近所の秋祭りから全国の花火大会まで。その日付がどのくらい確かかも、あわせて分かります。",
     search: "祭りや市区町村で探す",
     searchHint: "市区町村・祭り",
     go: "探す",
@@ -55,7 +53,6 @@ export const HOME: Record<
   },
   en: {
     title: "Find matsuri and fireworks near you",
-    lead: "From the shrine festival down the road to the big summer fireworks, with how sure each date is.",
     search: "Search a festival or city",
     searchHint: "City or festival",
     go: "Search",

@@ -60,7 +60,7 @@ struct PlaceNames: View {
     var body: some View {
         FlowLayout(spacing: 12, lineSpacing: 4) {
             if model.places.isEmpty {
-                Text(language("全国（場所は未設定）", "All Japan (no places set)"))
+                Text(language("場所は未設定", "No places set"))
             }
             ForEach(model.places) { place in
                 HStack(spacing: 3) {

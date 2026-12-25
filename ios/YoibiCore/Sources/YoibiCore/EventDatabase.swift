@@ -69,6 +69,22 @@ public final class EventDatabase {
         }.compactMap { $0 }
     }
 
+    public func textCredits() throws -> [TextCredit] {
+        try connection.rows(
+            """
+            SELECT event_text.id, event.name_ja, event.name_en, lang, \(Self.creditColumns) FROM event_text
+            JOIN event ON event.id = event_id WHERE origin <> 'own' ORDER BY event_text.id
+            """
+        ) { row in
+            Language(rawValue: row.text(3)).map {
+                TextCredit(
+                    id: row.integer(0), eventNameJa: row.text(1), eventNameEn: row.optionalText(2), language: $0,
+                    credit: Self.credit(from: row, at: 4)
+                )
+            }
+        }.compactMap { $0 }
+    }
+
     public func allSources() throws -> [EventSource] {
         try connection.rows(
             """
@@ -143,7 +159,7 @@ public final class EventDatabase {
         var stories: [Language: EventStory] = [:]
         try connection.forEach(
             """
-            SELECT lang, history_subject, content, licence, origin, source_name, source_url, licence_url
+            SELECT lang, history_subject, content, \(Self.creditColumns)
             FROM event_text WHERE event_id = ?
             """,
             [.init(event)]
@@ -152,11 +168,7 @@ public final class EventDatabase {
             let packed = try JSONDecoder().decode(PackedStory.self, from: Inflate.raw(row.blob(2)))
             stories[language] = EventStory(
                 about: packed.about, history: packed.history, isAboutPlace: row.optionalText(1) == "place",
-                credit: StoryCredit(
-                    origin: StoryCredit.Origin(rawValue: row.text(4)) ?? .copied, sourceName: row.optionalText(5),
-                    sourceURL: row.optionalText(6).flatMap { URL(string: $0) }, licence: row.text(3),
-                    licenceURL: row.optionalText(7).flatMap { URL(string: $0) }
-                )
+                credit: Self.credit(from: row, at: 3)
             )
         }
         return stories

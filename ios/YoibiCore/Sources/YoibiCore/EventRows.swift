@@ -18,6 +18,17 @@ extension EventDatabase {
         source_name, page_url, licence, licence_url, credit_line, changes, focus_x, focus_y, taken_on
         """
 
+    static let creditColumns = "licence, origin, source_name, source_url, licence_url"
+
+    static func credit(from row: SQLiteRow, at column: Int32) -> StoryCredit {
+        StoryCredit(
+            origin: StoryCredit.Origin(rawValue: row.text(column + 1)) ?? .copied,
+            sourceName: row.optionalText(column + 2),
+            sourceURL: row.optionalText(column + 3).flatMap { URL(string: $0) }, licence: row.text(column),
+            licenceURL: row.optionalText(column + 4).flatMap { URL(string: $0) }
+        )
+    }
+
     static func summary(from row: SQLiteRow, photos: [Int: CardPhoto]) -> EventSummary {
         EventSummary(
             id: row.integer(0), eventID: row.integer(1), nameJa: row.text(2), nameEn: row.optionalText(3),

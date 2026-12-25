@@ -134,6 +134,14 @@ public struct EventDetail: Sendable {
     public let checkedOn: Day?
 }
 
+public struct TextCredit: Identifiable, Hashable, Sendable {
+    public let id: Int
+    public let eventNameJa: String
+    public let eventNameEn: String?
+    public let language: Language
+    public let credit: StoryCredit
+}
+
 public struct PhotoCredit: Identifiable, Hashable, Sendable {
     public let photo: EventPhoto
     public let eventNameJa: String

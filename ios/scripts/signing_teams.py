@@ -20,7 +20,7 @@ def teams(certificates: str) -> list[str]:
 def main() -> int:
     found = teams(sys.stdin.read())
     if not found:
-        print("error: no Apple Development certificate. Open Xcode, Settings, Accounts and sign in", file=sys.stderr)
+        print("error: no Apple Development certificate. In Xcode, Settings, Accounts, Manage Certificates, add one", file=sys.stderr)
         return 1
     print("\n".join(found))
     return 0

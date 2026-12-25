@@ -73,6 +73,13 @@ enum AppConfiguration {
         text("YoibiServerHost").flatMap { URL(string: "https://\($0)") }
     }
 
+    static var contact: String? {
+        #if DEBUG
+            if let sample = UserDefaults.standard.string(forKey: "contact") { return sample }
+        #endif
+        return text("YoibiContactEmail")
+    }
+
     static var sharesPhotos: Bool { text("YoibiPhotoSharing") == "YES" }
 
     static var adFreeProduct: String { text("YoibiAdFreeProduct") ?? "" }

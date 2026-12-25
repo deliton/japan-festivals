@@ -4,6 +4,7 @@ import YoibiCore
 struct MapScreen: View {
     @Environment(AppModel.self) private var model
     @Environment(\.language) private var language
+    @Environment(\.scenePhase) private var scene
     @State private var path: [Route] = []
     @State private var period = MapPeriod.all
     @State private var grouping: MapGrouping?
@@ -31,7 +32,11 @@ struct MapScreen: View {
         .sheet(isPresented: showsList) {
             SameSpotSheet(events: picked, today: model.today) { path.append(.event($0)) }
         }
-        .onDisappear { isLocationMissing = false }
+        .onDisappear {
+            isLocationMissing = false
+            showsUser = false
+        }
+        .onChange(of: scene) { if scene == .background { showsUser = false } }
         .onAppear {
             if let requested = model.options.mapPeriod { period = requested }
             if model.options.showsJapan { move = MapMove(target: .japan) }
@@ -67,18 +72,31 @@ struct MapScreen: View {
 
     private var emptyCard: some View {
         VStack(spacing: 14) {
-            Text(language("この範囲にはありません", "Nothing in this area")).font(.zenBlack(20))
-            Button {
-                move = MapMove(target: .wider)
-            } label: {
-                IconLabel(icon: .minus, text: language("地図を広げる", "Zoom out"))
+            if grouping?.isEmpty == true {
+                Text(language("この条件で分かっている予定はありません", "No known events for this choice")).font(.zenBlack(20))
+                if period != .all || model.isFiltering {
+                    Button(language("すべて表示", "Show all"), action: showAll).buttonStyle(PrimaryButtonStyle())
+                }
+            } else {
+                Text(language("この範囲に分かっている予定はありません", "No known events in this area")).font(.zenBlack(20))
+                Button {
+                    move = MapMove(target: .wider)
+                } label: {
+                    IconLabel(icon: .minus, text: language("地図を広げる", "Zoom out"))
+                }
+                .buttonStyle(PrimaryButtonStyle())
             }
-            .buttonStyle(PrimaryButtonStyle())
         }
+        .multilineTextAlignment(.center)
         .foregroundStyle(Color.ink)
         .padding(.horizontal, 20).padding(.vertical, 24)
         .background(Color.surface, in: .rect(cornerRadius: 16))
         .padding(.horizontal, 32)
+    }
+
+    private func showAll() {
+        if period == .all { model.filter.clear() }
+        period = .all
     }
 
     private var showsList: Binding<Bool> {
@@ -100,7 +118,7 @@ struct MapScreen: View {
         let request = request
         let made = await request.grouping()
         guard !Task.isCancelled else { return }
-        picked = []
+        if made.id != grouping?.id || revision != request.snapshot?.revision { picked = [] }
         grouping = made
         revision = request.snapshot?.revision
         if let pick = model.options.pick, let event = model.events.first(where: { $0.eventID == pick }) {
@@ -208,7 +226,7 @@ struct MapBanner: View {
         if model.isLocationDenied {
             HStack(alignment: .top, spacing: 10) {
                 YoibiIcon(.locate, size: 20)
-                LocationProblem(problem: .denied)
+                LocationProblem(problem: .denied, searches: false)
             }
             .modifier(BannerFrame())
         } else if isLocationMissing {

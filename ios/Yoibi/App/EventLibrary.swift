@@ -34,6 +34,10 @@ actor EventLibrary {
         try open().photoCredits()
     }
 
+    func textCredits() throws -> [TextCredit] {
+        try open().textCredits()
+    }
+
     func sources() throws -> [EventSource] {
         try open().allSources()
     }

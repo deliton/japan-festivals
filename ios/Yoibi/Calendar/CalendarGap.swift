@@ -56,13 +56,13 @@ struct CalendarSentence {
     }
 
     private func single(_ plan: MonthPlan, _ name: String) -> String? {
-        guard plan.total == 1, plan.undated.isEmpty, let cell = plan.cells.first(where: \.hasEvents) else { return nil }
+        guard let event = plan.onlyEvent, event.start != nil else { return nil }
         let text = EventText(language: language, today: plan.month.first)
         let base = language(
-            "\(scopeJa)\(name)の予定は、\(cell.day.day)日(\(text.weekday(cell.day)))の1件だけです。",
-            "The only known event in \(name)\(scopeEn) is on \(text.day(cell.day))."
+            "\(scopeJa)\(name)の予定は、\(text.when(event))の1件だけです。",
+            "The only known event in \(name)\(scopeEn) is \(text.when(event))."
         )
-        return base + certainty(cell)
+        return base + certainty(event.state)
     }
 
     private var scopeJa: String {
@@ -73,11 +73,12 @@ struct CalendarSentence {
         limit.isFiltered ? " that matches your filters" : limit.isNear ? " near your places" : ""
     }
 
-    private func certainty(_ cell: DayCell) -> String {
-        if cell.hasConfirmed { return "" }
-        return cell.isAllUncertain
-            ? language("日程は未確認です。", " Its date is not confirmed.")
-            : language("日程は例年からの見込みです。", " Its date is expected, not confirmed.")
+    private func certainty(_ state: DateState) -> String {
+        switch state {
+        case .confirmed: ""
+        case .expected: language("日程は見込みです。", " Its date is expected, not confirmed.")
+        default: language("日程は未確認です。", " Its date is not confirmed.")
+        }
     }
 }
 

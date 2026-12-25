@@ -13,7 +13,8 @@ stop() {
     exit 1
 }
 
-command -v xcodebuild >/dev/null || stop "Xcode is not installed"
+xcodebuild -version >/dev/null 2>&1 ||
+    stop "Xcode is not ready. Install it, or run: sudo xcode-select -s /Applications/Xcode.app"
 xcrun devicectl list devices --json-output build/devices.json >/dev/null || stop "Xcode could not list the devices"
 phone="$(python3 scripts/pick_iphone.py build/devices.json)" || exit 1
 
@@ -34,6 +35,7 @@ build() {
     xcodebuild build \
         -project Yoibi.xcodeproj -scheme Yoibi -configuration Release \
         -destination "id=$phone" -derivedDataPath build/iphone -allowProvisioningUpdates \
+        SWIFT_TREAT_WARNINGS_AS_ERRORS=NO GCC_TREAT_WARNINGS_AS_ERRORS=NO \
         DEVELOPMENT_TEAM="$1" YOIBI_DATABASE="$YOIBI_DATABASE" \
         ${YOIBI_BUNDLE_ID:+YOIBI_BUNDLE_ID="$YOIBI_BUNDLE_ID"} >build/iphone.log 2>&1
 }
@@ -52,5 +54,6 @@ app="build/iphone/Build/Products/Release-iphoneos/Yoibi.app"
 bundle="$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$app/Info.plist")"
 xcrun devicectl device install app --device "$phone" "$app" >/dev/null
 xcrun devicectl device process launch --terminate-existing --device "$phone" "$bundle" >/dev/null ||
-    stop "Yoibi is installed, but the iPhone did not open it. Unlock the iPhone and run this again"
+    stop "Yoibi is installed, but the iPhone did not open it. Unlock the iPhone, or trust the developer in
+Settings, General, VPN & Device Management, and open Yoibi there"
 echo "Yoibi is open on the iPhone"

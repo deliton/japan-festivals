@@ -135,6 +135,7 @@ struct LocationProblem: View {
     @Environment(\.language) private var language
     @Environment(\.openURL) private var openURL
     let problem: PlaceError
+    var searches = true
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -151,6 +152,7 @@ struct LocationProblem: View {
 
     private var text: String {
         switch problem {
+        case .denied where !searches: language("位置情報がオフです。", "Location is off.")
         case .denied:
             language("位置情報がオフです。駅名や市区町村で探せます。", "Location is off. You can search by station or city.")
         case .unavailable:

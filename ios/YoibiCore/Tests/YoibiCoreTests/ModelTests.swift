@@ -46,6 +46,15 @@ struct ModelTests {
         #expect(!PositionPrecision.venue.isApproximate)
     }
 
+    @Test func saysWhichAreasAreKnown() {
+        let events = [Fixture.event(1), Fixture.event(2)]
+        #expect(EventText(language: .japanese, today: Fixture.today).coverage(events) == "兵庫県2件")
+        #expect(EventText(language: .english, today: Fixture.today).coverage(events) == "Hyogo (2)")
+        #expect(EventText(language: .english, today: Fixture.today).coverage([]).isEmpty)
+        let unsure = Fixture.event(3, start: "2027-10-06", state: .uncertain)
+        #expect(EventText(language: .english, today: Fixture.today).soon(unsure) == nil)
+    }
+
     @Test func dropsPlacesThatAreNoLongerSaved() {
         let filter = EventFilter(places: [.home, .third])
         #expect(filter.resolved(for: [Fixture.home]).places == [.home])

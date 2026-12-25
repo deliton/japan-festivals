@@ -50,11 +50,11 @@ struct EventTextTests {
         #expect(RuleText(language: .english).text(sunday) == "the second Sunday of October and the day before")
         #expect(
             RuleText(language: .japanese).warning(Fixture.event(1), rule: sunday)
-                == "主催者の発表はまだありません。例年は10月の第2日曜とその前日です。出かける前に公式情報を確認してください。"
+                == "主催者の発表は、まだ確認できていません。例年は10月の第2日曜とその前日です。出かける前に公式情報を確認してください。"
         )
         #expect(
             RuleText(language: .english).warning(Fixture.event(1), rule: nil)
-                == "The organiser has not announced this date yet. Check official information before you go."
+                == "We have not found an announcement from the organiser yet. Check official information before you go."
         )
         #expect(RuleText(language: .japanese).warning(Fixture.event(1, state: .confirmed), rule: sunday) == nil)
         for kind in ["fixed_date", "nth_weekday", "nearest_sunday", "nearest_weekend", "first_horse_day", "setsubun"] {

@@ -130,7 +130,9 @@ final class AppModel {
             return
         }
         for await path in monitor {
+            let wasOnline = isOnline
             isOnline = path.status == .satisfied
+            if isOnline, !wasOnline { await refresh() }
         }
     }
 }

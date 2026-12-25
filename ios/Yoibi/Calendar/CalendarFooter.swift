@@ -200,7 +200,7 @@ struct LegendSheet: View {
     private var note: String {
         CalendarLimit(model).isNear
             ? language("灯りの高さは、設定した場所の近くの件数です。", "The height of the light is the number of events near your places.")
-            : language("灯りの高さは、全国の件数です。", "The height of the light is the number of events in all Japan.")
+            : language("灯りの高さは、分かっている予定すべての件数です。", "The height of the light is the number of all known events.")
     }
 
     private func row(_ text: String, @ViewBuilder mark: () -> some View) -> some View {

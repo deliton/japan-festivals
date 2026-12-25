@@ -5,8 +5,8 @@ import YoibiCore
 @MainActor
 final class PlaceFinder: PlaceSearching, PlaceLocating {
     private static let japan = MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 36.5, longitude: 137.5),
-        span: MKCoordinateSpan(latitudeDelta: 24, longitudeDelta: 26)
+        center: CLLocationCoordinate2D(latitude: 34.7, longitude: 135.5),
+        span: MKCoordinateSpan(latitudeDelta: 23.4, longitudeDelta: 27)
     )
 
     nonisolated init() {}
@@ -27,7 +27,7 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         return try await withCheckedThrowingContinuation { waiting in
             search.start { answer, error in
                 if let answer {
-                    waiting.resume(returning: answer.mapItems.compactMap(Self.result))
+                    waiting.resume(returning: answer.mapItems.compactMap { Self.result($0, language) })
                 } else if (error as? MKError)?.code == .placemarkNotFound {
                     waiting.resume(returning: [])
                 } else {
@@ -69,11 +69,11 @@ final class PlaceFinder: PlaceSearching, PlaceLocating {
         throw PlaceError.unavailable
     }
 
-    private nonisolated static func result(_ item: MKMapItem) -> PlaceResult? {
+    private nonisolated static func result(_ item: MKMapItem, _ language: Language) -> PlaceResult? {
         let mark = item.placemark
         guard mark.isoCountryCode == nil || mark.isoCountryCode == "JP" else { return nil }
         guard let name = item.name ?? mark.locality else { return nil }
-        let area = [mark.administrativeArea, mark.locality].compactMap { $0 }.joined()
+        let area = [mark.administrativeArea, mark.locality].compactMap { $0 }.joined(separator: language("", ", "))
         return PlaceResult(
             name: name, area: area, latitude: mark.coordinate.latitude, longitude: mark.coordinate.longitude)
     }

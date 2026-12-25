@@ -28,7 +28,7 @@ struct SettingsPage: View {
             }
             RowGroup {
                 link(.about, language("データについて", "About the data"))
-                link(.credits, language("写真の出典", "Photo credits"))
+                link(.credits, language("写真と文章の出典", "Photo and text credits"))
                 link(.privacy, language("プライバシー", "Privacy"))
                 HStack {
                     Text(language("バージョン", "Version"))

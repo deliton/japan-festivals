@@ -37,6 +37,7 @@ struct DatabaseTests {
         #expect(detail.sources.first?.nameJa == "見本市")
         #expect(try database.detail(of: 99) == nil)
         #expect(try database.photoCredits().count == 1)
+        #expect(try database.textCredits().map(\.credit.sourceName) == ["見本百科"])
         #expect(try database.allSources().count == 1)
     }
 }

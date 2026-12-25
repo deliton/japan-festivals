@@ -44,6 +44,7 @@ public struct MonthPlan: Sendable {
     public let yearCounts: [Int]
     public let motif: Motif?
     public let hasAnyKnownEvent: Bool
+    public let onlyEvent: EventSummary?
 
     public var leadingBlanks: Int { month.first.weekday }
     public var total: Int { yearCounts[month.month - 1] }
@@ -82,6 +83,7 @@ public struct CalendarPlanner: Sendable {
         let platinum = national.filter { $0.start != nil && $0.overlaps(range) }
         let holidays = Holidays.days(in: month.year)
         let ranking = Ranking(today: today, places: places)
+        let known = scoped.filter { $0.state != .cancelled && $0.overlaps(range) }
         return MonthPlan(
             month: month,
             cells: month.days.map { cell($0, inMonth, platinum, holidays) },
@@ -89,7 +91,8 @@ public struct CalendarPlanner: Sendable {
                 .map { ranking.rank($0) }.sorted { ($1.score, $0.id) < ($0.score, $1.id) },
             yearCounts: (1...12).map { count(in: YearMonth(year: month.year, month: $0)) },
             motif: motif(inMonth + platinum),
-            hasAnyKnownEvent: events.contains { $0.state != .cancelled && $0.overlaps(range) }
+            hasAnyKnownEvent: events.contains { $0.state != .cancelled && $0.overlaps(range) },
+            onlyEvent: known.count == 1 ? known.first : nil
         )
     }
 

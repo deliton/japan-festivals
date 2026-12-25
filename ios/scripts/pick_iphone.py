@@ -13,6 +13,8 @@ def iphones(answer: dict) -> list[dict]:
             continue
         if connection.get("pairingState") != "paired":
             continue
+        if connection.get("tunnelState") == "unavailable":
+            continue
         found.append(device)
     return sorted(found, key=lambda device: device["connectionProperties"].get("transportType") != "wired")
 
@@ -20,7 +22,7 @@ def iphones(answer: dict) -> list[dict]:
 def main() -> int:
     phones = iphones(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")))
     if not phones:
-        print("error: no paired iPhone. Connect it by cable, unlock it and tap Trust", file=sys.stderr)
+        print("error: no iPhone in reach. Connect it by cable, unlock it and tap Trust", file=sys.stderr)
         return 1
     phone = phones[0]
     if phone.get("deviceProperties", {}).get("developerModeStatus") == "disabled":

@@ -32,11 +32,29 @@ describe("text", () => {
   it("has a sentence for every rule in the database", () => {
     expectRuleSentences(db);
   });
+});
 
-  it("offers event data to search engines only for announced dates", () => {
-    expect(structuredData(detail("塩屋 盆踊り"), "ja")).toEqual([]);
-    expect(structuredData(detail("神戸ルミナリエ"), "en")).toMatchObject([
-      { startDate: "2027-01-29", endDate: "2027-02-07", name: "32nd Kobe Luminarie" },
+describe("the data for search engines", () => {
+  it("gives an event only for announced dates", () => {
+    expect(structuredData(detail("塩屋 盆踊り"), "ja", "")).toEqual([]);
+    expect(structuredData(detail("神戸ルミナリエ"), "en", "Lights.")).toMatchObject([
+      {
+        startDate: "2027-01-29",
+        endDate: "2027-02-07",
+        name: "32nd Kobe Luminarie",
+        description: "Lights.",
+        location: { address: { addressRegion: "Hyogo", addressLocality: "Chuo-ku, Kobe" } },
+      },
+    ]);
+  });
+
+  it("never gives the photo of a place as the photo of the festival", () => {
+    const luminarie = detail("神戸ルミナリエ");
+    const [photo] = detail("海神社 盆踊り").images;
+    const images = [must(photo), { ...must(photo), kind: "event" as const, url: "https://example.org/lights.jpg" }];
+    expect(structuredData({ ...luminarie, images: [] }, "ja", "")[0]).not.toHaveProperty("image");
+    expect(structuredData({ ...luminarie, images }, "ja", "")).toMatchObject([
+      { image: ["https://example.org/lights.jpg"] },
     ]);
   });
 });

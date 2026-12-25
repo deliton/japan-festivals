@@ -22,7 +22,7 @@ export const isUnread = ({ place_kind, reading, place_reading, name_ja }: EventS
   NAMED_AFTER_PLACE.has(place_kind) && !reading && !place_reading && /\p{Script=Han}/u.test(name_ja);
 
 function addressBeside(event: EventSummary): string {
-  const address = event.address_ja ?? "";
+  const address = event.address_ja ?? event.town_ja ?? "";
   return `${event.city_ja}${event.place_ja.includes(address) ? "" : address}`;
 }
 

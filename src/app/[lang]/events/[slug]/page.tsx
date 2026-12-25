@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
+import { Trail } from "@/components/areas/trail";
 import { AppNote } from "@/components/home/app-note";
 import { Credits } from "@/components/event-page/credits";
 import { DateBasis } from "@/components/event-page/date-basis";
@@ -11,7 +12,6 @@ import { PlatinumNote } from "@/components/event-page/platinum-note";
 import { Story } from "@/components/event-page/story";
 import { Summary } from "@/components/event-page/summary";
 import type { EventDetail } from "@/lib/types";
-import { Breadcrumb } from "@/components/ui/breadcrumb";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { isIndexable } from "@/lib/queries";
@@ -37,12 +37,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
     description,
     alternates: alternates(lang, eventPaths(event)),
     openGraph: { title, description, url: eventPath(event, lang), type: "article" },
-    robots: isIndexable(event) ? undefined : { index: false, follow: true },
+    robots: isIndexable(detail) ? undefined : { index: false, follow: true },
   };
 }
 
 function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
-  return structuredData(detail, lang).map((data) => {
+  return structuredData(detail, lang, pageDescription(detail.event, lang, todayInJapan())).map((data) => {
     const text = JSON.stringify(data).replace(/</g, "\\u003c");
     return <script key={text} type="application/ld+json" dangerouslySetInnerHTML={{ __html: text }} />;
   });
@@ -63,7 +63,7 @@ export default async function Page({ params }: PageProps<"/[lang]/events/[slug]"
   return (
     <div className={ui.page}>
       <StructuredData detail={detail} lang={lang} />
-      <Breadcrumb lang={lang} trail={[...areas, { label: eventName(event, lang) }]} />
+      <Trail lang={lang} trail={[...areas, { label: eventName(event, lang) }]} path={eventPath(event, lang).slice(3)} />
       <article className={styles.columns}>
         <Gallery detail={detail} lang={lang} />
         <div className={styles.side}>

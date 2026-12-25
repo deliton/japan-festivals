@@ -29,12 +29,27 @@ const NO_READING = 1014;
 describe("the title and description", () => {
   it("name the town, the date and how sure it is", () => {
     expect(pageTitle(detail(SHIOYA).event, "ja")).toBe(
-      "塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み",
+      "塩屋 盆踊り（神戸市垂水区）｜例年の見込み 2027年8月28日(土)〜8月29日(日)",
     );
     expect(pageTitle(detail(LUMINARIE).event, "ja")).toBe(
-      "第32回 神戸ルミナリエ 2027（神戸市中央区）｜1月29日(金)〜2月7日(日)・日程確定",
+      "第32回 神戸ルミナリエ（神戸市中央区）｜日程確定 2027年1月29日(金)〜2月7日(日)",
     );
-    expect(pageTitle(detail(HANABI).event, "en")).toBe("Minato HANABI 2027 (Chuo-ku, Kobe) | October, day not set");
+    expect(pageTitle(detail(HANABI).event, "en")).toBe("Minato HANABI (Chuo-ku, Kobe) | Day not set: October 2027");
+  });
+
+  it("tell shrines of one name apart by their town", () => {
+    const shrine = {
+      name_ja: "恵比須神社",
+      place_ja: "恵比須神社",
+      title_ja: null,
+      name_en: null,
+      title_en: null,
+      place_en: null,
+    };
+    const event = { ...detail(SHIOYA).event, ...shrine, address_ja: null, town_ja: "林二丁目", town_en: "Hayashi 2" };
+    expect(pageTitle(event, "ja")).toContain("恵比須神社の祭り（神戸市垂水区林二丁目）｜");
+    expect(pageTitle(event, "en")).toContain("Festival at 恵比須神社 (Hayashi 2, Tarumi-ku, Kobe) | ");
+    expect(pageDescription(event, "ja", TODAY)).toContain("恵比須神社の祭り（神戸市垂水区林二丁目）。");
   });
 
   it("never let an expected date pass for an announced one", () => {

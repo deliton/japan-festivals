@@ -8,7 +8,7 @@ export const SUMMARY = `
   SELECT event.id, event.name_ja, event.name_reading AS reading, event.name_en, title_ja, title_en, highlight_ja, type, has_fireworks, category,
     scale, event.motif, is_platinum, official_url, slug_ja, slug_en, place_id, place.name_ja AS place_ja, place.kind AS place_kind,
     place.name_reading AS place_reading, place.name_en AS place_en,
-    address_ja, town_en, substr(municipality_code, 1, 2) AS prefecture_code,
+    address_ja, town_ja, town_en, substr(municipality_code, 1, 2) AS prefecture_code,
     municipality_code AS city_code, parent_code AS city_parent, municipality.name_ja AS city_ja, municipality.name_en AS city_en,
     prefecture_ja, prefecture_en, lat, lon, position_precision, occurrence.id AS occurrence_id, year, start_date, end_date, occurrence.month, state,
     basis, stability, image.id AS image_id, image.url AS image_url, image.kind AS image_kind,

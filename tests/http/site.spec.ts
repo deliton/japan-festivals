@@ -149,7 +149,7 @@ it("renders the list in both languages", async () => {
   expect(ja).toContain("例年の見込み");
   expect(ja).toContain('name="robots" content="noindex, follow"');
   const en = await html("/en");
-  expect(en).toContain("<title>Yoibi: Matsuri &amp; Fireworks</title>");
+  expect(en).toContain("<title>Yoibi: matsuri and fireworks in Japan, dates and map</title>");
   expect(en).toContain('hrefLang="ja"');
   expect((await get("/ja/list?from=nonsense")).status).toBe(200);
   expect((await get("/fr")).status).toBe(404);
@@ -157,11 +157,14 @@ it("renders the list in both languages", async () => {
 
 it("renders an event with its warning, links and metadata", async () => {
   const ja = await html(`/ja/events/${shioya}`);
-  expect(ja).toContain("<title>塩屋 盆踊り 2027（神戸市垂水区）｜8月28日(土)〜29日(日)・例年の見込み｜よいび</title>");
+  expect(ja).toContain(
+    "<title>塩屋 盆踊り（神戸市垂水区）｜例年の見込み 2027年8月28日(土)〜8月29日(日)｜よいび</title>",
+  );
   expect(ja).toContain("主催者の発表はまだありません");
   expect(ja).toMatch(new RegExp(`rel="canonical" href="[^"]*/ja/events/${encodeURIComponent(JA)}"`));
   expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${encodeURIComponent(EN)}"`));
-  expect(ja).not.toContain("application/ld+json");
+  expect(ja).toContain('"@type":"BreadcrumbList"');
+  expect(ja).not.toContain('"@type":"Event"');
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
   expect(en).toContain('<html lang="en"');
@@ -211,10 +214,13 @@ it("answers what is on this weekend, for every reader, in the first answer of th
   expect(await html("/sitemap/ja.xml")).toContain("/ja/areas/hyogo/this-weekend<");
 });
 
-it("marks announced dates for search engines and hides weak pages", async () => {
+it("marks announced dates for search engines and lists the pages for them", async () => {
   const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
   expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
   const sitemap = await html("/sitemap/ja.xml");
   expect(sitemap).toContain(`/ja/events/${encodeURIComponent(JA)}<`);
   expect(await html("/robots.txt")).toContain("Disallow: /api/");
+  const guide = await get("/llms.txt");
+  expect(guide.headers.get("content-type")).toBe("text/plain; charset=utf-8");
+  expect(await guide.text()).toMatch(/\/en\/areas\/hyogo\/this-weekend\)/);
 });

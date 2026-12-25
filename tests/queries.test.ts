@@ -95,12 +95,6 @@ describe("detail", () => {
     expect(must(shrine).page_url).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
     expect(must(eventDetail(db, must(named("塩屋 盆踊り")[0]).id, "2027-01-01")).images).toEqual([]);
   });
-
-  it("keeps registry-only pages out of search engines", () => {
-    const slugs = new Set(indexableEvents(db).map((event) => event.slug_ja));
-    for (const event of listEvents(db, {}, 1000).items)
-      expect(slugs.has(event.slug_ja), event.name_ja).toBe(isIndexable(event));
-  });
 });
 
 it("finds a festival by its number and by every address it ever had", () => {
@@ -109,4 +103,14 @@ it("finds a festival by its number and by every address it ever had", () => {
   expect(known.map((address) => eventAt(db, encodeURIComponent(address)))).toEqual(known.map(() => id));
   expect(eventAt(db, "%E3%81")).toBeNull();
   expect(eventAt(db, "塩屋")).toBeNull();
+});
+
+it("offers search engines every festival with a day or a month, and says the same on its page", () => {
+  const { items } = listEvents(db, {}, 1000);
+  const dated = items.filter(({ start_date, month }) => start_date !== null || month !== null);
+  const slugs = new Set(indexableEvents(db).map((event) => event.slug_ja));
+  expect(dated.filter(({ slug_ja }) => !slugs.has(slug_ja))).toEqual([]);
+  const onPage = items.filter(({ id }) => isIndexable(must(eventDetail(db, id, "2027-01-01"))));
+  expect(onPage.map(({ slug_ja }) => slug_ja).toSorted()).toEqual([...slugs].toSorted());
+  expect(isIndexable({ occurrences: [] })).toBe(false);
 });

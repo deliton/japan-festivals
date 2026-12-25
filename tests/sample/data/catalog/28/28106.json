@@ -1,0 +1,837 @@
+{
+  "places": [
+    {
+      "id": 1047,
+      "registry": null,
+      "name_ja": "長田神社",
+      "name_reading": "ながたじんじゃ",
+      "name_en": "Nagata Shrine",
+      "kind": "shrine",
+      "municipality": "28106",
+      "address_ja": null,
+      "town_ja": "長田町三丁目",
+      "town_en": "Nagatacho 3",
+      "lat": 34.6712,
+      "lon": 135.146995,
+      "precision": "point",
+      "position_source": "wikidata",
+      "wikidata": "Q661395"
+    },
+    {
+      "id": 1087,
+      "registry": null,
+      "name_ja": "駒林神社",
+      "name_reading": "こまがばやしじんじゃ",
+      "name_en": "Komagabayashi Shrine",
+      "kind": "shrine",
+      "municipality": "28106",
+      "address_ja": null,
+      "town_ja": "駒ケ林町三丁目",
+      "town_en": "Komagabayashicho 3",
+      "lat": 34.649861111,
+      "lon": 135.14825,
+      "precision": "point",
+      "position_source": "wikidata",
+      "wikidata": "Q11668398"
+    },
+    {
+      "id": 1169,
+      "registry": null,
+      "name_ja": "大正筋商店街",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "大正筋商店街",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.65375,
+      "lon": 135.1465,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1172,
+      "registry": null,
+      "name_ja": "長田小学校校庭",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "長田小学校校庭",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.672333,
+      "lon": 135.143,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1183,
+      "registry": null,
+      "name_ja": "真陽小学校校庭",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "真陽小学校校庭",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.655472,
+      "lon": 135.151278,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1186,
+      "registry": null,
+      "name_ja": "室内小学校校庭",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "室内小学校校庭",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.673409,
+      "lon": 135.154068,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1187,
+      "registry": null,
+      "name_ja": "南尻池公園",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "南尻池公園",
+      "town_ja": null,
+      "town_en": null,
+      "lat": null,
+      "lon": null,
+      "precision": "unknown",
+      "position_source": null,
+      "wikidata": null
+    },
+    {
+      "id": 1198,
+      "registry": null,
+      "name_ja": "鉄人広場",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "鉄人広場",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.655556,
+      "lon": 135.143889,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1201,
+      "registry": null,
+      "name_ja": "池田小学校校庭",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "池田小学校校庭",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.668,
+      "lon": 135.144944,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1207,
+      "registry": null,
+      "name_ja": "明泉寺公園",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "明泉寺公園",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.680819,
+      "lon": 135.143767,
+      "precision": "town_group",
+      "position_source": "geolonia",
+      "wikidata": null
+    },
+    {
+      "id": 1208,
+      "registry": null,
+      "name_ja": "駒ヶ林小学校校庭",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "駒ヶ林小学校校庭",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.650043,
+      "lon": 135.141724,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    },
+    {
+      "id": 1209,
+      "registry": null,
+      "name_ja": "アグロ神戸駒ヶ林店",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "アグロ神戸駒ヶ林店",
+      "town_ja": null,
+      "town_en": null,
+      "lat": null,
+      "lon": null,
+      "precision": "unknown",
+      "position_source": null,
+      "wikidata": null
+    },
+    {
+      "id": 1210,
+      "registry": null,
+      "name_ja": "蓮池小学校校庭",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28106",
+      "address_ja": "蓮池小学校校庭",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.662514,
+      "lon": 135.143219,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    }
+  ],
+  "events": [
+    {
+      "id": 1085,
+      "place": 1047,
+      "name_ja": "長田 花水木まつり",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "city",
+      "scale": "regional",
+      "rule": null,
+      "every_years": 1,
+      "basis": "announcement",
+      "stability": "announced",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-04-29",
+          "end": "2027-04-29",
+          "month": 4,
+          "state": "confirmed",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/matsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "general"
+    },
+    {
+      "id": 1158,
+      "place": 1087,
+      "name_ja": "駒林神社 夏祭り",
+      "title_ja": "夏祭り",
+      "title_en": "Summer Festival",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "shrine",
+      "scale": "neighbourhood",
+      "rule": "F:7:14:2",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-07-14",
+          "end": "2027-07-15",
+          "month": 7,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-07-15",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "summer_night"
+    },
+    {
+      "id": 1174,
+      "place": 1169,
+      "name_ja": "大正筋縁日",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SAT:7:4",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-07-24",
+          "end": "2027-07-24",
+          "month": 7,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-07-25",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "summer_night"
+    },
+    {
+      "id": 1177,
+      "place": 1172,
+      "name_ja": "長田小学校 ふれあい夏まつり",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SAT:7:4",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-07-24",
+          "end": "2027-07-24",
+          "month": 7,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-07-25",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "summer_night"
+    },
+    {
+      "id": 1189,
+      "place": 1183,
+      "name_ja": "真陽盆おどり大会",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "S:8:1",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-01",
+          "end": "2027-08-01",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-02",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1192,
+      "place": 1186,
+      "name_ja": "室内 ふれあい夏の夕べ",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SAT:8:1",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-07",
+          "end": "2027-08-07",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-01",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "summer_night"
+    },
+    {
+      "id": 1193,
+      "place": 1187,
+      "name_ja": "真野ふれあい盆おどり",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "S:8:2",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-08",
+          "end": "2027-08-08",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-09",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1204,
+      "place": 1198,
+      "name_ja": "星の盆祭り",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SAT:8:2",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-14",
+          "end": "2027-08-14",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-08",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "general"
+    },
+    {
+      "id": 1207,
+      "place": 1201,
+      "name_ja": "池田ふれあい盆おどり",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "S:8:3",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-15",
+          "end": "2027-08-15",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-16",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1213,
+      "place": 1207,
+      "name_ja": "明泉寺町夏まつり",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SAT:8:4",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-28",
+          "end": "2027-08-28",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-22",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "summer_night"
+    },
+    {
+      "id": 1214,
+      "place": 1208,
+      "name_ja": "長楽ふれあいの夏まつり・盆踊り",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SAT:8:4",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-28",
+          "end": "2027-08-28",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-22",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1215,
+      "place": 1209,
+      "name_ja": "新長田 思い出夏祭り",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "S:8:-1",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-29",
+          "end": "2027-08-29",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-30",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "summer_night"
+    },
+    {
+      "id": 1216,
+      "place": 1210,
+      "name_ja": "蓮池盆おどり大会",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": "花火",
+      "type": "matsuri",
+      "has_fireworks": true,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "S:8:-1",
+      "every_years": 1,
+      "basis": "past_dates",
+      "stability": "single_year",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-29",
+          "end": "2027-08-29",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-30",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1221,
+      "place": 1198,
+      "name_ja": "新長田1番街の盆踊り",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "M:8",
+      "every_years": 1,
+      "basis": "last_known_date",
+      "stability": "unstable",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": null,
+          "end": null,
+          "month": 8,
+          "state": "month_only",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [
+        {
+          "year": 2026,
+          "day": "2026-08-22",
+          "state": "held"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/natsumatsuri.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    }
+  ]
+}

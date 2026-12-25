@@ -5,6 +5,8 @@ import { eventDetail, listEvents } from "@/lib/queries";
 import { matchExpression } from "@/lib/search";
 import { ruleText } from "@/lib/text";
 
+export const SAMPLE = "tests/sample/db/yoibi.sqlite";
+
 export function expectFound(db: DatabaseSync, query: string, name: string): void {
   expect(listEvents(db, { query }).items.map((event) => event.name_ja)).toContain(name);
 }

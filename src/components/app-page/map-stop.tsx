@@ -1,0 +1,38 @@
+import type { Lang } from "@/lib/dates";
+import { EventCard } from "../event/event-card";
+import type { CardEvent } from "../event/types";
+import styles from "./app-page.module.css";
+import { APP } from "./copy";
+import { Frame } from "./frame";
+import type { Venue } from "./lights";
+import { LightsMap } from "./lights-map";
+import { Stop } from "./stop";
+
+interface Props {
+  lang: Lang;
+  today: string;
+  venues: readonly Venue[];
+  picked: CardEvent | null;
+}
+
+export function MapStop({ lang, today, venues, picked }: Props) {
+  const words = APP[lang].map;
+  const visual = (
+    <Frame screen="map" lang={lang}>
+      <div className={styles.night}>
+        <LightsMap venues={venues} picked={picked} lang={lang} />
+      </div>
+      {picked && (
+        <>
+          <p className={styles.pickedTitle}>{words.picked}</p>
+          <EventCard event={picked} lang={lang} today={today} />
+        </>
+      )}
+    </Frame>
+  );
+  return (
+    <Stop words={words} visual={visual}>
+      <p>{words.lights}</p>
+    </Stop>
+  );
+}

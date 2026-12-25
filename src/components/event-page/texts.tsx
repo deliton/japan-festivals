@@ -5,10 +5,6 @@ import ui from "../ui/ui.module.css";
 import { EVENT_PAGE } from "./copy";
 import styles from "./page.module.css";
 
-type Link = Pick<TextSource, "name" | "title" | "url">;
-
-const ARTICLE = /^https:\/\/\w+\.wikipedia\.org\/wiki\/([^?#]+)/;
-
 export function Part({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className={styles.part}>
@@ -25,17 +21,21 @@ function Paragraphs({ text }: { text: string | null }) {
     .map((paragraph) => <p key={paragraph}>{paragraph}</p>);
 }
 
-const articleOf = (url: string): string | null => {
-  const path = ARTICLE.exec(url)?.[1];
-  return path ? decodeURIComponent(path).replaceAll("_", " ") : null;
-};
-
-const sourceLabel = ({ name, title }: Link, lang: Lang): string =>
+const sourceLabel = ({ name, title }: TextSource, lang: Lang): string =>
   title ? EVENT_PAGE[lang].article(name, title) : name;
 
-function BasedOn({ sources, lang }: { sources: readonly Link[]; lang: Lang }) {
+function sourceLabels(sources: readonly TextSource[], lang: Lang): string[] {
+  const labels = sources.map((source) => sourceLabel(source, lang));
+  return labels.map((label, index) => {
+    const before = labels.slice(0, index).filter((other) => other === label).length;
+    return before === 0 ? label : `${label} (${before + 1})`;
+  });
+}
+
+function BasedOn({ sources, lang }: { sources: readonly TextSource[]; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   if (sources.length === 0) return null;
+  const labels = sourceLabels(sources, lang);
   return (
     <p className={styles.basedOn}>
       {words.basedOn}
@@ -43,7 +43,7 @@ function BasedOn({ sources, lang }: { sources: readonly Link[]; lang: Lang }) {
         <span key={source.url}>
           {index > 0 && words.separator}
           <a href={source.url} rel="noopener">
-            {sourceLabel(source, lang)}
+            {labels[index]}
           </a>
         </span>
       ))}
@@ -57,13 +57,10 @@ function placeTitle({ place_kind }: EventSummary, lang: Lang): string {
   return place_kind === "temple" ? temple : venue;
 }
 
-const ownSources = ({ origin, source_name: name, source_url: url }: EventText): Link[] =>
-  origin === "own" && name && url ? [{ name, title: articleOf(url), url }] : [];
-
 function OwnText({ event, text, lang }: { event: EventSummary; text: EventText; lang: Lang }) {
   const words = EVENT_PAGE[lang];
   const isPlace = text.history_subject === "place";
-  const sources = <BasedOn sources={ownSources(text)} lang={lang} />;
+  const sources = <BasedOn sources={text.sources ?? []} lang={lang} />;
   return (
     <>
       {text.about && (

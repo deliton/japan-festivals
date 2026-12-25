@@ -73,7 +73,7 @@ The source is one or more articles of the Japanese Wikipedia, read with their re
 - A text of a place does not describe its festivals, and a text of a kind names no festival as if all were like it.
 - The private edition may hold texts of public places. The build stops at a text of a place it does not know.
 
-Our own text of a festival names the page that most of its facts in `facts/` come from. The build works that out, so `source_name` stays empty in `texts/`.
+Our own text of a festival names every page that its facts in `facts/` come from, the most cited first. The build puts them into `sources` of the text, so `source_name`, `source_url` and `source_revision` stay empty in `texts/` and in the database.
 
 ## Doing another prefecture
 

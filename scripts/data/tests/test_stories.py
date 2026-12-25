@@ -8,6 +8,7 @@ from pathlib import Path
 
 import build_db
 import delta
+import rows
 import stories
 import tree
 from editions import SAMPLE, edition
@@ -25,9 +26,12 @@ class KindFileTests(unittest.TestCase):
 
     def test_a_kind_set_by_hand_is_not_what_the_rules_say_anyway(self):
         data = edition("open").data
-        events = {str(event["id"]): event for event in tree.read_named(data)["events"]}
+        catalog = tree.read_named(data)
+        events = {str(event["id"]): event for event in catalog["events"]}
+        names = {place["id"]: place["name_ja"] for place in catalog["places"]}
         for number, kind in tree.read_json(data / "kind_fixes.json").items():
-            self.assertNotEqual(stories.kind_of(events[number]), kind, events[number]["name_ja"])
+            event = events[number]
+            self.assertNotEqual(stories.kind_of(event, names[event["place"]]), kind, event["name_ja"])
 
 
 class PrivateTextTests(unittest.TestCase):
@@ -65,16 +69,29 @@ class PrivateTextTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "kind_fixes"):
                 self.attached()
 
-    def test_our_own_text_names_the_page_it_rests_on_most(self):
+    def test_our_own_text_names_all_its_pages_and_the_most_cited_first(self):
+        article = "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%9C%AC_(%E7%A5%AD)"
         facts = [
-            {"source_name": name, "source_url": f"https://example.jp/{name}", "source_revision": None}
-            for name in ("a", "b", "b")
+            {"source_name": name, "source_url": address, "source_revision": revision}
+            for name, address, revision in (
+                ("町のサイト", "https://example.jp/a", None),
+                *[("Wikipedia", article, "1")] * 2,
+            )
         ]
-        own = {"lang": "ja", "about": "見本", "origin": "own", "source_url": None}
-        self.assertEqual(stories.with_source(own, facts)["source_url"], "https://example.jp/b")
-        self.assertEqual(stories.with_source(own, []), own)
+        own = {"lang": "ja", "about": "見本", "origin": "own", "source_name": None, "source_url": None}
+        told = stories.with_sources(own, facts)
+        self.assertEqual(
+            told["sources"],
+            [
+                {"name": "Wikipedia", "title": "見本 (祭)", "url": article, "revision": "1"},
+                {"name": "町のサイト", "title": None, "url": "https://example.jp/a", "revision": None},
+            ],
+        )
+        self.assertIsNone(told["source_url"])
+        self.assertNotEqual(rows.written(told), rows.written(stories.with_sources(own, facts[1:])))
         borrowed = own | {"origin": "adapted", "source_url": "https://example.jp/c"}
-        self.assertEqual(stories.with_source(borrowed, facts), borrowed)
+        self.assertEqual(stories.with_sources(borrowed, facts), borrowed)
+        self.assertNotIn(b"sources", rows.written(borrowed))
 
 
 class DatabaseTests(unittest.TestCase):

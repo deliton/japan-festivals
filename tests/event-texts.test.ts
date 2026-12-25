@@ -16,11 +16,21 @@ const OWN: EventText = {
   history: "この祭りの由来です。",
   history_subject: "festival",
   origin: "own",
-  source_name: "Wikipedia",
-  source_url: "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%9C%AC_(%E7%A5%AD%E3%82%8A)",
-  source_revision: "1",
+  source_name: null,
+  source_url: null,
+  source_revision: null,
   licence: "own",
   licence_url: null,
+  sources: [
+    {
+      name: "Wikipedia",
+      title: "見本 (祭り)",
+      url: "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%9C%AC_(%E7%A5%AD%E3%82%8A)",
+      revision: "1",
+    },
+    { name: "見本市", title: null, url: "https://example.jp/a", revision: null },
+    { name: "見本市", title: null, url: "https://example.jp/b", revision: null },
+  ],
 };
 const MISSING = "この祭りそのものの説明は、まだ見つかっていません。";
 
@@ -64,6 +74,8 @@ describe("the sources of a text", () => {
     const markup = page(withText({}));
     expect(markup).toContain('<a href="https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%9C%AC_(%E7%A5%AD%E3%82%8A)"');
     expect(markup).toContain(">Wikipedia「見本 (祭り)」</a>");
+    expect(markup).toContain('<a href="https://example.jp/a" rel="noopener">見本市</a>');
+    expect(markup).toContain('<a href="https://example.jp/b" rel="noopener">見本市 (2)</a>');
     expect(markup).toContain(">Wikipedia「盆踊り」</a></span><span>、");
     expect(markup).toContain(">神戸市ウェブサイト</a>");
     expect(markup.match(/参考：/g)).toHaveLength(3);
@@ -71,8 +83,8 @@ describe("the sources of a text", () => {
   });
 
   it("are left to the credits when the text is borrowed", () => {
-    expect(page(withText({ origin: "adapted" })).match(/参考：/g)).toHaveLength(2);
+    expect(page(withText({ origin: "adapted", sources: [] })).match(/参考：/g)).toHaveLength(2);
     expect(page(withText({ history: null })).match(/参考：/g)).toHaveLength(3);
-    expect(page(withText({ source_name: null })).match(/参考：/g)).toHaveLength(2);
+    expect(page(withText({ sources: [] })).match(/参考：/g)).toHaveLength(2);
   });
 });

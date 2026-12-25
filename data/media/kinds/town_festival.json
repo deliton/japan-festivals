@@ -1,7 +1,13 @@
 {
- "name_ja": "地域のふれあいまつり",
- "name_en": "Neighbourhood festivals",
+ "name_ja": "地域の祭り・催し",
+ "name_en": "Local festivals and events",
  "sources": [
+  {
+   "name": "Wikipedia",
+   "title": "町内会",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E5%86%85%E4%BC%9A",
+   "revision": "111174388"
+  },
   {
    "name": "Wikipedia",
    "title": "祭",
@@ -10,11 +16,11 @@
   }
  ],
  "ja": {
-  "about": "町内会や小学校区、商店街の人たちが、自分たちで準備して開く祭りです。学校の校庭や公園で、焼きそばやフランクフルトの模擬店、ゲーム、バザー、子どもたちの演奏やダンスなどが楽しめます。\n大きな宣伝はなく、近所の人が集まる気取らない催しです。食べ物は手ごろな値段で、昼過ぎにはなくなることもあります。その町に住んでいなくても歓迎されることが多いですが、食券や抽選が住民向けの場合もあります。",
-  "history": "顔の見える付き合いを大切にし、災害のときに助け合えるようにと、戦後に各地で広まりました。"
+  "about": "その土地の人や団体、お店などが企画して開く祭りや催しです。校庭で開く町内の集まりから、公園や駅前、観光地に大勢が来るものまで、規模も内容もさまざまです。ステージや食べ物の店、子どもが遊べるコーナーがよく並びます。\n多くは神社やお寺の行事とは別のもので、難しい作法はありません。町内の小さな集まりでは、食券や抽選が住民向けのこともあります。内容が変わったり中止になったりもするので、出かける前に主催者のお知らせを確かめてください。",
+  "history": "町内会は昔から、神社の祭礼の運営を支えてきました。戦後の昭和には、それとは別に自分たちで開く催しも増えました。今は、商店街が開く祭りも各地にあります。"
  },
  "en": {
-  "about": "Residents' associations, school districts and shopping streets put these on by themselves. In a school yard or a park you find fried noodles and frankfurters, games, a jumble sale, and children playing music and dancing.\nThere is little advertising and no fuss: it is neighbours meeting neighbours. Food is cheap and may be gone soon after lunch. Visitors from elsewhere are usually welcome, though meal tickets and raffles are sometimes for residents only.",
-  "history": "They spread after the Second World War, with the thought that people who know each other's faces will also help each other when disaster strikes."
+  "about": "Local people, groups or shops plan these festivals and events themselves. They range from a neighbourhood get-together in a school yard to a day out that fills a park, a station square or a sightseeing spot. A stage, food stalls and things for children to try are common.\nMost are not religious, so there is no etiquette to learn. At small neighbourhood gatherings, meal tickets and raffles may be for residents only. Programmes change and events are sometimes called off, so check the organiser's notice before you go.",
+  "history": "Neighbourhood associations have long helped to run the festivals of their shrines. In the decades after the Second World War they also began to hold more events of their own. Today many shopping streets have a festival too."
  }
 }

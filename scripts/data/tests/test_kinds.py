@@ -4,7 +4,7 @@ from kinds import kind_of
 
 
 def event(name: str, category: str = "community", motif: str = "general", title: str | None = None) -> dict:
-    return {"name_ja": name, "title_ja": title, "type": "matsuri", "category": category, "motif": motif}
+    return {"name_ja": name, "title_ja": title, "type": "matsuri", "category": category, "motif": motif, "rule": None}
 
 
 BY_NAME = (
@@ -25,6 +25,15 @@ BY_NAME = (
     ("ダリア花まつり", "city", "flowers"),
     ("富田林寺内町燈路", "city", "lights"),
     ("香住松葉がにまつり", "city", "food"),
+    ("播磨国総社 輪ぬけ祭", "shrine", "nagoshi"),
+    ("英賀神社 恵美須祭", "shrine", "ebisu"),
+    ("踊っこまつり", "community", "yosakoi"),
+    ("ちゃんちゃこ踊り", "shrine", "folk_dance"),
+    ("百手の儀式", "shrine", "archery"),
+    ("千日祭（観音院）", "temple", "ennichi"),
+    ("廣田神社 観月祭（雅楽の夕べ）", "shrine", "moon"),
+    ("魚吹八幡神社 千燈祭", "shrine", "lights"),
+    ("鶴林寺 修正会（鬼追い）", "temple", "oni"),
 )
 TRAPS = (
     ("ともぶちフェスティバル", "community", "town_festival"),
@@ -42,6 +51,11 @@ TRAPS = (
     ("大歳神社", "shrine", "shrine_festival"),
     ("弁天池公園まつり", "community", "town_festival"),
     ("屋台村まつり", "community", "town_festival"),
+    ("大正筋縁日", "community", "town_festival"),
+    ("書写山新緑まつり", "city", "city_festival"),
+    ("瀧谷不動尊 修正会", "temple", "temple_service"),
+    ("どやどや", "temple", "old_rite"),
+    ("奉納夏越おどり", "shrine", "bon_dance"),
 )
 
 
@@ -64,6 +78,33 @@ class KindTests(unittest.TestCase):
         self.assertEqual(kind_of(event("瀧谷不動尊 春季大祭", "temple", "fire")), "goma")
         self.assertEqual(kind_of(event("春季大祭", "shrine", "fire")), "fire")
         self.assertEqual(kind_of(event("みなとの夜") | {"type": "fireworks"}), "fireworks")
+
+    def test_the_name_of_the_place_does_not_count_wherever_it_stands(self):
+        autumn = event("池上 春日神社 秋祭り", "shrine")
+        self.assertEqual(kind_of(autumn, "春日神社"), "shrine_autumn")
+        self.assertEqual(kind_of(event("深日漁港ふれあいフェスタ"), "深日漁港"), "town_festival")
+
+    def test_the_great_purification_of_december_is_not_the_one_of_summer(self):
+        purification = event("大阪天満宮 大祓式", "shrine")
+        self.assertEqual(kind_of(purification | {"rule": "F:6:30"}), "nagoshi")
+        self.assertEqual(kind_of(purification | {"rule": "F:12:31"}), "new_year")
+
+    def test_a_quiet_rite_with_floats_is_a_festival_of_floats(self):
+        for name in ("開口神社 八朔祭", "百舌鳥八幡宮 月見祭", "古宮神社 夏越祭"):
+            self.assertEqual(kind_of(event(name, "shrine", "futon_daiko")), "taikodai", name)
+            self.assertEqual(kind_of(event(name, "shrine", "danjiri")), "danjiri", name)
+        self.assertEqual(kind_of(event("由良湊神社 夏越し祭り", "shrine", "mikoshi")), "nagoshi")
+
+    def test_a_silent_name_leaves_it_to_the_day(self):
+        silent = event("杉之本神社", "shrine")
+        self.assertEqual(kind_of(silent | {"rule": "UMA:2"}), "hatsuuma")
+        self.assertEqual(kind_of(silent | {"rule": "SETSU"}), "setsubun")
+        self.assertEqual(kind_of(event("鈴占神事", "shrine") | {"rule": "SETSU"}), "old_rite")
+
+    def test_a_summer_night_or_lanterns_help_a_town(self):
+        self.assertEqual(kind_of(event("横堤縁日", motif="summer_night")), "town_summer")
+        self.assertEqual(kind_of(event("みさきの光宴", "city", "lantern")), "lights")
+        self.assertEqual(kind_of(event("藤森神社の秋祭り", "shrine", "lantern")), "shrine_autumn")
 
     def test_the_title_counts_like_the_name(self):
         self.assertEqual(kind_of(event("大歳神社", "shrine", title="左義長")), "tondo")

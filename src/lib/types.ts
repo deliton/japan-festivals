@@ -121,7 +121,7 @@ export interface TextOrigin {
   licence_url: string | null;
 }
 
-export type EventText = TextOrigin & { about: string | null; history: string | null };
+export type EventText = TextOrigin & { about: string | null; history: string | null; sources?: TextSource[] };
 
 export interface TextSource {
   name: string;

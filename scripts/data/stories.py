@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import zlib
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import unquote
 
 import tree
 from kinds import KINDS, kind_of
@@ -13,6 +15,7 @@ from rows import packed
 LANGS = ("ja", "en")
 SOURCE_FIELDS = ("name", "title", "url", "revision")
 SHORT = 16
+ARTICLE = re.compile(r"https://\w+\.wikipedia\.org/wiki/([^?#]+)")
 
 
 def read_kinds(folders: tuple[Path, ...]) -> dict[str, dict]:
@@ -35,14 +38,27 @@ def read_fixes(folders: tuple[Path, ...], events: set[str]) -> dict[str, str]:
     return fixes
 
 
-def most_cited(facts: list[dict]) -> dict:
-    cited = Counter((fact["source_name"], fact["source_url"], fact["source_revision"]) for fact in facts)
-    fields = ("source_name", "source_url", "source_revision")
-    return dict(zip(fields, cited.most_common(1)[0][0], strict=True)) if cited else {}
+def title_of(address: str) -> str | None:
+    article = ARTICLE.match(address)
+    return unquote(article[1]).replace("_", " ") if article else None
 
 
-def with_source(text: dict, facts: list[dict]) -> dict:
-    return text if text["origin"] != "own" or text.get("source_url") else text | most_cited(facts)
+def pages(facts: list[dict]) -> list[dict]:
+    cited = Counter(fact["source_url"] for fact in facts)
+    named = {fact["source_url"]: fact for fact in facts}
+    return [
+        {
+            "name": named[address]["source_name"],
+            "title": title_of(address),
+            "url": address,
+            "revision": named[address]["source_revision"],
+        }
+        for address, _ in cited.most_common()
+    ]
+
+
+def with_sources(text: dict, facts: list[dict]) -> dict:
+    return text | {"sources": pages(facts)} if text["origin"] == "own" else text
 
 
 def attach(catalog: dict, folders: tuple[Path, ...]) -> None:
@@ -51,12 +67,13 @@ def attach(catalog: dict, folders: tuple[Path, ...]) -> None:
     catalog["kinds"] = read_kinds(folders)
     for place in catalog["places"]:
         place["story"] = stories.pop(str(place["id"]), None)
+    names = {place["id"]: place["name_ja"] for place in catalog["places"]}
     if stories:
         raise ValueError(f"texts for unknown places: {sorted(stories)[:5]}")
     for event in catalog["events"]:
         number = str(event["id"])
-        event["festival_kind"] = fixes.get(number) or kind_of(event)
-        event["texts"] = [with_source(text, facts.get(number, [])) for text in event.get("texts", [])]
+        event["festival_kind"] = fixes.get(number) or kind_of(event, names[event["place"]])
+        event["texts"] = [with_sources(text, facts.get(number, [])) for text in event.get("texts", [])]
 
 
 def text_rows(number: int, owner: dict, story: dict) -> list[dict]:

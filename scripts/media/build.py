@@ -199,7 +199,7 @@ def build(region: Region, today: str, root: Path = ROOT, media: Path = MEDIA) ->
     numbers_at = media / "numbers" / f"{region.code}.json"
     numbers = read(numbers_at) if numbers_at.exists() else {}
     sources = Sources(read(region.work / "details.json"), numbers, today, gone)
-    covered = {str(event) for subject in subjects.values() for event in subject["events"]}
+    covered = {str(event) for name in subjects.keys() & stories.keys() for event in subjects[name]["events"]}
     counts = {"images": 0, "stories": 0}
     for tree in TREES:
         if not (root / tree / "catalog" / region.code).exists():

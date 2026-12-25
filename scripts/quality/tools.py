@@ -16,13 +16,16 @@ BIN = HOME / "bin"
 REQUIREMENTS = ROOT / "scripts" / "quality" / "requirements.txt"
 GITLEAKS = "8.24.3"
 SWIFTLINT = "0.59.1"
+PERIPHERY = "3.8.0"
 SWIFT_IMAGE = "swift:6.1-noble"
 SWIFTLINT_IMAGE = f"ghcr.io/realm/swiftlint:{SWIFTLINT}"
 RELEASES = {
     "gitleaks": f"https://github.com/gitleaks/gitleaks/releases/download/v{GITLEAKS}",
+    "periphery": f"https://github.com/peripheryapp/periphery/releases/download/{PERIPHERY}",
     "swiftlint": f"https://github.com/realm/SwiftLint/releases/download/{SWIFTLINT}",
 }
 SHA256 = {
+    "periphery-3.8.0.zip": "07d4e286e31dd79164df39097e0b59f533c94badbe18158464a455ea88a166d7",
     "gitleaks_8.24.3_linux_x64.tar.gz": "9991e0b2903da4c8f6122b5c3186448b927a5da4deef1fe45271c3793f4ee29c",
     "gitleaks_8.24.3_linux_arm64.tar.gz": "5f2edbe1f49f7b920f9e06e90759947d3c5dfc16f752fb93aaafc17e9d14cf07",
     "gitleaks_8.24.3_darwin_x64.tar.gz": "41c44ae8ad1d6eef57d4526ad0fd67d8129eee9a856f55c2b3b9395fd3d9ec0f",
@@ -86,6 +89,16 @@ def install_swiftlint() -> None:
     with zipfile.ZipFile(download("swiftlint", "portable_swiftlint.zip")) as content:
         content.extract("swiftlint", BIN)
     finish("swiftlint", SWIFTLINT)
+
+
+def install_periphery() -> None:
+    if installed("periphery", PERIPHERY):
+        return
+    BIN.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(download("periphery", f"periphery-{PERIPHERY}.zip")) as content:
+        for name in ("periphery", "libIndexStore.dylib"):
+            content.extract(name, BIN)
+    finish("periphery", PERIPHERY)
 
 
 def install_node() -> None:

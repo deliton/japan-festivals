@@ -1,0 +1,38 @@
+name: Unused Swift code
+
+on:
+  pull_request:
+    paths:
+      - ios/**
+      - .periphery.yml
+      - scripts/quality/unused_swift.py
+      - .github/workflows/unused-swift.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: unused-swift-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  unused:
+    name: Unused Swift code
+    runs-on: macos-15
+    timeout-minutes: 40
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      INDEX_STORE: "YES"
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/data/build.py
+      - run: python3 ios/scripts/sample_db.py --source db/yoibi.sqlite --out ios/build/sample.sqlite
+      - run: ios/scripts/build_simulator.sh "$PWD/ios/build/sample.sqlite"
+      - run: python3 scripts/quality/unused_swift.py

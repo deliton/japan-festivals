@@ -1,6 +1,6 @@
 {
   "areas": {
-    "swift": ["ios/*", ".swiftlint.yml", ".swift-format"],
+    "swift": ["ios/*", ".swiftlint.yml", ".swift-format", ".periphery.yml"],
     "web": [
       "src/*",
       "tests/*",

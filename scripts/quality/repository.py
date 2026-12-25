@@ -44,6 +44,7 @@ def image_errors(files: list[str], config: dict) -> list[str]:
         for name in files
         if Path(name).suffix.lower().lstrip(".") in rules["extensions"]
         and not any(fnmatchcase(name, pattern) for pattern in rules["ownArtwork"])
+        and not name.startswith(rules["copies"]["folder"])
     ]
 
 

@@ -290,6 +290,23 @@
    "wikidata": null
   },
   {
+   "id": 272020028,
+   "registry": null,
+   "name_ja": "岸和田市立中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 272020029,
    "registry": null,
    "name_ja": "岸和田駅前通商店街",
@@ -2330,6 +2347,47 @@
     {
      "source": "kishiwada-city",
      "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2026040405oshiromatsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272020041,
+   "place": 272020028,
+   "name_ja": "岸和田市立中央公園 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/event/a558303d0a",
      "checked_on": "2026-12-25"
     }
    ]

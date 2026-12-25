@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "27144",
    "address_ja": null,
-   "town_ja": "上",
-   "town_en": "Uenoshibacho",
+   "town_ja": "草部",
+   "town_en": "Kusabe",
    "lat": 34.520914,
    "lon": 135.465701,
    "precision": "point",
@@ -220,6 +220,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 271440021,
+   "registry": null,
+   "name_ja": "浜寺公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27144",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -271,11 +288,6 @@
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/nishi/torikumi/machidukuritorikumi/kuiki/danziri.html",
      "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://sakailand.com/danjiri-schedule/",
-     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -322,11 +334,6 @@
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/nishi/torikumi/machidukuritorikumi/kuiki/danziri.html",
      "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://sakailand.com/danjiri-schedule/",
-     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -372,11 +379,6 @@
     {
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/nishi/torikumi/machidukuritorikumi/kuiki/danziri.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://sakailand.com/danjiri-schedule/",
      "checked_on": "2026-12-25"
     },
     {
@@ -428,11 +430,6 @@
     {
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/nishi/torikumi/machidukuritorikumi/kuiki/danziri.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "other",
-     "url": "https://sakailand.com/danjiri-schedule/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1443,6 +1440,63 @@
     {
      "source": "sakai-city",
      "url": "https://www.city.sakai.lg.jp/nishi/johohassin/kucho/77521420240624152200307.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271440031,
+   "place": 271440021,
+   "name_ja": "高石超花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://cho-hanabi.com/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-24",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takaishi-fireworks",
+     "url": "https://cho-hanabi.com/",
      "checked_on": "2026-12-25"
     }
    ]

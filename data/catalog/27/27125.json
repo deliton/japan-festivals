@@ -1,0 +1,994 @@
+{
+ "places": [
+  {
+   "id": 271250001,
+   "registry": null,
+   "name_ja": "大阪護國神社",
+   "name_reading": null,
+   "name_en": "Osaka Gokoku Shrine",
+   "kind": "shrine",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": "南加賀屋一丁目",
+   "town_en": "Minamikagaya 1",
+   "lat": 34.610139,
+   "lon": 135.473917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11441628"
+  },
+  {
+   "id": 271250004,
+   "registry": null,
+   "name_ja": "高崎神社",
+   "name_reading": "たかさきじんじゃ",
+   "name_en": "Takasaki Shrine",
+   "kind": "shrine",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": "南加賀屋四丁目",
+   "town_en": "Minamikagaya 4",
+   "lat": 34.601417,
+   "lon": 135.474167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q128866967"
+  },
+  {
+   "id": 271250008,
+   "registry": null,
+   "name_ja": "住之江区役所北側広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250009,
+   "registry": null,
+   "name_ja": "加賀屋天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250010,
+   "registry": null,
+   "name_ja": "粉浜商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250012,
+   "registry": null,
+   "name_ja": "南港花のまち公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250014,
+   "registry": null,
+   "name_ja": "加賀屋公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250015,
+   "registry": null,
+   "name_ja": "住之江小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250016,
+   "registry": null,
+   "name_ja": "安立第二福祉会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250017,
+   "registry": null,
+   "name_ja": "平林福祉会館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250018,
+   "registry": null,
+   "name_ja": "敷津浦小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 271250019,
+   "registry": null,
+   "name_ja": "清江小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27125",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 271250001,
+   "place": 271250008,
+   "name_ja": "住之江区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-06",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250002,
+   "place": 271250009,
+   "name_ja": "加賀屋天満宮夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:24:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-24",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686231.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525314/2025_05_kagaya.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250003,
+   "place": 271250004,
+   "name_ja": "高崎神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "SATSUN:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-25",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525323/14_kiyoe2026.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525323/2025_14_kiyoe.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000690486.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000665284.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250005,
+   "place": 271250010,
+   "name_ja": "粉浜夜店まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-23",
+     "end": "2026-07-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686228.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250007,
+   "place": 271250012,
+   "name_ja": "花の町夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000670247.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525320/2026hananomachigyouji.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686233.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250010,
+   "place": 271250014,
+   "name_ja": "住吉川サマーフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000670247.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525313/04_2024sumiyoshi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250014,
+   "place": 271250015,
+   "name_ja": "住之江連合納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000670247.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000670/670247/2608.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525312/03_2024suminoe.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250015,
+   "place": 271250016,
+   "name_ja": "安立 精霊流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000670247.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000670/670247/2608.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250016,
+   "place": 271250017,
+   "name_ja": "平林納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000670247.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000670/670247/2608.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000686631.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250017,
+   "place": 271250018,
+   "name_ja": "しきつうらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/page/0000666385.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525311/2025_02_shikitu.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250019,
+   "place": 271250019,
+   "name_ja": "清江秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525323/14_kiyoe2026.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/cmsfiles/contents/0000525/525323/2025_14_kiyoe.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osaka-city",
+     "url": "https://www.city.osaka.lg.jp/suminoe/category/3425-0-0-0-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250021,
+   "place": 271250001,
+   "name_ja": "大阪護國神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-20",
+     "end": "2027-05-20",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大阪護國神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 271250022,
+   "place": 271250001,
+   "name_ja": "大阪護國神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大阪護國神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

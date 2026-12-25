@@ -55,3 +55,16 @@ def twins(catalog: dict) -> list[tuple[int, int]]:
         groups[place["municipality"], plain(place["name_ja"])].append(event)
     pairs = (pair for group in groups.values() for pair in combinations(group, 2))
     return [(one["id"], other["id"]) for one, other in pairs if is_twin(one, other, places)]
+
+
+def undated(event: dict) -> bool:
+    return not days_of(event)
+
+
+def fireworks_twice(catalog: dict) -> list[tuple[int, int]]:
+    groups = defaultdict(list)
+    for event in catalog["events"]:
+        if event["type"] == "fireworks":
+            groups[plain(event["name_ja"])].append(event)
+    pairs = (pair for group in groups.values() for pair in combinations(group, 2))
+    return [(a["id"], b["id"]) for a, b in pairs if undated(a) or undated(b) or days_of(a) & days_of(b)]

@@ -1,0 +1,471 @@
+{
+ "places": [
+  {
+   "id": 272310001,
+   "registry": null,
+   "name_ja": "狭山神社",
+   "name_reading": "さやまじんじゃ",
+   "name_en": "Sayama Shrine",
+   "kind": "shrine",
+   "municipality": "27231",
+   "address_ja": null,
+   "town_ja": "半田一丁目",
+   "town_en": "Handa 1",
+   "lat": 34.494815,
+   "lon": 135.55676,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11571746"
+  },
+  {
+   "id": 272310005,
+   "registry": null,
+   "name_ja": "狭山池公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27231",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272310006,
+   "registry": null,
+   "name_ja": "狭山ニュータウン ファミリーロード",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27231",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272310007,
+   "registry": null,
+   "name_ja": "大阪狭山市内各地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27231",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 272310010,
+   "registry": null,
+   "name_ja": "大阪狭山市立野球場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27231",
+   "address_ja": null,
+   "town_ja": "池之原四丁目",
+   "town_en": "Ikenohara 4",
+   "lat": 34.506541,
+   "lon": 135.542496,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 272310001,
+   "place": 272310005,
+   "name_ja": "狭山池まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "SATSUN:4:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-26",
+     "end": "2026-04-26",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-04-27",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R080401BackCover.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R070401BackCover.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa6nendo/6915.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272310002,
+   "place": 272310005,
+   "name_ja": "桜まつりサマーブロッサムナイトin狭山池",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:1:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-01",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-01",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/press0812.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R080901P14-15.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/8297.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa6nendo/7600.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272310003,
+   "place": 272310006,
+   "name_ja": "未来を育むふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R080901P14-15.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/8297.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272310004,
+   "place": 272310007,
+   "name_ja": "大阪狭山市のだんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2018,
+     "day": "2018-10-13",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-15",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/8295.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa5nendo/shashinban/6167.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/4/42226781.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272310013,
+   "place": 272310001,
+   "name_ja": "狭山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/狭山神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 272310014,
+   "place": 272310010,
+   "name_ja": "大阪狭山市産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:11:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-28",
+     "end": "2026-11-28",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-27",
+     "end": "2027-11-27",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/sosiki/siminseikatsubu/sangyounigiwaizukuri/4/6025.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakasayama-city",
+     "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/press0737.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

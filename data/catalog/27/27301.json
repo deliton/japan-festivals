@@ -1,0 +1,539 @@
+{
+ "places": [
+  {
+   "id": 273010001,
+   "registry": null,
+   "name_ja": "水無瀬神宮",
+   "name_reading": null,
+   "name_en": "Minase Jingū",
+   "kind": "shrine",
+   "municipality": "27301",
+   "address_ja": null,
+   "town_ja": "広瀬三丁目",
+   "town_en": "Hirose 3",
+   "lat": 34.8849,
+   "lon": 135.673,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q705121"
+  },
+  {
+   "id": 273010002,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": "Suwa Shrine (Shimamoto)",
+   "kind": "shrine",
+   "municipality": "27301",
+   "address_ja": null,
+   "town_ja": "大字尺代",
+   "town_en": null,
+   "lat": 34.897722,
+   "lon": 135.65222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11631926"
+  },
+  {
+   "id": 273010004,
+   "registry": null,
+   "name_ja": "若山神社",
+   "name_reading": "わかやまじんじゃ",
+   "name_en": "Wakayama Shrine",
+   "kind": "shrine",
+   "municipality": "27301",
+   "address_ja": null,
+   "town_ja": "大字広瀬",
+   "town_en": null,
+   "lat": 34.89159,
+   "lon": 135.654668,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616307"
+  },
+  {
+   "id": 273010005,
+   "registry": null,
+   "name_ja": "椎尾神社",
+   "name_reading": null,
+   "name_en": "Shīo Shrine (Shimamoto)",
+   "kind": "shrine",
+   "municipality": "27301",
+   "address_ja": null,
+   "town_ja": "山崎五丁目",
+   "town_en": "Yamazaki 5",
+   "lat": 34.894972,
+   "lon": 135.673694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11540839"
+  },
+  {
+   "id": 273010006,
+   "registry": null,
+   "name_ja": "島本町立第一中学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27301",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 273010007,
+   "registry": null,
+   "name_ja": "柳原公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "27301",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 273010001,
+   "place": 273010006,
+   "name_ja": "島本夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "http://seinenbu.shimamoto-sci.com/event",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2020,
+     "day": "2020-08-01",
+     "state": "cancelled"
+    },
+    {
+     "year": 2022,
+     "day": "2022-08-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "shimamoto-town",
+     "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/16548.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shimamoto-youth",
+     "url": "http://seinenbu.shimamoto-sci.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shimamoto-youth",
+     "url": "http://seinenbu.shimamoto-sci.com/blog/category/natsumatsuri",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010002,
+   "place": 273010007,
+   "name_ja": "青葉会ぼん踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "shimamoto-town",
+     "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/16548.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shimamoto-town",
+     "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/17062.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010005,
+   "place": 273010001,
+   "name_ja": "水無瀬神宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": "https://www.minasejingu.jp/event.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:7:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-07",
+     "end": "2027-12-07",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/水無瀬神宮",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minase-shrine",
+     "url": "https://www.minasejingu.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010006,
+   "place": 273010002,
+   "name_ja": "諏訪神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(島本町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010007,
+   "place": 273010002,
+   "name_ja": "諏訪神社 御頭渡し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御頭渡し",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(島本町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010008,
+   "place": 273010004,
+   "name_ja": "若山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/若山神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010009,
+   "place": 273010005,
+   "name_ja": "椎尾神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/椎尾神社_(島本町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010010,
+   "place": 273010001,
+   "name_ja": "水無瀬神宮 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.minasejingu.jp/event.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minase-shrine",
+     "url": "https://www.minasejingu.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 273010011,
+   "place": 273010001,
+   "name_ja": "招福の風",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.minasejingu.jp/shoufuku.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://shimamotonavi.jp/minase-jingu-furin/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minase-shrine",
+     "url": "https://www.minasejingu.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

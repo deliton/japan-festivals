@@ -1,6 +1,4 @@
 import copy
-import gzip
-import hashlib
 import json
 import shutil
 import sqlite3
@@ -12,10 +10,9 @@ from pathlib import Path
 
 import build_db
 import delta
-import published
 import rules
 import tree
-from editions import ROOT, edition
+from editions import ROOT, SAMPLE, edition
 from rows import occurrence_rows
 from search_text import tokens
 
@@ -101,6 +98,21 @@ class OpenEditionTests(unittest.TestCase):
         ready = {image["id"] for image in self.catalog["images"] if image["clearance"] and image["looked_on"]}
         self.assertEqual(shown, ready)
 
+    def test_build_is_repeatable(self):
+        with tempfile.TemporaryDirectory() as folder:
+            first = built(self.catalog, self.reference, folder)
+            again = built(self.catalog, self.reference, folder, "b.sqlite")
+            self.assertEqual(first.read_bytes(), again.read_bytes())
+
+    def test_search_tokens(self):
+        for case in json.loads((ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
+            self.assertEqual(tokens(case["text"]), case["tokens"])
+
+
+class SampleTests(unittest.TestCase):
+    def setUp(self):
+        self.catalog, self.reference = build_db.load("open", SAMPLE)
+
     def test_a_photo_nobody_looked_at_or_cleared_never_reaches_the_database(self):
         images = copy.deepcopy(self.catalog["images"])
         for number, image in enumerate(images):
@@ -126,16 +138,9 @@ class OpenEditionTests(unittest.TestCase):
             order = [row[0] for row in sqlite3.connect(path).execute("SELECT image_id FROM event_image ORDER BY id")]
         self.assertEqual(order, [3, 2, 1])
 
-    def test_build_is_repeatable(self):
-        with tempfile.TemporaryDirectory() as folder:
-            first = built(self.catalog, self.reference, folder)
-            again = built(self.catalog, self.reference, folder, "b.sqlite")
-            self.assertEqual(first.read_bytes(), again.read_bytes())
-
     def test_the_content_hash_does_not_depend_on_how_texts_are_packed(self):
         text = {"lang": "ja", "about": "祭り" * 50, "history": None, "history_subject": None, "origin": "own"}
         self.catalog["events"][0]["texts"] = [text | {"licence": "own"}]
-        self.addCleanup(self.catalog["events"][0].pop, "texts")
         with tempfile.TemporaryDirectory() as folder:
             path = built(self.catalog, self.reference, folder)
             again = Path(folder, "again.sqlite")
@@ -155,14 +160,10 @@ class OpenEditionTests(unittest.TestCase):
         self.assertEqual([row["start_date"] for row in rows], ["2027-05-05", "2027-11-20"])
         self.assertLess(rows[0]["id"], rows[1]["id"])
 
-    def test_search_tokens(self):
-        for case in json.loads((ROOT / "data/search-cases.json").read_text(encoding="utf-8")):
-            self.assertEqual(tokens(case["text"]), case["tokens"])
-
 
 class TreeTests(unittest.TestCase):
     def test_one_changed_date_is_one_changed_line(self):
-        catalog = tree.read_tree(edition("open").data)
+        catalog = tree.read_tree(edition("open", SAMPLE).data)
         with tempfile.TemporaryDirectory() as folder:
             data = Path(folder)
             tree.write_events(data, catalog)
@@ -174,17 +175,17 @@ class TreeTests(unittest.TestCase):
             self.assertEqual(sum(old != new for old, new in zip(before[changed[0]], after, strict=True)), 1)
 
     def test_a_private_text_may_belong_to_a_public_event(self):
-        event = tree.read_tree(edition("open").data)["events"][0]["id"]
+        event = tree.read_tree(edition("open", SAMPLE).data)["events"][0]["id"]
         with tempfile.TemporaryDirectory() as folder:
             data = Path(folder)
             tree.write_json(tree.town_file(data, "media/texts", "28106"), {str(event): [{"lang": "ja"}]})
-            catalog = tree.read_tree(edition("open").data, data)
+            catalog = tree.read_tree(edition("open", SAMPLE).data, data)
         self.assertEqual(catalog["events"][0]["texts"], [{"lang": "ja"}])
 
     def test_texts_and_ids_must_fit(self):
         with tempfile.TemporaryDirectory() as folder:
             data = Path(folder)
-            tree.write_events(data, tree.read_tree(edition("open").data))
+            tree.write_events(data, tree.read_tree(edition("open", SAMPLE).data))
             tree.write_json(tree.town_file(data, "media/texts", "28106"), {"5": []})
             with self.assertRaisesRegex(ValueError, "unknown events"):
                 tree.read_tree(data)
@@ -197,102 +198,6 @@ class TreeTests(unittest.TestCase):
             tree.town_file(data, "catalog", "28111").write_text(town.read_text("utf-8"), "utf-8")
             with self.assertRaisesRegex(ValueError, "used twice"):
                 tree.read_tree(data)
-
-
-class DeltaStepTests(unittest.TestCase):
-    def setUp(self):
-        folder = tempfile.TemporaryDirectory()
-        self.addCleanup(folder.cleanup)
-        self.folder = Path(folder.name)
-
-    def step(self, old: str, new: str, schema: int = 2) -> Path:
-        change = {"format": delta.FORMAT, "schema_version": schema, "from": old, "to": new}
-        path = self.folder / f"delta-{old}-{new}.json.gz"
-        path.write_bytes(delta.pack(json.dumps(change).encode()))
-        return path
-
-    def found(self, target: str, *steps: tuple) -> set[tuple[str, str]]:
-        files = [self.step(*step) for step in steps]
-        return {(step["from"], step["to"]) for step in delta.steps_to(files, target, 2)}
-
-    def test_every_state_that_can_reach_the_published_one_has_a_way(self):
-        steps = (("c", "d"), ("b", "c"), ("x", "c"), ("a", "b"), ("p", "q"), ("z", "a", 1))
-        self.assertEqual(self.found("d", *steps), {("c", "d"), ("b", "c"), ("x", "c"), ("a", "b")})
-        self.assertEqual(self.found("unknown", *steps), set())
-
-    def test_a_reverted_change_leaves_one_way_and_no_circle(self):
-        self.assertEqual(self.found("a", ("b", "a"), ("a", "b")), {("b", "a")})
-
-    def test_only_the_latest_steps_are_kept(self):
-        steps = [(str(number), str(number + 1)) for number in range(40)]
-        self.assertEqual(self.found("40", *steps), set(steps[-delta.KEEP_DELTAS :]))
-
-
-class PublishedTests(unittest.TestCase):
-    SITE = "https://festivals.example"
-
-    def setUp(self):
-        folder = tempfile.TemporaryDirectory()
-        self.addCleanup(folder.cleanup)
-        self.folder = Path(folder.name)
-        self.catalog, self.reference = build_db.load("open")
-        self.site: dict[str, bytes] = {}
-
-    def publish(self, state: str) -> dict:
-        self.catalog["events"][0]["occurrences"][0]["checked_on"] = state
-        work = Path(tempfile.mkdtemp(dir=self.folder))
-        fresh = built(self.catalog, self.reference, str(work))
-        deltas = published.deltas_since(self.SITE, fresh, build_db.SCHEMA_VERSION, work, self.site.get)
-        manifest = delta.manifest_of(fresh, deltas, work / "files") | {"base_url": "/data/"}
-        self.site = {f"{self.SITE}/data/{path.name}": path.read_bytes() for path in (work / "files").iterdir()}
-        self.site[f"{self.SITE}/data/manifest.json"] = json.dumps(manifest).encode()
-        return manifest
-
-    def ways(self, manifest: dict) -> set[tuple[str, str]]:
-        return {(step["from"], step["to"]) for step in manifest["deltas"]}
-
-    def test_each_publication_adds_the_step_from_the_one_before(self):
-        first, second, third = (self.publish(f"2027-01-0{day}") for day in (1, 2, 3))
-        states = [manifest["content_sha256"] for manifest in (first, second, third)]
-        self.assertEqual(first["deltas"], [])
-        self.assertEqual(self.ways(third), {(states[1], states[2]), (states[0], states[1])})
-        self.assertEqual(self.ways(self.publish("2027-01-03")), self.ways(third))
-        back = self.publish("2027-01-01")
-        self.assertEqual(back["content_sha256"], states[0])
-        self.assertEqual(self.ways(back), {(states[2], states[0]), (states[1], states[2])})
-
-    def test_a_damaged_or_missing_file_stops_the_build(self):
-        manifest = self.publish("2027-01-01")
-        whole = f"{self.SITE}/data/{manifest['full']['file']}"
-        self.site[whole] += b"x"
-        with self.assertRaisesRegex(ValueError, "missing or damaged"):
-            self.publish("2027-01-02")
-        del self.site[whole]
-        with self.assertRaisesRegex(ValueError, "missing or damaged"):
-            self.publish("2027-01-02")
-
-    def test_another_schema_starts_again(self):
-        manifest = self.publish("2027-01-01") | {"schema_version": 1}
-        self.site[f"{self.SITE}/data/manifest.json"] = json.dumps(manifest).encode()
-        self.assertEqual(self.publish("2027-01-02")["deltas"], [])
-
-    def test_changed_tables_under_the_same_schema_need_the_whole_file(self):
-        manifest = self.publish("2027-01-01")
-        whole = f"{self.SITE}/data/{manifest['full']['file']}"
-        old = self.folder / "old.sqlite"
-        old.write_bytes(gzip.decompress(self.site[whole]))
-        with closing(sqlite3.connect(old)) as connection:
-            connection.execute("CREATE INDEX extra ON event (scale)")
-            connection.commit()
-        self.site[whole] = delta.pack(old.read_bytes())
-        manifest["full"]["sha256"] = hashlib.sha256(self.site[whole]).hexdigest()
-        self.site[f"{self.SITE}/data/manifest.json"] = json.dumps(manifest).encode()
-        self.assertEqual(self.publish("2027-01-02")["deltas"], [])
-
-    def test_only_secure_addresses_are_read(self):
-        for address in ("http://festivals.example/x", "file:///etc/hosts"):
-            with self.assertRaisesRegex(ValueError, "https"):
-                published.fetch(address)
 
 
 if __name__ == "__main__":

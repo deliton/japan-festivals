@@ -1,0 +1,446 @@
+{
+  "places": [
+    {
+      "id": 1006,
+      "registry": null,
+      "name_ja": "明王寺",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "temple",
+      "municipality": "28108",
+      "address_ja": "名谷町1900",
+      "town_ja": "名谷町",
+      "town_en": "Myodanicho",
+      "lat": 34.662028,
+      "lon": 135.068106,
+      "precision": "town",
+      "position_source": "geolonia",
+      "wikidata": null
+    },
+    {
+      "id": 1012,
+      "registry": null,
+      "name_ja": "多聞寺",
+      "name_reading": null,
+      "name_en": "Tamon-ji Temple",
+      "kind": "temple",
+      "municipality": "28108",
+      "address_ja": "多聞台2丁目2-75",
+      "town_ja": "多聞台二丁目",
+      "town_en": "Tamondai 2",
+      "lat": 34.657667,
+      "lon": 135.041333,
+      "precision": "point",
+      "position_source": "wikidata",
+      "wikidata": "Q11431008"
+    },
+    {
+      "id": 1014,
+      "registry": null,
+      "name_ja": "転法輪寺",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "temple",
+      "municipality": "28108",
+      "address_ja": "名谷町2089",
+      "town_ja": "名谷町",
+      "town_en": "Myodanicho",
+      "lat": 34.662028,
+      "lon": 135.068106,
+      "precision": "town",
+      "position_source": "geolonia",
+      "wikidata": null
+    },
+    {
+      "id": 1026,
+      "registry": null,
+      "name_ja": "奥畑大歳神社",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "shrine",
+      "municipality": "28108",
+      "address_ja": null,
+      "town_ja": "名谷町",
+      "town_en": "Myodanicho",
+      "lat": 34.662028,
+      "lon": 135.068106,
+      "precision": "town",
+      "position_source": "geolonia",
+      "wikidata": null
+    },
+    {
+      "id": 1028,
+      "registry": null,
+      "name_ja": "西名春日神社",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "shrine",
+      "municipality": "28108",
+      "address_ja": "名谷町丸尾",
+      "town_ja": "名谷町",
+      "town_en": "Myodanicho",
+      "lat": 34.662028,
+      "lon": 135.068106,
+      "precision": "town",
+      "position_source": "geolonia",
+      "wikidata": null
+    },
+    {
+      "id": 1199,
+      "registry": null,
+      "name_ja": "海神社",
+      "name_reading": "わたつみじんじゃ",
+      "name_en": "Watatsumi Shrine",
+      "kind": "shrine",
+      "municipality": "28108",
+      "address_ja": null,
+      "town_ja": "宮本町",
+      "town_en": "Miyamotocho",
+      "lat": 34.628724,
+      "lon": 135.054257,
+      "precision": "point",
+      "position_source": "wikidata",
+      "wikidata": "Q11559098"
+    },
+    {
+      "id": 1206,
+      "registry": null,
+      "name_ja": "塩屋町3丁目8 東市民公園",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28108",
+      "address_ja": "塩屋町3丁目8 東市民公園",
+      "town_ja": "塩屋町三丁目",
+      "town_en": "Shioyacho 3",
+      "lat": 34.636389,
+      "lon": 135.083478,
+      "precision": "town",
+      "position_source": "geolonia",
+      "wikidata": null
+    },
+    {
+      "id": 1344,
+      "registry": null,
+      "name_ja": "平磯3丁目7 垂水漁港",
+      "name_reading": null,
+      "name_en": null,
+      "kind": "venue",
+      "municipality": "28108",
+      "address_ja": "平磯3丁目7 垂水漁港",
+      "town_ja": null,
+      "town_en": null,
+      "lat": 34.62555556,
+      "lon": 135.05277778,
+      "precision": "venue",
+      "position_source": "wikidata",
+      "wikidata": null
+    }
+  ],
+  "events": [
+    {
+      "id": 1006,
+      "place": 1006,
+      "name_ja": "明王寺 追儺式",
+      "title_ja": "追儺式",
+      "title_en": "Demon-chasing Rite (Tsuina)",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "temple",
+      "scale": "neighbourhood",
+      "rule": "F:1:4:1",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-01-04",
+          "end": "2027-01-04",
+          "month": 1,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "setsubun"
+    },
+    {
+      "id": 1012,
+      "place": 1012,
+      "name_ja": "多聞寺 追儺式",
+      "title_ja": "追儺式",
+      "title_en": "Demon-chasing Rite (Tsuina)",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "temple",
+      "scale": "neighbourhood",
+      "rule": "F:1:5:1",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-01-05",
+          "end": "2027-01-05",
+          "month": 1,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "setsubun"
+    },
+    {
+      "id": 1014,
+      "place": 1014,
+      "name_ja": "転法輪寺 追儺式",
+      "title_ja": "追儺式",
+      "title_en": "Demon-chasing Rite (Tsuina)",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "temple",
+      "scale": "neighbourhood",
+      "rule": "F:1:7:1",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-01-07",
+          "end": "2027-01-07",
+          "month": 1,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "setsubun"
+    },
+    {
+      "id": 1026,
+      "place": 1026,
+      "name_ja": "奥畑大歳神社 弓引き神事",
+      "title_ja": "弓引き神事",
+      "title_en": "Archery Rite",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "shrine",
+      "scale": "neighbourhood",
+      "rule": "F:1:11:1",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-01-11",
+          "end": "2027-01-11",
+          "month": 1,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "general"
+    },
+    {
+      "id": 1028,
+      "place": 1028,
+      "name_ja": "西名春日神社 弓引き神事",
+      "title_ja": "弓引き神事",
+      "title_en": "Archery Rite",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "shrine",
+      "scale": "neighbourhood",
+      "rule": "MON:1:2",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-01-11",
+          "end": "2027-01-11",
+          "month": 1,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "general"
+    },
+    {
+      "id": 1205,
+      "place": 1199,
+      "name_ja": "海神社 盆踊り",
+      "title_ja": "盆踊り",
+      "title_en": "Bon Dance",
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "F:8:14:2",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-14",
+          "end": "2027-08-15",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1212,
+      "place": 1206,
+      "name_ja": "塩屋 盆踊り",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": "塩屋音頭",
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "community",
+      "scale": "neighbourhood",
+      "rule": "SATSUN:8:4",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-08-28",
+          "end": "2027-08-29",
+          "month": 8,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "bon_dance"
+    },
+    {
+      "id": 1359,
+      "place": 1344,
+      "name_ja": "垂水4地区 布団太鼓練り合わせ",
+      "title_ja": null,
+      "title_en": null,
+      "name_en": null,
+      "highlight_ja": null,
+      "type": "matsuri",
+      "has_fireworks": false,
+      "category": "shrine",
+      "scale": "neighbourhood",
+      "rule": "F:10:11:1",
+      "every_years": 1,
+      "basis": "ward_office",
+      "stability": "unchecked",
+      "occurrences": [
+        {
+          "year": 2027,
+          "start": "2027-10-11",
+          "end": "2027-10-11",
+          "month": 10,
+          "state": "expected",
+          "alternative_start": null,
+          "alternative_end": null,
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "past": [],
+      "sources": [
+        {
+          "source": "kobe-city",
+          "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/geinou.html",
+          "checked_on": "2026-12-25"
+        }
+      ],
+      "motif": "futon_daiko"
+    }
+  ]
+}

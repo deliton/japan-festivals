@@ -5,6 +5,8 @@ import { eventDetail, listEvents } from "@/lib/queries";
 import { matchExpression } from "@/lib/search";
 import { ruleText } from "@/lib/text";
 
+export const SAMPLE = "tests/sample/db/yoibi.sqlite";
+
 export function expectFound(db: DatabaseSync, query: string, name: string): void {
   expect(listEvents(db, { query }).items.map((event) => event.name_ja)).toContain(name);
 }
@@ -23,7 +25,7 @@ export function expectSearchLikeScan(db: DatabaseSync, words: string[]): void {
 }
 
 export function expectRuleSentences(db: DatabaseSync): void {
-  for (const { id } of listEvents(db, {}, 1000).items) {
+  for (const { id } of listEvents(db, {}, 100_000).items) {
     const { rule } = must(eventDetail(db, id, "2027-01-01"));
     if (!rule || ["none", "month_only"].includes(rule.kind)) continue;
     for (const lang of ["ja", "en"] as const) expect(ruleText(rule, lang), `${id} ${rule.kind}`).toMatch(/^\S.*[^ ]$/);

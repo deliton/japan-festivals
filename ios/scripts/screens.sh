@@ -18,7 +18,7 @@ xcrun simctl status_bar "$device" override --time 9:41 --batteryState charged --
 xcrun simctl install "$device" "$app"
 
 shoot() {
-    local name="$1" look="$2" size="$3" pause="$4"
+    local name="$1" look="$2" size="$3" pause="$4" running
     shift 4
     if [ -n "$wanted" ] && [[ ! "$name" =~ $wanted ]]; then return; fi
     xcrun simctl ui "$device" appearance "$look"
@@ -26,7 +26,8 @@ shoot() {
     xcrun simctl launch --terminate-running-process "$device" "$bundle" "${common[@]}" "$@" >/dev/null
     sleep "$pause"
     xcrun simctl io "$device" screenshot --type=png "$out/$name.png" >/dev/null 2>&1
-    if ! xcrun simctl spawn "$device" launchctl list | grep -q "$bundle"; then
+    running="$(xcrun simctl spawn "$device" launchctl list)"
+    if [[ "$running" != *"$bundle"* ]]; then
         echo "error: the app is not running after $name" >&2
         return 1
     fi

@@ -28,6 +28,8 @@ struct PhotoCreditsPage: View {
                 ForEach(photos) { credit in
                     CreditRow(title: language(credit.eventNameJa, credit.eventNameEn ?? credit.eventNameJa)) {
                         CreditLines(photo: credit.photo)
+                        Text(language("画像番号 \(String(credit.photo.id))", "Image \(String(credit.photo.id))"))
+                            .font(.caption).foregroundStyle(Color.inkSecondary)
                         if let request = RemovalRequest(credit.photo, language).address {
                             CreditLink(title: language("取り下げを依頼", "Ask for removal"), url: request)
                                 .font(.footnote)
@@ -74,10 +76,13 @@ struct RemovalRequest {
         var parts = URLComponents()
         parts.scheme = "mailto"
         parts.path = contact
-        let page = photo.map { $0.pageURL ?? $0.url }?.absoluteString
+        let details = photo.map {
+            let number = language("画像番号：\(String($0.id))", "Image: \(String($0.id))")
+            return "\(number)\n\(($0.pageURL ?? $0.url).absoluteString)"
+        }
         parts.queryItems = [
             URLQueryItem(name: "subject", value: language("よいび：掲載の取り下げ依頼", "Yoibi: removal request")),
-            URLQueryItem(name: "body", value: page ?? ""),
+            URLQueryItem(name: "body", value: details ?? ""),
         ]
         address = parts.url
     }

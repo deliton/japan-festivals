@@ -22,7 +22,8 @@ function Month({ plan, lang, withWard, hrefOf, month }: Props & { month: number 
   const words = AREAS[lang];
   const events = plan.months[month - 1] ?? [];
   const name = monthName(month, lang);
-  const rest = events.length - ROWS;
+  const shown = withWard ? events.slice(0, ROWS) : events;
+  const rest = events.length - shown.length;
   return (
     <div className={styles.monthList}>
       <h3 id={`m${month}`}>
@@ -30,7 +31,7 @@ function Month({ plan, lang, withWard, hrefOf, month }: Props & { month: number 
         <small>{countText(events.length, lang)}</small>
       </h3>
       {events.length === 0 && <p className={styles.nothing}>{words.noneInMonth}</p>}
-      {events.length > 0 && <EventRows events={events.slice(0, ROWS)} lang={lang} placeOf={townWith(withWard)} />}
+      {events.length > 0 && <EventRows events={shown} lang={lang} placeOf={townWith(withWard)} />}
       {rest > 0 && <MoreLink href={hrefOf(month)} label={words.restOfMonth(name, rest)} />}
     </div>
   );

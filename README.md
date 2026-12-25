@@ -58,7 +58,7 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 
 | Variable | Use |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps |
+| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps. Without it, the production address that Vercel gives the project, which reaches the build only with "Enable access to System Environment Variables" ticked in the project |
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
 | `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |
@@ -78,6 +78,7 @@ Files made once at build, served without running code:
 | `/data/manifest.json` | Version of the data, the whole file and the deltas |
 | `/api/v1/areas` | The 47 prefectures and their municipalities, with counts |
 | `/api/v1/sources` | Sources, terms and credits |
+| `/llms.txt` | Main pages and what the date states mean, for AI assistants. No search engine is known to need it |
 | `/places.json` | Middle of each municipality of `data/geo/towns.csv`, for "My places" on the site |
 
 Functions that read the database:
@@ -111,7 +112,7 @@ Search engines get the page of all Japan, of each prefecture with festivals and 
 
 ## Date states
 
-`confirmed` means the organiser published it. `expected` means a rule or past years give it. `uncertain` means only a registry has it, or past years disagree. `month_only` never shows a day. `cancelled` stays visible. The site always prints the state, and only `confirmed` and `cancelled` dates are given to search engines as event data. Pages that rest only on a registry are kept out of search engines.
+`confirmed` means the organiser published it. `expected` means a rule or past years give it. `uncertain` means only a registry has it, or past years disagree. `month_only` never shows a day. `cancelled` stays visible. The site always prints the state, and only `confirmed` and `cancelled` dates are given to search engines as event data. A festival with a day or a month in any year is offered to search engines; one with neither stays out until something is known. Titles give the state before the date.
 
 ## Images
 

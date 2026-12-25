@@ -1,4 +1,3 @@
-import type { Feature, FeatureCollection, Point } from "geojson";
 import { shortWhen } from "@/components/event/when";
 import type { CardEvent } from "@/components/event/types";
 import type { Lang } from "@/lib/dates";
@@ -25,7 +24,18 @@ export interface MapPoint extends MapEvent {
   lon: number;
 }
 
-export type PointFile = FeatureCollection<Point, Omit<MapEvent, "lat" | "lon">>;
+interface PointFeature<Properties> {
+  type: "Feature";
+  geometry: { type: "Point"; coordinates: number[] };
+  properties: Properties;
+}
+
+export interface PointCollection<Properties> {
+  type: "FeatureCollection";
+  features: PointFeature<Properties>[];
+}
+
+export type PointFile = PointCollection<Omit<MapEvent, "lat" | "lon">>;
 
 export const isPlaced = (event: MapEvent): event is MapPoint => event.lat !== null && event.lon !== null;
 
@@ -55,7 +65,7 @@ export function mapEvent(event: CardEvent, lang: Lang, today: string): MapEvent 
 }
 
 export function toFile(events: readonly MapEvent[]): PointFile {
-  const features = events.filter(isPlaced).map(({ lat, lon, ...properties }): Feature<Point, typeof properties> => ({
+  const features = events.filter(isPlaced).map(({ lat, lon, ...properties }): PointFeature<typeof properties> => ({
     type: "Feature",
     geometry: { type: "Point", coordinates: [lon, lat] },
     properties,

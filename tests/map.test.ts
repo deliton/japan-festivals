@@ -80,8 +80,10 @@ describe("markers", () => {
       "稲爪神社 秋祭り、10月9日(土)、日程は未確定、位置はおおよそ",
     );
   });
+});
 
-  test("the chosen marker says what its events are", () => {
+describe("the chosen marker", () => {
+  test("says what its events are", () => {
     expect(chosenMarker([])).toBeNull();
     expect(
       chosenMarker([point({ type: "fireworks" }), point({ id: 2, type: "fireworks", is_platinum: 1 })]),
@@ -92,7 +94,9 @@ describe("markers", () => {
       id: null,
     });
   });
+});
 
+describe("the size of a marker", () => {
   test("clusters grow at 10 and 100, and English shortens thousands", () => {
     expect([2, 9, 10, 99, 100].map(sizeOf)).toEqual([36, 36, 44, 44, 56]);
     expect(countLabel(1290, "ja")).toBe("1,290");

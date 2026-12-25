@@ -54,7 +54,7 @@ export function nextStatus(status: MapStatus, { signal, attempt }: Report): MapS
 
 export interface MapTrouble {
   sourceId?: string | undefined;
-  tile?: unknown | undefined;
+  tile?: unknown;
   message?: string | undefined;
 }
 

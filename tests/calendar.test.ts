@@ -29,6 +29,14 @@ const span = (start: string | null, end = start, rest: Partial<Span> = {}): Span
   ...rest,
 });
 
+const row = (code: string, name_ja: string, name_en: string) => ({
+  code,
+  name_ja,
+  name_en,
+  prefecture_ja: "兵庫県",
+  prefecture_en: "Hyogo",
+});
+
 const near = (radiusKm: number): Scope => ({ kind: "near", points: [{ lat: 34.65, lon: 134.98 }], radiusKm });
 const TAKAYAMA = { lat: 36.14, lon: 137.26, city_code: "21203" };
 
@@ -78,13 +86,6 @@ describe("the area shown", () => {
   });
 
   test("a city with wards includes them, a ward stands alone, an unknown code is nothing", () => {
-    const row = (code: string, name_ja: string, name_en: string) => ({
-      code,
-      name_ja,
-      name_en,
-      prefecture_ja: "兵庫県",
-      prefecture_en: "Hyogo",
-    });
     const rows = [
       row("28101", "神戸市東灘区", "Higashinada-ku, Kobe"),
       row("28108", "神戸市垂水区", "Tarumi-ku, Kobe"),

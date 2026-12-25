@@ -3,7 +3,7 @@ import type { Motif } from "../art/covers";
 import { Cover } from "../event/cover";
 import ui from "../ui/ui.module.css";
 import styles from "./calendar.module.css";
-import { CALENDAR, fullMonth, monthName } from "./copy";
+import { CALENDAR, fullMonth, MONTH_SIGN } from "./copy";
 
 const MOTIFS: readonly Motif[] = [
   "fire",
@@ -24,6 +24,7 @@ const ILLUSTRATION: Record<Lang, string> = { ja: "イラスト", en: "Illustrati
 
 export function MonthHeading({ lang, month, area = null }: { lang: Lang; month: string; area?: string | null }) {
   const number = Number(month.slice(5));
+  const { name, unit } = MONTH_SIGN[lang](month);
   const motif = MOTIFS[number - 1] ?? "general";
   return (
     <div className={styles.heading}>
@@ -32,8 +33,8 @@ export function MonthHeading({ lang, month, area = null }: { lang: Lang; month: 
         <span aria-hidden="true">
           {area && <span className={styles.area}>{area}</span>}
           <span className={styles.month}>
-            <span className={styles.numeral}>{lang === "ja" ? number : monthName(month, lang)}</span>
-            {lang === "ja" && <span className={styles.unit}>月</span>}
+            <span className={styles.numeral}>{name}</span>
+            {unit && <span className={styles.unit}>{unit}</span>}
             <span className={styles.yearNumber}>{month.slice(0, 4)}</span>
           </span>
         </span>

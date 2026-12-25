@@ -12,6 +12,8 @@ const TODAY = "2026-12-25";
 const AKASHI = "34.65,134.99";
 const SANNOMIYA = "34.69,135.19";
 const read = (raw: RawAddress) => readAddress(raw, TODAY);
+const find = (raw: RawAddress) => searchList(read(raw).address, TODAY);
+const countIn = (city: string) => countList(read({ city }).address, TODAY);
 const [sample] = listEvents(openDatabase("db/yoibi.sqlite"), { from: "2027-08-28" }).items;
 
 function event(id: number, change: Partial<CardEvent> = {}): CardEvent {
@@ -53,7 +55,9 @@ describe("reading the address", () => {
     expect(ignored).toEqual([]);
     expect(queryOf(address)).toBe(`from=2026-12-26&to=2026-12-27&prefecture=28&near=${AKASHI};${SANNOMIYA}`);
   });
+});
 
+describe("values that cannot be read", () => {
   it.each([
     [{ from: "nonsense" }, ["from"]],
     [{ from: "2027-02-30" }, ["from"]],
@@ -66,7 +70,7 @@ describe("reading the address", () => {
     [{ prefecture: "27", city: "28108" }, ["city"]],
     [{ offset: "1.5", page: "99" }, ["offset", "page"]],
   ])("ignores %j and says so", (raw, names) => {
-    const { ignored, filtered } = read(raw as RawAddress);
+    const { ignored, filtered } = read(raw);
     expect(ignored).toEqual(names);
     expect(filtered).toBe(true);
   });
@@ -76,7 +80,9 @@ describe("reading the address", () => {
     expect(address).toMatchObject({ type: "fireworks", near: ["34.65,134.99"] });
     expect(ignored).toEqual(["type"]);
   });
+});
 
+describe("changing the address", () => {
   it("goes back to the first page when a filter changes, and drops what needs places", () => {
     const { address } = read({ near: AKASHI, radius_km: "30", sort: "distance", page: "3" });
     expect(queryOf(changed(address, { type: "fireworks" }))).toBe(
@@ -147,14 +153,11 @@ describe("ranking with several places", () => {
 });
 
 describe("the list", () => {
-  const find = (raw: RawAddress) => searchList(read(raw).address, TODAY);
-
   it("counts a city with all its wards", () => {
     const cities = coveredAreas().flatMap((area) => area.cities);
-    const count = (city: string) => countList(read({ city }).address, TODAY);
-    const wards = cities.filter(({ name_ja: name }) => /^神戸市.+区$/.test(name)).map(({ code }) => count(code));
+    const wards = cities.filter(({ name_ja: name }) => /^神戸市.+区$/.test(name)).map(({ code }) => countIn(code));
     expect(cities).toContainEqual({ code: "28100", name_ja: "神戸市", name_en: "Kobe" });
-    expect(count("28100")).toBe(wards.reduce((sum, total) => sum + total, 0));
+    expect(countIn("28100")).toBe(wards.reduce((sum, total) => sum + total, 0));
   });
 
   it("shows more pages below the first one", () => {

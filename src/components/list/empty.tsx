@@ -48,47 +48,40 @@ function coverText(lang: Lang, areas: readonly CoveredPrefecture[]): string {
   return LIST[lang].covered(names.join(lang === "ja" ? "、" : ", "));
 }
 
-export function Empty(props: Props) {
-  const { lang, address, today, areas } = props;
-  const words = LIST[lang];
-  const conditions = conditionsOf(address, lang, areas);
-  const offers = widerAddresses(props, conditions)
-    .map((offer) => ({ ...offer, count: countList(offer.address, today) }))
+function offersFor(props: Props, conditions: readonly Condition[]) {
+  return widerAddresses(props, conditions)
+    .map((offer) => ({ ...offer, count: countList(offer.address, props.today) }))
     .filter((offer) => offer.count > 0)
     .slice(0, OFFERS);
+}
+
+function Offers({ lang, offers }: { lang: Lang; offers: ReturnType<typeof offersFor> }) {
+  if (offers.length === 0) {
+    return (
+      <Link href={`/${lang}/list`} className={ui.primary} prefetch={false}>
+        {LIST[lang].all}
+      </Link>
+    );
+  }
+  return offers.map(({ label, address, count }, index) => (
+    <Link key={label} href={hrefOf(lang, address)} className={index === 0 ? ui.primary : ui.secondary} prefetch={false}>
+      {lang === "ja" ? `${label}（${countText(count, lang)}）` : `${label} (${count})`}
+    </Link>
+  ));
+}
+
+export function Empty(props: Props) {
+  const { lang, address, areas } = props;
+  const words = LIST[lang];
+  const conditions = conditionsOf(address, lang, areas);
+  const labels = conditions.map((condition) => condition.label);
   return (
     <Message
       title={words.none}
       picture={<Icon name="search" size={40} />}
-      actions={
-        offers.length > 0 ? (
-          offers.map((offer, index) => (
-            <Link
-              key={offer.label}
-              href={hrefOf(lang, offer.address)}
-              className={index === 0 ? ui.primary : ui.secondary}
-              prefetch={false}
-            >
-              {lang === "ja" ? `${offer.label}（${countText(offer.count, lang)}）` : `${offer.label} (${offer.count})`}
-            </Link>
-          ))
-        ) : (
-          <Link href={`/${lang}/list`} className={ui.primary} prefetch={false}>
-            {words.all}
-          </Link>
-        )
-      }
+      actions={<Offers lang={lang} offers={offersFor(props, conditions)} />}
     >
-      <p>
-        {conditions.length > 0
-          ? words.noneFor(
-              joined(
-                conditions.map((condition) => condition.label),
-                lang,
-              ),
-            )
-          : words.noneYet}
-      </p>
+      <p>{labels.length > 0 ? words.noneFor(joined(labels, lang)) : words.noneYet}</p>
       {areas.length > 0 && <p>{coverText(lang, areas)}</p>}
     </Message>
   );

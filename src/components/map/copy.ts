@@ -40,6 +40,10 @@ export const MAP = {
     failed: "地図を表示できませんでした。予定は一覧で見られます。",
     retry: "もう一度読み込む",
     credit: "地図データの出典",
+    tiles: "OpenFreeMap",
+    schema: "© OpenMapTiles",
+    dataFrom: "Data from",
+    data: "OpenStreetMap",
   },
   en: {
     title: "Search the map",
@@ -82,6 +86,10 @@ export const MAP = {
     failed: "The map could not be loaded. The festivals are in the list.",
     retry: "Try again",
     credit: "Map data credits",
+    tiles: "OpenFreeMap",
+    schema: "© OpenMapTiles",
+    dataFrom: "Data from",
+    data: "OpenStreetMap",
   },
 } satisfies Record<Lang, unknown>;
 

@@ -18,7 +18,7 @@ export function PlacesPanel({ lang, address }: { lang: Lang; address: ListAddres
       <p>{isSaved ? words.savedPlaces(names.join(lang === "ja" ? "、" : ", ")) : words.noPlaces}</p>
       <NearLink lang={lang} address={address} patch={{ sort: "best" }} className={ui.primary}>
         <Icon name="place" size={20} />
-        {isSaved ? words.usePlaces : words.addPlaces}
+        {isSaved ? words.preferPlaces : words.addPlaces}
       </NearLink>
     </div>
   );

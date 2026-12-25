@@ -10,10 +10,11 @@ import styles from "./map-frame.module.css";
 import type { MapStatus } from "./status";
 
 function Credit({ lang }: { lang: Lang }) {
+  const words = MAP[lang];
   return (
-    <p className={styles.credit} aria-label={MAP[lang].credit} lang="en">
-      <a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> Data
-      from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
+    <p className={styles.credit} aria-label={words.credit} lang="en">
+      <a href="https://openfreemap.org">{words.tiles}</a> <a href="https://www.openmaptiles.org/">{words.schema}</a>{" "}
+      {words.dataFrom} <a href="https://www.openstreetmap.org/copyright">{words.data}</a>
     </p>
   );
 }
@@ -43,7 +44,7 @@ function Controls({ engine, lang }: { engine: MapEngine; lang: Lang }) {
         <button type="button" aria-label={words.zoomOut} onClick={() => engine.zoomBy(-1)}>
           <Icon name="minus" />
         </button>
-        <button type="button" aria-label={words.here} aria-busy={search === "busy"} onClick={findMe}>
+        <button type="button" aria-label={words.here} aria-busy={search === "busy"} onClick={() => void findMe()}>
           <Icon name="locate" />
         </button>
       </div>
@@ -91,20 +92,12 @@ interface Props {
   engine: MapEngine | null;
   art: ReactNode;
   onRetry: () => void;
-  onClose: () => void;
   children: ReactNode;
 }
 
-export function MapFrame({ lang, frame, container, status, engine, art, onRetry, onClose, children }: Props) {
+export function MapFrame({ lang, frame, container, status, engine, art, onRetry, children }: Props) {
   return (
-    <div
-      ref={frame}
-      tabIndex={-1}
-      className={styles.frame}
-      onKeyDown={(event) => {
-        if (event.key === "Escape") onClose();
-      }}
-    >
+    <div ref={frame} tabIndex={-1} className={styles.frame}>
       <a href="#results" className={styles.skip}>
         {MAP[lang].skip}
       </a>

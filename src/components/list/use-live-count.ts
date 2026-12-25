@@ -14,7 +14,7 @@ async function loadCount(lang: Lang, query: string, signal: AbortSignal): Promis
 export function useLiveCount(lang: Lang, query: string | null, known: number): number | null {
   const [answer, setAnswer] = useState<{ query: string; total: number | null } | null>(null);
   useEffect(() => {
-    if (query === null) return;
+    if (query === null) return undefined;
     const control = new AbortController();
     const timer = setTimeout(() => {
       loadCount(lang, query, control.signal).then(

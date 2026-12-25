@@ -6,6 +6,11 @@ export const monthName = (month: string, lang: Lang): string => {
   return lang === "ja" ? `${number}月` : (MONTHS_EN[number - 1] ?? month);
 };
 
+export const MONTH_SIGN: Record<Lang, (month: string) => { name: string; unit?: string }> = {
+  ja: (month) => ({ name: String(Number(month.slice(5))), unit: "月" }),
+  en: (month) => ({ name: monthName(month, "en") }),
+};
+
 export const fullMonth = (month: string, lang: Lang): string =>
   monthText(Number(month.slice(0, 4)), Number(month.slice(5)), lang);
 

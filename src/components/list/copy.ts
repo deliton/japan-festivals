@@ -48,7 +48,7 @@ interface Words {
   noPlaces: string;
   addPlaces: string;
   savedPlaces: (names: string) => string;
-  usePlaces: string;
+  preferPlaces: string;
   changePlaces: string;
   updatePlaces: string;
   ignored: (names: string) => string;
@@ -118,7 +118,7 @@ export const LIST: Record<Lang, Words> = {
     noPlaces: "場所が未設定なので、掲載中の地域全体の予定を表示しています。",
     addPlaces: "場所を設定する",
     savedPlaces: (names) => `保存した場所：${names}`,
-    usePlaces: "この場所の近くを優先",
+    preferPlaces: "この場所の近くを優先",
     changePlaces: "場所を変更",
     updatePlaces: "マイ場所に切り替え",
     ignored: (names) => `読み取れない値があったため、次の条件は使っていません：${names}`,
@@ -209,7 +209,7 @@ export const LIST: Record<Lang, Words> = {
     noPlaces: "No places are set, so this shows every area covered so far.",
     addPlaces: "Set a place",
     savedPlaces: (names) => `Your saved places: ${names}`,
-    usePlaces: "Put these places first",
+    preferPlaces: "Put these places first",
     changePlaces: "Change places",
     updatePlaces: "Use my places",
     ignored: (names) => `Some values could not be read, so these filters are not used: ${names}`,

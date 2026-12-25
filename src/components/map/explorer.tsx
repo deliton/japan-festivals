@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
+import { type ReactNode, type RefObject, useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 import type { Lang } from "@/lib/dates";
 import { usePlaces } from "../places/store";
 import ui from "../ui/ui.module.css";
@@ -37,6 +37,18 @@ function useChosen(search: string, engine: MapEngine | null, points: readonly Ma
     engine?.fix("chosen", data && { lon: data.lon, lat: data.lat, data });
   }, [engine, chosen]);
   return { chosen, choose, press };
+}
+
+function useEscape(frame: RefObject<HTMLElement | null>, close: () => void) {
+  const leave = useEffectEvent((event: KeyboardEvent) => {
+    if (event.key === "Escape") close();
+  });
+  useEffect(() => {
+    const element = frame.current;
+    const listen = (event: KeyboardEvent) => leave(event);
+    element?.addEventListener("keydown", listen);
+    return () => element?.removeEventListener("keydown", listen);
+  }, [frame]);
 }
 
 function listInside(area: Box | null, points: readonly MapPoint[] | null, title: string): Listing | null {
@@ -88,6 +100,11 @@ function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "tri
   const points = map.points ?? NOBODY;
   const { chosen, choose, press } = useChosen(search, engine, points);
   const holdFocus = () => frame.current?.focus({ preventScroll: true });
+  const close = () => {
+    if (chosen.length > 0) holdFocus();
+    choose(NOBODY);
+  };
+  useEscape(frame, close);
   return {
     ...map,
     frame,
@@ -96,10 +113,7 @@ function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "tri
     chosen,
     press,
     inside: listInside(map.area, map.points, MAP[lang].inView),
-    close: () => {
-      if (chosen.length > 0) holdFocus();
-      choose(NOBODY);
-    },
+    close,
     tryAgain: () => {
       holdFocus();
       retry();
@@ -122,7 +136,7 @@ export function MapExplorer({ lang, query, events, total, unmapped, trial, art, 
   return (
     <div className={styles.layout}>
       <div className={styles.head}>{children}</div>
-      <MapFrame {...{ lang, frame, container, status, engine, art }} onClose={map.close} onRetry={map.tryAgain}>
+      <MapFrame {...{ lang, frame, container, status, engine, art }} onRetry={map.tryAgain}>
         <Markers markers={map.markers} points={map.points} chosen={chosen[0]} lang={lang} onPress={map.press} />
         <ChosenCard events={chosen} lang={lang} places={places} onClose={map.close} />
       </MapFrame>

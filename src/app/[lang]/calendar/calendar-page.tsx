@@ -30,6 +30,16 @@ interface Asked {
   params: SearchParams;
 }
 
+interface Route {
+  params: Promise<{ lang: string; month?: string }>;
+  searchParams: Promise<SearchParams>;
+}
+
+const askedBy = async ({ params, searchParams }: Route): Promise<Asked> => ({
+  ...(await params),
+  params: await searchParams,
+});
+
 function resolve({ lang, month, params }: Asked): { lang: Lang; month: string; chosen: Chosen } | null {
   const chosen = chosenScope(params);
   if (!isLang(lang) || !chosen) return null;
@@ -37,7 +47,8 @@ function resolve({ lang, month, params }: Asked): { lang: Lang; month: string; c
   return { lang, month: month ?? monthToShow(chosen.scope, params, today()), chosen };
 }
 
-export function calendarMetadata(asked: Asked): Metadata {
+export async function generateMetadata(route: Route): Promise<Metadata> {
+  const asked = await askedBy(route);
   const found = resolve(asked);
   if (!found) return {};
   const { lang, month, chosen } = found;
@@ -62,7 +73,8 @@ export function calendarMetadata(asked: Asked): Metadata {
   };
 }
 
-export function CalendarPage(asked: Asked) {
+export async function CalendarPage(route: Route) {
+  const asked = await askedBy(route);
   const found = resolve(asked);
   if (!found) notFound();
   const { lang, month, chosen } = found;

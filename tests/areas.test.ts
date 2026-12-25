@@ -47,7 +47,9 @@ describe("the area tree", () => {
   ])("finds the city of %s", (code, city) => {
     expect(parentCode(code)).toBe(city);
   });
+});
 
+describe("cities and their wards", () => {
   it("groups wards under their city and keeps addresses unique", () => {
     const areas = buildAreas(osaka, [
       row("27127", "大阪市北区", "Kita-ku, Osaka", 3),
@@ -96,7 +98,9 @@ describe("areas in the open data", () => {
     expect(nearby.length).toBeGreaterThan(0);
     expect(nearby.every(({ events, code }) => events > 0 && code !== "28108")).toBe(true);
   });
+});
 
+describe("the year of an area", () => {
   it("puts an event that has only a month in that month", () => {
     const events = eventsIn("28110");
     expect(planYear(events).months[9]?.map(({ state }) => state)).toContain("month_only");

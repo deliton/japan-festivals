@@ -20,6 +20,7 @@ if (process.env.NEXT_PUBLIC_PREVIEW === "1") addProtocol("never", () => new Prom
 
 const CLOSE_ENOUGH = 14;
 const EDGE = 60;
+const AROUND = { top: EDGE, right: 84, bottom: EDGE, left: EDGE };
 const CARD_HEIGHT = 200;
 const BY_PERSON = { byPerson: true };
 const DEPTH = { cluster: "1", pin: "2", platinum: "3", chosen: "4" };
@@ -38,6 +39,7 @@ export interface EngineOptions {
   points: readonly MapPoint[];
   start: Box;
   tiles?: string | undefined;
+  onStart: (engine: MapEngine) => void;
   onSignal: (signal: Signal) => void;
   onMarkers: (markers: PlacedMarker[]) => void;
   onArea: (area: Box) => void;
@@ -49,9 +51,8 @@ function depthOf(data: MarkerData | null): string {
 }
 
 function sameMarker(old: MarkerData | null, now: MarkerData | null | undefined): boolean {
-  return (
-    old === now || (old?.count === now?.count && old?.lon === now?.lon && old?.lat === now?.lat && now !== undefined)
-  );
+  if (!old || !now) return old === now;
+  return old.count === now.count && old.lon === now.lon && old.lat === now.lat;
 }
 
 export class MapEngine {
@@ -73,7 +74,7 @@ export class MapEngine {
       container,
       style: mapStyle(dark, lang, points, tiles && new URL(tiles, window.location.href).href),
       bounds: [...start] as [number, number, number, number],
-      fitBoundsOptions: { padding: EDGE, maxZoom: CLOSE_ENOUGH },
+      fitBoundsOptions: { padding: AROUND, maxZoom: CLOSE_ENOUGH },
       maxZoom: CLOSEST,
       minZoom: 3,
       attributionControl: false,
@@ -89,7 +90,8 @@ export class MapEngine {
   }
 
   #listen() {
-    const { onSignal, onArea } = this.#options;
+    const { onStart, onSignal, onArea } = this.#options;
+    this.#map.once("style.load", () => onStart(this));
     this.#map.on("error", (event) => {
       const { sourceId, tile } = event as MapTrouble;
       const signal = signalOf({ sourceId, tile, message: event.error.message }, BASE);
@@ -152,7 +154,7 @@ export class MapEngine {
   }
 
   #fit(box: Box, closest: number, by?: object) {
-    this.#map.fitBounds([...box] as [number, number, number, number], { padding: EDGE, maxZoom: closest }, by);
+    this.#map.fitBounds([...box] as [number, number, number, number], { padding: AROUND, maxZoom: closest }, by);
   }
 
   #whenStyled(apply: () => void) {

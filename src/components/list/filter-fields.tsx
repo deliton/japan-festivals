@@ -107,7 +107,6 @@ export function StateField({ lang, draft, change }: FieldProps) {
       <label className={styles.switch}>
         <input
           type="checkbox"
-          role="switch"
           name="state"
           value="uncertain"
           checked={states.length === 0 || states.includes("uncertain")}

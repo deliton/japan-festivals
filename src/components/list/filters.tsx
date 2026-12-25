@@ -99,10 +99,7 @@ export function Filters({ lang, address, today, total, areas }: Props) {
   return (
     <div>
       <SearchField
-        lang={lang}
-        form={FORM}
-        value={draft.address.q}
-        change={edit}
+        {...{ lang, form: FORM, value: draft.address.q, change: edit }}
         clear={() => change({ q: undefined })}
       />
       <aside

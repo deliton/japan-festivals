@@ -27,23 +27,31 @@ function Mark({ on, children }: { on: boolean; children: ReactNode }) {
   );
 }
 
-export function Chips({ lang, address, today }: Props) {
+interface Quick {
+  label: string;
+  on: boolean;
+  patch: Partial<ListAddress>;
+}
+
+function quickChoices({ lang, address, today }: Props): Record<"weekend" | "fireworks" | "platinum", Quick> {
   const words = LIST[lang];
   const weekend = rangeOf("weekend", today);
   const inWeekend = address.from === weekend.from && address.to === weekend.to;
   const inFireworks = address.type === "fireworks";
-  const isNear = address.radius !== undefined;
-  const chips = [
-    { label: words.weekend, on: inWeekend, patch: inWeekend ? rangeOf("any", today) : weekend },
-    {
+  return {
+    weekend: { label: words.weekend, on: inWeekend, patch: inWeekend ? rangeOf("any", today) : weekend },
+    fireworks: {
       label: TYPE_LABEL.fireworks[lang],
       on: inFireworks,
-      patch: { type: inFireworks ? undefined : ("fireworks" as const) },
+      patch: { type: inFireworks ? undefined : "fireworks" },
     },
-    { label: words.platinum, on: address.platinum, patch: { platinum: !address.platinum } },
-  ];
-  const [first, ...others] = chips.map(({ label, on, patch }) => (
-    <li key={label}>
+    platinum: { label: words.platinum, on: address.platinum, patch: { platinum: !address.platinum } },
+  };
+}
+
+function Chip({ lang, address, label, on, patch }: Quick & Pick<Props, "lang" | "address">) {
+  return (
+    <li>
       <Link
         href={hrefOf(lang, changed(address, patch))}
         className={styles.chip}
@@ -55,10 +63,17 @@ export function Chips({ lang, address, today }: Props) {
         <Pending />
       </Link>
     </li>
-  ));
+  );
+}
+
+export function Chips(props: Props) {
+  const { lang, address } = props;
+  const words = LIST[lang];
+  const isNear = address.radius !== undefined;
+  const { weekend, fireworks, platinum } = quickChoices(props);
   return (
     <ul className={styles.chips} aria-label={words.quick}>
-      {first}
+      <Chip lang={lang} address={address} {...weekend} />
       <li>
         <NearLink
           lang={lang}
@@ -70,7 +85,8 @@ export function Chips({ lang, address, today }: Props) {
           <Mark on={isNear}>{words.nearby}</Mark>
         </NearLink>
       </li>
-      {others}
+      <Chip lang={lang} address={address} {...fireworks} />
+      <Chip lang={lang} address={address} {...platinum} />
       <li className={styles.phoneOnly}>
         <button type="button" popoverTarget="filters" className={styles.edit} aria-label={words.editLabel}>
           {words.edit}

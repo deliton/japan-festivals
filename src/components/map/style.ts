@@ -39,7 +39,7 @@ const DARK: typeof LIGHT = {
 type Colours = typeof LIGHT;
 type Width = DataDrivenPropertyValueSpecification<number>;
 
-const isClass = (...names: string[]): ExpressionSpecification => ["match", ["get", "class"], names, true, false];
+const isClass = (...classes: string[]): ExpressionSpecification => ["match", ["get", "class"], classes, true, false];
 const overGround: ExpressionSpecification = ["!=", ["get", "brunnel"], "tunnel"];
 const growing = (...stops: number[]): Width => ["interpolate", ["exponential", 1.4], ["zoom"], ...stops] as Width;
 

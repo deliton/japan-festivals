@@ -2,14 +2,14 @@ import { type RefObject, useCallback, useEffect, useEffectEvent, useMemo, useRed
 import type { Lang } from "@/lib/dates";
 import type { Places } from "../places/store";
 import { MAP } from "./copy";
-import type { EngineOptions, MapEngine, PlacedMarker } from "./engine";
+import type * as Engine from "./engine";
 import type { Trial } from "./period";
 import { GIVE_UP_AFTER, nextStatus, type Signal, START } from "./status";
 import { useDark } from "./use-dark";
 import { usePoints } from "./use-points";
 import { type Box, startBox } from "./view";
 
-type EngineFile = typeof import("./engine");
+type EngineFile = typeof Engine;
 type Send = (signal: Signal) => void;
 
 const TRIAL_TILES: Partial<Record<Trial, string>> = { down: "/map-preview/no-answer", slow: "never://answers" };
@@ -60,25 +60,24 @@ function useArea(search: string) {
   return [area, setArea] as const;
 }
 
-interface Making extends Omit<EngineOptions, "container" | "onMarkers" | "onSignal"> {
+interface Making extends Omit<Engine.EngineOptions, "container" | "onStart" | "onMarkers" | "onSignal"> {
   container: RefObject<HTMLDivElement | null>;
   file: EngineFile | null;
   send: Send;
 }
 
 function useEngine({ container, file, send, ...options }: Making) {
-  const [engine, setEngine] = useState<MapEngine | null>(null);
-  const [markers, setMarkers] = useState<readonly PlacedMarker[]>([]);
+  const [engine, setEngine] = useState<Engine.MapEngine | null>(null);
+  const [markers, setMarkers] = useState<readonly Engine.PlacedMarker[]>([]);
   const { points, start, dark } = options;
   const create = useEffectEvent(({ MapEngine }: EngineFile, element: HTMLElement) => {
-    return new MapEngine({ ...options, container: element, onSignal: send, onMarkers: setMarkers });
+    return new MapEngine({ ...options, container: element, onStart: setEngine, onSignal: send, onMarkers: setMarkers });
   });
   useEffect(() => {
-    if (!file || !container.current) return;
-    let made: MapEngine | null = null;
+    if (!file || !container.current) return undefined;
+    let made: Engine.MapEngine | null = null;
     try {
       made = create(file, container.current);
-      setEngine(made);
     } catch {
       send("noWebgl");
     }

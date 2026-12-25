@@ -31,17 +31,21 @@ function cityTest(city: string): (code: string) => boolean {
     code.slice(0, 2) === city.slice(0, 2) && Number(code) >= Number(city) && Number(code) <= Number(city) + wards;
 }
 
+function areaTest({ prefecture, city }: ListAddress): (event: CardEvent) => boolean {
+  const inCity = city ? cityTest(city) : null;
+  return ({ city_code: code }) => (!prefecture || code.startsWith(prefecture)) && (!inCity || inCity(code));
+}
+
 function matching(address: ListAddress, today: string): CardEvent[] {
-  const { from, to, type, states, undated, q, prefecture, city, scales, platinum, near, radius } = address;
+  const { from, to, type, states, undated, q, scales, platinum, near, radius } = address;
   const past = to !== undefined && to < today;
   const filters = { from: from ?? (past ? undefined : today), to, type, states: [...states], undated, query: q };
-  const inCity = city ? cityTest(city) : null;
+  const inArea = areaTest(address);
   return listEvents(database(), filters, EVERYTHING)
     .items.map((event) => placed(event, near))
     .filter(
       (event) =>
-        (!prefecture || event.city_code.startsWith(prefecture)) &&
-        (!inCity || inCity(event.city_code)) &&
+        inArea(event) &&
         (scales.length === 0 || scales.includes(event.scale)) &&
         (!platinum || event.is_platinum === 1) &&
         (!radius || (event.distance_km !== undefined && event.distance_km <= radius)),

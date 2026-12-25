@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import type { Lang } from "@/lib/dates";
 import { Icon } from "../ui/icon";
+import box from "../ui/search.module.css";
 import ui from "../ui/ui.module.css";
 import type { ListAddress } from "./address";
 import { LIST } from "./copy";
@@ -29,7 +30,7 @@ export function SearchField({ lang, form, value = "", change, clear }: Props) {
   }, []);
   return (
     <div role="search" className={styles.search}>
-      <label>
+      <label className={box.box}>
         <Icon name="search" size={18} />
         <input
           ref={input}

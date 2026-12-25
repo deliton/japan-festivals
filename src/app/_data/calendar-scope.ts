@@ -17,6 +17,8 @@ interface Municipality {
   prefecture_en: string;
 }
 
+type Area = Extract<Scope, { kind: "area" }>;
+
 const RADIUS_KM = 25;
 const MOST_POINTS = 3;
 const ALL: Chosen = { scope: { kind: "all" }, query: [] };
@@ -28,23 +30,27 @@ function familyOf(rows: readonly Municipality[], code: string): string | undefin
   return following?.code.startsWith(code.slice(0, 3)) && code.endsWith("0") ? cityOfWard(following.name_ja) : undefined;
 }
 
-export function areaOf(rows: readonly Municipality[], code: string): Extract<Scope, { kind: "area" }> | null {
-  const codes = (inside: readonly Municipality[]) => new Set(inside.map((row) => row.code));
-  if (code.length === 2) {
-    const inside = rows.filter((row) => row.code.startsWith(code));
-    const [first] = inside;
-    return first
-      ? { kind: "area", codes: codes(inside), name_ja: first.prefecture_ja, name_en: first.prefecture_en }
-      : null;
-  }
+const codesOf = (rows: readonly Municipality[]) => new Set(rows.map((row) => row.code));
+
+function prefectureOf(rows: readonly Municipality[], code: string): Area | null {
+  const inside = rows.filter((row) => row.code.startsWith(code));
+  const [first] = inside;
+  if (!first) return null;
+  return { kind: "area", codes: codesOf(inside), name_ja: first.prefecture_ja, name_en: first.prefecture_en };
+}
+
+function cityOf(rows: readonly Municipality[], code: string): Area | null {
   const exact = rows.find((row) => row.code === code);
   const family = exact?.name_ja ?? familyOf(rows, code);
   if (!family) return null;
   const wards = rows.filter((row) => row.code.startsWith(code.slice(0, 2)) && cityOfWard(row.name_ja) === family);
   const name = exact?.name_en ?? wards[0]?.name_en.split(", ").at(-1);
   if (!name) return null;
-  return { kind: "area", codes: codes(exact ? [exact, ...wards] : wards), name_ja: family, name_en: name };
+  return { kind: "area", codes: codesOf(exact ? [exact, ...wards] : wards), name_ja: family, name_en: name };
 }
+
+export const areaOf = (rows: readonly Municipality[], code: string): Area | null =>
+  code.length === 2 ? prefectureOf(rows, code) : cityOf(rows, code);
 
 function pointOf(text: string): Point | null {
   const match = /^(-?\d{1,3}(?:\.\d+)?),(-?\d{1,3}(?:\.\d+)?)$/.exec(text);

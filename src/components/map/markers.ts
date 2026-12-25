@@ -1,8 +1,7 @@
-import type { FeatureCollection, Point } from "geojson";
 import type { Lang } from "@/lib/dates";
 import type { EventType } from "@/lib/types";
 import { MARKERS } from "./copy";
-import { isApproximate, isUnconfirmed, type MapPoint } from "./points";
+import { isApproximate, isUnconfirmed, type MapPoint, type PointCollection } from "./points";
 import type { Box } from "./view";
 
 interface LeafProperties {
@@ -29,7 +28,7 @@ export const CLUSTER_PROPERTIES = {
   north: reach("max", "y"),
 };
 
-export function leaves(points: readonly MapPoint[]): FeatureCollection<Point, LeafProperties> {
+export function leaves(points: readonly MapPoint[]): PointCollection<LeafProperties> {
   return {
     type: "FeatureCollection",
     features: points.map((point) => ({
@@ -63,31 +62,45 @@ export interface MarkerData {
   box: Box;
 }
 
+const reader = (values: Record<string, unknown>) => (name: string) => Number(values[name] ?? 0);
+
+function identityOf(values: Record<string, unknown>, source: string) {
+  const read = reader(values);
+  return values.cluster === true
+    ? {
+        key: `${source}-cluster-${read("cluster_id")}`,
+        id: null,
+        count: read("point_count"),
+        box: [read("west"), read("south"), read("east"), read("north")] as const,
+      }
+    : {
+        key: `${source}-event-${read("id")}`,
+        id: read("id"),
+        count: 1,
+        box: [read("x"), read("y"), read("x"), read("y")] as const,
+      };
+}
+
 export function markerOf(
   values: Record<string, unknown>,
-  [lon, lat]: readonly number[],
+  [lon = 0, lat = 0]: readonly number[],
   source: string,
   platinum: boolean,
 ): MarkerData {
-  const read = (name: string) => Number(values[name] ?? 0);
-  const alone = values.cluster !== true;
-  const box: Box = alone
-    ? [read("x"), read("y"), read("x"), read("y")]
-    : [read("west"), read("south"), read("east"), read("north")];
+  const read = reader(values);
+  const identity = identityOf(values, source);
+  const { box } = identity;
   const together = box[0] === box[2] && box[1] === box[3];
   return {
-    key: `${source}-${alone ? `event-${read("id")}` : `cluster-${read("cluster_id")}`}`,
+    ...identity,
     kind: together ? "pin" : "cluster",
-    id: alone ? read("id") : null,
-    lon: together ? box[0] : (lon ?? 0),
-    lat: together ? box[1] : (lat ?? 0),
-    count: alone ? 1 : read("point_count"),
+    lon: together ? box[0] : lon,
+    lat: together ? box[1] : lat,
     matsuri: read("matsuri"),
     type: read("matsuri") > 0 ? "matsuri" : "fireworks",
     platinum,
     unconfirmed: read("unsure") > 0,
     approximate: read("rough") > 0,
-    box,
   };
 }
 

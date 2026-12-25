@@ -16,17 +16,29 @@ interface Props {
   inArea: boolean;
 }
 
-export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
-  const near = nearParameter(usePlaces());
+function useFollowing(near: string, path: string) {
   const router = useRouter();
   const followed = useRef<string | null>(null);
-  const words = CALENDAR[lang];
-  const target = near ? `${path}?near=${near}` : nearHref;
   useEffect(() => {
     if (followed.current === null || !near || followed.current === near) return;
     followed.current = near;
     router.push(`${path}?near=${near}`, { scroll: false });
   }, [near, path, router]);
+  return {
+    follow: () => {
+      followed.current = "";
+    },
+    stop: () => {
+      followed.current = null;
+    },
+  };
+}
+
+export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
+  const near = nearParameter(usePlaces());
+  const { follow, stop } = useFollowing(near, path);
+  const words = CALENDAR[lang];
+  const target = near ? `${path}?near=${near}` : nearHref;
   return (
     <div role="group" aria-label={words.scope} className={styles.switch}>
       {target ? (
@@ -35,13 +47,7 @@ export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
           <Pending kind="month" />
         </Link>
       ) : (
-        <button
-          type="button"
-          popoverTarget="places"
-          onClick={() => {
-            followed.current = "";
-          }}
-        >
+        <button type="button" popoverTarget="places" onClick={follow}>
           {words.near}
         </button>
       )}
@@ -50,9 +56,7 @@ export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
         scroll={false}
         prefetch={false}
         aria-current={nearHref || inArea ? undefined : "true"}
-        onClick={() => {
-          followed.current = null;
-        }}
+        onClick={stop}
       >
         {words.all}
         <Pending kind="month" />

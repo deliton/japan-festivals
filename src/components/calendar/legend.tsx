@@ -4,6 +4,7 @@ import { PlatinumMark } from "../event/platinum";
 import { TypeIcon } from "../event/type-icon";
 import { PLACES } from "../places/copy";
 import { Icon } from "../ui/icon";
+import sheet from "../ui/sheet.module.css";
 import ui from "../ui/ui.module.css";
 import styles from "./calendar.module.css";
 import { CALENDAR } from "./copy";
@@ -56,9 +57,9 @@ export function Legend({ lang, scope }: { lang: Lang; scope: LegendScope }) {
         popover="auto"
         role="dialog"
         aria-labelledby="calendar-legend-title"
-        className={styles.legend}
+        className={`${sheet.sheet} ${styles.legend}`}
       >
-        <div className={styles.legendHead}>
+        <div className={sheet.head}>
           <h2 id="calendar-legend-title">{words.legend}</h2>
           <button
             type="button"

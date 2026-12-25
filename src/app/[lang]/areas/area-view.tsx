@@ -19,13 +19,13 @@ import { EventGrid } from "@/components/event/event-grid";
 import { AppNote } from "@/components/home/app-note";
 import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
-import { WEEKEND } from "@/components/weekend/copy";
+import { WeekendLink } from "@/components/weekend/weekend-link";
 import { type Lang, todayInJapan } from "@/lib/dates";
 import type { EventSummary } from "@/lib/types";
 import { dataYear, eventsIn, isAhead, nextCards } from "../../_data/area-events";
 import { byEvents, type FoundArea, nearbyAreas } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
-import { hasWeekendPage, weekendPath } from "../../_data/weekend";
+import { hasWeekendPage } from "../../_data/weekend";
 import { monthHref } from "./month-href";
 import { NotCovered } from "./not-covered";
 
@@ -79,9 +79,7 @@ function Coming({ found, lang, events, list }: EventsProps) {
       <div className={cards.length === 1 ? styles.single : undefined}>
         <EventGrid events={cards} lang={lang} today={today} />
       </div>
-      {!found.ward && hasWeekendPage(found.city) && (
-        <MoreLink href={`/${lang}${weekendPath(found.city.path)}`} label={WEEKEND[lang].link} />
-      )}
+      {!found.ward && hasWeekendPage(found.city) && <WeekendLink lang={lang} path={found.city.path} />}
       {ahead > cards.length && <MoreLink href={list} label={words.allEvents(ahead)} />}
     </Section>
   );

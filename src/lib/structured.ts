@@ -1,5 +1,5 @@
 import type { Lang } from "./dates";
-import { eventPath, SITE_URL } from "./site";
+import { eventPath, SITE, SITE_URL } from "./site";
 import { eventName, streetText } from "./text";
 import type { EventDetail, EventImage, EventSummary } from "./types";
 
@@ -42,5 +42,20 @@ export function structuredData(
     url: `${SITE_URL}${eventPath(event, lang)}`,
     ...(photos.length > 0 && { image: photos }),
     location: placeOf(event, lang),
+  };
+}
+
+export function siteData(lang: Lang): object {
+  const other = SITE[lang === "ja" ? "en" : "ja"];
+  const { name, fullName, summary } = SITE[lang];
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    url: `${SITE_URL}/`,
+    name: fullName,
+    alternateName: [name, other.fullName, other.name, new URL(SITE_URL).host],
+    description: summary,
+    inLanguage: ["ja", "en"],
   };
 }

@@ -10,7 +10,7 @@ import type { LegendScope } from "@/components/calendar/legend";
 import { countText } from "@/components/home/area-list";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
-import { alternates } from "@/lib/site";
+import { alternates, openGraph } from "@/lib/site";
 import { STATE_LABEL } from "@/lib/text";
 
 const today = cache(() => todayInJapan());
@@ -68,7 +68,7 @@ export async function generateMetadata(route: Route): Promise<Metadata> {
   return {
     title,
     description,
-    openGraph: { title, description, url: `/${lang}${path}` },
+    openGraph: openGraph(lang, { title, description }, `/${lang}${path}`),
     ...(indexable ? { alternates: alternates(lang, path) } : { robots: { index: false, follow: true } }),
   };
 }

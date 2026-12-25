@@ -11,6 +11,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || (hosted ? `https://$
 export const SITE = {
   ja: {
     name: "よいび",
+    fullName: "よいび 祭りと花火",
     title: "よいび｜日本の祭り・花火の日程と地図",
     description: "近くの祭りと花火を、日程の確かさとあわせて探せます。",
     summary:
@@ -18,6 +19,7 @@ export const SITE = {
   },
   en: {
     name: "Yoibi",
+    fullName: "Yoibi, festivals and fireworks in Japan",
     title: "Yoibi: matsuri and fireworks in Japan, dates and map",
     description: "Find matsuri and fireworks in Japan, and see how certain each date is.",
     summary:
@@ -46,4 +48,15 @@ export function isCurrentAddress(event: Addressed, address: string, lang: Lang):
 export function alternates(lang: Lang, path: string | Paths): Metadata["alternates"] {
   const paths = typeof path === "string" ? bothLanguages(path) : path;
   return { canonical: paths[lang], languages: { ...paths, "x-default": paths.ja } };
+}
+
+export function openGraph(
+  lang: Lang,
+  text: { title: string; description: string },
+  url: string,
+  type: "website" | "article" = "website",
+): Metadata["openGraph"] {
+  const { title, description } = text;
+  const locale = lang === "ja" ? "ja_JP" : "en_US";
+  return { title, description, url, type, locale, siteName: SITE[lang].fullName };
 }

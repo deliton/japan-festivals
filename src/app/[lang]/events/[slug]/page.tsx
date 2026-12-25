@@ -12,10 +12,11 @@ import { PlatinumNote } from "@/components/event-page/platinum-note";
 import { Story } from "@/components/event-page/story";
 import { Summary } from "@/components/event-page/summary";
 import type { EventDetail } from "@/lib/types";
+import { JsonLd } from "@/components/ui/json-ld";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { isIndexable } from "@/lib/queries";
-import { alternates, eventPath, eventPaths, isCurrentAddress } from "@/lib/site";
+import { alternates, eventPath, eventPaths, isCurrentAddress, openGraph } from "@/lib/site";
 import { structuredData } from "@/lib/structured";
 import { eventName } from "@/lib/text";
 import { areaSteps } from "../../../_data/areas";
@@ -36,16 +37,14 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
     title,
     description,
     alternates: alternates(lang, eventPaths(event)),
-    openGraph: { title, description, url: eventPath(event, lang), type: "article" },
+    openGraph: openGraph(lang, { title, description }, eventPath(event, lang), "article"),
     robots: isIndexable(detail) ? undefined : { index: false, follow: true },
   };
 }
 
 function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   const data = structuredData(detail, lang, pageDescription(detail.event, lang, todayInJapan()));
-  if (!data) return null;
-  const text = JSON.stringify(data).replace(/</g, "\\u003c");
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: text }} />;
+  return data && <JsonLd data={data} />;
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/events/[slug]">) {

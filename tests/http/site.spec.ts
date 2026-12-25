@@ -151,6 +151,8 @@ it("renders the list in both languages", async () => {
   const en = await html("/en");
   expect(en).toContain("<title>Yoibi: matsuri and fireworks in Japan, dates and map</title>");
   expect(en).toContain('hrefLang="ja"');
+  expect(en).toContain('"@type":"WebSite"');
+  expect(en).toContain('property="og:site_name" content="Yoibi, festivals and fireworks in Japan"');
   expect((await get("/ja/list?from=nonsense")).status).toBe(200);
   expect((await get("/fr")).status).toBe(404);
 });
@@ -165,6 +167,7 @@ it("renders an event with its warning, links and metadata", async () => {
   expect(ja).toMatch(new RegExp(`hrefLang="en" href="[^"]*/en/events/${encodeURIComponent(EN)}"`));
   expect(ja).toContain('"@type":"BreadcrumbList"');
   expect(ja).not.toContain('"@type":"Event"');
+  expect(ja).toContain('property="og:site_name" content="よいび 祭りと花火"');
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
   expect(en).toContain('<html lang="en"');

@@ -70,11 +70,6 @@ struct HeroView: View {
 }
 
 struct FlightOverlay: View {
-    private struct Watch: Hashable {
-        let isRunning: Bool
-        let end: Double
-    }
-
     let model: OnboardingModel
     let scale: Double
     let isRunning: Bool
@@ -90,7 +85,7 @@ struct FlightOverlay: View {
         }
         .allowsHitTesting(false)
         .accessibilityHidden(true)
-        .task(id: Watch(isRunning: isRunning, end: model.flightEnd)) {
+        .task(id: isRunning ? model.flightEnd : nil) {
             guard isRunning else { return }
             try? await Task.sleep(for: .seconds(max(0, model.flightEnd - model.clock.now)))
             guard !Task.isCancelled else { return }

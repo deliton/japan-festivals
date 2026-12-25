@@ -5,6 +5,7 @@
 | `catalog/<prefecture>/<municipality>.json` | Places and festivals of one municipality | by hand, collectors and the scheduled update |
 | `media/images/<prefecture>/<municipality>.json` | Photos: links, authors, licences | collectors, looked at by a person |
 | `media/texts/<prefecture>/<municipality>.json` | Descriptions and histories, by festival | by hand |
+| `media/subjects/`, `media/reviews/`, `media/stories/` | What the photos and texts are made from, described in [media/README.md](media/README.md) | `scripts/media` and whoever looked at the photos |
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |

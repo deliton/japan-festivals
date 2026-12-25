@@ -157,7 +157,8 @@ export function whenText(event: EventSummary, lang: Lang): string {
   return lang === "ja" ? "日程不明" : "Date unknown";
 }
 
-const isNamedAfterPlace = ({ name_ja, place_ja, title_ja }: EventSummary): boolean => !title_ja && name_ja === place_ja;
+export const isNamedAfterPlace = ({ name_ja, place_ja, title_ja }: EventSummary): boolean =>
+  !title_ja && name_ja === place_ja;
 
 export function eventName(event: EventSummary, lang: Lang): string {
   if (lang === "ja") return isNamedAfterPlace(event) ? `${event.name_ja}の祭り` : event.name_ja;
@@ -167,9 +168,13 @@ export function eventName(event: EventSummary, lang: Lang): string {
   return isNamedAfterPlace(event) ? `Festival at ${place}` : event.name_ja;
 }
 
+export const streetText = ({ address_ja, town_ja, town_en }: EventSummary, lang: Lang): string =>
+  (lang === "ja" ? (address_ja ?? town_ja) : town_en) ?? "";
+
 export function placeText(event: EventSummary, lang: Lang): string {
-  if (lang === "ja") return `${event.city_ja}${event.address_ja ?? ""}`;
-  return [event.town_en, event.city_en].filter(Boolean).join(", ");
+  const street = streetText(event, lang);
+  if (lang === "ja") return `${event.city_ja}${street}`;
+  return [street, event.city_en].filter(Boolean).join(", ");
 }
 
 export const TYPE_LABEL = {

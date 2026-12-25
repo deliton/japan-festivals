@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { eventPath } from "@/lib/site";
-import { eventName } from "@/lib/text";
+import { eventName, streetText } from "@/lib/text";
 import type { EventSummary } from "@/lib/types";
 import { PlatinumMark } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
@@ -14,8 +14,8 @@ export const townWith =
   (withWard: boolean): PlaceOf =>
   (event, lang) => {
     if (lang === "en")
-      return [event.town_en, withWard ? event.city_en.split(", ")[0] : null].filter(Boolean).join(", ");
-    return `${withWard ? event.city_ja.replace(/^.+?市(?=.+区$)/, "") : ""}${event.address_ja ?? ""}`;
+      return [streetText(event, lang), withWard ? event.city_en.split(", ")[0] : null].filter(Boolean).join(", ");
+    return `${withWard ? event.city_ja.replace(/^.+?市(?=.+区$)/, "") : ""}${streetText(event, lang)}`;
   };
 
 interface Props {

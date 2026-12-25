@@ -75,7 +75,8 @@ class PermissionsTest(unittest.TestCase):
         message = "Example City: example is not_allowed, so shown cannot be facts"
         self.assertEqual(errors(register(), closed), [message])
         self.assertEqual(errors(register(shown="nothing"), closed), [])
-        self.assertEqual(len(errors(register(shown="text"), SOURCE)), 1)
+        self.assertEqual(len(errors(register(shown="photos"), SOURCE)), 1)
+        self.assertEqual(errors(register(shown="photos", state="granted", state_on="2027-03-02"), SOURCE), [])
 
     def test_an_owner_and_a_source_are_there_once(self):
         twice = register()

@@ -2,7 +2,7 @@
 
 Owners whose photos or words the project leaves out, or uses only as facts, with the reason and the place to ask. An owner has been contacted only if its state says so.
 
-What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction: nothing.
+What we show follows one rule. From towns, shrines, organisers and local registers without an open licence: the name, the date and the place of a festival, with a link, once it is in the catalogue. From commercial guides and private media whose terms forbid reproduction or could not be read: nothing. The link lets a reader check the date, and an owner who prefers another address, or no link, only has to say so.
 
 The count of festivals says how many entries were read on pages of that owner, or how many a single picture would serve. It covers Kobe and Akashi (436 festivals) and 26 of the 72 towns, villages and wards of Osaka Prefecture (833 festivals), as of 25 December 2026. A festival can count for several owners. New owners are added as the catalogue grows, and those with fewer than five festivals only when there is a reason to write to them.
 
@@ -44,7 +44,7 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | 30 | 千早赤阪村 · Village of Chihayaakasaka | Reproduction needs permission | 11 | Not contacted |
 | 31 | 大東市 · City of Daito | Reproduction needs permission | 10 | Not contacted |
 | 32 | 田尻町 · Town of Tajiri | No licence stated | 9 | Not contacted |
-| 33 | 貝塚市 · City of Kaizuka | Reproduction needs permission | 9 | Not contacted |
+| 33 | 貝塚市 · City of Kaizuka | Private use and quotation only | 9 | Not contacted |
 | 34 | 河南町 · Town of Kanan | Reproduction needs permission | 7 | Not contacted |
 | 35 | 熊取町 · Town of Kumatori | Reproduction needs permission | 7 | Not contacted |
 | 36 | 高槻市 · City of Takatsuki | Reproduction needs permission | 5 | Not contacted |
@@ -88,7 +88,7 @@ Photos are what most festivals lack, so these come first.
 
 - **What we would like:** Photos taken by its public relations division, and photos on its festival pages.
 - **Pages:** [events of Higashiosaka](https://www.city.higashiosaka.lg.jp/pr/0000019107.html), [rule for the whole site](https://www.city.higashiosaka.lg.jp/site_policy/0000000029.html)
-- **Why not now:** The division lends its photos on application, also for a commercial use, with the credit 「東大阪市提供」. It has to be told which photo and how it will look, photos with people may be refused, and passing them on is not allowed. The rest of the site may not be copied without permission, and links are asked to go to its first page. ([page read](https://www.city.higashiosaka.lg.jp/0000043080.html) on 25 December 2026)
+- **Why not now:** The division lends its photos on application, also for a commercial use, with the credit 「東大阪市提供」. It has to be told which photo and how it will look, photos with people may be refused, and passing them on is not allowed. The rest of the site may not be copied without permission, and it asks that links go to its first page, and to be told of them. ([page read](https://www.city.higashiosaka.lg.jp/0000043080.html) on 25 December 2026)
 - **Where to ask:** Public Relations Division, with the application sheet of the same page ([page](https://www.city.higashiosaka.lg.jp/0000043080.html))
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
@@ -124,7 +124,7 @@ Photos are what most festivals lack, so these come first.
 
 - **What we would like:** A yes to show one photo of the Kobe Luminarie from Wikimedia Commons, or one of the four that the committee lends.
 - **Pages:** [photo on Commons](https://commons.wikimedia.org/wiki/File:%E7%AC%AC30%E5%9B%9E%E7%A5%9E%E6%88%B8%E3%83%AB%E3%83%9F%E3%83%8A%E3%83%AA%E3%82%A8%281%29.jpg)
-- **Why not now:** The photo has an open licence from its photographer, but it shows a light work that someone else may hold rights in. The committee lends its own photos by application, one use each, to promote the event and Kobe, uncropped and with its credit, and sees the result before it is published. The name is its registered trademark. No rule was found on photos taken by visitors. ([page read](https://kobe-luminarie.jp/apply/) on 25 December 2026)
+- **Why not now:** The photo has an open licence from its photographer, but it shows a light work that someone else may hold rights in. The committee lends its own photos by application, one use each, to promote the event and Kobe, uncropped and with its credit, and sees the result before it is published. The name is its registered trademark, and its dates in the catalogue come from the City of Kobe. No rule was found on photos taken by visitors. ([page read](https://kobe-luminarie.jp/apply/) on 25 December 2026)
 - **Where to ask:** Application form of the committee ([page](https://kobe-luminarie.jp/apply/apply_form/))
 - **What we show:** Nothing.
 - **State:** Not contacted
@@ -316,8 +316,8 @@ Official websites whose words or photos are closed.
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [event page](https://osaka-chushin.jp/event/62339)
-- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. This site is stricter than the website of the city. ([page read](https://osaka-chushin.jp/copyright) on 25 December 2026)
-- **Where to ask:** The ward office group named on this page, before any reuse ([page](https://osaka-chushin.jp/about-this-site))
+- **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. Some pictures belong to others. This site is stricter than the website of the city. ([page read](https://osaka-chushin.jp/copyright) on 25 December 2026)
+- **Where to ask:** The ward office group named on this page, which passes it to the person in charge of each page ([page](https://osaka-chushin.jp/about-this-site))
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
@@ -351,7 +351,7 @@ Official websites whose words or photos are closed.
 #### 31. 大東市 · City of Daito
 
 - **What we would like:** Photos and descriptions on its festival pages.
-- **Pages:** [danjiri of Suminodo](https://www.city.daito.lg.jp/site/shicyounoheya/73528.html)
+- **Pages:** [rule on links](https://www.city.daito.lg.jp/site/userguide/1007.html), [danjiri of Suminodo](https://www.city.daito.lg.jp/site/shicyounoheya/73528.html)
 - **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it. ([page read](https://www.city.daito.lg.jp/site/userguide/1014.html) on 25 December 2026)
 - **Where to ask:** Form of the public relations division ([page](https://www.city.daito.lg.jp/form/detail.php?sec_sec1=55))
 - **What we show:** The name, the date and the place of a festival, with a link to the page.

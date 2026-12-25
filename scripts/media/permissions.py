@@ -19,12 +19,14 @@ STATES = {
     "not_needed": "No request needed",
 }
 ANSWERS = ("asked", "granted", "refused")
+RULES = {"granted": "The rule before the permission", "not_needed": "What its rule allows"}
 SHOWN = {
     "nothing": "Nothing.",
     "facts": "The name, the date and the place of a festival, with a link to the page.",
     "text": "Facts from its pages, with the credit its licence asks for. No photo.",
+    "photos": "Photos, with the credit the owner asks for.",
 }
-ALLOWED = {"open": ("nothing", "facts", "text"), "facts_only": ("nothing", "facts"), "not_allowed": ("nothing",)}
+ALLOWED = {"open": tuple(SHOWN), "facts_only": ("nothing", "facts"), "not_allowed": ("nothing",)}
 TEXTS = ("name_ja", "name_en", "reason", "want", "why", "ask")
 KEYS = (
     "name_ja",
@@ -122,7 +124,7 @@ def use_errors(register: dict, sources: dict) -> list[str]:
         f"{owner['name_en']}: {name} is {sources[name]['use']}, so shown cannot be {owner['shown']}"
         for owner in register["owners"]
         for name in owner["sources"]
-        if name in sources and owner["shown"] not in ALLOWED[sources[name]["use"]]
+        if name in sources and owner["state"] != "granted" and owner["shown"] not in ALLOWED[sources[name]["use"]]
     ]
 
 
@@ -168,7 +170,7 @@ def entry(number: int, owner: dict) -> list[str]:
         "",
         f"- **What we would like:** {owner['want']}",
         f"- **Pages:** {examples}" if examples else None,
-        f"- **{'What its rule allows' if owner['state'] == 'not_needed' else 'Why not now'}:** {why(owner)}",
+        f"- **{RULES.get(owner['state'], 'Why not now')}:** {why(owner)}",
         f"- **Where to ask:** {asking}",
         f"- **What we show:** {SHOWN[owner['shown']]}",
         f"- **State:** {state_of(owner)}",

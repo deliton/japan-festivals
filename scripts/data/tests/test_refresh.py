@@ -157,7 +157,8 @@ class ObservationTests(unittest.TestCase):
         "status": "found",
         "start": "2027-08-01",
         "end": "2027-08-01",
-        "reason": "", "digest": "",
+        "reason": "",
+        "digest": "",
     }
 
     def check(self, **change) -> dict:

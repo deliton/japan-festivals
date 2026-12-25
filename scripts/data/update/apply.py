@@ -100,9 +100,17 @@ def confirm(event: dict, edition: dict, start: str, end: str) -> str:
     return kind
 
 
+def change(event: dict, edition: dict, item: dict) -> str:
+    if item["status"] == "cancelled" and edition["state"] != "cancelled":
+        edition["state"] = "cancelled"
+        return "cancelled"
+    if item["status"] == "found" and is_news(edition, item):
+        return confirm(event, edition, item["start"], item["end"])
+    return ""
+
+
 def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: Outcome) -> bool:
-    official = [item for item in seen if item["official"]]
-    item = next(iter(official), seen[0])
+    item = next((item for item in seen if item["official"]), seen[0])
     noted = {
         "event": event["id"],
         "url": item["url"],
@@ -114,13 +122,7 @@ def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: O
     if reason:
         outcome.held.append(noted | {"reason": reason})
         return False
-    kind = ""
-    if item["status"] == "cancelled" and edition["state"] != "cancelled":
-        kind = "cancelled"
-        edition["state"] = "cancelled"
-    elif item["status"] == "found" and is_news(edition, item):
-        kind = confirm(event, edition, item["start"], item["end"])
-    if kind:
+    if kind := change(event, edition, item):
         outcome.changes.append(noted | {"kind": kind, "after": edition})
     return True
 

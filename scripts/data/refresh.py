@@ -116,6 +116,15 @@ def look_command(
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 
 
+def flags_of(report: dict) -> dict[str, bool]:
+    return {
+        "news": bool(report["changes"] or report["held"] or report["stops"]),
+        "stop": bool(report["stops"]),
+        "draft": bool(report["stops"]) or any(change["kind"] in TO_COMPARE for change in report["changes"]),
+        "partial": bool(report["failed"] or report["waiting"]),
+    }
+
+
 def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict[str, dict]) -> None:
     links, readable = links_of(calendar.data), readable_sources(sources, options.edition == "full")
     known = {event["id"]: set(addresses(event, links, readable)) for event in calendar.events}
@@ -128,14 +137,7 @@ def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict
     options.report.mkdir(parents=True, exist_ok=True)
     tree.write_json(options.report / "report.json", report)
     (options.report / "pull-request.md").write_text(pull_request(report, names), encoding="utf-8")
-    news = bool(report["changes"] or report["held"] or report["stops"])
-    flags = {
-        "news": news,
-        "stop": bool(report["stops"]),
-        "draft": bool(report["stops"]) or any(change["kind"] in TO_COMPARE for change in report["changes"]),
-        "partial": bool(report["failed"] or report["waiting"]),
-    }
-    outputs = "".join(f"{name}={str(flag).lower()}\n" for name, flag in flags.items())
+    outputs = "".join(f"{name}={str(flag).lower()}\n" for name, flag in flags_of(report).items())
     print(json.dumps({key: len(report[key]) for key in ("changes", "held", "failed", "stops")}))
     if path := os.environ.get("GITHUB_OUTPUT"):
         with Path(path).open("a", encoding="utf-8") as file:

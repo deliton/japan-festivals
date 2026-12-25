@@ -116,6 +116,10 @@ def is_another_day(line: str, start: int, end: int, alone: bool) -> bool:
     return alone and bool(DEADLINE.match(line, end))
 
 
+def is_cut_off(line: str, end: int, alone: bool) -> bool:
+    return bool(SPARE.match(line, end)) or (alone and bool(OPEN_RANGE.match(line, end)))
+
+
 def dates_in(text: str, on_page: set[int], today: date) -> Found:
     line, at, rest, result = spelled(text[:LONGEST_LINE]), 0, [], Found()
     while found := FIRST.search(line, at):
@@ -126,8 +130,7 @@ def dates_in(text: str, on_page: set[int], today: date) -> Found:
         year = proven_year(found, on_page, today)
         start = day(year, found["am"], found["ad"], found["aw"]) if year else None
         end = last_day(start, steps) if start else None
-        cut_off = SPARE.match(line, at) or (not steps and OPEN_RANGE.match(line, at))
-        if start and end and not cut_off:
+        if start and end and not is_cut_off(line, at, not steps):
             result.spans.add(Span(start, end))
         else:
             result.unsure = True

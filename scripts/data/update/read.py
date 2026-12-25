@@ -47,14 +47,18 @@ def below(lines: list[Line], at: int) -> list[Line]:
     return part
 
 
+def rest_of_sheet(lines: list[Line], at: int) -> list[Line]:
+    rest = lines[at + 1 : at + 1 + BELOW]
+    ends = (step for step, line in enumerate(rest) if line.kind == "heading" or NAMED.match(line.text))
+    return rest[: next(ends, len(rest))]
+
+
 def passage(lines: list[Line], at: int) -> list[Line]:
     own = lines[at]
     if own.kind == "heading":
         return [own, *below(lines, at)]
     if NAMED.match(own.text) or (at and NAMED.fullmatch(lines[at - 1].text)):
-        rest = lines[at + 1 : at + 1 + BELOW]
-        end = (step for step, line in enumerate(rest) if line.kind == "heading" or NAMED.match(line.text))
-        return [own, *rest[: next(end, len(rest))]]
+        return [own, *rest_of_sheet(lines, at)]
     following = lines[at + 1 : at + 2]
     if own.kind not in ALONE and following and following[0].kind == "text" and says_when(following[0].text):
         return [own, *following]
@@ -123,15 +127,16 @@ def of_year(text: str, year: int) -> bool:
     return not years or max(years) >= year - 1 or bool(DATED.search(text))
 
 
+def says_something(text: str, year: int) -> bool:
+    return of_year(text, year) and bool(mentioned([text]))
+
+
 def notices(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> list[str]:
+    ours = [lines[at].text for at in blocks]
+    others = [line.text for line in lines if line.kind not in {"row", "item"} and line.text not in ours]
     in_list = all(lines[at].kind in ALONE for at in blocks)
-    texts = [line.text for at, line in enumerate(lines) if at in blocks or line.kind not in {"row", "item"}]
-    ours = {lines[at].text for at in blocks}
-    return [
-        text
-        for text in texts
-        if of_year(text, year) and mentioned([text]) and (text in ours or not in_list or not names_another(text))
-    ]
+    heard = [text for text in others if not (in_list and names_another(text))]
+    return [text for text in [*ours, *heard] if says_something(text, year)]
 
 
 def named(lines: list[Line], keys: list[str]) -> dict[int, list[tuple[int, int]]]:

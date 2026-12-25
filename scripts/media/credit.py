@@ -17,9 +17,15 @@ PUBLIC_DOMAIN = "https://creativecommons.org/publicdomain/mark/1.0/"
 STEP = re.compile(r"/thumb/.+/(?:[a-z]+[^/]*-)?(\d+)px-[^/]*$")
 NOT_A_NAME = (
     re.compile(r"\s*(?:\(\s*(?:talk|トーク)\s*\)|（投稿者本人撮影）)"),
-    re.compile(r"\s+at (?:ja\.wikipedia|Japanese Wikipedia)\.?$"),
+    re.compile(r"\s+on [A-Z]\w+ Wikipedia\s*\.?$"),
+    re.compile(r"\s+at (?:the )?(?:[a-z]{2}\.wikipedia|[A-Z]\w+(?:[- ]language)? Wikipedia)\s*\.?$"),
     re.compile(r"\s*/\s*cc-by[-\w.]*$", re.IGNORECASE),
-    re.compile(r"^(?:日:\s*|I, |Photo by |Creator:|ja:利用者:|ja:|[Uu]ser:|Original uploader was )"),
+    re.compile(r"^No machine-readable author provided\.\s*"),
+    re.compile(r"\s*assumed\s*\(based on copyright claims\)\.?$"),
+    re.compile(r"\s+\d\d:\d\d, \d{1,2} \w+ \d{4} \(\w+\)$"),
+    re.compile(r"\s+\d{4}年\d{1,2}月\d{1,2}日 \(.\) \d\d:\d\d \(\w+\)$"),
+    re.compile(r"\s+。$"),
+    re.compile(r"^(?:by |日:\s*|I, |Photo by |Creator:|ja:利用者:|ja:|[Uu]ser:|(?:The o|O)riginal uploader was )"),
 )
 NOBODY = re.compile(r"(?:the poster|投稿者.*|own work|自ら撮影|不明)[.。]?", re.IGNORECASE)
 ORIGINAL_UPLOAD = "original upload date"

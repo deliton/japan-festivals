@@ -1,7 +1,9 @@
+import re
 import unittest
 
 from gate import EXTRA_JOBS, gate_errors
 from run import CHECKS
+from settings import ROOT
 
 
 def needs(outputs=None, **results):
@@ -35,6 +37,12 @@ class GateTests(unittest.TestCase):
         data = needs()
         data["changes"] = {"result": "failure", "outputs": {}}
         self.assertEqual(gate_errors(data), ["changes: failure"])
+
+    def test_the_gate_needs_every_job_of_the_workflow(self):
+        text = (ROOT / ".github" / "workflows" / "checks.yml").read_text(encoding="utf-8")
+        jobs = set(re.findall(r"^  ([\w-]+):$", text.split("\njobs:\n")[1], flags=re.M))
+        needed = set(re.findall(r"^      - ([\w-]+)$", text.split("\n  gate:\n")[1], flags=re.M))
+        self.assertEqual(jobs - {"gate"}, needed)
 
     def test_a_forgotten_job_fails(self):
         data = needs()

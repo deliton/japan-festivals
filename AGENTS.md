@@ -11,7 +11,7 @@ scripts/verify.sh
 
 It runs the same static checks as GitHub, on what your branch changed since `origin/main`, and prints one line per check. It installs its own pinned tools in `build/quality/` the first time. `scripts/verify.sh duplication` runs only one check; the names are in the docs.
 
-- Exit code 0 means every check ran and passed. Anything else means the branch is not ready.
+- Exit code 0 means every check your change needs ran and passed. Anything else means the branch is not ready.
 - `NOT RUN` appears only for Swift format and SwiftLint on a machine without a Mac or Docker. Push, and read the result on GitHub.
 - Run the tests of what you changed too: `npm run typecheck`, `npm test`, `npm run test:http`, `npm run test:data`.
 
@@ -29,7 +29,7 @@ It runs the same static checks as GitHub, on what your branch changed since `ori
 - No duplicated block of 60 tokens and 6 lines.
 - No photo or video files. Keep a link with its author, page and licence. Vector drawings of our own are fine, and so are the app icons listed in `quality/config.json`.
 - Nothing private: no `private/` folder, no secret, no path of someone's own computer.
-- A festival in `data/` rests only on sources with an open licence. Every photo and text says where it comes from and under which licence.
+- The `sources` and `facts` of a festival in `data/` name only sources with an open licence. Every photo and text says where it comes from and under which licence.
 
 ## What never happens
 

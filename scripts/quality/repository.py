@@ -6,7 +6,19 @@ from pathlib import Path
 from settings import ROOT, load, tracked_files
 
 PRIVATE_NAMES = re.compile(r"(^|/)(private|\.env(?!\.example$)[^/]*)(/|$)|\.(p12|p8|mobileprovision|pem|key)$")
-LOCAL_PATHS = re.compile(r"/(?:Users|home)/[A-Za-z0-9._-]+/|/mnt/project-files|/root/")
+LOCAL_PATHS = re.compile(
+    r"(?:file://|(?<![\w.~/:@-]))/(?:(?:Users|home)/[A-Za-z0-9._-]+/|root/)|(?<![\w.~/:@-])/mnt/project-files"
+)
+CHECK_SETTINGS = (".swiftlint.yml", ".swift-format", ".shellcheckrc", "ruff.toml", ".jscpd.json")
+SWITCHES = (
+    *CHECK_SETTINGS,
+    ".ruff.toml",
+    "pyproject.toml",
+    ".gitleaks.toml",
+    ".gitleaksignore",
+    ".swift-format-ignore",
+)
+SWIFT_FOLDER = "ios/"
 
 
 def private_errors(files: list[str]) -> list[str]:
@@ -20,6 +32,22 @@ def image_errors(files: list[str], config: dict) -> list[str]:
         for name in files
         if Path(name).suffix.lower().lstrip(".") in rules["extensions"]
         and not any(fnmatchcase(name, pattern) for pattern in rules["ownArtwork"])
+    ]
+
+
+def switch_errors(files: list[str]) -> list[str]:
+    return [
+        f"{name}: this file can switch a check off, the settings live once, at the top of the repository"
+        for name in files
+        if Path(name).name in SWITCHES and name not in CHECK_SETTINGS
+    ]
+
+
+def swift_errors(files: list[str]) -> list[str]:
+    return [
+        f"{name}: Swift outside {SWIFT_FOLDER}, where the Swift checks look"
+        for name in files
+        if name.endswith(".swift") and not name.startswith(SWIFT_FOLDER)
     ]
 
 
@@ -39,6 +67,7 @@ def main() -> int:
     files = tracked_files()
     readable = [name for name in files if not name.startswith("scripts/quality/")]
     errors = private_errors(files) + image_errors(files, load()) + path_errors(readable)
+    errors += switch_errors(files) + swift_errors(files)
     for error in errors:
         print(f"error: {error}", file=sys.stderr)
     if not errors:

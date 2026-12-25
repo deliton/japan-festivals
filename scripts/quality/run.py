@@ -13,6 +13,8 @@ from changes import areas_to_check, changed_files
 from settings import ROOT, git, load, tracked_files
 
 Commands = list[list[str]]
+GITLEAKS_FLAGS = ("--redact", "--verbose", "--ignore-gitleaks-allow")
+SWIFT_FORMAT = ("swift", "format", "lint", "--strict", "--recursive", "--parallel", "--configuration", ".swift-format")
 
 
 @dataclass(frozen=True)
@@ -43,10 +45,10 @@ def repository_commands(_base: str) -> Commands:
 
 
 def secret_commands(base: str) -> Commands:
-    history = ["gitleaks", "git", "--redact", "--verbose"]
+    history = ["gitleaks", "git", *GITLEAKS_FLAGS]
     return [
         [*history, f"--log-opts={base}..HEAD", "."] if base else [*history, "."],
-        quality("tree.py", "gitleaks", "dir", "--redact", "--verbose"),
+        quality("tree.py", "gitleaks", "dir", *GITLEAKS_FLAGS),
     ]
 
 
@@ -55,13 +57,12 @@ def duplication_commands(_base: str) -> Commands:
 
 
 def swift_format_commands(_base: str) -> Commands:
-    command = ["swift", "format", "lint", "--strict", "--recursive", "--parallel", "ios"]
-    return [tools.swift_command(tools.SWIFT_IMAGE, command)]
+    return [tools.swift_command(tools.SWIFT_IMAGE, [*SWIFT_FORMAT, "ios"])]
 
 
 def swift_lint_commands(_base: str) -> Commands:
     reporter = ["--reporter", "github-actions-logging"] if os.environ.get("GITHUB_ACTIONS") else []
-    command = ["swiftlint", "lint", "--strict", *reporter]
+    command = ["swiftlint", "lint", "--strict", "--config", ".swiftlint.yml", *reporter]
     return [tools.swift_command(tools.SWIFTLINT_IMAGE, command)]
 
 

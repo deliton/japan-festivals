@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE_(%E9%96%80%E7%9C%9F%E5%B8%82)",
   "checked_on": "2026-12-25"
  },
  {
@@ -19,6 +20,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A0%A4%E6%A0%B9%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -29,6 +31,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E7%A4%BE_(%E9%96%80%E7%9C%9F%E5%B8%82)",
   "checked_on": "2026-12-25"
  },
  {
@@ -42,6 +45,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E9%A0%AD%E5%A4%A9%E6%BA%80%E5%AE%AE",
   "checked_on": "2026-12-25"
  },
  {
@@ -54,6 +58,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%96%80%E7%9C%9F%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -64,6 +69,7 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -74,6 +80,7 @@
   "kind": "preservation",
   "dates": "year",
   "newest_year": 2019,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -84,6 +91,7 @@
   "kind": "other",
   "dates": "none",
   "newest_year": null,
+  "index": "https://kadoma.mypl.net/s_use_policy/",
   "checked_on": "2026-12-25"
  },
  {
@@ -98,10 +106,26 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27223-010",
+  "url": "https://local-media.heteml.net/archives/category/osaka",
+  "source": "localog",
+  "events": [
+   272230001,
+   272230018,
+   272230026
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/category/osaka",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27223-011",
   "url": "https://mitsushimajinja-kadoma.com/",
   "source": "mishima-shrine-kadoma",
   "events": [
@@ -111,10 +135,11 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://mitsushimajinja-kadoma.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-011",
+  "id": "27223-012",
   "url": "https://mitsushimajinja-kadoma.com/?page_id=18",
   "source": "mishima-shrine-kadoma",
   "events": [
@@ -126,10 +151,11 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://mitsushimajinja-kadoma.com/?page_id=18",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-012",
+  "id": "27223-013",
   "url": "https://odottar.com/en/area/osaka",
   "source": "odottar",
   "events": [
@@ -141,10 +167,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-013",
+  "id": "27223-014",
   "url": "https://tutumine.jimdofree.com/",
   "source": "tsutsumine-shrine",
   "events": [
@@ -153,30 +180,33 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://tutumine.jimdofree.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-014",
+  "id": "27223-015",
   "url": "https://tutumine.jimdofree.com/2016/10/03/%E7%A7%8B%E7%A5%AD%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
   "source": "tsutsumine-shrine",
   "events": [],
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2016,
+  "index": "https://tutumine.jimdofree.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-015",
+  "id": "27223-016",
   "url": "https://tutumine.jimdofree.com/2019/10/09/%E7%A7%8B%E7%A5%AD%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
   "source": "tsutsumine-shrine",
   "events": [],
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://tutumine.jimdofree.com/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-016",
+  "id": "27223-017",
   "url": "https://tutumine.jimdofree.com/schedule/",
   "source": "tsutsumine-shrine",
   "events": [
@@ -185,20 +215,22 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": null,
+  "index": "https://tutumine.jimdofree.com/schedule/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-017",
+  "id": "27223-018",
   "url": "https://www.city.kadoma.osaka.jp/3969.html",
   "source": "kadoma-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kadoma.osaka.jp/3969.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-018",
+  "id": "27223-019",
   "url": "https://www.city.kadoma.osaka.jp/event/31356.html",
   "source": "kadoma-city",
   "events": [
@@ -211,20 +243,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kadoma.osaka.jp/event/31356.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-019",
+  "id": "27223-020",
   "url": "https://www.city.kadoma.osaka.jp/event/40830.html",
   "source": "kadoma-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-020",
+  "id": "27223-021",
   "url": "https://www.city.kadoma.osaka.jp/material/files/group/5/kadoma26_10_11.pdf",
   "source": "kadoma-city",
   "events": [
@@ -236,30 +270,62 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-021",
+  "id": "27223-022",
+  "url": "https://www.city.kadoma.osaka.jp/shisei/3/furusatokadomamatsuri/index.html",
+  "source": "kadoma-city",
+  "events": [
+   272230001
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kadoma.osaka.jp/shisei/3/furusatokadomamatsuri/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27223-023",
   "url": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/R8/40710.html",
   "source": "kadoma-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-022",
+  "id": "27223-024",
   "url": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/R8/index.html",
   "source": "kadoma-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-023",
+  "id": "27223-025",
+  "url": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/index.html",
+  "source": "kadoma-city",
+  "events": [
+   272230007,
+   272230008,
+   272230009,
+   272230010
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kadoma.osaka.jp/soshiki/kikakuzaisei/5/2/4/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27223-026",
   "url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/6/3/4/2/event_2025/36797.html",
   "source": "kadoma-city",
   "events": [
@@ -268,10 +334,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/6/3/4/2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27223-024",
+  "id": "27223-027",
+  "url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/6/3/4/2/index.html",
+  "source": "kadoma-city",
+  "events": [
+   272230010
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/6/3/4/2/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27223-028",
   "url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/9/5/3_1/furusatokadomamaturi/8kadomamasuri/37683.html",
   "source": "kadoma-city",
   "events": [
@@ -280,6 +360,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kadoma.osaka.jp/shisei/3/furusatokadomamatsuri/index.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -13,6 +13,7 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -28,10 +29,92 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "27111-003",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AE%AE%E6%88%8E%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   271110001,
+   271110002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AE%AE%E6%88%8E%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-004",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BB%A3%E7%94%B0%E7%A5%9E%E7%A4%BE%20%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   271110012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BB%A3%E7%94%B0%E7%A5%9E%E7%A4%BE%20%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-005",
+  "url": "https://ja.wikipedia.org/wiki/%E6%95%B7%E6%B4%A5%E6%9D%BE%E4%B9%8B%E5%AE%AE",
+  "source": "wikipedia",
+  "events": [
+   271110008,
+   271110010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%95%B7%E6%B4%A5%E6%9D%BE%E4%B9%8B%E5%AE%AE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-006",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E9%80%9F%E5%AF%BA",
+  "source": "wikipedia",
+  "events": [
+   271110014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E9%80%9F%E5%AF%BA",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-007",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E9%80%9F%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   271110011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E9%80%9F%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-008",
+  "url": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   271110004,
+   271110005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-009",
   "url": "https://nambayasaka.jp/?page_id=144",
   "source": "namba-yasaka",
   "events": [
@@ -40,10 +123,24 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://nambayasaka.jp/?page_id=144",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-004",
+  "id": "27111-010",
+  "url": "https://nambayasaka.jp/?page_id=145",
+  "source": "namba-yasaka",
+  "events": [
+   271110004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://nambayasaka.jp/?page_id=145",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-011",
   "url": "https://nambayasaka.jp/?page_id=18",
   "source": "namba-yasaka",
   "events": [
@@ -55,10 +152,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://nambayasaka.jp/?page_id=18",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-005",
+  "id": "27111-012",
   "url": "https://tennojigakuso.org/event.html",
   "source": "tennoji-gakuso",
   "events": [
@@ -67,10 +165,38 @@
   "kind": "organiser",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://tennojigakuso.org/event.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-006",
+  "id": "27111-013",
+  "url": "https://tsutenkaku.co.jp/news/2025news.html",
+  "source": "tsutenkaku",
+  "events": [
+   271110015
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tsutenkaku.co.jp/news/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-014",
+  "url": "https://uemachiweb.com/news/",
+  "source": "uemachiweb",
+  "events": [
+   271110005,
+   271110015
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://uemachiweb.com/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-015",
   "url": "https://uemachiweb.com/news/%E4%BB%A4%E5%92%8C%EF%BC%98%EF%BC%88%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%EF%BC%89%E5%B9%B4-%E7%AF%80%E5%88%86%E4%BC%9A%E3%83%BB%E8%B1%86%E3%81%BE%E3%81%8D%E6%83%85%E5%A0%B1%EF%BC%81/",
   "source": "uemachiweb",
   "events": [
@@ -79,20 +205,22 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://uemachiweb.com/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-007",
+  "id": "27111-016",
   "url": "https://uemachiweb.com/news/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%89%EF%BC%98%E6%9C%88%E9%96%8B%E5%82%AC%E3%80%8C%E7%9B%86%E8%B8%8A%E3%82%8A%E3%83%BB%E5%A4%8F%E7%A5%AD%E3%82%8A/",
   "source": "uemachiweb",
   "events": [],
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://uemachiweb.com/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-008",
+  "id": "27111-017",
   "url": "https://uemachiweb.com/news/%EF%BC%97%E6%9C%88%E4%B8%AD%E6%97%AC%E3%81%AE%E5%A4%8F%E7%A5%AD%E3%82%8A%E3%83%94%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%EF%BC%81%EF%BD%9E7-16%E6%9C%A8/",
   "source": "uemachiweb",
   "events": [
@@ -101,30 +229,98 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://uemachiweb.com/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-009",
+  "id": "27111-018",
+  "url": "https://www.city.osaka.lg.jp/naniwa/category/3215-0-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271110001
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/naniwa/category/3215-0-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-019",
+  "url": "https://www.city.osaka.lg.jp/naniwa/cmsfiles/contents/0000626/626042/12_0112.pdf",
+  "source": "osaka-city",
+  "events": [
+   271110001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/naniwa/category/3215-0-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-020",
   "url": "https://www.city.osaka.lg.jp/naniwa/event1/curr.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/naniwa/event1/curr.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-010",
+  "id": "27111-021",
+  "url": "https://www.city.osaka.lg.jp/naniwa/page/0000001078.html",
+  "source": "osaka-city",
+  "events": [
+   271110008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/naniwa/page/0000001078.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-022",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+  "source": "osaka-city",
+  "events": [
+   271110022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-023",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
+  "source": "osaka-city",
+  "events": [
+   271110022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-024",
   "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7matsuri.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-011",
+  "id": "27111-025",
   "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "source": "osaka-city",
   "events": [
@@ -133,10 +329,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-012",
+  "id": "27111-026",
   "url": "https://www.imamiya-ebisu.jp/",
   "source": "imamiya-ebisu",
   "events": [
@@ -146,10 +343,35 @@
   "kind": "shrine",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.imamiya-ebisu.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-013",
+  "id": "27111-027",
+  "url": "https://www.imamiya-ebisu.jp/archives/2726",
+  "source": "imamiya-ebisu",
+  "events": [
+   271110001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.imamiya-ebisu.jp/archives/2726",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-028",
+  "url": "https://www.imamiya-ebisu.jp/archives/category/information/",
+  "source": "imamiya-ebisu",
+  "events": [],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.imamiya-ebisu.jp/archives/category/information/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-029",
   "url": "https://www.imamiya-ebisu.jp/schedule",
   "source": "imamiya-ebisu",
   "events": [
@@ -160,10 +382,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.imamiya-ebisu.jp/schedule",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-014",
+  "id": "27111-030",
   "url": "https://www.imamiya-ebisu.jp/tokaebisu",
   "source": "imamiya-ebisu",
   "events": [
@@ -172,10 +395,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.imamiya-ebisu.jp/tokaebisu",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27111-015",
+  "id": "27111-031",
   "url": "https://www.nippombashi.jp/festa/gaiyo.php",
   "source": "other",
   "events": [
@@ -184,6 +408,20 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.nippombashi.jp/festa/gaiyo.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27111-032",
+  "url": "https://www.tsutenkaku.co.jp/news/index.html",
+  "source": "tsutenkaku",
+  "events": [
+   271110015
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.tsutenkaku.co.jp/news/index.html",
   "checked_on": "2026-12-25"
  }
 ]

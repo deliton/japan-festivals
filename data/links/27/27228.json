@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/一岡神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -23,6 +24,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/市場稲荷神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -33,6 +35,7 @@
   "kind": "wikipedia",
   "dates": "year",
   "newest_year": 2018,
+  "index": "https://ja.wikipedia.org/wiki/泉州YOSAKOIゑぇじゃないか祭り",
   "checked_on": "2026-12-25"
  },
  {
@@ -45,6 +48,7 @@
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -55,20 +59,48 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2016,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
   "id": "27228-006",
+  "url": "https://welcome-sennan.com/events",
+  "source": "sennan-tourism",
+  "events": [
+   272280015
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://welcome-sennan.com/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27228-007",
+  "url": "https://welcome-sennan.com/events/260419_26_wisteriafestival",
+  "source": "sennan-tourism",
+  "events": [
+   272280015
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://welcome-sennan.com/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27228-008",
   "url": "https://www.city.sennan.lg.jp/calendar.html",
   "source": "sennan-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2020,
+  "index": "https://www.city.sennan.lg.jp/calendar.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-007",
+  "id": "27228-009",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/event_info_2026/12421.html",
   "source": "sennan-city",
   "events": [
@@ -77,10 +109,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-008",
+  "id": "27228-010",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/event_info_2026/12579.html",
   "source": "sennan-city",
   "events": [
@@ -89,10 +122,11 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-009",
+  "id": "27228-011",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/event_info_2026/12681.html",
   "source": "sennan-city",
   "events": [
@@ -101,10 +135,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-010",
+  "id": "27228-012",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/event_info_2026/12706.html",
   "source": "sennan-city",
   "events": [
@@ -123,20 +158,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-011",
+  "id": "27228-013",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/event_info_2026/index.html",
   "source": "sennan-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-012",
+  "id": "27228-014",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/ibentojyouhou2024/9440.html",
   "source": "sennan-city",
   "events": [
@@ -155,10 +192,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-013",
+  "id": "27228-015",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/ibentojyouhou2025/10169.html",
   "source": "sennan-city",
   "events": [
@@ -167,10 +205,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-014",
+  "id": "27228-016",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/ibentojyouhou2025/11439.html",
   "source": "sennan-city",
   "events": [
@@ -189,10 +228,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-015",
+  "id": "27228-017",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/ibentojyouhou2025/11959.html",
   "source": "sennan-city",
   "events": [
@@ -201,10 +241,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-016",
+  "id": "27228-018",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/ibentojyouhou2025/index.html",
   "source": "sennan-city",
   "events": [
@@ -215,40 +256,74 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-017",
+  "id": "27228-019",
+  "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
+  "source": "sennan-city",
+  "events": [
+   272280001,
+   272280002,
+   272280003,
+   272280004,
+   272280005,
+   272280006,
+   272280007,
+   272280008,
+   272280009,
+   272280010,
+   272280011,
+   272280012,
+   272280013,
+   272280014,
+   272280015,
+   272280016
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/ibenntozyouhou/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27228-020",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/homepage/copyright.html",
   "source": "sennan-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/homepage/copyright.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-018",
+  "id": "27228-021",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/kohojohohashin/kohosennan/1455015829359.html",
   "source": "sennan-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/kohojohohashin/kohosennan/1455015829359.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-019",
+  "id": "27228-022",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/kohojohohashin/kohosennan/1455015834587.html",
   "source": "sennan-city",
-  "events": [],
+  "events": [
+   272280012
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/kohojohohashin/kohosennan/1455015834587.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-020",
+  "id": "27228-023",
   "url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/kankou/tokusannhin/sennanflowerspots/1489564438151.html",
   "source": "sennan-city",
   "events": [
@@ -257,30 +332,33 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/kankou/tokusannhin/sennanflowerspots/1489564438151.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-021",
+  "id": "27228-024",
   "url": "https://www.city.sennan.lg.jp/material/files/group/2/180725natsunoibennto.pdf",
   "source": "sennan-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2018,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-022",
+  "id": "27228-025",
   "url": "https://www.city.sennan.lg.jp/material/files/group/49/R8_07.pdf",
   "source": "sennan-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/kohojohohashin/kohosennan/1455015834587.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27228-023",
+  "id": "27228-026",
   "url": "https://www.city.sennan.lg.jp/material/files/group/49/R8_08.pdf",
   "source": "sennan-city",
   "events": [
@@ -289,6 +367,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/promotion/jouhouhashin/kohojohohashin/kohosennan/1455015834587.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -1,6 +1,21 @@
 [
  {
   "id": "27362-001",
+  "url": "https://ja.wikipedia.org/wiki/嘉祥神社",
+  "source": "wikipedia",
+  "events": [
+   273620003,
+   273620004,
+   273620005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/嘉祥神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27362-002",
   "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o140050/prs_49556.html",
   "source": "osaka-prefecture",
   "events": [
@@ -9,40 +24,57 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.pref.osaka.lg.jp/o140050/townkanri/nigiwai/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-002",
+  "id": "27362-003",
   "url": "https://www.pref.osaka.lg.jp/o140050/moyo/000007.html",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.pref.osaka.lg.jp/o140050/townkanri/nigiwai/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-003",
+  "id": "27362-004",
+  "url": "https://www.pref.osaka.lg.jp/o140050/townkanri/nigiwai/index.html",
+  "source": "osaka-prefecture",
+  "events": [
+   273620012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.osaka.lg.jp/o140050/townkanri/nigiwai/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27362-005",
   "url": "https://www.town.tajiri.osaka.jp/calendar.html",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tajiri.osaka.jp/calendar.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-004",
+  "id": "27362-006",
   "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/2/1214.html",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2022,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/2/1214.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-005",
+  "id": "27362-007",
   "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/4/1028.html",
   "source": "tajiri-town",
   "events": [
@@ -52,40 +84,58 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2022,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/4/1028.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-006",
+  "id": "27362-008",
   "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/4/804.html",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2022,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/4/804.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-007",
+  "id": "27362-009",
   "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/8_3/5617.html",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-008",
+  "id": "27362-010",
   "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/8_3/5737.html",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-009",
+  "id": "27362-011",
+  "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
+  "source": "tajiri-town",
+  "events": [
+   273620002,
+   273620007
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27362-012",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/koho202510.pdf",
   "source": "tajiri-town",
   "events": [
@@ -94,30 +144,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-010",
+  "id": "27362-013",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/kouhou20240801.pdf",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-011",
+  "id": "27362-014",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/kouhou202506.pdf",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-012",
+  "id": "27362-015",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/kouhou202507.pdf",
   "source": "tajiri-town",
   "events": [
@@ -126,10 +179,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-013",
+  "id": "27362-016",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/kouhou202508.pdf",
   "source": "tajiri-town",
   "events": [
@@ -138,10 +192,11 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-014",
+  "id": "27362-017",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tajiri-10.pdf",
   "source": "tajiri-town",
   "events": [
@@ -150,30 +205,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-015",
+  "id": "27362-018",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tajiri-6.pdf",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-016",
+  "id": "27362-019",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tajiri-8.pdf",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/6/3/backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-017",
+  "id": "27362-020",
   "url": "https://www.town.tajiri.osaka.jp/material/files/group/1/tyouseiyouran.pdf",
   "source": "tajiri-town",
   "events": [
@@ -183,16 +241,18 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27362-018",
+  "id": "27362-021",
   "url": "https://www.town.tajiri.osaka.jp/toppusita/about_site.html",
   "source": "tajiri-town",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.town.tajiri.osaka.jp/toppusita/about_site.html",
   "checked_on": "2026-12-25"
  }
 ]

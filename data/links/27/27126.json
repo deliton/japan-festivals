@@ -9,6 +9,7 @@
   "kind": "temple",
   "dates": "year",
   "newest_year": 2022,
+  "index": "http://www.dainenbutsuji.com/",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%82%8A%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -31,6 +33,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B7%BD%E7%A5%9E%E7%A4%BE%20%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -44,6 +47,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E9%83%B7%E5%A4%8F%E3%81%BE%E3%81%A4%E3%82%8A",
   "checked_on": "2026-12-25"
  },
  {
@@ -57,6 +61,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BC%8F%E5%86%85%E6%A5%AF%E5%8E%9F%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -70,6 +75,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%97%AD%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -82,6 +88,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%AF%B6%E5%AF%BA",
   "checked_on": "2026-12-25"
  },
  {
@@ -94,6 +101,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kumata.jp/",
   "checked_on": "2026-12-25"
  },
  {
@@ -106,6 +114,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://kumata.jp/%e4%bb%a4%e5%92%8c6%e5%b9%b4%e3%81%ae%e5%88%9d%e8%a9%a3%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6",
   "checked_on": "2026-12-25"
  },
  {
@@ -118,6 +127,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://kumata.jp/news",
   "checked_on": "2026-12-25"
  },
  {
@@ -133,6 +143,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kumata.jp/about",
   "checked_on": "2026-12-25"
  },
  {
@@ -145,6 +156,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://kumata.jp/natsumatsuri",
   "checked_on": "2026-12-25"
  },
  {
@@ -158,6 +170,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://kumata.jp/news",
   "checked_on": "2026-12-25"
  },
  {
@@ -168,10 +181,65 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/contents/wdu730/hirano/uriwari1.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27126-015",
+  "url": "https://www.city.osaka.lg.jp/hirano/category/3473-10-1-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271260001,
+   271260012,
+   271260014,
+   271260015,
+   271260017,
+   271260019,
+   271260020,
+   271260030,
+   271260031,
+   271260032,
+   271260036
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-10-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-016",
+  "url": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271260017,
+   271260020,
+   271260028,
+   271260031,
+   271260038,
+   271260039
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-017",
+  "url": "https://www.city.osaka.lg.jp/hirano/category/3474-9-2-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271260011
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3474-9-2-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-018",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000213/213527/hirano2509_4.pdf",
   "source": "osaka-city",
   "events": [
@@ -184,10 +252,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2013,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-016",
+  "id": "27126-019",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000260/260580/09_04.pdf",
   "source": "osaka-city",
   "events": [
@@ -199,10 +268,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2014,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-017",
+  "id": "27126-020",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000260/260580/7.pdf",
   "source": "osaka-city",
   "events": [
@@ -217,20 +287,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2014,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-018",
+  "id": "27126-021",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000286/286659/nagayosib.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000286/286659/nagayosib.pdf",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-019",
+  "id": "27126-022",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000294/294886/hirano-pub_20250701.docx",
   "source": "osaka-city",
   "events": [
@@ -245,10 +317,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-10-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-020",
+  "id": "27126-023",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000294/294886/hirano-pub_20250801.docx",
   "source": "osaka-city",
   "events": [
@@ -259,10 +332,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-10-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-021",
+  "id": "27126-024",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000294/294886/hirano-pub_20250901.docx",
   "source": "osaka-city",
   "events": [
@@ -271,20 +345,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-10-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-022",
+  "id": "27126-025",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000305/305870/2015_07_06.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2015,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-023",
+  "id": "27126-026",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000305/305870/2015_07_09.pdf",
   "source": "osaka-city",
   "events": [
@@ -295,10 +371,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2015,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-024",
+  "id": "27126-027",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000305/305870/2015_08_03.pdf",
   "source": "osaka-city",
   "events": [
@@ -307,10 +384,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2015,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-025",
+  "id": "27126-028",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000350/350833/2016_10_03.pdf",
   "source": "osaka-city",
   "events": [
@@ -319,10 +397,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2016,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-026",
+  "id": "27126-029",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000395/395932/2017_05_03.pdf",
   "source": "osaka-city",
   "events": [
@@ -331,10 +410,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-027",
+  "id": "27126-030",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000431/431872/2018_04_05.pdf",
   "source": "osaka-city",
   "events": [
@@ -344,10 +424,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2018,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-028",
+  "id": "27126-031",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000623/623891/hirano24-10_04.pdf",
   "source": "osaka-city",
   "events": [
@@ -356,20 +437,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-029",
+  "id": "27126-032",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000623/623891/hirano24-10_12.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-030",
+  "id": "27126-033",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000650/650221/2025hirano_8_08_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -378,10 +461,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-031",
+  "id": "27126-034",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000650/650221/2026hirano_03_04_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -390,10 +474,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-032",
+  "id": "27126-035",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000650/650221/hirano25-4_05.pdf",
   "source": "osaka-city",
   "events": [
@@ -403,20 +488,35 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-033",
+  "id": "27126-036",
+  "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000660/660863/tirasi.pdf",
+  "source": "osaka-city",
+  "events": [
+   271260036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-037",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_05_02_web.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-034",
+  "id": "27126-038",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_07_01_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -439,10 +539,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-035",
+  "id": "27126-039",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_07_06_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -451,10 +552,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-036",
+  "id": "27126-040",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_07_07_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -465,10 +567,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-037",
+  "id": "27126-041",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_08_08_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -477,10 +580,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-038",
+  "id": "27126-042",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_09_02_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -489,20 +593,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-039",
+  "id": "27126-043",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_09_08_web.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-040",
+  "id": "27126-044",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_10_01_08_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -511,10 +617,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-041",
+  "id": "27126-045",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_10_01_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -523,10 +630,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-042",
+  "id": "27126-046",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_11_01_08web.pdf",
   "source": "osaka-city",
   "events": [
@@ -535,20 +643,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-043",
+  "id": "27126-047",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_11_08_web.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-044",
+  "id": "27126-048",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_12_01_12web.pdf",
   "source": "osaka-city",
   "events": [
@@ -559,10 +669,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-045",
+  "id": "27126-049",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000676/676254/2026hirano_12_12_web.pdf",
   "source": "osaka-city",
   "events": [
@@ -571,20 +682,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-046",
+  "id": "27126-050",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/01hirano.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-047",
+  "id": "27126-051",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/03sinhiranonisi.pdf",
   "source": "osaka-city",
   "events": [
@@ -593,60 +706,66 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-048",
+  "id": "27126-052",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/05kire.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-049",
+  "id": "27126-053",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/06kirenisi.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-050",
+  "id": "27126-054",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/07kirehigasi.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-051",
+  "id": "27126-055",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/08kirekita.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-052",
+  "id": "27126-056",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/09toubu.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-053",
+  "id": "27126-057",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/10rrokutan.pdf",
   "source": "osaka-city",
   "events": [
@@ -655,20 +774,22 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-054",
+  "id": "27126-058",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/11rokutanhigasi.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-055",
+  "id": "27126-059",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/14nagayosikawanabe.pdf",
   "source": "osaka-city",
   "events": [
@@ -677,10 +798,11 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-056",
+  "id": "27126-060",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/16uriwari.pdf",
   "source": "osaka-city",
   "events": [
@@ -689,10 +811,11 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-057",
+  "id": "27126-061",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/17uirinisi.pdf",
   "source": "osaka-city",
   "events": [
@@ -701,50 +824,55 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-058",
+  "id": "27126-062",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/18urihigasi.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-059",
+  "id": "27126-063",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/19urikita.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-060",
+  "id": "27126-064",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/20kami.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-061",
+  "id": "27126-065",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/21kaminannbu.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-062",
+  "id": "27126-066",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/22kamikita.pdf",
   "source": "osaka-city",
   "events": [
@@ -753,20 +881,102 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-063",
+  "id": "27126-067",
   "url": "https://www.city.osaka.lg.jp/hirano/cmsfiles/contents/0000680/680961/23kamihigasi.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3473-7-1-1-1-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-064",
+  "id": "27126-068",
+  "url": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
+  "source": "osaka-city",
+  "events": [
+   271260001,
+   271260004,
+   271260009,
+   271260010,
+   271260011,
+   271260012,
+   271260014,
+   271260015,
+   271260017,
+   271260019,
+   271260020,
+   271260021,
+   271260022,
+   271260023,
+   271260024,
+   271260025,
+   271260026,
+   271260027,
+   271260028,
+   271260029,
+   271260030,
+   271260031,
+   271260032,
+   271260033,
+   271260034,
+   271260035,
+   271260037,
+   271260038,
+   271260039
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/hirano/page/0000164952.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-069",
+  "url": "https://www.city.osaka.lg.jp/hirano/page/0000683792.html",
+  "source": "osaka-city",
+  "events": [
+   271260011
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/hirano/category/3474-9-2-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-070",
+  "url": "https://www.city.osaka.lg.jp/hirano/page/0000688561.html",
+  "source": "osaka-city",
+  "events": [
+   271260036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-071",
+  "url": "https://www.city.osaka.lg.jp/hirano/page/0000694902.html",
+  "source": "osaka-city",
+  "events": [
+   271260035
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27126-072",
   "url": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673855/17.pdf",
   "source": "osaka-city",
   "events": [
@@ -775,10 +985,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673855/17.pdf",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-065",
+  "id": "27126-073",
   "url": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000674/674355/8.pdf",
   "source": "osaka-city",
   "events": [
@@ -787,26 +998,29 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000674/674355/8.pdf",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-066",
+  "id": "27126-074",
   "url": "https://www.city.osaka.lg.jp/main/site_policy/0000000124.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/main/site_policy/0000000124.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27126-067",
+  "id": "27126-075",
   "url": "https://www.city.osaka.lg.jp/main/site_policy/0000000160.html",
   "source": "osaka-city",
   "events": [],
   "kind": "open_data",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/main/site_policy/0000000160.html",
   "checked_on": "2026-12-25"
  }
 ]

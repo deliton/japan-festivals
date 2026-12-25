@@ -7,20 +7,76 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://en.wikipedia.org/wiki/PL_Art_of_Fireworks",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27214-002",
+  "url": "https://ja.wikipedia.org/wiki/佐備神社",
+  "source": "wikipedia",
+  "events": [
+   272140008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/佐備神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-003",
+  "url": "https://ja.wikipedia.org/wiki/咸古神社",
+  "source": "wikipedia",
+  "events": [
+   272140009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/咸古神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-004",
+  "url": "https://ja.wikipedia.org/wiki/美具久留御魂神社",
+  "source": "wikipedia",
+  "events": [
+   272140003,
+   272140004,
+   272140005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/美具久留御魂神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-005",
+  "url": "https://ja.wikipedia.org/wiki/錦織神社",
+  "source": "wikipedia",
+  "events": [
+   272140001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/錦織神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-006",
   "url": "https://sencomi.com/localnews/2025-plhanabi/",
   "source": "other",
   "events": [],
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-003",
+  "id": "27214-007",
   "url": "https://takidanifudouson.or.jp/schedule/",
   "source": "takidani-fudo",
   "events": [
@@ -37,10 +93,11 @@
   "kind": "temple",
   "dates": "both",
   "newest_year": 2027,
+  "index": "https://takidanifudouson.or.jp/schedule/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-004",
+  "id": "27214-008",
   "url": "https://www.city.tondabayashi.lg.jp/site/bunkazai/2708.html",
   "source": "tondabayashi-city",
   "events": [
@@ -50,10 +107,56 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 1992,
+  "index": "https://www.city.tondabayashi.lg.jp/site/bunkazai/2708.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-005",
+  "id": "27214-009",
+  "url": "https://www.city.tondabayashi.lg.jp/site/koho/",
+  "source": "tondabayashi-city",
+  "events": [
+   272140019
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tondabayashi.lg.jp/site/koho/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-010",
+  "url": "https://www.city.tondabayashi.lg.jp/site/schedule/108404.html",
+  "source": "tondabayashi-city",
+  "events": [
+   272140020,
+   272140021,
+   272140024,
+   272140025
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tondabayashi.lg.jp/site/schedule/93311.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-011",
+  "url": "https://www.city.tondabayashi.lg.jp/site/schedule/93311.html",
+  "source": "tondabayashi-city",
+  "events": [
+   272140020,
+   272140021,
+   272140024,
+   272140025
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tondabayashi.lg.jp/site/schedule/93311.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-012",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/124604.html",
   "source": "tondabayashi-city",
   "events": [
@@ -62,10 +165,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/124604.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-006",
+  "id": "27214-013",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/142425.html",
   "source": "tondabayashi-city",
   "events": [
@@ -81,10 +185,11 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/142425.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-007",
+  "id": "27214-014",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/16001.html",
   "source": "tondabayashi-city",
   "events": [
@@ -93,10 +198,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/16001.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-008",
+  "id": "27214-015",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/16011.html",
   "source": "tondabayashi-city",
   "events": [
@@ -105,10 +211,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/16011.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-009",
+  "id": "27214-016",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/16015.html",
   "source": "tondabayashi-city",
   "events": [
@@ -117,10 +224,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/16015.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-010",
+  "id": "27214-017",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/16016.html",
   "source": "tondabayashi-city",
   "events": [
@@ -129,10 +237,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/16016.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-011",
+  "id": "27214-018",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/16043.html",
   "source": "tondabayashi-city",
   "events": [
@@ -141,10 +250,11 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/16043.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-012",
+  "id": "27214-019",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/76474.html",
   "source": "tondabayashi-city",
   "events": [
@@ -153,10 +263,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/76474.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-013",
+  "id": "27214-020",
   "url": "https://www.city.tondabayashi.lg.jp/soshiki/36/89782.html",
   "source": "tondabayashi-city",
   "events": [
@@ -165,10 +276,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/soshiki/36/89782.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-014",
+  "id": "27214-021",
+  "url": "https://www.city.tondabayashi.lg.jp/uploaded/attachment/108686.pdf",
+  "source": "tondabayashi-city",
+  "events": [
+   272140019
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tondabayashi.lg.jp/site/koho/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-022",
   "url": "https://www.city.tondabayashi.lg.jp/uploaded/attachment/115095.pdf",
   "source": "tondabayashi-city",
   "events": [
@@ -177,10 +302,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.tondabayashi.lg.jp/site/koho/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27214-015",
+  "id": "27214-023",
   "url": "https://www.okukawachi.biz/2026/10/07/minamikawachi-danjiri-festival/",
   "source": "okukawachi-news",
   "events": [
@@ -194,6 +320,25 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.okukawachi.biz/tag/%e5%8d%97%e6%b2%b3%e5%86%85%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%b9/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27214-024",
+  "url": "https://www.okukawachi.biz/tag/%e5%8d%97%e6%b2%b3%e5%86%85%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%b9/",
+  "source": "okukawachi-news",
+  "events": [
+   272140001,
+   272140002,
+   272140003,
+   272140006,
+   272140007,
+   272140008
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.okukawachi.biz/tag/%e5%8d%97%e6%b2%b3%e5%86%85%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%b9/",
   "checked_on": "2026-12-25"
  }
 ]

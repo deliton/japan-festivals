@@ -14,6 +14,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "http://toyonakainari.sakura.ne.jp/",
   "checked_on": "2026-12-25"
  },
  {
@@ -32,16 +33,22 @@
   "kind": "other",
   "dates": "rule",
   "newest_year": 2013,
+  "index": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000117764&page=ref_view",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27203-003",
   "url": "https://hattoritenjingu.or.jp/news/",
   "source": "hattori-tenjingu",
-  "events": [],
+  "events": [
+   272030030,
+   272030036,
+   272030037
+  ],
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://hattoritenjingu.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
@@ -54,6 +61,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://hattoritenjingu.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
@@ -66,6 +74,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://hattoritenjingu.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
@@ -78,6 +87,7 @@
   "kind": "shrine",
   "dates": "both",
   "newest_year": 2027,
+  "index": "https://hattoritenjingu.or.jp/news/",
   "checked_on": "2026-12-25"
  },
  {
@@ -95,10 +105,179 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://hattoritenjingu.or.jp/omatsuri/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27203-008",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%96%B0%E7%94%B0%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272030041,
+   272030042
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%96%B0%E7%94%B0%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-009",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%8B%95%E9%99%A2_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272030064
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%8B%95%E9%99%A2_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-010",
+  "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%E8%8B%A5%E7%AB%B9%E7%94%BA%29",
+  "source": "wikipedia",
+  "events": [
+   272030061,
+   272030062
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%E8%8B%A5%E7%AB%B9%E7%94%BA%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-011",
+  "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272030043
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-012",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272030038,
+   272030039
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-013",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272030050,
+   272030051
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-014",
+  "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%E5%AE%AE%E5%B1%B1%E7%94%BA%29",
+  "source": "wikipedia",
+  "events": [
+   272030052,
+   272030053,
+   272030054,
+   272030055
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E4%B8%AD%E5%B8%82%E5%AE%AE%E5%B1%B1%E7%94%BA%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-015",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272030059,
+   272030060
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-016",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E5%A4%A9%E7%A5%9E%E5%AE%AE",
+  "source": "wikipedia",
+  "events": [
+   272030031,
+   272030035,
+   272030037
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E5%A4%A9%E7%A5%9E%E5%AE%AE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-017",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A4%8B%E6%A9%8B%E7%B7%8F%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272030056,
+   272030057,
+   272030058
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%A4%8B%E6%A9%8B%E7%B7%8F%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-018",
+  "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E4%B8%AD%E4%B8%8D%E5%8B%95%E5%B0%8A",
+  "source": "wikipedia",
+  "events": [
+   272030063
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E4%B8%AD%E4%B8%8D%E5%8B%95%E5%B0%8A",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-019",
+  "url": "https://toyonakamatsuri.net/",
+  "source": "toyonaka-matsuri",
+  "events": [
+   272030028
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://toyonakamatsuri.net/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-020",
   "url": "https://toyonakamatsuri.net/wp-content/uploads/2026/09/borasetsu.pdf",
   "source": "toyonaka-matsuri",
   "events": [
@@ -107,20 +286,22 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://toyonakamatsuri.net/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-009",
+  "id": "27203-021",
   "url": "https://www.city.toyonaka.osaka.jp/aboutweb/link.html",
   "source": "toyonaka-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/aboutweb/link.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-010",
+  "id": "27203-022",
   "url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunka/event/toyonakamatsuri.html",
   "source": "toyonaka-city",
   "events": [
@@ -129,10 +310,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunka/event/toyonakamatsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-011",
+  "id": "27203-023",
   "url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/shitei_bunkazai/minzoku/mukei/mukei201.html",
   "source": "toyonaka-city",
   "events": [
@@ -141,10 +323,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/shitei_bunkazai/minzoku/mukei/mukei201.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-012",
+  "id": "27203-024",
   "url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/shitei_bunkazai/minzoku/mukei/mukei202.html",
   "source": "toyonaka-city",
   "events": [
@@ -153,10 +336,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/shitei_bunkazai/minzoku/mukei/mukei202.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-013",
+  "id": "27203-025",
   "url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/shitei_bunkazai/minzoku/mukei/mukei203.html",
   "source": "toyonaka-city",
   "events": [
@@ -165,10 +349,11 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/shitei_bunkazai/minzoku/mukei/mukei203.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-014",
+  "id": "27203-026",
   "url": "https://www.city.toyonaka.osaka.jp/joho/kouhou/kouhou/koho_text/202508text.html",
   "source": "toyonaka-city",
   "events": [
@@ -177,30 +362,72 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.toyonaka.osaka.jp/joho/kouhou/kouhou/koho_text/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-015",
+  "id": "27203-027",
+  "url": "https://www.city.toyonaka.osaka.jp/joho/kouhou/kouhou/koho_text/index.html",
+  "source": "toyonaka-city",
+  "events": [
+   272030028
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/joho/kouhou/kouhou/koho_text/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-028",
+  "url": "https://www.city.toyonaka.osaka.jp/joho/kouhou/news_release/index.html",
+  "source": "toyonaka-city",
+  "events": [
+   272030043
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/joho/kouhou/news_release/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-029",
+  "url": "https://www.city.toyonaka.osaka.jp/joho/kouhou/news_release/r7_04-09.files/250930haradayasakasinnji.pdf",
+  "source": "toyonaka-city",
+  "events": [
+   272030043
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.toyonaka.osaka.jp/joho/kouhou/news_release/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27203-030",
   "url": "https://www.city.toyonaka.osaka.jp/machi/kouen_midori/shizen/hotarunoyuube2026.html",
   "source": "toyonaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-016",
+  "id": "27203-031",
   "url": "https://www.city.toyonaka.osaka.jp/machi/senrinyutaunsaisei/senri_saisei_topics/a0011100700000002015.html",
   "source": "toyonaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-017",
+  "id": "27203-032",
   "url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/bunkannatumaturi.html",
   "source": "toyonaka-city",
   "events": [
@@ -226,10 +453,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/bunkannatumaturi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27203-018",
+  "id": "27203-033",
   "url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
   "source": "toyonaka-city",
   "events": [
@@ -256,6 +484,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
   "checked_on": "2026-12-25"
  }
 ]

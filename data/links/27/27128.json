@@ -9,6 +9,7 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -22,6 +23,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%9D%90%E6%91%A9%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +36,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A0%B1%E6%81%A9%E9%99%A2_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -47,6 +50,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B0%91%E5%BD%A6%E5%90%8D%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -60,6 +64,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%B4%A5%E5%AE%AE",
   "checked_on": "2026-12-25"
  },
  {
@@ -72,6 +77,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E9%9C%8A%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -85,6 +91,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%80%A0%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -98,6 +105,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%9C%8B%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
   "checked_on": "2026-12-25"
  },
  {
@@ -112,6 +120,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
@@ -126,42 +135,86 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%B4%A5%E5%AE%AE",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27128-011",
+  "url": "https://kouzu.or.jp/gyouji/",
+  "source": "kozu-shrine",
+  "events": [
+   271280040
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kouzu.or.jp/gyouji/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-012",
   "url": "https://osaka-chushin.jp/copyright",
   "source": "osaka-chushin",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://osaka-chushin.jp/copyright",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-012",
+  "id": "27128-013",
   "url": "https://osaka-chushin.jp/event",
   "source": "osaka-chushin",
   "events": [
+   271280001,
+   271280002,
+   271280003,
+   271280004,
+   271280005,
+   271280006,
+   271280007,
+   271280008,
+   271280009,
+   271280010,
+   271280011,
+   271280012,
+   271280013,
+   271280014,
+   271280015,
+   271280016,
+   271280017,
+   271280018,
+   271280019,
+   271280020,
+   271280021,
+   271280022,
+   271280026,
+   271280043,
+   271280044,
+   271280045,
+   271280046,
    271280048
   ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-013",
+  "id": "27128-014",
   "url": "https://osaka-chushin.jp/event/50690",
   "source": "osaka-chushin",
   "events": [],
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2021,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-014",
+  "id": "27128-015",
   "url": "https://osaka-chushin.jp/event/62339",
   "source": "osaka-chushin",
   "events": [
@@ -184,10 +237,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-015",
+  "id": "27128-016",
   "url": "https://osaka-chushin.jp/event/62894",
   "source": "osaka-chushin",
   "events": [
@@ -196,10 +250,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-016",
+  "id": "27128-017",
   "url": "https://osaka-chushin.jp/event/63427",
   "source": "osaka-chushin",
   "events": [
@@ -208,20 +263,22 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-017",
+  "id": "27128-018",
   "url": "https://osaka-chushin.jp/event/63738",
   "source": "osaka-chushin",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-018",
+  "id": "27128-019",
   "url": "https://osaka-chushin.jp/event/64605",
   "source": "osaka-chushin",
   "events": [
@@ -250,10 +307,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-019",
+  "id": "27128-020",
   "url": "https://osaka-chushin.jp/event/64938",
   "source": "osaka-chushin",
   "events": [
@@ -262,10 +320,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-020",
+  "id": "27128-021",
   "url": "https://osaka-chushin.jp/event/65135",
   "source": "osaka-chushin",
   "events": [
@@ -274,10 +333,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-021",
+  "id": "27128-022",
   "url": "https://osaka-chushin.jp/event/65138",
   "source": "osaka-chushin",
   "events": [
@@ -286,10 +346,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-022",
+  "id": "27128-023",
   "url": "https://osaka-chushin.jp/event/65691",
   "source": "osaka-chushin",
   "events": [
@@ -298,10 +359,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-023",
+  "id": "27128-024",
   "url": "https://osaka-chushin.jp/event/65730",
   "source": "osaka-chushin",
   "events": [
@@ -310,10 +372,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-chushin.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-024",
+  "id": "27128-025",
   "url": "https://uemachiweb.com/news/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%89%EF%BC%98%E6%9C%88%E9%96%8B%E5%82%AC%E3%80%8C%E7%9B%86%E8%B8%8A%E3%82%8A%E3%83%BB%E5%A4%8F%E7%A5%AD%E3%82%8A/",
   "source": "uemachiweb",
   "events": [
@@ -326,10 +389,11 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-025",
+  "id": "27128-026",
   "url": "https://wasso.net/event-outline.html",
   "source": "wasso",
   "events": [
@@ -338,10 +402,11 @@
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://wasso.net/event-outline.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-026",
+  "id": "27128-027",
   "url": "https://wasso.net/pdf/Wasso2026_Poster.pdf",
   "source": "wasso",
   "events": [
@@ -350,10 +415,55 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://wasso.net/event-outline.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-027",
+  "id": "27128-028",
+  "url": "https://www.city.osaka.lg.jp/chuo/category/3133-12-5-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271280005,
+   271280006,
+   271280007,
+   271280008,
+   271280009
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/chuo/category/3133-12-5-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-029",
+  "url": "https://www.city.osaka.lg.jp/chuo/category/3134-6-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271280004
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/chuo/category/3134-6-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-030",
+  "url": "https://www.city.osaka.lg.jp/chuo/page/0000660383.html",
+  "source": "osaka-city",
+  "events": [
+   271280007,
+   271280008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/chuo/category/3133-12-5-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-031",
   "url": "https://www.city.osaka.lg.jp/chuo/page/0000678809.html",
   "source": "osaka-city",
   "events": [
@@ -366,10 +476,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/chuo/category/3133-12-5-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-028",
+  "id": "27128-032",
   "url": "https://www.city.osaka.lg.jp/chuo/page/0000680780.html",
   "source": "osaka-city",
   "events": [
@@ -378,10 +489,50 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/chuo/category/3134-6-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-029",
+  "id": "27128-033",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R5kuminmaturi.pdf",
+  "source": "osaka-city",
+  "events": [
+   271280022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-034",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+  "source": "osaka-city",
+  "events": [
+   271280022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-035",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
+  "source": "osaka-city",
+  "events": [
+   271280022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-036",
   "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "source": "osaka-city",
   "events": [
@@ -390,10 +541,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27128-030",
+  "id": "27128-037",
   "url": "https://www.goryojinja.jp/event.html",
   "source": "goryo-shrine",
   "events": [
@@ -407,6 +559,33 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2022,
+  "index": "https://www.goryojinja.jp/event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-038",
+  "url": "https://www.pref.osaka.lg.jp/o170010/gikai_giji/event/061012.html",
+  "source": "osaka-prefecture",
+  "events": [
+   271280044
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27128-039",
+  "url": "https://www.pref.osaka.lg.jp/o170010/gikai_giji/event/071004_2.html",
+  "source": "osaka-prefecture",
+  "events": [
+   271280044
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

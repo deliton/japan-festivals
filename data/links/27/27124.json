@@ -9,10 +9,102 @@
   "kind": "shrine",
   "dates": "both",
   "newest_year": 2024,
+  "index": "http://kansai.me/cristal/furumiya/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27124-002",
+  "url": "https://dai2keihan.blog.jp/archives/28062699.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-003",
+  "url": "https://dai2keihan.blog.jp/archives/28062723.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-004",
+  "url": "https://dai2keihan.blog.jp/archives/28111972.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-005",
+  "url": "https://dai2keihan.blog.jp/archives/28112001.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-006",
+  "url": "https://dai2keihan.blog.jp/archives/28112016.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-007",
+  "url": "https://dai2keihan.blog.jp/archives/28112024.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-008",
+  "url": "https://dai2keihan.blog.jp/archives/28140564.html",
+  "source": "dai2keihan-blog",
+  "events": [
+   271240010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-009",
   "url": "https://dai2keihan.blog.jp/archives/28182003.html",
   "source": "dai2keihan-blog",
   "events": [
@@ -21,10 +113,11 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-003",
+  "id": "27124-010",
   "url": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
   "source": "dai2keihan-blog",
   "events": [
@@ -40,10 +133,38 @@
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://dai2keihan.blog.jp/tag/%E5%A4%A7%E9%98%AA%E5%B8%82",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-004",
+  "id": "27124-011",
+  "url": "https://ja.wikipedia.org/wiki/阿遅速雄神社",
+  "source": "wikipedia",
+  "events": [
+   271240020,
+   271240021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/阿遅速雄神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-012",
+  "url": "https://ja.wikipedia.org/wiki/鶴見神社_(大阪市)",
+  "source": "wikipedia",
+  "events": [
+   271240023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鶴見神社_(大阪市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-013",
   "url": "https://odottar.com/en/area/osaka",
   "source": "odottar",
   "events": [
@@ -60,50 +181,159 @@
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-005",
+  "id": "27124-014",
   "url": "https://sunnysea.net/2329.html",
   "source": "other",
   "events": [],
   "kind": "local_news",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://sunnysea.net/2329.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-006",
+  "id": "27124-015",
   "url": "https://viva-kansai.com/danjiri/27_TsurumiDanjiri_191013.html",
   "source": "other",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2019,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-007",
+  "id": "27124-016",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R6matsuri.pdf",
+  "source": "osaka-city",
+  "events": [
+   271240013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-017",
+  "url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000539/539442/R7kumin.pdf",
+  "source": "osaka-city",
+  "events": [
+   271240013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-018",
+  "url": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "source": "osaka-city",
+  "events": [
+   271240013
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/shimin/page/0000539442.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-019",
+  "url": "https://www.city.osaka.lg.jp/tsurumi/category/3819-0-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3819-0-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-020",
+  "url": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271240007,
+   271240008,
+   271240012
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-021",
+  "url": "https://www.city.osaka.lg.jp/tsurumi/category/3823-2-0-0-0-0-0-0-0-0.html",
+  "source": "osaka-city",
+  "events": [
+   271240013
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3823-2-0-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-022",
   "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000294/294705/202407opendate.docx",
   "source": "osaka-city",
   "events": [],
   "kind": "open_data",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/page/0000294705.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-008",
+  "id": "27124-023",
+  "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000653/653089/R7_03_keikaku.pdf",
+  "source": "osaka-city",
+  "events": [
+   271240012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-024",
+  "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000653/653089/R7_12_keikaku.pdf",
+  "source": "osaka-city",
+  "events": [
+   271240008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27124-025",
   "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000675/675658/R8_02_keikaku.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-009",
+  "id": "27124-026",
   "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000675/675658/R8_03_keikaku.pdf",
   "source": "osaka-city",
   "events": [
@@ -113,10 +343,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-010",
+  "id": "27124-027",
   "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000675/675658/R8_12_keikaku.pdf",
   "source": "osaka-city",
   "events": [
@@ -125,30 +356,33 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-011",
+  "id": "27124-028",
   "url": "https://www.city.osaka.lg.jp/tsurumi/cmsfiles/contents/0000675/675845/07_12.pdf",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3819-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-012",
+  "id": "27124-029",
   "url": "https://www.city.osaka.lg.jp/tsurumi/page/0000294705.html",
   "source": "osaka-city",
   "events": [],
   "kind": "open_data",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/page/0000294705.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-013",
+  "id": "27124-030",
   "url": "https://www.city.osaka.lg.jp/tsurumi/page/0000652587.html",
   "source": "osaka-city",
   "events": [
@@ -157,36 +391,40 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3823-2-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-014",
+  "id": "27124-031",
   "url": "https://www.city.osaka.lg.jp/tsurumi/page/0000675658.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3821-4-1-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-015",
+  "id": "27124-032",
   "url": "https://www.city.osaka.lg.jp/tsurumi/page/0000675845.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka.lg.jp/tsurumi/category/3819-0-0-0-0-0-0-0-0-0.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27124-016",
+  "id": "27124-033",
   "url": "https://www.city.osaka.lg.jp/tsurumi/page/0000682323.html",
   "source": "osaka-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

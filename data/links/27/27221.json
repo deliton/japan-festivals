@@ -9,10 +9,65 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://andobackstyle.rgr.jp/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27221-002",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B9%AF%E5%B7%9D%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272210041
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B9%AF%E5%B7%9D%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27221-003",
+  "url": "https://ja.wikipedia.org/wiki/%E5%AE%BF%E5%A5%88%E5%B7%9D%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272210043
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%AE%BF%E5%A5%88%E5%B7%9D%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27221-004",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E7%A4%BE_%28%E6%9F%8F%E5%8E%9F%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272210005,
+   272210042
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E7%A4%BE_%28%E6%9F%8F%E5%8E%9F%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27221-005",
+  "url": "https://ja.wikipedia.org/wiki/%E9%90%B8%E6%AF%94%E5%8F%A4%E9%90%B8%E6%AF%94%E8%B3%A3%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272210012,
+   272210040
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%90%B8%E6%AF%94%E5%8F%A4%E9%90%B8%E6%AF%94%E8%B3%A3%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27221-006",
   "url": "https://www.city.kashiwara.lg.jp/_files/00309561/h2608nall.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -22,10 +77,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2014,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-003",
+  "id": "27221-007",
   "url": "https://www.city.kashiwara.lg.jp/_files/00309578/h2607nall.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -43,10 +99,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2014,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-004",
+  "id": "27221-008",
   "url": "https://www.city.kashiwara.lg.jp/_files/00316699/h2610koho.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -61,10 +118,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2014,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-005",
+  "id": "27221-009",
   "url": "https://www.city.kashiwara.lg.jp/_files/00351935/201607kouhou.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -80,10 +138,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2016,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-006",
+  "id": "27221-010",
   "url": "https://www.city.kashiwara.lg.jp/_files/00373296/201707kouhou.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -99,10 +158,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2017,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-007",
+  "id": "27221-011",
   "url": "https://www.city.kashiwara.lg.jp/_files/00390583/201808kouhou.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -114,10 +174,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2018,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-008",
+  "id": "27221-012",
   "url": "https://www.city.kashiwara.lg.jp/_files/00393232/201810kouhou.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -132,10 +193,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2018,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-009",
+  "id": "27221-013",
   "url": "https://www.city.kashiwara.lg.jp/_files/00409551/201910kouhou.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -144,40 +206,46 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-010",
+  "id": "27221-014",
   "url": "https://www.city.kashiwara.lg.jp/_files/00525688/0607kouhou.pdf",
   "source": "kashiwara-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-011",
+  "id": "27221-015",
   "url": "https://www.city.kashiwara.lg.jp/category/bunya/machinomidokoro/event/",
   "source": "kashiwara-city",
-  "events": [],
+  "events": [
+   272210028
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.kashiwara.lg.jp/category/bunya/machinomidokoro/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-012",
+  "id": "27221-016",
   "url": "https://www.city.kashiwara.lg.jp/docs/2014062300013/",
   "source": "kashiwara-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kashiwara.lg.jp/docs/2014062300013/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-013",
+  "id": "27221-017",
   "url": "https://www.city.kashiwara.lg.jp/docs/2023070400059/",
   "source": "kashiwara-city",
   "events": [
@@ -186,10 +254,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kashiwara.lg.jp/category/bunya/machinomidokoro/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-014",
+  "id": "27221-018",
+  "url": "https://www.city.kashiwara.lg.jp/docs/2024080200011/",
+  "source": "kashiwara-city",
+  "events": [
+   272210028
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kashiwara.lg.jp/category/bunya/machinomidokoro/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27221-019",
   "url": "https://www.city.kashiwara.lg.jp/docs/2025061100016/",
   "source": "kashiwara-city",
   "events": [
@@ -224,10 +306,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kashiwara.lg.jp/docs/2025061100016/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-015",
+  "id": "27221-020",
   "url": "https://www.city.kashiwara.lg.jp/docs/2026072100040",
   "source": "kashiwara-city",
   "events": [
@@ -236,10 +319,45 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.city.kashiwara.lg.jp/category/bunya/machinomidokoro/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27221-016",
+  "id": "27221-021",
+  "url": "https://www.city.kashiwara.lg.jp/public-relations/",
+  "source": "kashiwara-city",
+  "events": [
+   272210002,
+   272210003,
+   272210004,
+   272210005,
+   272210006,
+   272210007,
+   272210008,
+   272210009,
+   272210011,
+   272210012,
+   272210013,
+   272210014,
+   272210015,
+   272210017,
+   272210018,
+   272210019,
+   272210020,
+   272210021,
+   272210022,
+   272210025,
+   272210028,
+   272210029
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27221-022",
   "url": "https://www.city.kashiwara.lg.jp/public-relations/2025121800016/file_contents/0807kouhou.pdf",
   "source": "kashiwara-city",
   "events": [
@@ -248,6 +366,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kashiwara.lg.jp/public-relations/",
   "checked_on": "2026-12-25"
  }
 ]

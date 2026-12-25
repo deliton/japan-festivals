@@ -9,6 +9,7 @@
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
+  "index": "http://kishitabi.kishiwada-cci.or.jp/danjiri",
   "checked_on": "2026-12-25"
  },
  {
@@ -24,6 +25,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://orange.zero.jp/hara.park/nencyuu.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -34,6 +36,7 @@
   "kind": "listing",
   "dates": "rule",
   "newest_year": null,
+  "index": "http://www5a.biglobe.ne.jp/~iwanee/osaka-kishiwada-haruki.htm",
   "checked_on": "2026-12-25"
  },
  {
@@ -44,6 +47,7 @@
   "kind": "other",
   "dates": "none",
   "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -56,6 +60,7 @@
   "kind": "other",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -66,6 +71,7 @@
   "kind": "other",
   "dates": "none",
   "newest_year": 2022,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -76,6 +82,7 @@
   "kind": "other",
   "dates": "none",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -88,6 +95,7 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://hyouzujinja.jp/ebismatsuri/",
   "checked_on": "2026-12-25"
  },
  {
@@ -98,6 +106,7 @@
   "kind": "shrine",
   "dates": "none",
   "newest_year": null,
+  "index": "https://hyouzujinja.jp/rekishi/",
   "checked_on": "2026-12-25"
  },
  {
@@ -108,20 +117,36 @@
   "kind": "shrine",
   "dates": "none",
   "newest_year": null,
+  "index": "https://hyouzujinja.jp/schedule/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27202-011",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E7%96%91%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272020003,
+   272020030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E7%96%91%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-012",
   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%9B%B4%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%9B%B4%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-012",
+  "id": "27202-013",
   "url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E5%8D%81%E6%9C%88%E7%A5%AD%E7%A4%BC",
   "source": "wikipedia",
   "events": [
@@ -135,10 +160,42 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E5%8D%81%E6%9C%88%E7%A5%AD%E7%A4%BC",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-013",
+  "id": "27202-014",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E5%A4%A9%E7%A5%9E%E5%AE%AE",
+  "source": "wikipedia",
+  "events": [
+   272020014,
+   272020024,
+   272020025,
+   272020026,
+   272020027,
+   272020028
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E5%A4%A9%E7%A5%9E%E5%AE%AE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-015",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%9F%8E%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272020022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%9F%8E%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-016",
   "url": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E6%A0%84%E7%A5%9E%E7%A4%BE_(%E5%B2%B8%E5%92%8C%E7%94%B0%E5%B8%82)",
   "source": "wikipedia",
   "events": [
@@ -147,10 +204,24 @@
   "kind": "wikipedia",
   "dates": "none",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E6%A0%84%E7%A5%9E%E7%A4%BE_(%E5%B2%B8%E5%92%8C%E7%94%B0%E5%B8%82)",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-014",
+  "id": "27202-017",
+  "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E8%B3%80%E7%BE%8E%E7%A5%9E%E7%A4%BE_(%E5%B2%B8%E5%92%8C%E7%94%B0%E5%B8%82)",
+  "source": "wikipedia",
+  "events": [
+   272020033
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%84%8F%E8%B3%80%E7%BE%8E%E7%A5%9E%E7%A4%BE_(%E5%B2%B8%E5%92%8C%E7%94%B0%E5%B8%82)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-018",
   "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%9C%A8%E3%81%A0%E3%82%93%E3%81%98%E3%82%8A%E7%A5%AD",
   "source": "wikipedia",
   "events": [
@@ -159,20 +230,35 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%9C%A8%E3%81%A0%E3%82%93%E3%81%98%E3%82%8A%E7%A5%AD",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-015",
+  "id": "27202-019",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E4%BB%A3%E5%AF%B8%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272020034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E4%BB%A3%E5%AF%B8%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-020",
   "url": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E5%B7%9D%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E5%B7%9D%E7%A5%9E%E7%A4%BE",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-016",
+  "id": "27202-021",
   "url": "https://kcp.or.jp/",
   "source": "kcp",
   "events": [
@@ -181,10 +267,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://kcp.or.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-017",
+  "id": "27202-022",
   "url": "https://kcp.or.jp/miraihanabi/",
   "source": "kcp",
   "events": [
@@ -193,50 +280,68 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://kcp.or.jp/miraihanabi/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-018",
+  "id": "27202-023",
   "url": "https://kishikijinja.jp/kishiwadaebisu_h31.html",
   "source": "kishiki-shrine",
   "events": [],
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2019,
+  "index": "https://www.kishikijinja.jp/events.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-019",
+  "id": "27202-024",
   "url": "https://odottar.com/event/2131192762",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-020",
+  "id": "27202-025",
   "url": "https://odottar.com/event/a558303d0a",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-021",
+  "id": "27202-026",
   "url": "https://odottar.com/song/%E5%B2%B8%E5%92%8C%E7%94%B0%E9%9F%B3%E9%A0%AD",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/song/%E5%B2%B8%E5%92%8C%E7%94%B0%E9%9F%B3%E9%A0%AD",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-022",
+  "id": "27202-027",
+  "url": "https://osaka-shotengai-info.com/event/",
+  "source": "other",
+  "events": [
+   272020043
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://osaka-shotengai-info.com/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-028",
   "url": "https://osaka-shotengai-info.com/event/kishiwadaekimae_r0811/",
   "source": "other",
   "events": [
@@ -245,30 +350,59 @@
   "kind": "shopping_street",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://osaka-shotengai-info.com/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-023",
+  "id": "27202-029",
   "url": "https://osaka-shotengai-info.com/event/kishiwadaekimaedori_r0611/",
   "source": "other",
   "events": [],
   "kind": "shopping_street",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://osaka-shotengai-info.com/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-024",
+  "id": "27202-030",
   "url": "https://osaka-shotengai-info.com/event/kishiwadaekimaedori_r511/",
   "source": "other",
   "events": [],
   "kind": "shopping_street",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://osaka-shotengai-info.com/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-025",
+  "id": "27202-031",
+  "url": "https://tonboike-osakap.com/event/event_event/",
+  "source": "tonboike-park",
+  "events": [
+   272020012
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://tonboike-osakap.com/event/event_event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-032",
+  "url": "https://tonboike-osakap.com/event/event_event/entry-185.html",
+  "source": "tonboike-park",
+  "events": [
+   272020012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://tonboike-osakap.com/event/event_event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-033",
   "url": "https://tonboike-osakap.com/event/event_event/entry-759.html",
   "source": "tonboike-park",
   "events": [
@@ -277,20 +411,48 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://tonboike-osakap.com/event/event_event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-026",
+  "id": "27202-034",
   "url": "https://www.city.kishiwada.lg.jp/life/5/29/127/",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/life/5/29/127/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-027",
+  "id": "27202-035",
+  "url": "https://www.city.kishiwada.lg.jp/life/6/37/152/",
+  "source": "kishiwada-city",
+  "events": [
+   272020038
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/life/6/37/152/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-036",
+  "url": "https://www.city.kishiwada.lg.jp/page/44-nigiwai2024.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020048
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-037",
   "url": "https://www.city.kishiwada.lg.jp/page/44-nigiwaiiti.html",
   "source": "kishiwada-city",
   "events": [
@@ -299,10 +461,11 @@
   "kind": "city_events",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/page/44-nigiwaiiti.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-028",
+  "id": "27202-038",
   "url": "https://www.city.kishiwada.lg.jp/page/44-shigen63.html",
   "source": "kishiwada-city",
   "events": [
@@ -311,10 +474,11 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/page/44-shigen63.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-029",
+  "id": "27202-039",
   "url": "https://www.city.kishiwada.lg.jp/page/houdou-20260317oshiromaturi.html",
   "source": "kishiwada-city",
   "events": [
@@ -323,10 +487,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/life/6/37/152/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-030",
+  "id": "27202-040",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/",
   "source": "kishiwada-city",
   "events": [
@@ -335,20 +500,22 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/danjiri/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-031",
+  "id": "27202-041",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/10danjirimap.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/danjiri/10danjirimap.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-032",
+  "id": "27202-042",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/haruki.html",
   "source": "kishiwada-city",
   "events": [
@@ -357,50 +524,55 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/danjiri/haruki.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-033",
+  "id": "27202-043",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/mamechishiki.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/danjiri/mamechishiki.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-034",
+  "id": "27202-044",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/rekishi.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/danjiri/rekishi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-035",
+  "id": "27202-045",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/shisei100nenntokubetueikou.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-036",
+  "id": "27202-046",
   "url": "https://www.city.kishiwada.lg.jp/site/danjiri/unei.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/danjiri/unei.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-037",
+  "id": "27202-047",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwada-side/hatidairyuousha.html",
   "source": "kishiwada-city",
   "events": [
@@ -409,20 +581,22 @@
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwada-side/hatidairyuousha.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-038",
+  "id": "27202-048",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwada-side/hyouzujinja.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwada-side/hyouzujinja.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-039",
+  "id": "27202-049",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwada-side/kumedadera.html",
   "source": "kishiwada-city",
   "events": [
@@ -431,50 +605,55 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwada-side/kumedadera.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-040",
+  "id": "27202-050",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20230111tokaebisu.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-041",
+  "id": "27202-051",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/202307tanabatamaturi.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-042",
+  "id": "27202-052",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/202310sairei.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-043",
+  "id": "27202-053",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20231112falldonchaka.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-044",
+  "id": "27202-054",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20231126takematsuri2.html",
   "source": "kishiwada-city",
   "events": [
@@ -483,30 +662,46 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-045",
+  "id": "27202-055",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2023koodori.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-046",
+  "id": "27202-056",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20240103senbondukikumedadera.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-057",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20240317satoyamamatsuri.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-047",
+  "id": "27202-058",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20240407harunodonchaka.html",
   "source": "kishiwada-city",
   "events": [
@@ -515,10 +710,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-048",
+  "id": "27202-059",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20240810habukoodori.html",
   "source": "kishiwada-city",
   "events": [
@@ -527,40 +723,44 @@
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-049",
+  "id": "27202-060",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20240814katsuragiodori.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_culture",
   "dates": "both",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-050",
+  "id": "27202-061",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/202409danjiri.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-051",
+  "id": "27202-062",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/202410sairei.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-052",
+  "id": "27202-063",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20241110donnchakaaki.html",
   "source": "kishiwada-city",
   "events": [
@@ -569,10 +769,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-053",
+  "id": "27202-064",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20241117momijidaiitokuji.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020037
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-065",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20241123nougyoumatsuri.html",
   "source": "kishiwada-city",
   "events": [
@@ -581,20 +795,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-054",
+  "id": "27202-066",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2025-10sairei.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-055",
+  "id": "27202-067",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20250110ebessan.html",
   "source": "kishiwada-city",
   "events": [
@@ -603,20 +819,48 @@
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-056",
+  "id": "27202-068",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20251206-takematsuri.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020045
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-069",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2025danjirimatsuri.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-057",
+  "id": "27202-070",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20260103senbonduki.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020036
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-071",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2026040405oshiromatsuri.html",
   "source": "kishiwada-city",
   "events": [
@@ -625,10 +869,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-058",
+  "id": "27202-072",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20260405dontyakafes.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020042
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-073",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20260814katsuragiodori.html",
   "source": "kishiwada-city",
   "events": [
@@ -637,10 +895,24 @@
   "kind": "city_culture",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-059",
+  "id": "27202-074",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/20261205takematsuri.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020045
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-075",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2026danjirimatsuri.html",
   "source": "kishiwada-city",
   "events": [
@@ -650,10 +922,11 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-060",
+  "id": "27202-076",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/2026habukoodori.html",
   "source": "kishiwada-city",
   "events": [
@@ -662,40 +935,103 @@
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-061",
+  "id": "27202-077",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11-1412.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-062",
+  "id": "27202-078",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11-1485.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-063",
+  "id": "27202-079",
   "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11-1813.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-064",
+  "id": "27202-080",
+  "url": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020001,
+   272020002,
+   272020009,
+   272020010,
+   272020013,
+   272020036,
+   272020037,
+   272020038,
+   272020042,
+   272020043,
+   272020044,
+   272020045
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kishiwadai/list11.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-081",
+  "url": "https://www.city.kishiwada.lg.jp/site/kouhou/",
+  "source": "kishiwada-city",
+  "events": [
+   272020001,
+   272020002,
+   272020003,
+   272020004,
+   272020005,
+   272020006,
+   272020007,
+   272020008,
+   272020037,
+   272020038
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kouhou/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-082",
+  "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202503p8.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020038
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kouhou/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-083",
   "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202509p10-11.html",
   "source": "kishiwada-city",
   "events": [
@@ -709,10 +1045,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kishiwada.lg.jp/site/kouhou/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-065",
+  "id": "27202-084",
+  "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202511p9.html",
+  "source": "kishiwada-city",
+  "events": [
+   272020037
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/kouhou/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27202-085",
   "url": "https://www.city.kishiwada.lg.jp/site/kouhou/202609p10-11.html",
   "source": "kishiwada-city",
   "events": [
@@ -728,40 +1078,44 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.kishiwada.lg.jp/site/kouhou/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-066",
+  "id": "27202-086",
   "url": "https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-hanabitaikai.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "fireworks",
   "dates": "none",
   "newest_year": 2017,
+  "index": "https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-hanabitaikai.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-067",
+  "id": "27202-087",
   "url": "https://www.city.kishiwada.lg.jp/site/userguide/menseki.html",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.kishiwada.lg.jp/site/userguide/menseki.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-068",
+  "id": "27202-088",
   "url": "https://www.city.kishiwada.lg.jp/uploaded/attachment/155440.pdf",
   "source": "kishiwada-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.kishiwada.lg.jp/site/kouhou/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-069",
+  "id": "27202-089",
   "url": "https://www.kishikijinja.jp/events.html",
   "source": "kishiki-shrine",
   "events": [
@@ -776,10 +1130,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.kishikijinja.jp/events.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-070",
+  "id": "27202-090",
   "url": "https://www.kishiwadatenjingu.jp/event",
   "source": "kishiwada-tenjingu",
   "events": [
@@ -793,10 +1148,11 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": 2026,
+  "index": "https://www.kishiwadatenjingu.jp/event",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27202-071",
+  "id": "27202-091",
   "url": "https://www.yagi-jinja.jp/diary/",
   "source": "yagi-shrine",
   "events": [
@@ -807,6 +1163,7 @@
   "kind": "shrine",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.yagi-jinja.jp/diary/",
   "checked_on": "2026-12-25"
  }
 ]

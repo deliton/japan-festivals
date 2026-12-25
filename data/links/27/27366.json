@@ -1,26 +1,41 @@
 [
  {
   "id": "27366-001",
+  "url": "https://fuke-gyokou.com/festa.html",
+  "source": "other",
+  "events": [
+   273660014
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://fuke-gyokou.com/festa.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27366-002",
   "url": "https://odottar.com/en/area/osaka",
   "source": "odottar",
   "events": [],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://odottar.com/en/area/osaka",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-002",
+  "id": "27366-003",
   "url": "https://www.misakicho-kanko.com/news/",
   "source": "other",
   "events": [],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.misakicho-kanko.com/news/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-003",
+  "id": "27366-004",
   "url": "https://www.town.misaki.osaka.jp/material/files/group/26/reiwa7nenndoobnndoirkaiaiyoteihyou.pdf",
   "source": "misaki-town",
   "events": [
@@ -34,10 +49,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-004",
+  "id": "27366-005",
   "url": "https://www.town.misaki.osaka.jp/material/files/group/7/R808misakidayori.pdf",
   "source": "misaki-town",
   "events": [
@@ -46,30 +62,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/koho/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-005",
+  "id": "27366-006",
   "url": "https://www.town.misaki.osaka.jp/material/files/group/7/R809misakidayori.pdf",
   "source": "misaki-town",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/koho/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-006",
+  "id": "27366-007",
   "url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/5579.html",
   "source": "misaki-town",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-007",
+  "id": "27366-008",
   "url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
   "source": "misaki-town",
   "events": [
@@ -80,10 +99,29 @@
   "kind": "city_culture",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/bunkazai/6283.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-008",
+  "id": "27366-009",
+  "url": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/index.html",
+  "source": "misaki-town",
+  "events": [
+   273660004,
+   273660005,
+   273660006,
+   273660007,
+   273660008,
+   273660011
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/kyouiku_iinkai/shogai/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27366-010",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/4950.html",
   "source": "misaki-town",
   "events": [
@@ -92,10 +130,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-009",
+  "id": "27366-011",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5103.html",
   "source": "misaki-town",
   "events": [
@@ -104,10 +143,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-010",
+  "id": "27366-012",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5385.html",
   "source": "misaki-town",
   "events": [
@@ -119,10 +159,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-011",
+  "id": "27366-013",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/5888.html",
   "source": "misaki-town",
   "events": [
@@ -131,30 +172,39 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-012",
+  "id": "27366-014",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/6254.html",
   "source": "misaki-town",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-013",
+  "id": "27366-015",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "source": "misaki-town",
-  "events": [],
+  "events": [
+   273660011,
+   273660012,
+   273660013,
+   273660014,
+   273660015
+  ],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/chocho_hisho/heya/ugoki/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-014",
+  "id": "27366-016",
   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/fukekoufwsuteibaru/dai13kai_2/5931.html",
   "source": "misaki-town",
   "events": [
@@ -163,10 +213,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-015",
+  "id": "27366-017",
+  "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/koho/index.html",
+  "source": "misaki-town",
+  "events": [
+   273660014
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/koho/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27366-018",
   "url": "https://yagura.main.jp/jinja/funamori/jinja.htm",
   "source": "hannan-yagura",
   "events": [
@@ -175,10 +239,11 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://yagura.main.jp/jinja/funamori/jinja.htm",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-016",
+  "id": "27366-019",
   "url": "https://yagura.main.jp/jinja/index/jinja.htm",
   "source": "hannan-yagura",
   "events": [
@@ -187,10 +252,11 @@
   "kind": "danjiri",
   "dates": "none",
   "newest_year": null,
+  "index": "https://yagura.main.jp/jinja/index/jinja.htm",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27366-017",
+  "id": "27366-020",
   "url": "https://yagura.main.jp/jinja/kunitama/jinja.htm",
   "source": "hannan-yagura",
   "events": [
@@ -199,6 +265,7 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://yagura.main.jp/jinja/kunitama/jinja.htm",
   "checked_on": "2026-12-25"
  }
 ]

@@ -10,6 +10,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/信太森葛葉稲荷神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -20,6 +21,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/和泉だんじり祭",
   "checked_on": "2026-12-25"
  },
  {
@@ -32,6 +34,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/施福寺",
   "checked_on": "2026-12-25"
  },
  {
@@ -44,6 +47,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/泉井上神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -56,6 +60,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/聖神社_(和泉市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -69,6 +74,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/西福寺_(和泉市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -79,6 +85,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/観音寺_(和泉市上代町)",
   "checked_on": "2026-12-25"
  },
  {
@@ -95,40 +102,74 @@
   "kind": "local_news",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e5%92%8c%e6%b3%89%e5%b8%82",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27219-009",
+  "url": "https://local-media.heteml.net/archives/category/osaka/%e5%92%8c%e6%b3%89%e5%b8%82",
+  "source": "localog",
+  "events": [
+   272190001,
+   272190009,
+   272190010,
+   272190011,
+   272190013
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/category/osaka/%e5%92%8c%e6%b3%89%e5%b8%82",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27219-010",
   "url": "https://osaka-jinjacho.jp/funai_jinja/dai10shibu/izumi-city/10032onoutojinja.html",
   "source": "osaka-jinjacho",
   "events": [],
   "kind": "shrine",
   "dates": "none",
   "newest_year": null,
+  "index": "https://osaka-jinjacho.jp/funai_jinja/dai10shibu/izumi-city/10032onoutojinja.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-010",
+  "id": "27219-011",
   "url": "https://www.city.osaka-izumi.lg.jp/copyright.html",
   "source": "izumi-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osaka-izumi.lg.jp/copyright.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-011",
+  "id": "27219-012",
   "url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/izumishishiminnkatsudousuishinnshiennjigyou/23084.html",
   "source": "izumi-city",
   "events": [],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/izumishishiminnkatsudousuishinnshiennjigyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-012",
+  "id": "27219-013",
+  "url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/izumishishiminnkatsudousuishinnshiennjigyou/index.html",
+  "source": "izumi-city",
+  "events": [
+   272190009
+  ],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/izumishishiminnkatsudousuishinnshiennjigyou/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27219-014",
   "url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/osirase/danjirimikoshi/22584.html",
   "source": "izumi-city",
   "events": [
@@ -139,20 +180,51 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/osirase/danjirimikoshi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-013",
+  "id": "27219-015",
+  "url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/osirase/danjirimikoshi/index.html",
+  "source": "izumi-city",
+  "events": [
+   272190001,
+   272190002,
+   272190004
+  ],
+  "kind": "danjiri",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/osirase/danjirimikoshi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27219-016",
   "url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/osirase/danjirimikoshi/mathuorengou/21215.html",
   "source": "izumi-city",
   "events": [],
   "kind": "danjiri",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/osirase/danjirimikoshi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-014",
+  "id": "27219-017",
+  "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/10/kohoizumi25-07.pdf",
+  "source": "izumi-city",
+  "events": [
+   272190008,
+   272190017
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka-izumi.lg.jp/siseizyouho/kouhou/kouhou/koho_archive/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27219-018",
   "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/10/kohoizumi26-07.pdf",
   "source": "izumi-city",
   "events": [
@@ -165,20 +237,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/siseizyouho/kouhou/kouhou/koho_archive/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-015",
+  "id": "27219-019",
   "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/13/2026entrychi07.pdf",
   "source": "izumi-city",
   "events": [],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/izumishishiminnkatsudousuishinnshiennjigyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-016",
+  "id": "27219-020",
   "url": "https://www.city.osaka-izumi.lg.jp/material/files/group/13/tii14.pdf",
   "source": "izumi-city",
   "events": [
@@ -187,10 +261,11 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/izumishishiminnkatsudousuishinnshiennjigyou/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-017",
+  "id": "27219-021",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichodiary_backnumber/2023_blog/18894.html",
   "source": "izumi-city",
   "events": [
@@ -199,20 +274,35 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2023,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichodiary_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-018",
+  "id": "27219-022",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichodiary_backnumber/23934.html",
   "source": "izumi-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichodiary_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-019",
+  "id": "27219-023",
+  "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichodiary_backnumber/index.html",
+  "source": "izumi-city",
+  "events": [
+   272190010
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichodiary_backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27219-024",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/23597.html",
   "source": "izumi-city",
   "events": [
@@ -222,10 +312,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-020",
+  "id": "27219-025",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/23706.html",
   "source": "izumi-city",
   "events": [
@@ -237,30 +328,40 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-021",
+  "id": "27219-026",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/23945.html",
   "source": "izumi-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-022",
+  "id": "27219-027",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "source": "izumi-city",
-  "events": [],
+  "events": [
+   272190007,
+   272190009,
+   272190010,
+   272190011,
+   272190013,
+   272190017
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-023",
+  "id": "27219-028",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/r5_shityounougoki_1/20644.html",
   "source": "izumi-city",
   "events": [
@@ -272,10 +373,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-024",
+  "id": "27219-029",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/r7_shityounougoki_1/22275.html",
   "source": "izumi-city",
   "events": [
@@ -285,10 +387,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-025",
+  "id": "27219-030",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/r7_shityounougoki_1/22402.html",
   "source": "izumi-city",
   "events": [
@@ -299,16 +402,35 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27219-026",
+  "id": "27219-031",
   "url": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/r7_shityounougoki_1/index.html",
   "source": "izumi-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.osaka-izumi.lg.jp/sichounoheya/shichouugoki_backnumber/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27219-032",
+  "url": "https://www.city.osaka-izumi.lg.jp/siseizyouho/kouhou/kouhou/koho_archive/index.html",
+  "source": "izumi-city",
+  "events": [
+   272190006,
+   272190007,
+   272190008,
+   272190013,
+   272190017
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osaka-izumi.lg.jp/siseizyouho/kouhou/kouhou/koho_archive/index.html",
   "checked_on": "2026-12-25"
  }
 ]

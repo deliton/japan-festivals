@@ -1,26 +1,71 @@
 [
  {
   "id": "27231-001",
+  "url": "https://ja.wikipedia.org/wiki/狭山神社",
+  "source": "wikipedia",
+  "events": [
+   272310013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/狭山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27231-002",
   "url": "https://www.city.osakasayama.osaka.jp/copyright_disclaimer.html",
   "source": "osakasayama-city",
   "events": [],
   "kind": "other",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.osakasayama.osaka.jp/copyright_disclaimer.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-002",
+  "id": "27231-003",
   "url": "https://www.city.osakasayama.osaka.jp/gyutto/nikoniko/6514.html",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/gyutto/nikoniko/6514.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-003",
+  "id": "27231-004",
+  "url": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/5/index.html",
+  "source": "osakasayama-city",
+  "events": [
+   272310002,
+   272310014
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/5/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27231-005",
+  "url": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
+  "source": "osakasayama-city",
+  "events": [
+   272310001,
+   272310002,
+   272310003,
+   272310004
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27231-006",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R070401BackCover.pdf",
   "source": "osakasayama-city",
   "events": [
@@ -29,20 +74,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-004",
+  "id": "27231-007",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R071001P4-13.pdf",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-005",
+  "id": "27231-008",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R080401BackCover.pdf",
   "source": "osakasayama-city",
   "events": [
@@ -51,20 +98,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-006",
+  "id": "27231-009",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R080901ALL.pdf",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-007",
+  "id": "27231-010",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/R080901P14-15.pdf",
   "source": "osakasayama-city",
   "events": [
@@ -74,10 +123,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-008",
+  "id": "27231-011",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/press0737.pdf",
   "source": "osakasayama-city",
   "events": [
@@ -86,20 +136,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/5/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-009",
+  "id": "27231-012",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/press0753.pdf",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/5/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-010",
+  "id": "27231-013",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/32/press0812.pdf",
   "source": "osakasayama-city",
   "events": [
@@ -108,10 +160,11 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/5/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-011",
+  "id": "27231-014",
   "url": "https://www.city.osakasayama.osaka.jp/material/files/group/4/42226781.pdf",
   "source": "osakasayama-city",
   "events": [
@@ -120,10 +173,27 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2018,
+  "index": "https://www.city.osakasayama.osaka.jp/machizukuri_shisei/koho_kocho/kouhouosakasayama/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-012",
+  "id": "27231-015",
+  "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
+  "source": "osakasayama-city",
+  "events": [
+   272310001,
+   272310002,
+   272310003,
+   272310004
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27231-016",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa5nendo/shashinban/6167.html",
   "source": "osakasayama-city",
   "events": [
@@ -132,20 +202,22 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-013",
+  "id": "27231-017",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa5nendo/textban/5961.html",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-014",
+  "id": "27231-018",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa6nendo/6915.html",
   "source": "osakasayama-city",
   "events": [
@@ -154,10 +226,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-015",
+  "id": "27231-019",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa6nendo/7600.html",
   "source": "osakasayama-city",
   "events": [
@@ -166,10 +239,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-016",
+  "id": "27231-020",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/8295.html",
   "source": "osakasayama-city",
   "events": [
@@ -178,10 +252,11 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-017",
+  "id": "27231-021",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/8297.html",
   "source": "osakasayama-city",
   "events": [
@@ -191,30 +266,33 @@
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-018",
+  "id": "27231-022",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/8298.html",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-019",
+  "id": "27231-023",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/reiwa7nendo/index.html",
   "source": "osakasayama-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/seisakusuishinbu/hisho/shicho_heya/kodo_kiroku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27231-020",
+  "id": "27231-024",
   "url": "https://www.city.osakasayama.osaka.jp/sosiki/siminseikatsubu/sangyounigiwaizukuri/4/6025.html",
   "source": "osakasayama-city",
   "events": [
@@ -223,6 +301,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.osakasayama.osaka.jp/sosiki/siminseikatsubu/sangyounigiwaizukuri/4/6025.html",
   "checked_on": "2026-12-25"
  }
 ]

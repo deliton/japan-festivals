@@ -1,6 +1,19 @@
 [
  {
   "id": "27141-001",
+  "url": "https://aguchi.jp/event/index.html",
+  "source": "aguchi-shrine",
+  "events": [
+   271410022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://aguchi.jp/event/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-002",
   "url": "https://ja.wikipedia.org/wiki/ふとん太鼓",
   "source": "wikipedia",
   "events": [
@@ -12,10 +25,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/ふとん太鼓",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-002",
+  "id": "27141-003",
   "url": "https://ja.wikipedia.org/wiki/宿院頓宮",
   "source": "wikipedia",
   "events": [
@@ -26,10 +40,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宿院頓宮",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-003",
+  "id": "27141-004",
   "url": "https://ja.wikipedia.org/wiki/方違神社",
   "source": "wikipedia",
   "events": [
@@ -38,10 +53,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/方違神社",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-004",
+  "id": "27141-005",
   "url": "https://ja.wikipedia.org/wiki/發光院",
   "source": "wikipedia",
   "events": [
@@ -50,20 +66,22 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/發光院",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-005",
+  "id": "27141-006",
   "url": "https://ja.wikipedia.org/wiki/石津神社",
   "source": "wikipedia",
   "events": [],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/石津神社",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-006",
+  "id": "27141-007",
   "url": "https://ja.wikipedia.org/wiki/神明神社_(堺市)",
   "source": "wikipedia",
   "events": [
@@ -73,10 +91,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神明神社_(堺市)",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-007",
+  "id": "27141-008",
   "url": "https://ja.wikipedia.org/wiki/菅原神社_(堺市)",
   "source": "wikipedia",
   "events": [
@@ -87,10 +106,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/菅原神社_(堺市)",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-008",
+  "id": "27141-009",
   "url": "https://ja.wikipedia.org/wiki/薬祖神社",
   "source": "wikipedia",
   "events": [
@@ -99,10 +119,11 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/薬祖神社",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-009",
+  "id": "27141-010",
   "url": "https://ja.wikipedia.org/wiki/開口神社",
   "source": "wikipedia",
   "events": [
@@ -114,20 +135,48 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/開口神社",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-010",
+  "id": "27141-011",
+  "url": "https://sumiyoshitaisha.net/news/",
+  "source": "sumiyoshi-taisha",
+  "events": [
+   271410008
+  ],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://sumiyoshitaisha.net/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-012",
+  "url": "https://sumiyoshitaisha.net/news/detail.php?seq=149",
+  "source": "sumiyoshi-taisha",
+  "events": [
+   271410008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://sumiyoshitaisha.net/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-013",
   "url": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-011",
+  "id": "27141-014",
   "url": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/2026_12_2027_1/events.html",
   "source": "sakai-city",
   "events": [
@@ -136,10 +185,64 @@
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2027,
+  "index": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-012",
+  "id": "27141-015",
+  "url": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/index.html",
+  "source": "sakai-city",
+  "events": [
+   271410015
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/foreign-language/chinese/visitors/top/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-016",
+  "url": "https://www.city.sakai.lg.jp/kanko/kanko/kohosakaievent/index.html",
+  "source": "sakai-city",
+  "events": [
+   271410007
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/kanko/kohosakaievent/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-017",
+  "url": "https://www.city.sakai.lg.jp/kanko/kanko/kohosakaievent/yoichi20250726.html",
+  "source": "sakai-city",
+  "events": [
+   271410007
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/kanko/kohosakaievent/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-018",
+  "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/oshirase/index.html",
+  "source": "sakai-city",
+  "events": [
+   271410008,
+   271410009
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/oshirase/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-019",
   "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/oshirase/sumiyoshipanel2026.html",
   "source": "sakai-city",
   "events": [
@@ -149,10 +252,11 @@
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/oshirase/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-013",
+  "id": "27141-020",
   "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "source": "sakai-city",
   "events": [
@@ -165,10 +269,11 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-014",
+  "id": "27141-021",
   "url": "https://www.city.sakai.lg.jp/sakai/torikumi/chiiki/report/event.html",
   "source": "sakai-city",
   "events": [
@@ -181,10 +286,31 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sakai.lg.jp/sakai/torikumi/chiiki/report/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-015",
+  "id": "27141-022",
+  "url": "https://www.city.sakai.lg.jp/sakai/torikumi/chiiki/report/index.html",
+  "source": "sakai-city",
+  "events": [
+   271410036,
+   271410037,
+   271410038,
+   271410040,
+   271410041,
+   271410042,
+   271410043,
+   271410044
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/sakai/torikumi/chiiki/report/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-023",
   "url": "https://www.city.sakai.lg.jp/sakai/torikumi/chiiki/report/r8event.html",
   "source": "sakai-city",
   "events": [
@@ -198,10 +324,24 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/sakai/torikumi/chiiki/report/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-016",
+  "id": "27141-024",
+  "url": "https://www.city.sakai.lg.jp/sakai/torikumi/machidukuritorikumi/machi/index.html",
+  "source": "sakai-city",
+  "events": [
+   271410014
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/sakai/torikumi/machidukuritorikumi/machi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-025",
   "url": "https://www.city.sakai.lg.jp/sakai/torikumi/machidukuritorikumi/machi/r7/hureaifes.html",
   "source": "sakai-city",
   "events": [
@@ -210,10 +350,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sakai.lg.jp/sakai/torikumi/machidukuritorikumi/machi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-017",
+  "id": "27141-026",
   "url": "https://www.city.sakai.lg.jp/sakai/torikumi/machidukuritorikumi/machi/r8/23fureaimatsuri.html",
   "source": "sakai-city",
   "events": [
@@ -222,20 +363,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/sakai/torikumi/machidukuritorikumi/machi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-018",
+  "id": "27141-027",
   "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/event_dentosangyo/sakaihamonomaturi.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/event_dentosangyo/sakaihamonomaturi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-019",
+  "id": "27141-028",
   "url": "https://www.city.sakai.lg.jp/sangyo/nosui/event/nogyosai.html",
   "source": "sakai-city",
   "events": [
@@ -244,10 +387,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/sangyo/nosui/event/nogyosai.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-020",
+  "id": "27141-029",
   "url": "https://www.city.sakai.lg.jp/sangyo/shienyuushi/other/minatomatsuri.html",
   "source": "sakai-city",
   "events": [
@@ -256,20 +400,50 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/sangyo/shienyuushi/other/minatomatsuri.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-021",
+  "id": "27141-030",
   "url": "https://www.city.sakai.lg.jp/shievent/calendar/list_calendar202610.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/shievent/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-022",
+  "id": "27141-031",
+  "url": "https://www.city.sakai.lg.jp/shievent/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/shievent/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-032",
+  "url": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
+  "source": "sakai-city",
+  "events": [
+   271410006,
+   271410007,
+   271410008,
+   271410009,
+   271410012
+  ],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27141-033",
   "url": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/text2025/202510text.files/202510_1-21.txt",
   "source": "sakai-city",
   "events": [
@@ -279,10 +453,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-023",
+  "id": "27141-034",
   "url": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/text2026/202607text.files/202607_7.txt",
   "source": "sakai-city",
   "events": [
@@ -293,10 +468,11 @@
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/shisei/koho/koho/koho_sakai/koho_sakai_text/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27141-024",
+  "id": "27141-035",
   "url": "https://www.sakai-tcb.or.jp/",
   "source": "sakai-tourism",
   "events": [
@@ -319,6 +495,7 @@
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.sakai-tcb.or.jp/",
   "checked_on": "2026-12-25"
  }
 ]

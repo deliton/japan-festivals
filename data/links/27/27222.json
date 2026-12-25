@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/古市だんじり祭",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/壺井八幡宮",
   "checked_on": "2026-12-25"
  },
  {
@@ -33,6 +35,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大津神社_(羽曳野市)",
   "checked_on": "2026-12-25"
  },
  {
@@ -45,6 +48,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大祁於賀美神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -57,6 +61,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/杜本神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -69,6 +74,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/誉田八幡宮",
   "checked_on": "2026-12-25"
  },
  {
@@ -81,6 +87,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/野々上八幡神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -93,6 +100,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/飛鳥戸神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -103,6 +111,7 @@
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/kanko/event/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -115,6 +124,7 @@
   "kind": "danjiri",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -127,6 +137,7 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2012,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
@@ -141,6 +152,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -151,6 +163,7 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -163,6 +176,7 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -177,6 +191,7 @@
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
   "checked_on": "2026-12-25"
  },
  {
@@ -189,10 +204,30 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27222-017",
+  "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
+  "source": "habikino-city",
+  "events": [
+   272220001,
+   272220002,
+   272220003,
+   272220008,
+   272220010,
+   272220011,
+   272220012
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27222-018",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa5/14655.html",
   "source": "habikino-city",
   "events": [
@@ -202,20 +237,35 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-018",
+  "id": "27222-019",
+  "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa6/15386.html",
+  "source": "habikino-city",
+  "events": [
+   272220008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27222-020",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa6/15667.html",
   "source": "habikino-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-019",
+  "id": "27222-021",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa6/15742.html",
   "source": "habikino-city",
   "events": [
@@ -225,20 +275,35 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-020",
+  "id": "27222-022",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa6/15867.html",
   "source": "habikino-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-021",
+  "id": "27222-023",
+  "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa7/16892.html",
+  "source": "habikino-city",
+  "events": [
+   272220008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27222-024",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/17619.html",
   "source": "habikino-city",
   "events": [
@@ -247,30 +312,33 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-022",
+  "id": "27222-025",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/17715.html",
   "source": "habikino-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-023",
+  "id": "27222-026",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/17868.html",
   "source": "habikino-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-024",
+  "id": "27222-027",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/17869.html",
   "source": "habikino-city",
   "events": [
@@ -280,10 +348,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-025",
+  "id": "27222-028",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/18071.html",
   "source": "habikino-city",
   "events": [
@@ -294,26 +363,47 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-026",
+  "id": "27222-029",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/reiwa8/18072.html",
   "source": "habikino-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/hisho/sichou/sichoukatsudouhoukoku/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27222-027",
+  "id": "27222-030",
+  "url": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
+  "source": "habikino-city",
+  "events": [
+   272220001,
+   272220002,
+   272220003,
+   272220004,
+   272220019,
+   272220021
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/kouhouhabikino/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27222-031",
   "url": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/other/copyright.html",
   "source": "habikino-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/other/copyright.html",
   "checked_on": "2026-12-25"
  }
 ]

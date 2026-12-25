@@ -9,6 +9,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/千早神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -21,6 +22,7 @@
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/建水分神社",
   "checked_on": "2026-12-25"
  },
  {
@@ -31,10 +33,24 @@
   "kind": "shrine",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://takemikumari.com/",
   "checked_on": "2026-12-25"
  },
  {
   "id": "27383-004",
+  "url": "https://takemikumari.com/blog/archive/",
+  "source": "takemikumari-shrine",
+  "events": [
+   273830001
+  ],
+  "kind": "shrine",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://takemikumari.com/blog/archive/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27383-005",
   "url": "https://takemikumari.com/blog/article/index.php?entry_id=12697",
   "source": "takemikumari-shrine",
   "events": [
@@ -43,10 +59,11 @@
   "kind": "shrine",
   "dates": "both",
   "newest_year": 2026,
+  "index": "https://takemikumari.com/blog/archive/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-005",
+  "id": "27383-006",
   "url": "https://takemikumari.com/festival",
   "source": "takemikumari-shrine",
   "events": [
@@ -56,30 +73,33 @@
   "kind": "shrine",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://takemikumari.com/festival",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-006",
+  "id": "27383-007",
   "url": "https://www.pref.osaka.lg.jp/o120170/minamikawachinm/m_index/k_tanada.html",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "city_culture",
   "dates": "year",
   "newest_year": null,
+  "index": "https://www.pref.osaka.lg.jp/o120170/minamikawachinm/m_index/k_tanada.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-007",
+  "id": "27383-008",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/homepage/copyright.html",
   "source": "chihayaakasaka-village",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/homepage/copyright.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-008",
+  "id": "27383-009",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/6924.html",
   "source": "chihayaakasaka-village",
   "events": [
@@ -88,20 +108,52 @@
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-009",
+  "id": "27383-010",
+  "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
+  "source": "chihayaakasaka-village",
+  "events": [
+   273830001,
+   273830002,
+   273830003,
+   273830007
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27383-011",
+  "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/0529.pdf",
+  "source": "chihayaakasaka-village",
+  "events": [
+   273830002,
+   273830003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27383-012",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/07291.pdf",
   "source": "chihayaakasaka-village",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-010",
+  "id": "27383-013",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1327.pdf",
   "source": "chihayaakasaka-village",
   "events": [
@@ -110,20 +162,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-011",
+  "id": "27383-014",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1550.pdf",
   "source": "chihayaakasaka-village",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-012",
+  "id": "27383-015",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1649.pdf",
   "source": "chihayaakasaka-village",
   "events": [
@@ -132,10 +186,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-013",
+  "id": "27383-016",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/1722.pdf",
   "source": "chihayaakasaka-village",
   "events": [
@@ -144,20 +199,22 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-014",
+  "id": "27383-017",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/20231001.pdf",
   "source": "chihayaakasaka-village",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-015",
+  "id": "27383-018",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/202312.pdf",
   "source": "chihayaakasaka-village",
   "events": [
@@ -166,10 +223,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2023,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-016",
+  "id": "27383-019",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/9271.pdf",
   "source": "chihayaakasaka-village",
   "events": [
@@ -178,16 +236,18 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2024,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27383-017",
+  "id": "27383-020",
   "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/1/947.pdf",
   "source": "chihayaakasaka-village",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/index.html",
   "checked_on": "2026-12-25"
  }
 ]

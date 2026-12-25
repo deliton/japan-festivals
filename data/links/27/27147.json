@@ -1,16 +1,28 @@
 [
  {
   "id": "27147-001",
+  "url": "https://mihara-fes.com/",
+  "source": "other",
+  "events": [],
+  "kind": "organiser",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://mihara-fes.com/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27147-002",
   "url": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_policy",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-002",
+  "id": "27147-003",
   "url": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "source": "sakai-city",
   "events": [
@@ -19,10 +31,24 @@
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kanko/sakai/alacarte/eventcol.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-003",
+  "id": "27147-004",
+  "url": "https://www.city.sakai.lg.jp/kosodate/hughug/wakamono_shien/shidoin/index.html",
+  "source": "sakai-city",
+  "events": [
+   271470005
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/kosodate/hughug/wakamono_shien/shidoin/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27147-005",
   "url": "https://www.city.sakai.lg.jp/kosodate/hughug/wakamono_shien/shidoin/r7report.html",
   "source": "sakai-city",
   "events": [
@@ -31,50 +57,66 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://www.city.sakai.lg.jp/kosodate/hughug/wakamono_shien/shidoin/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-004",
+  "id": "27147-006",
   "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/40023520231221150159239.files/202607.pdf",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-005",
+  "id": "27147-007",
   "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/40023520231221150159239.files/202608.pdf",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-006",
+  "id": "27147-008",
   "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/40023520231221150159239.files/202610.pdf",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-007",
+  "id": "27147-009",
   "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/40023520231221150159239.html",
   "source": "sakai-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-008",
+  "id": "27147-010",
+  "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/index.html",
+  "source": "sakai-city",
+  "events": [],
+  "kind": "local_news",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kohomihara/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27147-011",
   "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2025.html",
   "source": "sakai-city",
   "events": [
@@ -83,10 +125,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-009",
+  "id": "27147-012",
   "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/2026.html",
   "source": "sakai-city",
   "events": [
@@ -98,10 +141,40 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-010",
+  "id": "27147-013",
+  "url": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/index.html",
+  "source": "sakai-city",
+  "events": [
+   271470001,
+   271470002,
+   271470003,
+   271470005
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/mihara/kuseijoho/kuchnoheya/fureai_diary/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27147-014",
+  "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/index.html",
+  "source": "sakai-city",
+  "events": [
+   271470005
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27147-015",
   "url": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/r7_2gatu.files/R7.2_R8hureaimatsuri.pdf",
   "source": "sakai-city",
   "events": [
@@ -110,10 +183,11 @@
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://www.city.sakai.lg.jp/naka/torikumi/chiikitorikumi/index.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-011",
+  "id": "27147-016",
   "url": "https://www.sakai-tcb.or.jp/",
   "source": "sakai-tourism",
   "events": [
@@ -125,16 +199,18 @@
   "kind": "danjiri",
   "dates": "rule",
   "newest_year": null,
+  "index": "https://www.sakai-tcb.or.jp/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27147-012",
+  "id": "27147-017",
   "url": "https://www.sakai.ed.jp/sakai162/weblog/100131148",
   "source": "other",
   "events": [],
   "kind": "other",
   "dates": "year",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

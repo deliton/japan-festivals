@@ -1,6 +1,100 @@
 [
  {
   "id": "27230-001",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272300015,
+   272300016,
+   272300017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-002",
+  "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272300003,
+   272300005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-003",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E7%89%A9%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   272300001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E7%89%A9%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-004",
+  "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E8%88%B9%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   272300018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%A3%90%E8%88%B9%E7%A5%9E%E7%A4%BE_%28%E4%BA%A4%E9%87%8E%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-005",
+  "url": "https://katano-kanko.com/%E7%AC%AC21%E5%9B%9E-%E5%A4%A9%E3%81%AE%E5%B7%9D%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A2026-%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+  "source": "katano-tourism",
+  "events": [
+   272300002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://katano-kanko.com/category/join/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-006",
+  "url": "https://katano-kanko.com/20230729-2/",
+  "source": "katano-tourism",
+  "events": [
+   272300002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://katano-kanko.com/category/join/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-007",
+  "url": "https://katano-kanko.com/category/join/event/",
+  "source": "katano-tourism",
+  "events": [
+   272300002
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://katano-kanko.com/category/join/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-008",
   "url": "https://local-media.heteml.net/?p=68482",
   "source": "localog",
   "events": [
@@ -12,40 +106,72 @@
   "kind": "listing",
   "dates": "both",
   "newest_year": 2025,
+  "index": "https://local-media.heteml.net/?p=68482",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-002",
+  "id": "27230-009",
   "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000047/47489/katakata2023.pdf",
   "source": "hirakata-city",
   "events": [],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-003",
+  "id": "27230-010",
+  "url": "https://www.city.katano.osaka.jp/docs/2018032800084/",
+  "source": "katano-city",
+  "events": [
+   272300001,
+   272300002
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.katano.osaka.jp/docs/2018032800084/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-011",
+  "url": "https://www.city.katano.osaka.jp/docs/2025062300019/file_contents/2025-07-0405.pdf",
+  "source": "katano-city",
+  "events": [
+   272300001,
+   272300002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.katano.osaka.jp/docs/2018032800084/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "27230-012",
   "url": "https://www.city.neyagawa.osaka.jp/material/files/group/20/250202.pdf",
   "source": "neyagawa-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-004",
+  "id": "27230-013",
   "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202307/202307_03_jp.html",
   "source": "other",
   "events": [],
   "kind": "other",
   "dates": "none",
   "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-005",
+  "id": "27230-014",
   "url": "https://www.osakafusyakyo.or.jp/vcenter/about/summerv/pdf/2026/katano.pdf",
   "source": "other",
   "events": [
@@ -54,46 +180,51 @@
   "kind": "organiser",
   "dates": "year",
   "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-006",
+  "id": "27230-015",
   "url": "https://www.pref.osaka.lg.jp/attach/2824/00445548/R4_Katanobushi.pdf",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "preservation",
   "dates": "none",
   "newest_year": 2022,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-007",
+  "id": "27230-016",
   "url": "https://www.pref.osaka.lg.jp/moyo/o120160/000003.html",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
+  "index": "https://katano-kanko.com/category/join/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-008",
+  "id": "27230-017",
   "url": "https://www.pref.osaka.lg.jp/moyo/o120160/000011.html",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
+  "index": "https://katano-kanko.com/category/join/event/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "27230-009",
+  "id": "27230-018",
   "url": "https://www.pref.osaka.lg.jp/o040060/shichoson/dukuri/amanokawatanabata.html",
   "source": "osaka-prefecture",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2007,
+  "index": "https://www.pref.osaka.lg.jp/o040060/shichoson/dukuri/amanokawatanabata.html",
   "checked_on": "2026-12-25"
  }
 ]

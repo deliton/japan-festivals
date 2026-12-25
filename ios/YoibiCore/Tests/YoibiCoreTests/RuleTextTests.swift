@@ -15,6 +15,9 @@ struct RuleTextTests {
         #expect(japanese.warning(Fixture.event(1), rule: rule)?.contains("2年に一度、10月12日に開かれます。") == true)
         rule.length = 3
         #expect(japanese.warning(Fixture.event(1), rule: rule)?.contains("10月12日から3日間開かれます。") == true)
+        rule = DateRule(kind: "nth_weekday", month: 8, nth: 4, weekday: 5, length: 3)
+        rule.everyYears = 2
+        #expect(japanese.warning(Fixture.event(1), rule: rule)?.contains("第4土曜から3日間開かれます。") == true)
         rule = DateRule(kind: "month_only", month: 11)
         rule.everyYears = 2
         #expect(japanese.habit(rule) == "2年に一度、11月")
@@ -67,6 +70,11 @@ struct RuleTextTests {
             Around(
                 first: -1, length: 3, japanese: "8月の第4土曜の1日前から3日間",
                 english: "the 3 days from the day before the fourth Saturday of August"),
+            Around(
+                first: 1, length: 1, japanese: "8月の第4土曜の1日後", english: "the day after the fourth Saturday of August"),
+            Around(
+                first: 2, length: 2, japanese: "8月の第4土曜の2日後から2日間",
+                english: "the 2 days from 2 days after the fourth Saturday of August"),
         ]
         for days in around {
             let rule = DateRule(

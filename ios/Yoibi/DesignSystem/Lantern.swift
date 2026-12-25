@@ -1,5 +1,4 @@
 import SwiftUI
-import YoibiCore
 
 struct Lantern: View {
     enum Look {

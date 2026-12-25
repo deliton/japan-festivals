@@ -24,10 +24,9 @@ public enum FeedItem: Identifiable, Hashable, Sendable {
 
 public struct EventFeed: Sendable {
     public let items: [FeedItem]
-    public let total: Int
     public let isQuietWeek: Bool
 
-    public static let empty = EventFeed(items: [], total: 0, isQuietWeek: false)
+    public static let empty = EventFeed(items: [], isQuietWeek: false)
     static let shownPerDay = 3
     static let firstAdvert = 6
     static let advertGap = 12
@@ -42,7 +41,6 @@ public struct EventFeed: Sendable {
         let folded = sort == .distance || isSingleDay ? sorted.map(FeedItem.event) : fold(sorted, today: today)
         return EventFeed(
             items: withAdverts(folded),
-            total: ranked.count,
             isQuietWeek: filter.isDefault && !places.isEmpty && isQuiet(ranked, today: today)
         )
     }

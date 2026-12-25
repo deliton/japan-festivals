@@ -73,7 +73,7 @@ struct ReportPhotoSheet: View {
     }
 
     private func deliver(_ reason: PhotoReport) async {
-        step = await SharingStep.after { try await model.sharing.report(photo.id, reason: reason) }
+        step = await SharingStep.after { try await model.sharing.report(photo: photo.id, reason: reason) }
     }
 }
 

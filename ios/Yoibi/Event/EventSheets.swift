@@ -28,7 +28,7 @@ struct DateBasisSheet: View {
             AlternativeRow(detail: detail, text: text)
             if !detail.past.isEmpty {
                 PageSection(title: language("過去の開催日", "Past dates") + event.type.mainDayNote(language)) {
-                    PastDateRows(past: detail.past, today: model.today)
+                    PastDateRows(past: detail.past)
                 }
             }
             PageSection(title: language("出典", "Sources")) {

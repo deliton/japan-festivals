@@ -2,9 +2,9 @@ import Foundation
 
 extension EventDatabase {
     static let summary = """
-        SELECT occurrence.id, event.id, event.name_ja, event.name_en, title_ja, title_en, highlight_ja, type,
+        SELECT occurrence.id, event.id, event.name_ja, event.name_en, title_ja, title_en, type,
           has_fireworks, category, scale, motif, is_platinum, year, start_date, end_date, occurrence.month, state,
-          place.id, place.name_ja, place.name_en, place.name_reading, place.kind, address_ja, town_en,
+          place.name_ja, place.name_en, place.name_reading, place.kind, address_ja, town_en,
           municipality.name_ja, municipality.name_en, prefecture_ja, prefecture_en, lat, lon,
           position_precision, town_ja, official_url
         FROM occurrence
@@ -32,29 +32,29 @@ extension EventDatabase {
     static func summary(from row: SQLiteRow, photos: [Int: CardPhoto]) -> EventSummary {
         EventSummary(
             id: row.integer(0), eventID: row.integer(1), nameJa: row.text(2), nameEn: row.optionalText(3),
-            titleJa: row.optionalText(4), titleEn: row.optionalText(5), highlightJa: row.optionalText(6),
-            type: EventType(rawValue: row.text(7)) ?? .matsuri, hasFireworks: row.integer(8) == 1,
-            category: row.text(9), scale: EventScale(rawValue: row.text(10)) ?? .neighbourhood,
-            motif: Motif(rawValue: row.text(11)) ?? .general, isPlatinum: row.integer(12) == 1,
-            place: place(from: row), year: row.integer(13), start: row.optionalText(14).flatMap { Day($0) },
-            end: row.optionalText(15).flatMap { Day($0) }, month: row.optionalInteger(16),
-            state: DateState(rawValue: row.text(17)) ?? .uncertain, photo: photos[row.integer(1)],
-            officialURL: row.optionalText(33).flatMap { URL(string: $0) }
+            titleJa: row.optionalText(4), titleEn: row.optionalText(5),
+            type: EventType(rawValue: row.text(6)) ?? .matsuri, hasFireworks: row.integer(7) == 1,
+            category: row.text(8), scale: EventScale(rawValue: row.text(9)) ?? .neighbourhood,
+            motif: Motif(rawValue: row.text(10)) ?? .general, isPlatinum: row.integer(11) == 1,
+            place: place(from: row), year: row.integer(12), start: row.optionalText(13).flatMap { Day($0) },
+            end: row.optionalText(14).flatMap { Day($0) }, month: row.optionalInteger(15),
+            state: DateState(rawValue: row.text(16)) ?? .uncertain, photo: photos[row.integer(1)],
+            officialURL: row.optionalText(31).flatMap { URL(string: $0) }
         )
     }
 
     static func place(from row: SQLiteRow) -> EventPlace {
         var coordinate: Coordinate?
-        if let latitude = row.optionalReal(29), let longitude = row.optionalReal(30) {
+        if let latitude = row.optionalReal(27), let longitude = row.optionalReal(28) {
             coordinate = Coordinate(latitude: latitude, longitude: longitude)
         }
         return EventPlace(
-            id: row.integer(18), nameJa: row.text(19), nameEn: row.optionalText(20), reading: row.optionalText(21),
-            kind: PlaceKind(rawValue: row.text(22)) ?? .venue, addressJa: row.optionalText(23),
-            townJa: row.optionalText(32), townEn: row.optionalText(24), cityJa: row.text(25), cityEn: row.text(26),
-            prefectureJa: row.text(27),
-            prefectureEn: row.text(28), coordinate: coordinate,
-            precision: PositionPrecision(rawValue: row.text(31)) ?? .unknown
+            nameJa: row.text(17), nameEn: row.optionalText(18), reading: row.optionalText(19),
+            kind: PlaceKind(rawValue: row.text(20)) ?? .venue, addressJa: row.optionalText(21),
+            townJa: row.optionalText(30), townEn: row.optionalText(22), cityJa: row.text(23), cityEn: row.text(24),
+            prefectureJa: row.text(25),
+            prefectureEn: row.text(26), coordinate: coordinate,
+            precision: PositionPrecision(rawValue: row.text(29)) ?? .unknown
         )
     }
 

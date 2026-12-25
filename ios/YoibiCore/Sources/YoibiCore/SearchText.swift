@@ -1,7 +1,7 @@
 import Foundation
 
-public enum SearchText {
-    public static func fold(_ text: String) -> String {
+enum SearchText {
+    static func fold(_ text: String) -> String {
         let compatible = text.precomposedStringWithCompatibilityMapping.lowercased()
         var hiragana = String.UnicodeScalarView()
         for scalar in compatible.unicodeScalars {
@@ -19,18 +19,12 @@ public enum SearchText {
         return String(kept).precomposedStringWithCanonicalMapping
     }
 
-    public static func tokens(_ text: String?) -> [String] {
+    static func tokens(_ text: String?) -> [String] {
         runs(in: fold(text ?? "")).flatMap { run in run.isLatin ? [run.text] : pairs(run.text) }
     }
 
-    public static func indexed(_ texts: [String?]) -> String {
+    static func indexed(_ texts: [String?]) -> String {
         texts.flatMap { tokens($0) }.joined(separator: " ")
-    }
-
-    public static func matchExpression(_ query: String) -> String? {
-        let found = runs(in: fold(query))
-        guard !found.isEmpty else { return nil }
-        return found.prefix(8).map(expression).joined(separator: " AND ")
     }
 
     private struct Run {
@@ -42,12 +36,6 @@ public enum SearchText {
         case latin
         case japanese
         case other
-    }
-
-    private static func expression(_ run: Run) -> String {
-        guard !run.isLatin else { return "\"\(run.text)\"*" }
-        let cut = pairs(run.text)
-        return cut.count == 1 ? "\"\(cut[0])\"*" : "\"\(cut.dropLast().joined(separator: " "))\""
     }
 
     private static func pairs(_ run: String) -> [String] {

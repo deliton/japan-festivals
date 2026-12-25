@@ -9,11 +9,11 @@ export const revalidate = 3600;
 
 interface Address {
   lang: string;
-  id: string;
+  slug: string;
 }
 
-export function generateImageMetadata({ params: { lang, id } }: { params: Address }) {
-  const detail = isLang(lang) ? loadEvent(id) : null;
+export function generateImageMetadata({ params: { lang, slug } }: { params: Address }) {
+  const detail = isLang(lang) ? loadEvent(slug) : null;
   if (!isLang(lang) || !detail) return [];
   const { event } = detail;
   const version = [event.state, event.start_date ?? event.month ?? event.year, event.end_date]
@@ -23,8 +23,8 @@ export function generateImageMetadata({ params: { lang, id } }: { params: Addres
 }
 
 export default async function Image({ params }: { params: Promise<Address> }) {
-  const { lang, id } = await params;
-  const detail = isLang(lang) ? loadEvent(id) : null;
+  const { lang, slug } = await params;
+  const detail = isLang(lang) ? loadEvent(slug) : null;
   if (!isLang(lang) || !detail) notFound();
   return eventShare(detail.event, lang);
 }

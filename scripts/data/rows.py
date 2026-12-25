@@ -92,6 +92,8 @@ def event_row(event: dict) -> dict:
         "is_platinum": int(len(event.get("platinum", [])) >= 2),
         "official_url": event.get("official_url"),
         "wikidata_id": event.get("wikidata"),
+        "slug_ja": event["address"]["ja"],
+        "slug_en": event["address"]["en"],
     }
 
 
@@ -184,6 +186,7 @@ def source_row(item: dict) -> dict:
 
 def child_rows(event: dict) -> dict[str, list[dict]]:
     return {
+        "old_address": numbered_rows(event, event["address"]["old"], lambda slug: {"slug": slug}),
         "event_text": [text_row(event, index, text) for index, text in enumerate(event.get("texts", []))],
         "event_fact": numbered_rows(event, event.get("facts", []), fact_row),
         "occurrence": occurrence_rows(event),

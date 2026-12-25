@@ -19,7 +19,7 @@ class DeltaStepTests(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.folder = Path(folder.name)
 
-    def step(self, old: str, new: str, schema: int = 2) -> Path:
+    def step(self, old: str, new: str, schema: int = build_db.SCHEMA_VERSION) -> Path:
         change = {"format": delta.FORMAT, "schema_version": schema, "from": old, "to": new}
         path = self.folder / f"delta-{old}-{new}.json.gz"
         path.write_bytes(delta.pack(json.dumps(change).encode()))
@@ -27,7 +27,7 @@ class DeltaStepTests(unittest.TestCase):
 
     def found(self, target: str, *steps: tuple) -> set[tuple[str, str]]:
         files = [self.step(*step) for step in steps]
-        return {(step["from"], step["to"]) for step in delta.steps_to(files, target, 2)}
+        return {(step["from"], step["to"]) for step in delta.steps_to(files, target, build_db.SCHEMA_VERSION)}
 
     def test_every_state_that_can_reach_the_published_one_has_a_way(self):
         steps = (("c", "d"), ("b", "c"), ("x", "c"), ("a", "b"), ("p", "q"), ("z", "a", 1))

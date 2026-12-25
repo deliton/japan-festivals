@@ -2,6 +2,7 @@ import { thumb } from "./thumb";
 import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { eventName, placeText, TYPE_LABEL } from "@/lib/text";
+import { eventPath } from "@/lib/site";
 import { Cover } from "./cover";
 import { Distance } from "./distance";
 import styles from "./event-card.module.css";
@@ -86,7 +87,7 @@ function CardReason({ event, lang }: { event: CardEvent; lang: Lang }) {
 export function EventCard({ event, lang, today, origins = [], withReason = false }: Props) {
   const origin = typeof event.near_index === "number" ? origins[event.near_index] : undefined;
   return (
-    <Link href={`/${lang}/events/${event.id}`} className={styles.card} prefetch={false}>
+    <Link href={eventPath(event, lang)} className={styles.card} prefetch={false}>
       <div className={styles.body}>
         <Picture event={event} lang={lang} />
         <div className={styles.text}>

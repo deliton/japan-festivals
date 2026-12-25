@@ -11,6 +11,7 @@ The source of truth is a readable JSON file per municipality, in `data/`. The SQ
 | | What | Kept in git |
 | --- | --- | --- |
 | `data/catalog/28/28106.json` | Places and festivals of one municipality | yes |
+| `data/addresses/` | The address of each festival's page, by municipality | yes |
 | `data/media/` | Photos (links and licences) and texts, by municipality | yes |
 | `db/yoibi.sqlite` | The database that the site reads and the app ships with | no, built |
 | `public/data/` | Manifest, whole database and deltas, for the app to download | no, built |
@@ -33,6 +34,7 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run data:build` | Builds the database and the files for the app. `dev`, `build` and `test` run it first |
+| `python3 scripts/data/addresses.py` | Gives an address to every festival that has none. Run it after adding festivals |
 | `npm test` | Unit tests for queries, search, texts and updates, on the fixed festivals of `tests/sample`, and a check of what every page of the current data says |
 | `npm run test:http` | Builds the site, starts it and tests pages and API over HTTP |
 | `npm run test:data` | Python tests for rules, catalogue, database and update files |
@@ -94,6 +96,12 @@ A wrong, unknown or repeated parameter answers 400 with `{"error": {"code", "par
 
 The code does not count requests: each function instance would only see its own share. At launch, one rate limit rule in the hosting firewall covers `/api/`.
 
+## Addresses of the pages
+
+`/ja/events/海神社-盆踊り-神戸市垂水区` and `/en/events/watatsumi-shrine-bon-dance-tarumi-kobe`: the name of the festival, then the town, in the language of the page. An English page says "Reading not verified" beside a name that nobody checked, and an address cannot say that, so there it keeps the name of the place in Japanese. Festivals that would share an address get the place, then the street, then a number.
+
+An address is stored in `data/addresses/`, not worked out from the name, so correcting a name leaves it alone. `python3 scripts/data/addresses.py --rename 1012` makes a new one and keeps the former in `old`, only ever adding to that list. The number of a festival, an old address and the address of the other language answer with a permanent redirect to the current one. In the code, write links with `eventPath` from `src/lib/site.ts`.
+
 ## Date states
 
 `confirmed` means the organiser published it. `expected` means a rule or past years give it. `uncertain` means only a registry has it, or past years disagree. `month_only` never shows a day. `cancelled` stays visible. The site always prints the state, and only `confirmed` and `cancelled` dates are given to search engines as event data. Pages that rest only on a registry are kept out of search engines.
@@ -120,7 +128,7 @@ No image file is in this repository: the pages load them from Wikimedia Commons.
 2. **Reading.** Only pages listed in the festival's `sources` or in `data/links/`, and never one of a source marked `not_allowed`. The reader follows robots.txt and asks each site at most once a second. A page with an open licence is kept between runs, so an unchanged one is not downloaded again. No copy is kept of a `facts_only` page: a run takes only the date from it.
 3. **Finding the date.** The festival's name has to stand on one line of the page by itself, not inside a longer name. A row of a table and an item of a list count alone, unless they say 名称 and the next ones say 日時; under a heading the reader goes as far as the next heading, and a line that says 日時 or 開催日 wins over other dates. The year must be written, or proved by the weekday together with the year in the page's headings or its date of update. One date is an answer. Two, or a leftover day, are a question. A date whose year nothing proves is only listed in the report.
 4. **Changing.** Only an official source (`"official": true` in `data/sources.json`) changes a date. A date announced as we expected becomes `confirmed`. A new date, or a cancellation said right after or before the name, is written too, but the pull request is then a draft that asks a person to open the page and compare: a program can take the date of something else for the festival's. When a festival is over, its next edition is added from its rule, as `expected` or `uncertain`, never as confirmed.
-5. **Doubt goes to a person.** Any other word about a cancellation, a postponement or a change, wherever it stands on the page, is a question, except when it only says what happens in bad weather, names only years long gone, or stands in a row or an item with the date or the cells of another festival. The words are a fixed list, and a notice inside a picture is not seen. So are pages that disagree, a date that is over, more than 45 days away, or of another edition, a different number of days, and a date other than ours on a page that also gives ours. Questions are listed and not applied. To answer one, or to refuse a change, correct the festival, or only set `checked_on` to the day you looked: it does not come back until the page's date or notice changes.
+5. **Doubt goes to a person.** Any other word about a cancellation, a postponement or a change, wherever it stands on the page, is a question, except when it only says what happens in bad weather, names only years long gone, is about refunds, tickets or applications, marks another festival by name as 休止中 (with the part of the page under that name), or stands in a row or an item with the date or the cells of another festival. The words are a fixed list, and a notice inside a picture is not seen. So are pages that disagree, a date that is over, more than 45 days away, or of another edition, a different number of days, and a date other than ours on a page that also gives ours. Questions are listed and not applied. To answer one, or to refuse a change, correct the festival, or only set `checked_on` to the day you looked: it does not come back until the page's date or notice changes.
 6. **Stops.** Many unreadable pages, many moved dates, many cancellations, the same new date for several festivals of one page, or festivals that disappear make the run fail, and the pull request is a draft. A run with questions and no change to propose fails too, because a passing run tells nobody.
 
 The result is one pull request, renewed by each run until somebody merges it, and closed when a run that read every page finds nothing to change. A run that missed a page leaves it as it is when it has nothing new, and otherwise renews it with what the other pages say. What the missed page said comes back once it can be read. It lists every change with the page it came from, what is left for a person and which pages failed. Nothing merges by itself, so look at the page behind a change before you merge. GitHub holds the checks of a pull request opened by a workflow until somebody with write access presses "Approve workflows to run".

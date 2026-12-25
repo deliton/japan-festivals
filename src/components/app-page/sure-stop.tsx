@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { BASIS_TEXT, eventName, warningText } from "@/lib/text";
 import type { EventSummary, Rule } from "@/lib/types";
+import { eventPath } from "@/lib/site";
 import { StateBadge } from "../event/state-badge";
 import styles from "./app-page.module.css";
 import { bigDate } from "./big-date";
@@ -19,7 +20,7 @@ function DateSlip({ event, rule, lang }: StateExample & { lang: Lang }) {
     <li className={styles.slip}>
       <span className={styles.date}>{bigDate(event, lang)}</span>
       <StateBadge state={event.state} lang={lang} />
-      <Link href={`/${lang}/events/${event.id}`} prefetch={false}>
+      <Link href={eventPath(event, lang)} prefetch={false}>
         {eventName(event, lang)}
       </Link>
       <p>{warningText(event, rule, lang) ?? (basis && `${APP[lang].sure.basis}${basis}`)}</p>

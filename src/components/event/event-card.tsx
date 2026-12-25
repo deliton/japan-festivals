@@ -26,7 +26,7 @@ interface Props {
 const WORDS = {
   ja: {
     illustration: "イラスト",
-    place: "会場の写真",
+    place: "会場",
     visitor: "みんなの写真",
     organiser: "主催者提供",
     famous: "全国的に有名",

@@ -99,7 +99,7 @@ class FestivalTests(unittest.TestCase):
             {"name_ja": ["秋祭り。神輿が出る"]},
             {"official_url": "獅子舞は10時から"},
             {"occurrences": [{"year": 2027, "start": "2027-10-10T10:00"}]},
-            {"title_en": "The procession leaves the shrine and goes around the whole town until night"},
+            {"title_en": "The procession leaves the shrine and goes around the whole town until late at night"},
             {"basis": "the priest said so"},
             {"occurrences": [{"year": 2027, "note": "10:00"}]},
             {"past": [{"year": 2026, "state": "held in the rain"}]},

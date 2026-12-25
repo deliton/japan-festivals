@@ -28,7 +28,9 @@ const WORDS = {
   en: { illustration: "Illustration", place: "The place", visitor: "Visitor photo", organiser: "Organiser", famous: "Famous nationwide" },
 } as const;
 
-function Picture({ event, lang }: { event: CardEvent; lang: Lang }) {
+type Pictured = Pick<CardEvent, "id" | "motif" | "type" | "is_platinum" | "image_url" | "image_kind">;
+
+export function Picture({ event, lang }: { event: Pictured; lang: Lang }) {
   const kind = event.image_url ? (event.image_kind ?? "illustration") : "illustration";
   return (
     <div className={event.is_platinum ? styles.pictureLarge : styles.picture}>

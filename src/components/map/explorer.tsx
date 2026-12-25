@@ -1,0 +1,141 @@
+"use client";
+
+import Link from "next/link";
+import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
+import type { Lang } from "@/lib/dates";
+import { usePlaces } from "../places/store";
+import ui from "../ui/ui.module.css";
+import { ChosenCard } from "./chosen-card";
+import { MAP } from "./copy";
+import type { MapEngine } from "./engine";
+import styles from "./explorer.module.css";
+import { MapFrame } from "./map-frame";
+import { Markers } from "./marker-layer";
+import { chosenMarker, type MarkerData } from "./markers";
+import { type MapQuery, searchOf, type Trial } from "./period";
+import { type MapEvent, type MapPoint, ROWS } from "./points";
+import { type Listing, Results } from "./results";
+import { useMap } from "./use-map";
+import { type Box, inBox } from "./view";
+
+const NOBODY: readonly MapPoint[] = [];
+
+function useChosen(search: string, engine: MapEngine | null, points: readonly MapPoint[]) {
+  const [state, setState] = useState({ search, chosen: NOBODY });
+  const chosen = state.search === search ? state.chosen : NOBODY;
+  const choose = useCallback((next: readonly MapPoint[]) => setState({ search, chosen: next }), [search]);
+  const press = useCallback(
+    (marker: MarkerData) => {
+      if (marker.kind === "cluster" && engine?.open(marker)) return;
+      choose(points.filter((point) => inBox(marker.box, point)));
+      engine?.uncover(marker);
+    },
+    [engine, points, choose],
+  );
+  useEffect(() => {
+    const data = chosenMarker(chosen);
+    engine?.fix("chosen", data && { lon: data.lon, lat: data.lat, data });
+  }, [engine, chosen]);
+  return { chosen, choose, press };
+}
+
+function listInside(area: Box | null, points: readonly MapPoint[] | null, title: string): Listing | null {
+  if (!area || !points) return null;
+  const inside = points.filter((point) => inBox(area, point));
+  return { title, events: inside.slice(0, ROWS), total: inside.length };
+}
+
+function NothingInView({ lang, onWiden }: { lang: Lang; onWiden: () => void }) {
+  return (
+    <>
+      <p>{MAP[lang].nothingInView}</p>
+      <button type="button" className={ui.secondary} onClick={onWiden}>
+        {MAP[lang].widen}
+      </button>
+    </>
+  );
+}
+
+function NothingListed({ lang, query }: { lang: Lang; query: MapQuery }) {
+  const words = MAP[lang];
+  return (
+    <>
+      <p>{words.nothing[query.period]}</p>
+      {query.period !== "all" && (
+        <Link href={`/${lang}/map${searchOf({ ...query, period: "all" })}`}>{words.everything}</Link>
+      )}
+    </>
+  );
+}
+
+interface Props {
+  lang: Lang;
+  query: MapQuery;
+  events: readonly MapEvent[];
+  total: number;
+  unmapped: number;
+  trial?: Trial;
+  art: ReactNode;
+  children: ReactNode;
+}
+
+function useExplorer({ lang, query, trial }: Pick<Props, "lang" | "query" | "trial">) {
+  const search = searchOf(query);
+  const frame = useRef<HTMLDivElement>(null);
+  const places = usePlaces();
+  const { clearArea, retry, ...map } = useMap({ lang, search, places, trial });
+  const { engine } = map;
+  const points = map.points ?? NOBODY;
+  const { chosen, choose, press } = useChosen(search, engine, points);
+  const holdFocus = () => frame.current?.focus({ preventScroll: true });
+  return {
+    ...map,
+    frame,
+    places,
+    points,
+    chosen,
+    press,
+    inside: listInside(map.area, map.points, MAP[lang].inView),
+    close: () => {
+      if (chosen.length > 0) holdFocus();
+      choose(NOBODY);
+    },
+    tryAgain: () => {
+      holdFocus();
+      retry();
+    },
+    show: (point: MapPoint) => {
+      choose([point]);
+      engine?.goTo(point);
+      frame.current?.scrollIntoView({ block: "nearest" });
+    },
+    widen: () => {
+      engine?.showAll();
+      clearArea();
+    },
+  };
+}
+
+export function MapExplorer({ lang, query, events, total, unmapped, trial, art, children }: Props) {
+  const map = useExplorer({ lang, query, trial });
+  const { frame, container, status, engine, places, chosen, inside } = map;
+  return (
+    <div className={styles.layout}>
+      <div className={styles.head}>{children}</div>
+      <MapFrame {...{ lang, frame, container, status, engine, art }} onClose={map.close} onRetry={map.tryAgain}>
+        <Markers markers={map.markers} points={map.points} chosen={chosen[0]} lang={lang} onPress={map.press} />
+        <ChosenCard events={chosen} lang={lang} places={places} onClose={map.close} />
+      </MapFrame>
+      <Results
+        listing={inside ?? { title: MAP[lang].listOf[query.period], events, total }}
+        lang={lang}
+        places={places}
+        ready={engine !== null}
+        chosen={chosen}
+        onShow={map.show}
+        unmapped={inside ? 0 : unmapped}
+        empty={inside ? <NothingInView lang={lang} onWiden={map.widen} /> : <NothingListed lang={lang} query={query} />}
+      />
+    </div>
+  );
+}

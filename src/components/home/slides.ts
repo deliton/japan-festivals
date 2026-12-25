@@ -19,6 +19,7 @@ export interface Slide {
   when: string;
   kick: string;
   parts: DateParts;
+  short: DateParts;
   state: State;
   at: { lat: number; lon: number } | null;
   image: Pictured;
@@ -39,6 +40,7 @@ export function slideOf({ name, image, event }: Shown, lang: Lang, today: string
     when: shortWhen(event, lang, today),
     kick: soon ? `${kind} · ${soon}` : kind,
     parts: dateParts(event, lang),
+    short: dateParts({ ...event, state: "expected" }, lang),
     state: event.state,
     at: event.lat === null || event.lon === null ? null : { lat: event.lat, lon: event.lon },
     image: { url, width, height },

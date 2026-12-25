@@ -70,7 +70,7 @@ function Rail({ lang, slides, turns: { active, playing, waiting, choose, toggle,
   return (
     <div className={styles.rail} {...hold}>
       <ol data-playing={waiting} aria-label={HOME[lang].choose}>
-        {slides.map(({ key, parts, title, when, state }, index) => (
+        {slides.map(({ key, short, title, when, state }, index) => (
           <li key={key}>
             <button
               type="button"
@@ -79,7 +79,7 @@ function Rail({ lang, slides, turns: { active, playing, waiting, choose, toggle,
               aria-label={[title, when, STATE_LABEL[state][lang]].join(lang === "ja" ? "、" : ", ")}
             >
               <span className={styles.short}>
-                <BigDate parts={parts} />
+                <BigDate parts={short} />
                 <Icon name={state} size={16} weight={2} />
               </span>
               <span>{title}</span>

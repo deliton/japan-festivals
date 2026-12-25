@@ -1,31 +1,17 @@
 Filtering the log data using "composedMessage BEGINSWITH "METER ""
 Timestamp               Ty Process[PID:TID]
-2026-12-25 12:03:21.617 Df Tour-Runner[18980:e0b9] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
-2026-12-25 12:03:23.687 Df Yoibi[18995:e182] (Foundation) METER art 0.0 ms
-2026-12-25 12:03:43.006 Df Yoibi[18995:e182] (Foundation) METER drawing median 1.04 ms p95 1.94 ms worst 3.22 ms
-2026-12-25 12:03:43.386 Df Yoibi[18995:e182] (Foundation) METER frames median 57.6 ms p95 177.0 ms worst 739.9 ms
-2026-12-25 12:03:50.068 Df Tour-Runner[18980:e0b9] (Foundation) METER location answered or gave up
-2026-12-25 12:03:55.861 Df Yoibi[18995:e182] (Foundation) METER drawing median 0.47 ms p95 1.28 ms worst 5.03 ms
-2026-12-25 12:03:56.064 Df Yoibi[18995:e182] (Foundation) METER frames median 46.6 ms p95 113.5 ms worst 183.2 ms
-2026-12-25 12:04:04.313 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 20.8 ms worst 516.1 ms
-2026-12-25 12:04:15.201 Df Yoibi[18995:e182] (Foundation) METER frames median 29.1 ms p95 107.1 ms worst 894.8 ms
-2026-12-25 12:04:20.669 Df Yoibi[18995:e182] (Foundation) METER drawing median 0.49 ms p95 1.02 ms worst 1.71 ms
-2026-12-25 12:04:24.506 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 116.3 ms worst 459.9 ms
-2026-12-25 12:04:28.646 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 64.8 ms
-2026-12-25 12:04:34.797 Df Yoibi[18995:e182] (Foundation) METER drawing median 0.51 ms p95 1.00 ms worst 6.37 ms
-2026-12-25 12:04:35.211 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 49.5 ms worst 394.1 ms
-2026-12-25 12:04:45.833 Df Yoibi[18995:e182] (Foundation) METER frames median 17.7 ms p95 125.3 ms worst 1597.9 ms
-2026-12-25 12:04:49.836 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:04:53.857 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 45.9 ms
-2026-12-25 12:04:57.873 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:01.875 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:05.878 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:09.879 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:13.881 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:17.884 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:21.885 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:25.887 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:29.967 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 67.9 ms
-2026-12-25 12:05:33.959 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:37.963 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
-2026-12-25 12:05:41.963 Df Yoibi[18995:e182] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 16.7 ms
+2026-12-25 14:06:15.367 Df Tour-Runner[11687:9f4d] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 14:06:19.020 Df Yoibi[12194:a1fc] (Foundation) METER art 0.0 ms
+2026-12-25 14:06:34.038 Df Yoibi[12194:a1fc] (Foundation) METER drawing median 1.02 ms p95 1.97 ms worst 10.43 ms
+2026-12-25 14:06:34.170 Df Yoibi[12194:a1fc] (Foundation) METER frames median 49.7 ms p95 97.8 ms worst 285.6 ms
+2026-12-25 14:06:44.342 Df Yoibi[12194:a1fc] (Foundation) METER drawing median 0.57 ms p95 1.54 ms worst 2.93 ms
+2026-12-25 14:06:44.737 Df Yoibi[12194:a1fc] (Foundation) METER frames median 39.9 ms p95 99.5 ms worst 483.0 ms
+2026-12-25 14:06:45.572 Df Tour-Runner[11687:9f4d] (Foundation) METER location answered or gave up
+2026-12-25 14:06:56.450 Df Yoibi[12194:a1fc] (Foundation) METER frames median 21.2 ms p95 113.5 ms worst 1998.8 ms
+2026-12-25 14:07:00.783 Df Yoibi[12194:a1fc] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 187.9 ms
+2026-12-25 14:07:09.671 Df Yoibi[12194:a1fc] (Foundation) METER drawing median 0.48 ms p95 1.25 ms worst 2.28 ms
+2026-12-25 14:07:16.960 Df Yoibi[12194:a1fc] (Foundation) METER frames median 49.5 ms p95 136.8 ms worst 1649.5 ms
+2026-12-25 14:07:21.860 Df Yoibi[12194:a1fc] (Foundation) METER frames median 16.7 ms p95 18.0 ms worst 485.2 ms
+2026-12-25 14:07:29.794 Df Yoibi[12194:a1fc] (Foundation) METER drawing median 0.43 ms p95 1.13 ms worst 24.40 ms
+2026-12-25 14:07:32.199 Df Yoibi[12194:a1fc] (Foundation) METER frames median 16.7 ms p95 110.4 ms worst 1857.9 ms
+2026-12-25 14:07:36.318 Df Yoibi[12194:a1fc] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 75.3 ms

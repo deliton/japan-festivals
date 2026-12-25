@@ -1,154 +1,153 @@
 Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=163A4DF8-9462-4F09-AD8F-E74771FB4FAE -derivedDataPath build/tour -only-testing Tour/Tour/testFull
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=689215F5-4C04-4B00-8032-650E14C0660A -derivedDataPath build/tour -only-testing Tour/Tour/testFull
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:163A4DF8-9462-4F09-AD8F-E74771FB4FAE, OS:26.5, name:yoibi-tour }
-{ platform:iOS Simulator, arch:x86_64, id:163A4DF8-9462-4F09-AD8F-E74771FB4FAE, OS:26.5, name:yoibi-tour }
-2026-12-25 12:03:18.664989+0000 Tour-Runner[18980:57529] [Default] Running tests...
+{ platform:iOS Simulator, arch:arm64, id:689215F5-4C04-4B00-8032-650E14C0660A, OS:26.5, name:yoibi-tour }
+{ platform:iOS Simulator, arch:x86_64, id:689215F5-4C04-4B00-8032-650E14C0660A, OS:26.5, name:yoibi-tour }
+2026-12-25 14:06:13.200838+0000 Tour-Runner[11687:40781] [Default] Running tests...
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 12:03:21.616.
-Test Suite 'Tour.xctest' started at 2026-12-25 12:03:21.617.
-Test Suite 'Tour' started at 2026-12-25 12:03:21.617.
+Test Suite 'Selected tests' started at 2026-12-25 14:06:15.366.
+Test Suite 'Tour.xctest' started at 2026-12-25 14:06:15.367.
+Test Suite 'Tour' started at 2026-12-25 14:06:15.367.
     t =      nans Suite Set Up
-2026-12-25 12:03:21.617271+0000 Tour-Runner[18980:57529] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 14:06:15.367756+0000 Tour-Runner[11687:40781] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
 Test Case '-[Tour.Tour testFull]' started.
-    t =     0.00s Start Test at 2026-12-25 12:03:21.619
-    t =     0.08s Set Up
-    t =     0.09s Open com.delitonjunior.Yoibi
-    t =     0.09s     Launch com.delitonjunior.Yoibi
-    t =     1.29s         Setting up automation session
-objc[18980]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107084310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106048398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-    t =    13.62s Tap Application 'com.delitonjunior.Yoibi'[0.30, 0.20]
-    t =    13.63s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    13.99s     Check for interrupting elements affecting "よいび" Application
-    t =    14.16s     Synthesize event
-    t =    14.22s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    14.32s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    14.58s         Find the Application 'com.delitonjunior.Yoibi'
-    t =    18.04s Waiting 12.0s for "はじめる" Button to exist
-    t =    19.08s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
-    t =    19.08s         Checking existence of `"はじめる" Button`
-    t =    19.14s Tap "はじめる" Button[0.50, 0.50]
-    t =    19.15s     Find the "はじめる" Button
-    t =    19.17s     Check for interrupting elements affecting "はじめる" Button
-    t =    19.35s     Synthesize event
-    t =    19.41s         Find the "はじめる" Button
-    t =    19.52s         Find the "はじめる" Button
-    t =    19.66s         Find the "はじめる" Button
-    t =    24.20s Waiting 12.0s for "現在地を使う" Button to exist
-    t =    25.26s     Checking `Expect predicate `existsNoRetry == 1` for object "現在地を使う" Button`
-    t =    25.26s         Checking existence of `"現在地を使う" Button`
-    t =    25.33s Tap "現在地を使う" Button[0.50, 0.50]
-    t =    25.33s     Find the "現在地を使う" Button
-    t =    25.38s     Check for interrupting elements affecting "現在地を使う" Button
-    t =    25.50s     Synthesize event
-    t =    25.50s         Find the "現在地を使う" Button
-    t =    25.63s         Find the "現在地を使う" Button
-    t =    25.70s         Find the "現在地を使う" Button
-    t =    27.24s Waiting 16.0s for "現在地を確認しています" Button to not exist
-    t =    28.30s     Checking `Expect predicate `existsNoRetry == 0` for object "現在地を確認しています" Button`
-    t =    28.31s         Checking existence of `"現在地を確認しています" Button`
-2026-12-25 12:03:50.068464+0000 Tour-Runner[18980:57529] METER location answered or gave up
-    t =    32.46s Waiting 12.0s for "place-2" Button to exist
-    t =    33.47s     Checking `Expect predicate `existsNoRetry == 1` for object "place-2" Button`
-    t =    33.47s         Checking existence of `"place-2" Button`
-    t =    33.56s Tap "place-2" Button[0.50, 0.50]
-    t =    33.57s     Find the "place-2" Button
-    t =    33.65s     Check for interrupting elements affecting "place-2" Button
-    t =    33.90s     Synthesize event
-    t =    33.91s         Find the "place-2" Button
-    t =    34.02s         Find the "place-2" Button
-    t =    34.19s         Find the "place-2" Button
-    t =    35.86s Type '三ノ宮駅' into Application 'com.delitonjunior.Yoibi'
-    t =    35.86s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    37.87s     Check for interrupting elements affecting "よいび" Application
-    t =    38.51s     Synthesize event
-    t =    38.52s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    42.86s Waiting 10.0s for Button (First Match) to exist
-    t =    43.90s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    43.90s         Checking existence of `Button (First Match)`
-    t =    43.94s Tap Button (First Match)[0.30, 0.50]
-    t =    43.94s     Find the Button (First Match)
-    t =    44.04s     Check for interrupting elements affecting "三ノ宮駅、兵庫県神戸市" Button
-    t =    44.15s     Synthesize event
-    t =    44.15s         Find the "三ノ宮駅、兵庫県神戸市" Button
-    t =    44.23s         Find the "三ノ宮駅、兵庫県神戸市" Button
-    t =    44.30s         Find the "三ノ宮駅、兵庫県神戸市" Button
-    t =    48.28s Waiting 12.0s for "場所2の名前を変更" Button to exist
-    t =    49.33s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
-    t =    49.34s         Checking existence of `"場所2の名前を変更" Button`
-    t =    49.41s Tap "場所2の名前を変更" Button[0.50, 0.50]
-    t =    49.41s     Find the "場所2の名前を変更" Button
-    t =    49.46s     Check for interrupting elements affecting "場所2の名前を変更" Button
-    t =    49.57s     Synthesize event
-    t =    49.58s         Find the "場所2の名前を変更" Button
-    t =    49.68s         Find the "場所2の名前を変更" Button
-    t =    49.74s         Find the "場所2の名前を変更" Button
-    t =    51.71s Type '職場' into Application 'com.delitonjunior.Yoibi'
-    t =    51.71s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    51.92s     Check for interrupting elements affecting "よいび" Application
-    t =    52.25s     Synthesize event
-    t =    52.28s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    53.24s Waiting 12.0s for "保存" Button to exist
-    t =    54.27s     Checking `Expect predicate `existsNoRetry == 1` for object "保存" Button`
-    t =    54.27s         Checking existence of `"保存" Button`
-    t =    54.66s Tap "保存" Button[0.50, 0.50]
-    t =    54.69s     Find the "保存" Button
-    t =    54.90s     Check for interrupting elements affecting "保存" Button
-    t =    55.17s     Synthesize event
-    t =    55.19s         Find the "保存" Button
-    t =    55.44s         Find the "保存" Button
-    t =    55.70s         Find the "保存" Button
-    t =    57.87s Waiting 12.0s for "place-3" Button to exist
-    t =    58.88s     Checking `Expect predicate `existsNoRetry == 1` for object "place-3" Button`
-    t =    58.89s         Checking existence of `"place-3" Button`
-    t =    59.03s Tap "place-3" Button[0.50, 0.50]
-    t =    59.03s     Find the "place-3" Button
-    t =    59.05s     Check for interrupting elements affecting "place-3" Button
-    t =    59.19s     Synthesize event
-    t =    59.26s         Find the "place-3" Button
-    t =    59.42s         Find the "place-3" Button
-    t =    59.56s         Find the "place-3" Button
-    t =    61.24s Type '京都駅' into Application 'com.delitonjunior.Yoibi'
-    t =    61.24s     Find the Application 'com.delitonjunior.Yoibi'
-    t =    61.30s     Check for interrupting elements affecting "よいび" Application
-    t =    61.48s     Synthesize event
-    t =    61.50s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
-    t =    65.30s Waiting 10.0s for Button (First Match) to exist
-    t =    66.31s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
-    t =    66.31s         Checking existence of `Button (First Match)`
-    t =    66.36s Tap Button (First Match)[0.30, 0.50]
-    t =    66.36s     Find the Button (First Match)
-    t =    66.39s     Check for interrupting elements affecting "京都駅、京都府京都市" Button
-    t =    66.44s     Synthesize event
-    t =    66.44s         Find the "京都駅、京都府京都市" Button
-    t =    66.65s         Find the "京都駅、京都府京都市" Button
-    t =    66.71s         Find the "京都駅、京都府京都市" Button
-    t =    70.87s Waiting 12.0s for "一覧を見る" Button to exist
-    t =    72.06s     Checking `Expect predicate `existsNoRetry == 1` for object "一覧を見る" Button`
-    t =    72.80s         Checking existence of `"一覧を見る" Button`
-    t =    73.33s Tap "一覧を見る" Button[0.50, 0.50]
-    t =    73.33s     Find the "一覧を見る" Button
-    t =    73.87s     Check for interrupting elements affecting "一覧を見る" Button
-    t =    76.25s     Synthesize event
-    t =    77.32s         Find the "一覧を見る" Button
-    t =    79.24s         Find the "一覧を見る" Button
-    t =    80.72s         Find the "一覧を見る" Button
-    t =    85.88s Tear Down
-Test Case '-[Tour.Tour testFull]' passed (88.856 seconds).
-Test Suite 'Tour' passed at 2026-12-25 12:04:50.829.
-	 Executed 1 test, with 0 failures (0 unexpected) in 88.856 (89.212) seconds
-Test Suite 'Tour.xctest' passed at 2026-12-25 12:04:50.863.
-	 Executed 1 test, with 0 failures (0 unexpected) in 88.856 (89.247) seconds
-Test Suite 'Selected tests' passed at 2026-12-25 12:04:50.869.
-	 Executed 1 test, with 0 failures (0 unexpected) in 88.856 (89.253) seconds
-2026-12-25 12:05:35.113320+0000 Tour-Runner[18980:58172] [Default] Xcode took 41.93 seconds to acknowledge that testing finished.
-2026-12-25 12:05:37.090 xcodebuild[18276:55515] [MT] IDETestOperationsObserverDebug: 142.173 elapsed -- Testing started completed.
-2026-12-25 12:05:37.091 xcodebuild[18276:55515] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-25 12:05:37.091 xcodebuild[18276:55515] [MT] IDETestOperationsObserverDebug: 142.173 sec, +142.173 sec -- end
+    t =     0.00s Start Test at 2026-12-25 14:06:15.370
+    t =     0.17s Set Up
+    t =     0.18s Open com.delitonjunior.Yoibi
+    t =     0.18s     Launch com.delitonjunior.Yoibi
+    t =     2.12s         Setting up automation session
+objc[11687]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a96c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a8cc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =    14.97s Tap Application 'com.delitonjunior.Yoibi'[0.30, 0.20]
+    t =    14.99s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    15.73s     Check for interrupting elements affecting "よいび" Application
+    t =    15.83s     Synthesize event
+    t =    15.84s         Find the Application 'com.delitonjunior.Yoibi'
+    t =    15.95s         Find the Application 'com.delitonjunior.Yoibi'
+    t =    16.15s         Find the Application 'com.delitonjunior.Yoibi'
+    t =    19.55s Waiting 12.0s for "はじめる" Button to exist
+    t =    20.61s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
+    t =    20.62s         Checking existence of `"はじめる" Button`
+    t =    20.71s Tap "はじめる" Button[0.50, 0.50]
+    t =    20.71s     Find the "はじめる" Button
+    t =    20.75s     Check for interrupting elements affecting "はじめる" Button
+    t =    20.94s     Synthesize event
+    t =    21.01s         Find the "はじめる" Button
+    t =    21.08s         Find the "はじめる" Button
+    t =    21.16s         Find the "はじめる" Button
+    t =    25.62s Waiting 12.0s for "現在地を使う" Button to exist
+    t =    26.71s     Checking `Expect predicate `existsNoRetry == 1` for object "現在地を使う" Button`
+    t =    26.71s         Checking existence of `"現在地を使う" Button`
+    t =    26.88s Tap "現在地を使う" Button[0.50, 0.50]
+    t =    26.88s     Find the "現在地を使う" Button
+    t =    26.92s     Check for interrupting elements affecting "現在地を使う" Button
+    t =    27.07s     Synthesize event
+    t =    27.07s         Find the "現在地を使う" Button
+    t =    27.12s         Find the "現在地を使う" Button
+    t =    27.21s         Find the "現在地を使う" Button
+    t =    29.00s Waiting 16.0s for "現在地を確認しています" Button to not exist
+    t =    30.06s     Checking `Expect predicate `existsNoRetry == 0` for object "現在地を確認しています" Button`
+    t =    30.07s         Checking existence of `"現在地を確認しています" Button`
+2026-12-25 14:06:45.572227+0000 Tour-Runner[11687:40781] METER location answered or gave up
+    t =    34.22s Waiting 12.0s for "place-2" Button to exist
+    t =    35.25s     Checking `Expect predicate `existsNoRetry == 1` for object "place-2" Button`
+    t =    35.25s         Checking existence of `"place-2" Button`
+    t =    35.39s Tap "place-2" Button[0.50, 0.50]
+    t =    35.39s     Find the "place-2" Button
+    t =    35.43s     Check for interrupting elements affecting "place-2" Button
+    t =    35.60s     Synthesize event
+    t =    35.61s         Find the "place-2" Button
+    t =    35.67s         Find the "place-2" Button
+    t =    35.76s         Find the "place-2" Button
+    t =    37.61s Type '三ノ宮駅' into Application 'com.delitonjunior.Yoibi'
+    t =    37.61s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    39.28s     Check for interrupting elements affecting "よいび" Application
+    t =    39.93s     Synthesize event
+    t =    39.94s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    43.97s Waiting 10.0s for Button (First Match) to exist
+    t =    45.02s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    45.03s         Checking existence of `Button (First Match)`
+    t =    45.09s Tap Button (First Match)[0.30, 0.50]
+    t =    45.09s     Find the Button (First Match)
+    t =    45.13s     Check for interrupting elements affecting "三ノ宮駅、兵庫県神戸市" Button
+    t =    45.23s     Synthesize event
+    t =    45.23s         Find the "三ノ宮駅、兵庫県神戸市" Button
+    t =    45.30s         Find the "三ノ宮駅、兵庫県神戸市" Button
+    t =    45.37s         Find the "三ノ宮駅、兵庫県神戸市" Button
+    t =    49.49s Waiting 12.0s for "場所2の名前を変更" Button to exist
+    t =    50.59s     Checking `Expect predicate `existsNoRetry == 1` for object "場所2の名前を変更" Button`
+    t =    50.60s         Checking existence of `"場所2の名前を変更" Button`
+    t =    50.67s Tap "場所2の名前を変更" Button[0.50, 0.50]
+    t =    50.67s     Find the "場所2の名前を変更" Button
+    t =    50.82s     Check for interrupting elements affecting "場所2の名前を変更" Button
+    t =    50.99s     Synthesize event
+    t =    51.04s         Find the "場所2の名前を変更" Button
+    t =    51.25s         Find the "場所2の名前を変更" Button
+    t =    51.44s         Find the "場所2の名前を変更" Button
+    t =    53.61s Type '職場' into Application 'com.delitonjunior.Yoibi'
+    t =    53.61s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    53.85s     Check for interrupting elements affecting "よいび" Application
+    t =    54.15s     Synthesize event
+    t =    54.22s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    55.45s Waiting 12.0s for "保存" Button to exist
+    t =    56.49s     Checking `Expect predicate `existsNoRetry == 1` for object "保存" Button`
+    t =    56.50s         Checking existence of `"保存" Button`
+    t =    56.82s Tap "保存" Button[0.50, 0.50]
+    t =    56.82s     Find the "保存" Button
+    t =    57.23s     Check for interrupting elements affecting "保存" Button
+    t =    57.44s     Synthesize event
+    t =    57.45s         Find the "保存" Button
+    t =    57.69s         Find the "保存" Button
+    t =    57.85s         Find the "保存" Button
+    t =    59.86s Waiting 12.0s for "place-3" Button to exist
+    t =    60.93s     Checking `Expect predicate `existsNoRetry == 1` for object "place-3" Button`
+    t =    60.93s         Checking existence of `"place-3" Button`
+    t =    60.99s Tap "place-3" Button[0.50, 0.50]
+    t =    60.99s     Find the "place-3" Button
+    t =    61.04s     Check for interrupting elements affecting "place-3" Button
+    t =    61.18s     Synthesize event
+    t =    61.21s         Find the "place-3" Button
+    t =    61.28s         Find the "place-3" Button
+    t =    61.40s         Find the "place-3" Button
+    t =    63.17s Type '京都駅' into Application 'com.delitonjunior.Yoibi'
+    t =    63.17s     Find the Application 'com.delitonjunior.Yoibi'
+    t =    63.25s     Check for interrupting elements affecting "よいび" Application
+    t =    63.39s     Synthesize event
+    t =    63.39s         Get number of matches for: Elements containing elements matching predicate 'hasKeyboardFocus == 1'
+    t =    67.17s Waiting 10.0s for Button (First Match) to exist
+    t =    68.23s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    68.23s         Checking existence of `Button (First Match)`
+    t =    68.30s Tap Button (First Match)[0.30, 0.50]
+    t =    68.30s     Find the Button (First Match)
+    t =    68.36s     Check for interrupting elements affecting "京都駅、京都府京都市" Button
+    t =    68.45s     Synthesize event
+    t =    68.46s         Find the "京都駅、京都府京都市" Button
+    t =    68.51s         Find the "京都駅、京都府京都市" Button
+    t =    68.57s         Find the "京都駅、京都府京都市" Button
+    t =    72.58s Waiting 12.0s for "一覧を見る" Button to exist
+    t =    73.67s     Checking `Expect predicate `existsNoRetry == 1` for object "一覧を見る" Button`
+    t =    73.67s         Checking existence of `"一覧を見る" Button`
+    t =    73.88s Tap "一覧を見る" Button[0.50, 0.50]
+    t =    73.88s     Find the "一覧を見る" Button
+    t =    73.96s     Check for interrupting elements affecting "一覧を見る" Button
+    t =    74.10s     Synthesize event
+    t =    74.12s         Find the "一覧を見る" Button
+    t =    74.18s         Find the "一覧を見る" Button
+    t =    74.24s         Find the "一覧を見る" Button
+    t =    78.75s Tear Down
+Test Case '-[Tour.Tour testFull]' passed (79.670 seconds).
+Test Suite 'Tour' passed at 2026-12-25 14:07:35.042.
+	 Executed 1 test, with 0 failures (0 unexpected) in 79.670 (79.675) seconds
+Test Suite 'Tour.xctest' passed at 2026-12-25 14:07:35.044.
+	 Executed 1 test, with 0 failures (0 unexpected) in 79.670 (79.677) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 14:07:35.044.
+	 Executed 1 test, with 0 failures (0 unexpected) in 79.670 (79.679) seconds
+2026-12-25 14:07:36.740 xcodebuild[11045:37837] [MT] IDETestOperationsObserverDebug: 95.985 elapsed -- Testing started completed.
+2026-12-25 14:07:36.741 xcodebuild[11045:37837] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 14:07:36.741 xcodebuild[11045:37837] [MT] IDETestOperationsObserverDebug: 95.985 sec, +95.985 sec -- end
 
 Test session results, code coverage, and logs:
-	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_12-03-09-+0000.xcresult
+	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_14-05-52-+0000.xcresult
 
 ** TEST EXECUTE SUCCEEDED **
 

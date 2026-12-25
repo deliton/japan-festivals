@@ -1,9 +1,6 @@
 Filtering the log data using "composedMessage BEGINSWITH "METER ""
 Timestamp               Ty Process[PID:TID]
-2026-12-25 12:07:26.662 Df Tour-Runner[23264:11610] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
-2026-12-25 12:07:28.784 Df Yoibi[23290:11684] (Foundation) METER art 0.0 ms
-2026-12-25 12:07:41.637 Df Yoibi[23290:11684] (Foundation) METER drawing median 0.97 ms p95 1.64 ms worst 2.70 ms
-2026-12-25 12:07:41.751 Df Yoibi[23290:11684] (Foundation) METER frames median 45.5 ms p95 70.8 ms worst 190.3 ms
-2026-12-25 12:07:53.152 Df Yoibi[23290:11684] (Foundation) METER drawing median 0.94 ms p95 1.67 ms worst 2.67 ms
-2026-12-25 12:07:53.250 Df Yoibi[23290:11684] (Foundation) METER frames median 46.1 ms p95 71.2 ms worst 309.2 ms
-2026-12-25 12:08:01.469 Df Yoibi[23290:11684] (Foundation) METER frames median 16.7 ms p95 78.0 ms worst 1076.6 ms
+2026-12-25 14:14:56.817 Df Tour-Runner[19117:fdfb] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 14:14:58.768 Df Yoibi[19221:ff39] (Foundation) METER art 0.0 ms
+2026-12-25 14:15:13.832 Df Yoibi[19221:ff39] (Foundation) METER drawing median 0.63 ms p95 1.71 ms worst 3.91 ms
+2026-12-25 14:15:14.046 Df Yoibi[19221:ff39] (Foundation) METER frames median 49.5 ms p95 116.7 ms worst 444.3 ms

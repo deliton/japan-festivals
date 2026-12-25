@@ -1,18 +1,10 @@
 Filtering the log data using "composedMessage BEGINSWITH "METER ""
 Timestamp               Ty Process[PID:TID]
-2026-12-25 12:14:48.596 Df Tour-Runner[31314:181af] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
-2026-12-25 12:14:51.064 Df Yoibi[31637:18520] (Foundation) METER art 0.0 ms
-2026-12-25 12:15:06.185 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.99 ms p95 1.68 ms worst 3.04 ms
-2026-12-25 12:15:06.284 Df Yoibi[31637:18520] (Foundation) METER frames median 52.4 ms p95 97.4 ms worst 236.0 ms
-2026-12-25 12:15:15.618 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.71 ms p95 1.50 ms worst 3.33 ms
-2026-12-25 12:15:15.671 Df Yoibi[31637:18520] (Foundation) METER frames median 35.3 ms p95 76.3 ms worst 301.5 ms
-2026-12-25 12:15:20.101 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.42 ms p95 0.77 ms worst 1.69 ms
-2026-12-25 12:15:20.151 Df Yoibi[31637:18520] (Foundation) METER frames median 16.7 ms p95 35.8 ms worst 78.9 ms
-2026-12-25 12:15:24.185 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.36 ms p95 0.56 ms worst 1.53 ms
-2026-12-25 12:15:24.235 Df Yoibi[31637:18520] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 55.9 ms
-2026-12-25 12:15:28.335 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.44 ms p95 0.84 ms worst 1.10 ms
-2026-12-25 12:15:28.384 Df Yoibi[31637:18520] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 42.0 ms
-2026-12-25 12:15:32.451 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.43 ms p95 0.77 ms worst 1.26 ms
-2026-12-25 12:15:32.502 Df Yoibi[31637:18520] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 41.8 ms
-2026-12-25 12:15:36.620 Df Yoibi[31637:18520] (Foundation) METER drawing median 0.38 ms p95 0.64 ms worst 0.89 ms
-2026-12-25 12:15:36.669 Df Yoibi[31637:18520] (Foundation) METER frames median 16.7 ms p95 16.7 ms worst 60.1 ms
+2026-12-25 14:23:35.916 Df Tour-Runner[26891:16ab2] (Foundation) METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 14:23:38.480 Df Yoibi[27299:16ed2] (Foundation) METER art 0.0 ms
+2026-12-25 14:23:53.249 Df Yoibi[27299:16ed2] (Foundation) METER drawing median 0.49 ms p95 1.50 ms worst 2.67 ms
+2026-12-25 14:23:53.425 Df Yoibi[27299:16ed2] (Foundation) METER frames median 47.3 ms p95 118.5 ms worst 490.8 ms
+2026-12-25 14:24:00.457 Df Yoibi[27299:16ed2] (Foundation) METER drawing median 0.36 ms p95 0.74 ms worst 4.41 ms
+2026-12-25 14:24:00.599 Df Yoibi[27299:16ed2] (Foundation) METER frames median 19.2 ms p95 66.8 ms worst 102.4 ms
+2026-12-25 14:24:07.568 Df Yoibi[27299:16ed2] (Foundation) METER drawing median 0.39 ms p95 0.82 ms worst 2.20 ms
+2026-12-25 14:24:07.699 Df Yoibi[27299:16ed2] (Foundation) METER frames median 18.9 ms p95 70.7 ms worst 100.4 ms

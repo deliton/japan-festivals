@@ -1,69 +1,69 @@
 Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=163A4DF8-9462-4F09-AD8F-E74771FB4FAE -derivedDataPath build/tour -only-testing Tour/Tour/testQuick
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project tour/Tour.xcodeproj -scheme Tour -destination id=689215F5-4C04-4B00-8032-650E14C0660A -derivedDataPath build/tour -only-testing Tour/Tour/testQuick
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:163A4DF8-9462-4F09-AD8F-E74771FB4FAE, OS:26.5, name:yoibi-tour }
-{ platform:iOS Simulator, arch:x86_64, id:163A4DF8-9462-4F09-AD8F-E74771FB4FAE, OS:26.5, name:yoibi-tour }
-2026-12-25 12:07:25.359083+0000 Tour-Runner[23264:71184] [Default] Running tests...
+{ platform:iOS Simulator, arch:arm64, id:689215F5-4C04-4B00-8032-650E14C0660A, OS:26.5, name:yoibi-tour }
+{ platform:iOS Simulator, arch:x86_64, id:689215F5-4C04-4B00-8032-650E14C0660A, OS:26.5, name:yoibi-tour }
+2026-12-25 14:14:55.460739+0000 Tour-Runner[19117:65019] [Default] Running tests...
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 12:07:26.661.
-Test Suite 'Tour.xctest' started at 2026-12-25 12:07:26.662.
-Test Suite 'Tour' started at 2026-12-25 12:07:26.662.
+Test Suite 'Selected tests' started at 2026-12-25 14:14:56.815.
+Test Suite 'Tour.xctest' started at 2026-12-25 14:14:56.816.
+Test Suite 'Tour' started at 2026-12-25 14:14:56.817.
     t =      nans Suite Set Up
-2026-12-25 12:07:26.662442+0000 Tour-Runner[23264:71184] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
+2026-12-25 14:14:56.817217+0000 Tour-Runner[19117:65019] METER quiet waitForQuiescenceIncludingAnimationsIdle:isPreEvent:
 Test Case '-[Tour.Tour testQuick]' started.
-    t =     0.00s Start Test at 2026-12-25 12:07:26.664
-    t =     0.04s Set Up
-    t =     0.04s Open com.delitonjunior.Yoibi
-    t =     0.04s     Launch com.delitonjunior.Yoibi
-objc[23264]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1097b4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109cc8398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
-    t =    16.15s         Setting up automation session
-    t =    22.78s Checking existence of `"はじめる" Button`
-    t =    22.86s Find the "はじめる" Button
-    t =    23.00s Checking existence of `"はじめる" Button`
-    t =    23.03s Find the "はじめる" Button
-    t =    23.13s Checking existence of `"はじめる" Button`
-    t =    23.19s Find the "はじめる" Button
-    t =    23.43s Checking existence of `"はじめる" Button`
-    t =    23.46s Find the "はじめる" Button
-    t =    23.65s Checking existence of `"はじめる" Button`
-    t =    23.68s Find the "はじめる" Button
-    t =    23.85s Checking existence of `"はじめる" Button`
-    t =    23.90s Find the "はじめる" Button
-    t =    24.06s Waiting 12.0s for "はじめる" Button to exist
-    t =    25.11s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
-    t =    25.11s         Checking existence of `"はじめる" Button`
-    t =    25.13s Tap "はじめる" Button[0.50, 0.50]
-    t =    25.13s     Find the "はじめる" Button
-    t =    25.18s     Check for interrupting elements affecting "はじめる" Button
-    t =    25.25s     Synthesize event
-    t =    25.25s         Find the "はじめる" Button
-    t =    25.35s         Find the "はじめる" Button
-    t =    25.49s         Find the "はじめる" Button
-    t =    30.94s Waiting 12.0s for "place-1" Button to exist
-    t =    31.95s     Checking `Expect predicate `existsNoRetry == 1` for object "place-1" Button`
-    t =    31.95s         Checking existence of `"place-1" Button`
-    t =    32.01s Tap "place-1" Button[0.50, 0.50]
-    t =    32.01s     Find the "place-1" Button
-    t =    32.04s     Check for interrupting elements affecting "place-1" Button
-    t =    32.17s     Synthesize event
-    t =    32.18s         Find the "place-1" Button
-    t =    32.30s         Find the "place-1" Button
-    t =    32.38s         Find the "place-1" Button
-    t =    35.35s Tear Down
-Test Case '-[Tour.Tour testQuick]' passed (35.979 seconds).
-Test Suite 'Tour' passed at 2026-12-25 12:08:02.643.
-	 Executed 1 test, with 0 failures (0 unexpected) in 35.979 (35.981) seconds
-Test Suite 'Tour.xctest' passed at 2026-12-25 12:08:02.644.
-	 Executed 1 test, with 0 failures (0 unexpected) in 35.979 (35.982) seconds
-Test Suite 'Selected tests' passed at 2026-12-25 12:08:02.644.
-	 Executed 1 test, with 0 failures (0 unexpected) in 35.979 (35.983) seconds
-2026-12-25 12:08:03.276 xcodebuild[23200:70737] [MT] IDETestOperationsObserverDebug: 41.459 elapsed -- Testing started completed.
-2026-12-25 12:08:03.276 xcodebuild[23200:70737] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-25 12:08:03.276 xcodebuild[23200:70737] [MT] IDETestOperationsObserverDebug: 41.459 sec, +41.459 sec -- end
+    t =     0.00s Start Test at 2026-12-25 14:14:56.819
+    t =     0.07s Set Up
+    t =     0.07s Open com.delitonjunior.Yoibi
+    t =     0.07s     Launch com.delitonjunior.Yoibi
+    t =     1.11s         Setting up automation session
+objc[19117]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108b74310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108ba8398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     7.55s Checking existence of `"はじめる" Button`
+    t =     7.65s Find the "はじめる" Button
+    t =     7.79s Checking existence of `"はじめる" Button`
+    t =     7.83s Find the "はじめる" Button
+    t =     7.98s Checking existence of `"はじめる" Button`
+    t =     8.03s Find the "はじめる" Button
+    t =     8.26s Checking existence of `"はじめる" Button`
+    t =     8.30s Find the "はじめる" Button
+    t =     8.69s Checking existence of `"はじめる" Button`
+    t =     8.74s Find the "はじめる" Button
+    t =     8.95s Checking existence of `"はじめる" Button`
+    t =     9.00s Find the "はじめる" Button
+    t =     9.28s Waiting 12.0s for "はじめる" Button to exist
+    t =    10.36s     Checking `Expect predicate `existsNoRetry == 1` for object "はじめる" Button`
+    t =    10.36s         Checking existence of `"はじめる" Button`
+    t =    10.40s Tap "はじめる" Button[0.50, 0.50]
+    t =    10.41s     Find the "はじめる" Button
+    t =    10.45s     Check for interrupting elements affecting "はじめる" Button
+    t =    10.66s     Synthesize event
+    t =    10.67s         Find the "はじめる" Button
+    t =    10.80s         Find the "はじめる" Button
+    t =    10.94s         Find the "はじめる" Button
+    t =    16.40s Waiting 12.0s for "place-1" Button to exist
+    t =    17.45s     Checking `Expect predicate `existsNoRetry == 1` for object "place-1" Button`
+    t =    17.45s         Checking existence of `"place-1" Button`
+    t =    17.54s Tap "place-1" Button[0.50, 0.50]
+    t =    17.54s     Find the "place-1" Button
+    t =    17.62s     Check for interrupting elements affecting "place-1" Button
+    t =    17.81s     Synthesize event
+    t =    17.81s         Find the "place-1" Button
+    t =    17.86s         Find the "place-1" Button
+    t =    17.91s         Find the "place-1" Button
+    t =    20.85s Tear Down
+Test Case '-[Tour.Tour testQuick]' passed (21.387 seconds).
+Test Suite 'Tour' passed at 2026-12-25 14:15:18.207.
+	 Executed 1 test, with 0 failures (0 unexpected) in 21.387 (21.390) seconds
+Test Suite 'Tour.xctest' passed at 2026-12-25 14:15:18.208.
+	 Executed 1 test, with 0 failures (0 unexpected) in 21.387 (21.392) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 14:15:18.209.
+	 Executed 1 test, with 0 failures (0 unexpected) in 21.387 (21.394) seconds
+2026-12-25 14:15:18.886 xcodebuild[18203:62817] [MT] IDETestOperationsObserverDebug: 28.974 elapsed -- Testing started completed.
+2026-12-25 14:15:18.886 xcodebuild[18203:62817] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 14:15:18.886 xcodebuild[18203:62817] [MT] IDETestOperationsObserverDebug: 28.974 sec, +28.974 sec -- end
 
 Test session results, code coverage, and logs:
-	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_12-07-20-+0000.xcresult
+	/Users/runner/work/japan-festivals/japan-festivals/build/tour/Logs/Test/Test-Tour-2026.12.25_14-14-36-+0000.xcresult
 
 ** TEST EXECUTE SUCCEEDED **
 

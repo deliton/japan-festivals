@@ -3,7 +3,7 @@ const DAYS=[0,0,0,0,0,0,0,1,1,1,8,1,0,4,3,12,19,14,2,1,2,10,0,2,1,7,0,0,0,0,0,1,
 const START=Date.UTC(2026,11,25);
 const level=n=>n===0?0:n<3?1:n<7?2:n<15?3:4;
 const NIGHT=[
- {a:'#94705f',b:'#5e4650',c:'#2d2540',g:.06},
+ {a:'#c08d68',b:'#86594c',c:'#3d2a42',g:.1},
  {a:'#ffcf8a',b:'#d9793f',c:'#7c3020',g:.28},
  {a:'#ffe3a6',b:'#f19348',c:'#a83f1e',g:.5},
  {a:'#fff0c4',b:'#ffa552',c:'#c94c20',g:.75},
@@ -27,6 +27,7 @@ function sprite(l,dark,px){
  cap(-h*.5,-1);cap(h*.5,1);
  x.strokeStyle=dark?'#c0603a':'#b4320f';x.lineWidth=px*.012;x.lineCap='round';x.beginPath();x.moveTo(0,h*.53);x.lineTo(0,h*.66);x.stroke();
  return s}
+window.lamp=(cv,l,a,b)=>document.fonts.ready.then(()=>{const n=cv.clientWidth*Math.min(2,devicePixelRatio||1);cv.width=cv.height=n;const x=cv.getContext('2d');x.drawImage(sprite(l,DARK,Math.round(n)),0,0);x.textAlign='center';x.textBaseline='middle';x.fillStyle=DARK?(l?'#5a1a08':'#2e1c2c'):(l>1?'#fff6ec':'#7a2a10');if(a){x.font=`900 ${n*.055}px "Zen Kaku Gothic New"`;x.fillText(a,n/2,n*.385)}if(b){x.font=`800 ${n*.17}px "Big Shoulders"`;x.fillText(b,n/2,n*.51)}});
 const COL=['#2746c7','#f07ea3','#ffc02e','#1f9e86','#e4552b'];
 window.Lanterns=function(cv,o={}){
  const dark=DARK,x=cv.getContext('2d');const big=[0,1,2,3,4].map(l=>sprite(l,dark,360)),small=[0,1,2,3,4].map(l=>sprite(l,dark,96));
@@ -50,7 +51,7 @@ window.Lanterns=function(cv,o={}){
     const img=w*dpr>120?big:small;
     if(dark&&on<1){x.drawImage(img[0],-w/2,-w/2,w,w);x.globalAlpha=fade*haze*on}
     x.drawImage(img[l],-w/2,-w/2,w,w);
-    if(s>58){const day=new Date(START+d*864e5);x.globalAlpha=fade*Math.min(1,(s-58)/40);x.font=`800 ${s*.34}px "Big Shoulders"`;x.textAlign='center';x.textBaseline='middle';x.fillStyle=dark?(l?'#5a1a08':'#8a7b86'):(l>1?'#fff6ec':'#7a2a10');x.fillText(day.getUTCDate(),0,s*.02);if(day.getUTCDate()===1){x.font=`900 ${s*.13}px "Zen Kaku Gothic New"`;x.fillText((day.getUTCMonth()+1)+'月',0,-s*.23)}}
+    if(s>58){const day=new Date(START+d*864e5);x.globalAlpha=fade*Math.min(1,(s-58)/40);x.font=`800 ${s*.34}px "Big Shoulders"`;x.textAlign='center';x.textBaseline='middle';x.fillStyle=dark?(l?'#5a1a08':'#2e1c2c'):(l>1?'#fff6ec':'#7a2a10');x.fillText(day.getUTCDate(),0,s*.02);if(day.getUTCDate()===1){x.font=`900 ${s*.13}px "Zen Kaku Gothic New"`;x.fillText((day.getUTCMonth()+1)+'月',0,-s*.23)}}
     x.restore()}
   }x.globalAlpha=1;
   if(!still||now-born<3000)requestAnimationFrame(frame)}

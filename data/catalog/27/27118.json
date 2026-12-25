@@ -392,10 +392,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "WD:8:1:0:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -409,10 +409,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-02",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

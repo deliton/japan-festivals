@@ -2333,8 +2333,8 @@
    "motif": "mikoshi",
    "rule": "NS:10:25",
    "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2351,9 +2351,9 @@
      "start": "2027-10-24",
      "end": "2027-10-24",
      "month": 10,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
      "checked_on": "2026-12-25"
     }
    ],

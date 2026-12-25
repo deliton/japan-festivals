@@ -90,6 +90,9 @@ describe.skipIf(absent)("pages of the full edition", () => {
   });
 
   it("has a sentence for every rule", () => {
-    expectRuleSentences(db);
+    expectRuleSentences(
+      db,
+      listEvents(db, {}, 100_000).items.map((event) => event.id),
+    );
   });
 });

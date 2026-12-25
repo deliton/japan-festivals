@@ -24,8 +24,8 @@ export function expectSearchLikeScan(db: DatabaseSync, words: string[]): void {
   }
 }
 
-export function expectRuleSentences(db: DatabaseSync): void {
-  for (const { id } of listEvents(db, {}, 100_000).items) {
+export function expectRuleSentences(db: DatabaseSync, ids: number[]): void {
+  for (const id of ids) {
     const { rule } = must(eventDetail(db, id, "2027-01-01"));
     if (!rule || ["none", "month_only"].includes(rule.kind)) continue;
     for (const lang of ["ja", "en"] as const) expect(ruleText(rule, lang), `${id} ${rule.kind}`).toMatch(/^\S.*[^ ]$/);

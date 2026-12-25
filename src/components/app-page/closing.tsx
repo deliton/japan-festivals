@@ -24,7 +24,7 @@ export function Closing({ lang }: { lang: Lang }) {
       </p>
       <p className={styles.more}>
         <Link href={`/${lang}/support`}>{words.questions}</Link>
-        <Link href={`/${lang}/privacy`}>{words.privacy}</Link>
+        <Link href={`/${lang}/app/privacy`}>{words.privacy}</Link>
         <Link href={`/${lang}/organisers`}>{words.organisers}</Link>
       </p>
     </LandingSection>

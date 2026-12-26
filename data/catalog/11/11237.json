@@ -1,0 +1,127 @@
+{
+ "places": [
+  {
+   "id": 112370002,
+   "registry": null,
+   "name_ja": "香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11237",
+   "address_ja": null,
+   "town_ja": "大広戸",
+   "town_en": "Ohiroto",
+   "lat": 35.846468,
+   "lon": 139.875363,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112370003,
+   "registry": null,
+   "name_ja": "彦糸女体神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11237",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112370002,
+   "place": 112370002,
+   "name_ja": "大広戸香取神社のオビシャ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misato-city",
+     "url": "https://www.city.misato.lg.jp/soshiki/syogaigakusyu/shogaigakushu/4/digitalmuseum/misatokaruta/1431.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112370003,
+   "place": 112370003,
+   "name_ja": "彦糸のオビシャ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:13:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-13",
+     "end": "2027-01-13",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misato-city",
+     "url": "https://www.city.misato.lg.jp/soshiki/syogaigakusyu/shogaigakushu/4/digitalmuseum/misatokaruta/1431.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

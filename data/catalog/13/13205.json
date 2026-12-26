@@ -1,0 +1,335 @@
+{
+ "places": [
+  {
+   "id": 132050001,
+   "registry": null,
+   "name_ja": "JR青梅駅前 旧青梅街道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132050002,
+   "registry": null,
+   "name_ja": "塩船観音寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132050003,
+   "registry": null,
+   "name_ja": "武蔵御嶽神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132050004,
+   "registry": null,
+   "name_ja": "永山公園",
+   "name_reading": null,
+   "name_en": "Nagayama Park",
+   "kind": "venue",
+   "municipality": "13205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.793056,
+   "lon": 139.2625,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11549990"
+  }
+ ],
+ "events": [
+  {
+   "id": 132050001,
+   "place": 132050001,
+   "name_ja": "青梅だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-12",
+     "end": "2027-01-12",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev117/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132050002,
+   "place": 132050001,
+   "name_ja": "青梅大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "F:5:2:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ome-city",
+     "url": "https://www.city.ome.tokyo.jp/soshiki/76/13867.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132050003,
+   "place": 132050002,
+   "name_ja": "塩船観音寺 つつじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "つつじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132050004,
+   "place": 132050002,
+   "name_ja": "塩船観音寺 火渡り荒行・紫燈護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火渡り荒行・紫燈護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132050005,
+   "place": 132050003,
+   "name_ja": "武蔵御岳神社 日の出祭・武者行列",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132050006,
+   "place": 132050004,
+   "name_ja": "青梅市納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

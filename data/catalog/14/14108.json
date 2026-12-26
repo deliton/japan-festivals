@@ -1,0 +1,379 @@
+{
+ "places": [
+  {
+   "id": 141080001,
+   "registry": null,
+   "name_ja": "瀬戸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": "瀬戸",
+   "town_en": "Seto",
+   "lat": 35.33215,
+   "lon": 139.618772,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141080002,
+   "registry": null,
+   "name_ja": "富岡八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": "富岡東四丁目",
+   "town_en": "Tomiokahigashi 4",
+   "lat": 35.369759,
+   "lon": 139.636038,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141080003,
+   "registry": null,
+   "name_ja": "金沢漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": "海の公園",
+   "town_en": "Uminokoen",
+   "lat": 35.337523,
+   "lon": 139.633474,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141080004,
+   "registry": null,
+   "name_ja": "海の公園",
+   "name_reading": null,
+   "name_en": "Umi no Kōen",
+   "kind": "venue",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": "海の公園",
+   "town_en": "Uminokoen",
+   "lat": 35.3395,
+   "lon": 139.635139,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11558614"
+  },
+  {
+   "id": 141080006,
+   "registry": null,
+   "name_ja": "横浜・八景島シーパラダイス",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 141080007,
+   "registry": null,
+   "name_ja": "八景シーサイドひろば",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 141080001,
+   "place": 141080001,
+   "name_ja": "瀬戸神社 天王祭（三ツ目神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭（三ツ目神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141080002,
+   "place": 141080002,
+   "name_ja": "祇園舟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "S:7:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141080003,
+   "place": 141080003,
+   "name_ja": "汐祭り（野島）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "F:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-01",
+     "end": "2027-09-01",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141080004,
+   "place": 141080004,
+   "name_ja": "海の公園どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141080006,
+   "place": 141080006,
+   "name_ja": "横浜・八景島シーパラダイス 花火シンフォニア",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花火シンフォニア",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-20",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141080007,
+   "place": 141080007,
+   "name_ja": "金沢八景まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokohama-city",
+     "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r808_r811.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

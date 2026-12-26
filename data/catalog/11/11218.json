@@ -1,0 +1,412 @@
+{
+ "places": [
+  {
+   "id": 112180001,
+   "registry": null,
+   "name_ja": "旧中山道（中心市街地）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112180002,
+   "registry": null,
+   "name_ja": "JR岡部駅前通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112180003,
+   "registry": null,
+   "name_ja": "JR深谷駅北口周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112180004,
+   "registry": null,
+   "name_ja": "荒川河川敷（川本総合支所南側）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112180005,
+   "registry": null,
+   "name_ja": "国道140号周辺・道の駅はなぞの",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": "小前田",
+   "town_en": "Omaeda",
+   "lat": 36.129018,
+   "lon": 139.225525,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112180006,
+   "registry": null,
+   "name_ja": "コスモス街道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112180007,
+   "registry": null,
+   "name_ja": "唐沢堤",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112180001,
+   "place": 112180001,
+   "name_ja": "深谷七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112180002,
+   "place": 112180002,
+   "name_ja": "ふれあいカーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112180003,
+   "place": 112180003,
+   "name_ja": "深谷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112180004,
+   "place": 112180004,
+   "name_ja": "深谷花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112180005,
+   "place": 112180005,
+   "name_ja": "深谷小前田屋台まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112180006,
+   "place": 112180006,
+   "name_ja": "おかべコスモス祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112180007,
+   "place": 112180007,
+   "name_ja": "ふかや桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukaya-city",
+     "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

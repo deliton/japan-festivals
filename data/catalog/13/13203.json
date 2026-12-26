@@ -1,0 +1,644 @@
+{
+ "places": [
+  {
+   "id": 132030001,
+   "registry": null,
+   "name_ja": "月窓寺",
+   "name_reading": "げっそうじ",
+   "name_en": "Gessō-ji Temple",
+   "kind": "temple",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.70589,
+   "lon": 139.58023,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119349475"
+  },
+  {
+   "id": 132030002,
+   "registry": null,
+   "name_ja": "本宿小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030003,
+   "registry": null,
+   "name_ja": "延命寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030004,
+   "registry": null,
+   "name_ja": "関前南小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030005,
+   "registry": null,
+   "name_ja": "武蔵野市立第四小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030006,
+   "registry": null,
+   "name_ja": "境南ふれあい広場公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030007,
+   "registry": null,
+   "name_ja": "サンロード商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030008,
+   "registry": null,
+   "name_ja": "武蔵野市立第三小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030009,
+   "registry": null,
+   "name_ja": "西久保2丁目防災広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030010,
+   "registry": null,
+   "name_ja": "中央図書館前庭",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132030011,
+   "registry": null,
+   "name_ja": "東急百貨店吉祥寺店 北側広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 132030001,
+   "place": 132030001,
+   "name_ja": "月窓寺門前市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "門前市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030002,
+   "place": 132030002,
+   "name_ja": "本宿地区盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030003,
+   "place": 132030003,
+   "name_ja": "薬師縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030004,
+   "place": 132030004,
+   "name_ja": "関前八幡まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030005,
+   "place": 132030005,
+   "name_ja": "ゆめまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030006,
+   "place": 132030006,
+   "name_ja": "境南盆おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030007,
+   "place": 132030007,
+   "name_ja": "吉祥寺阿波おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030008,
+   "place": 132030008,
+   "name_ja": "吉祥寺南町カーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030009,
+   "place": 132030009,
+   "name_ja": "西久保 七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030010,
+   "place": 132030010,
+   "name_ja": "中央図書館前庭 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030011,
+   "place": 132030011,
+   "name_ja": "ふれあい夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "musashino-tourism",
+     "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

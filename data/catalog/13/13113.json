@@ -1,0 +1,115 @@
+{
+ "places": [
+  {
+   "id": 131130001,
+   "registry": null,
+   "name_ja": "明治神宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13113",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 131130001,
+   "place": 131130001,
+   "name_ja": "明治神宮 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "meiji-jingu",
+     "url": "https://www.meijijingu.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev009/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131130002,
+   "place": 131130001,
+   "name_ja": "明治神宮 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:11:1:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-01",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "meiji-jingu",
+     "url": "https://www.meijijingu.or.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

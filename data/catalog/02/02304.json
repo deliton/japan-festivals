@@ -1,0 +1,164 @@
+{
+ "places": [
+  {
+   "id": 23040001,
+   "registry": null,
+   "name_ja": "蓬田村ふるさと総合センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02304",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 23040002,
+   "registry": null,
+   "name_ja": "玉松海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02304",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 23040001,
+   "place": 23040001,
+   "name_ja": "よもぎた村民祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_10133.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 23040002,
+   "place": 23040002,
+   "name_ja": "玉松海まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_10132.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_6_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yomogita-village",
+     "url": "https://www.vill.yomogita.lg.jp/kankou/spot/umimatsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

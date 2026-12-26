@@ -1,0 +1,327 @@
+{
+ "places": [
+  {
+   "id": 52060001,
+   "registry": null,
+   "name_ja": "OGAマリンパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52060002,
+   "registry": null,
+   "name_ja": "寒風山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52060004,
+   "registry": null,
+   "name_ja": "真山神社",
+   "name_reading": "しんざんじんじゃ",
+   "name_en": "Shinzan Shrine",
+   "kind": "shrine",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 39.927528,
+   "lon": 139.766806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q19953303"
+  },
+  {
+   "id": 52060005,
+   "registry": null,
+   "name_ja": "男鹿市船川地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52060006,
+   "registry": null,
+   "name_ja": "脇本本郷地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 52060001,
+   "place": 52060001,
+   "name_ja": "男鹿日本海花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://oganavi.com/hanabi/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/hanabi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52060002,
+   "place": 52060002,
+   "name_ja": "寒風山山焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "山焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52060004,
+   "place": 52060004,
+   "name_ja": "なまはげ柴灯まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "WD:2:2:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-12",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/sedo/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/featured_contents/festival",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52060005,
+   "place": 52060005,
+   "name_ja": "船川神明祭 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:5:20:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-20",
+     "end": "2027-05-21",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/22/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/culture/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52060006,
+   "place": 52060006,
+   "name_ja": "脇本の山車どんど",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "F:8:6:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/323/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/culture/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

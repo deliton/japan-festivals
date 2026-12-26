@@ -1,0 +1,70 @@
+{
+ "places": [
+  {
+   "id": 23870001,
+   "registry": null,
+   "name_ja": "小泊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02387",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 23870001,
+   "place": 23870001,
+   "name_ja": "なかどまりまつり 小泊会場",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "nakadomari-town",
+     "url": "https://www.town.nakadomari.lg.jp/material/files/group/1/20250902_03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

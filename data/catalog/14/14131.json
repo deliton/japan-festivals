@@ -1,0 +1,1151 @@
+{
+ "places": [
+  {
+   "id": 141310001,
+   "registry": null,
+   "name_ja": "稲毛神社",
+   "name_reading": "いなげじんじゃ",
+   "name_en": "Inage Shrine",
+   "kind": "shrine",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": "宮本町",
+   "town_en": "Miyamotocho",
+   "lat": 35.530833,
+   "lon": 139.704444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11596691"
+  },
+  {
+   "id": 141310002,
+   "registry": null,
+   "name_ja": "川崎大師",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": "大師町",
+   "town_en": "Daishimachi",
+   "lat": 35.53381,
+   "lon": 139.730888,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141310003,
+   "registry": null,
+   "name_ja": "日枝大神社",
+   "name_reading": "ひえだいじんじゃ",
+   "name_en": "Hie Daijinja",
+   "kind": "shrine",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": "小田二丁目",
+   "town_en": "Oda 2",
+   "lat": 35.514667,
+   "lon": 139.700083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124300627"
+  },
+  {
+   "id": 141310004,
+   "registry": null,
+   "name_ja": "川崎マリエン",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 141310005,
+   "registry": null,
+   "name_ja": "ラ チッタデッラ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 141310007,
+   "registry": null,
+   "name_ja": "金山神社",
+   "name_reading": "かなやまじんじゃ",
+   "name_en": "Kanayama Shrine",
+   "kind": "shrine",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.534542,
+   "lon": 139.724631,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q112074451"
+  },
+  {
+   "id": 141310008,
+   "registry": null,
+   "name_ja": "若宮八幡宮",
+   "name_reading": null,
+   "name_en": "Wakamiya Hachiman‑gū",
+   "kind": "shrine",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.534661,
+   "lon": 139.724664,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616250"
+  },
+  {
+   "id": 141310009,
+   "registry": null,
+   "name_ja": "一行寺",
+   "name_reading": null,
+   "name_en": "Ichigyō-ji Temple",
+   "kind": "temple",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.533611,
+   "lon": 139.702222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q115201734"
+  },
+  {
+   "id": 141310010,
+   "registry": null,
+   "name_ja": "川崎競馬場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 141310001,
+   "place": 141310001,
+   "name_ja": "川崎山王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:8:1:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310002,
+   "place": 141310002,
+   "name_ja": "川崎大師福徳稲荷大祭・午まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "福徳稲荷大祭・午まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:21",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310003,
+   "place": 141310003,
+   "name_ja": "日枝大神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "WD:5:3:6:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310004,
+   "place": 141310002,
+   "name_ja": "川崎大師風鈴市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風鈴市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:17:5",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-21",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310005,
+   "place": 141310004,
+   "name_ja": "川崎みなと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310006,
+   "place": 141310005,
+   "name_ja": "CITTA'の祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310007,
+   "place": 141310002,
+   "name_ja": "川崎大師 初大師",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初大師",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:20:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-20",
+     "end": "2027-01-21",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310008,
+   "place": 141310002,
+   "name_ja": "川崎大師 節分会・豆まき式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会・豆まき式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310009,
+   "place": 141310002,
+   "name_ja": "川崎大師 御影供まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御影供まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:18:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-18",
+     "end": "2027-03-24",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310010,
+   "place": 141310002,
+   "name_ja": "川崎大師 花まつり週間",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり週間",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:1:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-01",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310011,
+   "place": 141310002,
+   "name_ja": "川崎大師 子どもフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "子どもフェスタ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310012,
+   "place": 141310002,
+   "name_ja": "川崎大師 柴燈大護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "柴燈大護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310013,
+   "place": 141310002,
+   "name_ja": "川崎大師 子ども盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "子ども盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:20:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310014,
+   "place": 141310002,
+   "name_ja": "川崎大師 初不動",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初不動",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:28",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310015,
+   "place": 141310002,
+   "name_ja": "川崎大師 まり塚まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まり塚まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:21",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-21",
+     "end": "2027-05-21",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310016,
+   "place": 141310007,
+   "name_ja": "かなまら祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310017,
+   "place": 141310008,
+   "name_ja": "海苔祭（厳島神社例祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310018,
+   "place": 141310009,
+   "name_ja": "一行寺の閻魔大王開帳",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "閻魔大王開帳",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310019,
+   "place": 141310007,
+   "name_ja": "金山神社 ふいご祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ふいご祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310020,
+   "place": 141310008,
+   "name_ja": "若宮八幡宮秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310021,
+   "place": 141310002,
+   "name_ja": "川崎大師 納めの大師",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納めの大師",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:21",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-21",
+     "end": "2027-12-21",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001836.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kawasaki-daishi",
+     "url": "https://www.kawasakidaishi.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141310022,
+   "place": 141310010,
+   "name_ja": "川崎競馬場 夏夜祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏夜祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

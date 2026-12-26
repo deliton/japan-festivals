@@ -1,0 +1,41 @@
+[
+ {
+  "id": "14211-001",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "source": "kanagawa-tourism",
+  "events": [
+   142110001,
+   142110002
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-002",
+  "url": "https://www.kankou-hadano.org/event/",
+  "source": "hadano-tourism",
+  "events": [
+   142110002,
+   142110003,
+   142110004,
+   142110005,
+   142110006,
+   142110007,
+   142110008,
+   142110009,
+   142110010,
+   142110011,
+   142110012,
+   142110013,
+   142110014
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.kankou-hadano.org/event/",
+  "checked_on": "2026-12-25"
+ }
+]

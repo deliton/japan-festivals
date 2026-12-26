@@ -1,0 +1,74 @@
+{
+ "places": [
+  {
+   "id": 113260001,
+   "registry": null,
+   "name_ja": "出雲伊波比神社",
+   "name_reading": "いずもいわいじんじゃ",
+   "name_en": "Izumoiwai Shrine, Moroyama",
+   "kind": "shrine",
+   "municipality": "11326",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.942847,
+   "lon": 139.311317,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30933323"
+  }
+ ],
+ "events": [
+  {
+   "id": 113260001,
+   "place": 113260001,
+   "name_ja": "出雲伊波比神社のやぶさめ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "やぶさめ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "moroyama-town",
+     "url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/rekishiminzokushiryokan/1218/16/2823.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/238/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

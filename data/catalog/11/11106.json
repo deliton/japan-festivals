@@ -1,0 +1,122 @@
+{
+ "places": [
+  {
+   "id": 111060001,
+   "registry": null,
+   "name_ja": "桜草公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 111060002,
+   "registry": null,
+   "name_ja": "田島氷川社",
+   "name_reading": "たじまひかわしゃ",
+   "name_en": "Tajimahikawasha",
+   "kind": "shrine",
+   "municipality": "11106",
+   "address_ja": null,
+   "town_ja": "大字田島",
+   "town_en": null,
+   "lat": 35.838676,
+   "lon": 139.618621,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 111060001,
+   "place": 111060001,
+   "name_ja": "さくら草まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111060002,
+   "place": 111060002,
+   "name_ja": "田島の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

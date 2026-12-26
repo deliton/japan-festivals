@@ -1,0 +1,87 @@
+[
+ {
+  "id": "11234-001",
+  "url": "https://chocotabi-saitama.jp/cat_event/festival/page/3/",
+  "source": "chocotabi-saitama",
+  "events": [],
+  "kind": "listing",
+  "dates": "none",
+  "newest_year": 2025,
+  "index": "https://chocotabi-saitama.jp/cat_event/festival/page/3/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11234-002",
+  "url": "https://www.city.yashio.lg.jp/event/matsuri/calendar/calendar.html",
+  "source": "yashio-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.yashio.lg.jp/event/matsuri/calendar/calendar.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11234-003",
+  "url": "https://www.city.yashio.lg.jp/kosodate/bunka/bunkazai/sisimai/index.html",
+  "source": "yashio-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.yashio.lg.jp/kosodate/bunka/bunkazai/sisimai/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11234-004",
+  "url": "https://www.city.yashio.lg.jp/kosodate/bunka/bunkazai/yashiosinoobisya.html",
+  "source": "yashio-city",
+  "events": [
+   112340002,
+   112340003,
+   112340004
+  ],
+  "kind": "city_culture",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.city.yashio.lg.jp/kosodate/bunka/bunkazai/yashiosinoobisya.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11234-005",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11234-006",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [
+   112340002,
+   112340003,
+   112340004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11234-007",
+  "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "source": "saitama-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "checked_on": "2026-12-25"
+ }
+]

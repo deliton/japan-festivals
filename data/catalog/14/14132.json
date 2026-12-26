@@ -1,0 +1,147 @@
+{
+ "places": [
+  {
+   "id": 141320001,
+   "registry": null,
+   "name_ja": "小向八幡大神",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14132",
+   "address_ja": null,
+   "town_ja": "小向西町三丁目",
+   "town_en": "Komukainishimachi 3",
+   "lat": 35.548079,
+   "lon": 139.687776,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141320002,
+   "registry": null,
+   "name_ja": "妙光寺",
+   "name_reading": null,
+   "name_en": "Myōkō-ji Temple",
+   "kind": "temple",
+   "municipality": "14132",
+   "address_ja": null,
+   "town_ja": "小向",
+   "town_en": "Komukaitoshibacho",
+   "lat": 35.545889,
+   "lon": 139.696583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48755115"
+  }
+ ],
+ "events": [
+  {
+   "id": 141320001,
+   "place": 141320001,
+   "name_ja": "小向の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "WD:10:1:6:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p590282.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141320002,
+   "place": 141320002,
+   "name_ja": "小向の獅子舞 妙光寺奉納舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

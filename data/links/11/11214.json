@@ -1,0 +1,83 @@
+[
+ {
+  "id": "11214-001",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/",
+  "source": "saitama-prefecture",
+  "events": [],
+  "kind": "listing",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://buntama.pref.saitama.lg.jp/bunka/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-002",
+  "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+  "source": "saitama-prefecture",
+  "events": [
+   112140007,
+   112140008,
+   112140009,
+   112140010,
+   112140011,
+   112140012
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-003",
+  "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
+  "source": "kasukabe-city",
+  "events": [
+   112140002,
+   112140003
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-004",
+  "url": "https://www.city.kasukabe.lg.jp/sumiyosa_miryoku/kanko/kasukabedemiru_asobu/16564.html",
+  "source": "kasukabe-city",
+  "events": [
+   112140003
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-005",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [
+   112140007,
+   112140008
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-006",
+  "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "source": "saitama-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "checked_on": "2026-12-25"
+ }
+]

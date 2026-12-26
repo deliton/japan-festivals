@@ -1,0 +1,396 @@
+{
+ "places": [
+  {
+   "id": 131070002,
+   "registry": null,
+   "name_ja": "錦糸公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131070003,
+   "registry": null,
+   "name_ja": "東京ミズマチ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131070004,
+   "registry": null,
+   "name_ja": "東京ソラマチ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131070005,
+   "registry": null,
+   "name_ja": "向島百花園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 131070005,
+   "place": 131070002,
+   "name_ja": "錦糸公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/kinshipark-sakura2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070008,
+   "place": 131070003,
+   "name_ja": "すみだ東京ミズマチ 七夕おりひめ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/tanabata-orihimematuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070011,
+   "place": 131070004,
+   "name_ja": "墨田区民納涼民踊大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/soramachi-natsumatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070014,
+   "place": 131070005,
+   "name_ja": "向島百花園 虫ききの会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "虫ききの会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/mushi-kiki2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070015,
+   "place": 131070005,
+   "name_ja": "向島百花園 萩まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "萩まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/agimatusuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070016,
+   "place": 131070005,
+   "name_ja": "向島百花園 月見の会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "月見の会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/tsukiminokai2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070019,
+   "place": 131070005,
+   "name_ja": "隅田川七福神めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/shichifukujin2027/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

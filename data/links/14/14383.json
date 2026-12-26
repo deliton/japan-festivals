@@ -1,0 +1,105 @@
+[
+ {
+  "id": "14383-001",
+  "url": "https://kanagawa-mzg.jp/schedule",
+  "source": "kanagawa-folk-arts",
+  "events": [],
+  "kind": "preservation",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-002",
+  "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+  "source": "kanagawa-folk-arts",
+  "events": [
+   143830001
+  ],
+  "kind": "preservation",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-003",
+  "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+  "source": "kanagawa-folk-arts",
+  "events": [
+   143830001
+  ],
+  "kind": "preservation",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-004",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+  "source": "kanagawa-tourism",
+  "events": [
+   143830002
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-005",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "source": "kanagawa-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-006",
+  "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+  "source": "kanagawa-prefecture",
+  "events": [
+   143830001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-007",
+  "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+  "source": "kanagawa-prefecture",
+  "events": [
+   143830001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14383-008",
+  "url": "https://www.town.manazuru.kanagawa.jp/soshiki/sangyoukankou/kanko/140.html",
+  "source": "manazuru-town",
+  "events": [
+   143830001,
+   143830004,
+   143830005,
+   143830006
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.town.manazuru.kanagawa.jp/soshiki/sangyoukankou/kanko/140.html",
+  "checked_on": "2026-12-25"
+ }
+]

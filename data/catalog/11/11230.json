@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 112300001,
+   "registry": null,
+   "name_ja": "大和田氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11230",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.81023,
+   "lon": 139.551507,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112300001,
+   "place": 112300001,
+   "name_ja": "大和田氷川神社はだか神輿",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "はだか神輿",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/126/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

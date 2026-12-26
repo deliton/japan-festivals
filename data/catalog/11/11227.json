@@ -1,0 +1,74 @@
+{
+ "places": [
+  {
+   "id": 112270001,
+   "registry": null,
+   "name_ja": "朝霞中央公園・青葉台公園ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112270001,
+   "place": 112270001,
+   "name_ja": "朝霞市民まつり「彩夏祭」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-08-02",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asaka-city",
+     "url": "https://www.city.asaka.lg.jp/soshiki/55/kisya-260727.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

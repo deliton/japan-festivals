@@ -1,0 +1,30 @@
+[
+ {
+  "id": "13361-001",
+  "url": "https://www.tokyo-islands.com/calendar/",
+  "source": "tokyo-islands",
+  "events": [
+   133610001,
+   133610002
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.tokyo-islands.com/calendar/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-002",
+  "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
+  "source": "oshima-town",
+  "events": [
+   133610001,
+   133610003
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

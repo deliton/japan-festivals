@@ -1,0 +1,37 @@
+[
+ {
+  "id": "11243-001",
+  "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,99861,226,845,html",
+  "source": "yoshikawa-city",
+  "events": [
+   112430005
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,99861,226,845,html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11243-002",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11243-003",
+  "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "source": "saitama-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "checked_on": "2026-12-25"
+ }
+]

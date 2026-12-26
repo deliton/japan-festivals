@@ -1,0 +1,1708 @@
+{
+ "places": [
+  {
+   "id": 112010001,
+   "registry": null,
+   "name_ja": "喜多院",
+   "name_reading": "きたいん",
+   "name_en": "Kita-in Temple",
+   "kind": "temple",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.917525,
+   "lon": 139.489067,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3080561"
+  },
+  {
+   "id": 112010002,
+   "registry": null,
+   "name_ja": "西福寺",
+   "name_reading": null,
+   "name_en": "Saifuku-ji Temple",
+   "kind": "temple",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.894796,
+   "lon": 139.455621,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134735683"
+  },
+  {
+   "id": 112010003,
+   "registry": null,
+   "name_ja": "藤宮神社",
+   "name_reading": "ふじのみやじんじゃ",
+   "name_en": "Fujinomiya Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字石田",
+   "town_en": null,
+   "lat": 35.944435,
+   "lon": 139.48822,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886995"
+  },
+  {
+   "id": 112010004,
+   "registry": null,
+   "name_ja": "成田山川越別院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112010005,
+   "registry": null,
+   "name_ja": "下老袋氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字下老袋",
+   "town_en": null,
+   "lat": 35.930566,
+   "lon": 139.531116,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010007,
+   "registry": null,
+   "name_ja": "南田島氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字南田島",
+   "town_en": null,
+   "lat": 35.901255,
+   "lon": 139.507384,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010008,
+   "registry": null,
+   "name_ja": "菅原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字今福",
+   "town_en": null,
+   "lat": 35.880888,
+   "lon": 139.473591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010009,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": "やくもじんじゃ",
+   "name_en": "Yakumo Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.892362,
+   "lon": 139.479353,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886818"
+  },
+  {
+   "id": 112010010,
+   "registry": null,
+   "name_ja": "中福稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字中福",
+   "town_en": null,
+   "lat": 35.86165,
+   "lon": 139.46532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010011,
+   "registry": null,
+   "name_ja": "観音寺",
+   "name_reading": "かんのんじ",
+   "name_en": "Kannon-ji Temple",
+   "kind": "temple",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.924957,
+   "lon": 139.479248,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134735491"
+  },
+  {
+   "id": 112010012,
+   "registry": null,
+   "name_ja": "川越八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112010013,
+   "registry": null,
+   "name_ja": "三芳野神社",
+   "name_reading": "みよしのじんじゃ",
+   "name_en": "Miyoshino Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.924197,
+   "lon": 139.492428,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11242385"
+  },
+  {
+   "id": 112010014,
+   "registry": null,
+   "name_ja": "八咫神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字上寺山",
+   "town_en": null,
+   "lat": 35.935581,
+   "lon": 139.46582,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886336"
+  },
+  {
+   "id": 112010015,
+   "registry": null,
+   "name_ja": "浅間神社",
+   "name_reading": "せんげんじんじゃ",
+   "name_en": "Sengen Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.903419,
+   "lon": 139.488983,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887328"
+  },
+  {
+   "id": 112010016,
+   "registry": null,
+   "name_ja": "平野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字今福",
+   "town_en": null,
+   "lat": 35.880888,
+   "lon": 139.473591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010017,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": "やさかじんじゃ",
+   "name_en": "Yasaka Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字鯨井",
+   "town_en": null,
+   "lat": 35.93752,
+   "lon": 139.453685,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010018,
+   "registry": null,
+   "name_ja": "白鬚神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字下小坂",
+   "town_en": null,
+   "lat": 35.947461,
+   "lon": 139.45502,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010019,
+   "registry": null,
+   "name_ja": "赤城神社",
+   "name_reading": "あかぎじんじゃ",
+   "name_en": "Akagi Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字福田",
+   "town_en": null,
+   "lat": 35.945472,
+   "lon": 139.477861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886003"
+  },
+  {
+   "id": 112010020,
+   "registry": null,
+   "name_ja": "川越氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112010021,
+   "registry": null,
+   "name_ja": "雀ノ森氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112010022,
+   "registry": null,
+   "name_ja": "古尾谷八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": "大字古谷本郷",
+   "town_en": null,
+   "lat": 35.908993,
+   "lon": 139.544091,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112010023,
+   "registry": null,
+   "name_ja": "川越熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112010025,
+   "registry": null,
+   "name_ja": "川越市街地中心部",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112010001,
+   "place": 112010001,
+   "name_ja": "初大師・だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010002,
+   "place": 112010002,
+   "name_ja": "南大塚の餅つき踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:1:2:0:-1:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010003,
+   "place": 112010003,
+   "name_ja": "筒がゆの神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010004,
+   "place": 112010001,
+   "name_ja": "喜多院 節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010005,
+   "place": 112010004,
+   "name_ja": "成田山川越別院 節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010006,
+   "place": 112010005,
+   "name_ja": "老袋の弓取式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010008,
+   "place": 112010003,
+   "name_ja": "石田の獅子舞 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010009,
+   "place": 112010005,
+   "name_ja": "老袋の万作",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010010,
+   "place": 112010007,
+   "name_ja": "南田島の足踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:14:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-14",
+     "end": "2027-04-14",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010011,
+   "place": 112010008,
+   "name_ja": "川越祭りばやし 今福菅原神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010012,
+   "place": 112010009,
+   "name_ja": "川越祭りばやし 中台八雲神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:4:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010013,
+   "place": 112010010,
+   "name_ja": "中福の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:4:19:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-19",
+     "end": "2027-04-19",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010014,
+   "place": 112010011,
+   "name_ja": "石原のささら獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010015,
+   "place": 112010012,
+   "name_ja": "茅の輪くぐり 川越八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010016,
+   "place": 112010013,
+   "name_ja": "茅の輪くぐり 三芳野神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010017,
+   "place": 112010014,
+   "name_ja": "まんぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010018,
+   "place": 112010015,
+   "name_ja": "初山",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:13:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-13",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010019,
+   "place": 112010003,
+   "name_ja": "石田の獅子舞 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010020,
+   "place": 112010016,
+   "name_ja": "川越祭りばやし 今福平野神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:7:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010021,
+   "place": 112010017,
+   "name_ja": "鯨井の万作",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:7:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010022,
+   "place": 112010018,
+   "name_ja": "下小坂の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:7:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010023,
+   "place": 112010019,
+   "name_ja": "福田の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NW:7:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010024,
+   "place": 112010020,
+   "name_ja": "茅の輪くぐり 川越氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:31:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010025,
+   "place": 112010009,
+   "name_ja": "川越祭りばやし 中台八雲神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010026,
+   "place": 112010021,
+   "name_ja": "お焚き上げ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:9:1:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-01",
+     "end": "2027-09-01",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010027,
+   "place": 112010022,
+   "name_ja": "ほろ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:9:3:0:-1:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010028,
+   "place": 112010014,
+   "name_ja": "上寺山の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010029,
+   "place": 112010004,
+   "name_ja": "火渡り祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:11:23:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010030,
+   "place": 112010023,
+   "name_ja": "酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-03",
+     "end": "2027-12-03",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010032,
+   "place": 112010025,
+   "name_ja": "川越まつり（川越氷川祭の山車行事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112010033,
+   "place": 112010025,
+   "name_ja": "川越百万灯夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 24230003,
+   "registry": null,
+   "name_ja": "大間稲荷神社",
+   "name_reading": "おおまいなりじんじゃ",
+   "name_en": "Ōma Inari Shrine",
+   "kind": "shrine",
+   "municipality": "02423",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 41.525556,
+   "lon": 140.911389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18335691"
+  }
+ ],
+ "events": [
+  {
+   "id": 24230005,
+   "place": 24230003,
+   "name_ja": "大間稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:8:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_54.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

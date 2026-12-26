@@ -1,0 +1,74 @@
+{
+ "places": [
+  {
+   "id": 112430005,
+   "registry": null,
+   "name_ja": "吉川市平沼地区（いちょう通り）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11243",
+   "address_ja": null,
+   "town_ja": "大字平沼",
+   "town_en": null,
+   "lat": 35.889099,
+   "lon": 139.857109,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112430005,
+   "place": 112430005,
+   "name_ja": "吉川八坂祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshikawa-city",
+     "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,99861,226,845,html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

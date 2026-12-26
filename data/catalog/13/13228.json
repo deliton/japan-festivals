@@ -1,0 +1,263 @@
+{
+ "places": [
+  {
+   "id": 132280001,
+   "registry": null,
+   "name_ja": "二宮神社",
+   "name_reading": "にのみやじんじゃ",
+   "name_en": "Ninomiya Shrine",
+   "kind": "shrine",
+   "municipality": "13228",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.726886,
+   "lon": 139.313572,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11371508"
+  },
+  {
+   "id": 132280002,
+   "registry": null,
+   "name_ja": "岩走神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13228",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132280003,
+   "registry": null,
+   "name_ja": "阿伎留神社",
+   "name_reading": "あきるじんじゃ",
+   "name_en": "Akiru Shrine",
+   "kind": "shrine",
+   "municipality": "13228",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.725348,
+   "lon": 139.222604,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11657213"
+  },
+  {
+   "id": 132280004,
+   "registry": null,
+   "name_ja": "都立秋留台公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13228",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 132280001,
+   "place": 132280001,
+   "name_ja": "二宮神社秋季例大祭（生姜祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭（生姜祭り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiruno-tourism",
+     "url": "https://www.akirunokanko.com/?p=9291",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiruno-tourism",
+     "url": "https://www.akirunokanko.com/?p=9301",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132280002,
+   "place": 132280002,
+   "name_ja": "正一位岩走神社例大祭（伊奈の祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiruno-tourism",
+     "url": "https://www.akirunokanko.com/?p=9291",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiruno-tourism",
+     "url": "https://www.akirunokanko.com/?p=9304",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132280003,
+   "place": 132280003,
+   "name_ja": "阿伎留神社例大祭（五日市祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（五日市祭り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:9:29:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-30",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiruno-tourism",
+     "url": "https://www.akirunokanko.com/?p=9307",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiruno-tourism",
+     "url": "https://www.akirunokanko.com/?p=9291",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132280004,
+   "place": 132280004,
+   "name_ja": "あきる野市産業祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oshima-town",
+     "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

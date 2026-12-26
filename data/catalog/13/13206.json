@@ -1,0 +1,197 @@
+{
+ "places": [
+  {
+   "id": 132060001,
+   "registry": null,
+   "name_ja": "大國魂神社",
+   "name_reading": "おおくにたまじんじゃ",
+   "name_en": "Ōkunitama Shrine",
+   "kind": "shrine",
+   "municipality": "13206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.667333,
+   "lon": 139.479,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q611678"
+  }
+ ],
+ "events": [
+  {
+   "id": 132060001,
+   "place": 132060001,
+   "name_ja": "くらやみ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "F:4:30:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-30",
+     "end": "2027-05-06",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev027/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okunitama-shrine",
+     "url": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132060002,
+   "place": 132060001,
+   "name_ja": "大國魂神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okunitama-shrine",
+     "url": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132060003,
+   "place": 132060001,
+   "name_ja": "大國魂神社 すもも祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "すもも祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:20",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-20",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okunitama-shrine",
+     "url": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132060004,
+   "place": 132060001,
+   "name_ja": "大國魂神社 秋季祭・くり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭・くり祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:9:27:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-27",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okunitama-shrine",
+     "url": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

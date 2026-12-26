@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 133640001,
+   "registry": null,
+   "name_ja": "物忌奈命神社",
+   "name_reading": "ものいみなのみことじんじゃ",
+   "name_en": "Monoimina no Mikoto Shrine",
+   "kind": "shrine",
+   "municipality": "13364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.208582,
+   "lon": 139.13488,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11570647"
+  }
+ ],
+ "events": [
+  {
+   "id": 133640001,
+   "place": 133640001,
+   "name_ja": "神津島のかつお釣り行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:8:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-02",
+     "end": "2027-08-02",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.syougai.metro.tokyo.lg.jp/image/tbunka10901.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

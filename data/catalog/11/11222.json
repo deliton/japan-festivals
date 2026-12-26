@@ -1,0 +1,218 @@
+{
+ "places": [
+  {
+   "id": 112220002,
+   "registry": null,
+   "name_ja": "北川崎地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": "大字北川崎",
+   "town_en": null,
+   "lat": 35.929463,
+   "lon": 139.80029,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112220004,
+   "registry": null,
+   "name_ja": "葛西用水と元荒川の中土手",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112220005,
+   "registry": null,
+   "name_ja": "南越谷駅・新越谷駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112220002,
+   "place": 112220002,
+   "name_ja": "北川崎の虫追い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:7:24:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112220006,
+   "place": 112220004,
+   "name_ja": "越谷花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/citypromotion/oshiete/kanko/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112220007,
+   "place": 112220005,
+   "name_ja": "南越谷阿波踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-22",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/citypromotion/oshiete/kanko/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen8gatu.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kosodate-net/q-waie/docs/q-waieosusumekiji20240701.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

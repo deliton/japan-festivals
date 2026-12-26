@@ -1,0 +1,307 @@
+{
+ "places": [
+  {
+   "id": 132080001,
+   "registry": null,
+   "name_ja": "多摩川河川敷 二ヶ領上河原堰付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132080003,
+   "registry": null,
+   "name_ja": "深大寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 132080001,
+   "place": 132080001,
+   "name_ja": "調布花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://hanabi.csa.gr.jp/about/",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2018,
+     "day": "2018-10-27",
+     "state": "held"
+    },
+    {
+     "year": 2019,
+     "day": "2019-09-07",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-09-24",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-09-21",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "chofu-tourism",
+     "url": "https://hanabi.csa.gr.jp/about/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080003,
+   "place": 132080003,
+   "name_ja": "深大寺 厄除元三大師大祭・だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄除元三大師大祭・だるま市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:3:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-03",
+     "end": "2027-03-04",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chofu-tourism",
+     "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080004,
+   "place": 132080003,
+   "name_ja": "深大寺 節分会豆まき式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会豆まき式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chofu-tourism",
+     "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080005,
+   "place": 132080003,
+   "name_ja": "深大寺鬼燈まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼燈まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chofu-tourism",
+     "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080006,
+   "place": 132080003,
+   "name_ja": "深大寺 深沙大王大祭・大般若転読会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "深沙大王大祭・大般若転読会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chofu-tourism",
+     "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080007,
+   "place": 132080003,
+   "name_ja": "深大寺 そば守観音供養祭・そば感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "そば守観音供養祭・そば感謝祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chofu-tourism",
+     "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

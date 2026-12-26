@@ -1,0 +1,72 @@
+[
+ {
+  "id": "02321-001",
+  "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://aomori-tourism.com/event/index_1_0_________.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02321-002",
+  "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02321-003",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02321-004",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02321-005",
+  "url": "https://www.town.ajigasawa.lg.jp/taisai/course.html",
+  "source": "ajigasawa-town",
+  "events": [
+   23210001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.town.ajigasawa.lg.jp/taisai/course.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02321-006",
+  "url": "https://www.town.ajigasawa.lg.jp/taisai/index.html",
+  "source": "ajigasawa-town",
+  "events": [
+   23210001
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://www.town.ajigasawa.lg.jp/taisai/index.html",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,138 @@
+{
+ "places": [
+  {
+   "id": 24450002,
+   "registry": null,
+   "name_ja": "剣吉諏訪神社・南部芸能伝承館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02445",
+   "address_ja": null,
+   "town_ja": "大字剣吉",
+   "town_en": null,
+   "lat": 40.449416,
+   "lon": 141.322647,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 24450003,
+   "registry": null,
+   "name_ja": "剣吉地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02445",
+   "address_ja": null,
+   "town_ja": "大字剣吉",
+   "town_en": null,
+   "lat": 40.449416,
+   "lon": 141.322647,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 24450005,
+   "place": 24450002,
+   "name_ja": "南部地方えんぶり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nanbu-town",
+     "url": "https://www.town.aomori-nanbu.lg.jp/page/1714.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24450006,
+   "place": 24450003,
+   "name_ja": "名川秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-07",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-05",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "nanbu-town",
+     "url": "https://www.town.aomori-nanbu.lg.jp/page/1964.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "places": [
+  {
+   "id": 111020001,
+   "registry": null,
+   "name_ja": "宮原駅東口周辺（旧中山道）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 111020002,
+   "registry": null,
+   "name_ja": "日進駅南口 日進七夕通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 111020003,
+   "registry": null,
+   "name_ja": "大和田公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 111020005,
+   "registry": null,
+   "name_ja": "日進神社",
+   "name_reading": "にっしんじんじゃ",
+   "name_en": "Nisshin Shrine",
+   "kind": "shrine",
+   "municipality": "11102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.927389,
+   "lon": 139.604639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124482328"
+  }
+ ],
+ "events": [
+  {
+   "id": 111020001,
+   "place": 111020001,
+   "name_ja": "中山道みやはらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111020002,
+   "place": 111020002,
+   "name_ja": "大宮日進七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "F:8:6:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111020003,
+   "place": 111020003,
+   "name_ja": "さいたま市花火大会 大和田公園会場",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111020005,
+   "place": 111020005,
+   "name_ja": "日進餅つき踊り 元旦",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

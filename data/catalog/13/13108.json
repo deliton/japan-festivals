@@ -1,0 +1,424 @@
+{
+ "places": [
+  {
+   "id": 131080001,
+   "registry": null,
+   "name_ja": "富岡八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080002,
+   "registry": null,
+   "name_ja": "亀戸天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 131080001,
+   "place": 131080001,
+   "name_ja": "深川八幡祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev093/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chuo-tourism",
+     "url": "https://www.chuo-kanko.or.jp/blogs/event/2607081430",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chuo-tourism",
+     "url": "https://www.chuo-kanko.or.jp/blogs/event/tagged/2026%E5%B9%B4%E5%A4%8F%E7%89%B9%E9%9B%86",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080002,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 うそ替え神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "うそ替え神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:24:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-24",
+     "end": "2027-01-25",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080003,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 節分追儺祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分追儺祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080004,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梅まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080005,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 菜種御供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "菜種御供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:25",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-25",
+     "end": "2027-02-25",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080006,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 神忌祭（松明祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神忌祭（松明祭り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:3:25",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-25",
+     "end": "2027-03-25",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080007,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 藤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "藤まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080008,
+   "place": 131080002,
+   "name_ja": "亀戸天神社例大祭・献灯明",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭・献灯明",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080009,
+   "place": 131080002,
+   "name_ja": "亀戸天神社 菊まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "菊まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameido-tenjin",
+     "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

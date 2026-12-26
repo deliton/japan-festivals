@@ -1,0 +1,714 @@
+{
+ "places": [
+  {
+   "id": 112080001,
+   "registry": null,
+   "name_ja": "所澤神明社",
+   "name_reading": null,
+   "name_en": "Tokorozawa Shinmei Shrine",
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "宮本町一丁目",
+   "town_en": "Miyamotocho 1",
+   "lat": 35.7941,
+   "lon": 139.463,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q288248"
+  },
+  {
+   "id": 112080002,
+   "registry": null,
+   "name_ja": "久米水天宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "大字久米",
+   "town_en": null,
+   "lat": 35.780351,
+   "lon": 139.46313,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112080003,
+   "registry": null,
+   "name_ja": "北野天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "小手指元町三丁目",
+   "town_en": "Kotesashimotomachi 3",
+   "lat": 35.792742,
+   "lon": 139.430489,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112080004,
+   "registry": null,
+   "name_ja": "多聞院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "大字中富",
+   "town_en": null,
+   "lat": 35.821038,
+   "lon": 139.485979,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112080005,
+   "registry": null,
+   "name_ja": "浅間神社",
+   "name_reading": "せんげんじんじゃ",
+   "name_en": "Sengen Shrine",
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "大字荒幡",
+   "town_en": null,
+   "lat": 35.776299,
+   "lon": 139.446198,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886118"
+  },
+  {
+   "id": 112080006,
+   "registry": null,
+   "name_ja": "元町コミュニティ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112080007,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "有楽町",
+   "town_en": "Yurakucho",
+   "lat": 35.793631,
+   "lon": 139.466797,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112080008,
+   "registry": null,
+   "name_ja": "瑞岩寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "大字山口",
+   "town_en": null,
+   "lat": 35.778544,
+   "lon": 139.435301,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112080009,
+   "registry": null,
+   "name_ja": "所沢市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112080010,
+   "registry": null,
+   "name_ja": "所沢航空記念公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "並木一丁目",
+   "town_en": "Namiki 1",
+   "lat": 35.798465,
+   "lon": 139.473012,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112080001,
+   "place": 112080001,
+   "name_ja": "熊手市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080002,
+   "place": 112080002,
+   "name_ja": "久米水天宮大祭（だるま市）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭（だるま市）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080003,
+   "place": 112080001,
+   "name_ja": "所澤神明社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080004,
+   "place": 112080003,
+   "name_ja": "北野天神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:21:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080005,
+   "place": 112080004,
+   "name_ja": "寅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080006,
+   "place": 112080001,
+   "name_ja": "人形供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080007,
+   "place": 112080005,
+   "name_ja": "荒幡富士の山開き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080008,
+   "place": 112080006,
+   "name_ja": "野老澤行灯廊火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080009,
+   "place": 112080007,
+   "name_ja": "天王祭（天王様）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080010,
+   "place": 112080001,
+   "name_ja": "所澤神明社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080011,
+   "place": 112080008,
+   "name_ja": "岩崎簓獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080012,
+   "place": 112080009,
+   "name_ja": "ところざわまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112080013,
+   "place": 112080010,
+   "name_ja": "所沢市民フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:10:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokorozawa-tourism",
+     "url": "https://tokoro-kankou.jp/?page_id=1009",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

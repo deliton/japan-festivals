@@ -1,0 +1,168 @@
+{
+ "places": [
+  {
+   "id": 131110001,
+   "registry": null,
+   "name_ja": "六郷神社",
+   "name_reading": "ろくごうじんじゃ",
+   "name_en": "Rokugo Shrine",
+   "kind": "shrine",
+   "municipality": "13111",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.544167,
+   "lon": 139.713056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17215324"
+  },
+  {
+   "id": 131110002,
+   "registry": null,
+   "name_ja": "池上本門寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13111",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 131110001,
+   "place": 131110001,
+   "name_ja": "六郷神社獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.syougai.metro.tokyo.lg.jp/image/tbunka10205.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131110002,
+   "place": 131110002,
+   "name_ja": "池上本門寺 新春・はしご乗り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新春・はしご乗り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ota-tourism",
+     "url": "https://o-2.jp/eventinfo/event-list/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131110003,
+   "place": 131110002,
+   "name_ja": "池上本門寺 お会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ota-tourism",
+     "url": "https://www.o-2.jp/event/oeshiki2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "meguro-city",
+     "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

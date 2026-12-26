@@ -330,20 +330,6 @@
  },
  {
   "id": "02202-026",
-  "url": "https://ja.wikipedia.org/wiki/弘前東照宮",
-  "source": "wikipedia",
-  "events": [
-   22020064,
-   22020065
-  ],
-  "kind": "wikipedia",
-  "dates": "none",
-  "newest_year": null,
-  "index": "https://ja.wikipedia.org/wiki/弘前東照宮",
-  "checked_on": "2026-12-25"
- },
- {
-  "id": "02202-027",
   "url": "https://ja.wikipedia.org/wiki/沢田ろうそくまつり",
   "source": "wikipedia",
   "events": [
@@ -356,7 +342,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02202-028",
+  "id": "02202-027",
   "url": "https://ja.wikipedia.org/wiki/胸肩神社_(青森県弘前市)",
   "source": "wikipedia",
   "events": [
@@ -369,7 +355,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02202-029",
+  "id": "02202-028",
   "url": "https://www.city.hirosaki.aomori.jp/city_promotion/topics/2025/05/2025514.html",
   "source": "hirosaki-city",
   "events": [
@@ -382,7 +368,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02202-030",
+  "id": "02202-029",
   "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00407191426141317",
   "source": "hirosaki-tourism",
   "events": [],
@@ -390,6 +376,19 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00407191426141317",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02202-030",
+  "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00412141828304216",
+  "source": "hirosaki-tourism",
+  "events": [
+   22020002
+  ],
+  "kind": "other",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00412141828304216",
   "checked_on": "2026-12-25"
  },
  {

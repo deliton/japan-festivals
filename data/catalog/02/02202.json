@@ -970,23 +970,6 @@
    "wikidata": "Q11369466"
   },
   {
-   "id": 22020062,
-   "registry": null,
-   "name_ja": "弘前東照宮",
-   "name_reading": "ひろさきとうしょうぐう",
-   "name_en": "Hirosaki Tōshō-gū",
-   "kind": "shrine",
-   "municipality": "02202",
-   "address_ja": null,
-   "town_ja": "大字笹森町",
-   "town_en": null,
-   "lat": 40.608222,
-   "lon": 140.474583,
-   "precision": "point",
-   "position_source": "wikidata",
-   "wikidata": "Q11487289"
-  },
-  {
    "id": 22020063,
    "registry": null,
    "name_ja": "大沢地区",
@@ -1089,17 +1072,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "fire",
-   "rule": null,
+   "rule": "M:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1126,6 +1109,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/沢田ろうそくまつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirosaki-tourism",
+     "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00412141828304216",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4135,88 +4123,6 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/久渡寺",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 22020064,
-   "place": 22020062,
-   "name_ja": "弘前東照宮 鎮火祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "鎮火祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:4:18",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-04-18",
-     "end": "2027-04-18",
-     "month": 4,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/弘前東照宮",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 22020065,
-   "place": 22020062,
-   "name_ja": "弘前東照宮 例祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例祭",
-   "title_en": "Annual Festival",
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:7:17",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-07-17",
-     "end": "2027-07-17",
-     "month": 7,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/弘前東照宮",
      "checked_on": "2026-12-25"
     }
    ]

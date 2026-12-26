@@ -90,9 +90,11 @@ class KindTests(unittest.TestCase):
     def test_a_float_is_a_danjiri_only_where_floats_have_that_name(self):
         autumn = event("神明社 秋祭り", "shrine", "danjiri")
         self.assertEqual(kind_of(autumn), "danjiri")
+        self.assertEqual(kind_of(autumn | {"id": 1127}), "danjiri")
         self.assertEqual(kind_of(autumn | {"id": 232050001}), "floats")
         self.assertEqual(kind_of(event("船だんじり", "shrine", "danjiri") | {"id": 245430002}), "danjiri")
-        self.assertEqual(kind_of(event("長浜曳山祭", "shrine")), "floats")
+        for name in ("長浜曳山祭", "桑名石取祭", "直方山笠"):
+            self.assertEqual(kind_of(event(name, "shrine")), "floats", name)
         self.assertEqual(kind_of(event("亀崎祇園まつり", "shrine", "danjiri") | {"id": 232050001}), "gion")
 
     def test_the_name_of_the_place_does_not_count_wherever_it_stands(self):

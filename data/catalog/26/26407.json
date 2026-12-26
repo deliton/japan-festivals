@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 264070007,
+   "registry": null,
+   "name_ja": "丹波マーケス",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 264070008,
    "registry": null,
    "name_ja": "九手神社",
@@ -101,6 +118,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 264070013,
+   "registry": null,
+   "name_ja": "京都府立丹波自然運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26407",
+   "address_ja": null,
+   "town_ja": "曽根",
+   "town_en": "Sone",
+   "lat": 35.157062,
+   "lon": 135.416219,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -146,6 +180,52 @@
     {
      "source": "kyoto-education-board",
      "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264070005,
+   "place": 264070007,
+   "name_ja": "京たんば夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyotamba-town",
+     "url": "https://www.town.kyotamba.kyoto.jp/kakukakarasagasu/syoukoukankouka/gyomuannai/16/1/1352.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/nantan/kankou/documents/irodori0803all_compressed.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -269,6 +349,47 @@
     {
      "source": "kyoto-tourism-federation",
      "url": "https://www.kyoto-kankou.or.jp/event/1523",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264070009,
+   "place": 264070013,
+   "name_ja": "丹波ちびっこまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/833",
      "checked_on": "2026-12-25"
     }
    ]

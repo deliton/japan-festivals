@@ -178,7 +178,8 @@
   "source": "kyotango-city",
   "events": [
    262120020,
-   262120023
+   262120023,
+   262120033
   ],
   "kind": "city_culture",
   "dates": "rule",
@@ -188,6 +189,19 @@
  },
  {
   "id": "26212-015",
+  "url": "https://www.city.kyotango.lg.jp/material/files/group/43/chiikigakushuhukudokuhon_vol2.pdf",
+  "source": "kyotango-city",
+  "events": [
+   262120033
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26212-016",
   "url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/1/1/3441.html",
   "source": "kyotango-city",
   "events": [
@@ -200,7 +214,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-016",
+  "id": "26212-017",
   "url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/1/1/3445.html",
   "source": "kyotango-city",
   "events": [
@@ -213,7 +227,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-017",
+  "id": "26212-018",
   "url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/1/1/3446.html",
   "source": "kyotango-city",
   "events": [
@@ -226,7 +240,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-018",
+  "id": "26212-019",
   "url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/1/1/3447.html",
   "source": "kyotango-city",
   "events": [
@@ -239,7 +253,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-019",
+  "id": "26212-020",
   "url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/1/1/3451.html",
   "source": "kyotango-city",
   "events": [
@@ -252,7 +266,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-020",
+  "id": "26212-021",
   "url": "https://www.kyotango.gr.jp/events/event/3769/",
   "source": "kyotango-tourism",
   "events": [],
@@ -263,7 +277,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-021",
+  "id": "26212-022",
   "url": "https://www.kyotango.gr.jp/events/event/44057/",
   "source": "kyotango-tourism",
   "events": [
@@ -276,7 +290,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-022",
+  "id": "26212-023",
   "url": "https://www.kyotango.gr.jp/past-event/",
   "source": "kyotango-tourism",
   "events": [
@@ -306,7 +320,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-023",
+  "id": "26212-024",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
   "events": [
@@ -317,7 +331,8 @@
    262120026,
    262120027,
    262120030,
-   262120031
+   262120031,
+   262120033
   ],
   "kind": "city_culture",
   "dates": "none",
@@ -326,7 +341,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-024",
+  "id": "26212-025",
   "url": "https://www.kyoto-kankou.or.jp/event",
   "source": "kyoto-tourism-federation",
   "events": [],
@@ -337,7 +352,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-025",
+  "id": "26212-026",
   "url": "https://www.kyoto-kankou.or.jp/event/1525",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -350,7 +365,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-026",
+  "id": "26212-027",
   "url": "https://www.kyoto-kankou.or.jp/event/1557",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -363,7 +378,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-027",
+  "id": "26212-028",
   "url": "https://www.kyoto-kankou.or.jp/event/1570",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -376,7 +391,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-028",
+  "id": "26212-029",
   "url": "https://www.kyoto-kankou.or.jp/event/1573",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -389,10 +404,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-029",
+  "id": "26212-030",
   "url": "https://www.kyoto-kankou.or.jp/event/1592",
   "source": "kyoto-tourism-federation",
-  "events": [],
+  "events": [
+   262120051
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2027,
@@ -400,7 +417,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-030",
+  "id": "26212-031",
   "url": "https://www.kyoto-kankou.or.jp/event/257",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -413,7 +430,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-031",
+  "id": "26212-032",
   "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -432,7 +449,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-032",
+  "id": "26212-033",
   "url": "https://www.pref.kyoto.jp/tango/no-shoko/7gatu-ibento.html",
   "source": "kyoto-prefecture",
   "events": [],
@@ -443,7 +460,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26212-033",
+  "id": "26212-034",
   "url": "https://www.pref.kyoto.jp/tango/no-shoko/documents/10gatuibento_1.pdf",
   "source": "kyoto-prefecture",
   "events": [

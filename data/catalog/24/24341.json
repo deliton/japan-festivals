@@ -1,0 +1,221 @@
+{
+ "places": [
+  {
+   "id": 243410001,
+   "registry": null,
+   "name_ja": "湯の山温泉（御在所ロープウエイ駐車場）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24341",
+   "address_ja": null,
+   "town_ja": "大字菰野",
+   "town_en": null,
+   "lat": 35.008765,
+   "lon": 136.469361,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 243410002,
+   "registry": null,
+   "name_ja": "廣幡神社",
+   "name_reading": "ひろはたじんじゃ",
+   "name_en": "Hirohata Shrine",
+   "kind": "shrine",
+   "municipality": "24341",
+   "address_ja": null,
+   "town_ja": "大字菰野",
+   "town_en": null,
+   "lat": 35.008765,
+   "lon": 136.469361,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 243410003,
+   "registry": null,
+   "name_ja": "福王神社",
+   "name_reading": "ふくおうじんじゃ",
+   "name_en": "Fukuō Shrine",
+   "kind": "shrine",
+   "municipality": "24341",
+   "address_ja": null,
+   "town_ja": "大字田口",
+   "town_en": null,
+   "lat": 35.084528,
+   "lon": 136.476833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929644"
+  }
+ ],
+ "events": [
+  {
+   "id": 243410001,
+   "place": 243410001,
+   "name_ja": "僧兵まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/34204",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 243410002,
+   "place": 243410002,
+   "name_ja": "廣幡神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:1:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/廣幡神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 243410003,
+   "place": 243410002,
+   "name_ja": "廣幡神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/廣幡神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 243410004,
+   "place": 243410003,
+   "name_ja": "福王神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/福王神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 263440007,
+   "registry": null,
+   "name_ja": "浄土寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26344",
+   "address_ja": null,
+   "town_ja": "大字立川",
+   "town_en": null,
+   "lat": 34.843164,
+   "lon": 135.881207,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -363,6 +380,47 @@
     {
      "source": "kyoto-tourism-federation",
      "url": "https://www.kyoto-kankou.or.jp/event/1547",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263440009,
+   "place": 263440007,
+   "name_ja": "糠塚の神縄座",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1591",
      "checked_on": "2026-12-25"
     }
    ]

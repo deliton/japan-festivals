@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": 244420001,
+   "registry": null,
+   "name_ja": "さいくう平安の杜・斎王の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24442",
+   "address_ja": null,
+   "town_ja": "大字斎宮",
+   "town_en": null,
+   "lat": 34.538437,
+   "lon": 136.624748,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244420002,
+   "registry": null,
+   "name_ja": "大淀漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24442",
+   "address_ja": null,
+   "town_ja": "大字大淀",
+   "town_en": null,
+   "lat": 34.56685,
+   "lon": 136.654332,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244420003,
+   "registry": null,
+   "name_ja": "竹神社",
+   "name_reading": "たけじんじゃ",
+   "name_en": "Take Shrine",
+   "kind": "shrine",
+   "municipality": "24442",
+   "address_ja": null,
+   "town_ja": "大字斎宮",
+   "town_en": null,
+   "lat": 34.53725,
+   "lon": 136.618667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137674386"
+  }
+ ],
+ "events": [
+  {
+   "id": 244420001,
+   "place": 244420001,
+   "name_ja": "斎王まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "SAT:6:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/report/2153",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/斎王まつり",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244420002,
+   "place": 244420002,
+   "name_ja": "大淀祇園祭と花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/38128",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大淀祇園祭",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244420003,
+   "place": 244420003,
+   "name_ja": "竹神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/竹神社_(明和町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

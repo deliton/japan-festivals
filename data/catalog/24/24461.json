@@ -1,0 +1,514 @@
+{
+ "places": [
+  {
+   "id": 244610001,
+   "registry": null,
+   "name_ja": "山田寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "山神",
+   "town_en": "Yamakami",
+   "lat": 34.464923,
+   "lon": 136.60643,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244610002,
+   "registry": null,
+   "name_ja": "梶原寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "宮古",
+   "town_en": "Miyako",
+   "lat": 34.465617,
+   "lon": 136.630496,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244610003,
+   "registry": null,
+   "name_ja": "田丸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "田丸",
+   "town_en": "Tamaru",
+   "lat": 34.491371,
+   "lon": 136.632658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244610004,
+   "registry": null,
+   "name_ja": "田宮寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "田宮寺",
+   "town_en": "Tamiyaji",
+   "lat": 34.470024,
+   "lon": 136.61418,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244610005,
+   "registry": null,
+   "name_ja": "常願寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "世古",
+   "town_en": "Seko",
+   "lat": 34.514367,
+   "lon": 136.626816,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244610006,
+   "registry": null,
+   "name_ja": "幸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "積良",
+   "town_en": "Tsumuro",
+   "lat": 34.463934,
+   "lon": 136.596506,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244610007,
+   "registry": null,
+   "name_ja": "田丸城跡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24461",
+   "address_ja": null,
+   "town_ja": "田丸",
+   "town_en": "Tamaru",
+   "lat": 34.491371,
+   "lon": 136.632658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 244610001,
+   "place": 244610001,
+   "name_ja": "山神の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:1:-1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/35106",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610002,
+   "place": 244610002,
+   "name_ja": "宮古石風呂神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5174",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610003,
+   "place": 244610003,
+   "name_ja": "田丸神社 獅子舞神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/17310",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610004,
+   "place": 244610004,
+   "name_ja": "田宮寺 初観音",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初観音",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-18",
+     "end": "2027-02-18",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5173",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610005,
+   "place": 244610004,
+   "name_ja": "田宮寺 観音会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観音会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610006,
+   "place": 244610005,
+   "name_ja": "世古の獅子舞神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610007,
+   "place": 244610006,
+   "name_ja": "幸神社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-04",
+     "end": "2027-03-04",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610008,
+   "place": 244610003,
+   "name_ja": "田丸神社 会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tamaki-town",
+     "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/gyouziyamaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244610009,
+   "place": 244610007,
+   "name_ja": "田丸城跡 桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/35166",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

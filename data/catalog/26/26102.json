@@ -1678,6 +1678,47 @@
    ]
   },
   {
+   "id": 261020029,
+   "place": 261020003,
+   "name_ja": "文子天満宮祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "WD:4:3:6:-3:0",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitano-tenmangu",
+     "url": "https://kitanotenmangu.or.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 261020030,
    "place": 261020003,
    "name_ja": "明祭",

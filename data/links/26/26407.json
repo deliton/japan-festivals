@@ -79,7 +79,9 @@
   "id": "26407-007",
   "url": "https://www.kyoto-kankou.or.jp/event/833",
   "source": "kyoto-tourism-federation",
-  "events": [],
+  "events": [
+   264070009
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2027,
@@ -110,6 +112,32 @@
   "dates": "year",
   "newest_year": 2027,
   "index": "https://www.kyoto-kankou.or.jp/event/996",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-010",
+  "url": "https://www.pref.kyoto.jp/nantan/kankou/documents/irodori0803all_compressed.pdf",
+  "source": "kyoto-prefecture",
+  "events": [
+   264070005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-011",
+  "url": "https://www.town.kyotamba.kyoto.jp/kakukakarasagasu/syoukoukankouka/gyomuannai/16/1/1352.html",
+  "source": "kyotamba-town",
+  "events": [
+   264070005
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kyotamba.kyoto.jp/kakukakarasagasu/syoukoukankouka/gyomuannai/16/1/1352.html",
   "checked_on": "2026-12-25"
  }
 ]

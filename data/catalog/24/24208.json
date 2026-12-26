@@ -1,0 +1,785 @@
+{
+ "places": [
+  {
+   "id": 242080001,
+   "registry": null,
+   "name_ja": "宇流冨志禰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "平尾",
+   "town_en": "Hirao",
+   "lat": 34.620612,
+   "lon": 136.095534,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080002,
+   "registry": null,
+   "name_ja": "極楽寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "赤目町一ノ井",
+   "town_en": "Akamecho Ichinoi",
+   "lat": 34.59151,
+   "lon": 136.07617,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080003,
+   "registry": null,
+   "name_ja": "蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "鍛冶町",
+   "town_en": "Kajimachi",
+   "lat": 34.618491,
+   "lon": 136.090808,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080004,
+   "registry": null,
+   "name_ja": "名張川新町河畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "新町",
+   "town_en": "Shimmachi",
+   "lat": 34.618793,
+   "lon": 136.085466,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080005,
+   "registry": null,
+   "name_ja": "名張中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 242080006,
+   "registry": null,
+   "name_ja": "赤目四十八滝",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "赤目町長坂",
+   "town_en": "Akamecho Nagasaka",
+   "lat": 34.57247,
+   "lon": 136.085333,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080007,
+   "registry": null,
+   "name_ja": "観阿弥ふるさと公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "上小波田",
+   "town_en": "Kamiobata",
+   "lat": 34.641513,
+   "lon": 136.138329,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080008,
+   "registry": null,
+   "name_ja": "美波多神社",
+   "name_reading": null,
+   "name_en": "美波多神社",
+   "kind": "shrine",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.669917,
+   "lon": 136.133806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137682681"
+  },
+  {
+   "id": 242080009,
+   "registry": null,
+   "name_ja": "杉谷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.634722,
+   "lon": 136.095278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137690910"
+  },
+  {
+   "id": 242080010,
+   "registry": null,
+   "name_ja": "中山神社",
+   "name_reading": "なかやまじんじゃ",
+   "name_en": "Nakayama Shrine",
+   "kind": "shrine",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.653889,
+   "lon": 136.084167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137690881"
+  },
+  {
+   "id": 242080011,
+   "registry": null,
+   "name_ja": "積田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "夏見",
+   "town_en": "Natsumi",
+   "lat": 34.618694,
+   "lon": 136.109444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137691059"
+  },
+  {
+   "id": 242080013,
+   "registry": null,
+   "name_ja": "青蓮寺",
+   "name_reading": null,
+   "name_en": "Shōren-ji Temple",
+   "kind": "temple",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "青蓮寺",
+   "town_en": "Shorenji",
+   "lat": 34.57795,
+   "lon": 136.107408,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242080014,
+   "registry": null,
+   "name_ja": "弥勒寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24208",
+   "address_ja": null,
+   "town_ja": "西田原",
+   "town_en": "Nishitawara",
+   "lat": 34.664389,
+   "lon": 136.10525,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11487410"
+  }
+ ],
+ "events": [
+  {
+   "id": 242080001,
+   "place": 242080001,
+   "name_ja": "名張秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "WD:10:-1:6:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/38123",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "nabari-city",
+     "url": "https://www.city.nabari.lg.jp/n001/020/060/20150529092442.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080002,
+   "place": 242080002,
+   "name_ja": "松明調進行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "F:3:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-12",
+     "end": "2027-03-12",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nabari-city",
+     "url": "https://www.city.nabari.lg.jp/n001/020/060/20150529092442.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/36471",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080003,
+   "place": 242080003,
+   "name_ja": "八日戎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:2:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/34488",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "nabari-city",
+     "url": "https://www.city.nabari.lg.jp/n001/020/060/20150529092442.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080004,
+   "place": 242080004,
+   "name_ja": "名張川納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/35260",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "nabari-city",
+     "url": "https://www.city.nabari.lg.jp/n001/020/060/20150529092442.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080005,
+   "place": 242080005,
+   "name_ja": "名張桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/34927",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080006,
+   "place": 242080006,
+   "name_ja": "春の赤目四十八滝参り 護摩法要と火渡り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:3:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/32358",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "nabari-city",
+     "url": "https://www.city.nabari.lg.jp/n001/020/060/20150529092442.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080007,
+   "place": 242080007,
+   "name_ja": "観阿弥祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nabari-city",
+     "url": "https://www.city.nabari.lg.jp/n001/020/060/20150529092442.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080008,
+   "place": 242080008,
+   "name_ja": "美波多神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美波多神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080009,
+   "place": 242080009,
+   "name_ja": "杉谷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-25",
+     "end": "2027-11-25",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉谷神社_(名張市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080010,
+   "place": 242080010,
+   "name_ja": "中山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中山神社_(名張市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080011,
+   "place": 242080011,
+   "name_ja": "積田神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-21",
+     "end": "2027-07-21",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/積田神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080012,
+   "place": 242080014,
+   "name_ja": "弥勒寺 あじさい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "あじさい祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弥勒寺_(名張市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242080013,
+   "place": 242080013,
+   "name_ja": "青蓮寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青蓮寺_(名張市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

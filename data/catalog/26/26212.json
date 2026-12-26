@@ -392,6 +392,23 @@
    "wikidata": null
   },
   {
+   "id": 262120039,
+   "registry": null,
+   "name_ja": "河上三神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26212",
+   "address_ja": null,
+   "town_ja": "久美浜町布袋野",
+   "town_en": "Kumihamacho Hotaino",
+   "lat": 35.532214,
+   "lon": 134.932213,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 262120040,
    "registry": null,
    "name_ja": "如意寺",
@@ -523,6 +540,23 @@
    "town_en": "Kumihamacho",
    "lat": 35.607463,
    "lon": 134.891294,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262120050,
+   "registry": null,
+   "name_ja": "岡成地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26212",
+   "address_ja": null,
+   "town_ja": "丹後町間人",
+   "town_en": "Tangocho Taiza",
+   "lat": 35.729017,
+   "lon": 135.09399,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -1697,6 +1731,57 @@
    ]
   },
   {
+   "id": 262120033,
+   "place": 262120039,
+   "name_ja": "布袋野の三番叟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyotango-city",
+     "url": "https://www.city.kyotango.lg.jp/material/files/group/43/03dai3syou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyotango-city",
+     "url": "https://www.city.kyotango.lg.jp/material/files/group/43/chiikigakushuhukudokuhon_vol2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 262120034,
    "place": 262120002,
    "name_ja": "峰山町 秋祭り巡行",
@@ -2322,6 +2407,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/海蔵寺_(京丹後市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262120051,
+   "place": 262120050,
+   "name_ja": "百度打ち",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1592",
      "checked_on": "2026-12-25"
     }
    ]

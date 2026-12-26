@@ -1,0 +1,667 @@
+{
+ "places": [
+  {
+   "id": 244710001,
+   "registry": null,
+   "name_ja": "瀧原宮",
+   "name_reading": "たきはらのみや",
+   "name_en": "Takihara-no-miya",
+   "kind": "shrine",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "滝原",
+   "town_en": "Takihara",
+   "lat": 34.366046,
+   "lon": 136.425911,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11566292"
+  },
+  {
+   "id": 244710002,
+   "registry": null,
+   "name_ja": "頭之宮四方神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "大内山",
+   "town_en": "Ouchiyama",
+   "lat": 34.274538,
+   "lon": 136.326565,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244710003,
+   "registry": null,
+   "name_ja": "錦漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "錦",
+   "town_en": "Nishiki",
+   "lat": 34.236819,
+   "lon": 136.39543,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244710004,
+   "registry": null,
+   "name_ja": "柏野",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "柏野",
+   "town_en": "Kashiwano",
+   "lat": 34.309297,
+   "lon": 136.426726,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244710005,
+   "registry": null,
+   "name_ja": "阿曽",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "阿曽",
+   "town_en": "Aso",
+   "lat": 34.334242,
+   "lon": 136.420146,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244710006,
+   "registry": null,
+   "name_ja": "やはしら公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "阿曽",
+   "town_en": "Aso",
+   "lat": 34.334242,
+   "lon": 136.420146,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244710007,
+   "registry": null,
+   "name_ja": "錦神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24471",
+   "address_ja": null,
+   "town_ja": "錦",
+   "town_en": "Nishiki",
+   "lat": 34.236819,
+   "lon": 136.39543,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 244710001,
+   "place": 244710001,
+   "name_ja": "瀧原宮大祭・大紀ふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭・大紀ふれあいまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-10-29",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-10-27",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-10-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710002,
+   "place": 244710002,
+   "name_ja": "頭之宮四方神社 水取神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "水取神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/8193",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/頭之宮四方神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710003,
+   "place": 244710002,
+   "name_ja": "頭之宮四方神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-16",
+     "end": "2027-11-16",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/頭之宮四方神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710004,
+   "place": 244710002,
+   "name_ja": "頭之宮四方神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/頭之宮四方神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710005,
+   "place": 244710003,
+   "name_ja": "錦花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5075",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710006,
+   "place": 244710003,
+   "name_ja": "錦ぶりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-03-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/38543",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710007,
+   "place": 244710004,
+   "name_ja": "柏野夏祭り（天王祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り（天王祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-11",
+     "end": "2026-07-11",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-13",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-07-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710008,
+   "place": 244710005,
+   "name_ja": "阿曽ふるさと夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ふるさと夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-14",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710009,
+   "place": 244710006,
+   "name_ja": "やはしら公園 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:23",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-23",
+     "end": "2026-11-23",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-23",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-11-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244710010,
+   "place": 244710007,
+   "name_ja": "八幡祭（錦）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-11",
+     "end": "2026-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-01-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "taiki-town",
+     "url": "https://www.town.taiki.mie.jp/soshiki/shokokanko/gyomu/280.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

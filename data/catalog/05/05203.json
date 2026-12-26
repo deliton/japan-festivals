@@ -2052,17 +2052,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "S:1:2",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2182,7 +2182,7 @@
   {
    "id": 52030035,
    "place": 52030042,
-   "name_ja": "増田の梵天",
+   "name_ja": "増田・冬まつり（増田の梵天）",
    "name_reading": null,
    "name_en": null,
    "title_ja": null,
@@ -2195,17 +2195,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "F:2:20",
+   "rule": "NEAR:2:20:6:0:0",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-02-20",
-     "end": "2027-02-20",
+     "start": "2027-02-21",
+     "end": "2027-02-21",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

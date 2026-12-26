@@ -1500,23 +1500,39 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:2",
-   "every_years": 1,
+   "rule": "S:2:3",
+   "every_years": 2,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-02-15",
+     "end": "2026-02-15",
      "month": 2,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2028,
+     "start": "2028-02-20",
+     "end": "2028-02-20",
+     "month": 2,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-15",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kazuno-city",
@@ -1526,6 +1542,11 @@
     {
      "source": "kazuno-city",
      "url": "https://www.city.kazuno.lg.jp/material/files/group/23/kazunochiikibunkazaihozonkatuyouchiikikeikaku_Mainstory_JanuaryChange.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kazuno-city",
+     "url": "https://www.city.kazuno.lg.jp/material/files/group/1/R8-1019-0301-tanpe-ji.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,5 +1,338 @@
 [
  {
+  "code": "26100",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市",
+  "name_en": "Kyoto",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26101",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市北区",
+  "name_en": "Kita-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26102",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市上京区",
+  "name_en": "Kamigyo-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26103",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市左京区",
+  "name_en": "Sakyo-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26104",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市中京区",
+  "name_en": "Nakagyo-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26105",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市東山区",
+  "name_en": "Higashiyama-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26106",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市下京区",
+  "name_en": "Shimogyo-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26107",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市南区",
+  "name_en": "Minami-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26108",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市右京区",
+  "name_en": "Ukyo-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26109",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市伏見区",
+  "name_en": "Fushimi-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26110",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市山科区",
+  "name_en": "Yamashina-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26111",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京都市西京区",
+  "name_en": "Nishikyo-ku, Kyoto",
+  "parent": "26100",
+  "surveyed_on": null
+ },
+ {
+  "code": "26201",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "福知山市",
+  "name_en": "Fukuchiyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26202",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "舞鶴市",
+  "name_en": "Maizuru",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26203",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "綾部市",
+  "name_en": "Ayabe",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26204",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "宇治市",
+  "name_en": "Uji",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26205",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "宮津市",
+  "name_en": "Miyazu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26206",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "亀岡市",
+  "name_en": "Kameoka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26207",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "城陽市",
+  "name_en": "Joyo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26208",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "向日市",
+  "name_en": "Muko",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26209",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "長岡京市",
+  "name_en": "Nagaokakyo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26210",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "八幡市",
+  "name_en": "Yawata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26211",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京田辺市",
+  "name_en": "Kyotanabe",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26212",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京丹後市",
+  "name_en": "Kyotango",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26213",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "南丹市",
+  "name_en": "Nantan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26214",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "木津川市",
+  "name_en": "Kizugawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26303",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "大山崎町",
+  "name_en": "Oyamazaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26322",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "久御山町",
+  "name_en": "Kumiyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26343",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "井手町",
+  "name_en": "Ide",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26344",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "宇治田原町",
+  "name_en": "Ujitawara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26364",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "笠置町",
+  "name_en": "Kasagi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26365",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "和束町",
+  "name_en": "Wazuka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26366",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "精華町",
+  "name_en": "Seika",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26367",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "南山城村",
+  "name_en": "Minamiyamashiro",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26407",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "京丹波町",
+  "name_en": "Kyotamba",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26463",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "伊根町",
+  "name_en": "Ine",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "26465",
+  "prefecture_ja": "京都府",
+  "prefecture_en": "Kyoto",
+  "name_ja": "与謝野町",
+  "name_en": "Yosano",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
   "code": "27100",
   "prefecture_ja": "大阪府",
   "prefecture_en": "Osaka",

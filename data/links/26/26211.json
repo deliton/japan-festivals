@@ -1,0 +1,44 @@
+[
+ {
+  "id": "26211-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-002",
+  "url": "https://www.city.kyotanabe.lg.jp/cmsfiles/contents/0000022/22860/2510kyotanabe1.pdf",
+  "source": "kyotanabe-city",
+  "events": [
+   262110005,
+   262110006,
+   262110007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-003",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262110001,
+   262110002,
+   262110003,
+   262110005
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ }
+]

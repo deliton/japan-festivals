@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 263440001,
+   "registry": null,
+   "name_ja": "御栗栖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26344",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 263440001,
+   "place": 263440001,
+   "name_ja": "田原祭（三社祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

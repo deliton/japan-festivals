@@ -1,0 +1,179 @@
+[
+ {
+  "id": "26104-001",
+  "url": "https://ja.kyoto.travel/event/search.php?category_id=1",
+  "source": "kyoto-city-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://ja.kyoto.travel/event/search.php?category_id=1",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-002",
+  "url": "https://ja.kyoto.travel/event/season/",
+  "source": "kyoto-city-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://ja.kyoto.travel/event/season/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-003",
+  "url": "https://ja.kyoto.travel/event/season/january/",
+  "source": "kyoto-city-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://ja.kyoto.travel/event/season/january/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-004",
+  "url": "https://ja.kyoto.travel/event/single.php?event_id=6603",
+  "source": "kyoto-city-tourism",
+  "events": [
+   261040003,
+   261040004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://ja.kyoto.travel/event/single.php?event_id=6603",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-005",
+  "url": "https://ja.kyoto.travel/event/single.php?event_id=7047",
+  "source": "kyoto-city-tourism",
+  "events": [
+   261040012,
+   261040013
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://ja.kyoto.travel/event/single.php?event_id=7047",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-006",
+  "url": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+  "source": "kyoto-city-tourism",
+  "events": [
+   261040001,
+   261040002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-007",
+  "url": "https://ja.kyoto.travel/news/format.php?id=458",
+  "source": "kyoto-city-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://ja.kyoto.travel/news/format.php?id=458",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-008",
+  "url": "https://kyo-tsunagu.city.kyoto.lg.jp/oyako/calendar/",
+  "source": "kyoto-heritage",
+  "events": [
+   261040011
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2022,
+  "index": "https://kyo-tsunagu.city.kyoto.lg.jp/oyako/calendar/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-009",
+  "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf",
+  "source": "kyoto-city-heritage",
+  "events": [
+   261040003,
+   261040004,
+   261040008,
+   261040009,
+   261040010,
+   261040012,
+   261040013
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2018,
+  "index": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-010",
+  "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/1118.pdf",
+  "source": "kyoto-city",
+  "events": [
+   261040005,
+   261040006,
+   261040007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-011",
+  "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/R8ecoevent1ran.pdf",
+  "source": "kyoto-city",
+  "events": [
+   261040005,
+   261040006,
+   261040007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-012",
+  "url": "https://www.city.kyoto.lg.jp/sogo/page/0000355823.html",
+  "source": "kyoto-city",
+  "events": [
+   261040004
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26104-013",
+  "url": "https://www.city.kyoto.lg.jp/sogo/page/0000356900.html",
+  "source": "kyoto-city",
+  "events": [
+   261040014,
+   261040015,
+   261040016,
+   261040017
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

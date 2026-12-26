@@ -1,0 +1,335 @@
+{
+ "places": [
+  {
+   "id": 262090001,
+   "registry": null,
+   "name_ja": "長岡天満宮",
+   "name_reading": "ながおかてんまんぐう",
+   "name_en": "Nagaoka Tenmangū",
+   "kind": "shrine",
+   "municipality": "26209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.922833,
+   "lon": 135.686333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11652030"
+  },
+  {
+   "id": 262090002,
+   "registry": null,
+   "name_ja": "楊谷寺（柳谷観音）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262090003,
+   "registry": null,
+   "name_ja": "長岡天満宮八条ヶ池",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262090004,
+   "registry": null,
+   "name_ja": "長岡第六小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 262090001,
+   "place": 262090001,
+   "name_ja": "梅花祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262090002,
+   "place": 262090001,
+   "name_ja": "桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262090003,
+   "place": 262090001,
+   "name_ja": "長岡京たけのこフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262090004,
+   "place": 262090002,
+   "name_ja": "あじさいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262090005,
+   "place": 262090003,
+   "name_ja": "八条ヶ池夏灯籠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262090006,
+   "place": 262090004,
+   "name_ja": "長岡京ガラシャ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagaokakyo-city",
+     "url": "https://www.city.nagaokakyo.lg.jp/0000015387.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

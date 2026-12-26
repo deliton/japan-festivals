@@ -1,0 +1,604 @@
+{
+ "places": [
+  {
+   "id": 262130001,
+   "registry": null,
+   "name_ja": "八木大堰橋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262130002,
+   "registry": null,
+   "name_ja": "美山町盛郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": "美山町盛郷",
+   "town_en": "Miyamacho Morisato",
+   "lat": 35.347124,
+   "lon": 135.59783,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262130003,
+   "registry": null,
+   "name_ja": "美山町殿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262130004,
+   "registry": null,
+   "name_ja": "美山町川合",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262130005,
+   "registry": null,
+   "name_ja": "美山町芦生",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": "美山町芦生",
+   "town_en": "Miyamacho Ashiu",
+   "lat": 35.321825,
+   "lon": 135.750623,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262130011,
+   "registry": null,
+   "name_ja": "多治神社",
+   "name_reading": "たじじんじゃ",
+   "name_en": "Taji Shrine",
+   "kind": "shrine",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": "日吉町田原",
+   "town_en": "Hiyoshicho Tawara",
+   "lat": 35.199009,
+   "lon": 135.520869,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11430844"
+  },
+  {
+   "id": 262130012,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262130013,
+   "registry": null,
+   "name_ja": "普門院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": "日吉町中世木",
+   "town_en": "Hiyoshicho Nakaseki",
+   "lat": 35.163784,
+   "lon": 135.550623,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262130014,
+   "registry": null,
+   "name_ja": "西光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 262130001,
+   "place": 262130001,
+   "name_ja": "京都南丹市花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130002,
+   "place": 262130002,
+   "name_ja": "盛郷の上げ松",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_1010911.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130003,
+   "place": 262130003,
+   "name_ja": "殿の上げ松",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_1010911.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130004,
+   "place": 262130004,
+   "name_ja": "川合の上げ松",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_1010911.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130005,
+   "place": 262130005,
+   "name_ja": "芦生の松上げ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_1010911.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130011,
+   "place": 262130011,
+   "name_ja": "田原の御田",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78615.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130012,
+   "place": 262130011,
+   "name_ja": "田原のカッコスリ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78615.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130013,
+   "place": 262130012,
+   "name_ja": "日吉神社の馬馳け",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "馬馳け",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78615.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130014,
+   "place": 262130013,
+   "name_ja": "牧山の松明行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78615.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262130015,
+   "place": 262130014,
+   "name_ja": "西光寺六斎念仏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "六斎念仏",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nantan-city",
+     "url": "https://www.city.nantan.kyoto.jp/www/even/121/000/000/index_78461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

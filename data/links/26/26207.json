@@ -1,0 +1,65 @@
+[
+ {
+  "id": "26207-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-002",
+  "url": "https://www.city.joyo.kyoto.jp/joint/0000003748.html",
+  "source": "joyo-city",
+  "events": [
+   262070001,
+   262070002,
+   262070003,
+   262070004,
+   262070005,
+   262070007,
+   262070008,
+   262070009,
+   262070010,
+   262070011,
+   262070012,
+   262070013
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2019,
+  "index": "https://www.city.joyo.kyoto.jp/joint/0000003748.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-003",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262070002,
+   262070003,
+   262070004
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-004",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/r8october.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262070001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

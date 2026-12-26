@@ -1,0 +1,48 @@
+[
+ {
+  "id": "26322-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26322-002",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [
+   263220003
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26322-003",
+  "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+  "source": "kumiyama-town",
+  "events": [
+   263220002,
+   263220003,
+   263220004,
+   263220005,
+   263220007,
+   263220008,
+   263220009,
+   263220010,
+   263220011,
+   263220012
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.town.kumiyama.lg.jp/0000000280.html",
+  "checked_on": "2026-12-25"
+ }
+]

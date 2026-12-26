@@ -1,0 +1,53 @@
+[
+ {
+  "id": "26204-001",
+  "url": "https://ochanokyoto.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-002",
+  "url": "https://www.city.uji.kyoto.jp/site/uji-kankou/1277.html",
+  "source": "uji-city",
+  "events": [
+   262040006
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.uji.kyoto.jp/site/uji-kankou/1277.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-003",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262040001,
+   262040003,
+   262040004,
+   262040005
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-004",
+  "url": "https://www.pref.kyoto.jp/yamashiro/ocha/yamashirocarendar.html",
+  "source": "kyoto-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2022,
+  "index": "https://www.pref.kyoto.jp/yamashiro/ocha/yamashirocarendar.html",
+  "checked_on": "2026-12-25"
+ }
+]

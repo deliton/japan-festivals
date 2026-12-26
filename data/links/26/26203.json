@@ -1,0 +1,62 @@
+[
+ {
+  "id": "26203-001",
+  "url": "https://www.ayabe-kankou.net/event/",
+  "source": "ayabe-tourism",
+  "events": [
+   262030004,
+   262030005,
+   262030006,
+   262030007,
+   262030009,
+   262030010,
+   262030015,
+   262030016,
+   262030020
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.ayabe-kankou.net/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26203-002",
+  "url": "https://www.ayabe-kankou.net/spot/hatsuebisu/",
+  "source": "ayabe-tourism",
+  "events": [
+   262030020
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.ayabe-kankou.net/spot/hatsuebisu/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26203-003",
+  "url": "https://www.ayabe-kankou.net/spot/oyogihatimangu/",
+  "source": "ayabe-tourism",
+  "events": [
+   262030019
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.ayabe-kankou.net/spot/oyogihatimangu/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26203-004",
+  "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "source": "kyoto-education-board",
+  "events": [
+   262030019
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2023,
+  "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ }
+]

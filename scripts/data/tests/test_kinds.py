@@ -4,7 +4,15 @@ from kinds import kind_of
 
 
 def event(name: str, category: str = "community", motif: str = "general", title: str | None = None) -> dict:
-    return {"id": 271000001, "name_ja": name, "title_ja": title, "type": "matsuri", "category": category, "motif": motif, "rule": None}
+    return {
+        "id": 271000001,
+        "name_ja": name,
+        "title_ja": title,
+        "type": "matsuri",
+        "category": category,
+        "motif": motif,
+        "rule": None,
+    }
 
 
 BY_NAME = (

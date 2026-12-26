@@ -1,0 +1,787 @@
+{
+ "places": [
+  {
+   "id": 292080001,
+   "registry": null,
+   "name_ja": "吉祥草寺",
+   "name_reading": "きっしょうそうじ",
+   "name_en": "Kisshoso-ji Temple",
+   "kind": "temple",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": "大字茅原",
+   "town_en": null,
+   "lat": 34.461167,
+   "lon": 135.748583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q42707007"
+  },
+  {
+   "id": 292080002,
+   "registry": null,
+   "name_ja": "葛城一言主神社",
+   "name_reading": "かつらぎひとことぬしじんじゃ",
+   "name_en": "Katsuragi Hitokotonushi Shrine",
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.44548,
+   "lon": 135.711826,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620885"
+  },
+  {
+   "id": 292080003,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292080004,
+   "registry": null,
+   "name_ja": "八幡神社（伏見）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": "大字伏見",
+   "town_en": null,
+   "lat": 34.412778,
+   "lon": 135.70153,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292080005,
+   "registry": null,
+   "name_ja": "鴨都波神社",
+   "name_reading": "かもつばじんじゃ",
+   "name_en": "Kamotsuba Shrine",
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.460466,
+   "lon": 135.732843,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11675614"
+  },
+  {
+   "id": 292080006,
+   "registry": null,
+   "name_ja": "葛木御歳神社",
+   "name_reading": "かつらぎみとしじんじゃ",
+   "name_en": "Katsuragi Mitoshi Shrine",
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.422505,
+   "lon": 135.723954,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620955"
+  },
+  {
+   "id": 292080007,
+   "registry": null,
+   "name_ja": "高鴨神社",
+   "name_reading": "たかかもじんじゃ",
+   "name_en": "Takakamo Shrine",
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.408181,
+   "lon": 135.707614,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11673295"
+  },
+  {
+   "id": 292080008,
+   "registry": null,
+   "name_ja": "野口神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292080010,
+   "registry": null,
+   "name_ja": "本久寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292080011,
+   "registry": null,
+   "name_ja": "東名柄天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292080012,
+   "registry": null,
+   "name_ja": "御所まち一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 292080001,
+   "place": 292080001,
+   "name_ja": "茅原のとんど",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "F:1:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080003,
+   "place": 292080003,
+   "name_ja": "御所 初えびす",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:2:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-09",
+     "end": "2027-02-09",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080004,
+   "place": 292080004,
+   "name_ja": "八幡神社 御田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080005,
+   "place": 292080005,
+   "name_ja": "鴨都波神社 御田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御田祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080006,
+   "place": 292080006,
+   "name_ja": "葛木御歳神社 御田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御田祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080007,
+   "place": 292080007,
+   "name_ja": "日本さくら草祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:20:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-05-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080008,
+   "place": 292080008,
+   "name_ja": "蛇穴の蛇曳き汁掛け祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080009,
+   "place": 292080005,
+   "name_ja": "ススキ提灯献灯行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "F:7:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080011,
+   "place": 292080010,
+   "name_ja": "角之進祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080012,
+   "place": 292080011,
+   "name_ja": "東名柄の立山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080014,
+   "place": 292080007,
+   "name_ja": "高鴨神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:10:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080015,
+   "place": 292080002,
+   "name_ja": "葛城一言主神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080016,
+   "place": 292080012,
+   "name_ja": "御所まち霜月祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292080017,
+   "place": 292080001,
+   "name_ja": "吉祥草寺 採燈大護摩大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "採燈大護摩大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:11:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76550",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

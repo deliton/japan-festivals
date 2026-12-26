@@ -1,0 +1,409 @@
+{
+ "places": [
+  {
+   "id": 252120001,
+   "registry": null,
+   "name_ja": "日置神社・津野神社・平ヶ崎馬場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 252120002,
+   "registry": null,
+   "name_ja": "海津天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 252120003,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25212",
+   "address_ja": null,
+   "town_ja": "勝野",
+   "town_en": "Katsuno",
+   "lat": 35.292926,
+   "lon": 136.002547,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 252120004,
+   "registry": null,
+   "name_ja": "大荒比古神社",
+   "name_reading": "おおあらひこじんじゃ",
+   "name_en": "Ōarahiko Shrine",
+   "kind": "shrine",
+   "municipality": "25212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.355543,
+   "lon": 136.014139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438675"
+  },
+  {
+   "id": 252120005,
+   "registry": null,
+   "name_ja": "白鬚神社",
+   "name_reading": "しらひげじんじゃ",
+   "name_en": "Shirahige Shrine",
+   "kind": "shrine",
+   "municipality": "25212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.274444,
+   "lon": 136.011111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q705303"
+  },
+  {
+   "id": 252120006,
+   "registry": null,
+   "name_ja": "おっきん椋川交流館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 252120001,
+   "place": 252120001,
+   "name_ja": "川上祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/13835/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takashima-tourism",
+     "url": "https://takashima-kanko.jp/2025/03/post_675.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252120002,
+   "place": 252120002,
+   "name_ja": "海津まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/145/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takashima-tourism",
+     "url": "https://takashima-kanko.jp/spot/2018/06/post_131.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252120003,
+   "place": 252120003,
+   "name_ja": "大溝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/185/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takashima-tourism",
+     "url": "https://takashima-kanko.jp/spot/2018/06/post_137.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252120004,
+   "place": 252120004,
+   "name_ja": "七川祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/126/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takashima-city",
+     "url": "https://www.city.takashima.lg.jp/soshiki/kyoikusomubu/bunkazaika/1/1/705.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shiga-prefecture",
+     "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252120005,
+   "place": 252120005,
+   "name_ja": "白鬚まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:5:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-06",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/264/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252120006,
+   "place": 252120006,
+   "name_ja": "おっきん！椋川",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/26233/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event06",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

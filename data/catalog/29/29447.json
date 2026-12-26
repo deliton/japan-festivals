@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 294470001,
+   "registry": null,
+   "name_ja": "平維盛歴史の里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29447",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294470001,
+   "place": 294470001,
+   "name_ja": "平維盛の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

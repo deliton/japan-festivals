@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 294270001,
+   "registry": null,
+   "name_ja": "廣瀬大社",
+   "name_reading": "ひろせたいしゃ",
+   "name_en": "Hirose Shrine",
+   "kind": "shrine",
+   "municipality": "29427",
+   "address_ja": null,
+   "town_ja": "大字川合",
+   "town_en": null,
+   "lat": 34.591543,
+   "lon": 135.748335,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q705281"
+  }
+ ],
+ "events": [
+  {
+   "id": 294270001,
+   "place": 294270001,
+   "name_ja": "砂かけ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://hirosetaisya.p-kit.com/page0009.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirose-taisha",
+     "url": "https://hirosetaisya.p-kit.com/page0009.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

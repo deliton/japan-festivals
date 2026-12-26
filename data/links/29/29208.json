@@ -1,0 +1,68 @@
+[
+ {
+  "id": "29208-001",
+  "url": "https://local-media.heteml.net/archives/76550",
+  "source": "localog",
+  "events": [
+   292080001,
+   292080003,
+   292080004,
+   292080005,
+   292080006,
+   292080007,
+   292080008,
+   292080009,
+   292080011,
+   292080012,
+   292080014,
+   292080015,
+   292080016,
+   292080017
+  ],
+  "kind": "local_news",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/76550",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-002",
+  "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+  "source": "nara-prefecture",
+  "events": [
+   292080001,
+   292080008
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-003",
+  "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+  "source": "nara-prefecture",
+  "events": [
+   292080001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-004",
+  "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
+  "source": "nara-tourism",
+  "events": [
+   292080001
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
+  "checked_on": "2026-12-25"
+ }
+]

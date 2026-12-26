@@ -1,0 +1,180 @@
+{
+ "places": [
+  {
+   "id": 294020001,
+   "registry": null,
+   "name_ja": "明日香村役場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294020002,
+   "registry": null,
+   "name_ja": "飛鳥坐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294020008,
+   "registry": null,
+   "name_ja": "稲渕棚田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": "大字稲渕",
+   "town_en": null,
+   "lat": 34.455511,
+   "lon": 135.82547,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294020001,
+   "place": 294020001,
+   "name_ja": "あすかふるさと夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020002,
+   "place": 294020002,
+   "name_ja": "飛鳥坐神社 おんだ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おんだ祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asuka-village",
+     "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020008,
+   "place": 294020008,
+   "name_ja": "稲渕棚田 案山子祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "案山子祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/matsuri-gyuji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

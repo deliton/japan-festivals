@@ -1,0 +1,66 @@
+[
+ {
+  "id": "29202-001",
+  "url": "https://local-media.heteml.net/archives/76385",
+  "source": "localog",
+  "events": [
+   292020001,
+   292020002,
+   292020003,
+   292020005,
+   292020006,
+   292020007,
+   292020008,
+   292020009,
+   292020010,
+   292020012,
+   292020014,
+   292020015,
+   292020017,
+   292020018,
+   292020019
+  ],
+  "kind": "local_news",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/76385",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-002",
+  "url": "https://www.city.yamatotakada.nara.jp/kanko/eventcalender/index.html",
+  "source": "other",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.yamatotakada.nara.jp/kanko/eventcalender/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-003",
+  "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+  "source": "nara-prefecture",
+  "events": [
+   292020005
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-004",
+  "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+  "source": "nara-prefecture",
+  "events": [
+   292020001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.pref.nara.lg.jp/n138/17610.html",
+  "checked_on": "2026-12-25"
+ }
+]

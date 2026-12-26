@@ -1,0 +1,388 @@
+{
+ "places": [
+  {
+   "id": 292110001,
+   "registry": null,
+   "name_ja": "當麻寺",
+   "name_reading": null,
+   "name_en": "Taima-dera Temple",
+   "kind": "temple",
+   "municipality": "29211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.516078,
+   "lon": 135.694638,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q478979"
+  },
+  {
+   "id": 292110002,
+   "registry": null,
+   "name_ja": "當麻寺中之坊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292110003,
+   "registry": null,
+   "name_ja": "當麻寺・石光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292110010,
+   "registry": null,
+   "name_ja": "笛吹神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292110013,
+   "registry": null,
+   "name_ja": "葛城市役所當麻庁舎前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 292110001,
+   "place": 292110001,
+   "name_ja": "當麻寺 聖衆来迎練供養会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "聖衆来迎練供養会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:4:14:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-14",
+     "end": "2027-04-14",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taimadera-nakanobo",
+     "url": "https://www.taimadera.org/purpose/3/p8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76454",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292110002,
+   "place": 292110002,
+   "name_ja": "當麻曼荼羅 蓮華会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-23",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taimadera-nakanobo",
+     "url": "https://www.taimadera.org/purpose/3/p8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292110003,
+   "place": 292110002,
+   "name_ja": "中将姫髪供養会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:16:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-16",
+     "end": "2027-06-16",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taimadera-nakanobo",
+     "url": "https://www.taimadera.org/purpose/3/p8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292110004,
+   "place": 292110002,
+   "name_ja": "中之坊 護摩祈祷・茶筌供養会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:16:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-16",
+     "end": "2027-11-16",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taimadera-nakanobo",
+     "url": "https://www.taimadera.org/purpose/3/p8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292110005,
+   "place": 292110003,
+   "name_ja": "葛城市ぼたん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:15:31",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-05-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76454",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292110012,
+   "place": 292110010,
+   "name_ja": "笛吹神社 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:7:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76454",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292110015,
+   "place": 292110013,
+   "name_ja": "當麻のだんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76454",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

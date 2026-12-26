@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 294520001,
+   "registry": null,
+   "name_ja": "迫商工会付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29452",
+   "address_ja": null,
+   "town_ja": "大字迫",
+   "town_en": null,
+   "lat": 34.3367,
+   "lon": 135.948463,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294520001,
+   "place": 294520001,
+   "name_ja": "かみせ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/8gatu-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

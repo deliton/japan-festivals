@@ -1,0 +1,205 @@
+{
+ "places": [
+  {
+   "id": 293850001,
+   "registry": null,
+   "name_ja": "曽爾村老人福祉センター周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29385",
+   "address_ja": null,
+   "town_ja": "大字塩井",
+   "town_en": null,
+   "lat": 34.501812,
+   "lon": 136.137938,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293850002,
+   "registry": null,
+   "name_ja": "曽爾高原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29385",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 293850003,
+   "registry": null,
+   "name_ja": "門僕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29385",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 293850001,
+   "place": 293850001,
+   "name_ja": "曽爾村ぬるべの郷夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soni-tourism",
+     "url": "https://sonimura.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293850002,
+   "place": 293850002,
+   "name_ja": "曽爾高原 山灯り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "山灯り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "WD:9:3:5:0:65",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-11-22",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": "2027-09-25",
+     "alternative_end": "2027-11-29",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/003events/?ym=202610",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-10gatu-ibento-matome/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293850003,
+   "place": 293850003,
+   "name_ja": "門僕神社 秋祭り（曽爾の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（曽爾の獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soni-tourism",
+     "url": "https://sonimura.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-10gatu-ibento-matome/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/25638/11_guide.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "places": [
+  {
+   "id": 293860001,
+   "registry": null,
+   "name_ja": "桃俣地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29386",
+   "address_ja": null,
+   "town_ja": "大字桃俣",
+   "town_en": null,
+   "lat": 34.465271,
+   "lon": 136.104921,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293860002,
+   "registry": null,
+   "name_ja": "土屋原地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29386",
+   "address_ja": null,
+   "town_ja": "大字土屋原",
+   "town_en": null,
+   "lat": 34.467031,
+   "lon": 136.141817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293860003,
+   "registry": null,
+   "name_ja": "菅野地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29386",
+   "address_ja": null,
+   "town_ja": "大字菅野",
+   "town_en": null,
+   "lat": 34.482602,
+   "lon": 136.165917,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293860004,
+   "registry": null,
+   "name_ja": "神末地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29386",
+   "address_ja": null,
+   "town_ja": "大字神末",
+   "town_en": null,
+   "lat": 34.488996,
+   "lon": 136.205976,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 293860001,
+   "place": 293860001,
+   "name_ja": "桃俣の秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitsue-tourism",
+     "url": "https://www.mitsue-kanko.jp/%E5%BE%A1%E6%9D%96%E6%9D%91%E5%86%85%E5%90%84%E6%89%80%E3%81%AE%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293860002,
+   "place": 293860002,
+   "name_ja": "土屋原の秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitsue-tourism",
+     "url": "https://www.mitsue-kanko.jp/%E5%BE%A1%E6%9D%96%E6%9D%91%E5%86%85%E5%90%84%E6%89%80%E3%81%AE%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293860003,
+   "place": 293860003,
+   "name_ja": "菅野の秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitsue-tourism",
+     "url": "https://www.mitsue-kanko.jp/%E5%BE%A1%E6%9D%96%E6%9D%91%E5%86%85%E5%90%84%E6%89%80%E3%81%AE%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293860004,
+   "place": 293860004,
+   "name_ja": "神末の秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitsue-tourism",
+     "url": "https://www.mitsue-kanko.jp/%E5%BE%A1%E6%9D%96%E6%9D%91%E5%86%85%E5%90%84%E6%89%80%E3%81%AE%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

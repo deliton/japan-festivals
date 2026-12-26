@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 294260001,
+   "registry": null,
+   "name_ja": "竹取公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29426",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294260001,
+   "place": 294260001,
+   "name_ja": "広陵かぐや姫まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-10gatu-ibento-matome/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/matsuri-gyuji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "places": [
+  {
+   "id": 252070001,
+   "registry": null,
+   "name_ja": "勝部神社",
+   "name_reading": "かつべじんじゃ",
+   "name_en": "Katsube Shrine",
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": "勝部一丁目",
+   "town_en": "Katsube 1",
+   "lat": 35.050833,
+   "lon": 135.990694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11400513"
+  },
+  {
+   "id": 252070002,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": "浮気町",
+   "town_en": "Fukecho",
+   "lat": 35.049495,
+   "lon": 136.001065,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 252070003,
+   "registry": null,
+   "name_ja": "小津神社",
+   "name_reading": "おづじんじゃ",
+   "name_en": "Ozu Shrine",
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.073139,
+   "lon": 135.959392,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97206855"
+  },
+  {
+   "id": 252070004,
+   "registry": null,
+   "name_ja": "下新川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 252070005,
+   "registry": null,
+   "name_ja": "馬路石邊神社",
+   "name_reading": "うまじいそべじんじゃ",
+   "name_en": "Umajiisobe Shrine",
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.060241,
+   "lon": 135.999684,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11668076"
+  }
+ ],
+ "events": [
+  {
+   "id": 252070001,
+   "place": 252070001,
+   "name_ja": "勝部の火まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:1:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-01-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/013/975/20251219himaturi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shiga-prefecture",
+     "url": "https://www.pref.shiga.lg.jp/ab00/23243.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070002,
+   "place": 252070002,
+   "name_ja": "浮気の火まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:1:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-01-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/013/975/20251219himaturi.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shiga-prefecture",
+     "url": "https://www.pref.shiga.lg.jp/ab00/23243.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070003,
+   "place": 252070003,
+   "name_ja": "長刀振り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-05",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/118/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/bunka_bunkazai/1002772/1002795.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/014/993/kohor080501_part1-28-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070004,
+   "place": 252070004,
+   "name_ja": "すし切り祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-05",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/158/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/bunka_bunkazai/1002772/1002795.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/014/993/kohor080501_part1-28-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070005,
+   "place": 252070005,
+   "name_ja": "豊年踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-04",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moriyama-city",
+     "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/014/993/kohor080501_part1-28-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

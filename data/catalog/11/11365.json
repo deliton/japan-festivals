@@ -460,17 +460,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:14:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-14",
+     "end": "2027-01-15",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -1388,15 +1388,15 @@
    "motif": "general",
    "rule": "F:4:3:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-04-03",
      "end": "2027-04-03",
      "month": 4,
-     "state": "uncertain",
+     "state": "cancelled",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -1407,6 +1407,16 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/apr-01/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-town",
+     "url": "https://www.town.ogano.lg.jp/kanko-bunka-sports/ogano-festival/april-fes/",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1437,7 +1447,7 @@
      "start": "2027-02-25",
      "end": "2027-02-25",
      "month": 2,
-     "state": "uncertain",
+     "state": "cancelled",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -1448,6 +1458,16 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/feb-02/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.saitama-np.co.jp/articles/68227",
      "checked_on": "2026-12-26"
     }
    ]

@@ -759,27 +759,38 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:7",
+   "rule": "WD:7:3:0:-2:-1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-19",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/香取神社_(越谷市大沢)",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "osawa-katori",
+     "url": "https://katorijinja.com/saiten/yasakazinnzya/",
      "checked_on": "2026-12-26"
     }
    ]

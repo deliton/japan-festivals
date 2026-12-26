@@ -666,10 +666,10 @@
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 5,
-     "state": "month_only",
+     "start": "2027-04-09",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -680,6 +680,11 @@
     {
      "source": "saitama-city",
      "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/events/14",
      "checked_on": "2026-12-26"
     }
    ]

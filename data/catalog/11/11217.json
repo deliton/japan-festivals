@@ -640,17 +640,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:12:1",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-12",
+     "end": "2027-01-12",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -661,6 +661,11 @@
     {
      "source": "konosu-city",
      "url": "https://www.city.kounosu.saitama.jp/site/event/1308.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "konosu-tourism",
+     "url": "https://konosu-kanko.jp/event/matomatsuri/",
      "checked_on": "2026-12-26"
     }
    ]

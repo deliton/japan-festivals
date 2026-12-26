@@ -1,9 +1,24 @@
 [
  {
   "id": "40503-001",
+  "url": "https://www.crossroadfukuoka.jp/event/11757",
+  "source": "crossroad-fukuoka",
+  "events": [
+   405030001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/11757",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40503-002",
   "url": "https://www.crossroadfukuoka.jp/feature/june",
   "source": "crossroad-fukuoka",
-  "events": [],
+  "events": [
+   405030001
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -11,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40503-002",
+  "id": "40503-003",
   "url": "https://www.crossroadfukuoka.jp/feature/march",
   "source": "crossroad-fukuoka",
   "events": [],

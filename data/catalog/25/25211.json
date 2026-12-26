@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 252110005,
+   "registry": null,
+   "name_ja": "長寿寺",
+   "name_reading": null,
+   "name_en": "Chōju-ji Temple",
+   "kind": "temple",
+   "municipality": "25211",
+   "address_ja": null,
+   "town_ja": "東寺五丁目",
+   "town_en": "Higashitera 5",
+   "lat": 34.985325,
+   "lon": 136.059894,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17214594"
+  },
+  {
    "id": 252110006,
    "registry": null,
    "name_ja": "日枝神社",
@@ -466,6 +483,52 @@
     {
      "source": "biwako-visitors",
      "url": "https://staff.biwako-visitors.jp/blog/detail/shiga-natsumatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110007,
+   "place": 252110005,
+   "name_ja": "長寿寺 鬼ばしり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼ばしり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "konan-tourism",
+     "url": "https://www.burari-konan.jp/kanko/event/post_71/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "konan-city",
+     "url": "https://www.city.shiga-konan.lg.jp/material/files/group/24/02_dai4kaisiryou2.pdf",
      "checked_on": "2026-12-25"
     }
    ]

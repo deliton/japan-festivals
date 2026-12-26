@@ -339,6 +339,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212050022,
+   "registry": null,
+   "name_ja": "関鍛冶伝承館前駐車場（刃物塚）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21205",
+   "address_ja": null,
+   "town_ja": "南春日町",
+   "town_en": "Minamikasugacho",
+   "lat": 35.481986,
+   "lon": 136.916584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1393,6 +1410,57 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/日龍峯寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212050026,
+   "place": 212050022,
+   "name_ja": "刃物供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:11:8",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-08",
+     "end": "2027-11-08",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://sekikanko.jp/event/index_1_2__14.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://sekikanko.jp/event/detail_5057.html",
      "checked_on": "2026-12-25"
     }
    ]

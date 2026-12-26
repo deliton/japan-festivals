@@ -103,12 +103,63 @@
    "wikidata": "Q11491171"
   },
   {
+   "id": 401310007,
+   "registry": null,
+   "name_ja": "奈多公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 401310008,
    "registry": null,
    "name_ja": "唐原",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310009,
+   "registry": null,
+   "name_ja": "志賀島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310010,
+   "registry": null,
+   "name_ja": "御島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
    "municipality": "40131",
    "address_ja": null,
    "town_ja": null,
@@ -547,6 +598,52 @@
    ]
   },
   {
+   "id": 401310009,
+   "place": 401310001,
+   "name_ja": "筥崎宮 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/february",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/15896",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 401310011,
    "place": 401310005,
    "name_ja": "香椎宮奉納獅子楽",
@@ -700,6 +797,52 @@
    ]
   },
   {
+   "id": 401310014,
+   "place": 401310007,
+   "name_ja": "奈多 はやま行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-19",
+     "end": "2027-11-19",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=32",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 401310015,
    "place": 401310008,
    "name_ja": "唐原の祇園山笠行事",
@@ -736,6 +879,52 @@
     {
      "source": "fukuoka-city-heritage",
      "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/692",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310016,
+   "place": 401310009,
+   "name_ja": "志賀島の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-22",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/128",
      "checked_on": "2026-12-25"
     },
     {
@@ -905,6 +1094,47 @@
      "end": "2027-09-01",
      "month": 9,
      "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310021,
+   "place": 401310010,
+   "name_ja": "香椎宮 御島神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

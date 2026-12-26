@@ -67,6 +67,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 213610006,
+   "registry": null,
+   "name_ja": "表佐地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21361",
+   "address_ja": null,
+   "town_ja": "表佐",
+   "town_en": "Osa",
+   "lat": 35.35636,
+   "lon": 136.548686,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -204,6 +221,57 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610004,
+   "place": 213610006,
+   "name_ja": "表佐太鼓踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6761.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5746.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
      "checked_on": "2026-12-25"
     }
    ]

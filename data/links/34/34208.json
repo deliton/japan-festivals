@@ -30,6 +30,7 @@
    342080005,
    342080006,
    342080007,
+   342080008,
    342080009,
    342080010,
    342080011,
@@ -160,6 +161,19 @@
  },
  {
   "id": "34208-013",
+  "url": "https://fuchu-kanko.jp/ssevent/ssevent-1080/",
+  "source": "fuchu-tourism-hiroshima",
+  "events": [
+   342080008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-014",
   "url": "https://fuchu-kanko.jp/ufaqs/ufaq-436/",
   "source": "fuchu-tourism-hiroshima",
   "events": [
@@ -172,7 +186,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34208-014",
+  "id": "34208-015",
   "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E7%9C%8C)",
   "source": "wikipedia",
   "events": [
@@ -185,7 +199,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34208-015",
+  "id": "34208-016",
   "url": "https://ja.wikipedia.org/wiki/%E7%94%98%E5%8D%97%E5%82%99%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%9C%E4%B8%AD%E5%B8%82)",
   "source": "wikipedia",
   "events": [
@@ -198,7 +212,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34208-016",
+  "id": "34208-017",
   "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%BD%90%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E6%AC%A1%E5%B8%82)",
   "source": "wikipedia",
   "events": [
@@ -211,7 +225,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34208-017",
+  "id": "34208-018",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [],
@@ -222,7 +236,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34208-018",
+  "id": "34208-019",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [

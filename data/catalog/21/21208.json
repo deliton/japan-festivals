@@ -288,6 +288,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q54152977"
+  },
+  {
+   "id": 212080021,
+   "registry": null,
+   "name_ja": "瑞浪中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "寺河戸町",
+   "town_en": "Terakawadocho",
+   "lat": 35.368165,
+   "lon": 137.252136,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080022,
+   "registry": null,
+   "name_ja": "土岐町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "土岐町",
+   "town_en": "Tokicho",
+   "lat": 35.379218,
+   "lon": 137.281554,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080023,
+   "registry": null,
+   "name_ja": "陶町水上・大川地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -338,6 +389,47 @@
    ]
   },
   {
+   "id": 212080002,
+   "place": 212080021,
+   "name_ja": "みずなみ祈願大花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3515.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212080004,
    "place": 212080003,
    "name_ja": "鬼岩福鬼まつり",
@@ -379,6 +471,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080005,
+   "place": 212080022,
+   "name_ja": "秋葉組大黒天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -656,6 +789,47 @@
      "end": "2027-05-05",
      "month": 5,
      "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080013,
+   "place": 212080023,
+   "name_ja": "水上・大川祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

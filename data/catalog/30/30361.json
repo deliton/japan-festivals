@@ -118,6 +118,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 303610009,
+   "registry": null,
+   "name_ja": "弁財天神社・島之内商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30361",
+   "address_ja": null,
+   "town_ja": "大字湯浅",
+   "town_en": null,
+   "lat": 34.036581,
+   "lon": 135.180388,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -403,6 +420,63 @@
     {
      "source": "yuasa-town",
      "url": "https://www.town.yuasa.wakayama.jp/soshiki/4/3162.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303610007,
+   "place": 303610009,
+   "name_ja": "弁財天 七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2019,
+     "day": "2019-07-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yuasa-town",
+     "url": "https://www.town.yuasa.wakayama.jp/soshiki/4/3162.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.yuasa-kankokyokai.com/article_cat/articlecat_tanabata/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130400/kannkou/index_d/fil/natugou7-9.pdf",
      "checked_on": "2026-12-25"
     }
    ]

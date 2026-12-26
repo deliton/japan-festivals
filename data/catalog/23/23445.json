@@ -322,6 +322,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q97182245"
+  },
+  {
+   "id": 234450021,
+   "registry": null,
+   "name_ja": "日間賀島 西浜海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23445",
+   "address_ja": null,
+   "town_ja": "大字日間賀島",
+   "town_en": null,
+   "lat": 34.70515,
+   "lon": 137.005609,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1323,6 +1340,68 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/日間賀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234450023,
+   "place": 234450021,
+   "name_ja": "日間賀島ぎおん祭り・花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:7:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-07-05/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1095/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.himaka.net/island/4710",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.himaka.net/island/4474",
      "checked_on": "2026-12-25"
     }
    ]

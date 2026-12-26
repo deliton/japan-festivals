@@ -91,7 +91,8 @@
    332070002,
    332070005,
    332070008,
-   332070013
+   332070013,
+   332070014
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -131,7 +132,8 @@
   "url": "https://www.ibarakankou.jp/info/info_event/index_20.html",
   "source": "ibara-tourism",
   "events": [
-   332070002
+   332070002,
+   332070035
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -183,6 +185,19 @@
  },
  {
   "id": "33207-014",
+  "url": "https://www.okayama-kanko.jp/event/index_10_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   332070037
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33207-015",
   "url": "https://www.okayama-kanko.jp/event/index_11_1____0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -195,7 +210,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-015",
+  "id": "33207-016",
   "url": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -206,7 +221,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-016",
+  "id": "33207-017",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -217,7 +232,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-017",
+  "id": "33207-018",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
   "events": [
@@ -230,7 +245,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-018",
+  "id": "33207-019",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -246,7 +261,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-019",
+  "id": "33207-020",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -260,7 +275,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-020",
+  "id": "33207-021",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -271,7 +286,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-021",
+  "id": "33207-022",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -285,7 +300,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33207-022",
+  "id": "33207-023",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [

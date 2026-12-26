@@ -16,9 +16,67 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11590647"
+  },
+  {
+   "id": 215070003,
+   "registry": null,
+   "name_ja": "はなのき会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21507",
+   "address_ja": null,
+   "town_ja": "神土",
+   "town_en": "Kando",
+   "lat": 35.646412,
+   "lon": 137.328488,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 215070001,
+   "place": 215070003,
+   "name_ja": "東白川村郷土歌舞伎公演",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3927.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 215070002,
    "place": 215070002,

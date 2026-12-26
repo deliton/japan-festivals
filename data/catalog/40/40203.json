@@ -424,6 +424,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11544662"
+  },
+  {
+   "id": 402030029,
+   "registry": null,
+   "name_ja": "久留米地域地場産業振興センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40203",
+   "address_ja": null,
+   "town_ja": "東合川五丁目",
+   "town_en": "Higashiaikawa 5",
+   "lat": 33.31921,
+   "lon": 130.555112,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1845,6 +1862,52 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/event/13508",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/march",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402030034,
+   "place": 402030029,
+   "name_ja": "藍・愛・で逢いフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13492",
      "checked_on": "2026-12-25"
     },
     {

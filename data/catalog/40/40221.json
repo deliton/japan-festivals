@@ -367,6 +367,47 @@
    ]
   },
   {
+   "id": 402210007,
+   "place": 402210001,
+   "name_ja": "太宰府天満宮 筆塚祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "筆塚祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dazaifu-tenmangu",
+     "url": "https://www.dazaifutenmangu.or.jp/sanpai/saiten/september",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 402210008,
    "place": 402210001,
    "name_ja": "太宰府天満宮 梅花祭",

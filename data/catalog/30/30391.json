@@ -52,6 +52,23 @@
    "wikidata": null
   },
   {
+   "id": 303910004,
+   "registry": null,
+   "name_ja": "光明寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "30391",
+   "address_ja": null,
+   "town_ja": "晩稲",
+   "town_en": "Oshine",
+   "lat": 33.794464,
+   "lon": 135.344651,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 303910005,
    "registry": null,
    "name_ja": "東岩代八幡神社",
@@ -336,6 +353,52 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/suga.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303910005,
+   "place": 303910004,
+   "name_ja": "晩稲の六斎念仏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
      "checked_on": "2026-12-25"
     }
    ]

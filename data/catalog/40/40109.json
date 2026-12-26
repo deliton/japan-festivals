@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 401090005,
+   "registry": null,
+   "name_ja": "木屋瀬",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40109",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.779867,
+   "lon": 130.723278,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 401090006,
    "registry": null,
    "name_ja": "黒崎一帯",
@@ -225,6 +242,23 @@
    "id": 401090015,
    "registry": null,
    "name_ja": "則松金山川花のボランティア公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40109",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401090016,
+   "registry": null,
+   "name_ja": "長崎街道木屋瀬宿記念館",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
@@ -514,6 +548,52 @@
     {
      "source": "kitakyushu-city",
      "url": "https://www.city.kitakyushu.lg.jp/yahatanishi/w6200022.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401090005,
+   "place": 401090005,
+   "name_ja": "木屋瀬盆踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:13:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=28",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1013,6 +1093,47 @@
      "start": null,
      "end": null,
      "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitakyushu-city",
+     "url": "https://www.city.kitakyushu.lg.jp/yahatanishi/w6200022.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401090016,
+   "place": 401090016,
+   "name_ja": "木屋瀬宿 長崎街道ひなまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,

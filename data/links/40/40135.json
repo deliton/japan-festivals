@@ -283,6 +283,19 @@
  },
  {
   "id": "40135-022",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=31",
+  "source": "fukuoka-bunkazai",
+  "events": [
+   401350004
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=31",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-023",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -293,11 +306,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-023",
+  "id": "40135-024",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
-   401350003
+   401350003,
+   401350004
   ],
   "kind": "city_culture",
   "dates": "none",
@@ -306,7 +320,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-024",
+  "id": "40135-025",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [

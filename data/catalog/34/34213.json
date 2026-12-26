@@ -492,6 +492,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342130031,
+   "registry": null,
+   "name_ja": "御笠浜（嚴島神社 参道）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34213",
+   "address_ja": null,
+   "town_ja": "宮島町",
+   "town_en": "Miyajimacho ",
+   "lat": 34.272605,
+   "lon": 132.309988,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -2482,6 +2499,52 @@
     {
      "source": "hatsukaichi-tourism",
      "url": "https://hatsu-navi.jp/season-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342130047,
+   "place": 342130031,
+   "name_ja": "宮島踊りの夕べ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-17",
+     "end": "2027-08-18",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyajima-tourism",
+     "url": "https://www.miyajima.or.jp/event/event03.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyajima-tourism",
+     "url": "https://miyajima.or.jp/event/event_odori.html",
      "checked_on": "2026-12-25"
     }
    ]

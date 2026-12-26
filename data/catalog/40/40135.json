@@ -52,6 +52,23 @@
    "wikidata": "Q17192762"
   },
   {
+   "id": 401350004,
+   "registry": null,
+   "name_ja": "今津",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 401350006,
    "registry": null,
    "name_ja": "白鬚神社",
@@ -357,6 +374,52 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%9B%9B%E7%A5%9E%E7%A4%BE_%28%E7%A6%8F%E5%B2%A1%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350004,
+   "place": 401350004,
+   "name_ja": "今津人形芝居",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "人形芝居",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=31",
      "checked_on": "2026-12-25"
     }
    ]

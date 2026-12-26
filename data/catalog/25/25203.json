@@ -188,6 +188,23 @@
    "wikidata": null
   },
   {
+   "id": 252030014,
+   "registry": null,
+   "name_ja": "虎姫生きがいセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 252030016,
    "registry": null,
    "name_ja": "長濱八幡宮",
@@ -1460,6 +1477,67 @@
      "end": "2027-11-07",
      "month": 11,
      "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagahama-tourism",
+     "url": "https://kitabiwako.jp/syusse/%E9%95%B7%E6%B5%9C%E5%B8%82%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagahama-city",
+     "url": "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000017/17085/2026_08_11.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagahama-city",
+     "url": "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000014/14651/2025.8-11.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252030014,
+   "place": 252030014,
+   "name_ja": "大道芸フェスタ in 虎御前",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-12",
+     "end": "2026-10-12",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

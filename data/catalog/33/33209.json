@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 332090006,
+   "registry": null,
+   "name_ja": "鋤崎八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": "備中町平川",
+   "town_en": "Bitchucho Hirakawa",
+   "lat": 34.796811,
+   "lon": 133.403962,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 332090007,
    "registry": null,
    "name_ja": "八幡神社",
@@ -704,6 +721,57 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090007,
+   "place": 332090006,
+   "name_ja": "鋤崎八幡神社の秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-prefecture",
+     "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/4/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-city",
+     "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/sukisaki-hachiman.html",
      "checked_on": "2026-12-25"
     }
    ]

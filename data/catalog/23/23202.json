@@ -290,6 +290,40 @@
    "wikidata": null
   },
   {
+   "id": 232020020,
+   "registry": null,
+   "name_ja": "龍城神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232020021,
+   "registry": null,
+   "name_ja": "誓願寺（矢作）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 232020022,
    "registry": null,
    "name_ja": "藤川宿",
@@ -1500,6 +1534,47 @@
    ]
   },
   {
+   "id": 232020020,
+   "place": 232020015,
+   "name_ja": "六所神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:10:2:6:0:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 232020021,
    "place": 232020016,
    "name_ja": "伊賀八幡宮 節分祭",
@@ -1546,6 +1621,47 @@
    ]
   },
   {
+   "id": 232020022,
+   "place": 232020016,
+   "name_ja": "伊賀八幡宮 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 232020023,
    "place": 232020016,
    "name_ja": "伊賀八幡宮 東照宮祭",
@@ -1572,6 +1688,47 @@
      "end": "2027-04-17",
      "month": 4,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020024,
+   "place": 232020016,
+   "name_ja": "伊賀八幡宮 武者的神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "武者的神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1976,6 +2133,88 @@
      "end": "2027-05-16",
      "month": 5,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020034,
+   "place": 232020020,
+   "name_ja": "龍城神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020035,
+   "place": 232020021,
+   "name_ja": "誓願寺 花乃撓（はなのとう）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

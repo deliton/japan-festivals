@@ -611,6 +611,142 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212100053,
+   "registry": null,
+   "name_ja": "正家斎田（円通寺前）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "長島町正家",
+   "town_en": "Osashimacho Shoge",
+   "lat": 35.432949,
+   "lon": 137.415627,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100054,
+   "registry": null,
+   "name_ja": "恵那駅前通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "大井町",
+   "town_en": "Oicho",
+   "lat": 35.465488,
+   "lon": 137.412522,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100055,
+   "registry": null,
+   "name_ja": "明智町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "明智町",
+   "town_en": "Akechicho",
+   "lat": 35.298233,
+   "lon": 137.395775,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100056,
+   "registry": null,
+   "name_ja": "串原地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "串原",
+   "town_en": "Kushihara",
+   "lat": 35.261422,
+   "lon": 137.422895,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100057,
+   "registry": null,
+   "name_ja": "東野地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "東野",
+   "town_en": "Higashino",
+   "lat": 35.438343,
+   "lon": 137.462145,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100058,
+   "registry": null,
+   "name_ja": "中野方町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "中野方町",
+   "town_en": "Nakanohocho",
+   "lat": 35.520461,
+   "lon": 137.313362,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100059,
+   "registry": null,
+   "name_ja": "長島町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100060,
+   "registry": null,
+   "name_ja": "大井町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "大井町",
+   "town_en": "Oicho",
+   "lat": 35.465488,
+   "lon": 137.412522,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1283,6 +1419,144 @@
    ]
   },
   {
+   "id": 212100014,
+   "place": 212100053,
+   "name_ja": "恵奈の里次米抜き穂祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/3831.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_10091.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_8_2__35__0__.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100015,
+   "place": 212100054,
+   "name_ja": "えな栗フェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9979.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100016,
+   "place": 212100054,
+   "name_ja": "みのじのみのり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2033.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_4801.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212100017,
    "place": 212100015,
    "name_ja": "七日福市",
@@ -1370,6 +1644,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100019,
+   "place": 212100055,
+   "name_ja": "明智 八日えびす",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/4290.php",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1820,6 +2135,170 @@
    ]
   },
   {
+   "id": 212100030,
+   "place": 212100055,
+   "name_ja": "明智ぎおんまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/5205.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100031,
+   "place": 212100056,
+   "name_ja": "串原ホタルまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/5280.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100032,
+   "place": 212100057,
+   "name_ja": "ひがしのホタル祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/5278.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100033,
+   "place": 212100058,
+   "name_ja": "田の神様灯祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/5204.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212100034,
    "place": 212100026,
    "name_ja": "寿老の滝開き",
@@ -1902,6 +2381,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/龍護寺_(恵那市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100036,
+   "place": 212100059,
+   "name_ja": "恵奈の里次米お田植え祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/6525.php",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2204,6 +2724,47 @@
     {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/4407.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100044,
+   "place": 212100060,
+   "name_ja": "送り神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/5213.php",
      "checked_on": "2026-12-25"
     }
    ]

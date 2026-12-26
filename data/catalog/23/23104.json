@@ -373,6 +373,47 @@
    ]
   },
   {
+   "id": 231040008,
+   "place": 231040007,
+   "name_ja": "伊奴神社 茅輪神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "茅輪神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊奴神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 231040009,
    "place": 231040008,
    "name_ja": "蛇池神社 櫃流し",

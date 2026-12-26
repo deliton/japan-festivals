@@ -225,6 +225,43 @@
  },
  {
   "id": "40210-018",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=42",
+  "source": "fukuoka-bunkazai",
+  "events": [
+   402100012
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40210-019",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=63",
+  "source": "fukuoka-bunkazai",
+  "events": [],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40210-020",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=67",
+  "source": "fukuoka-bunkazai",
+  "events": [
+   402100013
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40210-021",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -235,11 +272,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40210-019",
+  "id": "40210-022",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
-   402100010
+   402100010,
+   402100012,
+   402100013
   ],
   "kind": "city_culture",
   "dates": "none",
@@ -248,13 +287,26 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40210-020",
+  "id": "40210-023",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2024,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40210-024",
+  "url": "https://yame.travel/pdf/event/ph_1667626425.pdf",
+  "source": "other",
+  "events": [
+   402100013
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
   "index": null,
   "checked_on": "2026-12-25"
  }

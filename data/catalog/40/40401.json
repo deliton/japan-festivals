@@ -1,6 +1,23 @@
 {
  "places": [
   {
+   "id": 404010001,
+   "registry": null,
+   "name_ja": "小竹貴船神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 404010005,
    "registry": null,
    "name_ja": "小竹町中央公民館周辺",
@@ -36,6 +53,47 @@
   }
  ],
  "events": [
+  {
+   "id": 404010001,
+   "place": 404010001,
+   "name_ja": "小竹祇園山笠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kotake-town",
+     "url": "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=1060&class_set_id=2&class_id=3",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 404010004,
    "place": 404010005,

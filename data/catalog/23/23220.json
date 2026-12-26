@@ -203,6 +203,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q48763365"
+  },
+  {
+   "id": 232200015,
+   "registry": null,
+   "name_ja": "牧川小学校とその周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23220",
+   "address_ja": null,
+   "town_ja": "祖父江町両寺内",
+   "town_en": "Sobuecho Ryojinai",
+   "lat": 35.241106,
+   "lon": 136.714034,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -907,6 +924,62 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/尾張大国霊神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232200016,
+   "place": 232200015,
+   "name_ja": "祖父江の虫送り（尾張の虫送り行事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:7:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-11",
+     "end": "2026-07-11",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-07-05/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "inazawa-city",
+     "url": "https://www.city.inazawa.aichi.jp/0000003390.html",
      "checked_on": "2026-12-25"
     }
    ]

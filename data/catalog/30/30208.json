@@ -711,6 +711,47 @@
    ]
   },
   {
+   "id": 302080012,
+   "place": 302080007,
+   "name_ja": "粉河寺 初午会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kokawadera",
+     "url": "https://www.kokawadera.org/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 302080013,
    "place": 302080007,
    "name_ja": "粉河寺 童男会",

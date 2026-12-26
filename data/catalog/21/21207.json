@@ -1,0 +1,247 @@
+{
+ "places": [
+  {
+   "id": 212070001,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212070002,
+   "registry": null,
+   "name_ja": "大矢田神社",
+   "name_reading": "おやだじんじゃ",
+   "name_en": "Oyada Shrine",
+   "kind": "shrine",
+   "municipality": "21207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.555806,
+   "lon": 136.868375,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438123"
+  },
+  {
+   "id": 212070003,
+   "registry": null,
+   "name_ja": "長良川河畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21207",
+   "address_ja": null,
+   "town_ja": "横越",
+   "town_en": "Yokogoshi",
+   "lat": 35.540021,
+   "lon": 136.895796,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212070001,
+   "place": 212070001,
+   "name_ja": "美濃まつり",
+   "name_reading": "みのまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1307.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美濃まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212070002,
+   "place": 212070002,
+   "name_ja": "大矢田ひんここ祭",
+   "name_reading": "おやだひんここまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1022.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大矢田のヒンココ",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212070003,
+   "place": 212070002,
+   "name_ja": "ひんここの舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-28",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1022.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212070004,
+   "place": 212070003,
+   "name_ja": "美濃市民花火大会",
+   "name_reading": "みのしみんはなびたいかい",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-08-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3220.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美濃市民花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

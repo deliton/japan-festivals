@@ -128,266 +128,380 @@ The states are: not contacted, asked, granted, refused, and no request needed. T
 | 114 | 徳島県ホームページ · Tokushima Prefecture website | Rule not read | not counted | Not contacted |
 | 115 | にし阿波～剣山・吉野川観光圏 · Nishi-Awa tourism area | Rule not read | not counted | Not contacted |
 | 116 | 海陽町観光協会 · Kaiyo Tourism Association | Rule not read | not counted | Not contacted |
-| 117 | 八尾市 · City of Yao | Reproduction needs permission | 67 | Not contacted |
-| 118 | 箕面市 · City of Minoh | Words free with the source named, photos need permission | 42 | Not contacted |
-| 119 | 柏原市 · City of Kashiwara | Reproduction needs permission | 39 | Not contacted |
-| 120 | 池田市 · City of Ikeda | Reproduction needs permission | 25 | Not contacted |
-| 121 | 泉佐野市 · City of Izumisano | Reproduction needs permission | 23 | Not contacted |
-| 122 | 大阪市中央区「大阪中心」 · Osaka Chuo Ward, The Heart of Osaka | Reproduction needs permission | 31 | Not contacted |
-| 123 | 大阪府 · Osaka Prefecture | Reproduction needs permission | 18 | Not contacted |
-| 124 | 能勢町 · Town of Nose | Reproduction needs permission | 11 | Not contacted |
-| 125 | 千早赤阪村 · Village of Chihayaakasaka | Reproduction needs permission | 11 | Not contacted |
-| 126 | 大東市 · City of Daito | Reproduction needs permission | 26 | Not contacted |
-| 127 | 田尻町 · Town of Tajiri | No licence stated | 9 | Not contacted |
-| 128 | 貝塚市 · City of Kaizuka | Private use and quotation only | 9 | Not contacted |
-| 129 | 河南町 · Town of Kanan | Reproduction needs permission | 7 | Not contacted |
-| 130 | 熊取町 · Town of Kumatori | Reproduction needs permission | 9 | Not contacted |
-| 131 | 高槻市 · City of Takatsuki | Reproduction needs permission | 14 | Not contacted |
-| 132 | 枚方市 · City of Hirakata | Reproduction needs permission | 4 | Not contacted |
-| 133 | 吹田市ホームページ · City of Suita website | Rule not read | 42 | Not contacted |
-| 134 | 大阪府警察 · Osaka Prefectural Police | Rule not read | 4 | Not contacted |
-| 135 | 富田林市ホームページ · City of Tondabayashi website | Rule not read | 12 | Not contacted |
-| 136 | 太子町ホームページ · Town of Taishi website | Rule not read | 7 | Not contacted |
-| 137 | 島本町ホームページ · Town of Shimamoto website | Reproduction needs permission | 5 | Not contacted |
-| 138 | 茨木市ホームページ · City of Ibaraki (Osaka) website | Reproduction needs permission | 42 | Not contacted |
-| 139 | 豊中市ホームページ · City of Toyonaka website | Reproduction needs permission | 32 | Not contacted |
-| 140 | 泉南市ホームページ · City of Sennan website | Rule not read | 21 | Not contacted |
-| 141 | 藤井寺市ホームページ · City of Fujiidera website | Rule not read | 20 | Not contacted |
-| 142 | 和泉市ホームページ · City of Izumi website | Reproduction needs permission | 21 | Not contacted |
-| 143 | 羽曳野市ホームページ · City of Habikino website | Reproduction needs permission | 20 | Not contacted |
-| 144 | 摂津市ホームページ · City of Settsu website | Reproduction needs permission | 16 | Not contacted |
-| 145 | 岬町ホームページ · Town of Misaki website | Rule not read | 16 | Not contacted |
-| 146 | 大阪狭山市ホームページ · City of Osakasayama website | Reproduction needs permission | 16 | Not contacted |
-| 147 | 門真市ホームページ · City of Kadoma website | Reuse within copyright law, source named | 11 | Not contacted |
-| 148 | 寝屋川市ホームページ · City of Neyagawa website | Rule not read | 13 | Not contacted |
-| 149 | 泉大津市ホームページ · City of Izumiotsu website | Rule not read | 9 | Not contacted |
-| 150 | 忠岡町ホームページ · Town of Tadaoka website | Reproduction needs permission | 9 | Not contacted |
-| 151 | 阪南市ホームページ · City of Hannan website | Reproduction needs permission | 9 | Not contacted |
-| 152 | 高石市ホームページ · City of Takaishi website | Reproduction needs permission | 6 | Not contacted |
-| 153 | 四條畷市ホームページ · City of Shijonawate website | Rule not read | 6 | Not contacted |
-| 154 | 河内長野市ホームページ · City of Kawachinagano website | Rule not read | 6 | Not contacted |
-| 155 | 松原市ホームページ · City of Matsubara website | Rule not read | 6 | Not contacted |
-| 156 | 守口市ホームページ · City of Moriguchi website | Rule not read | 3 | Not contacted |
-| 157 | 大阪市立図書館 · Osaka Municipal Library | Rule not read | 3 | Not contacted |
-| 158 | 交野市ホームページ · City of Katano website | Rule not read | not counted | Not contacted |
-| 159 | 姫路市ホームページ · City of Himeji website | Rule not read | not counted | Not contacted |
-| 160 | 尼崎市ホームページ · City of Amagasaki website | Rule not read | not counted | Not contacted |
-| 161 | 西宮市ホームページ · City of Nishinomiya website | Rule not read | not counted | Not contacted |
-| 162 | 芦屋市ホームページ · City of Ashiya website | Rule not read | not counted | Not contacted |
-| 163 | 伊丹市ホームページ · City of Itami website | Rule not read | not counted | Not contacted |
-| 164 | 宝塚市ホームページ · City of Takarazuka website | Rule not read | not counted | Not contacted |
-| 165 | 川西市ホームページ · City of Kawanishi website | Rule not read | not counted | Not contacted |
-| 166 | 三田市ホームページ · City of Sanda website | Rule not read | not counted | Not contacted |
-| 167 | 高砂市ホームページ · City of Takasago website | Rule not read | not counted | Not contacted |
-| 168 | 稲美町ホームページ · Town of Inami website | Rule not read | not counted | Not contacted |
-| 169 | 播磨町ホームページ · Town of Harima website | Rule not read | not counted | Not contacted |
-| 170 | 猪名川町ホームページ · Town of Inagawa website | Rule not read | not counted | Not contacted |
-| 171 | 三木市ホームページ · City of Miki website | Rule not read | not counted | Not contacted |
-| 172 | 小野市ホームページ · City of Ono website | Rule not read | not counted | Not contacted |
-| 173 | 加西市ホームページ · City of Kasai website | Rule not read | not counted | Not contacted |
-| 174 | 西脇市ホームページ · City of Nishiwaki website | Rule not read | not counted | Not contacted |
-| 175 | 多可町ホームページ · Town of Taka website | Rule not read | not counted | Not contacted |
-| 176 | 加東市ホームページ · City of Kato website | Rule not read | not counted | Not contacted |
-| 177 | 丹波篠山市ホームページ · City of Tambasasayama website | Rule not read | not counted | Not contacted |
-| 178 | 兵庫県ホームページ · Hyogo Prefecture website | Rule not read | not counted | Not contacted |
-| 179 | 宍粟市ホームページ · City of Shiso website | Rule not read | not counted | Not contacted |
-| 180 | 神河町ホームページ · Town of Kamikawa website | Rule not read | not counted | Not contacted |
-| 181 | 新温泉町ホームページ · Town of Shin'onsen website | Rule not read | not counted | Not contacted |
-| 182 | 朝来市ホームページ · City of Asago website | Rule not read | not counted | Not contacted |
-| 183 | 上郡町ホームページ · Town of Kamigori website | Rule not read | not counted | Not contacted |
-| 184 | たつの市ホームページ · City of Tatsuno website | Rule not read | not counted | Not contacted |
-| 185 | 佐用町ホームページ · Town of Sayo website | Rule not read | not counted | Not contacted |
-| 186 | 赤穂市ホームページ · City of Ako website | Rule not read | not counted | Not contacted |
-| 187 | 太子町（兵庫県）ホームページ · Town of Taishi (Hyogo) website | Rule not read | not counted | Not contacted |
-| 188 | 相生市ホームページ · City of Aioi website | Rule not read | not counted | Not contacted |
-| 189 | 香美町ホームページ · Town of Kami website | Rule not read | not counted | Not contacted |
-| 190 | 豊岡市ホームページ · City of Toyooka website | Rule not read | not counted | Not contacted |
-| 191 | 福崎町ホームページ · Town of Fukusaki website | Rule not read | not counted | Not contacted |
-| 192 | 洲本市ホームページ · City of Sumoto website | Rule not read | not counted | Not contacted |
-| 193 | 南あわじ市ホームページ · City of Minamiawaji website | Rule not read | not counted | Not contacted |
-| 194 | 淡路市ホームページ · City of Awaji website | Rule not read | not counted | Not contacted |
-| 195 | 養父市ホームページ · City of Yabu website | Rule not read | not counted | Not contacted |
-| 196 | 市川町ホームページ · Town of Ichikawa website | Rule not read | not counted | Not contacted |
-| 197 | 京都市文化市民局文化財保護課 · Cultural Properties Protection Division, City of Kyoto | All rights reserved | not counted | Not contacted |
-| 198 | 京都市ホームページ · City of Kyoto website | Rule not read | not counted | Not contacted |
-| 199 | 舞鶴市ホームページ · City of Maizuru website | Rule not read | not counted | Not contacted |
-| 200 | 宇治市ホームページ · City of Uji website | Rule not read | not counted | Not contacted |
-| 201 | 宮津市ホームページ · City of Miyazu website | Rule not read | not counted | Not contacted |
-| 202 | 城陽市ホームページ · City of Joyo website | Rule not read | not counted | Not contacted |
-| 203 | 長岡京市ホームページ · City of Nagaokakyo website | Rule not read | not counted | Not contacted |
-| 204 | 京田辺市ホームページ · City of Kyotanabe website | Rule not read | not counted | Not contacted |
-| 205 | 南丹市ホームページ · City of Nantan website | Rule not read | not counted | Not contacted |
-| 206 | 木津川市ホームページ · City of Kizugawa website | Rule not read | not counted | Not contacted |
-| 207 | 大山崎町ホームページ · Town of Oyamazaki website | Rule not read | not counted | Not contacted |
-| 208 | 久御山町ホームページ · Town of Kumiyama website | Rule not read | not counted | Not contacted |
-| 209 | 井手町ホームページ · Town of Ide website | Rule not read | not counted | Not contacted |
-| 210 | 京丹波町ホームページ · Town of Kyotamba website | Rule not read | not counted | Not contacted |
-| 211 | 与謝野町ホームページ · Town of Yosano website | Rule not read | not counted | Not contacted |
-| 212 | 明日香村ホームページ · Village of Asuka website | Rule not read | not counted | Not contacted |
-| 213 | 橿原市ホームページ · City of Kashihara website | Rule not read | not counted | Not contacted |
-| 214 | 五條市ホームページ · City of Gojo website | Rule not read | not counted | Not contacted |
-| 215 | 生駒市ホームページ · City of Ikoma website | Rule not read | not counted | Not contacted |
-| 216 | 宇陀市ホームページ · City of Uda website | Rule not read | not counted | Not contacted |
-| 217 | 三郷町ホームページ · Town of Sango website | Rule not read | not counted | Not contacted |
-| 218 | 田原本町ホームページ · Town of Tawaramoto website | Rule not read | not counted | Not contacted |
-| 219 | 王寺町ホームページ · Town of Oji website | Rule not read | not counted | Not contacted |
-| 220 | 十津川村ホームページ · Village of Totsukawa website | Rule not read | not counted | Not contacted |
-| 221 | 甲良町ホームページ · Town of Kora website | Rule not read | not counted | Not contacted |
-| 222 | 大津市ホームページ · City of Otsu website | Rule not read | not counted | Not contacted |
-| 223 | 彦根市ホームページ · City of Hikone website | Rule not read | not counted | Not contacted |
-| 224 | 長浜市ホームページ · City of Nagahama website | Rule not read | not counted | Not contacted |
-| 225 | 近江八幡市ホームページ · City of Omihachiman website | Rule not read | not counted | Not contacted |
-| 226 | 草津市ホームページ · City of Kusatsu website | Rule not read | not counted | Not contacted |
-| 227 | 守山市ホームページ · City of Moriyama website | Rule not read | not counted | Not contacted |
-| 228 | 栗東市ホームページ · City of Ritto website | Rule not read | not counted | Not contacted |
-| 229 | 甲賀市ホームページ · City of Koka website | Rule not read | not counted | Not contacted |
-| 230 | 野洲市ホームページ · City of Yasu website | Rule not read | not counted | Not contacted |
-| 231 | 高島市ホームページ · City of Takashima website | Rule not read | not counted | Not contacted |
-| 232 | 東近江市ホームページ · City of Higashiomi website | Rule not read | not counted | Not contacted |
-| 233 | 米原市ホームページ · City of Maibara website | Rule not read | not counted | Not contacted |
-| 234 | 日野町ホームページ · Town of Hino website | Rule not read | not counted | Not contacted |
-| 235 | 愛荘町ホームページ · Town of Aisho website | Rule not read | not counted | Not contacted |
-| 236 | 豊郷町ホームページ · Town of Toyosato website | Rule not read | not counted | Not contacted |
-| 237 | 多賀町ホームページ · Town of Taga website | Rule not read | not counted | Not contacted |
-| 238 | 和歌山市ホームページ · City of Wakayama website | Rule not read | not counted | Not contacted |
-| 239 | 橋本市ホームページ · City of Hashimoto website | Rule not read | not counted | Not contacted |
-| 240 | 有田市ホームページ · City of Arida website | Rule not read | not counted | Not contacted |
-| 241 | 御坊市ホームページ · City of Gobo website | Rule not read | not counted | Not contacted |
-| 242 | 田辺市ホームページ · City of Tanabe website | Rule not read | not counted | Not contacted |
-| 243 | 紀の川市ホームページ · City of Kinokawa website | Rule not read | not counted | Not contacted |
-| 244 | 岩出市ホームページ · City of Iwade website | Rule not read | not counted | Not contacted |
-| 245 | かつらぎ町ホームページ · Town of Katsuragi website | Rule not read | not counted | Not contacted |
-| 246 | 湯浅町ホームページ · Town of Yuasa website | Rule not read | not counted | Not contacted |
-| 247 | 印南町ホームページ · Town of Inami website (Wakayama) | Rule not read | not counted | Not contacted |
-| 248 | 日高川町ホームページ · Town of Hidakagawa website | Rule not read | not counted | Not contacted |
-| 249 | 那智勝浦町ホームページ · Town of Nachikatsuura website | Rule not read | not counted | Not contacted |
-| 250 | 串本町ホームページ · Town of Kushimoto website | Rule not read | not counted | Not contacted |
-| 251 | 鳴門市ホームページ · City of Naruto website | Rule not read | not counted | Not contacted |
-| 252 | 小松島市ホームページ · City of Komatsushima website | Rule not read | not counted | Not contacted |
-| 253 | つるぎ町ホームページ · Town of Tsurugi website | Rule not read | not counted | Not contacted |
-| 254 | 佐那河内村ホームページ · Village of Sanagochi website | Rule not read | not counted | Not contacted |
-| 255 | 那賀町ホームページ · Town of Naka website | Rule not read | not counted | Not contacted |
-| 256 | 北島町ホームページ · Town of Kitajima website | Rule not read | not counted | Not contacted |
-| 257 | 大阪天満宮 · Osaka Temmangu Shrine | Reproduction needs permission | 14 | Not contacted |
-| 258 | 能勢妙見山 · Nose Myoken-san | No licence stated | 9 | Not contacted |
-| 259 | 岸城神社 · Kishiki Shrine | No licence stated | 8 | Not contacted |
-| 260 | 岸和田天神宮 · Kishiwada Tenjingu | No licence stated | 6 | Not contacted |
-| 261 | 杭全神社 · Kumata Shrine | No licence stated | 5 | Not contacted |
-| 262 | 日根神社 · Hine Shrine | No licence stated | 5 | Not contacted |
-| 263 | 長田神社 · Nagata Shrine | No licence stated | 3 | Not contacted |
-| 264 | 柳原蛭子神社 · Yanagihara Ebisu Shrine | No licence stated | 1 | Not contacted |
-| 265 | 神戸市民祭協会 · Kobe Festival association | No licence stated | 1 | Not contacted |
-| 266 | 南京町商店街振興組合 · Nankinmachi Shopping Street association | No licence stated | 1 | Not contacted |
-| 267 | 箕面まつり推進協議会 · Minoh Festival Council | Rule not read | 3 | Not contacted |
-| 268 | 大念佛寺 · Dainenbutsu-ji Temple | Rule not read | 1 | Not contacted |
-| 269 | 夜疑神社 · Yagi Shrine | Rule not read | 3 | Not contacted |
-| 270 | 兵主神社 · Hyozu Shrine | Rule not read | 1 | Not contacted |
-| 271 | 建水分神社 · Takemikumari Shrine | Rule not read | 2 | Not contacted |
-| 272 | 帝釈寺 · Taishaku-ji Temple, Minoh | Rule not read | 3 | Not contacted |
-| 273 | KCP · KCP (organiser) | Rule not read | 2 | Not contacted |
-| 274 | 淨るりシアター · Joruri Theatre, Nose | Rule not read | 2 | Not contacted |
-| 275 | 瀧谷不動明王寺 · Takidani Fudo Myo-o-ji Temple | Rule not read | 9 | Not contacted |
-| 276 | 清見原神社 · Kiyomihara Shrine | Rule not read | 4 | Not contacted |
-| 277 | 大鳥大社 · Otori Taisha | Rule not read | 7 | Not contacted |
-| 278 | 今宮戎神社 · Imamiya Ebisu Shrine | Rule not read | 3 | Not contacted |
-| 279 | 難波八阪神社 · Namba Yasaka Shrine | Rule not read | 4 | Not contacted |
-| 280 | 御幸森天神宮 · Miyukimori Tenjingu | Rule not read | 3 | Not contacted |
-| 281 | 四天王寺 · Shitennoji Temple | Rule not read | 2 | Not contacted |
-| 282 | 田島神社 · Tajima Shrine | Rule not read | 2 | Not contacted |
-| 283 | 道明寺天満宮 · Domyoji Tenmangu Shrine | Rule not read | 9 | Not contacted |
-| 284 | 石切劔箭神社 · Ishikiri Tsurugiya Shrine | Rule not read | 6 | Not contacted |
-| 285 | 阿部野神社 · Abeno Shrine | Rule not read | 9 | Not contacted |
-| 286 | 阿倍王子神社 · Abe Oji Shrine | Reproduction needs permission | 7 | Not contacted |
-| 287 | 服部天神宮 · Hattori Tenjingu Shrine | Rule not read | 7 | Not contacted |
-| 288 | 豊中稲荷神社 · Toyonaka Inari Shrine | Rule not read | 6 | Not contacted |
-| 289 | 茨木神社 · Ibaraki Shrine | Rule not read | 8 | Not contacted |
-| 290 | 泉穴師神社 · Izumi Anashi Shrine | Rule not read | 8 | Not contacted |
-| 291 | 大阪府神社庁第三支部 · Osaka Association of Shinto Shrines, third branch | Rule not read | 8 | Not contacted |
-| 292 | 三島神社（門真市） · Mitsushima Shrine, Kadoma | Rule not read | 5 | Not contacted |
-| 293 | 堤根神社 · Tsutsumine Shrine | Rule not read | 3 | Not contacted |
-| 294 | 御霊神社 · Goryo Shrine | Rule not read | 6 | Not contacted |
-| 295 | 枚岡神社 · Hiraoka Shrine | Rule not read | 6 | Not contacted |
-| 296 | 水無瀬神宮 · Minase Shrine | Rule not read | 4 | Not contacted |
-| 297 | 四條畷神社 · Shijonawate Shrine | Rule not read | 5 | Not contacted |
-| 298 | 福島天満宮 · Fukushima Tenmangu Shrine | Rule not read | 4 | Not contacted |
-| 299 | 諏訪神社（城東区） · Suwa Shrine, Joto | Rule not read | 3 | Not contacted |
-| 300 | 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society | Reproduction needs permission | 5 | Not contacted |
-| 301 | なにわ淀川花火大会 · Naniwa Yodogawa Fireworks Festival | Rule not read | 1 | Not contacted |
-| 302 | 高石超花火実行委員会 · Takaishi Cho Hanabi committee | Rule not read | 1 | Not contacted |
-| 303 | 照らせ！ひがよど祭り · Higayodo Matsuri committee | Rule not read | 1 | Not contacted |
-| 304 | 堺花火まつり · Sakai Fireworks Festival | Rule not read | 1 | Not contacted |
-| 305 | 豊中まつり · Toyonaka Matsuri | Rule not read | 1 | Not contacted |
-| 306 | 天王寺楽所 · Tennoji Gakuso court music society | Rule not read | 5 | Not contacted |
-| 307 | 四天王寺ワッソ · Shitennoji Wasso | Rule not read | 1 | Not contacted |
-| 308 | 島本町商工会青年部 · Shimamoto Chamber of Commerce, youth division | Rule not read | 1 | Not contacted |
-| 309 | 高津宮 · Kozu Shrine | Rule not read | not counted | Not contacted |
-| 310 | 開口神社 · Aguchi Shrine | Rule not read | not counted | Not contacted |
-| 311 | 呉服神社 · Kureha Shrine | Rule not read | not counted | Not contacted |
-| 312 | 露天神社（お初天神） · Tsuyunoten Shrine | Rule not read | not counted | Not contacted |
-| 313 | 観心寺 · Kanshinji Temple | Rule not read | not counted | Not contacted |
-| 314 | 愛染堂勝鬘院 · Aizendo Shomanin Temple | Rule not read | not counted | Not contacted |
-| 315 | 野崎観音 慈眼寺 · Nozaki Kannon Jigenji Temple | Rule not read | not counted | Not contacted |
-| 316 | 安倍晴明神社 · Abe no Seimei Shrine | Rule not read | not counted | Not contacted |
-| 317 | 公益社団法人上方落語協会 · Kamigata Rakugo Association | Rule not read | not counted | Not contacted |
-| 318 | 堺刃物商工業協同組合連合会 · Sakai Cutlery Association | Rule not read | not counted | Not contacted |
-| 319 | 通天閣 · Tsutenkaku | Rule not read | not counted | Not contacted |
-| 320 | 住吉大社 · Sumiyoshi Taisha | Rule not read | not counted | Not contacted |
-| 321 | 法楽寺 · Horakuji Temple | Rule not read | not counted | Not contacted |
-| 322 | 大阪府営蜻蛉池公園 · Tonboike Park | Rule not read | not counted | Not contacted |
-| 323 | 水間寺（水間観音） · Mizumadera Temple | Rule not read | not counted | Not contacted |
-| 324 | 天神祭女性御神輿（ギャルみこし） · Tenjin Matsuri Gal Mikoshi | Rule not read | not counted | Not contacted |
-| 325 | 堀川戎神社 · Horikawa Ebisu Shrine | Rule not read | not counted | Not contacted |
-| 326 | 大阪ローズフェスタ · Osaka Rose Festa | Rule not read | not counted | Not contacted |
-| 327 | グランフロント大阪 · Grand Front Osaka | Rule not read | not counted | Not contacted |
-| 328 | 廣田神社 · Hirota Shrine | Rule not read | not counted | Not contacted |
-| 329 | 西宮神社 · Nishinomiya Shrine | Rule not read | not counted | Not contacted |
-| 330 | 鶴林寺 · Kakurinji Temple | Rule not read | not counted | Not contacted |
-| 331 | 中山寺 · Nakayamadera Temple | Rule not read | not counted | Not contacted |
-| 332 | 多田神社 · Tada Shrine | Rule not read | not counted | Not contacted |
-| 333 | 播磨国総社 射楯兵主神社 · Itatehyozu Shrine, Harima Sosha | Rule not read | not counted | Not contacted |
-| 334 | 清荒神清澄寺 · Kiyoshikojin Seichoji Temple | Rule not read | not counted | Not contacted |
-| 335 | 尼崎えびす神社 · Amagasaki Ebisu Shrine | Rule not read | not counted | Not contacted |
-| 336 | 尾上神社 · Onoe Shrine | Rule not read | not counted | Not contacted |
-| 337 | 宝塚神社 · Takarazuka Shrine | Rule not read | not counted | Not contacted |
-| 338 | 書寫山圓教寺 · Shoshazan Engyoji Temple | Rule not read | not counted | Not contacted |
-| 339 | 北陵コミュニティ協議会 · Hokuryo Community Council | Rule not read | not counted | Not contacted |
-| 340 | 芦屋サマーカーニバル · Ashiya Summer Carnival | Rule not read | not counted | Not contacted |
-| 341 | 芦屋だんじり · Ashiya Danjiri | Rule not read | not counted | Not contacted |
-| 342 | 宝塚市中山寺保存会 · Nakayamadera Danjiri Preservation Society, Takarazuka | Rule not read | not counted | Not contacted |
-| 343 | 西宮市山口町 · Yamaguchi, Nishinomiya | Rule not read | not counted | Not contacted |
-| 344 | 踊っこまつり · Odokko Matsuri committee | Rule not read | not counted | Not contacted |
-| 345 | 播州成田山 · Banshu Naritasan | Rule not read | not counted | Not contacted |
-| 346 | 小野まつり実行委員会 · Ono Festival committee | Rule not read | not counted | Not contacted |
-| 347 | 赤穂大石神社 · Ako Oishi Shrine | Rule not read | not counted | Not contacted |
-| 348 | 相生ペーロン祭 · Aioi Peron Festival | Rule not read | not counted | Not contacted |
-| 349 | 淡路島まつり · Awajishima Festival | Rule not read | not counted | Not contacted |
-| 350 | 北野天満宮 · Kitano Tenmangu Shrine | Rule not read | not counted | Not contacted |
-| 351 | 賀茂御祖神社（下鴨神社） · Shimogamo Shrine | Rule not read | not counted | Not contacted |
-| 352 | 春日大社 · Kasuga Taisha Shrine | Rule not read | not counted | Not contacted |
-| 353 | 天河大辨財天社 · Tenkawa Daibenzaiten Shrine | Rule not read | not counted | Not contacted |
-| 354 | 石上神宮 · Isonokami Jingu Shrine | Rule not read | not counted | Not contacted |
-| 355 | 龍田大社 · Tatsuta Taisha Shrine | Rule not read | not counted | Not contacted |
-| 356 | 當麻寺中之坊 · Taimadera Nakanobo | Rule not read | not counted | Not contacted |
-| 357 | 廣瀬大社 · Hirose Taisha Shrine | Rule not read | not counted | Not contacted |
-| 358 | 多賀大社 · Taga Taisha Shrine | Rule not read | not counted | Not contacted |
-| 359 | 紀三井寺 · Kimiidera Temple | Rule not read | not counted | Not contacted |
-| 360 | 熊野本宮大社 · Kumano Hongu Taisha Shrine | Rule not read | not counted | Not contacted |
-| 361 | 熊野速玉大社 · Kumano Hayatama Taisha Shrine | Rule not read | not counted | Not contacted |
-| 362 | 熊野那智大社 · Kumano Nachi Taisha Shrine | Rule not read | not counted | Not contacted |
-| 363 | 粉河寺 · Kokawadera Temple | Rule not read | not counted | Not contacted |
-| 364 | 丹生都比売神社 · Niutsuhime Shrine | Rule not read | not counted | Not contacted |
-| 365 | 薬王寺（美波町） · Yakuoji Temple, Minami | Rule not read | not counted | Not contacted |
-| 366 | 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka | Photographer and uploader differ | 1 | Not contacted |
-| 367 | るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing | Private use only | 10 | Not contacted |
-| 368 | いこーよ（アクトインディ株式会社） · Iko-yo | Reproduction needs permission | 5 | Not contacted |
-| 369 | じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit | Reproduction needs permission | 3 | Not contacted |
-| 370 | ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA | Private use only, a link needs approval | 2 | Not contacted |
-| 371 | ジョルダン株式会社 · Jorudan | Reproduction forbidden | 0 | Not contacted |
-| 372 | おどったー · Odottar bon dance calendar | Nothing said on reuse | 37 | Not contacted |
-| 373 | まいぷれ · My Place local listing | Rule not read | 7 | Not contacted |
-| 374 | 大阪市 · City of Osaka | Words free to use with the source named | 111 | No request needed |
-| 375 | 神戸市 · City of Kobe | Free to use with its credit | 34 | No request needed |
-| 376 | 岸和田市 · City of Kishiwada | Free to promote the city, with its credit | 22 | No request needed |
+| 117 | 岡山県神社庁 · Okayama Shrine Association | Rule not read | not counted | Not contacted |
+| 118 | 岡山県観光連盟「岡山観光WEB」 · Okayama Prefectural Tourism Federation | Rule not read | not counted | Not contacted |
+| 119 | 岡山県ホームページ · Okayama Prefecture website | Rule not read | not counted | Not contacted |
+| 120 | 真庭観光局 · Maniwa Tourism Bureau | Rule not read | not counted | Not contacted |
+| 121 | 高梁川流域連盟 · Takahashi River Basin League | Rule not read | not counted | Not contacted |
+| 122 | おかやま観光コンベンション協会 · Okayama Visitors and Convention Association | Rule not read | not counted | Not contacted |
+| 123 | 井原市観光協会 · Ibara Tourism Association | Rule not read | not counted | Not contacted |
+| 124 | 笠岡市観光協会 · Kasaoka Tourism Association | Rule not read | not counted | Not contacted |
+| 125 | 鏡野町観光サイト · Kagamino tourism site | Rule not read | not counted | Not contacted |
+| 126 | 倉敷観光WEB · Kurashiki tourism site | Rule not read | not counted | Not contacted |
+| 127 | 吉備中央町観光ガイド · Kibichuo tourism site | Rule not read | not counted | Not contacted |
+| 128 | 玉野市観光協会 · Tamano Tourism Association | Rule not read | not counted | Not contacted |
+| 129 | やかげ観光ネット · Yakage tourism site | Rule not read | not counted | Not contacted |
+| 130 | 広島県ホームページ · Hiroshima Prefecture website | Rule not read | not counted | Not contacted |
+| 131 | 広島県公式観光サイト「Dive! Hiroshima」 · Dive! Hiroshima, prefectural tourism site | Rule not read | not counted | Not contacted |
+| 132 | 宮島観光協会 · Miyajima Tourism Association | Rule not read | not counted | Not contacted |
+| 133 | 庄原観光ナビ · Shobara tourism site | Rule not read | not counted | Not contacted |
+| 134 | ひろしま神楽 花田植 · Kitahiroshima kagura and hana-taue site | Rule not read | not counted | Not contacted |
+| 135 | 府中市観光協会 · Fuchu Tourism Association (Hiroshima) | Rule not read | not counted | Not contacted |
+| 136 | はつかいち観光協会 · Hatsukaichi Tourism Association | Rule not read | not counted | Not contacted |
+| 137 | 安芸太田町商工会 · Akiota Chamber of Commerce | Rule not read | not counted | Not contacted |
+| 138 | 大崎上島町観光協会 · Osakikamijima Tourism Association | Rule not read | not counted | Not contacted |
+| 139 | 三原観光協会 · Mihara Tourism Association | Rule not read | not counted | Not contacted |
+| 140 | 安芸高田市観光協会 · Akitakata Tourism Association | Rule not read | not counted | Not contacted |
+| 141 | 因島観光協会 · Innoshima Tourism Association | Rule not read | not counted | Not contacted |
+| 142 | 福岡県観光連盟「クロスロードふくおか」 · Crossroad Fukuoka, prefectural tourism site | Rule not read | not counted | Not contacted |
+| 143 | 福岡県文化財データベース · Fukuoka Prefecture cultural property database | Rule not read | not counted | Not contacted |
+| 144 | 田川の祭り · Festivals of Tagawa | Rule not read | not counted | Not contacted |
+| 145 | 北九州都市圏域 · Kitakyushu metropolitan area | Rule not read | not counted | Not contacted |
+| 146 | 糸島市観光協会 · Itoshima Tourism Association | Rule not read | not counted | Not contacted |
+| 147 | 福岡市の文化財 · Cultural properties of Fukuoka City | Rule not read | not counted | Not contacted |
+| 148 | 朝倉市観光協会 · Asakura Tourism Association | Rule not read | not counted | Not contacted |
+| 149 | 福岡市公式シティガイド「よかなび」 · Yokanavi, Fukuoka City guide | Rule not read | not counted | Not contacted |
+| 150 | 久留米観光コンベンション国際交流協会 · Kurume tourism site | Rule not read | not counted | Not contacted |
+| 151 | 福岡県神社庁 · Fukuoka Shrine Association | Rule not read | not counted | Not contacted |
+| 152 | 大川観光協会 · Okawa Tourism Association | Rule not read | not counted | Not contacted |
+| 153 | 愛知県公式観光サイト「Aichi Now」 · Aichi Now, prefectural tourism site | Rule not read | not counted | Not contacted |
+| 154 | 愛知県公式Webサイト · Aichi Prefecture website | Rule not read | not counted | Not contacted |
+| 155 | 豊橋観光コンベンション協会 · Toyohashi Visitors and Convention Association | Rule not read | not counted | Not contacted |
+| 156 | 西尾観光協会 · Nishio Tourism Association | Rule not read | not counted | Not contacted |
+| 157 | 豊川市観光協会 · Toyokawa Tourism Association | Rule not read | not counted | Not contacted |
+| 158 | 岡崎市観光協会 · Okazaki Tourism Association | Rule not read | not counted | Not contacted |
+| 159 | 半田市観光協会 · Handa Tourism Association | Rule not read | not counted | Not contacted |
+| 160 | 名古屋観光コンベンションビューロー · Nagoya Convention and Visitors Bureau | Rule not read | not counted | Not contacted |
+| 161 | 蒲郡市観光協会 · Gamagori Tourism Association | Rule not read | not counted | Not contacted |
+| 162 | 一宮市観光協会 · Ichinomiya Tourism Association | Rule not read | not counted | Not contacted |
+| 163 | 岐阜県観光連盟「ぎふの旅ガイド」 · Gifu Prefecture Tourism Federation | Rule not read | not counted | Not contacted |
+| 164 | 岐阜県ホームページ · Gifu Prefecture website | Rule not read | not counted | Not contacted |
+| 165 | 飛騨高山観光公式サイト · Hida Takayama tourism site | Rule not read | not counted | Not contacted |
+| 166 | 恵那市観光協会 · Ena Tourism Association | Rule not read | not counted | Not contacted |
+| 167 | 可児市観光協会 · Kani Tourism Association | Rule not read | not counted | Not contacted |
+| 168 | 飛騨市観光協会 · Hida City Tourism Association | Rule not read | not counted | Not contacted |
+| 169 | 郡上市観光連盟 · Gujo Tourism Federation | Rule not read | not counted | Not contacted |
+| 170 | 白鳥観光協会 · Shirotori Tourism Association | Rule not read | not counted | Not contacted |
+| 171 | 岐阜観光コンベンション協会 · Gifu Convention and Visitors Bureau | Rule not read | not counted | Not contacted |
+| 172 | 海津市観光協会 · Kaizu Tourism Association | Rule not read | not counted | Not contacted |
+| 173 | 八尾市 · City of Yao | Reproduction needs permission | 67 | Not contacted |
+| 174 | 箕面市 · City of Minoh | Words free with the source named, photos need permission | 42 | Not contacted |
+| 175 | 柏原市 · City of Kashiwara | Reproduction needs permission | 39 | Not contacted |
+| 176 | 池田市 · City of Ikeda | Reproduction needs permission | 25 | Not contacted |
+| 177 | 泉佐野市 · City of Izumisano | Reproduction needs permission | 23 | Not contacted |
+| 178 | 大阪市中央区「大阪中心」 · Osaka Chuo Ward, The Heart of Osaka | Reproduction needs permission | 31 | Not contacted |
+| 179 | 大阪府 · Osaka Prefecture | Reproduction needs permission | 18 | Not contacted |
+| 180 | 能勢町 · Town of Nose | Reproduction needs permission | 11 | Not contacted |
+| 181 | 千早赤阪村 · Village of Chihayaakasaka | Reproduction needs permission | 11 | Not contacted |
+| 182 | 大東市 · City of Daito | Reproduction needs permission | 26 | Not contacted |
+| 183 | 田尻町 · Town of Tajiri | No licence stated | 9 | Not contacted |
+| 184 | 貝塚市 · City of Kaizuka | Private use and quotation only | 9 | Not contacted |
+| 185 | 河南町 · Town of Kanan | Reproduction needs permission | 7 | Not contacted |
+| 186 | 熊取町 · Town of Kumatori | Reproduction needs permission | 9 | Not contacted |
+| 187 | 高槻市 · City of Takatsuki | Reproduction needs permission | 14 | Not contacted |
+| 188 | 枚方市 · City of Hirakata | Reproduction needs permission | 4 | Not contacted |
+| 189 | 吹田市ホームページ · City of Suita website | Rule not read | 42 | Not contacted |
+| 190 | 大阪府警察 · Osaka Prefectural Police | Rule not read | 4 | Not contacted |
+| 191 | 富田林市ホームページ · City of Tondabayashi website | Rule not read | 12 | Not contacted |
+| 192 | 太子町ホームページ · Town of Taishi website | Rule not read | 7 | Not contacted |
+| 193 | 島本町ホームページ · Town of Shimamoto website | Reproduction needs permission | 5 | Not contacted |
+| 194 | 茨木市ホームページ · City of Ibaraki (Osaka) website | Reproduction needs permission | 42 | Not contacted |
+| 195 | 豊中市ホームページ · City of Toyonaka website | Reproduction needs permission | 32 | Not contacted |
+| 196 | 泉南市ホームページ · City of Sennan website | Rule not read | 21 | Not contacted |
+| 197 | 藤井寺市ホームページ · City of Fujiidera website | Rule not read | 20 | Not contacted |
+| 198 | 和泉市ホームページ · City of Izumi website | Reproduction needs permission | 21 | Not contacted |
+| 199 | 羽曳野市ホームページ · City of Habikino website | Reproduction needs permission | 20 | Not contacted |
+| 200 | 摂津市ホームページ · City of Settsu website | Reproduction needs permission | 16 | Not contacted |
+| 201 | 岬町ホームページ · Town of Misaki website | Rule not read | 16 | Not contacted |
+| 202 | 大阪狭山市ホームページ · City of Osakasayama website | Reproduction needs permission | 16 | Not contacted |
+| 203 | 門真市ホームページ · City of Kadoma website | Reuse within copyright law, source named | 11 | Not contacted |
+| 204 | 寝屋川市ホームページ · City of Neyagawa website | Rule not read | 13 | Not contacted |
+| 205 | 泉大津市ホームページ · City of Izumiotsu website | Rule not read | 9 | Not contacted |
+| 206 | 忠岡町ホームページ · Town of Tadaoka website | Reproduction needs permission | 9 | Not contacted |
+| 207 | 阪南市ホームページ · City of Hannan website | Reproduction needs permission | 9 | Not contacted |
+| 208 | 高石市ホームページ · City of Takaishi website | Reproduction needs permission | 6 | Not contacted |
+| 209 | 四條畷市ホームページ · City of Shijonawate website | Rule not read | 6 | Not contacted |
+| 210 | 河内長野市ホームページ · City of Kawachinagano website | Rule not read | 6 | Not contacted |
+| 211 | 松原市ホームページ · City of Matsubara website | Rule not read | 6 | Not contacted |
+| 212 | 守口市ホームページ · City of Moriguchi website | Rule not read | 3 | Not contacted |
+| 213 | 大阪市立図書館 · Osaka Municipal Library | Rule not read | 3 | Not contacted |
+| 214 | 交野市ホームページ · City of Katano website | Rule not read | not counted | Not contacted |
+| 215 | 姫路市ホームページ · City of Himeji website | Rule not read | not counted | Not contacted |
+| 216 | 尼崎市ホームページ · City of Amagasaki website | Rule not read | not counted | Not contacted |
+| 217 | 西宮市ホームページ · City of Nishinomiya website | Rule not read | not counted | Not contacted |
+| 218 | 芦屋市ホームページ · City of Ashiya website | Rule not read | not counted | Not contacted |
+| 219 | 伊丹市ホームページ · City of Itami website | Rule not read | not counted | Not contacted |
+| 220 | 宝塚市ホームページ · City of Takarazuka website | Rule not read | not counted | Not contacted |
+| 221 | 川西市ホームページ · City of Kawanishi website | Rule not read | not counted | Not contacted |
+| 222 | 三田市ホームページ · City of Sanda website | Rule not read | not counted | Not contacted |
+| 223 | 高砂市ホームページ · City of Takasago website | Rule not read | not counted | Not contacted |
+| 224 | 稲美町ホームページ · Town of Inami website | Rule not read | not counted | Not contacted |
+| 225 | 播磨町ホームページ · Town of Harima website | Rule not read | not counted | Not contacted |
+| 226 | 猪名川町ホームページ · Town of Inagawa website | Rule not read | not counted | Not contacted |
+| 227 | 三木市ホームページ · City of Miki website | Rule not read | not counted | Not contacted |
+| 228 | 小野市ホームページ · City of Ono website | Rule not read | not counted | Not contacted |
+| 229 | 加西市ホームページ · City of Kasai website | Rule not read | not counted | Not contacted |
+| 230 | 西脇市ホームページ · City of Nishiwaki website | Rule not read | not counted | Not contacted |
+| 231 | 多可町ホームページ · Town of Taka website | Rule not read | not counted | Not contacted |
+| 232 | 加東市ホームページ · City of Kato website | Rule not read | not counted | Not contacted |
+| 233 | 丹波篠山市ホームページ · City of Tambasasayama website | Rule not read | not counted | Not contacted |
+| 234 | 兵庫県ホームページ · Hyogo Prefecture website | Rule not read | not counted | Not contacted |
+| 235 | 宍粟市ホームページ · City of Shiso website | Rule not read | not counted | Not contacted |
+| 236 | 神河町ホームページ · Town of Kamikawa website | Rule not read | not counted | Not contacted |
+| 237 | 新温泉町ホームページ · Town of Shin'onsen website | Rule not read | not counted | Not contacted |
+| 238 | 朝来市ホームページ · City of Asago website | Rule not read | not counted | Not contacted |
+| 239 | 上郡町ホームページ · Town of Kamigori website | Rule not read | not counted | Not contacted |
+| 240 | たつの市ホームページ · City of Tatsuno website | Rule not read | not counted | Not contacted |
+| 241 | 佐用町ホームページ · Town of Sayo website | Rule not read | not counted | Not contacted |
+| 242 | 赤穂市ホームページ · City of Ako website | Rule not read | not counted | Not contacted |
+| 243 | 太子町（兵庫県）ホームページ · Town of Taishi (Hyogo) website | Rule not read | not counted | Not contacted |
+| 244 | 相生市ホームページ · City of Aioi website | Rule not read | not counted | Not contacted |
+| 245 | 香美町ホームページ · Town of Kami website | Rule not read | not counted | Not contacted |
+| 246 | 豊岡市ホームページ · City of Toyooka website | Rule not read | not counted | Not contacted |
+| 247 | 福崎町ホームページ · Town of Fukusaki website | Rule not read | not counted | Not contacted |
+| 248 | 洲本市ホームページ · City of Sumoto website | Rule not read | not counted | Not contacted |
+| 249 | 南あわじ市ホームページ · City of Minamiawaji website | Rule not read | not counted | Not contacted |
+| 250 | 淡路市ホームページ · City of Awaji website | Rule not read | not counted | Not contacted |
+| 251 | 養父市ホームページ · City of Yabu website | Rule not read | not counted | Not contacted |
+| 252 | 市川町ホームページ · Town of Ichikawa website | Rule not read | not counted | Not contacted |
+| 253 | 京都市文化市民局文化財保護課 · Cultural Properties Protection Division, City of Kyoto | All rights reserved | not counted | Not contacted |
+| 254 | 京都市ホームページ · City of Kyoto website | Rule not read | not counted | Not contacted |
+| 255 | 舞鶴市ホームページ · City of Maizuru website | Rule not read | not counted | Not contacted |
+| 256 | 宇治市ホームページ · City of Uji website | Rule not read | not counted | Not contacted |
+| 257 | 宮津市ホームページ · City of Miyazu website | Rule not read | not counted | Not contacted |
+| 258 | 城陽市ホームページ · City of Joyo website | Rule not read | not counted | Not contacted |
+| 259 | 長岡京市ホームページ · City of Nagaokakyo website | Rule not read | not counted | Not contacted |
+| 260 | 京田辺市ホームページ · City of Kyotanabe website | Rule not read | not counted | Not contacted |
+| 261 | 南丹市ホームページ · City of Nantan website | Rule not read | not counted | Not contacted |
+| 262 | 木津川市ホームページ · City of Kizugawa website | Rule not read | not counted | Not contacted |
+| 263 | 大山崎町ホームページ · Town of Oyamazaki website | Rule not read | not counted | Not contacted |
+| 264 | 久御山町ホームページ · Town of Kumiyama website | Rule not read | not counted | Not contacted |
+| 265 | 井手町ホームページ · Town of Ide website | Rule not read | not counted | Not contacted |
+| 266 | 京丹波町ホームページ · Town of Kyotamba website | Rule not read | not counted | Not contacted |
+| 267 | 与謝野町ホームページ · Town of Yosano website | Rule not read | not counted | Not contacted |
+| 268 | 明日香村ホームページ · Village of Asuka website | Rule not read | not counted | Not contacted |
+| 269 | 橿原市ホームページ · City of Kashihara website | Rule not read | not counted | Not contacted |
+| 270 | 五條市ホームページ · City of Gojo website | Rule not read | not counted | Not contacted |
+| 271 | 生駒市ホームページ · City of Ikoma website | Rule not read | not counted | Not contacted |
+| 272 | 宇陀市ホームページ · City of Uda website | Rule not read | not counted | Not contacted |
+| 273 | 三郷町ホームページ · Town of Sango website | Rule not read | not counted | Not contacted |
+| 274 | 田原本町ホームページ · Town of Tawaramoto website | Rule not read | not counted | Not contacted |
+| 275 | 王寺町ホームページ · Town of Oji website | Rule not read | not counted | Not contacted |
+| 276 | 十津川村ホームページ · Village of Totsukawa website | Rule not read | not counted | Not contacted |
+| 277 | 甲良町ホームページ · Town of Kora website | Rule not read | not counted | Not contacted |
+| 278 | 大津市ホームページ · City of Otsu website | Rule not read | not counted | Not contacted |
+| 279 | 彦根市ホームページ · City of Hikone website | Rule not read | not counted | Not contacted |
+| 280 | 長浜市ホームページ · City of Nagahama website | Rule not read | not counted | Not contacted |
+| 281 | 近江八幡市ホームページ · City of Omihachiman website | Rule not read | not counted | Not contacted |
+| 282 | 草津市ホームページ · City of Kusatsu website | Rule not read | not counted | Not contacted |
+| 283 | 守山市ホームページ · City of Moriyama website | Rule not read | not counted | Not contacted |
+| 284 | 栗東市ホームページ · City of Ritto website | Rule not read | not counted | Not contacted |
+| 285 | 甲賀市ホームページ · City of Koka website | Rule not read | not counted | Not contacted |
+| 286 | 野洲市ホームページ · City of Yasu website | Rule not read | not counted | Not contacted |
+| 287 | 高島市ホームページ · City of Takashima website | Rule not read | not counted | Not contacted |
+| 288 | 東近江市ホームページ · City of Higashiomi website | Rule not read | not counted | Not contacted |
+| 289 | 米原市ホームページ · City of Maibara website | Rule not read | not counted | Not contacted |
+| 290 | 日野町ホームページ · Town of Hino website | Rule not read | not counted | Not contacted |
+| 291 | 愛荘町ホームページ · Town of Aisho website | Rule not read | not counted | Not contacted |
+| 292 | 豊郷町ホームページ · Town of Toyosato website | Rule not read | not counted | Not contacted |
+| 293 | 多賀町ホームページ · Town of Taga website | Rule not read | not counted | Not contacted |
+| 294 | 和歌山市ホームページ · City of Wakayama website | Rule not read | not counted | Not contacted |
+| 295 | 橋本市ホームページ · City of Hashimoto website | Rule not read | not counted | Not contacted |
+| 296 | 有田市ホームページ · City of Arida website | Rule not read | not counted | Not contacted |
+| 297 | 御坊市ホームページ · City of Gobo website | Rule not read | not counted | Not contacted |
+| 298 | 田辺市ホームページ · City of Tanabe website | Rule not read | not counted | Not contacted |
+| 299 | 紀の川市ホームページ · City of Kinokawa website | Rule not read | not counted | Not contacted |
+| 300 | 岩出市ホームページ · City of Iwade website | Rule not read | not counted | Not contacted |
+| 301 | かつらぎ町ホームページ · Town of Katsuragi website | Rule not read | not counted | Not contacted |
+| 302 | 湯浅町ホームページ · Town of Yuasa website | Rule not read | not counted | Not contacted |
+| 303 | 印南町ホームページ · Town of Inami website (Wakayama) | Rule not read | not counted | Not contacted |
+| 304 | 日高川町ホームページ · Town of Hidakagawa website | Rule not read | not counted | Not contacted |
+| 305 | 那智勝浦町ホームページ · Town of Nachikatsuura website | Rule not read | not counted | Not contacted |
+| 306 | 串本町ホームページ · Town of Kushimoto website | Rule not read | not counted | Not contacted |
+| 307 | 鳴門市ホームページ · City of Naruto website | Rule not read | not counted | Not contacted |
+| 308 | 小松島市ホームページ · City of Komatsushima website | Rule not read | not counted | Not contacted |
+| 309 | つるぎ町ホームページ · Town of Tsurugi website | Rule not read | not counted | Not contacted |
+| 310 | 佐那河内村ホームページ · Village of Sanagochi website | Rule not read | not counted | Not contacted |
+| 311 | 那賀町ホームページ · Town of Naka website | Rule not read | not counted | Not contacted |
+| 312 | 北島町ホームページ · Town of Kitajima website | Rule not read | not counted | Not contacted |
+| 313 | 岡山市ホームページ · City of Okayama website | Rule not read | not counted | Not contacted |
+| 314 | 久米南町ホームページ · Town of Kumenan website | Rule not read | not counted | Not contacted |
+| 315 | 玉野市ホームページ · City of Tamano website | Rule not read | not counted | Not contacted |
+| 316 | 総社市ホームページ · City of Soja website | Rule not read | not counted | Not contacted |
+| 317 | 備前市ホームページ · City of Bizen website | Rule not read | not counted | Not contacted |
+| 318 | 赤磐市ホームページ · City of Akaiwa website | Rule not read | not counted | Not contacted |
+| 319 | 美作市ホームページ · City of Mimasaka website | Rule not read | not counted | Not contacted |
+| 320 | 浅口市ホームページ · City of Asakuchi website | Rule not read | not counted | Not contacted |
+| 321 | 和気町ホームページ · Town of Wake website | Rule not read | not counted | Not contacted |
+| 322 | 広島市ホームページ · City of Hiroshima website | Rule not read | not counted | Not contacted |
+| 323 | 呉市ホームページ · City of Kure website | Rule not read | not counted | Not contacted |
+| 324 | 竹原市ホームページ · City of Takehara website | Rule not read | not counted | Not contacted |
+| 325 | 三原市ホームページ · City of Mihara website | Rule not read | not counted | Not contacted |
+| 326 | 福山市ホームページ · City of Fukuyama website | Rule not read | not counted | Not contacted |
+| 327 | 大竹市ホームページ · City of Otake website | Rule not read | not counted | Not contacted |
+| 328 | 東広島市ホームページ · City of Higashihiroshima website | Rule not read | not counted | Not contacted |
+| 329 | 江田島市ホームページ · City of Etajima website | Rule not read | not counted | Not contacted |
+| 330 | 海田町ホームページ · Town of Kaita website | Rule not read | not counted | Not contacted |
+| 331 | 坂町ホームページ · Town of Saka website | Rule not read | not counted | Not contacted |
+| 332 | 北九州市ホームページ · City of Kitakyushu website | Rule not read | not counted | Not contacted |
+| 333 | 豊前市ホームページ · City of Buzen website | Rule not read | not counted | Not contacted |
+| 334 | 大牟田市ホームページ · City of Omuta website | Rule not read | not counted | Not contacted |
+| 335 | 飯塚市ホームページ · City of Iizuka website | Rule not read | not counted | Not contacted |
+| 336 | 柳川市ホームページ · City of Yanagawa website | Rule not read | not counted | Not contacted |
+| 337 | 行橋市ホームページ · City of Yukuhashi website | Rule not read | not counted | Not contacted |
+| 338 | 筑紫野市ホームページ · City of Chikushino website | Rule not read | not counted | Not contacted |
+| 339 | 春日市ホームページ · City of Kasuga website | Rule not read | not counted | Not contacted |
+| 340 | 小竹町ホームページ · Town of Kotake website | Rule not read | not counted | Not contacted |
+| 341 | 名古屋市ホームページ · City of Nagoya website | Rule not read | not counted | Not contacted |
+| 342 | 豊田市ホームページ · City of Toyota website | Rule not read | not counted | Not contacted |
+| 343 | 稲沢市ホームページ · City of Inazawa website | Rule not read | not counted | Not contacted |
+| 344 | 新城市ホームページ · City of Shinshiro website | Rule not read | not counted | Not contacted |
+| 345 | 東郷町ホームページ · Town of Togo website | Rule not read | not counted | Not contacted |
+| 346 | 七宗町公式ホームページ · Town of Hichiso website | Rule not read | not counted | Not contacted |
+| 347 | 大野町ホームページ · Town of Ono (Gifu) website | Rule not read | not counted | Not contacted |
+| 348 | 大垣市ホームページ · City of Ogaki website | Rule not read | not counted | Not contacted |
+| 349 | 関市ホームページ · City of Seki website | Rule not read | not counted | Not contacted |
+| 350 | 中津川市ホームページ · City of Nakatsugawa website | Rule not read | not counted | Not contacted |
+| 351 | 瑞浪市ホームページ · City of Mizunami website | Rule not read | not counted | Not contacted |
+| 352 | 羽島市ホームページ · City of Hashima website | Rule not read | not counted | Not contacted |
+| 353 | 山県市ホームページ · City of Yamagata website | Rule not read | not counted | Not contacted |
+| 354 | 飛騨市ホームページ · City of Hida website | Rule not read | not counted | Not contacted |
+| 355 | 本巣市ホームページ · City of Motosu website | Rule not read | not counted | Not contacted |
+| 356 | 下呂市ホームページ · City of Gero website | Rule not read | not counted | Not contacted |
+| 357 | 養老町ホームページ · Town of Yoro website | Rule not read | not counted | Not contacted |
+| 358 | 揖斐川町ホームページ · Town of Ibigawa website | Rule not read | not counted | Not contacted |
+| 359 | 八百津町ホームページ · Town of Yaotsu website | Rule not read | not counted | Not contacted |
+| 360 | 御嵩町ホームページ · Town of Mitake website | Rule not read | not counted | Not contacted |
+| 361 | 白川村ホームページ · Village of Shirakawa website | Rule not read | not counted | Not contacted |
+| 362 | 大阪天満宮 · Osaka Temmangu Shrine | Reproduction needs permission | 14 | Not contacted |
+| 363 | 能勢妙見山 · Nose Myoken-san | No licence stated | 9 | Not contacted |
+| 364 | 岸城神社 · Kishiki Shrine | No licence stated | 8 | Not contacted |
+| 365 | 岸和田天神宮 · Kishiwada Tenjingu | No licence stated | 6 | Not contacted |
+| 366 | 杭全神社 · Kumata Shrine | No licence stated | 5 | Not contacted |
+| 367 | 日根神社 · Hine Shrine | No licence stated | 5 | Not contacted |
+| 368 | 長田神社 · Nagata Shrine | No licence stated | 3 | Not contacted |
+| 369 | 柳原蛭子神社 · Yanagihara Ebisu Shrine | No licence stated | 1 | Not contacted |
+| 370 | 神戸市民祭協会 · Kobe Festival association | No licence stated | 1 | Not contacted |
+| 371 | 南京町商店街振興組合 · Nankinmachi Shopping Street association | No licence stated | 1 | Not contacted |
+| 372 | 箕面まつり推進協議会 · Minoh Festival Council | Rule not read | 3 | Not contacted |
+| 373 | 大念佛寺 · Dainenbutsu-ji Temple | Rule not read | 1 | Not contacted |
+| 374 | 夜疑神社 · Yagi Shrine | Rule not read | 3 | Not contacted |
+| 375 | 兵主神社 · Hyozu Shrine | Rule not read | 1 | Not contacted |
+| 376 | 建水分神社 · Takemikumari Shrine | Rule not read | 2 | Not contacted |
+| 377 | 帝釈寺 · Taishaku-ji Temple, Minoh | Rule not read | 3 | Not contacted |
+| 378 | KCP · KCP (organiser) | Rule not read | 2 | Not contacted |
+| 379 | 淨るりシアター · Joruri Theatre, Nose | Rule not read | 2 | Not contacted |
+| 380 | 瀧谷不動明王寺 · Takidani Fudo Myo-o-ji Temple | Rule not read | 9 | Not contacted |
+| 381 | 清見原神社 · Kiyomihara Shrine | Rule not read | 4 | Not contacted |
+| 382 | 大鳥大社 · Otori Taisha | Rule not read | 7 | Not contacted |
+| 383 | 今宮戎神社 · Imamiya Ebisu Shrine | Rule not read | 3 | Not contacted |
+| 384 | 難波八阪神社 · Namba Yasaka Shrine | Rule not read | 4 | Not contacted |
+| 385 | 御幸森天神宮 · Miyukimori Tenjingu | Rule not read | 3 | Not contacted |
+| 386 | 四天王寺 · Shitennoji Temple | Rule not read | 2 | Not contacted |
+| 387 | 田島神社 · Tajima Shrine | Rule not read | 2 | Not contacted |
+| 388 | 道明寺天満宮 · Domyoji Tenmangu Shrine | Rule not read | 9 | Not contacted |
+| 389 | 石切劔箭神社 · Ishikiri Tsurugiya Shrine | Rule not read | 6 | Not contacted |
+| 390 | 阿部野神社 · Abeno Shrine | Rule not read | 9 | Not contacted |
+| 391 | 阿倍王子神社 · Abe Oji Shrine | Reproduction needs permission | 7 | Not contacted |
+| 392 | 服部天神宮 · Hattori Tenjingu Shrine | Rule not read | 7 | Not contacted |
+| 393 | 豊中稲荷神社 · Toyonaka Inari Shrine | Rule not read | 6 | Not contacted |
+| 394 | 茨木神社 · Ibaraki Shrine | Rule not read | 8 | Not contacted |
+| 395 | 泉穴師神社 · Izumi Anashi Shrine | Rule not read | 8 | Not contacted |
+| 396 | 大阪府神社庁第三支部 · Osaka Association of Shinto Shrines, third branch | Rule not read | 8 | Not contacted |
+| 397 | 三島神社（門真市） · Mitsushima Shrine, Kadoma | Rule not read | 5 | Not contacted |
+| 398 | 堤根神社 · Tsutsumine Shrine | Rule not read | 3 | Not contacted |
+| 399 | 御霊神社 · Goryo Shrine | Rule not read | 6 | Not contacted |
+| 400 | 枚岡神社 · Hiraoka Shrine | Rule not read | 6 | Not contacted |
+| 401 | 水無瀬神宮 · Minase Shrine | Rule not read | 4 | Not contacted |
+| 402 | 四條畷神社 · Shijonawate Shrine | Rule not read | 5 | Not contacted |
+| 403 | 福島天満宮 · Fukushima Tenmangu Shrine | Rule not read | 4 | Not contacted |
+| 404 | 諏訪神社（城東区） · Suwa Shrine, Joto | Rule not read | 3 | Not contacted |
+| 405 | 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society | Reproduction needs permission | 5 | Not contacted |
+| 406 | なにわ淀川花火大会 · Naniwa Yodogawa Fireworks Festival | Rule not read | 1 | Not contacted |
+| 407 | 高石超花火実行委員会 · Takaishi Cho Hanabi committee | Rule not read | 1 | Not contacted |
+| 408 | 照らせ！ひがよど祭り · Higayodo Matsuri committee | Rule not read | 1 | Not contacted |
+| 409 | 堺花火まつり · Sakai Fireworks Festival | Rule not read | 1 | Not contacted |
+| 410 | 豊中まつり · Toyonaka Matsuri | Rule not read | 1 | Not contacted |
+| 411 | 天王寺楽所 · Tennoji Gakuso court music society | Rule not read | 5 | Not contacted |
+| 412 | 四天王寺ワッソ · Shitennoji Wasso | Rule not read | 1 | Not contacted |
+| 413 | 島本町商工会青年部 · Shimamoto Chamber of Commerce, youth division | Rule not read | 1 | Not contacted |
+| 414 | 高津宮 · Kozu Shrine | Rule not read | not counted | Not contacted |
+| 415 | 開口神社 · Aguchi Shrine | Rule not read | not counted | Not contacted |
+| 416 | 呉服神社 · Kureha Shrine | Rule not read | not counted | Not contacted |
+| 417 | 露天神社（お初天神） · Tsuyunoten Shrine | Rule not read | not counted | Not contacted |
+| 418 | 観心寺 · Kanshinji Temple | Rule not read | not counted | Not contacted |
+| 419 | 愛染堂勝鬘院 · Aizendo Shomanin Temple | Rule not read | not counted | Not contacted |
+| 420 | 野崎観音 慈眼寺 · Nozaki Kannon Jigenji Temple | Rule not read | not counted | Not contacted |
+| 421 | 安倍晴明神社 · Abe no Seimei Shrine | Rule not read | not counted | Not contacted |
+| 422 | 公益社団法人上方落語協会 · Kamigata Rakugo Association | Rule not read | not counted | Not contacted |
+| 423 | 堺刃物商工業協同組合連合会 · Sakai Cutlery Association | Rule not read | not counted | Not contacted |
+| 424 | 通天閣 · Tsutenkaku | Rule not read | not counted | Not contacted |
+| 425 | 住吉大社 · Sumiyoshi Taisha | Rule not read | not counted | Not contacted |
+| 426 | 法楽寺 · Horakuji Temple | Rule not read | not counted | Not contacted |
+| 427 | 大阪府営蜻蛉池公園 · Tonboike Park | Rule not read | not counted | Not contacted |
+| 428 | 水間寺（水間観音） · Mizumadera Temple | Rule not read | not counted | Not contacted |
+| 429 | 天神祭女性御神輿（ギャルみこし） · Tenjin Matsuri Gal Mikoshi | Rule not read | not counted | Not contacted |
+| 430 | 堀川戎神社 · Horikawa Ebisu Shrine | Rule not read | not counted | Not contacted |
+| 431 | 大阪ローズフェスタ · Osaka Rose Festa | Rule not read | not counted | Not contacted |
+| 432 | グランフロント大阪 · Grand Front Osaka | Rule not read | not counted | Not contacted |
+| 433 | 廣田神社 · Hirota Shrine | Rule not read | not counted | Not contacted |
+| 434 | 西宮神社 · Nishinomiya Shrine | Rule not read | not counted | Not contacted |
+| 435 | 鶴林寺 · Kakurinji Temple | Rule not read | not counted | Not contacted |
+| 436 | 中山寺 · Nakayamadera Temple | Rule not read | not counted | Not contacted |
+| 437 | 多田神社 · Tada Shrine | Rule not read | not counted | Not contacted |
+| 438 | 播磨国総社 射楯兵主神社 · Itatehyozu Shrine, Harima Sosha | Rule not read | not counted | Not contacted |
+| 439 | 清荒神清澄寺 · Kiyoshikojin Seichoji Temple | Rule not read | not counted | Not contacted |
+| 440 | 尼崎えびす神社 · Amagasaki Ebisu Shrine | Rule not read | not counted | Not contacted |
+| 441 | 尾上神社 · Onoe Shrine | Rule not read | not counted | Not contacted |
+| 442 | 宝塚神社 · Takarazuka Shrine | Rule not read | not counted | Not contacted |
+| 443 | 書寫山圓教寺 · Shoshazan Engyoji Temple | Rule not read | not counted | Not contacted |
+| 444 | 北陵コミュニティ協議会 · Hokuryo Community Council | Rule not read | not counted | Not contacted |
+| 445 | 芦屋サマーカーニバル · Ashiya Summer Carnival | Rule not read | not counted | Not contacted |
+| 446 | 芦屋だんじり · Ashiya Danjiri | Rule not read | not counted | Not contacted |
+| 447 | 宝塚市中山寺保存会 · Nakayamadera Danjiri Preservation Society, Takarazuka | Rule not read | not counted | Not contacted |
+| 448 | 西宮市山口町 · Yamaguchi, Nishinomiya | Rule not read | not counted | Not contacted |
+| 449 | 踊っこまつり · Odokko Matsuri committee | Rule not read | not counted | Not contacted |
+| 450 | 播州成田山 · Banshu Naritasan | Rule not read | not counted | Not contacted |
+| 451 | 小野まつり実行委員会 · Ono Festival committee | Rule not read | not counted | Not contacted |
+| 452 | 赤穂大石神社 · Ako Oishi Shrine | Rule not read | not counted | Not contacted |
+| 453 | 相生ペーロン祭 · Aioi Peron Festival | Rule not read | not counted | Not contacted |
+| 454 | 淡路島まつり · Awajishima Festival | Rule not read | not counted | Not contacted |
+| 455 | 北野天満宮 · Kitano Tenmangu Shrine | Rule not read | not counted | Not contacted |
+| 456 | 賀茂御祖神社（下鴨神社） · Shimogamo Shrine | Rule not read | not counted | Not contacted |
+| 457 | 春日大社 · Kasuga Taisha Shrine | Rule not read | not counted | Not contacted |
+| 458 | 天河大辨財天社 · Tenkawa Daibenzaiten Shrine | Rule not read | not counted | Not contacted |
+| 459 | 石上神宮 · Isonokami Jingu Shrine | Rule not read | not counted | Not contacted |
+| 460 | 龍田大社 · Tatsuta Taisha Shrine | Rule not read | not counted | Not contacted |
+| 461 | 當麻寺中之坊 · Taimadera Nakanobo | Rule not read | not counted | Not contacted |
+| 462 | 廣瀬大社 · Hirose Taisha Shrine | Rule not read | not counted | Not contacted |
+| 463 | 多賀大社 · Taga Taisha Shrine | Rule not read | not counted | Not contacted |
+| 464 | 紀三井寺 · Kimiidera Temple | Rule not read | not counted | Not contacted |
+| 465 | 熊野本宮大社 · Kumano Hongu Taisha Shrine | Rule not read | not counted | Not contacted |
+| 466 | 熊野速玉大社 · Kumano Hayatama Taisha Shrine | Rule not read | not counted | Not contacted |
+| 467 | 熊野那智大社 · Kumano Nachi Taisha Shrine | Rule not read | not counted | Not contacted |
+| 468 | 粉河寺 · Kokawadera Temple | Rule not read | not counted | Not contacted |
+| 469 | 丹生都比売神社 · Niutsuhime Shrine | Rule not read | not counted | Not contacted |
+| 470 | 薬王寺（美波町） · Yakuoji Temple, Minami | Rule not read | not counted | Not contacted |
+| 471 | 素盞嗚神社（福山市） · Susanoo Shrine, Fukuyama | Rule not read | not counted | Not contacted |
+| 472 | 福山祭委員会 · Fukuyama Matsuri committee | Rule not read | not counted | Not contacted |
+| 473 | 高良大社 · Kora Taisha Shrine | Rule not read | not counted | Not contacted |
+| 474 | 宗像大社 · Munakata Taisha Shrine | Rule not read | not counted | Not contacted |
+| 475 | 香椎宮 · Kashii-gu Shrine | Rule not read | not counted | Not contacted |
+| 476 | 小倉祇園八坂神社 · Yasaka Shrine, Kokura | Rule not read | not counted | Not contacted |
+| 477 | 太宰府天満宮 · Dazaifu Tenmangu Shrine | Rule not read | not counted | Not contacted |
+| 478 | 熱田神宮 · Atsuta Jingu Shrine | Rule not read | not counted | Not contacted |
+| 479 | 南宮大社 · Nangu Taisha Shrine | Rule not read | not counted | Not contacted |
+| 480 | 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka | Photographer and uploader differ | 1 | Not contacted |
+| 481 | るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing | Private use only | 10 | Not contacted |
+| 482 | いこーよ（アクトインディ株式会社） · Iko-yo | Reproduction needs permission | 5 | Not contacted |
+| 483 | じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit | Reproduction needs permission | 3 | Not contacted |
+| 484 | ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA | Private use only, a link needs approval | 2 | Not contacted |
+| 485 | ジョルダン株式会社 · Jorudan | Reproduction forbidden | 0 | Not contacted |
+| 486 | おどったー · Odottar bon dance calendar | Nothing said on reuse | 37 | Not contacted |
+| 487 | まいぷれ · My Place local listing | Rule not read | 7 | Not contacted |
+| 488 | 大阪市 · City of Osaka | Words free to use with the source named | 111 | No request needed |
+| 489 | 神戸市 · City of Kobe | Free to use with its credit | 34 | No request needed |
+| 490 | 岸和田市 · City of Kishiwada | Free to promote the city, with its credit | 22 | No request needed |
 
 ## Owner by owner
 
@@ -1344,11 +1458,459 @@ The pages that know the most small festivals. A yes would let us show their word
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
+#### 117. 岡山県神社庁 · Okayama Shrine Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 118. 岡山県観光連盟「岡山観光WEB」 · Okayama Prefectural Tourism Federation
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 119. 岡山県ホームページ · Okayama Prefecture website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 120. 真庭観光局 · Maniwa Tourism Bureau
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 121. 高梁川流域連盟 · Takahashi River Basin League
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 122. おかやま観光コンベンション協会 · Okayama Visitors and Convention Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 123. 井原市観光協会 · Ibara Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 124. 笠岡市観光協会 · Kasaoka Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 125. 鏡野町観光サイト · Kagamino tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 126. 倉敷観光WEB · Kurashiki tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 127. 吉備中央町観光ガイド · Kibichuo tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 128. 玉野市観光協会 · Tamano Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 129. やかげ観光ネット · Yakage tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 130. 広島県ホームページ · Hiroshima Prefecture website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 131. 広島県公式観光サイト「Dive! Hiroshima」 · Dive! Hiroshima, prefectural tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 132. 宮島観光協会 · Miyajima Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 133. 庄原観光ナビ · Shobara tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 134. ひろしま神楽 花田植 · Kitahiroshima kagura and hana-taue site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 135. 府中市観光協会 · Fuchu Tourism Association (Hiroshima)
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 136. はつかいち観光協会 · Hatsukaichi Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 137. 安芸太田町商工会 · Akiota Chamber of Commerce
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 138. 大崎上島町観光協会 · Osakikamijima Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 139. 三原観光協会 · Mihara Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 140. 安芸高田市観光協会 · Akitakata Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 141. 因島観光協会 · Innoshima Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 142. 福岡県観光連盟「クロスロードふくおか」 · Crossroad Fukuoka, prefectural tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 143. 福岡県文化財データベース · Fukuoka Prefecture cultural property database
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 144. 田川の祭り · Festivals of Tagawa
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 145. 北九州都市圏域 · Kitakyushu metropolitan area
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 146. 糸島市観光協会 · Itoshima Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 147. 福岡市の文化財 · Cultural properties of Fukuoka City
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 148. 朝倉市観光協会 · Asakura Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 149. 福岡市公式シティガイド「よかなび」 · Yokanavi, Fukuoka City guide
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 150. 久留米観光コンベンション国際交流協会 · Kurume tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 151. 福岡県神社庁 · Fukuoka Shrine Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 152. 大川観光協会 · Okawa Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 153. 愛知県公式観光サイト「Aichi Now」 · Aichi Now, prefectural tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 154. 愛知県公式Webサイト · Aichi Prefecture website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 155. 豊橋観光コンベンション協会 · Toyohashi Visitors and Convention Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 156. 西尾観光協会 · Nishio Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 157. 豊川市観光協会 · Toyokawa Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 158. 岡崎市観光協会 · Okazaki Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 159. 半田市観光協会 · Handa Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 160. 名古屋観光コンベンションビューロー · Nagoya Convention and Visitors Bureau
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 161. 蒲郡市観光協会 · Gamagori Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 162. 一宮市観光協会 · Ichinomiya Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 163. 岐阜県観光連盟「ぎふの旅ガイド」 · Gifu Prefecture Tourism Federation
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 164. 岐阜県ホームページ · Gifu Prefecture website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 165. 飛騨高山観光公式サイト · Hida Takayama tourism site
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 166. 恵那市観光協会 · Ena Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 167. 可児市観光協会 · Kani Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 168. 飛騨市観光協会 · Hida City Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 169. 郡上市観光連盟 · Gujo Tourism Federation
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 170. 白鳥観光協会 · Shirotori Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 171. 岐阜観光コンベンション協会 · Gifu Convention and Visitors Bureau
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 172. 海津市観光協会 · Kaizu Tourism Association
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
 ### Towns
 
 Official websites whose words or photos are closed.
 
-#### 117. 八尾市 · City of Yao
+#### 173. 八尾市 · City of Yao
 
 - **What we would like:** Photos and descriptions on its festival pages, and its map of the danjiri festivals.
 - **Pages:** [高安まつり](https://www.city.yao.osaka.jp/shisei/kouhou/1007738/1024870.html), [恩智まつり](https://www.city.yao.osaka.jp/shisei/kouhou/1007738/1025083.html)
@@ -1357,7 +1919,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 118. 箕面市 · City of Minoh
+#### 174. 箕面市 · City of Minoh
 
 - **What we would like:** Photos on its festival pages.
 - **Pages:** [箕面まつり](https://www.city.minoh.lg.jp/syoukou/maturi/r8minohmatsuri.html), [もみじまつり](https://www.city.minoh.lg.jp/brandsenryaku/event/momijimatsuri2026.html)
@@ -1366,7 +1928,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 119. 柏原市 · City of Kashiwara
+#### 175. 柏原市 · City of Kashiwara
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [夏祭り](https://www.city.kashiwara.lg.jp/docs/2025061100016/)
@@ -1375,7 +1937,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 120. 池田市 · City of Ikeda
+#### 176. 池田市 · City of Ikeda
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [events of Ikeda](https://www.city.ikeda.osaka.jp/soshiki/siminseikatsu/citypro/event/17018.html)
@@ -1384,7 +1946,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 121. 泉佐野市 · City of Izumisano
+#### 177. 泉佐野市 · City of Izumisano
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [イベント](https://www.city.izumisano.lg.jp/izumisano/ikitai/event.html)
@@ -1393,7 +1955,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 122. 大阪市中央区「大阪中心」 · Osaka Chuo Ward, The Heart of Osaka
+#### 178. 大阪市中央区「大阪中心」 · Osaka Chuo Ward, The Heart of Osaka
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [event page](https://osaka-chushin.jp/event/62339)
@@ -1402,7 +1964,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 123. 大阪府 · Osaka Prefecture
+#### 179. 大阪府 · Osaka Prefecture
 
 - **What we would like:** Photos and records of folk traditions, and its event pages.
 - **Pages:** [白島の太鼓念仏](https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/kiroku.html)
@@ -1411,7 +1973,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 124. 能勢町 · Town of Nose
+#### 180. 能勢町 · Town of Nose
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [folk traditions of Nose](https://www.town.nose.osaka.jp/soshiki/syougaigakusyuuka/shogaikyoiku/bunka/895.html)
@@ -1420,7 +1982,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 125. 千早赤阪村 · Village of Chihayaakasaka
+#### 181. 千早赤阪村 · Village of Chihayaakasaka
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [小吹台夏祭り](https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/soumuseisaku/kouhou/2_2/6924.html)
@@ -1429,7 +1991,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 126. 大東市 · City of Daito
+#### 182. 大東市 · City of Daito
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [rule on links](https://www.city.daito.lg.jp/site/userguide/1007.html), [danjiri of Suminodo](https://www.city.daito.lg.jp/site/shicyounoheya/73528.html)
@@ -1438,7 +2000,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 127. 田尻町 · Town of Tajiri
+#### 183. 田尻町 · Town of Tajiri
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [秋祭り](https://www.town.tajiri.osaka.jp/kakukanojoho/jigyobu/sangyoshinkoka/3/2/1214.html)
@@ -1447,7 +2009,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 128. 貝塚市 · City of Kaizuka
+#### 184. 貝塚市 · City of Kaizuka
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [太鼓台祭り](https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/taikodai_maturi.html), [だんじり祭](https://www.city.kaizuka.lg.jp/kanko/dento_gyoji/danziri.html)
@@ -1456,7 +2018,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 129. 河南町 · Town of Kanan
+#### 185. 河南町 · Town of Kanan
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [だんじり祭り](https://www.town.kanan.osaka.jp/soshiki/machisozobu/norinshokokankoka/gyomuannai/2/6/348.html)
@@ -1465,7 +2027,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 130. 熊取町 · Town of Kumatori
+#### 186. 熊取町 · Town of Kumatori
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [だんじり祭](https://www.town.kumatori.lg.jp/soshiki/kohokocho/gyomu/gaiyo/kanko_joho/matsuri/1391.html)
@@ -1474,7 +2036,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 131. 高槻市 · City of Takatsuki
+#### 187. 高槻市 · City of Takatsuki
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Pages:** [高槻まつり](https://www.city.takatsuki.osaka.jp/soshiki/6/181904.html)
@@ -1483,7 +2045,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 132. 枚方市 · City of Hirakata
+#### 188. 枚方市 · City of Hirakata
 
 - **What we would like:** Photos and descriptions on its festival pages.
 - **Why not now:** Words and photos may not be copied or reused without permission, beyond private copies and quotation. A link to a page other than the first one has to be asked of the division that made it. ([page read](https://www.city.hirakata.osaka.jp/0000010379.html) on 25 December 2026)
@@ -1491,7 +2053,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 133. 吹田市ホームページ · City of Suita website
+#### 189. 吹田市ホームページ · City of Suita website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1499,7 +2061,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 134. 大阪府警察 · Osaka Prefectural Police
+#### 190. 大阪府警察 · Osaka Prefectural Police
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1507,7 +2069,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 135. 富田林市ホームページ · City of Tondabayashi website
+#### 191. 富田林市ホームページ · City of Tondabayashi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1515,7 +2077,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 136. 太子町ホームページ · Town of Taishi website
+#### 192. 太子町ホームページ · Town of Taishi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1523,7 +2085,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 137. 島本町ホームページ · Town of Shimamoto website
+#### 193. 島本町ホームページ · Town of Shimamoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.town.shimamoto.lg.jp/site/userguide/1984.html) on 25 December 2026)
@@ -1531,7 +2093,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 138. 茨木市ホームページ · City of Ibaraki (Osaka) website
+#### 194. 茨木市ホームページ · City of Ibaraki (Osaka) website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.ibaraki.osaka.jp/aboutsite/copyright.html) on 25 December 2026)
@@ -1539,7 +2101,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 139. 豊中市ホームページ · City of Toyonaka website
+#### 195. 豊中市ホームページ · City of Toyonaka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.toyonaka.osaka.jp/aboutweb/link.html) on 25 December 2026)
@@ -1547,7 +2109,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 140. 泉南市ホームページ · City of Sennan website
+#### 196. 泉南市ホームページ · City of Sennan website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1555,7 +2117,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 141. 藤井寺市ホームページ · City of Fujiidera website
+#### 197. 藤井寺市ホームページ · City of Fujiidera website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1563,7 +2125,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 142. 和泉市ホームページ · City of Izumi website
+#### 198. 和泉市ホームページ · City of Izumi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.osaka-izumi.lg.jp/copyright.html) on 25 December 2026)
@@ -1571,7 +2133,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 143. 羽曳野市ホームページ · City of Habikino website
+#### 199. 羽曳野市ホームページ · City of Habikino website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.habikino.lg.jp/soshiki/shichou/toshimiryoku/other/copyright.html) on 25 December 2026)
@@ -1579,7 +2141,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 144. 摂津市ホームページ · City of Settsu website
+#### 200. 摂津市ホームページ · City of Settsu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.settsu.osaka.jp/soshiki/shichoukoushitsu/kouhouka/homepage/6297.html) on 25 December 2026)
@@ -1587,7 +2149,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 145. 岬町ホームページ · Town of Misaki website
+#### 201. 岬町ホームページ · Town of Misaki website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1595,7 +2157,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 146. 大阪狭山市ホームページ · City of Osakasayama website
+#### 202. 大阪狭山市ホームページ · City of Osakasayama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.osakasayama.osaka.jp/copyright_disclaimer.html) on 25 December 2026)
@@ -1603,7 +2165,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 147. 門真市ホームページ · City of Kadoma website
+#### 203. 門真市ホームページ · City of Kadoma website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its content may be quoted or copied where copyright law allows it, when the source is named. Anything beyond that has to be asked. ([page read](https://www.city.kadoma.osaka.jp/3969.html) on 25 December 2026)
@@ -1611,7 +2173,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 148. 寝屋川市ホームページ · City of Neyagawa website
+#### 204. 寝屋川市ホームページ · City of Neyagawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1619,7 +2181,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 149. 泉大津市ホームページ · City of Izumiotsu website
+#### 205. 泉大津市ホームページ · City of Izumiotsu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1627,7 +2189,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 150. 忠岡町ホームページ · Town of Tadaoka website
+#### 206. 忠岡町ホームページ · Town of Tadaoka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.town.tadaoka.osaka.jp/about_tadaoka.html) on 25 December 2026)
@@ -1635,7 +2197,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 151. 阪南市ホームページ · City of Hannan website
+#### 207. 阪南市ホームページ · City of Hannan website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.hannan.lg.jp/about.html) on 25 December 2026)
@@ -1643,7 +2205,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 152. 高石市ホームページ · City of Takaishi website
+#### 208. 高石市ホームページ · City of Takaishi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://www.city.takaishi.lg.jp/copyright.html) on 25 December 2026)
@@ -1651,7 +2213,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 153. 四條畷市ホームページ · City of Shijonawate website
+#### 209. 四條畷市ホームページ · City of Shijonawate website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1659,7 +2221,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 154. 河内長野市ホームページ · City of Kawachinagano website
+#### 210. 河内長野市ホームページ · City of Kawachinagano website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1667,7 +2229,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 155. 松原市ホームページ · City of Matsubara website
+#### 211. 松原市ホームページ · City of Matsubara website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1675,7 +2237,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 156. 守口市ホームページ · City of Moriguchi website
+#### 212. 守口市ホームページ · City of Moriguchi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1683,7 +2245,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 157. 大阪市立図書館 · Osaka Municipal Library
+#### 213. 大阪市立図書館 · Osaka Municipal Library
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1691,7 +2253,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 158. 交野市ホームページ · City of Katano website
+#### 214. 交野市ホームページ · City of Katano website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1699,7 +2261,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 159. 姫路市ホームページ · City of Himeji website
+#### 215. 姫路市ホームページ · City of Himeji website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1707,7 +2269,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 160. 尼崎市ホームページ · City of Amagasaki website
+#### 216. 尼崎市ホームページ · City of Amagasaki website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1715,7 +2277,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 161. 西宮市ホームページ · City of Nishinomiya website
+#### 217. 西宮市ホームページ · City of Nishinomiya website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1723,7 +2285,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 162. 芦屋市ホームページ · City of Ashiya website
+#### 218. 芦屋市ホームページ · City of Ashiya website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1731,7 +2293,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 163. 伊丹市ホームページ · City of Itami website
+#### 219. 伊丹市ホームページ · City of Itami website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1739,7 +2301,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 164. 宝塚市ホームページ · City of Takarazuka website
+#### 220. 宝塚市ホームページ · City of Takarazuka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1747,7 +2309,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 165. 川西市ホームページ · City of Kawanishi website
+#### 221. 川西市ホームページ · City of Kawanishi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1755,7 +2317,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 166. 三田市ホームページ · City of Sanda website
+#### 222. 三田市ホームページ · City of Sanda website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1763,7 +2325,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 167. 高砂市ホームページ · City of Takasago website
+#### 223. 高砂市ホームページ · City of Takasago website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1771,7 +2333,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 168. 稲美町ホームページ · Town of Inami website
+#### 224. 稲美町ホームページ · Town of Inami website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1779,7 +2341,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 169. 播磨町ホームページ · Town of Harima website
+#### 225. 播磨町ホームページ · Town of Harima website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1787,7 +2349,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 170. 猪名川町ホームページ · Town of Inagawa website
+#### 226. 猪名川町ホームページ · Town of Inagawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1795,7 +2357,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 171. 三木市ホームページ · City of Miki website
+#### 227. 三木市ホームページ · City of Miki website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1803,7 +2365,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 172. 小野市ホームページ · City of Ono website
+#### 228. 小野市ホームページ · City of Ono website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1811,7 +2373,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 173. 加西市ホームページ · City of Kasai website
+#### 229. 加西市ホームページ · City of Kasai website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1819,7 +2381,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 174. 西脇市ホームページ · City of Nishiwaki website
+#### 230. 西脇市ホームページ · City of Nishiwaki website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1827,7 +2389,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 175. 多可町ホームページ · Town of Taka website
+#### 231. 多可町ホームページ · Town of Taka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1835,7 +2397,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 176. 加東市ホームページ · City of Kato website
+#### 232. 加東市ホームページ · City of Kato website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1843,7 +2405,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 177. 丹波篠山市ホームページ · City of Tambasasayama website
+#### 233. 丹波篠山市ホームページ · City of Tambasasayama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1851,7 +2413,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 178. 兵庫県ホームページ · Hyogo Prefecture website
+#### 234. 兵庫県ホームページ · Hyogo Prefecture website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1859,7 +2421,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 179. 宍粟市ホームページ · City of Shiso website
+#### 235. 宍粟市ホームページ · City of Shiso website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1867,7 +2429,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 180. 神河町ホームページ · Town of Kamikawa website
+#### 236. 神河町ホームページ · Town of Kamikawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1875,7 +2437,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 181. 新温泉町ホームページ · Town of Shin'onsen website
+#### 237. 新温泉町ホームページ · Town of Shin'onsen website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1883,7 +2445,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 182. 朝来市ホームページ · City of Asago website
+#### 238. 朝来市ホームページ · City of Asago website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1891,7 +2453,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 183. 上郡町ホームページ · Town of Kamigori website
+#### 239. 上郡町ホームページ · Town of Kamigori website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1899,7 +2461,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 184. たつの市ホームページ · City of Tatsuno website
+#### 240. たつの市ホームページ · City of Tatsuno website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1907,7 +2469,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 185. 佐用町ホームページ · Town of Sayo website
+#### 241. 佐用町ホームページ · Town of Sayo website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1915,7 +2477,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 186. 赤穂市ホームページ · City of Ako website
+#### 242. 赤穂市ホームページ · City of Ako website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1923,7 +2485,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 187. 太子町（兵庫県）ホームページ · Town of Taishi (Hyogo) website
+#### 243. 太子町（兵庫県）ホームページ · Town of Taishi (Hyogo) website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1931,7 +2493,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 188. 相生市ホームページ · City of Aioi website
+#### 244. 相生市ホームページ · City of Aioi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1939,7 +2501,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 189. 香美町ホームページ · Town of Kami website
+#### 245. 香美町ホームページ · Town of Kami website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1947,7 +2509,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 190. 豊岡市ホームページ · City of Toyooka website
+#### 246. 豊岡市ホームページ · City of Toyooka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1955,7 +2517,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 191. 福崎町ホームページ · Town of Fukusaki website
+#### 247. 福崎町ホームページ · Town of Fukusaki website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1963,7 +2525,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 192. 洲本市ホームページ · City of Sumoto website
+#### 248. 洲本市ホームページ · City of Sumoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1971,7 +2533,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 193. 南あわじ市ホームページ · City of Minamiawaji website
+#### 249. 南あわじ市ホームページ · City of Minamiawaji website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1979,7 +2541,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 194. 淡路市ホームページ · City of Awaji website
+#### 250. 淡路市ホームページ · City of Awaji website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1987,7 +2549,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 195. 養父市ホームページ · City of Yabu website
+#### 251. 養父市ホームページ · City of Yabu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -1995,7 +2557,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 196. 市川町ホームページ · Town of Ichikawa website
+#### 252. 市川町ホームページ · Town of Ichikawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2003,7 +2565,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 197. 京都市文化市民局文化財保護課 · Cultural Properties Protection Division, City of Kyoto
+#### 253. 京都市文化市民局文化財保護課 · Cultural Properties Protection Division, City of Kyoto
 
 - **What we would like:** Its words on the yearly customs of Kyoto, for the general texts on a kind of festival.
 - **Pages:** [お火焚き](https://kyo-tsunagu.city.kyoto.lg.jp/gyoji/tsunagu300/9-11/ohitaki/)
@@ -2012,7 +2574,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 198. 京都市ホームページ · City of Kyoto website
+#### 254. 京都市ホームページ · City of Kyoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2020,7 +2582,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 199. 舞鶴市ホームページ · City of Maizuru website
+#### 255. 舞鶴市ホームページ · City of Maizuru website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2028,7 +2590,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 200. 宇治市ホームページ · City of Uji website
+#### 256. 宇治市ホームページ · City of Uji website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2036,7 +2598,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 201. 宮津市ホームページ · City of Miyazu website
+#### 257. 宮津市ホームページ · City of Miyazu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2044,7 +2606,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 202. 城陽市ホームページ · City of Joyo website
+#### 258. 城陽市ホームページ · City of Joyo website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2052,7 +2614,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 203. 長岡京市ホームページ · City of Nagaokakyo website
+#### 259. 長岡京市ホームページ · City of Nagaokakyo website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2060,7 +2622,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 204. 京田辺市ホームページ · City of Kyotanabe website
+#### 260. 京田辺市ホームページ · City of Kyotanabe website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2068,7 +2630,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 205. 南丹市ホームページ · City of Nantan website
+#### 261. 南丹市ホームページ · City of Nantan website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2076,7 +2638,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 206. 木津川市ホームページ · City of Kizugawa website
+#### 262. 木津川市ホームページ · City of Kizugawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2084,7 +2646,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 207. 大山崎町ホームページ · Town of Oyamazaki website
+#### 263. 大山崎町ホームページ · Town of Oyamazaki website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2092,7 +2654,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 208. 久御山町ホームページ · Town of Kumiyama website
+#### 264. 久御山町ホームページ · Town of Kumiyama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2100,7 +2662,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 209. 井手町ホームページ · Town of Ide website
+#### 265. 井手町ホームページ · Town of Ide website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2108,7 +2670,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 210. 京丹波町ホームページ · Town of Kyotamba website
+#### 266. 京丹波町ホームページ · Town of Kyotamba website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2116,7 +2678,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 211. 与謝野町ホームページ · Town of Yosano website
+#### 267. 与謝野町ホームページ · Town of Yosano website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2124,7 +2686,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 212. 明日香村ホームページ · Village of Asuka website
+#### 268. 明日香村ホームページ · Village of Asuka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2132,7 +2694,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 213. 橿原市ホームページ · City of Kashihara website
+#### 269. 橿原市ホームページ · City of Kashihara website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2140,7 +2702,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 214. 五條市ホームページ · City of Gojo website
+#### 270. 五條市ホームページ · City of Gojo website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2148,7 +2710,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 215. 生駒市ホームページ · City of Ikoma website
+#### 271. 生駒市ホームページ · City of Ikoma website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2156,7 +2718,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 216. 宇陀市ホームページ · City of Uda website
+#### 272. 宇陀市ホームページ · City of Uda website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2164,7 +2726,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 217. 三郷町ホームページ · Town of Sango website
+#### 273. 三郷町ホームページ · Town of Sango website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2172,7 +2734,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 218. 田原本町ホームページ · Town of Tawaramoto website
+#### 274. 田原本町ホームページ · Town of Tawaramoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2180,7 +2742,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 219. 王寺町ホームページ · Town of Oji website
+#### 275. 王寺町ホームページ · Town of Oji website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2188,7 +2750,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 220. 十津川村ホームページ · Village of Totsukawa website
+#### 276. 十津川村ホームページ · Village of Totsukawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2196,7 +2758,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 221. 甲良町ホームページ · Town of Kora website
+#### 277. 甲良町ホームページ · Town of Kora website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2204,7 +2766,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 222. 大津市ホームページ · City of Otsu website
+#### 278. 大津市ホームページ · City of Otsu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2212,7 +2774,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 223. 彦根市ホームページ · City of Hikone website
+#### 279. 彦根市ホームページ · City of Hikone website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2220,7 +2782,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 224. 長浜市ホームページ · City of Nagahama website
+#### 280. 長浜市ホームページ · City of Nagahama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2228,7 +2790,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 225. 近江八幡市ホームページ · City of Omihachiman website
+#### 281. 近江八幡市ホームページ · City of Omihachiman website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2236,7 +2798,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 226. 草津市ホームページ · City of Kusatsu website
+#### 282. 草津市ホームページ · City of Kusatsu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2244,7 +2806,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 227. 守山市ホームページ · City of Moriyama website
+#### 283. 守山市ホームページ · City of Moriyama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2252,7 +2814,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 228. 栗東市ホームページ · City of Ritto website
+#### 284. 栗東市ホームページ · City of Ritto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2260,7 +2822,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 229. 甲賀市ホームページ · City of Koka website
+#### 285. 甲賀市ホームページ · City of Koka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2268,7 +2830,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 230. 野洲市ホームページ · City of Yasu website
+#### 286. 野洲市ホームページ · City of Yasu website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2276,7 +2838,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 231. 高島市ホームページ · City of Takashima website
+#### 287. 高島市ホームページ · City of Takashima website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2284,7 +2846,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 232. 東近江市ホームページ · City of Higashiomi website
+#### 288. 東近江市ホームページ · City of Higashiomi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2292,7 +2854,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 233. 米原市ホームページ · City of Maibara website
+#### 289. 米原市ホームページ · City of Maibara website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2300,7 +2862,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 234. 日野町ホームページ · Town of Hino website
+#### 290. 日野町ホームページ · Town of Hino website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2308,7 +2870,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 235. 愛荘町ホームページ · Town of Aisho website
+#### 291. 愛荘町ホームページ · Town of Aisho website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2316,7 +2878,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 236. 豊郷町ホームページ · Town of Toyosato website
+#### 292. 豊郷町ホームページ · Town of Toyosato website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2324,7 +2886,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 237. 多賀町ホームページ · Town of Taga website
+#### 293. 多賀町ホームページ · Town of Taga website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2332,7 +2894,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 238. 和歌山市ホームページ · City of Wakayama website
+#### 294. 和歌山市ホームページ · City of Wakayama website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2340,7 +2902,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 239. 橋本市ホームページ · City of Hashimoto website
+#### 295. 橋本市ホームページ · City of Hashimoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2348,7 +2910,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 240. 有田市ホームページ · City of Arida website
+#### 296. 有田市ホームページ · City of Arida website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2356,7 +2918,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 241. 御坊市ホームページ · City of Gobo website
+#### 297. 御坊市ホームページ · City of Gobo website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2364,7 +2926,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 242. 田辺市ホームページ · City of Tanabe website
+#### 298. 田辺市ホームページ · City of Tanabe website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2372,7 +2934,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 243. 紀の川市ホームページ · City of Kinokawa website
+#### 299. 紀の川市ホームページ · City of Kinokawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2380,7 +2942,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 244. 岩出市ホームページ · City of Iwade website
+#### 300. 岩出市ホームページ · City of Iwade website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2388,7 +2950,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 245. かつらぎ町ホームページ · Town of Katsuragi website
+#### 301. かつらぎ町ホームページ · Town of Katsuragi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2396,7 +2958,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 246. 湯浅町ホームページ · Town of Yuasa website
+#### 302. 湯浅町ホームページ · Town of Yuasa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2404,7 +2966,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 247. 印南町ホームページ · Town of Inami website (Wakayama)
+#### 303. 印南町ホームページ · Town of Inami website (Wakayama)
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2412,7 +2974,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 248. 日高川町ホームページ · Town of Hidakagawa website
+#### 304. 日高川町ホームページ · Town of Hidakagawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2420,7 +2982,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 249. 那智勝浦町ホームページ · Town of Nachikatsuura website
+#### 305. 那智勝浦町ホームページ · Town of Nachikatsuura website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2428,7 +2990,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 250. 串本町ホームページ · Town of Kushimoto website
+#### 306. 串本町ホームページ · Town of Kushimoto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2436,7 +2998,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 251. 鳴門市ホームページ · City of Naruto website
+#### 307. 鳴門市ホームページ · City of Naruto website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2444,7 +3006,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 252. 小松島市ホームページ · City of Komatsushima website
+#### 308. 小松島市ホームページ · City of Komatsushima website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2452,7 +3014,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 253. つるぎ町ホームページ · Town of Tsurugi website
+#### 309. つるぎ町ホームページ · Town of Tsurugi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2460,7 +3022,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 254. 佐那河内村ホームページ · Village of Sanagochi website
+#### 310. 佐那河内村ホームページ · Village of Sanagochi website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2468,7 +3030,7 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 255. 那賀町ホームページ · Town of Naka website
+#### 311. 那賀町ホームページ · Town of Naka website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2476,7 +3038,399 @@ Official websites whose words or photos are closed.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 256. 北島町ホームページ · Town of Kitajima website
+#### 312. 北島町ホームページ · Town of Kitajima website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 313. 岡山市ホームページ · City of Okayama website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 314. 久米南町ホームページ · Town of Kumenan website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 315. 玉野市ホームページ · City of Tamano website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 316. 総社市ホームページ · City of Soja website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 317. 備前市ホームページ · City of Bizen website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 318. 赤磐市ホームページ · City of Akaiwa website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 319. 美作市ホームページ · City of Mimasaka website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 320. 浅口市ホームページ · City of Asakuchi website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 321. 和気町ホームページ · Town of Wake website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 322. 広島市ホームページ · City of Hiroshima website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 323. 呉市ホームページ · City of Kure website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 324. 竹原市ホームページ · City of Takehara website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 325. 三原市ホームページ · City of Mihara website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 326. 福山市ホームページ · City of Fukuyama website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 327. 大竹市ホームページ · City of Otake website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 328. 東広島市ホームページ · City of Higashihiroshima website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 329. 江田島市ホームページ · City of Etajima website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 330. 海田町ホームページ · Town of Kaita website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 331. 坂町ホームページ · Town of Saka website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 332. 北九州市ホームページ · City of Kitakyushu website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 333. 豊前市ホームページ · City of Buzen website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 334. 大牟田市ホームページ · City of Omuta website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 335. 飯塚市ホームページ · City of Iizuka website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 336. 柳川市ホームページ · City of Yanagawa website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 337. 行橋市ホームページ · City of Yukuhashi website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 338. 筑紫野市ホームページ · City of Chikushino website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 339. 春日市ホームページ · City of Kasuga website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 340. 小竹町ホームページ · Town of Kotake website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 341. 名古屋市ホームページ · City of Nagoya website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 342. 豊田市ホームページ · City of Toyota website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 343. 稲沢市ホームページ · City of Inazawa website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 344. 新城市ホームページ · City of Shinshiro website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 345. 東郷町ホームページ · Town of Togo website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 346. 七宗町公式ホームページ · Town of Hichiso website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 347. 大野町ホームページ · Town of Ono (Gifu) website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 348. 大垣市ホームページ · City of Ogaki website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 349. 関市ホームページ · City of Seki website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 350. 中津川市ホームページ · City of Nakatsugawa website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 351. 瑞浪市ホームページ · City of Mizunami website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 352. 羽島市ホームページ · City of Hashima website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 353. 山県市ホームページ · City of Yamagata website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 354. 飛騨市ホームページ · City of Hida website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 355. 本巣市ホームページ · City of Motosu website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 356. 下呂市ホームページ · City of Gero website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 357. 養老町ホームページ · Town of Yoro website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 358. 揖斐川町ホームページ · Town of Ibigawa website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 359. 八百津町ホームページ · Town of Yaotsu website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 360. 御嵩町ホームページ · Town of Mitake website
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 361. 白川村ホームページ · Village of Shirakawa website
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2488,7 +3442,7 @@ Official websites whose words or photos are closed.
 
 The first of them. Small shrines are asked in the same way: a photo of the festival and a line on its history. They are not listed one by one until there is a reason to write to them.
 
-#### 257. 大阪天満宮 · Osaka Temmangu Shrine
+#### 362. 大阪天満宮 · Osaka Temmangu Shrine
 
 - **What we would like:** Photos of the Tenjin Matsuri and its other festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://osakatemmangu.or.jp/saijireki)
@@ -2497,7 +3451,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 258. 能勢妙見山 · Nose Myoken-san
+#### 363. 能勢妙見山 · Nose Myoken-san
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://www.myoken.org/year_event/)
@@ -2506,7 +3460,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 259. 岸城神社 · Kishiki Shrine
+#### 364. 岸城神社 · Kishiki Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://www.kishikijinja.jp/events.html)
@@ -2515,7 +3469,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 260. 岸和田天神宮 · Kishiwada Tenjingu
+#### 365. 岸和田天神宮 · Kishiwada Tenjingu
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://www.kishiwadatenjingu.jp/event)
@@ -2524,7 +3478,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 261. 杭全神社 · Kumata Shrine
+#### 366. 杭全神社 · Kumata Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [平野郷夏まつり](https://kumata.jp/natsumatsuri)
@@ -2533,7 +3487,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 262. 日根神社 · Hine Shrine
+#### 367. 日根神社 · Hine Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [まくら祭り](https://hine-jinja.jp/)
@@ -2542,7 +3496,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 263. 長田神社 · Nagata Shrine
+#### 368. 長田神社 · Nagata Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [year of events](https://nagatajinja.jp/gyouji/ichiran.php)
@@ -2551,7 +3505,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 264. 柳原蛭子神社 · Yanagihara Ebisu Shrine
+#### 369. 柳原蛭子神社 · Yanagihara Ebisu Shrine
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Why not now:** No rule on reuse was found, only a copyright line. Without a licence, words and photos need a yes. ([page read](https://www.hyogo-ebisu.com/) on 25 December 2026)
@@ -2559,7 +3513,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 265. 神戸市民祭協会 · Kobe Festival association
+#### 370. 神戸市民祭協会 · Kobe Festival association
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [神戸まつり](https://kobe-matsuri.com/)
@@ -2568,7 +3522,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 266. 南京町商店街振興組合 · Nankinmachi Shopping Street association
+#### 371. 南京町商店街振興組合 · Nankinmachi Shopping Street association
 
 - **What we would like:** Photos of its own festivals, and a line of its own words on their history.
 - **Pages:** [春節祭](https://www.nankinmachi.or.jp/news/detail/171)
@@ -2577,7 +3531,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 267. 箕面まつり推進協議会 · Minoh Festival Council
+#### 372. 箕面まつり推進協議会 · Minoh Festival Council
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2585,7 +3539,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 268. 大念佛寺 · Dainenbutsu-ji Temple
+#### 373. 大念佛寺 · Dainenbutsu-ji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2593,7 +3547,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 269. 夜疑神社 · Yagi Shrine
+#### 374. 夜疑神社 · Yagi Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2601,7 +3555,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 270. 兵主神社 · Hyozu Shrine
+#### 375. 兵主神社 · Hyozu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2609,7 +3563,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 271. 建水分神社 · Takemikumari Shrine
+#### 376. 建水分神社 · Takemikumari Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2617,7 +3571,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 272. 帝釈寺 · Taishaku-ji Temple, Minoh
+#### 377. 帝釈寺 · Taishaku-ji Temple, Minoh
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2625,7 +3579,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 273. KCP · KCP (organiser)
+#### 378. KCP · KCP (organiser)
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2633,7 +3587,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 274. 淨るりシアター · Joruri Theatre, Nose
+#### 379. 淨るりシアター · Joruri Theatre, Nose
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2641,7 +3595,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 275. 瀧谷不動明王寺 · Takidani Fudo Myo-o-ji Temple
+#### 380. 瀧谷不動明王寺 · Takidani Fudo Myo-o-ji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2649,7 +3603,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 276. 清見原神社 · Kiyomihara Shrine
+#### 381. 清見原神社 · Kiyomihara Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2657,7 +3611,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 277. 大鳥大社 · Otori Taisha
+#### 382. 大鳥大社 · Otori Taisha
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2665,7 +3619,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 278. 今宮戎神社 · Imamiya Ebisu Shrine
+#### 383. 今宮戎神社 · Imamiya Ebisu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2673,7 +3627,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 279. 難波八阪神社 · Namba Yasaka Shrine
+#### 384. 難波八阪神社 · Namba Yasaka Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2681,7 +3635,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 280. 御幸森天神宮 · Miyukimori Tenjingu
+#### 385. 御幸森天神宮 · Miyukimori Tenjingu
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2689,7 +3643,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 281. 四天王寺 · Shitennoji Temple
+#### 386. 四天王寺 · Shitennoji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2697,7 +3651,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 282. 田島神社 · Tajima Shrine
+#### 387. 田島神社 · Tajima Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2705,7 +3659,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 283. 道明寺天満宮 · Domyoji Tenmangu Shrine
+#### 388. 道明寺天満宮 · Domyoji Tenmangu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2713,7 +3667,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 284. 石切劔箭神社 · Ishikiri Tsurugiya Shrine
+#### 389. 石切劔箭神社 · Ishikiri Tsurugiya Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2721,7 +3675,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 285. 阿部野神社 · Abeno Shrine
+#### 390. 阿部野神社 · Abeno Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2729,7 +3683,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 286. 阿倍王子神社 · Abe Oji Shrine
+#### 391. 阿倍王子神社 · Abe Oji Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://abeoujijinjya.jp/event/) on 25 December 2026)
@@ -2737,7 +3691,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 287. 服部天神宮 · Hattori Tenjingu Shrine
+#### 392. 服部天神宮 · Hattori Tenjingu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2745,7 +3699,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 288. 豊中稲荷神社 · Toyonaka Inari Shrine
+#### 393. 豊中稲荷神社 · Toyonaka Inari Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2753,7 +3707,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 289. 茨木神社 · Ibaraki Shrine
+#### 394. 茨木神社 · Ibaraki Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2761,7 +3715,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 290. 泉穴師神社 · Izumi Anashi Shrine
+#### 395. 泉穴師神社 · Izumi Anashi Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2769,7 +3723,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 291. 大阪府神社庁第三支部 · Osaka Association of Shinto Shrines, third branch
+#### 396. 大阪府神社庁第三支部 · Osaka Association of Shinto Shrines, third branch
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2777,7 +3731,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 292. 三島神社（門真市） · Mitsushima Shrine, Kadoma
+#### 397. 三島神社（門真市） · Mitsushima Shrine, Kadoma
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2785,7 +3739,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 293. 堤根神社 · Tsutsumine Shrine
+#### 398. 堤根神社 · Tsutsumine Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2793,7 +3747,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 294. 御霊神社 · Goryo Shrine
+#### 399. 御霊神社 · Goryo Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2801,7 +3755,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 295. 枚岡神社 · Hiraoka Shrine
+#### 400. 枚岡神社 · Hiraoka Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2809,7 +3763,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 296. 水無瀬神宮 · Minase Shrine
+#### 401. 水無瀬神宮 · Minase Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2817,7 +3771,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 297. 四條畷神社 · Shijonawate Shrine
+#### 402. 四條畷神社 · Shijonawate Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2825,7 +3779,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 298. 福島天満宮 · Fukushima Tenmangu Shrine
+#### 403. 福島天満宮 · Fukushima Tenmangu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2833,7 +3787,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 299. 諏訪神社（城東区） · Suwa Shrine, Joto
+#### 404. 諏訪神社（城東区） · Suwa Shrine, Joto
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2841,7 +3795,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 300. 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society
+#### 405. 櫻宮地車保存会 · Sakuranomiya Danjiri Preservation Society
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Words and photos may not be copied or reused without permission. ([page read](https://sakuranomiya-danjiri.com/?page_id=20) on 25 December 2026)
@@ -2849,7 +3803,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 301. なにわ淀川花火大会 · Naniwa Yodogawa Fireworks Festival
+#### 406. なにわ淀川花火大会 · Naniwa Yodogawa Fireworks Festival
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2857,7 +3811,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 302. 高石超花火実行委員会 · Takaishi Cho Hanabi committee
+#### 407. 高石超花火実行委員会 · Takaishi Cho Hanabi committee
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2865,7 +3819,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 303. 照らせ！ひがよど祭り · Higayodo Matsuri committee
+#### 408. 照らせ！ひがよど祭り · Higayodo Matsuri committee
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2873,7 +3827,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 304. 堺花火まつり · Sakai Fireworks Festival
+#### 409. 堺花火まつり · Sakai Fireworks Festival
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2881,7 +3835,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 305. 豊中まつり · Toyonaka Matsuri
+#### 410. 豊中まつり · Toyonaka Matsuri
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2889,7 +3843,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 306. 天王寺楽所 · Tennoji Gakuso court music society
+#### 411. 天王寺楽所 · Tennoji Gakuso court music society
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2897,7 +3851,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 307. 四天王寺ワッソ · Shitennoji Wasso
+#### 412. 四天王寺ワッソ · Shitennoji Wasso
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2905,7 +3859,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 308. 島本町商工会青年部 · Shimamoto Chamber of Commerce, youth division
+#### 413. 島本町商工会青年部 · Shimamoto Chamber of Commerce, youth division
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2913,7 +3867,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 309. 高津宮 · Kozu Shrine
+#### 414. 高津宮 · Kozu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2921,7 +3875,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 310. 開口神社 · Aguchi Shrine
+#### 415. 開口神社 · Aguchi Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2929,7 +3883,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 311. 呉服神社 · Kureha Shrine
+#### 416. 呉服神社 · Kureha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2937,7 +3891,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 312. 露天神社（お初天神） · Tsuyunoten Shrine
+#### 417. 露天神社（お初天神） · Tsuyunoten Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2945,7 +3899,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 313. 観心寺 · Kanshinji Temple
+#### 418. 観心寺 · Kanshinji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2953,7 +3907,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 314. 愛染堂勝鬘院 · Aizendo Shomanin Temple
+#### 419. 愛染堂勝鬘院 · Aizendo Shomanin Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2961,7 +3915,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 315. 野崎観音 慈眼寺 · Nozaki Kannon Jigenji Temple
+#### 420. 野崎観音 慈眼寺 · Nozaki Kannon Jigenji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2969,7 +3923,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 316. 安倍晴明神社 · Abe no Seimei Shrine
+#### 421. 安倍晴明神社 · Abe no Seimei Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2977,7 +3931,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 317. 公益社団法人上方落語協会 · Kamigata Rakugo Association
+#### 422. 公益社団法人上方落語協会 · Kamigata Rakugo Association
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2985,7 +3939,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 318. 堺刃物商工業協同組合連合会 · Sakai Cutlery Association
+#### 423. 堺刃物商工業協同組合連合会 · Sakai Cutlery Association
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -2993,7 +3947,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 319. 通天閣 · Tsutenkaku
+#### 424. 通天閣 · Tsutenkaku
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3001,7 +3955,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 320. 住吉大社 · Sumiyoshi Taisha
+#### 425. 住吉大社 · Sumiyoshi Taisha
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3009,7 +3963,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 321. 法楽寺 · Horakuji Temple
+#### 426. 法楽寺 · Horakuji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3017,7 +3971,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 322. 大阪府営蜻蛉池公園 · Tonboike Park
+#### 427. 大阪府営蜻蛉池公園 · Tonboike Park
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3025,7 +3979,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 323. 水間寺（水間観音） · Mizumadera Temple
+#### 428. 水間寺（水間観音） · Mizumadera Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3033,7 +3987,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 324. 天神祭女性御神輿（ギャルみこし） · Tenjin Matsuri Gal Mikoshi
+#### 429. 天神祭女性御神輿（ギャルみこし） · Tenjin Matsuri Gal Mikoshi
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3041,7 +3995,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 325. 堀川戎神社 · Horikawa Ebisu Shrine
+#### 430. 堀川戎神社 · Horikawa Ebisu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3049,7 +4003,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 326. 大阪ローズフェスタ · Osaka Rose Festa
+#### 431. 大阪ローズフェスタ · Osaka Rose Festa
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3057,7 +4011,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 327. グランフロント大阪 · Grand Front Osaka
+#### 432. グランフロント大阪 · Grand Front Osaka
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3065,7 +4019,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 328. 廣田神社 · Hirota Shrine
+#### 433. 廣田神社 · Hirota Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3073,7 +4027,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 329. 西宮神社 · Nishinomiya Shrine
+#### 434. 西宮神社 · Nishinomiya Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3081,7 +4035,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 330. 鶴林寺 · Kakurinji Temple
+#### 435. 鶴林寺 · Kakurinji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3089,7 +4043,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 331. 中山寺 · Nakayamadera Temple
+#### 436. 中山寺 · Nakayamadera Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3097,7 +4051,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 332. 多田神社 · Tada Shrine
+#### 437. 多田神社 · Tada Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3105,7 +4059,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 333. 播磨国総社 射楯兵主神社 · Itatehyozu Shrine, Harima Sosha
+#### 438. 播磨国総社 射楯兵主神社 · Itatehyozu Shrine, Harima Sosha
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3113,7 +4067,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 334. 清荒神清澄寺 · Kiyoshikojin Seichoji Temple
+#### 439. 清荒神清澄寺 · Kiyoshikojin Seichoji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3121,7 +4075,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 335. 尼崎えびす神社 · Amagasaki Ebisu Shrine
+#### 440. 尼崎えびす神社 · Amagasaki Ebisu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3129,7 +4083,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 336. 尾上神社 · Onoe Shrine
+#### 441. 尾上神社 · Onoe Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3137,7 +4091,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 337. 宝塚神社 · Takarazuka Shrine
+#### 442. 宝塚神社 · Takarazuka Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3145,7 +4099,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 338. 書寫山圓教寺 · Shoshazan Engyoji Temple
+#### 443. 書寫山圓教寺 · Shoshazan Engyoji Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3153,7 +4107,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 339. 北陵コミュニティ協議会 · Hokuryo Community Council
+#### 444. 北陵コミュニティ協議会 · Hokuryo Community Council
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3161,7 +4115,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 340. 芦屋サマーカーニバル · Ashiya Summer Carnival
+#### 445. 芦屋サマーカーニバル · Ashiya Summer Carnival
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3169,7 +4123,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 341. 芦屋だんじり · Ashiya Danjiri
+#### 446. 芦屋だんじり · Ashiya Danjiri
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3177,7 +4131,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 342. 宝塚市中山寺保存会 · Nakayamadera Danjiri Preservation Society, Takarazuka
+#### 447. 宝塚市中山寺保存会 · Nakayamadera Danjiri Preservation Society, Takarazuka
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3185,7 +4139,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 343. 西宮市山口町 · Yamaguchi, Nishinomiya
+#### 448. 西宮市山口町 · Yamaguchi, Nishinomiya
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3193,7 +4147,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 344. 踊っこまつり · Odokko Matsuri committee
+#### 449. 踊っこまつり · Odokko Matsuri committee
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3201,7 +4155,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 345. 播州成田山 · Banshu Naritasan
+#### 450. 播州成田山 · Banshu Naritasan
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3209,7 +4163,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 346. 小野まつり実行委員会 · Ono Festival committee
+#### 451. 小野まつり実行委員会 · Ono Festival committee
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3217,7 +4171,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 347. 赤穂大石神社 · Ako Oishi Shrine
+#### 452. 赤穂大石神社 · Ako Oishi Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3225,7 +4179,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 348. 相生ペーロン祭 · Aioi Peron Festival
+#### 453. 相生ペーロン祭 · Aioi Peron Festival
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3233,7 +4187,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 349. 淡路島まつり · Awajishima Festival
+#### 454. 淡路島まつり · Awajishima Festival
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3241,7 +4195,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 350. 北野天満宮 · Kitano Tenmangu Shrine
+#### 455. 北野天満宮 · Kitano Tenmangu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3249,7 +4203,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 351. 賀茂御祖神社（下鴨神社） · Shimogamo Shrine
+#### 456. 賀茂御祖神社（下鴨神社） · Shimogamo Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3257,7 +4211,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 352. 春日大社 · Kasuga Taisha Shrine
+#### 457. 春日大社 · Kasuga Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3265,7 +4219,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 353. 天河大辨財天社 · Tenkawa Daibenzaiten Shrine
+#### 458. 天河大辨財天社 · Tenkawa Daibenzaiten Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3273,7 +4227,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 354. 石上神宮 · Isonokami Jingu Shrine
+#### 459. 石上神宮 · Isonokami Jingu Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3281,7 +4235,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 355. 龍田大社 · Tatsuta Taisha Shrine
+#### 460. 龍田大社 · Tatsuta Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3289,7 +4243,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 356. 當麻寺中之坊 · Taimadera Nakanobo
+#### 461. 當麻寺中之坊 · Taimadera Nakanobo
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3297,7 +4251,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 357. 廣瀬大社 · Hirose Taisha Shrine
+#### 462. 廣瀬大社 · Hirose Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3305,7 +4259,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 358. 多賀大社 · Taga Taisha Shrine
+#### 463. 多賀大社 · Taga Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3313,7 +4267,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 359. 紀三井寺 · Kimiidera Temple
+#### 464. 紀三井寺 · Kimiidera Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3321,7 +4275,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 360. 熊野本宮大社 · Kumano Hongu Taisha Shrine
+#### 465. 熊野本宮大社 · Kumano Hongu Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3329,7 +4283,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 361. 熊野速玉大社 · Kumano Hayatama Taisha Shrine
+#### 466. 熊野速玉大社 · Kumano Hayatama Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3337,7 +4291,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 362. 熊野那智大社 · Kumano Nachi Taisha Shrine
+#### 467. 熊野那智大社 · Kumano Nachi Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3345,7 +4299,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 363. 粉河寺 · Kokawadera Temple
+#### 468. 粉河寺 · Kokawadera Temple
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3353,7 +4307,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 364. 丹生都比売神社 · Niutsuhime Shrine
+#### 469. 丹生都比売神社 · Niutsuhime Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3361,7 +4315,79 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 365. 薬王寺（美波町） · Yakuoji Temple, Minami
+#### 470. 薬王寺（美波町） · Yakuoji Temple, Minami
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 471. 素盞嗚神社（福山市） · Susanoo Shrine, Fukuyama
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 472. 福山祭委員会 · Fukuyama Matsuri committee
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 473. 高良大社 · Kora Taisha Shrine
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 474. 宗像大社 · Munakata Taisha Shrine
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 475. 香椎宮 · Kashii-gu Shrine
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 476. 小倉祇園八坂神社 · Yasaka Shrine, Kokura
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 477. 太宰府天満宮 · Dazaifu Tenmangu Shrine
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 478. 熱田神宮 · Atsuta Jingu Shrine
+
+- **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
+- **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
+- **Where to ask:** Not looked up yet
+- **What we show:** The name, the date and the place of a festival, with a link to the page.
+- **State:** Not contacted
+
+#### 479. 南宮大社 · Nangu Taisha Shrine
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3373,7 +4399,7 @@ The first of them. Small shrines are asked in the same way: a photo of the festi
 
 Pictures on Wikimedia Commons that say they have an open licence, where it is not clear who gave it.
 
-#### 366. 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka
+#### 480. 今津比枝神社のだんじりの写真 · A picture of the danjiri of Imazu, Osaka
 
 - **What we would like:** The only picture found of this festival.
 - **Pages:** [picture](https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg)
@@ -3386,7 +4412,7 @@ Pictures on Wikimedia Commons that say they have an open licence, where it is no
 
 Commercial guides whose terms close their content.
 
-#### 367. るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing
+#### 481. るるぶ&more.（株式会社JTBパブリッシング） · Rurubu & more, JTB Publishing
 
 - **What we would like:** Festival pages.
 - **Pages:** [住吉祭](https://rurubu.jp/andmore/spot/20002696)
@@ -3395,7 +4421,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 368. いこーよ（アクトインディ株式会社） · Iko-yo
+#### 482. いこーよ（アクトインディ株式会社） · Iko-yo
 
 - **What we would like:** Event pages.
 - **Pages:** [だいがく祭り](https://iko-yo.net/events/581893)
@@ -3404,7 +4430,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 369. じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit
+#### 483. じゃらんnet 観光ガイド（株式会社リクルート） · Jalan tourist guide, Recruit
 
 - **What we would like:** Event pages.
 - **Pages:** [八朔祭](https://www.jalan.net/event/evt_312626/event/)
@@ -3413,7 +4439,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 370. ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA
+#### 484. ウォーカープラス（株式会社KADOKAWA） · Walkerplus, KADOKAWA
 
 - **What we would like:** Its national lists of fireworks and festivals, as facts to check dates against.
 - **Why not now:** Only private use is allowed. Copying, changing and publishing need permission and may cost a fee, and a link needs approval. ([page read](https://www.walkerplus.com/info/rules.html) on 25 December 2026)
@@ -3421,7 +4447,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 371. ジョルダン株式会社 · Jorudan
+#### 485. ジョルダン株式会社 · Jorudan
 
 - **What we would like:** Its national list of fireworks, as facts to check dates against.
 - **Why not now:** Reproducing, copying or changing its content is forbidden. Part of the data comes from another company, MAPPLE. ([page read](https://sp.jorudan.co.jp/hanabi/about.html) on 25 December 2026)
@@ -3429,7 +4455,7 @@ Commercial guides whose terms close their content.
 - **What we show:** Nothing.
 - **State:** Not contacted
 
-#### 372. おどったー · Odottar bon dance calendar
+#### 486. おどったー · Odottar bon dance calendar
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its page about the site keeps the copyright of its words and pictures and says nothing on reusing dates. ([page read](https://odottar.com/about) on 25 December 2026)
@@ -3437,7 +4463,7 @@ Commercial guides whose terms close their content.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** Not contacted
 
-#### 373. まいぷれ · My Place local listing
+#### 487. まいぷれ · My Place local listing
 
 - **What we would like:** Photos of the festivals on its pages, and a line of its own words on their history.
 - **Why not now:** Its rule on reuse has not been read yet. Until then its words and photos stay out.
@@ -3449,7 +4475,7 @@ Commercial guides whose terms close their content.
 
 Owners whose rules already allow the use with a credit.
 
-#### 374. 大阪市 · City of Osaka
+#### 488. 大阪市 · City of Osaka
 
 - **What we would like:** Words and figures of its website, and files marked CC BY.
 - **What its rule allows:** Words and figures may be copied and changed, also for profit, with the source named and any change said. A file without a licence mark may belong to someone else and has to be asked of the division that made its page. Its festival news come mostly from ward newsletters. ([page read](https://www.city.osaka.lg.jp/main/site_policy/0000000160.html) on 25 December 2026)
@@ -3457,7 +4483,7 @@ Owners whose rules already allow the use with a credit.
 - **What we show:** The name, the date and the place of a festival, with a link to the page.
 - **State:** No request needed
 
-#### 375. 神戸市 · City of Kobe
+#### 489. 神戸市 · City of Kobe
 
 - **What we would like:** Photos of KOBE PHOTO PORT.
 - **What its rule allows:** No request is needed, with the credit 「提供：神戸市」 or 「©Kobe City」. Goods whose value is the photo itself, such as postcards and calendars, may not be sold. How many photos show a festival was not counted. We do not use them yet. The words of the city website have the licence CC BY 4.0. ([page read](https://www.city.kobe.lg.jp/a57337/homepage/photoportform.html) on 25 December 2026)
@@ -3465,7 +4491,7 @@ Owners whose rules already allow the use with a credit.
 - **What we show:** Facts from its pages, with the credit its licence asks for. No photo.
 - **State:** No request needed
 
-#### 376. 岸和田市 · City of Kishiwada
+#### 490. 岸和田市 · City of Kishiwada
 
 - **What we would like:** More photos of its photo bank: danjiri from 2018 to 2026.
 - **Pages:** [danjiri, October 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0810danjiri.html), [danjiri, September 2026](https://www.city.kishiwada.lg.jp/site/photo-bank/photobank-0809danjiri.html)

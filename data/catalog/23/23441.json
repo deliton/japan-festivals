@@ -1,0 +1,646 @@
+{
+ "places": [
+  {
+   "id": 234410001,
+   "registry": null,
+   "name_ja": "神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": "大字横松",
+   "town_en": null,
+   "lat": 34.914441,
+   "lon": 136.930996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 234410002,
+   "registry": null,
+   "name_ja": "大山祗神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234410003,
+   "registry": null,
+   "name_ja": "宮津熱田社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234410004,
+   "registry": null,
+   "name_ja": "八幡社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234410005,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": "大字椋岡",
+   "town_en": null,
+   "lat": 34.92446,
+   "lon": 136.920845,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 234410006,
+   "registry": null,
+   "name_ja": "箭比神社",
+   "name_reading": "やひじんじゃ",
+   "name_en": "Yahi Shrine",
+   "kind": "shrine",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.924806,
+   "lon": 136.910611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q141173152"
+  },
+  {
+   "id": 234410007,
+   "registry": null,
+   "name_ja": "阿久比町役場 芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234410008,
+   "registry": null,
+   "name_ja": "草木グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234410009,
+   "registry": null,
+   "name_ja": "花かつみ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234410010,
+   "registry": null,
+   "name_ja": "阿久比スポーツ村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 234410001,
+   "place": 234410001,
+   "name_ja": "横松神明社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:4:4",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2161/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410002,
+   "place": 234410002,
+   "name_ja": "大山祗神社例大祭（萩の山車まつり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（萩の山車まつり）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2161/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410003,
+   "place": 234410003,
+   "name_ja": "熱田社例大祭（宮津の山車まつり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2161/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410004,
+   "place": 234410004,
+   "name_ja": "大古根八幡社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2161/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410005,
+   "place": 234410005,
+   "name_ja": "椋岡八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:4:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410006,
+   "place": 234410006,
+   "name_ja": "矢口箭比神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410007,
+   "place": 234410007,
+   "name_ja": "あぐいふれあい盆踊りの夕べ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2644/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410008,
+   "place": 234410008,
+   "name_ja": "春だ！れんげだ！農業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2549/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-04-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410009,
+   "place": 234410009,
+   "name_ja": "花かつみまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1082/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234410010,
+   "place": 234410010,
+   "name_ja": "阿久比町灯籠まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1381/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

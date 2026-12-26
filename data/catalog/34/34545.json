@@ -1,0 +1,185 @@
+{
+ "places": [
+  {
+   "id": 345450001,
+   "registry": null,
+   "name_ja": "亀鶴山八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34545",
+   "address_ja": null,
+   "town_ja": "油木",
+   "town_en": "Yuki",
+   "lat": 34.791387,
+   "lon": 133.277678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 345450005,
+   "registry": null,
+   "name_ja": "帝釈峡スコラ高原 神石コスモドーム",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34545",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 345450006,
+   "registry": null,
+   "name_ja": "光信寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34545",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 345450001,
+   "place": 345450001,
+   "name_ja": "亀鶴山八幡神社 秋祭り（神儀）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（神儀）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:10:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 345450005,
+   "place": 345450005,
+   "name_ja": "帝釈峡スコラ神楽共演会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 345450006,
+   "place": 345450006,
+   "name_ja": "神石高原大神楽共演会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-145070/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

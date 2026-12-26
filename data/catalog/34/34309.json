@@ -1,0 +1,205 @@
+{
+ "places": [
+  {
+   "id": 343090001,
+   "registry": null,
+   "name_ja": "八幡山八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34309",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343090002,
+   "registry": null,
+   "name_ja": "小屋浦新宮社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34309",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.302709,
+   "lon": 132.508322,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343090003,
+   "registry": null,
+   "name_ja": "パルティ・フジ坂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34309",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 343090001,
+   "place": 343090001,
+   "name_ja": "八幡山八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "W:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-79650/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saka-town",
+     "url": "https://www.town.saka.lg.jp/%E7%A7%8B%E7%A5%AD%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343090002,
+   "place": 343090002,
+   "name_ja": "小屋浦新宮社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "W:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saka-town",
+     "url": "https://www.town.saka.lg.jp/%E7%A7%8B%E7%A5%AD%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343090003,
+   "place": 343090003,
+   "name_ja": "ようようまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

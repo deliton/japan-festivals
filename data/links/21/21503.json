@@ -1,0 +1,41 @@
+[
+ {
+  "id": "21503-001",
+  "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+  "source": "wikipedia",
+  "events": [
+   215030002
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-002",
+  "url": "https://www.kankou-gifu.jp/event/detail_6614.html",
+  "source": "gifu-tourism",
+  "events": [
+   215030002
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": null,
+  "index": "https://www.kankou-gifu.jp/event/detail_6614.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-003",
+  "url": "https://www.kankou-gifu.jp/event/detail_6615.html",
+  "source": "gifu-tourism",
+  "events": [
+   215030003
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": null,
+  "index": "https://www.kankou-gifu.jp/event/detail_6615.html",
+  "checked_on": "2026-12-25"
+ }
+]

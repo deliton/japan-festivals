@@ -1,0 +1,246 @@
+{
+ "places": [
+  {
+   "id": 402040001,
+   "registry": null,
+   "name_ja": "直方リバーサイドパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402040002,
+   "registry": null,
+   "name_ja": "多賀神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402040005,
+   "registry": null,
+   "name_ja": "遠賀川河川敷公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 402040001,
+   "place": 402040001,
+   "name_ja": "のおがた夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "S:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13608",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/july",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040005,
+   "place": 402040001,
+   "name_ja": "MAKE A MONOGATARI",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040006,
+   "place": 402040002,
+   "name_ja": "多賀神社 桃まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桃まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/16927",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/march",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040007,
+   "place": 402040005,
+   "name_ja": "のおがたチューリップフェア",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11401",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/march",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

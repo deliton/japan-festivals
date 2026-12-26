@@ -1,0 +1,29 @@
+[
+ {
+  "id": "21215-001",
+  "url": "https://www.city.yamagata.gifu.jp/site/yamanavi/1112.html",
+  "source": "yamagata-city",
+  "events": [
+   212150001,
+   212150005
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.yamagata.gifu.jp/site/yamanavi/1112.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21215-002",
+  "url": "https://www.kankou-gifu.jp/event/detail_6046.html",
+  "source": "gifu-tourism",
+  "events": [
+   212150001
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_6046.html",
+  "checked_on": "2026-12-25"
+ }
+]

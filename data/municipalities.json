@@ -1,5 +1,1013 @@
 [
  {
+  "code": "21201",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "岐阜市",
+  "name_en": "Gifu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21202",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "大垣市",
+  "name_en": "Ogaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21203",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "高山市",
+  "name_en": "Takayama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21204",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "多治見市",
+  "name_en": "Tajimi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21205",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "関市",
+  "name_en": "Seki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21206",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "中津川市",
+  "name_en": "Nakatsugawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21207",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "美濃市",
+  "name_en": "Mino",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21208",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "瑞浪市",
+  "name_en": "Mizunami",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21209",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "羽島市",
+  "name_en": "Hashima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21210",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "恵那市",
+  "name_en": "Ena",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21211",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "美濃加茂市",
+  "name_en": "Minokamo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21212",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "土岐市",
+  "name_en": "Toki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21213",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "各務原市",
+  "name_en": "Kakamigahara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21214",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "可児市",
+  "name_en": "Kani",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21215",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "山県市",
+  "name_en": "Yamagata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21216",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "瑞穂市",
+  "name_en": "Mizuho",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21217",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "飛騨市",
+  "name_en": "Hida",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21218",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "本巣市",
+  "name_en": "Motosu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21219",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "郡上市",
+  "name_en": "Gujo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21220",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "下呂市",
+  "name_en": "Gero",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21221",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "海津市",
+  "name_en": "Kaizu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21302",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "岐南町",
+  "name_en": "Ginan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21303",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "笠松町",
+  "name_en": "Kasamatsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21341",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "養老町",
+  "name_en": "Yoro",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21361",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "垂井町",
+  "name_en": "Tarui",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21362",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "関ケ原町",
+  "name_en": "Sekigahara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21381",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "神戸町",
+  "name_en": "Godo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21382",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "輪之内町",
+  "name_en": "Wanouchi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21383",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "安八町",
+  "name_en": "Anpachi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21401",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "揖斐川町",
+  "name_en": "Ibigawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21403",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "大野町",
+  "name_en": "Ono",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21404",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "池田町",
+  "name_en": "Ikeda",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21421",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "北方町",
+  "name_en": "Kitagata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21501",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "坂祝町",
+  "name_en": "Sakahogi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21502",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "富加町",
+  "name_en": "Tomika",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21503",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "川辺町",
+  "name_en": "Kawabe",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21504",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "七宗町",
+  "name_en": "Hichiso",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21505",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "八百津町",
+  "name_en": "Yaotsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21506",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "白川町",
+  "name_en": "Shirakawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21507",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "東白川村",
+  "name_en": "Higashishirakawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21521",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "御嵩町",
+  "name_en": "Mitake",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "21604",
+  "prefecture_ja": "岐阜県",
+  "prefecture_en": "Gifu",
+  "name_ja": "白川村",
+  "name_en": "Shirakawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23100",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市",
+  "name_en": "Nagoya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23101",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市千種区",
+  "name_en": "Chikusa-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23102",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市東区",
+  "name_en": "Higashi-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23103",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市北区",
+  "name_en": "Kita-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23104",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市西区",
+  "name_en": "Nishi-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23105",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市中村区",
+  "name_en": "Nakamura-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23106",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市中区",
+  "name_en": "Naka-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23107",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市昭和区",
+  "name_en": "Showa-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23108",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市瑞穂区",
+  "name_en": "Mizuho-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23109",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市熱田区",
+  "name_en": "Atsuta-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23110",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市中川区",
+  "name_en": "Nakagawa-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23111",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市港区",
+  "name_en": "Minato-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23112",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市南区",
+  "name_en": "Minami-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23113",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市守山区",
+  "name_en": "Moriyama-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23114",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市緑区",
+  "name_en": "Midori-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23115",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市名東区",
+  "name_en": "Meito-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23116",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "名古屋市天白区",
+  "name_en": "Tempaku-ku, Nagoya",
+  "parent": "23100",
+  "surveyed_on": null
+ },
+ {
+  "code": "23201",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "豊橋市",
+  "name_en": "Toyohashi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23202",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "岡崎市",
+  "name_en": "Okazaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23203",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "一宮市",
+  "name_en": "Ichinomiya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23204",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "瀬戸市",
+  "name_en": "Seto",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23205",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "半田市",
+  "name_en": "Handa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23206",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "春日井市",
+  "name_en": "Kasugai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23207",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "豊川市",
+  "name_en": "Toyokawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23208",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "津島市",
+  "name_en": "Tsushima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23209",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "碧南市",
+  "name_en": "Hekinan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23210",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "刈谷市",
+  "name_en": "Kariya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23211",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "豊田市",
+  "name_en": "Toyota",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23212",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "安城市",
+  "name_en": "Anjo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23213",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "西尾市",
+  "name_en": "Nishio",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23214",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "蒲郡市",
+  "name_en": "Gamagori",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23215",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "犬山市",
+  "name_en": "Inuyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23216",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "常滑市",
+  "name_en": "Tokoname",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23217",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "江南市",
+  "name_en": "Konan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23219",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "小牧市",
+  "name_en": "Komaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23220",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "稲沢市",
+  "name_en": "Inazawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23221",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "新城市",
+  "name_en": "Shinshiro",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23222",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "東海市",
+  "name_en": "Tokai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23223",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "大府市",
+  "name_en": "Obu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23224",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "知多市",
+  "name_en": "Chita",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23225",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "知立市",
+  "name_en": "Chiryu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23226",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "尾張旭市",
+  "name_en": "Owariasahi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23227",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "高浜市",
+  "name_en": "Takahama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23228",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "岩倉市",
+  "name_en": "Iwakura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23229",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "豊明市",
+  "name_en": "Toyoake",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23230",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "日進市",
+  "name_en": "Nisshin",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23231",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "田原市",
+  "name_en": "Tahara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23232",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "愛西市",
+  "name_en": "Aisai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23233",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "清須市",
+  "name_en": "Kiyosu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23234",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "北名古屋市",
+  "name_en": "Kitanagoya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23235",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "弥富市",
+  "name_en": "Yatomi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23236",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "みよし市",
+  "name_en": "Miyoshi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23237",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "あま市",
+  "name_en": "Ama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23238",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "長久手市",
+  "name_en": "Nagakute",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23302",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "東郷町",
+  "name_en": "Togo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23342",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "豊山町",
+  "name_en": "Toyoyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23361",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "大口町",
+  "name_en": "Oguchi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23362",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "扶桑町",
+  "name_en": "Fuso",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23424",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "大治町",
+  "name_en": "Oharu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23425",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "蟹江町",
+  "name_en": "Kanie",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23427",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "飛島村",
+  "name_en": "Tobishima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23441",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "阿久比町",
+  "name_en": "Agui",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23442",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "東浦町",
+  "name_en": "Higashiura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23445",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "南知多町",
+  "name_en": "Minamichita",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23446",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "美浜町",
+  "name_en": "Mihama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23447",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "武豊町",
+  "name_en": "Taketoyo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23501",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "幸田町",
+  "name_en": "Kota",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23561",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "設楽町",
+  "name_en": "Shitara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23562",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "東栄町",
+  "name_en": "Toei",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "23563",
+  "prefecture_ja": "愛知県",
+  "prefecture_en": "Aichi",
+  "name_ja": "豊根村",
+  "name_en": "Toyone",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
   "code": "25201",
   "prefecture_ja": "滋賀県",
   "prefecture_en": "Shiga",
@@ -2241,6 +3249,564 @@
   "surveyed_on": null
  },
  {
+  "code": "33100",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "岡山市",
+  "name_en": "Okayama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33101",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "岡山市北区",
+  "name_en": "Kita-ku, Okayama",
+  "parent": "33100",
+  "surveyed_on": null
+ },
+ {
+  "code": "33102",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "岡山市中区",
+  "name_en": "Naka-ku, Okayama",
+  "parent": "33100",
+  "surveyed_on": null
+ },
+ {
+  "code": "33103",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "岡山市東区",
+  "name_en": "Higashi-ku, Okayama",
+  "parent": "33100",
+  "surveyed_on": null
+ },
+ {
+  "code": "33104",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "岡山市南区",
+  "name_en": "Minami-ku, Okayama",
+  "parent": "33100",
+  "surveyed_on": null
+ },
+ {
+  "code": "33202",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "倉敷市",
+  "name_en": "Kurashiki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33203",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "津山市",
+  "name_en": "Tsuyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33204",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "玉野市",
+  "name_en": "Tamano",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33205",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "笠岡市",
+  "name_en": "Kasaoka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33207",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "井原市",
+  "name_en": "Ibara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33208",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "総社市",
+  "name_en": "Soja",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33209",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "高梁市",
+  "name_en": "Takahashi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33210",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "新見市",
+  "name_en": "Niimi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33211",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "備前市",
+  "name_en": "Bizen",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33212",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "瀬戸内市",
+  "name_en": "Setouchi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33213",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "赤磐市",
+  "name_en": "Akaiwa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33214",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "真庭市",
+  "name_en": "Maniwa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33215",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "美作市",
+  "name_en": "Mimasaka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33216",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "浅口市",
+  "name_en": "Asakuchi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33346",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "和気町",
+  "name_en": "Wake",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33423",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "早島町",
+  "name_en": "Hayashima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33445",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "里庄町",
+  "name_en": "Satosho",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33461",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "矢掛町",
+  "name_en": "Yakage",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33586",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "新庄村",
+  "name_en": "Shinjo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33606",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "鏡野町",
+  "name_en": "Kagamino",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33622",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "勝央町",
+  "name_en": "Shoo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33623",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "奈義町",
+  "name_en": "Nagi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33643",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "西粟倉村",
+  "name_en": "Nishiawakura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33663",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "久米南町",
+  "name_en": "Kumenan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33666",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "美咲町",
+  "name_en": "Misaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "33681",
+  "prefecture_ja": "岡山県",
+  "prefecture_en": "Okayama",
+  "name_ja": "吉備中央町",
+  "name_en": "Kibichuo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34100",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市",
+  "name_en": "Hiroshima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34101",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市中区",
+  "name_en": "Naka-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34102",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市東区",
+  "name_en": "Higashi-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34103",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市南区",
+  "name_en": "Minami-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34104",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市西区",
+  "name_en": "Nishi-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34105",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市安佐南区",
+  "name_en": "Asaminami-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34106",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市安佐北区",
+  "name_en": "Asakita-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34107",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市安芸区",
+  "name_en": "Aki-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34108",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "広島市佐伯区",
+  "name_en": "Saeki-ku, Hiroshima",
+  "parent": "34100",
+  "surveyed_on": null
+ },
+ {
+  "code": "34202",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "呉市",
+  "name_en": "Kure",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34203",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "竹原市",
+  "name_en": "Takehara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34204",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "三原市",
+  "name_en": "Mihara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34205",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "尾道市",
+  "name_en": "Onomichi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34207",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "福山市",
+  "name_en": "Fukuyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34208",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "府中市",
+  "name_en": "Fuchu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34209",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "三次市",
+  "name_en": "Miyoshi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34210",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "庄原市",
+  "name_en": "Shobara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34211",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "大竹市",
+  "name_en": "Otake",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34212",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "東広島市",
+  "name_en": "Higashihiroshima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34213",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "廿日市市",
+  "name_en": "Hatsukaichi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34214",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "安芸高田市",
+  "name_en": "Akitakata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34215",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "江田島市",
+  "name_en": "Etajima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34302",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "府中町",
+  "name_en": "Fuchu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34304",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "海田町",
+  "name_en": "Kaita",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34307",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "熊野町",
+  "name_en": "Kumano",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34309",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "坂町",
+  "name_en": "Saka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34368",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "安芸太田町",
+  "name_en": "Akiota",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34369",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "北広島町",
+  "name_en": "Kitahiroshima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34431",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "大崎上島町",
+  "name_en": "Osakikamijima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34462",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "世羅町",
+  "name_en": "Sera",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "34545",
+  "prefecture_ja": "広島県",
+  "prefecture_en": "Hiroshima",
+  "name_ja": "神石高原町",
+  "name_en": "Jinsekikogen",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
   "code": "36201",
   "prefecture_ja": "徳島県",
   "prefecture_en": "Tokushima",
@@ -2453,6 +4019,672 @@
   "prefecture_en": "Tokushima",
   "name_ja": "東みよし町",
   "name_en": "Higashimiyoshi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40100",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市",
+  "name_en": "Kitakyushu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40101",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市門司区",
+  "name_en": "Moji-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40103",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市若松区",
+  "name_en": "Wakamatsu-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40105",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市戸畑区",
+  "name_en": "Tobata-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40106",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市小倉北区",
+  "name_en": "Kokurakita-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40107",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市小倉南区",
+  "name_en": "Kokuraminami-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40108",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市八幡東区",
+  "name_en": "Yahatahigashi-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40109",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "北九州市八幡西区",
+  "name_en": "Yahatanishi-ku, Kitakyushu",
+  "parent": "40100",
+  "surveyed_on": null
+ },
+ {
+  "code": "40130",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市",
+  "name_en": "Fukuoka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40131",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市東区",
+  "name_en": "Higashi-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40132",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市博多区",
+  "name_en": "Hakata-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40133",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市中央区",
+  "name_en": "Chuo-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40134",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市南区",
+  "name_en": "Minami-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40135",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市西区",
+  "name_en": "Nishi-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40136",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市城南区",
+  "name_en": "Jonan-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40137",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福岡市早良区",
+  "name_en": "Sawara-ku, Fukuoka",
+  "parent": "40130",
+  "surveyed_on": null
+ },
+ {
+  "code": "40202",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "大牟田市",
+  "name_en": "Omuta",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40203",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "久留米市",
+  "name_en": "Kurume",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40204",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "直方市",
+  "name_en": "Nogata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40205",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "飯塚市",
+  "name_en": "Iizuka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40206",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "田川市",
+  "name_en": "Tagawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40207",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "柳川市",
+  "name_en": "Yanagawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40210",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "八女市",
+  "name_en": "Yame",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40211",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "筑後市",
+  "name_en": "Chikugo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40212",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "大川市",
+  "name_en": "Okawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40213",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "行橋市",
+  "name_en": "Yukuhashi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40214",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "豊前市",
+  "name_en": "Buzen",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40215",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "中間市",
+  "name_en": "Nakama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40216",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "小郡市",
+  "name_en": "Ogori",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40217",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "筑紫野市",
+  "name_en": "Chikushino",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40218",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "春日市",
+  "name_en": "Kasuga",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40219",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "大野城市",
+  "name_en": "Onojo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40220",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "宗像市",
+  "name_en": "Munakata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40221",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "太宰府市",
+  "name_en": "Dazaifu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40223",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "古賀市",
+  "name_en": "Koga",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40224",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福津市",
+  "name_en": "Fukutsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40225",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "うきは市",
+  "name_en": "Ukiha",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40226",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "宮若市",
+  "name_en": "Miyawaka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40227",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "嘉麻市",
+  "name_en": "Kama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40228",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "朝倉市",
+  "name_en": "Asakura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40229",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "みやま市",
+  "name_en": "Miyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40230",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "糸島市",
+  "name_en": "Itoshima",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40231",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "那珂川市",
+  "name_en": "Nakagawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40341",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "宇美町",
+  "name_en": "Umi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40342",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "篠栗町",
+  "name_en": "Sasaguri",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40343",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "志免町",
+  "name_en": "Shime",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40344",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "須恵町",
+  "name_en": "Sue",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40345",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "新宮町",
+  "name_en": "Shingu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40348",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "久山町",
+  "name_en": "Hisayama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40349",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "粕屋町",
+  "name_en": "Kasuya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40381",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "芦屋町",
+  "name_en": "Ashiya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40382",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "水巻町",
+  "name_en": "Mizumaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40383",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "岡垣町",
+  "name_en": "Okagaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40384",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "遠賀町",
+  "name_en": "Onga",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40401",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "小竹町",
+  "name_en": "Kotake",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40402",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "鞍手町",
+  "name_en": "Kurate",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40421",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "桂川町",
+  "name_en": "Keisen",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40447",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "筑前町",
+  "name_en": "Chikuzen",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40448",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "東峰村",
+  "name_en": "Toho",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40503",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "大刀洗町",
+  "name_en": "Tachiarai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40522",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "大木町",
+  "name_en": "Oki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40544",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "広川町",
+  "name_en": "Hirokawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40601",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "香春町",
+  "name_en": "Kawara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40602",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "添田町",
+  "name_en": "Soeda",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40604",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "糸田町",
+  "name_en": "Itoda",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40605",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "川崎町",
+  "name_en": "Kawasaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40608",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "大任町",
+  "name_en": "Oto",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40609",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "赤村",
+  "name_en": "Aka",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40610",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "福智町",
+  "name_en": "Fukuchi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40621",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "苅田町",
+  "name_en": "Kanda",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40625",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "みやこ町",
+  "name_en": "Miyako",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40642",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "吉富町",
+  "name_en": "Yoshitomi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40646",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "上毛町",
+  "name_en": "Koge",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "40647",
+  "prefecture_ja": "福岡県",
+  "prefecture_en": "Fukuoka",
+  "name_ja": "築上町",
+  "name_en": "Chikujo",
   "parent": null,
   "surveyed_on": null
  }

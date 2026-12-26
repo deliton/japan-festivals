@@ -1,0 +1,510 @@
+{
+ "places": [
+  {
+   "id": 212060001,
+   "registry": null,
+   "name_ja": "中津川駅前通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212060002,
+   "registry": null,
+   "name_ja": "坂下神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "坂下",
+   "town_en": "Sakashita",
+   "lat": 35.574018,
+   "lon": 137.512804,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212060003,
+   "registry": null,
+   "name_ja": "安弘見神社",
+   "name_reading": "あびろみじんじゃ",
+   "name_en": "Abiromi Shrine",
+   "kind": "shrine",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "蛭川",
+   "town_en": "Hirukawa",
+   "lat": 35.532611,
+   "lon": 137.373861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11450674"
+  },
+  {
+   "id": 212060012,
+   "registry": null,
+   "name_ja": "馬籠宿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212060013,
+   "registry": null,
+   "name_ja": "西宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212060014,
+   "registry": null,
+   "name_ja": "出雲福徳神社",
+   "name_reading": "いずもふくとくじんじゃ",
+   "name_en": "izumo Fukutoku Shrine",
+   "kind": "shrine",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "坂下",
+   "town_en": "Sakashita",
+   "lat": 35.576389,
+   "lon": 137.526667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11395899"
+  },
+  {
+   "id": 212060015,
+   "registry": null,
+   "name_ja": "恵那神社",
+   "name_reading": "えなじんじゃ",
+   "name_en": "Ena Shrine",
+   "kind": "shrine",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.44335,
+   "lon": 137.533733,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11492453"
+  },
+  {
+   "id": 212060016,
+   "registry": null,
+   "name_ja": "落合宿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "落合",
+   "town_en": "Ochiai",
+   "lat": 35.497236,
+   "lon": 137.550542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212060001,
+   "place": 212060001,
+   "name_ja": "中津川夏祭り おいでん祭",
+   "name_reading": "なかつがわなつまつり おいでんさい",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:12:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-12",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3799.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/おいでん祭_(中津川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060002,
+   "place": 212060002,
+   "name_ja": "花馬祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1073.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060003,
+   "place": 212060003,
+   "name_ja": "杵振り花馬祭り",
+   "name_reading": "きねふりはなうままつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "NS:4:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/hirukawa/kanko/1253.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5402.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杵振り踊り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060012,
+   "place": 212060012,
+   "name_ja": "中山道 馬籠宿場まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_4300.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060014,
+   "place": 212060013,
+   "name_ja": "西宮神社 十日えびす大祭",
+   "name_reading": "とおかえびすたいさい",
+   "name_en": null,
+   "title_ja": "十日えびす大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060015,
+   "place": 212060014,
+   "name_ja": "五日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060017,
+   "place": 212060015,
+   "name_ja": "恵那神社 恵那文楽奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "恵那文楽奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:29",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6809.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060025,
+   "place": 212060016,
+   "name_ja": "中山道落合宿まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5787.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

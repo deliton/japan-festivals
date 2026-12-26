@@ -1,0 +1,122 @@
+{
+ "places": [
+  {
+   "id": 215060001,
+   "registry": null,
+   "name_ja": "佐久良太神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21506",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 215060002,
+   "registry": null,
+   "name_ja": "佐長田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21506",
+   "address_ja": null,
+   "town_ja": "切井",
+   "town_en": "Kirii",
+   "lat": 35.550886,
+   "lon": 137.313523,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 215060001,
+   "place": 215060001,
+   "name_ja": "佐久良太神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5230.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215060002,
+   "place": 215060002,
+   "name_ja": "佐長田神社 春の祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の祭典",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5229.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

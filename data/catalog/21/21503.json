@@ -1,0 +1,127 @@
+{
+ "places": [
+  {
+   "id": 215030002,
+   "registry": null,
+   "name_ja": "県神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21503",
+   "address_ja": null,
+   "town_ja": "下麻生",
+   "town_en": "Shimoaso",
+   "lat": 35.534579,
+   "lon": 137.095769,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 215030003,
+   "registry": null,
+   "name_ja": "太部古天神社",
+   "name_reading": "たべこてんじんじゃ",
+   "name_en": "Tabekoten Shrine",
+   "kind": "shrine",
+   "municipality": "21503",
+   "address_ja": null,
+   "town_ja": "中川辺",
+   "town_en": "Nakakawabe",
+   "lat": 35.489402,
+   "lon": 137.067409,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11444530"
+  }
+ ],
+ "events": [
+  {
+   "id": 215030002,
+   "place": 215030002,
+   "name_ja": "桶がわ祭り（こじき祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-01",
+     "end": "2027-04-01",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_6614.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215030003,
+   "place": 215030003,
+   "name_ja": "太部古天神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_6615.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

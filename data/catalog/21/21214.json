@@ -1,0 +1,808 @@
+{
+ "places": [
+  {
+   "id": 212140001,
+   "registry": null,
+   "name_ja": "子守神社",
+   "name_reading": "こまもりじんじゃ",
+   "name_en": "Komamori Shrine",
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "中恵土",
+   "town_en": "Nakaedo",
+   "lat": 35.431472,
+   "lon": 137.062889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11447881"
+  },
+  {
+   "id": 212140002,
+   "registry": null,
+   "name_ja": "白鬚神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "土田",
+   "town_en": "Dota",
+   "lat": 35.425242,
+   "lon": 137.01843,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140004,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "久々利",
+   "town_en": "Kukuri",
+   "lat": 35.403872,
+   "lon": 137.110827,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140005,
+   "registry": null,
+   "name_ja": "青木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "川合北二丁目",
+   "town_en": "Kawaikita 2",
+   "lat": 35.442375,
+   "lon": 137.051935,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140006,
+   "registry": null,
+   "name_ja": "可成寺",
+   "name_reading": null,
+   "name_en": "Kajō-ji Temple",
+   "kind": "temple",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "兼山",
+   "town_en": "Kaneyama",
+   "lat": 35.4545,
+   "lon": 137.090528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q38278674"
+  },
+  {
+   "id": 212140007,
+   "registry": null,
+   "name_ja": "天龍寺",
+   "name_reading": null,
+   "name_en": "Tenryū-ji Temple",
+   "kind": "temple",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "瀬田",
+   "town_en": "Seta",
+   "lat": 35.423,
+   "lon": 137.086944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85879152"
+  },
+  {
+   "id": 212140008,
+   "registry": null,
+   "name_ja": "兼山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "兼山",
+   "town_en": "Kaneyama",
+   "lat": 35.457564,
+   "lon": 137.09331,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140009,
+   "registry": null,
+   "name_ja": "建速神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "西帷子",
+   "town_en": "Nishikatabira",
+   "lat": 35.407281,
+   "lon": 136.997587,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140010,
+   "registry": null,
+   "name_ja": "南宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "矢戸",
+   "town_en": "Yato",
+   "lat": 35.402057,
+   "lon": 137.030117,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140011,
+   "registry": null,
+   "name_ja": "可児市役所駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "広見一丁目",
+   "town_en": "Hiromi 1",
+   "lat": 35.425673,
+   "lon": 137.061514,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140012,
+   "registry": null,
+   "name_ja": "兼山地区センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "兼山",
+   "town_en": "Kaneyama",
+   "lat": 35.457564,
+   "lon": 137.09331,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212140013,
+   "registry": null,
+   "name_ja": "帷子公園東広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212140001,
+   "place": 212140001,
+   "name_ja": "子守神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:3:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "https://kani-kankou.jp/?page_id=2933",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140002,
+   "place": 212140002,
+   "name_ja": "白鬚神社大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=342",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140004,
+   "place": 212140004,
+   "name_ja": "久々利八幡神社大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=346",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140005,
+   "place": 212140005,
+   "name_ja": "川合獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=348",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140006,
+   "place": 212140006,
+   "name_ja": "蘭丸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=350",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140007,
+   "place": 212140007,
+   "name_ja": "光秀供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=353",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140008,
+   "place": 212140008,
+   "name_ja": "百万遍の町流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:1:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=357",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140009,
+   "place": 212140009,
+   "name_ja": "石原の提灯まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=360",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140010,
+   "place": 212140010,
+   "name_ja": "灯篭会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=362",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140011,
+   "place": 212140002,
+   "name_ja": "白鬚神社 輪くぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "輪くぐり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:31",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=365",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140012,
+   "place": 212140011,
+   "name_ja": "可児夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=376",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140013,
+   "place": 212140012,
+   "name_ja": "美濃金山城下の兼山夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=379",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140014,
+   "place": 212140013,
+   "name_ja": "帷子花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-06",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kani-tourism",
+     "url": "https://www.kani-kankou.jp/event.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kani-tourism",
+     "url": "http://kani-kankou.jp/?page_id=383",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

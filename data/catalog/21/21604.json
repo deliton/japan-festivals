@@ -1,0 +1,185 @@
+{
+ "places": [
+  {
+   "id": 216040001,
+   "registry": null,
+   "name_ja": "白川八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21604",
+   "address_ja": null,
+   "town_ja": "大字荻町",
+   "town_en": null,
+   "lat": 36.252389,
+   "lon": 136.926082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 216040003,
+   "registry": null,
+   "name_ja": "鳩谷八幡神社",
+   "name_reading": "はとがやはちまんじんじゃ",
+   "name_en": "Hatogaya Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "21604",
+   "address_ja": null,
+   "town_ja": "大字鳩谷",
+   "town_en": null,
+   "lat": 36.2655,
+   "lon": 136.901222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496764"
+  },
+  {
+   "id": 216040004,
+   "registry": null,
+   "name_ja": "飯島八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21604",
+   "address_ja": null,
+   "town_ja": "大字飯島",
+   "town_en": null,
+   "lat": 36.277647,
+   "lon": 136.877383,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 216040001,
+   "place": 216040001,
+   "name_ja": "白川郷どぶろく祭 白川八幡神社",
+   "name_reading": "しらかわごうどぶろくまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "lion_dance",
+   "rule": "F:10:14:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shirakawa-village",
+     "url": "https://www.vill.shirakawa.lg.jp/2223.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 216040003,
+   "place": 216040003,
+   "name_ja": "白川郷どぶろく祭 鳩谷八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "lion_dance",
+   "rule": "F:10:16:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shirakawa-village",
+     "url": "https://www.vill.shirakawa.lg.jp/2223.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 216040004,
+   "place": 216040004,
+   "name_ja": "白川郷どぶろく祭 飯島八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "lion_dance",
+   "rule": "F:10:18:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shirakawa-village",
+     "url": "https://www.vill.shirakawa.lg.jp/2223.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "places": [
+  {
+   "id": 341010001,
+   "registry": null,
+   "name_ja": "平和記念公園・平和大通り",
+   "name_reading": null,
+   "name_en": "Hiroshima Peace Memorial Park",
+   "kind": "venue",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.392728,
+   "lon": 132.452374,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q1207208"
+  },
+  {
+   "id": 341010002,
+   "registry": null,
+   "name_ja": "旧日本銀行広島支店",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 341010003,
+   "registry": null,
+   "name_ja": "胡子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": "胡町",
+   "town_en": "Ebisucho",
+   "lat": 34.393038,
+   "lon": 132.46497,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 341010004,
+   "registry": null,
+   "name_ja": "円隆寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": "三川町",
+   "town_en": "Mikawacho",
+   "lat": 34.389794,
+   "lon": 132.461888,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 341010005,
+   "registry": null,
+   "name_ja": "中央通り・袋町公園など",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 341010006,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": "すみよしじんじゃ",
+   "name_en": "Sumiyoshi Shrine",
+   "kind": "shrine",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": "加古町",
+   "town_en": "Kakomachi",
+   "lat": 34.384722,
+   "lon": 132.447389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17220634"
+  },
+  {
+   "id": 341010007,
+   "registry": null,
+   "name_ja": "袋町公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34101",
+   "address_ja": null,
+   "town_ja": "袋町",
+   "town_en": "Fukuromachi",
+   "lat": 34.391872,
+   "lon": 132.458972,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 341010001,
+   "place": 341010001,
+   "name_ja": "ひろしまフラワーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-120907/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341010002,
+   "place": 341010002,
+   "name_ja": "ひろしま宵めぐり「新春夜神楽」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-144117/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341010003,
+   "place": 341010003,
+   "name_ja": "胡子大祭（えびす講）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "ebisu",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-145355/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341010004,
+   "place": 341010004,
+   "name_ja": "とうかさん大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "WD:6:1:4:0:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-04",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028191/1006396.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341010005,
+   "place": 341010005,
+   "name_ja": "ゆかたできん祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "WD:6:1:4:0:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-04",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028191/1006396.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-124655/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341010007,
+   "place": 341010006,
+   "name_ja": "焼嗅がし神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "F:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341010008,
+   "place": 341010007,
+   "name_ja": "大イノコ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:11:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%82%A4%E3%83%8E%E3%82%B3%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

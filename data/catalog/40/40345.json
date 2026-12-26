@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 403450001,
+   "registry": null,
+   "name_ja": "相島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40345",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 403450001,
+   "place": 403450001,
+   "name_ja": "相島！春フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "！春フェスタ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11636",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/april",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

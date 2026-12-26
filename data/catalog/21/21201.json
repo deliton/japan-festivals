@@ -1,0 +1,877 @@
+{
+ "places": [
+  {
+   "id": 212010001,
+   "registry": null,
+   "name_ja": "伊奈波神社",
+   "name_reading": "いなばじんじゃ",
+   "name_en": "Inaba Shrine",
+   "kind": "shrine",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.427227,
+   "lon": 136.770815,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q701414"
+  },
+  {
+   "id": 212010002,
+   "registry": null,
+   "name_ja": "岐阜市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212010003,
+   "registry": null,
+   "name_ja": "手力雄神社",
+   "name_reading": null,
+   "name_en": "Tejikarao Shrine",
+   "kind": "shrine",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": "蔵前六丁目",
+   "town_en": "Kuranomae 6",
+   "lat": 35.395714,
+   "lon": 136.805342,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3517214"
+  },
+  {
+   "id": 212010004,
+   "registry": null,
+   "name_ja": "長良川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212010005,
+   "registry": null,
+   "name_ja": "長良川河畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212010006,
+   "registry": null,
+   "name_ja": "境川緑道公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": "柳津町",
+   "town_en": "Yanaizucho Umematsu",
+   "lat": 35.36541,
+   "lon": 136.725408,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212010008,
+   "registry": null,
+   "name_ja": "葛懸神社",
+   "name_reading": "かつらがけじんじゃ",
+   "name_en": "Katsuragake Shrine",
+   "kind": "shrine",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.430472,
+   "lon": 136.743328,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620951"
+  },
+  {
+   "id": 212010010,
+   "registry": null,
+   "name_ja": "加納天満宮",
+   "name_reading": null,
+   "name_en": "Kanō Tenmangū",
+   "kind": "shrine",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.406944,
+   "lon": 136.758611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q283483"
+  },
+  {
+   "id": 212010011,
+   "registry": null,
+   "name_ja": "梅林公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212010012,
+   "registry": null,
+   "name_ja": "美江寺",
+   "name_reading": null,
+   "name_en": "Mie-ji Temple",
+   "kind": "temple",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.426375,
+   "lon": 136.758428,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3312749"
+  },
+  {
+   "id": 212010013,
+   "registry": null,
+   "name_ja": "玉性院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.406278,
+   "lon": 136.759139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106836627"
+  },
+  {
+   "id": 212010014,
+   "registry": null,
+   "name_ja": "大龍寺",
+   "name_reading": null,
+   "name_en": "Dairyū-ji Temple",
+   "kind": "temple",
+   "municipality": "21201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.490258,
+   "lon": 136.788372,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3012156"
+  }
+ ],
+ "events": [
+  {
+   "id": 212010001,
+   "place": 212010001,
+   "name_ja": "岐阜まつり",
+   "name_reading": "ぎふまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SAT:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010002,
+   "place": 212010002,
+   "name_ja": "道三まつり",
+   "name_reading": "どうさんまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1302.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/道三まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010003,
+   "place": 212010003,
+   "name_ja": "手力の火祭",
+   "name_reading": "てぢからのひまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "SAT:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/手力の火祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010004,
+   "place": 212010004,
+   "name_ja": "手力の火祭 夏",
+   "name_reading": "てぢからのひまつり なつ",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:8:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/手力の火祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010005,
+   "place": 212010002,
+   "name_ja": "ぎふ信長まつり",
+   "name_reading": "ぎふのぶながまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "SATSUN:11:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-11-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_975.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ぎふ信長まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010006,
+   "place": 212010005,
+   "name_ja": "ぎふ長良川花火大会",
+   "name_reading": "ぎふながらがわはなびたいかい",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "SAT:8:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3786.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ぎふ長良川花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010007,
+   "place": 212010006,
+   "name_ja": "境川ふれあい夏祭り花火大会",
+   "name_reading": "さかいがわふれあいなつまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_6040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/境川ふれあい夏祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010009,
+   "place": 212010008,
+   "name_ja": "池ノ上みそぎ祭",
+   "name_reading": "いけのうえみそぎまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:12:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-11",
+     "end": "2027-12-11",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_4002.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/池ノ上みそぎ祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010011,
+   "place": 212010010,
+   "name_ja": "加納天満宮 例祭",
+   "name_reading": "かのうてんまんぐう れいさい",
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鞍馬車",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010012,
+   "place": 212010011,
+   "name_ja": "ぎふ梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1298.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010013,
+   "place": 212010012,
+   "name_ja": "美江寺まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010014,
+   "place": 212010013,
+   "name_ja": "玉性院 節分つり込みまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分つり込みまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "F:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-city-tourism",
+     "url": "https://www.gifucvb.or.jp/event/winter.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010015,
+   "place": 212010001,
+   "name_ja": "伊奈波神社 節分手筒煙火奉納祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分手筒煙火奉納祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "F:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-city-tourism",
+     "url": "https://www.gifucvb.or.jp/event/winter.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010016,
+   "place": 212010014,
+   "name_ja": "大龍寺灯篭まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "灯篭まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:8:18:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-19",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212010017,
+   "place": 212010014,
+   "name_ja": "大龍寺だるま供養",
+   "name_reading": "だいりゅうじだるまくよう",
+   "name_en": null,
+   "title_ja": "だるま供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-city-tourism",
+     "url": "https://www.gifucvb.or.jp/event/winter.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

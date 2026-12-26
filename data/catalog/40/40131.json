@@ -1,0 +1,814 @@
+{
+ "places": [
+  {
+   "id": 401310001,
+   "registry": null,
+   "name_ja": "筥崎宮",
+   "name_reading": "はこざきぐう",
+   "name_en": "Hakozaki Shrine",
+   "kind": "shrine",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.614749,
+   "lon": 130.422887,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q714742"
+  },
+  {
+   "id": 401310002,
+   "registry": null,
+   "name_ja": "香椎浜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310003,
+   "registry": null,
+   "name_ja": "海の中道海浜公園 大芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310004,
+   "registry": null,
+   "name_ja": "アイランドシティ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310005,
+   "registry": null,
+   "name_ja": "香椎宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310006,
+   "registry": null,
+   "name_ja": "志賀海神社",
+   "name_reading": "しかうみじんじゃ",
+   "name_en": "Shikaumi Shrine",
+   "kind": "shrine",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.667891,
+   "lon": 130.313194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11491171"
+  },
+  {
+   "id": 401310008,
+   "registry": null,
+   "name_ja": "唐原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 401310001,
+   "place": 401310001,
+   "name_ja": "玉取祭（玉せせり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/12608",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/january",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/1year",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokanavi",
+     "url": "https://yokanavi.com/calendar",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/794",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokanavi",
+     "url": "https://yokanavi.com/events/187278",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310002,
+   "place": 401310001,
+   "name_ja": "筥崎宮 放生会",
+   "name_reading": "はこざきぐう ほうじょうや",
+   "name_en": null,
+   "title_ja": "放生会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:9:12:7",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/12617",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/september",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/1year",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokanavi",
+     "url": "https://yokanavi.com/events/237763",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310003,
+   "place": 401310001,
+   "name_ja": "筥崎宮 夏越まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13291",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/summer-festival",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310004,
+   "place": 401310001,
+   "name_ja": "承天寺一山報賽式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13753",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/january",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310005,
+   "place": 401310002,
+   "name_ja": "Fukuoka東区花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/14086",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/april",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310006,
+   "place": 401310003,
+   "name_ja": "うみなか凧揚げフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/16134",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/april",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310007,
+   "place": 401310004,
+   "name_ja": "アイランドシティ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/16383",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/summer-festival",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310008,
+   "place": 401310005,
+   "name_ja": "香椎宮 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/february",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11575",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310011,
+   "place": 401310005,
+   "name_ja": "香椎宮奉納獅子楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "奉納獅子楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NS:10:17",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/116",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310013,
+   "place": 401310006,
+   "name_ja": "志賀海神社 山ほめ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "山ほめ祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/115",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310015,
+   "place": 401310008,
+   "name_ja": "唐原の祇園山笠行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園山笠行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-09",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/692",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310019,
+   "place": 401310005,
+   "name_ja": "香椎宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:29",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-29",
+     "end": "2027-10-29",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310020,
+   "place": 401310005,
+   "name_ja": "香椎宮 鶏石神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鶏石神社 例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-01",
+     "end": "2027-09-01",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310022,
+   "place": 401310001,
+   "name_ja": "筥崎宮 あじさいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "あじさいまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11402",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/june",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

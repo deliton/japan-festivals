@@ -1,0 +1,874 @@
+{
+ "places": [
+  {
+   "id": 212080001,
+   "registry": null,
+   "name_ja": "JR瑞浪駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "寺河戸町",
+   "town_en": "Terakawadocho",
+   "lat": 35.368165,
+   "lon": 137.252136,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080003,
+   "registry": null,
+   "name_ja": "鬼岩公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "日吉町",
+   "town_en": "Hiyoshicho",
+   "lat": 35.431639,
+   "lon": 137.23841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080005,
+   "registry": null,
+   "name_ja": "岩屋不動",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "明世町戸狩",
+   "town_en": "Akiyocho Togari",
+   "lat": 35.38002,
+   "lon": 137.244467,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080006,
+   "registry": null,
+   "name_ja": "高松山観音堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.35906,
+   "lon": 137.233267,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080007,
+   "registry": null,
+   "name_ja": "荷機稲荷神社",
+   "name_reading": "かきいなりじんじゃ",
+   "name_en": "Kaki Inari Shrine",
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "稲津町小里",
+   "town_en": "Inatsucho Ori",
+   "lat": 35.347157,
+   "lon": 137.278692,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496751"
+  },
+  {
+   "id": 212080008,
+   "registry": null,
+   "name_ja": "明徳稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "寺河戸町",
+   "town_en": "Terakawadocho",
+   "lat": 35.368165,
+   "lon": 137.252136,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080009,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "日吉町",
+   "town_en": "Hiyoshicho",
+   "lat": 35.431639,
+   "lon": 137.23841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080010,
+   "registry": null,
+   "name_ja": "貴船神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "日吉町",
+   "town_en": "Hiyoshicho",
+   "lat": 35.431639,
+   "lon": 137.23841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080011,
+   "registry": null,
+   "name_ja": "瑞浪市民公園",
+   "name_reading": null,
+   "name_en": "Mizunami Citizen Park",
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "明世町戸狩",
+   "town_en": "Akiyocho Togari",
+   "lat": 35.373008,
+   "lon": 137.236769,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11573911"
+  },
+  {
+   "id": 212080013,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "日吉町",
+   "town_en": "Hiyoshicho",
+   "lat": 35.431639,
+   "lon": 137.23841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080014,
+   "registry": null,
+   "name_ja": "酒波神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "日吉町",
+   "town_en": "Hiyoshicho",
+   "lat": 35.431639,
+   "lon": 137.23841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080015,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "土岐町",
+   "town_en": "Tokicho",
+   "lat": 35.379218,
+   "lon": 137.281554,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080016,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "大湫町",
+   "town_en": "Okutecho",
+   "lat": 35.440545,
+   "lon": 137.298846,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080017,
+   "registry": null,
+   "name_ja": "JR瑞浪駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "寺河戸町",
+   "town_en": "Terakawadocho",
+   "lat": 35.368165,
+   "lon": 137.252136,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212080001,
+   "place": 212080001,
+   "name_ja": "瑞浪美濃源氏七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "NW:8:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3514.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080004,
+   "place": 212080003,
+   "name_ja": "鬼岩福鬼まつり",
+   "name_reading": "おにいわふくおにまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080006,
+   "place": 212080005,
+   "name_ja": "岩屋不動 五日えびす",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "五日えびす",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "F:1:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080007,
+   "place": 212080006,
+   "name_ja": "高松山観音堂の縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:2:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080008,
+   "place": 212080007,
+   "name_ja": "荷機稲荷神社 初午大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080009,
+   "place": 212080008,
+   "name_ja": "明徳稲荷神社 初午大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080010,
+   "place": 212080009,
+   "name_ja": "半原操り人形浄瑠璃 奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "NS:4:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080011,
+   "place": 212080010,
+   "name_ja": "深沢獅子舞（貴船神社例祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NS:4:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080012,
+   "place": 212080011,
+   "name_ja": "こいのぼり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080014,
+   "place": 212080013,
+   "name_ja": "白山神社例祭 宿獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭 宿獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080015,
+   "place": 212080014,
+   "name_ja": "酒波神社例祭 宿獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭 宿獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080016,
+   "place": 212080015,
+   "name_ja": "笹踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080017,
+   "place": 212080016,
+   "name_ja": "大湫 神明・白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/bunkazai/1001295/1007625.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080018,
+   "place": 212080007,
+   "name_ja": "みのり財布祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080019,
+   "place": 212080017,
+   "name_ja": "バサラカーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mizunami-city",
+     "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "places": [
+  {
+   "id": 212210001,
+   "registry": null,
+   "name_ja": "秋葉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21221",
+   "address_ja": null,
+   "town_ja": "平田町今尾",
+   "town_en": "Hiratacho Imao",
+   "lat": 35.253961,
+   "lon": 136.632192,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212210003,
+   "registry": null,
+   "name_ja": "治水神社",
+   "name_reading": "ちすいじんじゃ",
+   "name_en": "Chisui Shrine",
+   "kind": "shrine",
+   "municipality": "21221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.144389,
+   "lon": 136.668028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11554418"
+  }
+ ],
+ "events": [
+  {
+   "id": 212210001,
+   "place": 212210001,
+   "name_ja": "今尾の左義長",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "S:2:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1293.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizu-tourism",
+     "url": "https://kaizukanko.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6759.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizu-tourism",
+     "url": "https://kaizukanko.jp/event02.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212210003,
+   "place": 212210003,
+   "name_ja": "治水神社春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "http://www.chisuijinja.jp/guide02.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizu-tourism",
+     "url": "https://kaizukanko.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

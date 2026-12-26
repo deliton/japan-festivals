@@ -1,0 +1,384 @@
+{
+ "places": [
+  {
+   "id": 342030002,
+   "registry": null,
+   "name_ja": "祇園社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34203",
+   "address_ja": null,
+   "town_ja": "忠海町",
+   "town_en": "Tadanomicho",
+   "lat": 34.3438,
+   "lon": 132.974142,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342030003,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342030004,
+   "registry": null,
+   "name_ja": "J-POWERグラウンド沖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342030005,
+   "registry": null,
+   "name_ja": "たけはら町並み保存地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342030006,
+   "registry": null,
+   "name_ja": "竹原駅前商店街 あいふる316",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342030007,
+   "registry": null,
+   "name_ja": "JR忠海駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 342030002,
+   "place": 342030002,
+   "name_ja": "忠海の祇園祭みこし行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takehara-city",
+     "url": "https://www.city.takehara.lg.jp/soshikikarasagasu/kikakuseisakuka/gyomuannai/1_1/1/9_4/7575.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342030003,
+   "place": 342030003,
+   "name_ja": "竹原住吉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.takeharakankou.jp/event/8305/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-125624/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-97522/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takehara-city",
+     "url": "https://www.city.takehara.lg.jp/soshikikarasagasu/kikakuseisakuka/gyomuannai/1_1/1/9_4/7575.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342030004,
+   "place": 342030004,
+   "name_ja": "たけはら夏まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.takeharakankou.jp/event/9736",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-97522/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342030005,
+   "place": 342030005,
+   "name_ja": "たけはら憧憬の路～町並み竹灯り～",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "SATSUN:10:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-30",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342030006,
+   "place": 342030006,
+   "name_ja": "たけはら七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takehara-city",
+     "url": "https://www.city.takehara.lg.jp/soshikikarasagasu/kikakuseisakuka/gyomuannai/1_1/1/9_4/7575.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342030007,
+   "place": 342030007,
+   "name_ja": "忠海天神夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takehara-city",
+     "url": "https://www.city.takehara.lg.jp/soshikikarasagasu/kikakuseisakuka/gyomuannai/1_1/1/9_4/7575.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

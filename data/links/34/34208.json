@@ -1,0 +1,97 @@
+[
+ {
+  "id": "34208-001",
+  "url": "https://dive-hiroshima.com/feature/feature-140337/",
+  "source": "dive-hiroshima",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-140337/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-002",
+  "url": "https://dive-hiroshima.com/feature/feature-97522/",
+  "source": "dive-hiroshima",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-97522/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-003",
+  "url": "https://fuchu-kanko.jp/ssevent/",
+  "source": "fuchu-tourism-hiroshima",
+  "events": [
+   342080006,
+   342080007
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://fuchu-kanko.jp/ssevent/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-004",
+  "url": "https://fuchu-kanko.jp/ssevent/ssevent-1051/",
+  "source": "fuchu-tourism-hiroshima",
+  "events": [
+   342080006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-005",
+  "url": "https://fuchu-kanko.jp/ssevent/ssevent-1075/",
+  "source": "fuchu-tourism-hiroshima",
+  "events": [
+   342080007
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-006",
+  "url": "https://fuchu-kanko.jp/ufaqs/ufaq-436/",
+  "source": "fuchu-tourism-hiroshima",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-007",
+  "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+  "source": "hiroshima-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34208-008",
+  "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "source": "hiroshima-prefecture",
+  "events": [],
+  "kind": "open_data",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "checked_on": "2026-12-25"
+ }
+]

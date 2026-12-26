@@ -1,0 +1,147 @@
+{
+ "places": [
+  {
+   "id": 215050001,
+   "registry": null,
+   "name_ja": "大舩神社",
+   "name_reading": "おおふねじんじゃ",
+   "name_en": "Ōfune Shrine",
+   "kind": "shrine",
+   "municipality": "21505",
+   "address_ja": null,
+   "town_ja": "八百津",
+   "town_en": "Yaotsu",
+   "lat": 35.481825,
+   "lon": 137.143375,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438610"
+  },
+  {
+   "id": 215050002,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21505",
+   "address_ja": null,
+   "town_ja": "久田見",
+   "town_en": "Kutami",
+   "lat": 35.519462,
+   "lon": 137.184854,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 215050001,
+   "place": 215050001,
+   "name_ja": "八百津だんじり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "W:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-04-12",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yaotsu-town",
+     "url": "https://www.town.yaotsu.lg.jp/4415.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5003.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215050002,
+   "place": 215050002,
+   "name_ja": "久田見からくり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yaotsu-town",
+     "url": "https://www.town.yaotsu.lg.jp/4416.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6804.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_4647.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

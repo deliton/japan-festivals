@@ -1,0 +1,258 @@
+{
+ "places": [
+  {
+   "id": 406090001,
+   "registry": null,
+   "name_ja": "秋葉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40609",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406090002,
+   "registry": null,
+   "name_ja": "我鹿八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40609",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406090003,
+   "registry": null,
+   "name_ja": "光明八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40609",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406090004,
+   "registry": null,
+   "name_ja": "大内田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40609",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 406090001,
+   "place": 406090001,
+   "name_ja": "秋葉神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e7%a7%8b%e8%91%89%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406090002,
+   "place": 406090002,
+   "name_ja": "我鹿八幡神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e6%88%91%e9%b9%bf%e5%85%ab%e5%b9%a1%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406090003,
+   "place": 406090003,
+   "name_ja": "光明八幡神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e5%85%89%e6%98%8e%e5%85%ab%e5%b9%a1%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406090004,
+   "place": 406090004,
+   "name_ja": "大内田神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SAT:4:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-24",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e5%a4%a7%e5%86%85%e7%94%b0%e7%a5%9e%e6%a5%bd/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

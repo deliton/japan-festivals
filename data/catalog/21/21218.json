@@ -1,0 +1,540 @@
+{
+ "places": [
+  {
+   "id": 212180001,
+   "registry": null,
+   "name_ja": "物部神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "上真桑",
+   "town_en": "Kamimakuwa",
+   "lat": 35.441836,
+   "lon": 136.671705,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212180002,
+   "registry": null,
+   "name_ja": "能郷白山神社",
+   "name_reading": "のうごうはくさんじんじゃ",
+   "name_en": "Nōgō Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "根尾能郷",
+   "town_en": "Neo Nogo",
+   "lat": 35.707598,
+   "lon": 136.552115,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212180003,
+   "registry": null,
+   "name_ja": "根尾川河畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "屋井",
+   "town_en": "Yai",
+   "lat": 35.455178,
+   "lon": 136.64823,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212180004,
+   "registry": null,
+   "name_ja": "長屋神社",
+   "name_reading": "ながやじんじゃ",
+   "name_en": "Nagaya Shrine",
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "長屋",
+   "town_en": "Nagaya",
+   "lat": 35.479286,
+   "lon": 136.667911,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11651927"
+  },
+  {
+   "id": 212180006,
+   "registry": null,
+   "name_ja": "徳山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "文殊",
+   "town_en": "Monju",
+   "lat": 35.493334,
+   "lon": 136.683018,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212180008,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "上高屋",
+   "town_en": "Kamitakaya",
+   "lat": 35.474205,
+   "lon": 136.657494,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212180009,
+   "registry": null,
+   "name_ja": "北野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "政田",
+   "town_en": "Masada",
+   "lat": 35.436504,
+   "lon": 136.646887,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212180010,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine",
+   "kind": "shrine",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "仏生寺",
+   "town_en": "Busshoji",
+   "lat": 35.445788,
+   "lon": 136.686546,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212180001,
+   "place": 212180001,
+   "name_ja": "真桑人形浄瑠璃",
+   "name_reading": "まくわにんぎょうじょうるり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-13",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1299.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/真桑人形浄瑠璃",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180002,
+   "place": 212180002,
+   "name_ja": "能郷の能・狂言",
+   "name_reading": "のうごうののう・きょうげん",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:4:13",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-13",
+     "end": "2026-04-13",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/能郷の能・狂言",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180003,
+   "place": 212180003,
+   "name_ja": "根尾川花火大会",
+   "name_reading": "ねおがわはなびたいかい",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5728.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/根尾川花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180004,
+   "place": 212180004,
+   "name_ja": "長屋神社の祭礼行事（馬かけ祭）",
+   "name_reading": "ながやじんじゃのさいれいぎょうじ（うまかけまつり）",
+   "name_en": null,
+   "title_ja": "祭礼行事（馬かけ祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/7251.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180006,
+   "place": 212180006,
+   "name_ja": "徳山神社の元服式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "元服式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001085.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180008,
+   "place": 212180008,
+   "name_ja": "八幡神社の粥づけ占い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "粥づけ占い",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001089.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180009,
+   "place": 212180009,
+   "name_ja": "北野神社大祭神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001113.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180010,
+   "place": 212180010,
+   "name_ja": "春日神社の米かし祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "米かし祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001130.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

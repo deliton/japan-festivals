@@ -1,0 +1,606 @@
+{
+ "places": [
+  {
+   "id": 214010001,
+   "registry": null,
+   "name_ja": "谷汲山華厳寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 214010002,
+   "registry": null,
+   "name_ja": "三輪神社",
+   "name_reading": "みわじんじゃ",
+   "name_en": "Miwa Shrine",
+   "kind": "shrine",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": "三輪",
+   "town_en": "Miwa",
+   "lat": 35.489028,
+   "lon": 136.57325,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11357405"
+  },
+  {
+   "id": 214010003,
+   "registry": null,
+   "name_ja": "揖斐川河川敷（前島橋上流）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 214010004,
+   "registry": null,
+   "name_ja": "かすがモリモリ村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 214010007,
+   "registry": null,
+   "name_ja": "薬師堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": "春日六合",
+   "town_en": "Kasuga Rokugo",
+   "lat": 35.477187,
+   "lon": 136.499051,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 214010009,
+   "registry": null,
+   "name_ja": "谷汲門前駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 214010010,
+   "registry": null,
+   "name_ja": "横蔵寺",
+   "name_reading": null,
+   "name_en": "Yokokura-ji Temple",
+   "kind": "temple",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.553256,
+   "lon": 136.561014,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11543460"
+  },
+  {
+   "id": 214010011,
+   "registry": null,
+   "name_ja": "地域交流センター「はなもも」",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 214010001,
+   "place": 214010001,
+   "name_ja": "谷汲踊（豊年祈願祭）",
+   "name_reading": "たにぐみおどり（ほうねんきがんさい）",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:2:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-18",
+     "end": "2027-02-18",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2404.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6767.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/谷汲踊り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010002,
+   "place": 214010002,
+   "name_ja": "いび祭り",
+   "name_reading": "いびまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-04",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2421.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010003,
+   "place": 214010003,
+   "name_ja": "いびがわの祭り ありがとう花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3801.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010004,
+   "place": 214010004,
+   "name_ja": "こいやーかすがまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1082.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010007,
+   "place": 214010007,
+   "name_ja": "下ヶ流の燈籠まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6780.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010009,
+   "place": 214010009,
+   "name_ja": "谷汲さくらまつり",
+   "name_reading": "たにぐみさくらまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/谷汲踊り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010010,
+   "place": 214010009,
+   "name_ja": "谷汲もみじまつり",
+   "name_reading": "たにぐみもみじまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/谷汲踊り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010011,
+   "place": 214010010,
+   "name_ja": "横蔵寺もみじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "もみじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-15",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010012,
+   "place": 214010011,
+   "name_ja": "いび花と緑のまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-29",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibigawa-town",
+     "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

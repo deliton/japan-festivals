@@ -1,0 +1,54 @@
+[
+ {
+  "id": "21341-001",
+  "url": "https://ja.wikipedia.org/wiki/高田祭",
+  "source": "wikipedia",
+  "events": [
+   213410001
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高田祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21341-002",
+  "url": "https://www.kankou-gifu.jp/event/detail_4110.html",
+  "source": "gifu-tourism",
+  "events": [
+   213410001
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2025,
+  "index": "https://www.kankou-gifu.jp/event/detail_4110.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21341-003",
+  "url": "https://www.pref.gifu.lg.jp/page/6760.html",
+  "source": "gifu-prefecture",
+  "events": [
+   213410003
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.gifu.lg.jp/page/6760.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21341-004",
+  "url": "https://www.town.yoro.gifu.jp/business/commerce/1003535.html",
+  "source": "yoro-town",
+  "events": [
+   213410001
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.yoro.gifu.jp/business/commerce/1003535.html",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 215020001,
+   "registry": null,
+   "name_ja": "伊和神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21502",
+   "address_ja": null,
+   "town_ja": "加治田",
+   "town_en": "Kajita",
+   "lat": 35.497032,
+   "lon": 136.989735,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 215020001,
+   "place": 215020001,
+   "name_ja": "伊和神社の田の神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "田の神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6803.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

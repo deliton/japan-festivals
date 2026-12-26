@@ -1,0 +1,99 @@
+[
+ {
+  "id": "34214-001",
+  "url": "https://akitakata-kankou.jp/event/21900/",
+  "source": "akitakata-tourism",
+  "events": [
+   342140015,
+   342140019
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-002",
+  "url": "https://akitakata-kankou.jp/event/22609/",
+  "source": "akitakata-tourism",
+  "events": [
+   342140019
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-003",
+  "url": "https://akitakata-kankou.jp/touristspot/spotcategory/event/",
+  "source": "akitakata-tourism",
+  "events": [
+   342140015
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://akitakata-kankou.jp/touristspot/spotcategory/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-004",
+  "url": "https://dive-hiroshima.com/feature/feature-140337/",
+  "source": "dive-hiroshima",
+  "events": [
+   342140016,
+   342140017
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-140337/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-005",
+  "url": "https://dive-hiroshima.com/feature/feature-97522/",
+  "source": "dive-hiroshima",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-97522/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-006",
+  "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+  "source": "hiroshima-city",
+  "events": [
+   342140015
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-007",
+  "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "source": "hiroshima-prefecture",
+  "events": [
+   342140002,
+   342140004,
+   342140005,
+   342140006,
+   342140007,
+   342140008,
+   342140009
+  ],
+  "kind": "open_data",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,132 @@
+{
+ "places": [
+  {
+   "id": 231010001,
+   "registry": null,
+   "name_ja": "城山八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 231010003,
+   "registry": null,
+   "name_ja": "上野天満宮",
+   "name_reading": null,
+   "name_en": "Ueno Tenmangū",
+   "kind": "shrine",
+   "municipality": "23101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.180833,
+   "lon": 136.956944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11360314"
+  }
+ ],
+ "events": [
+  {
+   "id": 231010001,
+   "place": 231010001,
+   "name_ja": "城山八幡宮 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/134/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2015/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231010003,
+   "place": 231010003,
+   "name_ja": "上野天満宮 うそ替え",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "うそ替え",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

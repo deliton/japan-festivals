@@ -1,0 +1,461 @@
+{
+ "places": [
+  {
+   "id": 342070001,
+   "registry": null,
+   "name_ja": "沼名前神社",
+   "name_reading": "ぬなくまじんじゃ",
+   "name_en": "Nunakuma Shrine",
+   "kind": "shrine",
+   "municipality": "34207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.386192,
+   "lon": 133.378562,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11554446"
+  },
+  {
+   "id": 342070002,
+   "registry": null,
+   "name_ja": "弁天島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342070006,
+   "registry": null,
+   "name_ja": "きたはま通り商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342070013,
+   "registry": null,
+   "name_ja": "素盞嗚神社",
+   "name_reading": "すさのおじんじゃ",
+   "name_en": "Susanoo Shrine",
+   "kind": "shrine",
+   "municipality": "34207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.552739,
+   "lon": 133.279191,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11605639"
+  },
+  {
+   "id": 342070014,
+   "registry": null,
+   "name_ja": "福山駅周辺の商店街・中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342070016,
+   "registry": null,
+   "name_ja": "中央公園〜福山城天守前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 342070001,
+   "place": 342070001,
+   "name_ja": "お弓神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:2:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuyama-city",
+     "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/289586.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070002,
+   "place": 342070001,
+   "name_ja": "お手火神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "WD:7:2:6:-1:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuyama-city",
+     "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/289586.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070003,
+   "place": 342070002,
+   "name_ja": "福山鞆の浦弁天島花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:5:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-29",
+     "end": "2027-05-29",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuyama-city",
+     "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/289586.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070007,
+   "place": 342070006,
+   "name_ja": "二上りおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuyama-city",
+     "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/287816.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070014,
+   "place": 342070013,
+   "name_ja": "素盞嗚神社 祇園祭（けんか神輿）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭（けんか神輿）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "susanoo-shrine-fukuyama",
+     "url": "https://susanoojinja.com/events/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://k-shinichi.com/gionmatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070016,
+   "place": 342070013,
+   "name_ja": "素盞嗚神社 茅の輪くぐり大祓式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "茅の輪くぐり大祓式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "susanoo-shrine-fukuyama",
+     "url": "https://susanoojinja.com/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070018,
+   "place": 342070014,
+   "name_ja": "福山夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "F:8:13:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuyama-city",
+     "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/287816.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.fukuyama-natsumatsuri.jp/ashida/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342070020,
+   "place": 342070016,
+   "name_ja": "福山とんど祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-12",
+     "end": "2026-01-12",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuyama-city",
+     "url": "https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202601/384219.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

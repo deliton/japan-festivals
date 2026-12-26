@@ -1,0 +1,132 @@
+{
+ "places": [
+  {
+   "id": 342080005,
+   "registry": null,
+   "name_ja": "十輪院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342080006,
+   "registry": null,
+   "name_ja": "首無地蔵",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 342080006,
+   "place": 342080005,
+   "name_ja": "十輪院 春の大祭（火渡り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭（火渡り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:2:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1051/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080007,
+   "place": 342080006,
+   "name_ja": "首無地蔵 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-18",
+     "end": "2027-05-18",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1075/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "places": [
+  {
+   "id": 402120002,
+   "registry": null,
+   "name_ja": "大川市内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402120003,
+   "registry": null,
+   "name_ja": "大川産業会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402120004,
+   "registry": null,
+   "name_ja": "風浪宮",
+   "name_reading": null,
+   "name_en": "Furogu Shrine",
+   "kind": "shrine",
+   "municipality": "40212",
+   "address_ja": null,
+   "town_ja": "大字酒見",
+   "town_en": null,
+   "lat": 33.211222,
+   "lon": 130.386722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11282543"
+  },
+  {
+   "id": 402120005,
+   "registry": null,
+   "name_ja": "小保・榎津",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402120006,
+   "registry": null,
+   "name_ja": "若津神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 402120002,
+   "place": 402120002,
+   "name_ja": "大川木工まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11939",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/october",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402120003,
+   "place": 402120003,
+   "name_ja": "春の大川木工まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11126",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/april",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402120005,
+   "place": 402120004,
+   "name_ja": "風浪宮大祭（裸ん行）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭（裸ん行）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:2:9:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-09",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11109",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/notice/post-3131/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/members/ofurousan/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402120006,
+   "place": 402120005,
+   "name_ja": "大川小保・榎津 藩境まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/event_ookw/post-3255/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402120007,
+   "place": 402120006,
+   "name_ja": "若津神社 子ども雲助道中",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "子ども雲助道中",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okawa-tourism",
+     "url": "https://okawa-kk.com/notice/post-3248/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

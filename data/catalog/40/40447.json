@@ -1,0 +1,272 @@
+{
+ "places": [
+  {
+   "id": 404470001,
+   "registry": null,
+   "name_ja": "安の里公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40447",
+   "address_ja": null,
+   "town_ja": "篠隈",
+   "town_en": "Shinokuma",
+   "lat": 33.457824,
+   "lon": 130.600221,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 404470002,
+   "registry": null,
+   "name_ja": "大己貴神社",
+   "name_reading": "おおなむちじんじゃ",
+   "name_en": "Ōnamuchi Shrine",
+   "kind": "shrine",
+   "municipality": "40447",
+   "address_ja": null,
+   "town_ja": "弥永",
+   "town_en": "Iyanaga",
+   "lat": 33.443611,
+   "lon": 130.654056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852467"
+  },
+  {
+   "id": 404470003,
+   "registry": null,
+   "name_ja": "虚空蔵菩薩（城山の麓）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "40447",
+   "address_ja": null,
+   "town_ja": "四三嶋",
+   "town_en": "Shisojima",
+   "lat": 33.432575,
+   "lon": 130.592451,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 404470001,
+   "place": 404470001,
+   "name_ja": "ど～んとかがし祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13659",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "asakura-tourism",
+     "url": "https://amagiasakura.net/history/culture_asakura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404470002,
+   "place": 404470002,
+   "name_ja": "大己貴神社 秋季大祭（おくんち）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭（おくんち）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:10:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asakura-tourism",
+     "url": "https://amagiasakura.net/history/culture_asakura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404470003,
+   "place": 404470003,
+   "name_ja": "虚空蔵菩薩祭り（1月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-13",
+     "end": "2027-01-13",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asakura-tourism",
+     "url": "https://amagiasakura.net/history/culture_asakura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404470004,
+   "place": 404470003,
+   "name_ja": "虚空蔵菩薩祭り（9月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-13",
+     "end": "2027-09-13",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asakura-tourism",
+     "url": "https://amagiasakura.net/history/culture_asakura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404470005,
+   "place": 404470002,
+   "name_ja": "大国様物産展",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asakura-tourism",
+     "url": "https://amagiasakura.net/history/culture_asakura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

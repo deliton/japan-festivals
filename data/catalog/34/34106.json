@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 341060001,
+   "registry": null,
+   "name_ja": "高松山・高畑祇園神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 341060001,
+   "place": 341060001,
+   "name_ja": "可部大文字まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://kabe-lmo.com/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E5%8F%AF%E9%83%A8%E5%A4%A7%E6%96%87%E5%AD%97%E3%81%BE%E3%81%A4%E3%82%8A%E3%80%80%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E2%91%A0/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -84,6 +84,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q3473746"
+  },
+  {
+   "id": 22100007,
+   "registry": null,
+   "name_ja": "猿賀公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02210",
+   "address_ja": null,
+   "town_ja": "猿賀",
+   "town_en": "Saruka Asai",
+   "lat": 40.618532,
+   "lon": 140.561145,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -571,6 +588,47 @@
     {
      "source": "aomori-prefecture",
      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_56.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22100010,
+   "place": 22100007,
+   "name_ja": "おのえ秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hirakawa-tourism",
+     "url": "https://hirakawa-kankou.com/2026/09/05/onoe-autumn-fes-2026/",
      "checked_on": "2026-12-25"
     }
    ]

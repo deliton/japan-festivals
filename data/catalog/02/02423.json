@@ -1,6 +1,23 @@
 {
  "places": [
   {
+   "id": 24230002,
+   "registry": null,
+   "name_ja": "内山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02423",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 24230003,
    "registry": null,
    "name_ja": "大間稲荷神社",
@@ -83,6 +100,23 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 24230008,
+   "registry": null,
+   "name_ja": "大間町総合開発センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02423",
+   "address_ja": null,
+   "town_ja": "大字大間",
+   "town_en": null,
+   "lat": 41.527021,
+   "lon": 140.920337,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -222,6 +256,93 @@
     {
      "source": "aomori-prefecture",
      "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24230003,
+   "place": 24230008,
+   "name_ja": "大間町産業祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9617.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_6_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24230004,
+   "place": 24230002,
+   "name_ja": "内山公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimokita-tourism",
+     "url": "https://simokita.org/sight/calen/",
      "checked_on": "2026-12-25"
     }
    ]

@@ -358,6 +358,23 @@
    "wikidata": null
   },
   {
+   "id": 52120024,
+   "registry": null,
+   "name_ja": "丸子川・玉川の河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "大曲",
+   "town_en": "Omagari",
+   "lat": 39.441621,
+   "lon": 140.494624,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 52120025,
    "registry": null,
    "name_ja": "長野神社",
@@ -540,6 +557,23 @@
    "town_en": "Tsuchikawa",
    "lat": 39.559768,
    "lon": 140.451488,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52120039,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "大曲上大町",
+   "town_en": "Omagari Kamiomachi",
+   "lat": 39.457017,
+   "lon": 140.47886,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -889,6 +923,62 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/伊豆山神社_(大仙市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120008,
+   "place": 52120039,
+   "name_ja": "鳥子舞・大曲の綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "daisen-tourism",
+     "url": "https://daisenkankou.com/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daisen-tourism",
+     "url": "https://daisenkankou.com/near/%e9%b3%a5%e5%ad%90%e8%88%9e%e3%83%bb%e7%b6%b1%e5%bc%95%e3%81%8d",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1838,6 +1928,52 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120028,
+   "place": 52120024,
+   "name_ja": "鹿島流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "daisen-tourism",
+     "url": "https://daisenkankou.com/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daisen-tourism",
+     "url": "https://daisenkankou.com/near/%e9%b9%bf%e5%b3%b6%e6%b5%81%e3%81%97",
      "checked_on": "2026-12-25"
     }
    ]

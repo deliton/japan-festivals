@@ -16,6 +16,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q30933323"
+  },
+  {
+   "id": 113260004,
+   "registry": null,
+   "name_ja": "住吉四所神社",
+   "name_reading": "すみよしししょじんじゃ",
+   "name_en": "Sumiyoshishisho Shrine",
+   "kind": "shrine",
+   "municipality": "11326",
+   "address_ja": null,
+   "town_ja": "大字葛貫",
+   "town_en": null,
+   "lat": 35.927448,
+   "lon": 139.316101,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886039"
+  },
+  {
+   "id": 113260005,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11326",
+   "address_ja": null,
+   "town_ja": "大字滝ノ入",
+   "town_en": null,
+   "lat": 35.940101,
+   "lon": 139.28167,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113260006,
+   "registry": null,
+   "name_ja": "十社神社",
+   "name_reading": "じゅっしゃじんじゃ",
+   "name_en": "Jussha Shrine",
+   "kind": "shrine",
+   "municipality": "11326",
+   "address_ja": null,
+   "town_ja": "大字大類",
+   "town_en": null,
+   "lat": 35.962345,
+   "lon": 139.349136,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887026"
+  },
+  {
+   "id": 113260007,
+   "registry": null,
+   "name_ja": "川角八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11326",
+   "address_ja": null,
+   "town_ja": "大字川角",
+   "town_en": null,
+   "lat": 35.951055,
+   "lon": 139.336505,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -71,6 +139,185 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/出雲伊波比神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113260002,
+   "place": 113260004,
+   "name_ja": "葛貫の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/239/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113260003,
+   "place": 113260005,
+   "name_ja": "滝ノ入の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/240/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "moroyama-town",
+     "url": "https://www.town.moroyama.saitama.jp/material/files/group/3/zenpe-ji.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113260004,
+   "place": 113260006,
+   "name_ja": "大類の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moroyama-town",
+     "url": "https://www.town.moroyama.saitama.jp/material/files/group/31/sisismai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "moroyama-town",
+     "url": "https://www.town.moroyama.saitama.jp/material/files/group/3/zenpe-ji.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113260005,
+   "place": 113260007,
+   "name_ja": "川角の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moroyama-town",
+     "url": "https://www.town.moroyama.saitama.jp/material/files/group/31/sisismai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "moroyama-town",
+     "url": "https://www.town.moroyama.saitama.jp/material/files/group/3/zenpe-ji.pdf",
      "checked_on": "2026-12-26"
     }
    ]

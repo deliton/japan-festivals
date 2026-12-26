@@ -271,6 +271,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q134887023"
+  },
+  {
+   "id": 112390020,
+   "registry": null,
+   "name_ja": "泉町桜堤公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": "泉町",
+   "town_en": "Izumicho",
+   "lat": 35.96313,
+   "lon": 139.389552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112390021,
+   "registry": null,
+   "name_ja": "坂戸駅北口ロータリー・坂戸市文化会館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112390022,
+   "registry": null,
+   "name_ja": "永源寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": "仲町",
+   "town_en": "Nakacho",
+   "lat": 35.963406,
+   "lon": 139.395084,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -910,6 +961,52 @@
    ]
   },
   {
+   "id": 112390016,
+   "place": 112390020,
+   "name_ja": "坂戸竹灯の夕べ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10517.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10559.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 112390018,
    "place": 112390014,
    "name_ja": "坂戸よさこい",
@@ -956,6 +1053,108 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/坂戸よさこい",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112390019,
+   "place": 112390021,
+   "name_ja": "坂戸のまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/sakado-no-matsuri/45763.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10559.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112390020,
+   "place": 112390022,
+   "name_ja": "だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/65.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10559.html",
      "checked_on": "2026-12-26"
     }
    ]

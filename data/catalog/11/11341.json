@@ -50,6 +50,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q67200466"
+  },
+  {
+   "id": 113410005,
+   "registry": null,
+   "name_ja": "月輪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11341",
+   "address_ja": null,
+   "town_ja": "大字月輪",
+   "town_en": null,
+   "lat": 36.047249,
+   "lon": 139.373306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886214"
   }
  ],
  "events": [
@@ -90,6 +107,47 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113410002,
+   "place": 113410005,
+   "name_ja": "月輪獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/172/",
      "checked_on": "2026-12-26"
     }
    ]

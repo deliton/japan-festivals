@@ -86,6 +86,23 @@
    "wikidata": null
   },
   {
+   "id": 112010006,
+   "registry": null,
+   "name_ja": "尾崎神社",
+   "name_reading": "おざきじんじゃ",
+   "name_en": "Ozaki Shrine",
+   "kind": "shrine",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.915386,
+   "lon": 139.413803,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887323"
+  },
+  {
    "id": 112010007,
    "registry": null,
    "name_ja": "南田島氷川神社",
@@ -373,6 +390,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112010024,
+   "registry": null,
+   "name_ja": "妙昌寺",
+   "name_reading": "みょうしょうじ",
+   "name_en": "Myōshō-ji Temple",
+   "kind": "temple",
+   "municipality": "11201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.920083,
+   "lon": 139.476528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134736863"
   },
   {
    "id": 112010025,
@@ -713,6 +747,47 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112010007,
+   "place": 112010006,
+   "name_ja": "芳地戸のふせぎ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1676,6 +1751,47 @@
      "end": "2027-12-03",
      "month": 12,
      "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawagoe-city",
+     "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112010031,
+   "place": 112010024,
+   "name_ja": "ほうろく灸",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"

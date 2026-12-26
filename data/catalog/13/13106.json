@@ -375,6 +375,23 @@
    "wikidata": null
   },
   {
+   "id": 131060024,
+   "registry": null,
+   "name_ja": "浄名院",
+   "name_reading": null,
+   "name_en": "Jōmyō Temple",
+   "kind": "temple",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "上野桜木二丁目",
+   "town_en": "Uenosakuragi 2",
+   "lat": 35.722417,
+   "lon": 139.773278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106836714"
+  },
+  {
    "id": 131060025,
    "registry": null,
    "name_ja": "不忍池辯天堂",
@@ -2641,6 +2658,67 @@
     {
      "source": "taito-city",
      "url": "https://www.city.taito.lg.jp/bunka_kanko/anzentaisaku/keikaku/nenchuugyouji/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060044,
+   "place": 131060024,
+   "name_ja": "浄名院 へちま供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "へちま供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-25",
+     "end": "2026-09-25",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://www.city.taito.lg.jp/event/kanko/hethimakuyou.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://www.city.taito.lg.jp/bunka_kanko/anzentaisaku/keikaku/nenchuugyouji/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浄名院_(台東区)",
      "checked_on": "2026-12-25"
     }
    ]

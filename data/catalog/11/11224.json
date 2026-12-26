@@ -35,6 +35,23 @@
    "wikidata": null
   },
   {
+   "id": 112240004,
+   "registry": null,
+   "name_ja": "下戸田氷川神社",
+   "name_reading": null,
+   "name_en": "Hikawa Shrine (Toda)",
+   "kind": "shrine",
+   "municipality": "11224",
+   "address_ja": null,
+   "town_ja": "中町一丁目",
+   "town_en": "Nakacho 1",
+   "lat": 35.812083,
+   "lon": 139.690528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117864756"
+  },
+  {
    "id": 112240005,
    "registry": null,
    "name_ja": "氷川神社",
@@ -178,6 +195,52 @@
     {
      "source": "toda-city",
      "url": "https://www.city.toda.saitama.jp/koho-toda/260501/tokusyu01.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112240003,
+   "place": 112240004,
+   "name_ja": "下戸田ささら獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/299/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川社_(戸田市中町)",
      "checked_on": "2026-12-26"
     }
    ]

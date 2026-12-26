@@ -27,6 +27,7 @@
   "source": "akita-fan",
   "events": [
    53610001,
+   53610002,
    53610003
   ],
   "kind": "tourism_association",
@@ -61,6 +62,19 @@
  },
  {
   "id": "05361-006",
+  "url": "https://www.town.gojome.akita.jp/kanko/kankousupotto/gojoumematinoibento/2561",
+  "source": "gojome-town",
+  "events": [
+   53610002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.town.gojome.akita.jp/kanko/kankousupotto/gojoumematinoibento/2561",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05361-007",
   "url": "https://www.town.gojome.akita.jp/kanko/kankousupotto/gojoumematinoibento/2563",
   "source": "gojome-town",
   "events": [

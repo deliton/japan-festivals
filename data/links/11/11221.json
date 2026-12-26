@@ -53,6 +53,32 @@
  },
  {
   "id": "11221-005",
+  "url": "https://www.city.soka.saitama.jp/cont/s1410/010/010/010/asagao.html",
+  "source": "soka-city",
+  "events": [
+   112210007
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11221-006",
+  "url": "https://www.city.soka.saitama.jp/cont/s1410/010/040/035/PAGE000000000000060787.html",
+  "source": "soka-city",
+  "events": [
+   112210007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11221-007",
   "url": "https://www.city.soka.saitama.jp/cont/s1410/010/040/060/PAGE000000000000085378.html",
   "source": "soka-city",
   "events": [
@@ -65,7 +91,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11221-006",
+  "id": "11221-008",
   "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
   "source": "soka-city",
   "events": [
@@ -73,7 +99,8 @@
    112210002,
    112210003,
    112210004,
-   112210006
+   112210006,
+   112210007
   ],
   "kind": "city_events",
   "dates": "year",

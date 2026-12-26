@@ -237,6 +237,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 22050016,
+   "registry": null,
+   "name_ja": "津軽三味線会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "金木町",
+   "town_en": "Kanagicho",
+   "lat": 40.920577,
+   "lon": 140.551904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -432,6 +449,62 @@
     {
      "source": "aomori-prefecture",
      "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050004,
+   "place": 22050016,
+   "name_ja": "仁太坊まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8951.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_4_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/2026-0824-1607-771.html",
      "checked_on": "2026-12-25"
     }
    ]

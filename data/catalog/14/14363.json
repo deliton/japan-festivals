@@ -135,6 +135,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 143630010,
+   "registry": null,
+   "name_ja": "寄ロウバイ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14363",
+   "address_ja": null,
+   "town_ja": "寄",
+   "town_en": "Yadoriki",
+   "lat": 35.405665,
+   "lon": 139.124082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143630011,
+   "registry": null,
+   "name_ja": "寄自然休養村管理センター広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14363",
+   "address_ja": null,
+   "town_ja": "寄",
+   "town_en": "Yadoriki",
+   "lat": 35.405665,
+   "lon": 139.124082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -279,6 +313,57 @@
     {
      "source": "matsuda-town",
      "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143630005,
+   "place": 143630010,
+   "name_ja": "寄ロウバイまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-16",
+     "end": "2027-02-14",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuda-town",
+     "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/event/list?areaIds=34",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuda-town",
+     "url": "https://town.matsuda.kanagawa.jp/site/roubai10/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -443,6 +528,62 @@
     {
      "source": "matsuda-town",
      "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143630011,
+   "place": 143630011,
+   "name_ja": "若葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-05",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "matsuda-town",
+     "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "matsuda-town",
+     "url": "https://town.matsuda.kanagawa.jp/site/wakaba-fes/",
      "checked_on": "2026-12-25"
     }
    ]

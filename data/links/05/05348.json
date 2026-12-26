@@ -1,6 +1,19 @@
 [
  {
   "id": "05348-001",
+  "url": "http://sand-mitane.com/",
+  "source": "other",
+  "events": [
+   53480001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05348-002",
   "url": "https://akita-fun.jp/events",
   "source": "akita-fan",
   "events": [],
@@ -11,7 +24,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05348-002",
+  "id": "05348-003",
   "url": "https://akita-fun.jp/featured_contents/festival",
   "source": "akita-fan",
   "events": [],
@@ -22,10 +35,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05348-003",
+  "id": "05348-004",
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
+   53480001,
    53480003
   ],
   "kind": "tourism_association",
@@ -35,7 +49,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05348-004",
+  "id": "05348-005",
+  "url": "https://akita-fun.jp/spots/104",
+  "source": "akita-fan",
+  "events": [
+   53480001
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05348-006",
   "url": "https://mitanekanko.com/",
   "source": "other",
   "events": [
@@ -48,7 +75,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05348-005",
+  "id": "05348-007",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [],
@@ -59,7 +86,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05348-006",
+  "id": "05348-008",
   "url": "https://www.town.mitane.akita.jp/event/3739.html",
   "source": "mitane-town",
   "events": [
@@ -72,10 +99,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05348-007",
+  "id": "05348-009",
   "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/shokokankokoryuka/2/306.html",
   "source": "mitane-town",
   "events": [
+   53480001,
    53480003,
    53480004,
    53480005

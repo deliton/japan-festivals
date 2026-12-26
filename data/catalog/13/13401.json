@@ -101,6 +101,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 134010008,
+   "registry": null,
+   "name_ja": "天草倉庫前（三根）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -150,7 +167,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/events",
      "checked_on": "2026-12-25"
     },
@@ -201,12 +218,12 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/events",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/",
      "checked_on": "2026-12-25"
     }
@@ -252,12 +269,12 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/events",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/",
      "checked_on": "2026-12-25"
     }
@@ -349,7 +366,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/events",
      "checked_on": "2026-12-25"
     }
@@ -390,8 +407,54 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010007,
+   "place": 134010008,
+   "name_ja": "八丈祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hachijo-tourism",
+     "url": "https://www.hachijo.gr.jp/events",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hachijo-tourism",
+     "url": "https://www.hachijo.gr.jp/blogs/hachijosai2024/",
      "checked_on": "2026-12-25"
     }
    ]

@@ -407,9 +407,72 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112070032,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "荒川贄川",
+   "town_en": "Arakawa Niegawa",
+   "lat": 35.971759,
+   "lon": 138.97917,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 112070001,
+   "place": 112070032,
+   "name_ja": "日向の獅子舞（ささら獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_festival/1241/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/festival/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112070002,
    "place": 112070020,

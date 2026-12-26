@@ -16,9 +16,67 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112160003,
+   "registry": null,
+   "name_ja": "桑崎三神社",
+   "name_reading": "くわさきさんじんじゃ",
+   "name_en": "Kuwasakisan Shrine",
+   "kind": "shrine",
+   "municipality": "11216",
+   "address_ja": null,
+   "town_ja": "大字桑崎",
+   "town_en": null,
+   "lat": 36.176833,
+   "lon": 139.511722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q128866696"
   }
  ],
  "events": [
+  {
+   "id": 112160001,
+   "place": 112160003,
+   "name_ja": "桑崎の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/183/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112160002,
    "place": 112160002,

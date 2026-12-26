@@ -50,9 +50,72 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q18457919"
+  },
+  {
+   "id": 132270005,
+   "registry": null,
+   "name_ja": "羽村市農産物直売所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "羽加美一丁目",
+   "town_en": "Hanekami 1",
+   "lat": 35.769523,
+   "lon": 139.305561,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 132270001,
+   "place": 132270005,
+   "name_ja": "活力市・だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev116/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 132270002,
    "place": 132270002,

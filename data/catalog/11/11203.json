@@ -135,6 +135,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112030010,
+   "registry": null,
+   "name_ja": "安行藤八",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "大字安行藤八",
+   "town_en": null,
+   "lat": 35.856693,
+   "lon": 139.761011,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112030011,
+   "registry": null,
+   "name_ja": "安行原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "大字安行原",
+   "town_en": null,
+   "lat": 35.841611,
+   "lon": 139.767781,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -175,6 +209,93 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030002,
+   "place": 112030010,
+   "name_ja": "安行藤八の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:6:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/393/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030003,
+   "place": 112030011,
+   "name_ja": "安行原の蛇造り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "蛇造り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-24",
+     "end": "2027-05-24",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/366/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kawaguchi-city",
+     "url": "https://www.city.kawaguchi.lg.jp/material/files/group/3/26724137.pdf",
      "checked_on": "2026-12-26"
     }
    ]

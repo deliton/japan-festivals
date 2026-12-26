@@ -220,6 +220,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 142120017,
+   "registry": null,
+   "name_ja": "厚木市七沢1210付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14212",
+   "address_ja": null,
+   "town_ja": "七沢",
+   "town_en": "Nanasawa",
+   "lat": 35.448962,
+   "lon": 139.266011,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -766,6 +783,52 @@
      "start": "2027-11-03",
      "end": "2027-11-03",
      "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "atsugi-tourism",
+     "url": "https://www.atsugi-kankou.jp/soshiki/atsugi-ta/event-schedule2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "atsugi-tourism",
+     "url": "https://www.atsugi-kankou.jp/soshiki/atsugi-ta/event-schedule2025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142120014,
+   "place": 142120017,
+   "name_ja": "六夜祭・だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:26",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-26",
+     "end": "2027-01-26",
+     "month": 1,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,

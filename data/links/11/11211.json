@@ -15,6 +15,32 @@
  },
  {
   "id": "11211-002",
+  "url": "https://www.city.honjo.lg.jp/material/files/group/1/mayor_teirei_r0512-05.pdf",
+  "source": "honjo-city",
+  "events": [
+   112110025
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11211-003",
+  "url": "https://www.city.honjo.lg.jp/material/files/group/1/mayor_teirei_r0806.pdf",
+  "source": "honjo-city",
+  "events": [
+   112110021
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11211-004",
   "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/news/15048.html",
   "source": "honjo-city",
   "events": [
@@ -27,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-003",
+  "id": "11211-005",
   "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/tantoujouhou/1375758066578.html",
   "source": "honjo-city",
   "events": [
@@ -43,7 +69,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11211-004",
+  "id": "11211-006",
   "url": "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/kankou/gyoji/1429.html",
   "source": "other",
   "events": [
@@ -56,9 +82,9 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11211-005",
+  "id": "11211-007",
   "url": "https://www.honjo-kanko.jp/event/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110005,
    112110008,
@@ -73,8 +99,11 @@
    112110017,
    112110018,
    112110019,
+   112110021,
    112110022,
+   112110023,
    112110024,
+   112110025,
    112110026
   ],
   "kind": "tourism_association",
@@ -84,9 +113,9 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11211-006",
+  "id": "11211-008",
   "url": "https://www.honjo-kanko.jp/event/afuritenjinjareitaiasai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110022
   ],
@@ -97,9 +126,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-007",
+  "id": "11211-009",
   "url": "https://www.honjo-kanko.jp/event/daisho-innarita-sanfudosontaisai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110013
   ],
@@ -110,9 +139,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-008",
+  "id": "11211-010",
   "url": "https://www.honjo-kanko.jp/event/fukanreijoshunkitaisai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110014
   ],
@@ -123,9 +152,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-009",
+  "id": "11211-011",
   "url": "https://www.honjo-kanko.jp/event/fukanreijoshuukitaisai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110015
   ],
@@ -136,9 +165,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-010",
+  "id": "11211-012",
   "url": "https://www.honjo-kanko.jp/event/ganzandaishitaisai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110024
   ],
@@ -149,9 +178,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-011",
+  "id": "11211-013",
   "url": "https://www.honjo-kanko.jp/event/hachimanjinjaharumatsuri-uekiichi/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110026
   ],
@@ -162,9 +191,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-012",
+  "id": "11211-014",
   "url": "https://www.honjo-kanko.jp/event/hiedashrineharu-maturi/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110011
   ],
@@ -175,9 +204,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-013",
+  "id": "11211-015",
   "url": "https://www.honjo-kanko.jp/event/hiejinjaakimatsuri-kitabayashishishimai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110009
   ],
@@ -188,9 +217,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-014",
+  "id": "11211-016",
   "url": "https://www.honjo-kanko.jp/event/honjogionmatsuri/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110002
   ],
@@ -201,9 +230,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-015",
+  "id": "11211-017",
   "url": "https://www.honjo-kanko.jp/event/isogamijinjareitaisai-odakaguramai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110018
   ],
@@ -214,9 +243,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-016",
+  "id": "11211-018",
   "url": "https://www.honjo-kanko.jp/event/kodamasenbonzakuramatsuri/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110006
   ],
@@ -227,9 +256,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-017",
+  "id": "11211-019",
+  "url": "https://www.honjo-kanko.jp/event/kokuzosonreisaidharma-ichi/",
+  "source": "honjo-tourism",
+  "events": [
+   112110023
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.honjo-kanko.jp/event/kokuzosonreisaidharma-ichi/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11211-020",
   "url": "https://www.honjo-kanko.jp/event/mt-ontake-sanharu-maturihi-watari/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110019
   ],
@@ -240,9 +282,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-018",
+  "id": "11211-021",
+  "url": "https://www.honjo-kanko.jp/event/mt-takao-sandharma-ichi/",
+  "source": "honjo-tourism",
+  "events": [
+   112110025
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.honjo-kanko.jp/event/mt-takao-sandharma-ichi/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11211-022",
   "url": "https://www.honjo-kanko.jp/event/nihonshrineharu-maturi/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110010
   ],
@@ -253,9 +308,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-019",
+  "id": "11211-023",
+  "url": "https://www.honjo-kanko.jp/event/osugatanagashi/",
+  "source": "honjo-tourism",
+  "events": [
+   112110021
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.honjo-kanko.jp/event/osugatanagashi/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11211-024",
   "url": "https://www.honjo-kanko.jp/event/saitaijinjyareitaisai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110016
   ],
@@ -266,9 +334,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-020",
+  "id": "11211-025",
   "url": "https://www.honjo-kanko.jp/event/sekijinjinjaaki-matsurikodairashishi-mai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110008
   ],
@@ -279,9 +347,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-021",
+  "id": "11211-026",
   "url": "https://www.honjo-kanko.jp/event/shiroyamainarijinjareitaisai/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110012
   ],
@@ -292,9 +360,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-022",
+  "id": "11211-027",
   "url": "https://www.honjo-kanko.jp/event/wakaizumikoensakuramatsuri/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110017
   ],
@@ -305,9 +373,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-023",
+  "id": "11211-028",
+  "url": "https://www.honjo-kanko.jp/news/20200114_3121.html",
+  "source": "honjo-tourism",
+  "events": [
+   112110023
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11211-029",
   "url": "https://www.honjo-kanko.jp/topics/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110006,
    112110007
@@ -319,9 +400,9 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11211-024",
+  "id": "11211-030",
   "url": "https://www.honjo-kanko.jp/topics/none/20260914_10631/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110007
   ],
@@ -332,9 +413,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11211-025",
+  "id": "11211-031",
   "url": "https://www.honjo-kanko.jp/topics/none/20261225_10863/",
-  "source": "other",
+  "source": "honjo-tourism",
   "events": [
    112110006
   ],
@@ -345,7 +426,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11211-026",
+  "id": "11211-032",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -358,7 +439,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11211-027",
+  "id": "11211-033",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],

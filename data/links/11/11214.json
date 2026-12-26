@@ -12,6 +12,32 @@
  },
  {
   "id": "11214-002",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/232/",
+  "source": "saitama-prefecture",
+  "events": [
+   112140014
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-003",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/403/",
+  "source": "saitama-prefecture",
+  "events": [
+   112140013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-004",
   "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -29,7 +55,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11214-003",
+  "id": "11214-005",
   "url": "https://ja.wikipedia.org/wiki/観音院_(春日部市)",
   "source": "wikipedia",
   "events": [
@@ -42,7 +68,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11214-004",
+  "id": "11214-006",
+  "url": "https://ja.wikipedia.org/wiki/赤沼神社",
+  "source": "wikipedia",
+  "events": [
+   112140014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/赤沼神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11214-007",
   "url": "https://ja.wikipedia.org/wiki/香取神社_(春日部市米島)",
   "source": "wikipedia",
   "events": [
@@ -55,14 +94,16 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11214-005",
+  "id": "11214-008",
   "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
   "source": "kasukabe-city",
   "events": [
    112140001,
    112140002,
    112140003,
-   112140005
+   112140004,
+   112140005,
+   112140006
   ],
   "kind": "city_events",
   "dates": "rule",
@@ -71,7 +112,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11214-006",
+  "id": "11214-009",
   "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/kankoshinkoka/gyomuannai/1/1/3940.html",
   "source": "kasukabe-city",
   "events": [
@@ -84,7 +125,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11214-007",
+  "id": "11214-010",
   "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/shiminsankasuishinka/eventjoho/32193.html",
   "source": "kasukabe-city",
   "events": [
@@ -97,7 +138,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11214-008",
+  "id": "11214-011",
   "url": "https://www.city.kasukabe.lg.jp/sumiyosa_miryoku/kanko/kasukabedemiru_asobu/16564.html",
   "source": "kasukabe-city",
   "events": [
@@ -110,7 +151,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11214-009",
+  "id": "11214-012",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -124,7 +165,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11214-010",
+  "id": "11214-013",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -132,6 +173,22 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11214-014",
+  "url": "https://www.visit-kasukabe.jp/calendar.html",
+  "source": "kasukabe-tourism",
+  "events": [
+   112140004,
+   112140006,
+   112140013,
+   112140014
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-26"
  }
 ]

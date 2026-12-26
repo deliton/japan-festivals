@@ -12,6 +12,19 @@
  },
  {
   "id": "11224-002",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/299/",
+  "source": "saitama-prefecture",
+  "events": [
+   112240003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11224-003",
   "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -22,7 +35,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11224-003",
+  "id": "11224-004",
   "url": "https://ja.wikipedia.org/wiki/妙顕寺_(戸田市)",
   "source": "wikipedia",
   "events": [
@@ -35,7 +48,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11224-004",
+  "id": "11224-005",
   "url": "https://ja.wikipedia.org/wiki/戸田橋花火大会",
   "source": "wikipedia",
   "events": [
@@ -48,7 +61,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11224-005",
+  "id": "11224-006",
+  "url": "https://ja.wikipedia.org/wiki/氷川社_(戸田市中町)",
+  "source": "wikipedia",
+  "events": [
+   112240003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/氷川社_(戸田市中町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11224-007",
   "url": "https://ja.wikipedia.org/wiki/氷川神社_(戸田市上戸田)",
   "source": "wikipedia",
   "events": [
@@ -61,7 +87,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11224-006",
+  "id": "11224-008",
   "url": "https://www.city.toda.saitama.jp/koho-toda/260501/tokusyu01.html",
   "source": "toda-city",
   "events": [
@@ -74,7 +100,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11224-007",
+  "id": "11224-009",
   "url": "https://www.city.toda.saitama.jp/site/press/hisyo-press2026-60thkinenhanabi.html",
   "source": "toda-city",
   "events": [
@@ -87,7 +113,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11224-008",
+  "id": "11224-010",
   "url": "https://www.todabashi-hanabi.jp/",
   "source": "todabashi-fireworks",
   "events": [

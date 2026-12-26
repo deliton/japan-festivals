@@ -25,6 +25,32 @@
  },
  {
   "id": "11326-003",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/239/",
+  "source": "saitama-prefecture",
+  "events": [
+   113260002
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11326-004",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/240/",
+  "source": "saitama-prefecture",
+  "events": [
+   113260003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11326-005",
   "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -35,7 +61,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11326-004",
+  "id": "11326-006",
   "url": "https://ja.wikipedia.org/wiki/出雲伊波比神社",
   "source": "wikipedia",
   "events": [
@@ -48,7 +74,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11326-005",
+  "id": "11326-007",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -61,7 +87,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11326-006",
+  "id": "11326-008",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -72,10 +98,28 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11326-007",
+  "id": "11326-009",
+  "url": "https://www.town.moroyama.saitama.jp/material/files/group/3/zenpe-ji.pdf",
+  "source": "moroyama-town",
+  "events": [
+   113260003,
+   113260004,
+   113260005
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11326-010",
   "url": "https://www.town.moroyama.saitama.jp/material/files/group/31/sisismai.pdf",
   "source": "moroyama-town",
-  "events": [],
+  "events": [
+   113260004,
+   113260005
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
@@ -83,7 +127,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11326-008",
+  "id": "11326-011",
   "url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/rekishiminzokushiryokan/1218/16/2823.html",
   "source": "moroyama-town",
   "events": [

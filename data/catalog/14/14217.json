@@ -118,6 +118,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q116782734"
+  },
+  {
+   "id": 142170010,
+   "registry": null,
+   "name_ja": "JAかながわ西湘 福沢総合選果場の下",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142170011,
+   "registry": null,
+   "name_ja": "大雄町・内山地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": "大雄町",
+   "town_en": "Daiyucho",
+   "lat": 35.306475,
+   "lon": 139.079271,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142170012,
+   "registry": null,
+   "name_ja": "千津島 酔芙蓉農道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": "千津島",
+   "town_en": "Senzushima",
+   "lat": 35.338413,
+   "lon": 139.108653,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -169,6 +220,144 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170002,
+   "place": 142170010,
+   "name_ja": "一の堰ハラネ桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/kankou/flower/p06541.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170004,
+   "place": 142170011,
+   "name_ja": "ざる菊まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/kankou/flower/p08975.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170005,
+   "place": 142170012,
+   "name_ja": "酔芙蓉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/kankou/flower/p08975.html",
      "checked_on": "2026-12-25"
     }
    ]

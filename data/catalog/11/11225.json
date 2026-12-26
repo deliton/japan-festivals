@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 112250003,
+   "registry": null,
+   "name_ja": "円照寺",
+   "name_reading": null,
+   "name_en": "Enshou Temple",
+   "kind": "temple",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "大字野田",
+   "town_en": null,
+   "lat": 35.839583,
+   "lon": 139.346528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q112939013"
+  },
+  {
    "id": 112250005,
    "registry": null,
    "name_ja": "入間市産業文化センター周辺",
@@ -101,6 +118,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q60986714"
+  },
+  {
+   "id": 112250010,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine (Iruma)",
+   "kind": "shrine",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "大字上谷ケ貫",
+   "town_en": null,
+   "lat": 35.82004,
+   "lon": 139.342142,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106504913"
   }
  ],
  "events": [
@@ -233,6 +267,88 @@
     {
      "source": "iruma-city",
      "url": "https://www.city.iruma.saitama.jp/soshiki/hisho-kouhou/14135.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250004,
+   "place": 112250003,
+   "name_ja": "円照寺 弁財天大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "弁財天大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iruma-tourism",
+     "url": "https://iruma-kanko.jp/event_information/%E5%86%86%E7%85%A7%E5%AF%BA%E5%BC%81%E8%B2%A1%E5%A4%A9%E5%A4%A7%E7%A5%AD/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250005,
+   "place": 112250010,
+   "name_ja": "上谷ヶ貫の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iruma-tourism",
+     "url": "https://iruma-kanko.jp/event_information/%E4%B8%8A%E8%B0%B7%E3%83%B6%E8%B2%AB%E3%81%AE%E7%8D%85%E5%AD%90%E8%88%9E/",
      "checked_on": "2026-12-26"
     }
    ]

@@ -1755,6 +1755,52 @@
      "checked_on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": 142140035,
+   "place": 142140013,
+   "name_ja": "大山寺 星まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "星まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:21:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-21",
+     "end": "2027-12-22",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oyama-dera",
+     "url": "https://oyamadera.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

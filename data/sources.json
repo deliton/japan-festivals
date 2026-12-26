@@ -771,5 +771,7 @@
   "yokosuka-tourism": {"match": "cocoyoko.net", "name_ja": "横須賀市観光情報サイト「ここはヨコスカ」", "name_en": "Yokosuka tourism site", "terms": "unstated", "use": "facts_only", "attribution": null},
   "oyama-dera": {"official": true, "match": "oyamadera.jp", "name_ja": "雨降山 大山寺", "name_en": "Oyamadera Temple", "terms": "unstated", "use": "facts_only", "attribution": null},
   "nara-prefecture-archive": {"match": "pref.nara.jp", "name_ja": "奈良県ホームページ（旧）", "name_en": "Nara Prefecture website, former address", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "gifu-city": {"official": true, "match": "city.gifu.lg.jp", "name_ja": "岐阜市ホームページ", "name_en": "City of Gifu website", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "kasamatsu-town": {"official": true, "match": "town.kasamatsu.gifu.jp", "name_ja": "笠松町ホームページ", "name_en": "Town of Kasamatsu website", "terms": "unstated", "use": "facts_only", "attribution": null},
   "other": {"match": "", "name_ja": "その他のウェブページ", "name_en": "Other web page", "terms": "unstated", "use": "facts_only", "attribution": null}
 }

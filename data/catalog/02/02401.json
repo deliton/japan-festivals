@@ -189,23 +189,28 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "danjiri",
-   "rule": "WD:8:4:5:-2:1",
+   "rule": "WD:8:4:6:-3:0",
    "every_years": 1,
    "basis": "past_dates",
    "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-08-26",
-     "end": "2027-08-29",
+     "start": "2027-08-19",
+     "end": "2027-08-22",
      "month": 8,
      "state": "uncertain",
-     "alternative_start": "2027-08-19",
-     "alternative_end": "2027-08-22",
+     "alternative_start": "2027-08-26",
+     "alternative_end": "2027-08-29",
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-22",
+     "state": "held"
+    },
     {
      "year": 2025,
      "day": "2025-08-21",
@@ -236,6 +241,11 @@
     {
      "source": "aomori-prefecture",
      "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "noheji-town",
+     "url": "https://www.town.noheji.aomori.jp/life/news/t",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1627,20 +1627,20 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "fire",
-   "rule": "NS:1:15",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "registry",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-17",
-     "end": "2027-01-17",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -1679,11 +1679,16 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
    "sources": [
+    {
+     "source": "akashi-tourism",
+     "url": "https://www.yokoso-akashi.jp/event/601",
+     "checked_on": "2026-12-26"
+    },
     {
      "source": "iwanee",
      "url": "http://www5a.biglobe.ne.jp/~iwanee/hyogo-akashi.htm",

@@ -3549,20 +3549,20 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "fire",
-   "rule": "F:1:28:1",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-28",
-     "end": "2027-01-28",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],

@@ -1,6 +1,19 @@
 [
  {
   "id": "40214-001",
+  "url": "https://buzen-kk.jp/spot/%E6%B1%82%E8%8F%A9%E6%8F%90%E5%B1%B1%E3%81%AE%E3%81%8A%E7%94%B0%E6%A4%8D%E7%A5%AD/",
+  "source": "buzen-tourism",
+  "events": [
+   402140006
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40214-002",
   "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B1%8B%E7%A5%87%E5%9C%92",
   "source": "wikipedia",
   "events": [
@@ -13,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-002",
+  "id": "40214-003",
   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AF%8C%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -28,7 +41,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-003",
+  "id": "40214-004",
   "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
   "source": "kitakyushu-area",
   "events": [],
@@ -39,7 +52,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-004",
+  "id": "40214-005",
   "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
   "source": "kitakyushu-area",
   "events": [
@@ -52,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-005",
+  "id": "40214-006",
   "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
   "source": "buzen-city",
   "events": [
@@ -69,7 +82,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-006",
+  "id": "40214-007",
   "url": "https://www.city.buzen.lg.jp/bunka/keichikukagura2026.html",
   "source": "buzen-city",
   "events": [
@@ -86,7 +99,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-007",
+  "id": "40214-008",
+  "url": "https://www.city.buzen.lg.jp/event/otauesai.html",
+  "source": "buzen-city",
+  "events": [
+   402140006
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.buzen.lg.jp/event/otauesai.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40214-009",
   "url": "https://www.city.buzen.lg.jp/kanko/event/yearevent.html",
   "source": "buzen-city",
   "events": [],
@@ -97,7 +123,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-008",
+  "id": "40214-010",
   "url": "https://www.crossroadfukuoka.jp/event/10418",
   "source": "crossroad-fukuoka",
   "events": [
@@ -110,7 +136,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-009",
+  "id": "40214-011",
   "url": "https://www.crossroadfukuoka.jp/event/10420",
   "source": "crossroad-fukuoka",
   "events": [
@@ -123,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-010",
+  "id": "40214-012",
   "url": "https://www.crossroadfukuoka.jp/event/10488",
   "source": "crossroad-fukuoka",
   "events": [
@@ -136,7 +162,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-011",
+  "id": "40214-013",
   "url": "https://www.crossroadfukuoka.jp/event/11733",
   "source": "crossroad-fukuoka",
   "events": [
@@ -149,7 +175,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-012",
+  "id": "40214-014",
   "url": "https://www.crossroadfukuoka.jp/event/11738",
   "source": "crossroad-fukuoka",
   "events": [
@@ -162,7 +188,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-013",
+  "id": "40214-015",
   "url": "https://www.crossroadfukuoka.jp/event/11763",
   "source": "crossroad-fukuoka",
   "events": [
@@ -175,7 +201,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-014",
+  "id": "40214-016",
   "url": "https://www.crossroadfukuoka.jp/event/13610",
   "source": "crossroad-fukuoka",
   "events": [
@@ -188,7 +214,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-015",
+  "id": "40214-017",
   "url": "https://www.crossroadfukuoka.jp/feature/april",
   "source": "crossroad-fukuoka",
   "events": [
@@ -201,7 +227,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-016",
+  "id": "40214-018",
   "url": "https://www.crossroadfukuoka.jp/feature/june",
   "source": "crossroad-fukuoka",
   "events": [
@@ -214,7 +240,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-017",
+  "id": "40214-019",
   "url": "https://www.crossroadfukuoka.jp/feature/may",
   "source": "crossroad-fukuoka",
   "events": [
@@ -228,7 +254,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-018",
+  "id": "40214-020",
   "url": "https://www.crossroadfukuoka.jp/feature/november",
   "source": "crossroad-fukuoka",
   "events": [
@@ -241,7 +267,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-019",
+  "id": "40214-021",
   "url": "https://www.crossroadfukuoka.jp/theme/yamagasa",
   "source": "crossroad-fukuoka",
   "events": [
@@ -255,7 +281,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-020",
+  "id": "40214-022",
   "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=20",
   "source": "fukuoka-bunkazai",
   "events": [
@@ -268,7 +294,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-021",
+  "id": "40214-023",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -279,7 +305,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-022",
+  "id": "40214-024",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
@@ -293,7 +319,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-023",
+  "id": "40214-025",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
@@ -306,7 +332,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-024",
+  "id": "40214-026",
   "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2024_kagura_sukejyu-ru.pdf",
   "source": "miyako-town",
   "events": [
@@ -359,7 +385,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-025",
+  "id": "40214-027",
   "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2025_kagura_sukejyu-ru_akiikou.pdf",
   "source": "miyako-town",
   "events": [
@@ -420,7 +446,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-026",
+  "id": "40214-028",
   "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_hounokagurakagura_sukejyu-ru_2aki.pdf",
   "source": "miyako-town",
   "events": [
@@ -459,7 +485,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-027",
+  "id": "40214-029",
   "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/miyakochounai-hozonkai-hounounittei.html",
   "source": "miyako-town",
   "events": [],
@@ -470,7 +496,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40214-028",
+  "id": "40214-030",
   "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
   "source": "yoshitomi-town",
   "events": [

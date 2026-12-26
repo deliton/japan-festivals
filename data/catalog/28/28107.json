@@ -363,7 +363,7 @@
    "motif": "kagura",
    "rule": "F:1:14:1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -374,11 +374,16 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kobe-city",
+     "url": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/syokaitorikumi/midokoro/minzoku.html",
+     "checked_on": "2026-12-26"
+    },
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301188.html",

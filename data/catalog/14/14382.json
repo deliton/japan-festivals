@@ -1668,15 +1668,15 @@
    "motif": "fireworks",
    "rule": "F:1:1",
    "every_years": 1,
-   "basis": "shrine",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-01",
      "end": "2027-01-01",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1687,6 +1687,11 @@
     {
      "source": "hakone-shrine",
      "url": "https://hakonejinja.or.jp/hakone/celebration.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/hakone/first_visit.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1709,15 +1714,15 @@
    "motif": "general",
    "rule": "F:1:5",
    "every_years": 1,
-   "basis": "shrine",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-05",
      "end": "2027-01-05",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1728,6 +1733,11 @@
     {
      "source": "hakone-shrine",
      "url": "https://hakonejinja.or.jp/hakone/celebration.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/common/pdf/2027/09-shinnennshosaitengyouji.pdf",
      "checked_on": "2026-12-25"
     }
    ]

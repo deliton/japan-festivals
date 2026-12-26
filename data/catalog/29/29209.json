@@ -256,7 +256,7 @@
    "motif": "general",
    "rule": "F:1:1:1",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -275,6 +275,11 @@
     {
      "source": "ikoma-city",
      "url": "https://www.city.ikoma.lg.jp/html/dm/ikoma/emaki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ikoma-taisha",
+     "url": "https://ikomataisha.or.jp/omaturi",
      "checked_on": "2026-12-25"
     }
    ]

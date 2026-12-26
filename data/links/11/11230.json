@@ -59,5 +59,31 @@
   "newest_year": null,
   "index": "https://www.city.niiza.lg.jp/site/bunkazai/hansouboutaisai.html",
   "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11230-006",
+  "url": "https://www.city.niiza.lg.jp/site/sityouaisatu/mayorcolumn20250914.html",
+  "source": "niiza-city",
+  "events": [
+   112300003
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11230-007",
+  "url": "https://www.city.niiza.lg.jp/soshiki/18/niibasu-unnkoumaturi.html",
+  "source": "niiza-city",
+  "events": [
+   112300003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
  }
 ]

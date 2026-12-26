@@ -356,6 +356,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q134887002"
+  },
+  {
+   "id": 112110026,
+   "registry": null,
+   "name_ja": "若泉第一公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "若泉二丁目",
+   "town_en": "Wakaizumi 2",
+   "lat": 36.246782,
+   "lon": 139.183253,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112110027,
+   "registry": null,
+   "name_ja": "虚空蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町高柳",
+   "town_en": "Kodamacho Takayanagi",
+   "lat": 36.173929,
+   "lon": 139.108248,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112110028,
+   "registry": null,
+   "name_ja": "高尾山佛母寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "千代田三丁目",
+   "town_en": "Chiyoda 3",
+   "lat": 36.24467,
+   "lon": 139.17883,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -435,7 +486,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/honjogionmatsuri/",
      "checked_on": "2026-12-26"
     },
@@ -573,7 +624,7 @@
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -614,17 +665,17 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/kodamasenbonzakuramatsuri/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/topics/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/topics/none/20261225_10863/",
      "checked_on": "2026-12-26"
     }
@@ -671,12 +722,12 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/topics/none/20260914_10631/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/topics/",
      "checked_on": "2026-12-26"
     },
@@ -722,12 +773,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/sekijinjinjaaki-matsurikodairashishi-mai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -768,12 +819,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/hiejinjaakimatsuri-kitabayashishishimai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -814,12 +865,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/nihonshrineharu-maturi/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -860,12 +911,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/hiedashrineharu-maturi/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -906,12 +957,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/shiroyamainarijinjareitaisai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -952,12 +1003,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/daisho-innarita-sanfudosontaisai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -998,12 +1049,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/fukanreijoshunkitaisai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -1044,12 +1095,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/fukanreijoshuukitaisai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -1090,12 +1141,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/saitaijinjyareitaisai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -1136,12 +1187,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/wakaizumikoensakuramatsuri/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -1182,12 +1233,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/isogamijinjareitaisai-odakaguramai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }
@@ -1228,13 +1279,74 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/mt-ontake-sanharu-maturihi-watari/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110021,
+   "place": 112110026,
+   "name_ja": "お姿流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-07-31",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/event/osugatanagashi/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-city",
+     "url": "https://www.city.honjo.lg.jp/material/files/group/1/mayor_teirei_r0806.pdf",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1274,13 +1386,64 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/afuritenjinjareitaiasai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110023,
+   "place": 112110027,
+   "name_ja": "虚空蔵尊例祭 だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭 だるま市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/event/kokuzosonreisaidharma-ichi/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/news/20200114_3121.html",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1320,13 +1483,64 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/ganzandaishitaisai/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110025,
+   "place": 112110028,
+   "name_ja": "高尾山 だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/event/mt-takao-sandharma-ichi/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-tourism",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-city",
+     "url": "https://www.city.honjo.lg.jp/material/files/group/1/mayor_teirei_r0512-05.pdf",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1366,12 +1580,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/hachimanjinjaharumatsuri-uekiichi/",
      "checked_on": "2026-12-26"
     },
     {
-     "source": "other",
+     "source": "honjo-tourism",
      "url": "https://www.honjo-kanko.jp/event/",
      "checked_on": "2026-12-26"
     }

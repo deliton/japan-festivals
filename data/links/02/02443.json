@@ -3,7 +3,9 @@
   "id": "02443-001",
   "url": "https://aomori-tourism.com/event/detail_3246.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24430003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -14,7 +16,9 @@
   "id": "02443-002",
   "url": "https://aomori-tourism.com/event/detail_4428.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24430002
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -25,7 +29,9 @@
   "id": "02443-003",
   "url": "https://aomori-tourism.com/event/detail_8572.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24430001
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2027,
@@ -45,6 +51,45 @@
  },
  {
   "id": "02443-005",
+  "url": "https://aomori-tourism.com/event/index_3_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24430001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02443-006",
+  "url": "https://aomori-tourism.com/event/index_4_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24430003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02443-007",
+  "url": "https://aomori-tourism.com/event/index_6_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24430002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02443-008",
   "url": "https://aomori-tourism.com/terms/index.html",
   "source": "aomori-tourism",
   "events": [],
@@ -55,7 +100,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02443-006",
+  "id": "02443-009",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [],
@@ -66,7 +111,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02443-007",
+  "id": "02443-010",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

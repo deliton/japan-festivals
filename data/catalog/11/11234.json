@@ -52,6 +52,23 @@
    "wikidata": null
   },
   {
+   "id": 112340005,
+   "registry": null,
+   "name_ja": "二丁目氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11234",
+   "address_ja": null,
+   "town_ja": "大字二丁目",
+   "town_en": " 2",
+   "lat": 35.821729,
+   "lon": 139.846276,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 112340008,
    "registry": null,
    "name_ja": "浅間神社・氷川神社",
@@ -245,6 +262,57 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112340005,
+   "place": 112340005,
+   "name_ja": "二丁目の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yashio-city",
+     "url": "https://www.city.yashio.lg.jp/kosodate/bunka/bunkazai/sisimai/nityome-sisimai.html",
      "checked_on": "2026-12-26"
     }
    ]

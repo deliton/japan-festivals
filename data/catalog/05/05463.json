@@ -18,6 +18,40 @@
    "wikidata": null
   },
   {
+   "id": 54630003,
+   "registry": null,
+   "name_ja": "御嶽神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05463",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 39.188419,
+   "lon": 140.361201,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 54630005,
+   "registry": null,
+   "name_ja": "元城",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05463",
+   "address_ja": null,
+   "town_ja": "西馬音内堀回",
+   "town_en": "Nishimonaihorimawari",
+   "lat": 39.188419,
+   "lon": 140.361201,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 54630006,
    "registry": null,
    "name_ja": "西馬音内盆踊り会館",
@@ -202,6 +236,93 @@
     {
      "source": "other",
      "url": "https://www.tohokukanko.jp/attractions/detail_1007358.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 54630005,
+   "place": 54630003,
+   "name_ja": "御嶽神社祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ugo-town",
+     "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=351&category_id=133",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 54630007,
+   "place": 54630005,
+   "name_ja": "元城獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:14:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ugo-town",
+     "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=364&category_id=133",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ugo-town",
+     "url": "https://www.town.ugo.lg.jp/sightseeing/index.html?category_id=133",
      "checked_on": "2026-12-25"
     }
    ]

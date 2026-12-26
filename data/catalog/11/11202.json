@@ -35,6 +35,40 @@
    "wikidata": null
   },
   {
+   "id": 112020006,
+   "registry": null,
+   "name_ja": "大我井神社",
+   "name_reading": "おおがいじんじゃ",
+   "name_en": "Ōgai Shrine",
+   "kind": "shrine",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.228622,
+   "lon": 139.37851,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886882"
+  },
+  {
+   "id": 112020008,
+   "registry": null,
+   "name_ja": "文殊寺",
+   "name_reading": null,
+   "name_en": "Monju-ji",
+   "kind": "temple",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": "野原",
+   "town_en": "Nohara",
+   "lat": 36.104222,
+   "lon": 139.362806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q113554347"
+  },
+  {
    "id": 112020010,
    "registry": null,
    "name_ja": "出来島八坂神社",
@@ -137,6 +171,23 @@
    "wikidata": "Q11545320"
   },
   {
+   "id": 112020016,
+   "registry": null,
+   "name_ja": "下恩田地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": "下恩田",
+   "town_en": "Shimonda",
+   "lat": 36.107918,
+   "lon": 139.387859,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 112020017,
    "registry": null,
    "name_ja": "星川通り周辺",
@@ -236,6 +287,57 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112020027,
+   "registry": null,
+   "name_ja": "江南総合文化会館ピピア駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": "千代",
+   "town_en": "Sendai",
+   "lat": 36.121996,
+   "lon": 139.324516,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112020028,
+   "registry": null,
+   "name_ja": "根岸家長屋門",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": "冑山",
+   "town_en": "Kabutoyama",
+   "lat": 36.079371,
+   "lon": 139.409542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112020029,
+   "registry": null,
+   "name_ja": "大里総合グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": "中曽根",
+   "town_en": "Nakazone",
+   "lat": 36.104881,
+   "lon": 139.404236,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -643,6 +745,108 @@
    ]
   },
   {
+   "id": 112020008,
+   "place": 112020027,
+   "name_ja": "こうなん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/konanmatsuri.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112020009,
+   "place": 112020006,
+   "name_ja": "大我井神社火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:8:27",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/ogaihimatsuri.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 112020010,
    "place": 112020015,
    "name_ja": "妻沼聖天山 春季大祭付祭行事",
@@ -689,6 +893,52 @@
     {
      "source": "kumagaya-city",
      "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/menumasyoudenzan/saijiki.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112020011,
+   "place": 112020016,
+   "name_ja": "下恩田ささら獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/ondanosasara.html",
      "checked_on": "2026-12-26"
     }
    ]
@@ -837,6 +1087,154 @@
     {
      "source": "kumagaya-city",
      "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/kankoguidemap.files/kumagayaguidemap2024.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112020015,
+   "place": 112020008,
+   "name_ja": "文殊寺の大縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-25",
+     "end": "2026-02-25",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/monjujienniti.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112020018,
+   "place": 112020028,
+   "name_ja": "友山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/yuuzanmaturi.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112020019,
+   "place": 112020029,
+   "name_ja": "おおさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/oosato_matsuri.html",
      "checked_on": "2026-12-26"
     }
    ]

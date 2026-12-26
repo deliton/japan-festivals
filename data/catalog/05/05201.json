@@ -271,6 +271,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52010018,
+   "registry": null,
+   "name_ja": "雄和",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "雄和新波",
+   "town_en": "Yuwa Arawa",
+   "lat": 39.530892,
+   "lon": 140.234831,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -535,6 +552,52 @@
     {
      "source": "akita-yulala",
      "url": "https://www.akita-yulala.jp/event/5000034274",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010006,
+   "place": 52010018,
+   "name_ja": "大正寺おけさまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-yulala",
+     "url": "https://www.akita-yulala.jp/festival/333",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
      "checked_on": "2026-12-25"
     }
    ]

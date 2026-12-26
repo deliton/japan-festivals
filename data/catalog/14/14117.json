@@ -101,6 +101,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141170008,
+   "registry": null,
+   "name_ja": "たまプラーザ駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14117",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.583821,
+   "lon": 139.546351,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -319,6 +336,57 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r7/r708_r711.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141170005,
+   "place": 141170008,
+   "name_ja": "たまプラーザ サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-17",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokohama-city",
+     "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
      "checked_on": "2026-12-25"
     }
    ]

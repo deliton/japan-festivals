@@ -764,6 +764,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 142010047,
+   "registry": null,
+   "name_ja": "衣笠山公園",
+   "name_reading": null,
+   "name_en": "Kinugasayama Park",
+   "kind": "venue",
+   "municipality": "14201",
+   "address_ja": null,
+   "town_ja": "小矢部四丁目",
+   "town_en": "Koyabe 4",
+   "lat": 35.250278,
+   "lon": 139.657889,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11626404"
+  },
+  {
+   "id": 142010048,
+   "registry": null,
+   "name_ja": "追浜銀座通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14201",
+   "address_ja": null,
+   "town_ja": "追浜本町一丁目",
+   "town_en": "Oppamahoncho 1",
+   "lat": 35.318692,
+   "lon": 139.626887,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142010049,
+   "registry": null,
+   "name_ja": "鴨居港海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14201",
+   "address_ja": null,
+   "town_ja": "鴨居三丁目",
+   "town_en": "Kamoi 3",
+   "lat": 35.253352,
+   "lon": 139.735467,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142010050,
+   "registry": null,
+   "name_ja": "信楽寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14201",
+   "address_ja": null,
+   "town_ja": "大津町三丁目",
+   "town_en": "Otsucho 3",
+   "lat": 35.259226,
+   "lon": 139.695045,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -828,7 +896,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -1105,7 +1173,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -1162,7 +1230,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -1333,7 +1401,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -1692,7 +1760,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/uraga-fes.html",
      "checked_on": "2026-12-25"
     }
@@ -2851,12 +2919,12 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/furusatomatsuri.html",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -2903,12 +2971,12 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/harikuyou.html",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -2955,7 +3023,7 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -3002,12 +3070,12 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/geinoutaikai.html",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
      "checked_on": "2026-12-25"
     }
@@ -3061,6 +3129,52 @@
    ]
   },
   {
+   "id": 142010050,
+   "place": 142010047,
+   "name_ja": "衣笠さくら祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/calendar/?yy=now",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/kinugasa-sakura.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 142010051,
    "place": 142010046,
    "name_ja": "塚山公園さくら祭",
@@ -3095,8 +3209,146 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/calendar/?yy=now",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142010052,
+   "place": 142010048,
+   "name_ja": "おっぱままつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/calendar/?yy=now",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/oppamafes.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142010054,
+   "place": 142010049,
+   "name_ja": "鴨居みなとまつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/calendar/?yy=now",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/kamoiminato-fes.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142010055,
+   "place": 142010050,
+   "name_ja": "おりょうさんまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/calendar/?yy=now",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/oryou-fes.html",
      "checked_on": "2026-12-25"
     }
    ]

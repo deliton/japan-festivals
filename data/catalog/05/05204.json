@@ -152,6 +152,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52040011,
+   "registry": null,
+   "name_ja": "扇田神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": "比内町扇田",
+   "town_en": "Hinaimachi Ogita",
+   "lat": 40.220853,
+   "lon": 140.591879,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -377,6 +394,47 @@
     {
      "source": "odate-city",
      "url": "https://www.city.odate.lg.jp/city/abouts/abouts3/gyoseihoukoku/p11703",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040005,
+   "place": 52040011,
+   "name_ja": "ジャジャシコ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odate-city",
+     "url": "https://www.city.odate.lg.jp/city/soshiki/hinaishinkou/p986",
      "checked_on": "2026-12-25"
     }
    ]

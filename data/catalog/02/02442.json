@@ -84,6 +84,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 24420007,
+   "registry": null,
+   "name_ja": "舘町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02442",
+   "address_ja": null,
+   "town_ja": "字舘",
+   "town_en": null,
+   "lat": 40.523368,
+   "lon": 141.298001,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -351,6 +368,52 @@
     {
      "source": "aomori-prefecture",
      "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24420008,
+   "place": 24420007,
+   "name_ja": "舘町神楽舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神楽舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gonohe-town",
+     "url": "https://www.town.gonohe.aomori.jp/kankou/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gonohe-town",
+     "url": "https://www.town.gonohe.aomori.jp/kankou/event/006.html",
      "checked_on": "2026-12-25"
     }
    ]

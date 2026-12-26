@@ -27,8 +27,21 @@
  },
  {
   "id": "13401-003",
+  "url": "https://www.hachijo.gr.jp/blogs/hachijosai2024/",
+  "source": "hachijo-tourism",
+  "events": [
+   134010007
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13401-004",
   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/",
-  "source": "other",
+  "source": "hachijo-tourism",
   "events": [
    134010003
   ],
@@ -39,9 +52,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13401-004",
+  "id": "13401-005",
   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/",
-  "source": "other",
+  "source": "hachijo-tourism",
   "events": [
    134010002
   ],
@@ -52,15 +65,16 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13401-005",
+  "id": "13401-006",
   "url": "https://www.hachijo.gr.jp/events",
-  "source": "other",
+  "source": "hachijo-tourism",
   "events": [
    134010001,
    134010002,
    134010003,
    134010005,
-   134010006
+   134010006,
+   134010007
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -69,7 +83,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13401-006",
+  "id": "13401-007",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
   "events": [

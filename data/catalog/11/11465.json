@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 114650001,
+   "registry": null,
+   "name_ja": "松伏神社",
+   "name_reading": "まつぶしじんじゃ",
+   "name_en": "Matsubushi Shrine (Matsubushi)",
+   "kind": "shrine",
+   "municipality": "11465",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.926639,
+   "lon": 139.812833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117412114"
+  }
+ ],
+ "events": [
+  {
+   "id": 114650001,
+   "place": 114650001,
+   "name_ja": "松伏神社のささら獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ささら獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/139/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

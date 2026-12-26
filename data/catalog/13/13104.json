@@ -526,6 +526,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q21019294"
+  },
+  {
+   "id": 131040033,
+   "registry": null,
+   "name_ja": "都立戸山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.703045,
+   "lon": 139.705279,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -2436,6 +2453,67 @@
     {
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040037,
+   "place": 131040033,
+   "name_ja": "大新宿区まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:1:31",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-01",
+     "end": "2026-10-31",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/content/000444613.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kanko/shinjuku_festival2026_00001.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -143,7 +143,8 @@
   "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/index.html",
   "source": "kumagaya-city",
   "events": [
-   112020014
+   112020014,
+   112020019
   ],
   "kind": "city_events",
   "dates": "none",
@@ -166,6 +167,19 @@
  },
  {
   "id": "11202-013",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/oosato_matsuri.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020019
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-014",
   "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/syunnkireitaisai.html",
   "source": "kumagaya-city",
   "events": [
@@ -178,7 +192,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11202-014",
+  "id": "11202-015",
   "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
   "source": "kumagaya-city",
   "events": [
@@ -188,9 +202,14 @@
    112020005,
    112020006,
    112020007,
+   112020008,
+   112020009,
    112020010,
+   112020011,
    112020012,
-   112020013
+   112020013,
+   112020015,
+   112020018
   ],
   "kind": "city_events",
   "dates": "none",
@@ -199,7 +218,20 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11202-015",
+  "id": "11202-016",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/konanmatsuri.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020008
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/matsuri/konanmatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-017",
   "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/kumagayautiwamaturi/index.html",
   "source": "kumagaya-city",
   "events": [
@@ -212,7 +244,46 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11202-016",
+  "id": "11202-018",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/monjujienniti.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020015
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/matsuri/monjujienniti.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-019",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/ogaihimatsuri.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020009
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-020",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/ondanosasara.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020011
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-021",
   "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/syuukireitaisai.html",
   "source": "kumagaya-city",
   "events": [
@@ -225,7 +296,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11202-017",
+  "id": "11202-022",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/yuuzanmaturi.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020018
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-023",
   "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/kankoguidemap.files/kumagayaguidemap2024.pdf",
   "source": "kumagaya-city",
   "events": [
@@ -241,7 +325,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11202-018",
+  "id": "11202-024",
   "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/menumasyoudenzan/saijiki.html",
   "source": "kumagaya-city",
   "events": [
@@ -256,7 +340,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11202-019",
+  "id": "11202-025",
   "url": "https://www.city.kumagaya.lg.jp/kanko/rekisi/bunkazai/mukeiminzoku/index.html",
   "source": "kumagaya-city",
   "events": [],

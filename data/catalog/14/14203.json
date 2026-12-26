@@ -527,6 +527,47 @@
    ]
   },
   {
+   "id": 142030007,
+   "place": 142030007,
+   "name_ja": "湘南よさこい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 142030008,
    "place": 142030007,
    "name_ja": "湘南ひらつか七夕まつり",

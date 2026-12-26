@@ -105,9 +105,37 @@
  },
  {
   "id": "05463-009",
+  "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=351&category_id=133",
+  "source": "ugo-town",
+  "events": [
+   54630005
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=351&category_id=133",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05463-010",
+  "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=364&category_id=133",
+  "source": "ugo-town",
+  "events": [
+   54630007
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=364&category_id=133",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05463-011",
   "url": "https://www.town.ugo.lg.jp/sightseeing/index.html?category_id=133",
   "source": "ugo-town",
-  "events": [],
+  "events": [
+   54630007
+  ],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": 2026,

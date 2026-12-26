@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 113270002,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11327",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 113270003,
    "registry": null,
    "name_ja": "八幡神社",
@@ -67,6 +84,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 113270006,
+   "registry": null,
+   "name_ja": "法恩寺",
+   "name_reading": null,
+   "name_en": "Hōon-ji Temple",
+   "kind": "temple",
+   "municipality": "11327",
+   "address_ja": null,
+   "town_ja": "大字越生",
+   "town_en": null,
+   "lat": 35.962167,
+   "lon": 139.297139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11555160"
   },
   {
    "id": 113270007,
@@ -236,6 +270,62 @@
    ]
   },
   {
+   "id": 113270002,
+   "place": 113270002,
+   "name_ja": "住吉神社の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogose-tourism",
+     "url": "https://ogose-kanko.jp/festival_feature/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogose-town",
+     "url": "https://www.town.ogose.saitama.jp/kamei/shogaigakushu/bunkazai/shishimai/index.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 113270003,
    "place": 113270003,
    "name_ja": "八幡神社の獅子舞（津久根）",
@@ -374,6 +464,52 @@
     {
      "source": "ogose-tourism",
      "url": "https://ogose-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113270006,
+   "place": 113270006,
+   "name_ja": "武蔵越生七福神めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-04",
+     "end": "2027-01-04",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogose-tourism",
+     "url": "https://ogose-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogose-town",
+     "url": "https://www.town.ogose.saitama.jp/kankonavi/aruki/hikingevent/2621.html",
      "checked_on": "2026-12-26"
     }
    ]

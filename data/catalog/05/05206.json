@@ -86,6 +86,40 @@
    "wikidata": null
   },
   {
+   "id": 52060007,
+   "registry": null,
+   "name_ja": "北浦",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52060008,
+   "registry": null,
+   "name_ja": "福米沢",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05206",
+   "address_ja": null,
+   "town_ja": "福米沢",
+   "town_en": "Fukumezawa",
+   "lat": 39.998472,
+   "lon": 139.930215,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 52060009,
    "registry": null,
    "name_ja": "男鹿市役所前",
@@ -425,6 +459,103 @@
     {
      "source": "other",
      "url": "https://www.sakigake.jp/news/article/20260803AK0017/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52060007,
+   "place": 52060007,
+   "name_ja": "北浦の鹿島祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鹿島祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/377/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/culture/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52060008,
+   "place": 52060008,
+   "name_ja": "福米沢送り盆行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "送り盆行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/378/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oga-navi",
+     "url": "https://oganavi.com/spot/culture/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
      "checked_on": "2026-12-25"
     }
    ]

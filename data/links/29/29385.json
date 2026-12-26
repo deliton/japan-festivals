@@ -44,6 +44,7 @@
   "events": [
    293850001,
    293850003,
+   293850004,
    293850005
   ],
   "kind": "tourism_association",
@@ -54,8 +55,21 @@
  },
  {
   "id": "29385-005",
+  "url": "https://sonimura.com/event/4/",
+  "source": "soni-tourism",
+  "events": [
+   293850004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29385-006",
   "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
-  "source": "other",
+  "source": "nara-prefecture-archive",
   "events": [
    293850003
   ],
@@ -66,7 +80,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-006",
+  "id": "29385-007",
   "url": "https://www.pref.nara.lg.jp/documents/25086/guide.pdf",
   "source": "nara-prefecture",
   "events": [
@@ -79,7 +93,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-007",
+  "id": "29385-008",
   "url": "https://www.pref.nara.lg.jp/documents/25638/11_guide.pdf",
   "source": "nara-prefecture",
   "events": [
@@ -92,7 +106,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-008",
+  "id": "29385-009",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
   "source": "nara-prefecture",
   "events": [
@@ -105,7 +119,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-009",
+  "id": "29385-010",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?ym=202610",
   "source": "nara-tourism",
   "events": [
@@ -118,7 +132,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-010",
+  "id": "29385-011",
   "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
   "source": "nara-tourism",
   "events": [

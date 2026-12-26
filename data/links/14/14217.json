@@ -67,10 +67,40 @@
  },
  {
   "id": "14217-006",
+  "url": "https://www.city.minamiashigara.kanagawa.jp/kankou/flower/p06541.html",
+  "source": "minamiashigara-city",
+  "events": [
+   142170002
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-007",
+  "url": "https://www.city.minamiashigara.kanagawa.jp/kankou/flower/p08975.html",
+  "source": "minamiashigara-city",
+  "events": [
+   142170004,
+   142170005
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-008",
   "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
   "source": "minamiashigara-city",
   "events": [
    142170001,
+   142170002,
+   142170004,
+   142170005,
    142170006,
    142170007,
    142170008
@@ -82,7 +112,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-007",
+  "id": "14217-009",
   "url": "https://www.kanagawa-kankou.or.jp/event/7907",
   "source": "kanagawa-tourism",
   "events": [
@@ -95,7 +125,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-008",
+  "id": "14217-010",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
   "source": "kanagawa-tourism",
   "events": [
@@ -109,7 +139,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-009",
+  "id": "14217-011",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -122,7 +152,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-010",
+  "id": "14217-012",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
   "source": "kanagawa-prefecture",
   "events": [

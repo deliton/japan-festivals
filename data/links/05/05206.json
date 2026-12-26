@@ -132,6 +132,32 @@
  },
  {
   "id": "05206-011",
+  "url": "https://oganavi.com/spot/377/",
+  "source": "oga-navi",
+  "events": [
+   52060007
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://oganavi.com/spot/377/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-012",
+  "url": "https://oganavi.com/spot/378/",
+  "source": "oga-navi",
+  "events": [
+   52060008
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://oganavi.com/spot/378/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-013",
   "url": "https://oganavi.com/spot/43/",
   "source": "oga-navi",
   "events": [
@@ -144,12 +170,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-012",
+  "id": "05206-014",
   "url": "https://oganavi.com/spot/culture/",
   "source": "oga-navi",
   "events": [
    52060005,
-   52060006
+   52060006,
+   52060007,
+   52060008
   ],
   "kind": "tourism_association",
   "dates": "none",
@@ -158,7 +186,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-013",
+  "id": "05206-015",
   "url": "https://www.city.oga.akita.jp/",
   "source": "other",
   "events": [],
@@ -169,7 +197,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-014",
+  "id": "05206-016",
   "url": "https://www.namahage-oga.akita.jp/densyokan.html",
   "source": "other",
   "events": [
@@ -182,7 +210,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-015",
+  "id": "05206-017",
   "url": "https://www.namahage-oga.akita.jp/gyoji.html",
   "source": "other",
   "events": [],
@@ -193,11 +221,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-016",
+  "id": "05206-018",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [
-   52060003
+   52060003,
+   52060008
   ],
   "kind": "city_culture",
   "dates": "none",
@@ -206,7 +235,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-017",
+  "id": "05206-019",
   "url": "https://www.sakigake.jp/news/article/20260803AK0017/",
   "source": "other",
   "events": [

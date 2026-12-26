@@ -1,13 +1,111 @@
 [
  {
   "id": "11235-001",
+  "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/maturi.html",
+  "source": "fujimi-city",
+  "events": [
+   112350005
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/maturi.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11235-002",
+  "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2010-0512-1523-139.html",
+  "source": "fujimi-city",
+  "events": [
+   112350001
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2010-0512-1523-139.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11235-003",
+  "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2010-0512-1636-139.html",
+  "source": "fujimi-city",
+  "events": [
+   112350002
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2010-0512-1636-139.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11235-004",
+  "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2010-0512-1703-139.html",
+  "source": "fujimi-city",
+  "events": [
+   112350003
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2010-0512-1703-139.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11235-005",
+  "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2011-1220-1516-126/2025/kaisaigaiyou.html",
+  "source": "fujimi-city",
+  "events": [
+   112350004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11235-006",
+  "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2011-1220-1516-126/index.html",
+  "source": "fujimi-city",
+  "events": [
+   112350004
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2011-1220-1516-126/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11235-007",
   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/index.html",
   "source": "fujimi-city",
-  "events": [],
+  "events": [
+   112350001,
+   112350002,
+   112350003,
+   112350004,
+   112350005,
+   112350006
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
   "index": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/index.html",
   "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11235-008",
+  "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/nanohanamatsuri/index.html",
+  "source": "fujimi-city",
+  "events": [
+   112350006
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/nanohanamatsuri/index.html",
+  "checked_on": "2026-12-25"
  }
 ]

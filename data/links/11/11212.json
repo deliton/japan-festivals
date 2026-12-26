@@ -12,6 +12,58 @@
  },
  {
   "id": "11212-002",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/163/",
+  "source": "saitama-prefecture",
+  "events": [
+   112120011
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-003",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/164/",
+  "source": "saitama-prefecture",
+  "events": [
+   112120012
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-004",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/165/",
+  "source": "saitama-prefecture",
+  "events": [
+   112120013
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-005",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/166/",
+  "source": "saitama-prefecture",
+  "events": [
+   112120014
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-006",
   "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -22,11 +74,14 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11212-003",
+  "id": "11212-007",
   "url": "https://higashimatsuyama-kanko.com/events/",
   "source": "higashimatsuyama-tourism",
   "events": [
-   112120007
+   112120007,
+   112120008,
+   112120009,
+   112120010
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -35,7 +90,46 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11212-004",
+  "id": "11212-008",
+  "url": "https://higashimatsuyama-kanko.com/events/shiriaburi-2026/",
+  "source": "higashimatsuyama-tourism",
+  "events": [
+   112120008
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-009",
+  "url": "https://higashimatsuyama-kanko.com/events/touroumatsuri-2026/",
+  "source": "higashimatsuyama-tourism",
+  "events": [
+   112120009
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-010",
+  "url": "https://higashimatsuyama-kanko.com/events/tsutsuji-matsuri-2026/",
+  "source": "higashimatsuyama-tourism",
+  "events": [
+   112120010
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-011",
   "url": "https://higashimatsuyama-kanko.com/events/wakamizuaragyou2027/",
   "source": "higashimatsuyama-tourism",
   "events": [
@@ -48,10 +142,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11212-005",
+  "id": "11212-012",
   "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
   "source": "higashimatsuyama-tourism",
   "events": [
+   112120002,
    112120003,
    112120004,
    112120005,
@@ -64,7 +159,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11212-006",
+  "id": "11212-013",
   "url": "https://ja.wikipedia.org/wiki/箭弓稲荷神社_(東松山市)",
   "source": "wikipedia",
   "events": [
@@ -77,7 +172,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11212-007",
+  "id": "11212-014",
+  "url": "https://www.city.higashimatsuyama.lg.jp/soshiki/18/1502.html",
+  "source": "higashimatsuyama-city",
+  "events": [
+   112120002
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11212-015",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -90,7 +198,7 @@
   "checked_on": "2026-12-26"
  },
  {
-  "id": "11212-008",
+  "id": "11212-016",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],

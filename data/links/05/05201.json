@@ -60,6 +60,7 @@
    52010003,
    52010004,
    52010005,
+   52010006,
    52010007,
    52010008,
    52010009
@@ -255,6 +256,19 @@
  },
  {
   "id": "05201-020",
+  "url": "https://www.akita-yulala.jp/festival/333",
+  "source": "akita-yulala",
+  "events": [
+   52010006
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.akita-yulala.jp/festival/333",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-021",
   "url": "https://www.akita-yulala.jp/festival/334",
   "source": "akita-yulala",
   "events": [
@@ -267,7 +281,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-021",
+  "id": "05201-022",
   "url": "https://www.akita-yulala.jp/festival/335",
   "source": "akita-yulala",
   "events": [
@@ -280,7 +294,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-022",
+  "id": "05201-023",
   "url": "https://www.akita-yulala.jp/festival/338",
   "source": "akita-yulala",
   "events": [
@@ -293,7 +307,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-023",
+  "id": "05201-024",
   "url": "https://www.akita-yulala.jp/festival/339",
   "source": "akita-yulala",
   "events": [
@@ -306,7 +320,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-024",
+  "id": "05201-025",
   "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/052/441/202607new2.pdf",
   "source": "akita-city",
   "events": [
@@ -322,7 +336,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-025",
+  "id": "05201-026",
   "url": "https://www.city.akita.lg.jp/kurashi/kyodo-chiiki/1005328/1004260/1009704/1004262.html",
   "source": "akita-city",
   "events": [],
@@ -333,7 +347,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-026",
+  "id": "05201-027",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [

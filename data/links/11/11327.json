@@ -43,6 +43,7 @@
    113270003,
    113270004,
    113270005,
+   113270006,
    113270007,
    113270008,
    113270009,
@@ -63,6 +64,7 @@
   "source": "ogose-tourism",
   "events": [
    113270001,
+   113270002,
    113270003,
    113270004,
    113270005
@@ -75,6 +77,19 @@
  },
  {
   "id": "11327-006",
+  "url": "https://www.town.ogose.saitama.jp/kamei/shogaigakushu/bunkazai/shishimai/index.html",
+  "source": "ogose-town",
+  "events": [
+   113270002
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11327-007",
   "url": "https://www.town.ogose.saitama.jp/kamei/somu/jichishinko/gyomuannai/chocho/chochoshitsukara/tyoutyoushitsu_1/3064.html",
   "source": "ogose-town",
   "events": [
@@ -85,5 +100,18 @@
   "newest_year": 2026,
   "index": null,
   "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11327-008",
+  "url": "https://www.town.ogose.saitama.jp/kankonavi/aruki/hikingevent/2621.html",
+  "source": "ogose-town",
+  "events": [
+   113270006
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
  }
 ]

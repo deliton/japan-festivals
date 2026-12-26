@@ -42,6 +42,8 @@
    52030012,
    52030013,
    52030014,
+   52030015,
+   52030016,
    52030017
   ],
   "kind": "tourism_association",
@@ -127,6 +129,19 @@
  },
  {
   "id": "05203-009",
+  "url": "https://www.city.yokote.lg.jp/illumi/index.html",
+  "source": "yokote-city",
+  "events": [
+   52030015
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-010",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004525.html",
   "source": "yokote-city",
   "events": [
@@ -139,7 +154,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-010",
+  "id": "05203-011",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004526.html",
   "source": "yokote-city",
   "events": [
@@ -152,7 +167,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-011",
+  "id": "05203-012",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004527.html",
   "source": "yokote-city",
   "events": [
@@ -165,7 +180,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-012",
+  "id": "05203-013",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004528.html",
   "source": "yokote-city",
   "events": [
@@ -178,7 +193,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-013",
+  "id": "05203-014",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004568.html",
   "source": "yokote-city",
   "events": [
@@ -191,7 +206,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-014",
+  "id": "05203-015",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1008859.html",
   "source": "yokote-city",
   "events": [
@@ -204,7 +219,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-015",
+  "id": "05203-016",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004509.html",
+  "source": "yokote-city",
+  "events": [
+   52030026
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004509.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-017",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004511.html",
   "source": "yokote-city",
   "events": [],
@@ -215,7 +243,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-016",
+  "id": "05203-018",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004514.html",
   "source": "yokote-city",
   "events": [
@@ -228,7 +256,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-017",
+  "id": "05203-019",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004515.html",
   "source": "yokote-city",
   "events": [
@@ -241,7 +269,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-018",
+  "id": "05203-020",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004516.html",
   "source": "yokote-city",
   "events": [
@@ -254,7 +282,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-019",
+  "id": "05203-021",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004517.html",
   "source": "yokote-city",
   "events": [
@@ -267,7 +295,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-020",
+  "id": "05203-022",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004518.html",
   "source": "yokote-city",
   "events": [
@@ -280,7 +308,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-021",
+  "id": "05203-023",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004519.html",
   "source": "yokote-city",
   "events": [
@@ -293,7 +321,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-022",
+  "id": "05203-024",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004561.html",
   "source": "yokote-city",
   "events": [
@@ -306,7 +334,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-023",
+  "id": "05203-025",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004566.html",
   "source": "yokote-city",
   "events": [
@@ -319,7 +347,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-024",
+  "id": "05203-026",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html",
   "source": "yokote-city",
   "events": [
@@ -332,7 +360,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-025",
+  "id": "05203-027",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004591.html",
   "source": "yokote-city",
   "events": [
@@ -345,7 +373,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-026",
+  "id": "05203-028",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005091.html",
   "source": "yokote-city",
   "events": [
@@ -358,7 +386,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-027",
+  "id": "05203-029",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005092.html",
+  "source": "yokote-city",
+  "events": [
+   52030029
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1005092.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-030",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005093.html",
+  "source": "yokote-city",
+  "events": [
+   52030030
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1005093.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-031",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005094.html",
   "source": "yokote-city",
   "events": [
@@ -371,7 +425,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-028",
+  "id": "05203-032",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005095.html",
   "source": "yokote-city",
   "events": [
@@ -384,7 +438,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-029",
+  "id": "05203-033",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005096.html",
   "source": "yokote-city",
   "events": [
@@ -397,7 +451,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-030",
+  "id": "05203-034",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005097.html",
   "source": "yokote-city",
   "events": [
@@ -410,7 +464,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-031",
+  "id": "05203-035",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005098.html",
   "source": "yokote-city",
   "events": [
@@ -423,7 +477,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-032",
+  "id": "05203-036",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005105.html",
   "source": "yokote-city",
   "events": [
@@ -436,7 +490,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-033",
+  "id": "05203-037",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005106.html",
   "source": "yokote-city",
   "events": [
@@ -449,11 +503,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-034",
+  "id": "05203-038",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/index.html",
   "source": "yokote-city",
   "events": [
+   52030026,
    52030027,
+   52030029,
+   52030030,
    52030031,
    52030032,
    52030033,
@@ -468,7 +525,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-035",
+  "id": "05203-039",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [
@@ -483,7 +540,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-036",
+  "id": "05203-040",
   "url": "https://www.yokotekamakura.com/event/",
   "source": "yokote-tourism",
   "events": [
@@ -499,7 +556,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-037",
+  "id": "05203-041",
   "url": "https://www.yokotekamakura.com/event/3-6/sparkler2026/",
   "source": "yokote-tourism",
   "events": [
@@ -512,7 +569,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-038",
+  "id": "05203-042",
   "url": "https://www.yokotekamakura.com/okuribon-2026/",
   "source": "yokote-tourism",
   "events": [
@@ -521,6 +578,19 @@
   "kind": "other",
   "dates": "none",
   "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-043",
+  "url": "https://www.yokotekamakura.com/sakura2026/",
+  "source": "yokote-tourism",
+  "events": [
+   52030016
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
   "index": null,
   "checked_on": "2026-12-25"
  }

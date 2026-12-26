@@ -630,6 +630,23 @@
    "wikidata": "Q11445443"
   },
   {
+   "id": 292010038,
+   "registry": null,
+   "name_ja": "長尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29201",
+   "address_ja": null,
+   "town_ja": "阪原町",
+   "town_en": "Sakaharacho",
+   "lat": 34.724016,
+   "lon": 135.939219,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 292010039,
    "registry": null,
    "name_ja": "帯解寺",
@@ -897,6 +914,23 @@
    "town_en": "Nakahatacho",
    "lat": 34.626477,
    "lon": 135.8888,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292010055,
+   "registry": null,
+   "name_ja": "八坂神社（大保町）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29201",
+   "address_ja": null,
+   "town_ja": "大保町",
+   "town_en": "Obocho",
+   "lat": 34.702415,
+   "lon": 135.947141,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -4264,6 +4298,52 @@
    ]
   },
   {
+   "id": 292010063,
+   "place": 292010038,
+   "name_ja": "阪原の神事芸能",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/21225/0-2026ichiran.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/23676/saijiki.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292010064,
    "place": 292010039,
    "name_ja": "帯解子安地蔵会式",
@@ -5885,6 +5965,52 @@
    ]
   },
   {
+   "id": 292010101,
+   "place": 292010055,
+   "name_ja": "大保の宮座行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture-archive",
+     "url": "https://www.pref.nara.jp/secure/284025/51.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292010102,
    "place": 292010056,
    "name_ja": "拍子神社 例祭",
@@ -7328,7 +7454,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "nara-prefecture-archive",
      "url": "https://www.pref.nara.jp/secure/284025/22.pdf",
      "checked_on": "2026-12-25"
     }

@@ -426,6 +426,23 @@
    "wikidata": null
   },
   {
+   "id": 52020029,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05202",
+   "address_ja": null,
+   "town_ja": "二ツ井町",
+   "town_en": "Futatsuimachi Aso",
+   "lat": 40.105952,
+   "lon": 140.18638,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 52020030,
    "registry": null,
    "name_ja": "愛宕神社",
@@ -2082,6 +2099,52 @@
     {
      "source": "noshiro-city",
      "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5536",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52020033,
+   "place": 52020029,
+   "name_ja": "羽立大神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "noshiro-city",
+     "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5540",
      "checked_on": "2026-12-25"
     },
     {

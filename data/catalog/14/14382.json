@@ -407,6 +407,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 143820026,
+   "registry": null,
+   "name_ja": "大平台ふれあい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14382",
+   "address_ja": null,
+   "town_ja": "大平台",
+   "town_en": "Ohiradai",
+   "lat": 35.234907,
+   "lon": 139.072294,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143820027,
+   "registry": null,
+   "name_ja": "宮城野新広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14382",
+   "address_ja": null,
+   "town_ja": "宮城野",
+   "town_en": "Miyagino",
+   "lat": 35.263846,
+   "lon": 139.048586,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143820028,
+   "registry": null,
+   "name_ja": "芦之湯集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14382",
+   "address_ja": null,
+   "town_ja": "芦之湯",
+   "town_en": "Ashinoyu",
+   "lat": 35.219776,
+   "lon": 139.043487,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1056,6 +1107,88 @@
    ]
   },
   {
+   "id": 143820014,
+   "place": 143820026,
+   "name_ja": "大平台温泉姫まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143820015,
+   "place": 143820027,
+   "name_ja": "宮城野木賀温泉夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 143820016,
    "place": 143820024,
    "name_ja": "太閤ひょうたん祭り",
@@ -1097,6 +1230,47 @@
     {
      "source": "hakone-tourism",
      "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143820017,
+   "place": 143820028,
+   "name_ja": "芦刈まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/6340",
      "checked_on": "2026-12-25"
     }
    ]

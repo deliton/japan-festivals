@@ -254,6 +254,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q106836891"
+  },
+  {
+   "id": 131170017,
+   "registry": null,
+   "name_ja": "道観山稲荷社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": "赤羽西二丁目",
+   "town_en": "Akabanenishi 2",
+   "lat": 35.773015,
+   "lon": 139.719853,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131170018,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": "浮間二丁目",
+   "town_en": "Ukima 2",
+   "lat": 35.794401,
+   "lon": 139.695313,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97213076"
   }
  ],
  "events": [
@@ -887,6 +921,52 @@
    ]
   },
   {
+   "id": 131170015,
+   "place": 131170017,
+   "name_ja": "稲付の餅搗き唄（初午祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event/595-2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131170016,
    "place": 131170007,
    "name_ja": "熊野神社 白酒祭（オビシャ行事）",
@@ -928,6 +1008,52 @@
     {
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event/597-2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131170017,
+   "place": 131170018,
+   "name_ja": "マンゴリ（万垢離）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event/540-2/",
      "checked_on": "2026-12-25"
     }
    ]

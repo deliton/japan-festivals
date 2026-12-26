@@ -271,6 +271,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52130020,
+   "registry": null,
+   "name_ja": "伊勢堂岱縄文館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "脇神",
+   "town_en": "Wakigami",
+   "lat": 40.202565,
+   "lon": 140.374503,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -599,6 +616,47 @@
      "url": "https://www.city.kitaakita.akita.jp/archive/contents-6040",
      "checked_on": "2026-12-25"
     },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130008,
+   "place": 52130020,
+   "name_ja": "北秋田市縄文まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",

@@ -118,6 +118,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11667190"
+  },
+  {
+   "id": 112400009,
+   "registry": null,
+   "name_ja": "森田鉄工所 権現堂Sakura Mirai Park No.2",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11240",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112400010,
+   "registry": null,
+   "name_ja": "香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11240",
+   "address_ja": null,
+   "town_ja": "大字千塚",
+   "town_en": null,
+   "lat": 36.090704,
+   "lon": 139.702001,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -751,6 +785,88 @@
     {
      "source": "satte-tourism",
      "url": "https://www.satte-k.com/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112400015,
+   "place": 112400009,
+   "name_ja": "幸手市民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "satte-tourism",
+     "url": "https://www.satte-k.com/event/simin/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112400016,
+   "place": 112400010,
+   "name_ja": "ささら（幸手の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "satte-tourism",
+     "url": "https://www.satte-k.com/event/sasara/",
      "checked_on": "2026-12-26"
     }
    ]

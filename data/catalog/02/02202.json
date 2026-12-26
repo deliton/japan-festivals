@@ -985,6 +985,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11487289"
+  },
+  {
+   "id": 22020063,
+   "registry": null,
+   "name_ja": "大沢地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字大沢",
+   "town_en": null,
+   "lat": 40.542855,
+   "lon": 140.510783,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22020064,
+   "registry": null,
+   "name_ja": "茂森町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字茂森町",
+   "town_en": null,
+   "lat": 40.599742,
+   "lon": 140.460253,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -3738,6 +3772,110 @@
    ]
   },
   {
+   "id": 22020056,
+   "place": 22020063,
+   "name_ja": "大沢神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hirosaki-tourism",
+     "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020057,
+   "place": 22020064,
+   "name_ja": "茂森門前の夜店",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:12:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-12",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-12",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hirosaki-tourism",
+     "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirosaki-tourism",
+     "url": "https://hirosaki-kanko.or.jp/individual/machinaka_event2025_02/event202508.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 22020058,
    "place": 22020054,
    "name_ja": "百石町納涼祭夜店まつり",
@@ -3874,6 +4012,88 @@
     {
      "source": "hirosaki-tourism",
      "url": "https://www.hirosaki-kanko.or.jp/individual/machinaka_event2026/event202606.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020061,
+   "place": 22020005,
+   "name_ja": "岩木山神社七日堂祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七日堂祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_56.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020062,
+   "place": 22020049,
+   "name_ja": "鬼神社七日堂祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七日堂祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_56.html",
      "checked_on": "2026-12-25"
     }
    ]

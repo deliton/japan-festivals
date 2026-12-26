@@ -773,5 +773,9 @@
   "nara-prefecture-archive": {"match": "pref.nara.jp", "name_ja": "奈良県ホームページ（旧）", "name_en": "Nara Prefecture website, former address", "terms": "unstated", "use": "facts_only", "attribution": null},
   "gifu-city": {"official": true, "match": "city.gifu.lg.jp", "name_ja": "岐阜市ホームページ", "name_en": "City of Gifu website", "terms": "unstated", "use": "facts_only", "attribution": null},
   "kasamatsu-town": {"official": true, "match": "town.kasamatsu.gifu.jp", "name_ja": "笠松町ホームページ", "name_en": "Town of Kasamatsu website", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "toga-shrine": {"official": true, "match": "togajinja.or.jp", "name_ja": "三河國一之宮 砥鹿神社", "name_en": "Toga Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "higashiura-tourism": {"match": "higashiura-kanko.com", "name_ja": "東浦町観光協会", "name_en": "Higashiura Tourism Association", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "tokoname-dashi-festival": {"official": true, "match": "tokonamedashimatsuri.com", "name_ja": "とこなめ山車まつり", "name_en": "Tokoname Dashi Festival", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "tsushima-tourism": {"match": "tsushima-kankou.com", "name_ja": "津島市観光協会", "name_en": "Tsushima Tourism Association", "terms": "unstated", "use": "facts_only", "attribution": null},
   "other": {"match": "", "name_ja": "その他のウェブページ", "name_en": "Other web page", "terms": "unstated", "use": "facts_only", "attribution": null}
 }

@@ -798,12 +798,12 @@
    "scale": "regional",
    "motif": "danjiri",
    "rule": "M:11",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "every_years": 5,
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
-     "year": 2027,
+     "year": 2029,
      "start": null,
      "end": null,
      "month": 11,
@@ -823,6 +823,11 @@
     {
      "source": "other",
      "url": "https://www.tokoname-kankou.net/event/detail/279/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokoname-dashi-festival",
+     "url": "https://tokonamedashimatsuri.com/",
      "checked_on": "2026-12-25"
     }
    ]

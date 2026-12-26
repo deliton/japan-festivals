@@ -495,14 +495,14 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "S:10:4",
+   "rule": "WD:10:4:6:-1:0",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-10-24",
+     "start": "2027-10-23",
      "end": "2027-10-24",
      "month": 10,
      "state": "expected",
@@ -516,6 +516,16 @@
     {
      "source": "higashiura-town",
      "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-tourism",
+     "url": "https://higashiura-kanko.com/culture/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/kanko_bunka/bunkazai/TraditionalCulture/9351.html",
      "checked_on": "2026-12-25"
     }
    ]

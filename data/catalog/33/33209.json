@@ -509,6 +509,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 332090035,
+   "registry": null,
+   "name_ja": "成羽川河川敷（鶴見橋付近）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": "成羽町下原",
+   "town_en": "Nariwacho Shimohara",
+   "lat": 34.770635,
+   "lon": 133.532996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -2196,6 +2213,68 @@
     {
      "source": "takahashi-city",
      "url": "https://www.city.takahashi.lg.jp/uploaded/attachment/32879.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090045,
+   "place": 332090035,
+   "name_ja": "成羽愛宕大花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "NEAR:11:9:5:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-06",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": "2027-11-13",
+     "alternative_end": "2027-11-13",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-11-11",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-11-09",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-11-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/detail_12570.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/成羽愛宕大花火",
      "checked_on": "2026-12-25"
     }
    ]

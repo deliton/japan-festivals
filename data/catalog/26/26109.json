@@ -2359,6 +2359,52 @@
      "checked_on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": 261090045,
+   "place": 261090001,
+   "name_ja": "本宮祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-city-tourism",
+     "url": "https://ja.kyoto.travel/times/night/article/single.php?id=447",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伏見稲荷大社",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

@@ -220,6 +220,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q22120279"
+  },
+  {
+   "id": 131120015,
+   "registry": null,
+   "name_ja": "下北沢一番街商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "北沢二丁目",
+   "town_en": "Kitazawa 2",
+   "lat": 35.661958,
+   "lon": 139.667829,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -864,6 +881,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/法徳寺_(世田谷区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120017,
+   "place": 131120015,
+   "name_ja": "下北沢天狗まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-29",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev120/index.html",
      "checked_on": "2026-12-25"
     }
    ]

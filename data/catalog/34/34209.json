@@ -118,6 +118,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q54153277"
+  },
+  {
+   "id": 342090010,
+   "registry": null,
+   "name_ja": "三次町・十日市（三次中央通り）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -450,6 +467,57 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E6%B3%A2%E5%A4%9C%E6%AF%94%E5%8F%A4%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090011,
+   "place": 342090010,
+   "name_ja": "三次きんさい祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://kinsai.net/topic",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hiroden.co.jp/topics/2024/0719-miyoshi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hiroden.co.jp/topics/2023/0721-miyoshi.html",
      "checked_on": "2026-12-25"
     }
    ]

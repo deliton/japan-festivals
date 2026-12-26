@@ -271,6 +271,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q134926948"
+  },
+  {
+   "id": 141040019,
+   "registry": null,
+   "name_ja": "野毛地区（野毛本通り・野毛坂通り）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.448178,
+   "lon": 139.628865,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1127,6 +1144,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/吾妻神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141040022,
+   "place": 141040019,
+   "name_ja": "野毛大道芸",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12273",
      "checked_on": "2026-12-25"
     }
    ]

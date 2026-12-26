@@ -186,6 +186,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11618829"
+  },
+  {
+   "id": 252020013,
+   "registry": null,
+   "name_ja": "夢京橋キャッスルロード・四番町スクエア",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -794,6 +811,57 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/荒神山神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252020017,
+   "place": 252020013,
+   "name_ja": "彦根ゆかたまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hikone-city",
+     "url": "https://www.city.hikone.lg.jp/material/files/group/5/202607_11.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -2452,7 +2452,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": null,
+     "state": "cancelled"
+    }
+   ],
    "sources": [
     {
      "source": "tambasasayama-tourism",
@@ -3307,7 +3313,7 @@
      "start": "2027-08-07",
      "end": "2027-08-07",
      "month": 8,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

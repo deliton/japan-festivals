@@ -205,17 +205,17 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "F:12:31:1",
+   "rule": null,
    "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": "2027-12-31",
-     "end": "2027-12-31",
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
      "month": 12,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -231,6 +231,11 @@
     {
      "source": "komatsushima-city",
      "url": "https://www.city.komatsushima.lg.jp/kanko/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/docs/6457661.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -858,6 +858,16 @@
    "stability": "unchecked",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": "2027-12-27",
      "end": "2027-12-27",
@@ -873,6 +883,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/飛瀧神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumano-sanzan-council",
+     "url": "https://www.kumano-sanzan.jp/sanzan/event/winter.html",
      "checked_on": "2026-12-25"
     }
    ]

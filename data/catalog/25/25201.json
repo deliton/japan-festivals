@@ -3,7 +3,7 @@
   {
    "id": 252010001,
    "registry": null,
-   "name_ja": "比叡山延暦寺 根本中堂",
+   "name_ja": "比叡山延暦寺 一隅会館前",
    "name_reading": null,
    "name_en": null,
    "kind": "temple",
@@ -785,15 +785,25 @@
    "motif": "general",
    "rule": "F:12:31",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-12-31",
      "end": "2027-12-31",
      "month": 12,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -809,6 +819,11 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hieizan-web",
+     "url": "https://www.hieizan.co.jp/event/%E5%A4%A7%E6%99%A6%E6%97%A5%E3%83%BB%E5%85%83%E6%97%A6-%E5%BB%B6%E6%9A%A6%E5%AF%BA%E8%AB%B8%E8%A1%8C%E4%BA%8B/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4032,6 +4047,16 @@
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-12-31",

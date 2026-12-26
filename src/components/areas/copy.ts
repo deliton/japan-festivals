@@ -148,18 +148,24 @@ export function notCoveredText(name: string, lang: Lang): string {
   return `${name} is not covered yet, so no events are listed. It does not mean there are no festivals here.`;
 }
 
+const COUNTED = {
+  prefecture: { ja: "都道府県", en: "of 47 prefectures" },
+  city: { ja: "市区町村", en: "cities and towns" },
+};
+
 export function coverageText(
-  cities: readonly { name_ja: string; name_en: string }[],
+  areas: readonly { name_ja: string; name_en: string }[],
+  kind: keyof typeof COUNTED,
   events: number,
   lang: Lang,
 ): string {
-  const names = cities.map((city) => localName(city, lang));
+  const names = areas.map((area) => localName(area, lang));
   if (lang === "ja") {
-    const where = names.length > LISTED_NAMES ? `${names.length}市区町村` : names.join("と");
+    const where = names.length > LISTED_NAMES ? `${names.length}${COUNTED[kind].ja}` : names.join("と");
     return `いまは${where}の${events.toLocaleString("ja")}件を掲載しています。`;
   }
   const where =
-    names.length > LISTED_NAMES ? `${names.length} cities and towns` : new Intl.ListFormat("en").format(names);
+    names.length > LISTED_NAMES ? `${names.length} ${COUNTED[kind].en}` : new Intl.ListFormat("en").format(names);
   return `So far we list ${countText(events, lang)} in ${where}.`;
 }
 

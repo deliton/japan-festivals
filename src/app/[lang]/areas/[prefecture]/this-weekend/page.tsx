@@ -18,7 +18,7 @@ function placeAt(slug: string, lang: Lang): Place | null {
     code,
     name,
     path,
-    coverage: events > 0 ? coverageText(covered, events, lang) : notCoveredText(name, lang),
+    coverage: events > 0 ? coverageText(covered, "city", events, lang) : notCoveredText(name, lang),
     trail: [{ label: name, href: `/${lang}${path}` }],
     listed: isForSearch(prefecture),
   };

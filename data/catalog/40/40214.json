@@ -1220,10 +1220,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:3",
+   "rule": "NEAR:3:26:6:0:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1237,10 +1237,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1261,6 +1261,16 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/event/otauesai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-tourism",
+     "url": "https://buzen-kk.jp/spot/%E6%B1%82%E8%8F%A9%E6%8F%90%E5%B1%B1%E3%81%AE%E3%81%8A%E7%94%B0%E6%A4%8D%E7%A5%AD/",
      "checked_on": "2026-12-25"
     }
    ]

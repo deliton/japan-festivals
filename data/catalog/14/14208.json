@@ -120,10 +120,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "sea_procession",
-   "rule": "M:1",
+   "rule": "F:1:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -137,10 +137,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -151,6 +151,16 @@
     {
      "source": "zushi-city",
      "url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/kanko/1004354.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "zushi-trip",
+     "url": "https://www.zushitrip.com/spot/detail_85.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/spot/31",
      "checked_on": "2026-12-25"
     }
    ]

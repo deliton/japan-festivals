@@ -1383,7 +1383,7 @@
    "motif": "general",
    "rule": "S:1:2",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1394,11 +1394,16 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
    "sources": [
+    {
+     "source": "rokujo-hachimangu",
+     "url": "https://rokujouhachimanguu.com/kenmusya",
+     "checked_on": "2026-12-26"
+    },
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301098.html",
@@ -1425,20 +1430,20 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:1:19:1",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-19",
-     "end": "2027-01-19",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -1508,24 +1513,29 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:1:19:1",
+   "rule": "SAT:1:4",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-19",
-     "end": "2027-01-19",
+     "start": "2027-01-23",
+     "end": "2027-01-23",
      "month": 1,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
    "sources": [
+    {
+     "source": "rokujo-hachimangu",
+     "url": "https://rokujouhachimanguu.com/kenmusya",
+     "checked_on": "2026-12-26"
+    },
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301083.html",

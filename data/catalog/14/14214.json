@@ -821,6 +821,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tanzawa-oyama-tourism",
+     "url": "https://tanzawa-oyama.jp/spot/5342/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -842,7 +847,7 @@
    "motif": "general",
    "rule": "F:1:7",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -861,6 +866,11 @@
     {
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "afuri-shrine",
+     "url": "http://www.afuri.or.jp/1/86/",
      "checked_on": "2026-12-25"
     }
    ]

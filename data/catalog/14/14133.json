@@ -367,34 +367,60 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://nakamarukoshinmei.jimdofree.com/%E5%B9%B4%E4%B8%AD%E8%A1%8C%E4%BA%8B/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:1:7:2",
+   "rule": "M:1",
    "every_years": 1,
-   "basis": "ward_office",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
-     "year": 2027,
-     "start": "2027-01-07",
-     "end": "2027-01-08",
+     "year": 2026,
+     "start": "2026-01-11",
+     "end": "2026-01-11",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "month": 1,
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-01-08",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-01-11",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kawasaki-city",
      "url": "https://www.city.kawasaki.jp/250/page/0000001872.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nakamaruko-shinmei",
+     "url": "https://nakamarukoshinmei.jimdofree.com/%E5%B9%B4%E4%B8%AD%E8%A1%8C%E4%BA%8B/",
      "checked_on": "2026-12-25"
     }
    ]

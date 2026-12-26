@@ -35,10 +35,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:3",
+   "rule": "S:3:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -52,20 +52,31 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-03-30",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kaita-town",
      "url": "https://www.town.kaita.lg.jp/img/koenokouhou/202603/11.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaita-town",
+     "url": "https://www.town.kaita.lg.jp/img/koenokouhou/202503/18.html",
      "checked_on": "2026-12-25"
     }
    ]

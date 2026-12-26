@@ -120,17 +120,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:1:4:1",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-04",
-     "end": "2027-01-04",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -166,17 +166,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:1:7:1",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-07",
-     "end": "2027-01-07",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -215,7 +215,7 @@
    "rule": "F:1:7:1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
@@ -228,7 +228,13 @@
      "checked_on": "2026-12-26"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-01-07",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "yoshikawa-city",
@@ -238,6 +244,11 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.saitama-np.co.jp/articles/117656",
      "checked_on": "2026-12-26"
     }
    ]
@@ -258,17 +269,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:1:9:1",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-09",
-     "end": "2027-01-09",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"

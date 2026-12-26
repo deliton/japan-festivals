@@ -1,0 +1,80 @@
+[
+ {
+  "id": "34309-001",
+  "url": "https://dive-hiroshima.com/events/events-79650/",
+  "source": "dive-hiroshima",
+  "events": [
+   343090001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34309-002",
+  "url": "https://dive-hiroshima.com/feature/feature-140337/",
+  "source": "dive-hiroshima",
+  "events": [
+   343090001,
+   343090002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-140337/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34309-003",
+  "url": "https://dive-hiroshima.com/feature/feature-97522/",
+  "source": "dive-hiroshima",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-97522/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34309-004",
+  "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+  "source": "hiroshima-city",
+  "events": [
+   343090001,
+   343090002,
+   343090003
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34309-005",
+  "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "source": "hiroshima-prefecture",
+  "events": [],
+  "kind": "open_data",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34309-006",
+  "url": "https://www.town.saka.lg.jp/%E7%A7%8B%E7%A5%AD%E3%82%8A/",
+  "source": "saka-town",
+  "events": [
+   343090001,
+   343090002
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.town.saka.lg.jp/%E7%A7%8B%E7%A5%AD%E3%82%8A/",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,876 @@
+{
+ "places": [
+  {
+   "id": 332130002,
+   "registry": null,
+   "name_ja": "足王神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 332130003,
+   "registry": null,
+   "name_ja": "笛吹川歌碑公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 332130004,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "正崎",
+   "town_en": "Shozaki",
+   "lat": 34.7641,
+   "lon": 134.015265,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130005,
+   "registry": null,
+   "name_ja": "於奠神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "可真下",
+   "town_en": "Kamashimo",
+   "lat": 34.792376,
+   "lon": 134.069233,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130006,
+   "registry": null,
+   "name_ja": "松尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "坂辺",
+   "town_en": "Sakanabe",
+   "lat": 34.849586,
+   "lon": 134.006796,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130007,
+   "registry": null,
+   "name_ja": "天地神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "東軽部",
+   "town_en": "Higashikarube",
+   "lat": 34.802986,
+   "lon": 134.027777,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130008,
+   "registry": null,
+   "name_ja": "石上布都魂神社",
+   "name_reading": "いそのかみふつみたまじんじゃ",
+   "name_en": "Isonokamifutsumitama Shrine",
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "石上",
+   "town_en": "Ishikami",
+   "lat": 34.851874,
+   "lon": 133.969715,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11584766"
+  },
+  {
+   "id": 332130009,
+   "registry": null,
+   "name_ja": "岩神神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "惣分",
+   "town_en": "Sobun",
+   "lat": 34.846863,
+   "lon": 134.022744,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130010,
+   "registry": null,
+   "name_ja": "熊山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "奥吉原",
+   "town_en": "Okuyoshihara",
+   "lat": 34.779491,
+   "lon": 134.134209,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130011,
+   "registry": null,
+   "name_ja": "多賀神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "多賀",
+   "town_en": "Taga",
+   "lat": 34.822076,
+   "lon": 134.003517,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130012,
+   "registry": null,
+   "name_ja": "宗形神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": "是里",
+   "town_en": "Koresato",
+   "lat": 34.933277,
+   "lon": 134.031585,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332130013,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 332130002,
+   "place": 332130002,
+   "name_ja": "足王神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130003,
+   "place": 332130002,
+   "name_ja": "足王神社 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130004,
+   "place": 332130003,
+   "name_ja": "笛吹川歌碑公園 ほたる祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ほたる祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130005,
+   "place": 332130004,
+   "name_ja": "熊野神社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130006,
+   "place": 332130005,
+   "name_ja": "於奠神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-21",
+     "end": "2027-10-21",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130007,
+   "place": 332130006,
+   "name_ja": "松尾神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130008,
+   "place": 332130007,
+   "name_ja": "天地神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130009,
+   "place": 332130008,
+   "name_ja": "石上布都魂神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:10:20:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130010,
+   "place": 332130005,
+   "name_ja": "於奠神社 夏季夏越祓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季夏越祓",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130011,
+   "place": 332130006,
+   "name_ja": "松尾神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130012,
+   "place": 332130007,
+   "name_ja": "天地神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130013,
+   "place": 332130009,
+   "name_ja": "岩神様（岩神神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130014,
+   "place": 332130010,
+   "name_ja": "熊山神社 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130015,
+   "place": 332130011,
+   "name_ja": "多賀神社の春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130016,
+   "place": 332130012,
+   "name_ja": "宗形神社獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NEAR:10:16:6:0:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332130018,
+   "place": 332130013,
+   "name_ja": "諏訪神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akaiwa-city",
+     "url": "https://www.city.akaiwa.lg.jp/bunkazai/dentobunka/2065.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

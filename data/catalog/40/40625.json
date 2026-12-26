@@ -1,0 +1,531 @@
+{
+ "places": [
+  {
+   "id": 406250001,
+   "registry": null,
+   "name_ja": "みやこ町総合文化センター サン・グレートみやこ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40625",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406250002,
+   "registry": null,
+   "name_ja": "生立八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40625",
+   "address_ja": null,
+   "town_ja": "犀川生立",
+   "town_en": "Saigawa Oitatsu",
+   "lat": 33.655834,
+   "lon": 130.937396,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406250003,
+   "registry": null,
+   "name_ja": "上高屋公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40625",
+   "address_ja": null,
+   "town_ja": "犀川上高屋",
+   "town_en": "Saigawa Kamitakaya",
+   "lat": 33.617306,
+   "lon": 130.944942,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406250004,
+   "registry": null,
+   "name_ja": "徳矢神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40625",
+   "address_ja": null,
+   "town_ja": "光冨",
+   "town_en": "Mitsudomi",
+   "lat": 33.655479,
+   "lon": 130.978523,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406250005,
+   "registry": null,
+   "name_ja": "みやこ町役場 旧犀川支所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40625",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406250006,
+   "registry": null,
+   "name_ja": "豊津花菖蒲公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40625",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 406250001,
+   "place": 406250001,
+   "name_ja": "みやこ町夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11426",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/august",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250002,
+   "place": 406250002,
+   "name_ja": "生立八幡神社 山笠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "山笠",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-09",
+     "end": "2026-05-09",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/keichikukagura2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250003,
+   "place": 406250003,
+   "name_ja": "上高屋 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-25",
+     "end": "2026-04-25",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/keichikukagura2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250004,
+   "place": 406250003,
+   "name_ja": "上高屋 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/keichikukagura2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250005,
+   "place": 406250004,
+   "name_ja": "徳矢神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-26",
+     "end": "2026-04-26",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/keichikukagura2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250006,
+   "place": 406250004,
+   "name_ja": "徳矢神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-04",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/keichikukagura2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "buzen-city",
+     "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250007,
+   "place": 406250005,
+   "name_ja": "よってこ犀祭 in みやこ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406250008,
+   "place": 406250006,
+   "name_ja": "みやこ町花しょうぶまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/10427",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/june",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

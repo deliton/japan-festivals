@@ -1,0 +1,367 @@
+{
+ "places": [
+  {
+   "id": 235630001,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 235630002,
+   "registry": null,
+   "name_ja": "ほのぼの会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 235630003,
+   "registry": null,
+   "name_ja": "茶臼山高原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 235630005,
+   "registry": null,
+   "name_ja": "川宇連神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 235630006,
+   "registry": null,
+   "name_ja": "茶臼山高原 芝桜の丘",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 235630001,
+   "place": 235630001,
+   "name_ja": "坂場の花祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/125/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1637/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235630002,
+   "place": 235630002,
+   "name_ja": "下黒川の花祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/125/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1639/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235630003,
+   "place": 235630003,
+   "name_ja": "春の茶臼山高原まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1265/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235630006,
+   "place": 235630005,
+   "name_ja": "川宇連神社 お練り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お練り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2947/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235630007,
+   "place": 235630006,
+   "name_ja": "茶臼山高原 芝桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/167/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235630008,
+   "place": 235630003,
+   "name_ja": "秋の茶臼山高原まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1702/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-09-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

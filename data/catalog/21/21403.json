@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 214030001,
+   "registry": null,
+   "name_ja": "来振寺",
+   "name_reading": null,
+   "name_en": "Kiburi-ji Temple",
+   "kind": "temple",
+   "municipality": "21403",
+   "address_ja": null,
+   "town_ja": "大字稲富",
+   "town_en": null,
+   "lat": 35.498783,
+   "lon": 136.651514,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11523695"
+  }
+ ],
+ "events": [
+  {
+   "id": 214030001,
+   "place": 214030001,
+   "name_ja": "来振寺 節分星まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分星まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ono-town-gifu",
+     "url": "https://www.town-ono.jp/0000000413.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

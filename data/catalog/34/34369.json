@@ -1,0 +1,657 @@
+{
+ "places": [
+  {
+   "id": 343690006,
+   "registry": null,
+   "name_ja": "壬生 特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "壬生",
+   "town_en": "Mibu",
+   "lat": 34.684657,
+   "lon": 132.54904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343690007,
+   "registry": null,
+   "name_ja": "Kumahira Park北広島（千代田運動公園総合体育館）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343690008,
+   "registry": null,
+   "name_ja": "志路原ライスセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "志路原",
+   "town_en": "Shijihara",
+   "lat": 34.717865,
+   "lon": 132.445934,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343690009,
+   "registry": null,
+   "name_ja": "交流センター紫の里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343690010,
+   "registry": null,
+   "name_ja": "芸北オークガーデン",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343690011,
+   "registry": null,
+   "name_ja": "道の駅豊平どんぐり村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343690012,
+   "registry": null,
+   "name_ja": "亀山八幡神社周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343690013,
+   "registry": null,
+   "name_ja": "大朝体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "大朝",
+   "town_en": "Oasa",
+   "lat": 34.775841,
+   "lon": 132.462439,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343690014,
+   "registry": null,
+   "name_ja": "芸北文化ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343690015,
+   "registry": null,
+   "name_ja": "本地小学校体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "本地",
+   "town_en": "Honji",
+   "lat": 34.628465,
+   "lon": 132.505627,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 343690007,
+   "place": 343690006,
+   "name_ja": "壬生の花田植",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://kitahiro.jp/about/mibu_hanadaue.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690008,
+   "place": 343690007,
+   "name_ja": "芸石神楽競演大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690009,
+   "place": 343690008,
+   "name_ja": "原東大花田植",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kitahiro.jp/traditional_culture/harahigashi-hanada.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690010,
+   "place": 343690009,
+   "name_ja": "神楽の里千代田神楽競演大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690011,
+   "place": 343690010,
+   "name_ja": "芸北ど用市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690012,
+   "place": 343690011,
+   "name_ja": "とよひら神楽共演大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/news/2026/09/229/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690013,
+   "place": 343690012,
+   "name_ja": "乙九日炎の祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690014,
+   "place": 343690013,
+   "name_ja": "大朝神楽競演大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690015,
+   "place": 343690014,
+   "name_ja": "芸北神楽研究発表大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690016,
+   "place": 343690011,
+   "name_ja": "そばまつりとよひら",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690017,
+   "place": 343690015,
+   "name_ja": "八王子よみがえりフェスタ神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitahiroshima-kagura",
+     "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

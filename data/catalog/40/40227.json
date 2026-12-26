@@ -1,0 +1,132 @@
+{
+ "places": [
+  {
+   "id": 402270001,
+   "registry": null,
+   "name_ja": "北斗宮",
+   "name_reading": "ほくとぐう",
+   "name_en": "Hokutogū",
+   "kind": "shrine",
+   "municipality": "40227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.548444,
+   "lon": 130.745833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11401778"
+  },
+  {
+   "id": 402270002,
+   "registry": null,
+   "name_ja": "益富城跡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 402270001,
+   "place": 402270001,
+   "name_ja": "北斗宮 七夕祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/16324",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/july",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402270002,
+   "place": 402270002,
+   "name_ja": "嘉麻市 一夜城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11447",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

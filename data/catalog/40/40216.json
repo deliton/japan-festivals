@@ -1,0 +1,241 @@
+{
+ "places": [
+  {
+   "id": 402160001,
+   "registry": null,
+   "name_ja": "如意輪寺",
+   "name_reading": null,
+   "name_en": "Nyoirin-ji Temple (Ogori)",
+   "kind": "temple",
+   "municipality": "40216",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.427556,
+   "lon": 130.567528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11446709"
+  },
+  {
+   "id": 402160002,
+   "registry": null,
+   "name_ja": "媛社神社（七夕神社）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40216",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402160003,
+   "registry": null,
+   "name_ja": "小郡運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40216",
+   "address_ja": null,
+   "town_ja": "大保",
+   "town_en": "Oho",
+   "lat": 33.40997,
+   "lon": 130.561396,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 402160001,
+   "place": 402160001,
+   "name_ja": "如意輪寺 火渡り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火渡り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13455",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/january",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402160002,
+   "place": 402160002,
+   "name_ja": "七夕神社の夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13603",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/august",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402160003,
+   "place": 402160003,
+   "name_ja": "夢HANABI",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13607",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/august",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402160005,
+   "place": 402160001,
+   "name_ja": "如意輪寺 楓光会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "楓光会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13720",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

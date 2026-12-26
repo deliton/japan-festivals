@@ -1,0 +1,92 @@
+[
+ {
+  "id": "34212-001",
+  "url": "https://dive-hiroshima.com/feature/feature-140337/",
+  "source": "dive-hiroshima",
+  "events": [
+   342120002,
+   342120003,
+   342120004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-140337/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34212-002",
+  "url": "https://dive-hiroshima.com/feature/feature-97522/",
+  "source": "dive-hiroshima",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://dive-hiroshima.com/feature/feature-97522/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34212-003",
+  "url": "https://hh-kanko.ne.jp/event/410/",
+  "source": "other",
+  "events": [
+   342120004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34212-004",
+  "url": "https://higashihiroshima-kanko.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://higashihiroshima-kanko.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34212-005",
+  "url": "https://www.city.higashihiroshima.lg.jp/material/files/group/10/R809_koho_higashihiroshima_10-17.pdf",
+  "source": "higashihiroshima-city",
+  "events": [
+   342120002,
+   342120004,
+   342120005,
+   342120006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34212-006",
+  "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+  "source": "hiroshima-city",
+  "events": [
+   342120002
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34212-007",
+  "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "source": "hiroshima-prefecture",
+  "events": [],
+  "kind": "open_data",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+  "checked_on": "2026-12-25"
+ }
+]

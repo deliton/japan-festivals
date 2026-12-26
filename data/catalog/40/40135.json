@@ -1,0 +1,745 @@
+{
+ "places": [
+  {
+   "id": 401350001,
+   "registry": null,
+   "name_ja": "鷲尾愛宕神社",
+   "name_reading": null,
+   "name_en": "Washio-atago Shrine",
+   "kind": "shrine",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.585556,
+   "lon": 130.334722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11676235"
+  },
+  {
+   "id": 401350002,
+   "registry": null,
+   "name_ja": "玄界島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350003,
+   "registry": null,
+   "name_ja": "飯盛神社",
+   "name_reading": "いいもりじんじゃ",
+   "name_en": "Īmori Shrine",
+   "kind": "shrine",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.538333,
+   "lon": 130.309389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17192762"
+  },
+  {
+   "id": 401350006,
+   "registry": null,
+   "name_ja": "白鬚神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": "能古",
+   "town_en": "Noko",
+   "lat": 33.622845,
+   "lon": 130.305936,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 401350007,
+   "registry": null,
+   "name_ja": "今宿青木",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350008,
+   "registry": null,
+   "name_ja": "宇田川原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350009,
+   "registry": null,
+   "name_ja": "今宿上町天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350010,
+   "registry": null,
+   "name_ja": "小呂島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350011,
+   "registry": null,
+   "name_ja": "元岡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350012,
+   "registry": null,
+   "name_ja": "城の原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401350013,
+   "registry": null,
+   "name_ja": "草場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40135",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 401350001,
+   "place": 401350001,
+   "name_ja": "鷲尾愛宕神社 除夜祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "除夜祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11571",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/december",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350002,
+   "place": 401350002,
+   "name_ja": "玄界島 界縁祭 秋",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "界縁祭 秋",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/16583",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/october",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350006,
+   "place": 401350006,
+   "name_ja": "能古島白鬚神社 おくんち",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/131",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350007,
+   "place": 401350003,
+   "name_ja": "飯盛神社 流鏑馬行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "流鏑馬行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/132",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350008,
+   "place": 401350007,
+   "name_ja": "今宿青木獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/108",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350009,
+   "place": 401350008,
+   "name_ja": "宇田川原豊年獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "豊年獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/107",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350010,
+   "place": 401350009,
+   "name_ja": "今宿上町天満宮 鬼すべ行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼すべ行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/690",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350011,
+   "place": 401350010,
+   "name_ja": "小呂島の祇園山笠行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園山笠行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/711",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350012,
+   "place": 401350011,
+   "name_ja": "元岡獅子舞・元岡祇園ばやし",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞・元岡祇園ばやし",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:7:18:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/120",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350013,
+   "place": 401350012,
+   "name_ja": "城の原の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/124",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350014,
+   "place": 401350013,
+   "name_ja": "草場の盆綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱引き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/125",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401350015,
+   "place": 401350001,
+   "name_ja": "鷲尾愛宕神社 ほおずき夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ほおずき夏祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-jinjacho",
+     "url": "https://fukuoka-jinjacho.or.jp/shinto/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

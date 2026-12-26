@@ -1,0 +1,80 @@
+[
+ {
+  "id": "21209-001",
+  "url": "https://ja.wikipedia.org/wiki/竹鼻祭り",
+  "source": "wikipedia",
+  "events": [
+   212090001
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/竹鼻祭り",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21209-002",
+  "url": "https://www.city.hashima.lg.jp/2129.html",
+  "source": "hashima-city",
+  "events": [
+   212090003
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.hashima.lg.jp/2129.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21209-003",
+  "url": "https://www.city.hashima.lg.jp/5796.html",
+  "source": "hashima-city",
+  "events": [
+   212090001
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.hashima.lg.jp/5796.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21209-004",
+  "url": "https://www.kankou-gifu.jp/event/detail_1071.html",
+  "source": "gifu-tourism",
+  "events": [
+   212090003
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": null,
+  "index": "https://www.kankou-gifu.jp/event/detail_1071.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21209-005",
+  "url": "https://www.kankou-gifu.jp/event/detail_1315.html",
+  "source": "gifu-tourism",
+  "events": [
+   212090002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_1315.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21209-006",
+  "url": "https://www.pref.gifu.lg.jp/page/6751.html",
+  "source": "gifu-prefecture",
+  "events": [
+   212090003
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.gifu.lg.jp/page/6751.html",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,440 @@
+{
+ "places": [
+  {
+   "id": 406010001,
+   "registry": null,
+   "name_ja": "香春町立総合運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406010002,
+   "registry": null,
+   "name_ja": "鶴岡八幡神社",
+   "name_reading": "つるおかはちまんじんじゃ",
+   "name_en": "Tsuruokahachiman Shrine",
+   "kind": "shrine",
+   "municipality": "40601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.661139,
+   "lon": 130.846528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65293821"
+  },
+  {
+   "id": 406010003,
+   "registry": null,
+   "name_ja": "古宮八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406010004,
+   "registry": null,
+   "name_ja": "香春神社",
+   "name_reading": "かわらじんじゃ",
+   "name_en": "Kawara Shrine",
+   "kind": "shrine",
+   "municipality": "40601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.669638,
+   "lon": 130.840294,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11667602"
+  },
+  {
+   "id": 406010005,
+   "registry": null,
+   "name_ja": "鏡山大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 406010006,
+   "registry": null,
+   "name_ja": "香春町役場前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 406010001,
+   "place": 406010001,
+   "name_ja": "ふるさと香春 夏まつり盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11258",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/august",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406010002,
+   "place": 406010002,
+   "name_ja": "鶴岡八幡神社 宮日祭・流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "宮日祭・流鏑馬",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/16424",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/october",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406010003,
+   "place": 406010003,
+   "name_ja": "古宮八幡神社 神幸行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e5%8f%a4%e5%ae%ae%e5%85%ab%e5%b9%a1%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/page/2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406010004,
+   "place": 406010004,
+   "name_ja": "香春神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:5:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e9%a6%99%e6%98%a5%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406010005,
+   "place": 406010005,
+   "name_ja": "鏡山大神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:5:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e9%8f%a1%e5%b1%b1%e5%a4%a7%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406010006,
+   "place": 406010002,
+   "name_ja": "鶴岡八幡神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/%e9%b6%b4%e5%b2%a1%e5%85%ab%e5%b9%a1%e7%a5%9e%e7%a4%be%e7%a5%9e%e5%b9%b8%e7%a5%ad/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tagawa-matsuri",
+     "url": "https://tagawa-no-matsuri.com/introduce/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406010007,
+   "place": 406010006,
+   "name_ja": "ふるさと香春 秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "places": [
+  {
+   "id": 212160001,
+   "registry": null,
+   "name_ja": "犀川河畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21216",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212160002,
+   "registry": null,
+   "name_ja": "穂積駅南口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21216",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212160001,
+   "place": 212160001,
+   "name_ja": "GIFUみずほ秋花火",
+   "name_reading": "ぎふみずほあきはなび",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/GIFUみずほ秋花火",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212160002,
+   "place": 212160002,
+   "name_ja": "みずほ汽車まつり",
+   "name_reading": "みずほきしゃまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/汽車まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

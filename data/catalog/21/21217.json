@@ -1,0 +1,830 @@
+{
+ "places": [
+  {
+   "id": 212170001,
+   "registry": null,
+   "name_ja": "気多若宮神社",
+   "name_reading": null,
+   "name_en": "Keta Wakamiya Shrine",
+   "kind": "shrine",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.239492,
+   "lon": 137.197883,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3195586"
+  },
+  {
+   "id": 212170002,
+   "registry": null,
+   "name_ja": "飛騨古川まつり会館 まつり広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170003,
+   "registry": null,
+   "name_ja": "円光寺・真宗寺・本光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170004,
+   "registry": null,
+   "name_ja": "神岡町市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170005,
+   "registry": null,
+   "name_ja": "大津神社・白山神社・朝浦八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170006,
+   "registry": null,
+   "name_ja": "常蓮寺",
+   "name_reading": "じょうれんじ",
+   "name_en": "Joren-ji Temple",
+   "kind": "temple",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": "神岡町吉田",
+   "town_en": "Kamiokacho Yoshida",
+   "lat": 36.308139,
+   "lon": 137.283944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q59208918"
+  },
+  {
+   "id": 212170007,
+   "registry": null,
+   "name_ja": "円城寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": "神岡町船津",
+   "town_en": "Kamiokacho Funatsu",
+   "lat": 36.337545,
+   "lon": 137.289757,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212170009,
+   "registry": null,
+   "name_ja": "宮川湖畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170011,
+   "registry": null,
+   "name_ja": "宮田白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": "古川町数河",
+   "town_en": "Furukawacho Sugo",
+   "lat": 36.295415,
+   "lon": 137.195984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212170012,
+   "registry": null,
+   "name_ja": "冨士神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170013,
+   "registry": null,
+   "name_ja": "ナチュールみやがわ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170014,
+   "registry": null,
+   "name_ja": "瀬戸川と白壁土蔵街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212170015,
+   "registry": null,
+   "name_ja": "高田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21217",
+   "address_ja": null,
+   "town_ja": "古川町太江",
+   "town_en": "Furukawacho Taie",
+   "lat": 36.264736,
+   "lon": 137.196427,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 212170001,
+   "place": 212170001,
+   "name_ja": "古川祭",
+   "name_reading": "ふるかわまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "F:4:19:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-19",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/408",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1313.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/古川祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170002,
+   "place": 212170002,
+   "name_ja": "きつね火まつり",
+   "name_reading": "きつねびまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:9:4",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/410",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1339.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/きつね火まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170003,
+   "place": 212170003,
+   "name_ja": "三寺まいり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/407",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1286.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170004,
+   "place": 212170004,
+   "name_ja": "飛騨神岡初金毘羅宵祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/411",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3160.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170005,
+   "place": 212170005,
+   "name_ja": "飛騨神岡祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3820.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/415",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170006,
+   "place": 212170006,
+   "name_ja": "常蓮寺太子踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太子踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/417",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3822.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170007,
+   "place": 212170007,
+   "name_ja": "円城寺 灯籠流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "灯籠流し",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5307.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170009,
+   "place": 212170009,
+   "name_ja": "飛騨古川花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/414",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3818.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170011,
+   "place": 212170011,
+   "name_ja": "数河獅子",
+   "name_reading": "すごうじし",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:9:5",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-city",
+     "url": "https://www.city.hida.gifu.jp/soshiki/32/86727.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6843.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170012,
+   "place": 212170012,
+   "name_ja": "小雀獅子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/427",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6846.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170013,
+   "place": 212170013,
+   "name_ja": "こいこい花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/419",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170014,
+   "place": 212170014,
+   "name_ja": "飛騨の灯り 白壁キャンドルナイト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-tourism",
+     "url": "https://www.hida-kankou.jp/event/937",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212170015,
+   "place": 212170015,
+   "name_ja": "高田神社例祭 神楽獅子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭 神楽獅子",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:4:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-28",
+     "end": "2027-04-28",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6845.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

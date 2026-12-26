@@ -1,0 +1,137 @@
+{
+ "places": [
+  {
+   "id": 231030001,
+   "registry": null,
+   "name_ja": "多奈波太神社周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 231030002,
+   "registry": null,
+   "name_ja": "山田天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 231030001,
+   "place": 231030001,
+   "name_ja": "多奈波太神社 七夕祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030002,
+   "place": 231030002,
+   "name_ja": "山田天満宮 うそ替え神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "うそ替え神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-25",
+     "end": "2027-01-25",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagoya-tourism",
+     "url": "https://www.nagoya-info.jp/event/detail/105/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

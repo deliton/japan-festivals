@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 213020001,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21302",
+   "address_ja": null,
+   "town_ja": "伏屋四丁目",
+   "town_en": "Fuseya 4",
+   "lat": 35.383504,
+   "lon": 136.791242,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 213020001,
+   "place": 213020001,
+   "name_ja": "伏屋の獅子芝居",
+   "name_reading": "ふせやのしししばい",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6755.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伏屋の獅子芝居",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

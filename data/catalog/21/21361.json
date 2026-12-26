@@ -1,0 +1,328 @@
+{
+ "places": [
+  {
+   "id": 213610001,
+   "registry": null,
+   "name_ja": "八重垣神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 213610002,
+   "registry": null,
+   "name_ja": "南宮大社",
+   "name_reading": "なんぐうたいしゃ",
+   "name_en": "Nangū Taisha",
+   "kind": "shrine",
+   "municipality": "21361",
+   "address_ja": null,
+   "town_ja": "宮代",
+   "town_en": "Miyashiro",
+   "lat": 35.360784,
+   "lon": 136.524963,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q704967"
+  },
+  {
+   "id": 213610004,
+   "registry": null,
+   "name_ja": "伊富岐神社",
+   "name_reading": "いぶきじんじゃ",
+   "name_en": "Ibuki Shrine",
+   "kind": "shrine",
+   "municipality": "21361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.37714,
+   "lon": 136.494758,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11379321"
+  }
+ ],
+ "events": [
+  {
+   "id": 213610001,
+   "place": 213610001,
+   "name_ja": "垂井曳やままつり",
+   "name_reading": "たるいひきやままつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "F:5:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1316.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八重垣神社_(垂井町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610002,
+   "place": 213610002,
+   "name_ja": "南宮大社例大祭",
+   "name_reading": "なんぐうたいしゃれいたいさい",
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nangu-taisha",
+     "url": "https://www.nangu-san.com/feast/reitaisai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610003,
+   "place": 213610002,
+   "name_ja": "金山大祭（ふいご祭り）",
+   "name_reading": "かなやまたいさい（ふいごまつり）",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:11:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-08",
+     "end": "2027-11-08",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nangu-taisha",
+     "url": "https://www.nangu-san.com/feast/fuigo.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610005,
+   "place": 213610004,
+   "name_ja": "伊吹祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5747.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610006,
+   "place": 213610002,
+   "name_ja": "南宮大社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nangu-taisha",
+     "url": "https://www.nangu-san.com/feast/setsubun.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nangu-taisha",
+     "url": "https://www.nangu-san.com/feast/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610007,
+   "place": 213610002,
+   "name_ja": "南宮大社 御田植祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御田植祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nangu-taisha",
+     "url": "https://www.nangu-san.com/feast/otaue.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nangu-taisha",
+     "url": "https://www.nangu-san.com/feast/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

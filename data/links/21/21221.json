@@ -1,0 +1,68 @@
+[
+ {
+  "id": "21221-001",
+  "url": "http://www.chisuijinja.jp/guide02.html",
+  "source": "other",
+  "events": [
+   212210003
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "http://www.chisuijinja.jp/guide02.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21221-002",
+  "url": "https://kaizukanko.jp/event.html",
+  "source": "kaizu-tourism",
+  "events": [
+   212210001,
+   212210003
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://kaizukanko.jp/event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21221-003",
+  "url": "https://kaizukanko.jp/event02.html",
+  "source": "kaizu-tourism",
+  "events": [
+   212210001
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kaizukanko.jp/event02.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21221-004",
+  "url": "https://www.kankou-gifu.jp/event/detail_1293.html",
+  "source": "gifu-tourism",
+  "events": [
+   212210001
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_1293.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21221-005",
+  "url": "https://www.pref.gifu.lg.jp/page/6759.html",
+  "source": "gifu-prefecture",
+  "events": [
+   212210001
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.gifu.lg.jp/page/6759.html",
+  "checked_on": "2026-12-25"
+ }
+]

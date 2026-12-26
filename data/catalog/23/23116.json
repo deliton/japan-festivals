@@ -1,0 +1,142 @@
+{
+ "places": [
+  {
+   "id": 231160001,
+   "registry": null,
+   "name_ja": "名古屋市農業センターdelaふぁーむ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23116",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 231160002,
+   "registry": null,
+   "name_ja": "針名神社",
+   "name_reading": "はりなじんじゃ",
+   "name_en": "Harina Shrine",
+   "kind": "shrine",
+   "municipality": "23116",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.116417,
+   "lon": 137.010028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11648156"
+  }
+ ],
+ "events": [
+  {
+   "id": 231160001,
+   "place": 231160001,
+   "name_ja": "名古屋市農業センター しだれ梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2037/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-02-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231160002,
+   "place": 231160002,
+   "name_ja": "針名神社天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "MON:7:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-20",
+     "end": "2026-07-20",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

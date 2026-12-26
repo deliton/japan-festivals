@@ -1,0 +1,68 @@
+[
+ {
+  "id": "21208-001",
+  "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+  "source": "wikipedia",
+  "events": [
+   212080004
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21208-002",
+  "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+  "source": "mizunami-city",
+  "events": [
+   212080001,
+   212080004,
+   212080006,
+   212080007,
+   212080008,
+   212080009,
+   212080010,
+   212080011,
+   212080012,
+   212080014,
+   212080015,
+   212080016,
+   212080017,
+   212080018,
+   212080019
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21208-003",
+  "url": "https://www.city.mizunami.lg.jp/kankou_bunka/bunkazai/1001295/1007625.html",
+  "source": "mizunami-city",
+  "events": [
+   212080017
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.mizunami.lg.jp/kankou_bunka/bunkazai/1001295/1007625.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21208-004",
+  "url": "https://www.kankou-gifu.jp/event/detail_3514.html",
+  "source": "gifu-tourism",
+  "events": [
+   212080001
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_3514.html",
+  "checked_on": "2026-12-25"
+ }
+]

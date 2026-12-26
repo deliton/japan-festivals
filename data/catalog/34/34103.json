@@ -1,0 +1,89 @@
+{
+ "places": [
+  {
+   "id": 341030001,
+   "registry": null,
+   "name_ja": "広島港1万トンバース",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.354101,
+   "lon": 132.462089,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 341030001,
+   "place": 341030001,
+   "name_ja": "広島みなと夢花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "SAT:9:4",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://minato-yumehanabi.com/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/tourism-culture/tourism/1021450/1021418/1021420/1049557.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/feature/feature-97522/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1050817/1051991.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

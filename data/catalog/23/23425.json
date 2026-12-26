@@ -1,0 +1,84 @@
+{
+ "places": [
+  {
+   "id": 234250001,
+   "registry": null,
+   "name_ja": "冨吉建速神社・八剱社",
+   "name_reading": "とみよしたけはやじんじゃ・はちけんしゃ",
+   "name_en": "Sunari Shrine",
+   "kind": "shrine",
+   "municipality": "23425",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.147444,
+   "lon": 136.787944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60990906"
+  }
+ ],
+ "events": [
+  {
+   "id": 234250001,
+   "place": 234250001,
+   "name_ja": "須成祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "sea_procession",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/321/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/105/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/soshiki/bunkazai/yamahokoyatai.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "21604-001",
+  "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+  "source": "wikipedia",
+  "events": [
+   216040001
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21604-002",
+  "url": "https://www.vill.shirakawa.lg.jp/2223.htm",
+  "source": "shirakawa-village",
+  "events": [
+   216040001,
+   216040003,
+   216040004
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.vill.shirakawa.lg.jp/2223.htm",
+  "checked_on": "2026-12-25"
+ }
+]

@@ -1,0 +1,308 @@
+{
+ "places": [
+  {
+   "id": 112120003,
+   "registry": null,
+   "name_ja": "都幾川リバーサイドパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112120004,
+   "registry": null,
+   "name_ja": "箭弓稲荷神社",
+   "name_reading": "やきゅういなりじんじゃ",
+   "name_en": "Yakyū Inari Shrine",
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.034444,
+   "lon": 139.398611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11603300"
+  },
+  {
+   "id": 112120005,
+   "registry": null,
+   "name_ja": "大鳥神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112120006,
+   "registry": null,
+   "name_ja": "妙昌寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112120003,
+   "place": 112120003,
+   "name_ja": "ひがしまつやま花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112120004,
+   "place": 112120004,
+   "name_ja": "箭弓稲荷神社 牡丹祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "牡丹祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-04-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112120005,
+   "place": 112120005,
+   "name_ja": "大鳥神社 酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "酉の市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-12-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112120006,
+   "place": 112120004,
+   "name_ja": "箭弓稲荷神社 初午祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-03-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112120007,
+   "place": 112120006,
+   "name_ja": "妙昌寺 若水荒行式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "若水荒行式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/wakamizuaragyou2027/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

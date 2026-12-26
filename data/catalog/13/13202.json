@@ -1,0 +1,75 @@
+{
+ "places": [
+  {
+   "id": 132020001,
+   "registry": null,
+   "name_ja": "国営昭和記念公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13202",
+   "address_ja": null,
+   "town_ja": "緑町",
+   "town_en": "Midoricho",
+   "lat": 35.707447,
+   "lon": 139.40441,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 132020001,
+   "place": 132020001,
+   "name_ja": "立川まつり国営昭和記念公園花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev045/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/story/guide/fireworks-guide/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

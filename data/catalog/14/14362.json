@@ -1,0 +1,70 @@
+{
+ "places": [
+  {
+   "id": 143620001,
+   "registry": null,
+   "name_ja": "四季の里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14362",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 143620001,
+   "place": 143620001,
+   "name_ja": "大井里山花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

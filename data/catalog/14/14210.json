@@ -1,0 +1,794 @@
+{
+ "places": [
+  {
+   "id": 142100001,
+   "registry": null,
+   "name_ja": "海南神社",
+   "name_reading": "かいなんじんじゃ",
+   "name_en": "Kainan Shrine",
+   "kind": "shrine",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": "三崎四丁目",
+   "town_en": "Misaki 4",
+   "lat": 35.142756,
+   "lon": 139.618844,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11558784"
+  },
+  {
+   "id": 142100002,
+   "registry": null,
+   "name_ja": "三戸海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": "初声町三戸",
+   "town_en": "Hassemachi Mito",
+   "lat": 35.172833,
+   "lon": 139.628053,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142100003,
+   "registry": null,
+   "name_ja": "白山神社（菊名）",
+   "name_reading": "はくさんじんじゃ",
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": "南下浦町菊名",
+   "town_en": "Minamishitauramachi Kikuna",
+   "lat": 35.176889,
+   "lon": 139.652528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q138823448"
+  },
+  {
+   "id": 142100004,
+   "registry": null,
+   "name_ja": "三戸諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": "初声町三戸",
+   "town_en": "Hassemachi Mito",
+   "lat": 35.172833,
+   "lon": 139.628053,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142100005,
+   "registry": null,
+   "name_ja": "走湯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": "南下浦町金田",
+   "town_en": "Minamishitauramachi Kaneda",
+   "lat": 35.162896,
+   "lon": 139.651037,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142100006,
+   "registry": null,
+   "name_ja": "諏訪神社（上宮田）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": "南下浦町上宮田",
+   "town_en": "Minamishitauramachi Kamimiyada",
+   "lat": 35.19202,
+   "lon": 139.652383,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142100008,
+   "registry": null,
+   "name_ja": "三浦海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142100009,
+   "registry": null,
+   "name_ja": "三崎下町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142100011,
+   "registry": null,
+   "name_ja": "荒井浜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 142100001,
+   "place": 142100001,
+   "name_ja": "チャッキラコ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p399767.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100002,
+   "place": 142100002,
+   "name_ja": "三戸のオショロ流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "sea_procession",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p399767.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100003,
+   "place": 142100003,
+   "name_ja": "菊名の飴屋踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:23",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p399767.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100004,
+   "place": 142100004,
+   "name_ja": "三戸の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100005,
+   "place": 142100001,
+   "name_ja": "海南神社夏例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "WD:7:3:0:-2:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100006,
+   "place": 142100005,
+   "name_ja": "金田走湯神社の祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:7:21",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-21",
+     "end": "2027-07-21",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100007,
+   "place": 142100006,
+   "name_ja": "上宮田諏訪神社の祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:7:27",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-27",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100009,
+   "place": 142100001,
+   "name_ja": "海南神社面神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "面神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100010,
+   "place": 142100001,
+   "name_ja": "海南神社のいなりっこ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "いなりっこ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100011,
+   "place": 142100001,
+   "name_ja": "海南神社八雲祭（お天王様）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八雲祭（お天王様）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SAT:6:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100012,
+   "place": 142100008,
+   "name_ja": "三浦海岸納涼まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼まつり花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100013,
+   "place": 142100009,
+   "name_ja": "三崎木遣みこしパレード",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142100015,
+   "place": 142100011,
+   "name_ja": "道寸祭り・笠懸",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miura-city",
+     "url": "https://www.city.miura.kanagawa.jp/soshiki/kankoshokoka/kankoshokoka_kanko/9817.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

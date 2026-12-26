@@ -1,0 +1,215 @@
+{
+ "places": [
+  {
+   "id": 53480002,
+   "registry": null,
+   "name_ja": "惣三郎沼公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05348",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 53480003,
+   "registry": null,
+   "name_ja": "森岳温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05348",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 53480004,
+   "registry": null,
+   "name_ja": "道の駅ことおか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05348",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 53480003,
+   "place": 53480002,
+   "name_ja": "惣三郎沼公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitane-town",
+     "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/shokokankokoryuka/2/306.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53480004,
+   "place": 53480003,
+   "name_ja": "森岳温泉夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://mitanekanko.com/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "mitane-town",
+     "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/shokokankokoryuka/2/306.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "mitane-town",
+     "url": "https://www.town.mitane.akita.jp/event/3739.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53480005,
+   "place": 53480004,
+   "name_ja": "道の駅ことおか祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitane-town",
+     "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/shokokankokoryuka/2/306.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

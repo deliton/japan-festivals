@@ -1,0 +1,990 @@
+{
+ "places": [
+  {
+   "id": 142060001,
+   "registry": null,
+   "name_ja": "寺山神社",
+   "name_reading": "てらやまじんじゃ",
+   "name_en": "Terayama Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "根府川",
+   "town_en": "Nebukawa",
+   "lat": 35.198618,
+   "lon": 139.116646,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060002,
+   "registry": null,
+   "name_ja": "宗我神社",
+   "name_reading": "そがじんじゃ",
+   "name_en": "Soga Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "曽我谷津",
+   "town_en": "Soga Yatsu",
+   "lat": 35.307385,
+   "lon": 139.186852,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q123046001"
+  },
+  {
+   "id": 142060003,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "扇町五丁目",
+   "town_en": "Ogicho 5",
+   "lat": 35.274327,
+   "lon": 139.157533,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060004,
+   "registry": null,
+   "name_ja": "小田原城址公園",
+   "name_reading": null,
+   "name_en": "Odawara Castle Park",
+   "kind": "venue",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "城内",
+   "town_en": "Jonai",
+   "lat": 35.25075,
+   "lon": 139.154778,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11462957"
+  },
+  {
+   "id": 142060005,
+   "registry": null,
+   "name_ja": "秋葉山量覚院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "板橋",
+   "town_en": "Itabashi",
+   "lat": 35.248778,
+   "lon": 139.140163,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060006,
+   "registry": null,
+   "name_ja": "勝福寺（飯泉観音）",
+   "name_reading": null,
+   "name_en": "Shōfuku-ji Temple",
+   "kind": "temple",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "飯泉",
+   "town_en": "Iizumi",
+   "lat": 35.280028,
+   "lon": 139.164333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3482769"
+  },
+  {
+   "id": 142060007,
+   "registry": null,
+   "name_ja": "白髭神社",
+   "name_reading": "しらひげじんじゃ",
+   "name_en": "Shirahige Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "小船",
+   "town_en": "Obune",
+   "lat": 35.303611,
+   "lon": 139.227778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11580498"
+  },
+  {
+   "id": 142060008,
+   "registry": null,
+   "name_ja": "宗福院地蔵堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "板橋",
+   "town_en": "Itabashi",
+   "lat": 35.248778,
+   "lon": 139.140163,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060009,
+   "registry": null,
+   "name_ja": "満福寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "中里",
+   "town_en": "Nakazato",
+   "lat": 35.283038,
+   "lon": 139.185587,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060010,
+   "registry": null,
+   "name_ja": "山王神社",
+   "name_reading": "さんのうじんじゃ",
+   "name_en": "Sannō Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "浜町四丁目",
+   "town_en": "Hamacho 4",
+   "lat": 35.256139,
+   "lon": 139.169806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134892431"
+  },
+  {
+   "id": 142060011,
+   "registry": null,
+   "name_ja": "下曽我 ふれあいの郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "曽我原",
+   "town_en": "Soga Hara",
+   "lat": 35.300775,
+   "lon": 139.188836,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060012,
+   "registry": null,
+   "name_ja": "酒匂川スポーツ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142060013,
+   "registry": null,
+   "name_ja": "小田原城址公園",
+   "name_reading": null,
+   "name_en": "Odawara Castle Park",
+   "kind": "venue",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.25075,
+   "lon": 139.154778,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11462957"
+  },
+  {
+   "id": 142060014,
+   "registry": null,
+   "name_ja": "曽我梅林",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142060015,
+   "registry": null,
+   "name_ja": "松原神社",
+   "name_reading": null,
+   "name_en": "Matsubara Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.249457,
+   "lon": 139.159889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11529437"
+  }
+ ],
+ "events": [
+  {
+   "id": 142060001,
+   "place": 142060001,
+   "name_ja": "根府川寺山神社の鹿島踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060002,
+   "place": 142060002,
+   "name_ja": "宗我神社祭礼（曽我別所寿獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼（曽我別所寿獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060003,
+   "place": 142060003,
+   "name_ja": "多古白山神社祭礼（小田原囃子）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060004,
+   "place": 142060004,
+   "name_ja": "小田原ちょうちんまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "SD:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060005,
+   "place": 142060005,
+   "name_ja": "秋葉山火防祭",
+   "name_reading": "あきばさんひぶせまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:12:6",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-06",
+     "end": "2027-12-06",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060006,
+   "place": 142060006,
+   "name_ja": "飯泉観音だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:17:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-17",
+     "end": "2027-12-18",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060007,
+   "place": 142060007,
+   "name_ja": "白髭神社の奉射祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "奉射祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060008,
+   "place": 142060001,
+   "name_ja": "根府川の福踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060009,
+   "place": 142060008,
+   "name_ja": "板橋地蔵尊大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060010,
+   "place": 142060009,
+   "name_ja": "満福寺の火伏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火伏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060011,
+   "place": 142060010,
+   "name_ja": "山王神社祭礼（大漁木遣唄）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼（大漁木遣唄）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060012,
+   "place": 142060011,
+   "name_ja": "曽我の傘焼きまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060013,
+   "place": 142060012,
+   "name_ja": "小田原酒匂川花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060014,
+   "place": 142060013,
+   "name_ja": "小田原北條五代祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060015,
+   "place": 142060014,
+   "name_ja": "小田原梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060016,
+   "place": 142060015,
+   "name_ja": "松原神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:5:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.odawara-kankou.com/topics/article/reitaisai.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

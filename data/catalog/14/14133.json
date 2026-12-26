@@ -1,0 +1,410 @@
+{
+ "places": [
+  {
+   "id": 141330001,
+   "registry": null,
+   "name_ja": "新城神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "新城中町",
+   "town_en": "Shinjonakacho",
+   "lat": 35.583254,
+   "lon": 139.633532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141330002,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "上小田中六丁目",
+   "town_en": "Kamikodanaka 6",
+   "lat": 35.582178,
+   "lon": 139.645375,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141330003,
+   "registry": null,
+   "name_ja": "大戸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "下小田中一丁目",
+   "town_en": "Shimokodanaka 1",
+   "lat": 35.579784,
+   "lon": 139.637806,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141330004,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine (Kawasaki)",
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "宮内四丁目",
+   "town_en": "Miyauchi 4",
+   "lat": 35.58625,
+   "lon": 139.645556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q111281023"
+  },
+  {
+   "id": 141330005,
+   "registry": null,
+   "name_ja": "神明大神（中丸子）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "中丸子",
+   "town_en": "Nakamaruko",
+   "lat": 35.568518,
+   "lon": 139.668859,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141330006,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": "ひえじんじゃ",
+   "name_en": "Hie Shrine",
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.579028,
+   "lon": 139.667833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q111281153"
+  }
+ ],
+ "events": [
+  {
+   "id": 141330001,
+   "place": 141330001,
+   "name_ja": "新城神社例大祭（囃子曲持）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（囃子曲持）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330002,
+   "place": 141330001,
+   "name_ja": "悪魔祓いの獅子舞（新城神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:1:2:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330003,
+   "place": 141330002,
+   "name_ja": "神地神明神社秋季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330004,
+   "place": 141330003,
+   "name_ja": "大戸神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330005,
+   "place": 141330004,
+   "name_ja": "宮内春日神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330006,
+   "place": 141330005,
+   "name_ja": "神明大神のオビシャ神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001872.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330008,
+   "place": 141330006,
+   "name_ja": "日枝神社例大祭（丸子山王祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（丸子山王祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001872.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

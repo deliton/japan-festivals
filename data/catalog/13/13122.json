@@ -1,0 +1,447 @@
+{
+ "places": [
+  {
+   "id": 131220001,
+   "registry": null,
+   "name_ja": "柴又帝釈天",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220002,
+   "registry": null,
+   "name_ja": "柴又公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220004,
+   "registry": null,
+   "name_ja": "柴又野球場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "柴又七丁目",
+   "town_en": "Shibamata 7",
+   "lat": 35.759287,
+   "lon": 139.879658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220005,
+   "registry": null,
+   "name_ja": "葛西神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東金町六丁目",
+   "town_en": "Higashikanamachi 6",
+   "lat": 35.772059,
+   "lon": 139.878852,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220006,
+   "registry": null,
+   "name_ja": "柴又八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "柴又三丁目",
+   "town_en": "Shibamata 3",
+   "lat": 35.760223,
+   "lon": 139.872372,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220009,
+   "registry": null,
+   "name_ja": "南蔵院",
+   "name_reading": null,
+   "name_en": "Nanzō-in Temple",
+   "kind": "temple",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元二丁目",
+   "town_en": "Higashimizumoto 2",
+   "lat": 35.779838,
+   "lon": 139.870653,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 131220001,
+   "place": 131220001,
+   "name_ja": "柴又帝釈天 節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220002,
+   "place": 131220001,
+   "name_ja": "柴又帝釈天 庚申の日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "庚申の日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220003,
+   "place": 131220002,
+   "name_ja": "柴又さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220005,
+   "place": 131220004,
+   "name_ja": "葛飾納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-28",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev042/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220006,
+   "place": 131220001,
+   "name_ja": "柴又帝釈天 川施餓鬼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "川施餓鬼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220007,
+   "place": 131220005,
+   "name_ja": "葛西神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220008,
+   "place": 131220006,
+   "name_ja": "柴又八幡神社 神獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220011,
+   "place": 131220009,
+   "name_ja": "南蔵院 しばられ地蔵縄解き供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "しばられ地蔵縄解き供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:31",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2027-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

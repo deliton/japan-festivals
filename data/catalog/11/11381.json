@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 113810001,
+   "registry": null,
+   "name_ja": "駒衣地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11381",
+   "address_ja": null,
+   "town_ja": "大字駒衣",
+   "town_en": null,
+   "lat": 36.176845,
+   "lon": 139.169195,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 113810001,
+   "place": 113810001,
+   "name_ja": "駒衣の伊勢音頭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "places": [
+  {
+   "id": 112020001,
+   "registry": null,
+   "name_ja": "熊谷市街地・お祭り広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112020002,
+   "registry": null,
+   "name_ja": "荒川河畔（荒川大橋下流側）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112020001,
+   "place": 112020001,
+   "name_ja": "熊谷うちわ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "F:7:20:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-20",
+     "end": "2026-07-22",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-22",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/kumagayautiwamaturi/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112020002,
+   "place": 112020002,
+   "name_ja": "熊谷花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/42039/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "13205-001",
+  "url": "https://www.city.ome.tokyo.jp/soshiki/76/13867.html",
+  "source": "ome-city",
+  "events": [
+   132050002
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.city.ome.tokyo.jp/soshiki/76/13867.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13205-002",
+  "url": "https://www.gotokyo.org/jp/spot/ev117/index.html",
+  "source": "go-tokyo",
+  "events": [
+   132050001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.gotokyo.org/jp/spot/ev117/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13205-003",
+  "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+  "source": "go-tokyo",
+  "events": [
+   132050001
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13205-004",
+  "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+  "source": "ome-tourism",
+  "events": [
+   132050001,
+   132050002,
+   132050003,
+   132050004,
+   132050005,
+   132050006
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+  "checked_on": "2026-12-25"
+ }
+]

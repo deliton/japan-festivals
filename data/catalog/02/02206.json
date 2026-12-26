@@ -1,0 +1,410 @@
+{
+ "places": [
+  {
+   "id": 22060001,
+   "registry": null,
+   "name_ja": "十和田湖休屋 多目的広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22060003,
+   "registry": null,
+   "name_ja": "中央公園緑地・官庁街通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22060004,
+   "registry": null,
+   "name_ja": "十和田湖畔休屋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22060005,
+   "registry": null,
+   "name_ja": "中央公園緑地・陸上競技場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22060006,
+   "registry": null,
+   "name_ja": "三本木大通り・官庁街通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 22060001,
+   "place": 22060001,
+   "name_ja": "十和田湖冬物語",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8175.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060004,
+   "place": 22060003,
+   "name_ja": "十和田市春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-18",
+     "end": "2026-05-05",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_1467.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_8_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "towada-city",
+     "url": "https://www.city.towada.lg.jp/kanko/event/2026matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060005,
+   "place": 22060004,
+   "name_ja": "十和田湖湖水まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8909.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060006,
+   "place": 22060005,
+   "name_ja": "十和田市夏まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8921.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "towada-city",
+     "url": "https://www.city.towada.lg.jp/kanko/event/2026matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060007,
+   "place": 22060006,
+   "name_ja": "十和田市秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-04",
+     "end": "2026-09-06",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8957.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_4_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "towada-city",
+     "url": "https://www.city.towada.lg.jp/kanko/event/2026matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

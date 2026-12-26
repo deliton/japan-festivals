@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 112310002,
+   "registry": null,
+   "name_ja": "旧中山道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11231",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112310002,
+   "place": 112310002,
+   "name_ja": "桶川祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:7:15:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okegawa-city",
+     "url": "https://www.city.okegawa.lg.jp/soshiki/kyoiku/rekishi/rekishi-bunka/15081.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "places": [
+  {
+   "id": 52130001,
+   "registry": null,
+   "name_ja": "米代川河川緑地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52130002,
+   "registry": null,
+   "name_ja": "綴子神社",
+   "name_reading": "つづれこじんじゃ",
+   "name_en": "Tsuzureko Shrine",
+   "kind": "shrine",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 40.253194,
+   "lon": 140.368444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109768057"
+  },
+  {
+   "id": 52130004,
+   "registry": null,
+   "name_ja": "合川健康広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52130005,
+   "registry": null,
+   "name_ja": "阿仁河川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "阿仁銀山",
+   "town_en": "Ani Ginzan",
+   "lat": 39.992219,
+   "lon": 140.398303,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130006,
+   "registry": null,
+   "name_ja": "四季美湖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52130007,
+   "registry": null,
+   "name_ja": "大太鼓の館 野外ステージ（道の駅たかのす内）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52130009,
+   "registry": null,
+   "name_ja": "合川公民館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52130010,
+   "registry": null,
+   "name_ja": "北秋田市民ふれあいプラザ コムコム",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 52130001,
+   "place": 52130001,
+   "name_ja": "北秋田市米代川花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6035",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130002,
+   "place": 52130002,
+   "name_ja": "八幡宮綴子神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:7:14:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6038",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/p11058",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/featured_contents/festival",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130004,
+   "place": 52130004,
+   "name_ja": "合川ふるさとまつり・合川まと火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6037",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130005,
+   "place": 52130005,
+   "name_ja": "阿仁の花火と灯籠流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6041",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130006,
+   "place": 52130006,
+   "name_ja": "森吉四季美湖まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130007,
+   "place": 52130007,
+   "name_ja": "たかのす太鼓まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6040",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130010,
+   "place": 52130009,
+   "name_ja": "合川万灯火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6037",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130012,
+   "place": 52130010,
+   "name_ja": "北秋田市民盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6048",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/genre/kankou/category/maturi_event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

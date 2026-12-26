@@ -1,0 +1,457 @@
+{
+ "places": [
+  {
+   "id": 112060002,
+   "registry": null,
+   "name_ja": "久伊豆神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": "大字長野",
+   "town_en": null,
+   "lat": 36.134065,
+   "lon": 139.483866,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112060003,
+   "registry": null,
+   "name_ja": "水城公園付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112060004,
+   "registry": null,
+   "name_ja": "さきたま古墳公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112060005,
+   "registry": null,
+   "name_ja": "本町通り周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112060006,
+   "registry": null,
+   "name_ja": "行田市駅北側忍川翔栄橋付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112060007,
+   "registry": null,
+   "name_ja": "忍城址周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112060008,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112060002,
+   "place": 112060002,
+   "name_ja": "長野ささら獅子舞（久伊豆神社秋季例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112060003,
+   "place": 112060003,
+   "name_ja": "行田春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112060004,
+   "place": 112060004,
+   "name_ja": "さきたま火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:5:4:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/130971/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/cat_event/festival/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112060005,
+   "place": 112060005,
+   "name_ja": "行田浮き城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-25",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/137061/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/cat_event/festival/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112060006,
+   "place": 112060006,
+   "name_ja": "忍川とうろう流し納涼大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/136984/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/cat_event/festival/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112060007,
+   "place": 112060007,
+   "name_ja": "行田商工祭・忍城時代まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/101130/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/cat_event/festival/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112060008,
+   "place": 112060008,
+   "name_ja": "行田 酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-06",
+     "end": "2027-12-06",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gyoda-tourism",
+     "url": "https://www.gyoda-kankoukyoukai.jp/22653",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

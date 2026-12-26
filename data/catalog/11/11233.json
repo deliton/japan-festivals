@@ -1,0 +1,79 @@
+{
+ "places": [
+  {
+   "id": 112330004,
+   "registry": null,
+   "name_ja": "本宿天神社・北本駅東口駅前ロータリー",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11233",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112330004,
+   "place": 112330004,
+   "name_ja": "北本 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitamoto-city",
+     "url": "https://www.city.kitamoto.lg.jp/kanko/event/natsu/18297.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/136505/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

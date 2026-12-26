@@ -1,0 +1,74 @@
+{
+ "places": [
+  {
+   "id": 112400001,
+   "registry": null,
+   "name_ja": "幸手駅東口周辺・中央通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11240",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112400001,
+   "place": 112400001,
+   "name_ja": "幸手夏祭り（八坂の夏祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-12",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "satte-city",
+     "url": "https://www.city.satte.lg.jp/soshiki/shoukoukankou/3/2223.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

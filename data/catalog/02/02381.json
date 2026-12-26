@@ -1,0 +1,208 @@
+{
+ "places": [
+  {
+   "id": 23810001,
+   "registry": null,
+   "name_ja": "多目的ホール「あぷる」",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02381",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 23810003,
+   "registry": null,
+   "name_ja": "海童神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "02381",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 23810004,
+   "registry": null,
+   "name_ja": "板柳町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02381",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 23810001,
+   "place": 23810001,
+   "name_ja": "板柳町民祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-21",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8993.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_2_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 23810003,
+   "place": 23810003,
+   "name_ja": "海童神社 宵宮",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "宵宮",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hirosaki-tourism",
+     "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 23810004,
+   "place": 23810004,
+   "name_ja": "りんご灯まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

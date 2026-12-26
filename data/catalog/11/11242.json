@@ -1,0 +1,192 @@
+{
+ "places": [
+  {
+   "id": 112420001,
+   "registry": null,
+   "name_ja": "高麗神社",
+   "name_reading": "こまじんじゃ",
+   "name_en": "Koma Shrine",
+   "kind": "shrine",
+   "municipality": "11242",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.898583,
+   "lon": 139.322806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q10855289"
+  }
+ ],
+ "events": [
+  {
+   "id": 112420001,
+   "place": 112420001,
+   "name_ja": "高麗神社 例祭（獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koma-shrine",
+     "url": "https://komajinja.or.jp/saiji/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/177/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112420002,
+   "place": 112420001,
+   "name_ja": "高麗神社 桜祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koma-shrine",
+     "url": "https://komajinja.or.jp/saiji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112420003,
+   "place": 112420001,
+   "name_ja": "高麗神社 民謡踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "民謡踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koma-shrine",
+     "url": "https://komajinja.or.jp/saiji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 112420004,
+   "place": 112420001,
+   "name_ja": "シオレマダン",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koma-shrine",
+     "url": "https://komajinja.or.jp/saiji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

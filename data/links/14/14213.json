@@ -1,0 +1,104 @@
+[
+ {
+  "id": "14213-001",
+  "url": "https://kanagawa-mzg.jp/schedule",
+  "source": "kanagawa-folk-arts",
+  "events": [],
+  "kind": "preservation",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-002",
+  "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+  "source": "kanagawa-folk-arts",
+  "events": [
+   142130001,
+   142130002
+  ],
+  "kind": "preservation",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-003",
+  "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+  "source": "kanagawa-folk-arts",
+  "events": [
+   142130001,
+   142130002
+  ],
+  "kind": "preservation",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-004",
+  "url": "https://www.city.yamato.lg.jp/gyosei/soshik/76/shinoshokai/shichonoheya/kodokiroku/reiwa6nen_kakonodoko_1/25123.html",
+  "source": "yamato-city",
+  "events": [
+   142130004
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.yamato.lg.jp/gyosei/soshik/76/shinoshokai/shichonoheya/kodokiroku/reiwa6nen_kakonodoko_1/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-005",
+  "url": "https://www.city.yamato.lg.jp/gyosei/soshik/76/shinoshokai/shichonoheya/kodokiroku/reiwa6nen_kakonodoko_1/index.html",
+  "source": "yamato-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.yamato.lg.jp/gyosei/soshik/76/shinoshokai/shichonoheya/kodokiroku/reiwa6nen_kakonodoko_1/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-006",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+  "source": "kanagawa-tourism",
+  "events": [
+   142130003
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-007",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+  "source": "kanagawa-tourism",
+  "events": [
+   142130034
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-008",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "source": "kanagawa-tourism",
+  "events": [
+   142130003
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ }
+]

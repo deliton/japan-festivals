@@ -1,0 +1,75 @@
+{
+ "places": [
+  {
+   "id": 23210001,
+   "registry": null,
+   "name_ja": "白八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "02321",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 23210001,
+   "place": 23210001,
+   "name_ja": "白八幡宮大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "M:8",
+   "every_years": 4,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2029,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "ajigasawa-town",
+     "url": "https://www.town.ajigasawa.lg.jp/taisai/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ajigasawa-town",
+     "url": "https://www.town.ajigasawa.lg.jp/taisai/course.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,848 @@
+{
+ "places": [
+  {
+   "id": 142030001,
+   "registry": null,
+   "name_ja": "田村八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": "田村",
+   "town_en": "Tamura",
+   "lat": 35.374842,
+   "lon": 139.370601,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142030002,
+   "registry": null,
+   "name_ja": "前鳥神社",
+   "name_reading": "さきとりじんじゃ",
+   "name_en": "Sakitori Shrine",
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": "四之宮",
+   "town_en": "Shinomiya",
+   "lat": 35.357134,
+   "lon": 139.364658,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11397865"
+  },
+  {
+   "id": 142030003,
+   "registry": null,
+   "name_ja": "三嶋神社",
+   "name_reading": "みしまじんじゃ",
+   "name_en": "Mishima Shrine",
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": "夕陽ケ丘",
+   "town_en": "Yuhigaoka",
+   "lat": 35.325,
+   "lon": 139.358611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11355333"
+  },
+  {
+   "id": 142030004,
+   "registry": null,
+   "name_ja": "ひらつかタマ三郎漁港（新港）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142030005,
+   "registry": null,
+   "name_ja": "鈴川（船橋～新大畑橋間）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142030006,
+   "registry": null,
+   "name_ja": "平塚八幡宮",
+   "name_reading": null,
+   "name_en": "Hiratsuka Hachimangū",
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.333953,
+   "lon": 139.349125,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11482330"
+  },
+  {
+   "id": 142030007,
+   "registry": null,
+   "name_ja": "湘南スターモール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142030008,
+   "registry": null,
+   "name_ja": "村井弦斎公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142030009,
+   "registry": null,
+   "name_ja": "渋田川鷹匠橋付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142030010,
+   "registry": null,
+   "name_ja": "ひらしん平塚文化芸術ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 142030001,
+   "place": 142030001,
+   "name_ja": "田村八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030002,
+   "place": 142030002,
+   "name_ja": "前鳥神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:9:27:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-27",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "http://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p520428.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030003,
+   "place": 142030003,
+   "name_ja": "三嶋神社の里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030004,
+   "place": 142030004,
+   "name_ja": "湘南ひらつか花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "WD:8:4:4:0:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-28",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030005,
+   "place": 142030005,
+   "name_ja": "鈴川鯉のぼりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030006,
+   "place": 142030006,
+   "name_ja": "平塚八幡宮節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030008,
+   "place": 142030007,
+   "name_ja": "湘南ひらつか七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "tanabata",
+   "rule": "WD:7:1:4:0:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-02",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030009,
+   "place": 142030003,
+   "name_ja": "三嶋神社例大祭 浜降祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭 浜降祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030010,
+   "place": 142030006,
+   "name_ja": "平塚八幡宮例大祭 浜降祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭 浜降祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030011,
+   "place": 142030006,
+   "name_ja": "平塚八幡宮ぼんぼり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ぼんぼり祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030012,
+   "place": 142030008,
+   "name_ja": "村井弦斎まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030013,
+   "place": 142030009,
+   "name_ja": "渋田川桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030014,
+   "place": 142030006,
+   "name_ja": "平塚の大鷲社酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030015,
+   "place": 142030006,
+   "name_ja": "平塚の歳の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030016,
+   "place": 142030010,
+   "name_ja": "ひらつか民俗芸能まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiratsuka-city",
+     "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

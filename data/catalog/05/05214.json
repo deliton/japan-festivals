@@ -1,0 +1,263 @@
+{
+ "places": [
+  {
+   "id": 52140001,
+   "registry": null,
+   "name_ja": "象潟海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52140002,
+   "registry": null,
+   "name_ja": "金浦山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52140003,
+   "registry": null,
+   "name_ja": "金峰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "象潟町小滝",
+   "town_en": "Kisakatamachi Kodaki",
+   "lat": 39.16154,
+   "lon": 139.956399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52140004,
+   "registry": null,
+   "name_ja": "奈曽会館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "象潟町小滝",
+   "town_en": "Kisakatamachi Kodaki",
+   "lat": 39.16154,
+   "lon": 139.956399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 52140001,
+   "place": 52140001,
+   "name_ja": "にかほの花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nikaho-tourism",
+     "url": "https://nikaho-kanko.jp/nikahoshihanabitaikai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140002,
+   "place": 52140002,
+   "name_ja": "掛魚まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:2:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-04",
+     "end": "2027-02-04",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nikaho-tourism",
+     "url": "https://nikaho-kanko.jp/2-4%E6%8E%9B%E9%AD%9A%E3%81%BE%E3%81%A4%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/featured_contents/festival",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140003,
+   "place": 52140003,
+   "name_ja": "小滝のチョウクライロ舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nikaho-city",
+     "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/2/1/1805.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nikaho-tourism",
+     "url": "https://nikaho-kanko.jp/%E3%80%8C%E9%B3%A5%E6%B5%B7%E5%B1%B1%E5%B0%8F%E6%BB%9D%E7%95%AA%E6%A5%BD%E8%88%9E%E3%83%BB%E3%83%81%E3%83%A7%E3%82%A6%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%AD%E8%88%9E%E3%80%8D%E4%BB%A4%E5%92%8C8%E5%B9%B4/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140004,
+   "place": 52140004,
+   "name_ja": "鳥海山小滝番楽舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nikaho-tourism",
+     "url": "https://nikaho-kanko.jp/%E3%80%8C%E9%B3%A5%E6%B5%B7%E5%B1%B1%E5%B0%8F%E6%BB%9D%E7%95%AA%E6%A5%BD%E8%88%9E%E3%83%BB%E3%83%81%E3%83%A7%E3%82%A6%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%AD%E8%88%9E%E3%80%8D%E4%BB%A4%E5%92%8C8%E5%B9%B4/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

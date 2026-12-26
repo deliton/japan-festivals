@@ -1,0 +1,193 @@
+{
+ "places": [
+  {
+   "id": 111030001,
+   "registry": null,
+   "name_ja": "大宮駅西口周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 111030002,
+   "registry": null,
+   "name_ja": "大宮駅東口周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 111030001,
+   "place": 111030001,
+   "name_ja": "大宮夏まつり 西口夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:31:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111030002,
+   "place": 111030001,
+   "name_ja": "大宮夏まつり スパークカーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:1:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111030003,
+   "place": 111030002,
+   "name_ja": "大宮夏まつり 中山道まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:8:1:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-02",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

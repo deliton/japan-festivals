@@ -1,0 +1,132 @@
+{
+ "places": [
+  {
+   "id": 111080001,
+   "registry": null,
+   "name_ja": "南浦和駅東口駅前通り・弁天公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 111080002,
+   "registry": null,
+   "name_ja": "鹿手袋会館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.849085,
+   "lon": 139.638709,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 111080001,
+   "place": 111080001,
+   "name_ja": "浦和よさこい",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 111080002,
+   "place": 111080002,
+   "name_ja": "鹿手袋の祭ばやし 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

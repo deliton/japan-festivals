@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 143610001,
+   "registry": null,
+   "name_ja": "五所八幡宮",
+   "name_reading": null,
+   "name_en": "Gosho-Hachimangu",
+   "kind": "shrine",
+   "municipality": "14361",
+   "address_ja": null,
+   "town_ja": "遠藤",
+   "town_en": "Endo",
+   "lat": 35.323278,
+   "lon": 139.219778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11372385"
+  }
+ ],
+ "events": [
+  {
+   "id": 143610001,
+   "place": 143610001,
+   "name_ja": "五所八幡宮例大祭（鷺の舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（鷺の舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

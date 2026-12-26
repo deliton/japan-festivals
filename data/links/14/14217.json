@@ -1,0 +1,94 @@
+[
+ {
+  "id": "14217-001",
+  "url": "https://kanagawa-mzg.jp/schedule",
+  "source": "kanagawa-folk-arts",
+  "events": [],
+  "kind": "preservation",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-002",
+  "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+  "source": "kanagawa-folk-arts",
+  "events": [
+   142170007
+  ],
+  "kind": "preservation",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-003",
+  "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+  "source": "kanagawa-folk-arts",
+  "events": [
+   142170007
+  ],
+  "kind": "preservation",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://kanagawa-mzg.jp/schedule",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-004",
+  "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
+  "source": "minamiashigara-city",
+  "events": [
+   142170001,
+   142170006,
+   142170007
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-005",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+  "source": "kanagawa-tourism",
+  "events": [
+   142170010,
+   142170011
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-006",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "source": "kanagawa-tourism",
+  "events": [
+   142170001
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-007",
+  "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+  "source": "kanagawa-prefecture",
+  "events": [
+   142170007
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+  "checked_on": "2026-12-25"
+ }
+]

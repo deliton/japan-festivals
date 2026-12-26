@@ -1,0 +1,72 @@
+[
+ {
+  "id": "05215-001",
+  "url": "https://akita-fun.jp/events",
+  "source": "akita-fan",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://akita-fun.jp/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-002",
+  "url": "https://akita-fun.jp/featured_contents/festival",
+  "source": "akita-fan",
+  "events": [
+   52150001,
+   52150002
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://akita-fun.jp/featured_contents/festival",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-003",
+  "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+  "source": "akita-fan",
+  "events": [
+   52150002,
+   52150003,
+   52150012
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-004",
+  "url": "https://www.city.semboku.akita.jp/event/index.php",
+  "source": "semboku-city",
+  "events": [
+   52150001,
+   52150002,
+   52150003,
+   52150011,
+   52150012
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.city.semboku.akita.jp/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-005",
+  "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+  "source": "akita-prefecture",
+  "events": [
+   52150001
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2019,
+  "index": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+  "checked_on": "2026-12-25"
+ }
+]

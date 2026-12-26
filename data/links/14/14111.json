@@ -1,0 +1,72 @@
+[
+ {
+  "id": "14111-001",
+  "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/ichiran.html",
+  "source": "yokohama-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/ichiran.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14111-002",
+  "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+  "source": "yokohama-city",
+  "events": [
+   141110001,
+   141110002
+  ],
+  "kind": "shopping_street",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/ichiran.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14111-003",
+  "url": "https://www.city.yokohama.lg.jp/konan/kusei/kucho/machihito202508.html",
+  "source": "yokohama-city",
+  "events": [
+   141110004,
+   141110005,
+   141110007,
+   141110009,
+   141110012,
+   141110014,
+   141110016,
+   141110017,
+   141110018,
+   141110019,
+   141110020
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14111-004",
+  "url": "https://www.city.yokohama.lg.jp/konan/kusei/kucho/machihito202608.html",
+  "source": "yokohama-city",
+  "events": [
+   141110004,
+   141110005,
+   141110006,
+   141110007,
+   141110008,
+   141110009,
+   141110011,
+   141110012,
+   141110014,
+   141110018
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

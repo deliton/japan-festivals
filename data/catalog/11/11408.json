@@ -1,0 +1,311 @@
+{
+ "places": [
+  {
+   "id": 114080001,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 114080002,
+   "registry": null,
+   "name_ja": "玉淀河原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 114080003,
+   "registry": null,
+   "name_ja": "寄居市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 114080004,
+   "registry": null,
+   "name_ja": "宗像神社",
+   "name_reading": "むなかたじんじゃ",
+   "name_en": "Munakata Shrine",
+   "kind": "shrine",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.115372,
+   "lon": 139.182693,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887225"
+  },
+  {
+   "id": 114080005,
+   "registry": null,
+   "name_ja": "金尾山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": "大字金尾",
+   "town_en": null,
+   "lat": 36.122757,
+   "lon": 139.151249,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 114080001,
+   "place": 114080001,
+   "name_ja": "諏訪神社の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 114080002,
+   "place": 114080002,
+   "name_ja": "寄居玉淀水天宮祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/topics.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/tamayodo.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 114080003,
+   "place": 114080003,
+   "name_ja": "寄居夏祭り（八坂神社例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/topics.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/natumaturi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 114080004,
+   "place": 114080004,
+   "name_ja": "寄居秋祭り（宗像神社例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/topics.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/akimaturi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 114080005,
+   "place": 114080005,
+   "name_ja": "金尾山つつじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "つつじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yorii-tourism",
+     "url": "https://yorii-kanko.jp/topics.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

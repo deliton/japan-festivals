@@ -1,0 +1,74 @@
+{
+ "places": [
+  {
+   "id": 111040001,
+   "registry": null,
+   "name_ja": "東大宮中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 111040001,
+   "place": 111040001,
+   "name_ja": "東大宮サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "WD:8:1:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

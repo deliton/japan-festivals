@@ -1,0 +1,43 @@
+[
+ {
+  "id": "13208-001",
+  "url": "https://csa.gr.jp/sightseeing_event",
+  "source": "chofu-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://csa.gr.jp/sightseeing_event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-002",
+  "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+  "source": "chofu-tourism",
+  "events": [
+   132080003,
+   132080004,
+   132080005,
+   132080006,
+   132080007
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2017,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-003",
+  "url": "https://hanabi.csa.gr.jp/about/",
+  "source": "chofu-tourism",
+  "events": [
+   132080001
+  ],
+  "kind": "organiser",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://hanabi.csa.gr.jp/about/",
+  "checked_on": "2026-12-25"
+ }
+]

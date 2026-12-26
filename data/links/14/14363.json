@@ -1,0 +1,61 @@
+[
+ {
+  "id": "14363-001",
+  "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+  "source": "kanagawa-tourism",
+  "events": [
+   143630001
+  ],
+  "kind": "fireworks",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-002",
+  "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+  "source": "matsuda-town",
+  "events": [
+   143630001,
+   143630002,
+   143630004,
+   143630006,
+   143630007,
+   143630009,
+   143630010,
+   143630012,
+   143630013,
+   143630014
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2023,
+  "index": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-003",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+  "source": "kanagawa-tourism",
+  "events": [
+   143630002
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-004",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "source": "kanagawa-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ }
+]

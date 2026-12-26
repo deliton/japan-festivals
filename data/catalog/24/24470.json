@@ -1,0 +1,306 @@
+{
+ "places": [
+  {
+   "id": 244700001,
+   "registry": null,
+   "name_ja": "慶林寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24470",
+   "address_ja": null,
+   "town_ja": "麻加江",
+   "town_en": "Makae",
+   "lat": 34.43611,
+   "lon": 136.557366,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244700002,
+   "registry": null,
+   "name_ja": "棚橋コミュニティーセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24470",
+   "address_ja": null,
+   "town_ja": "棚橋",
+   "town_en": "Tanahashi",
+   "lat": 34.444273,
+   "lon": 136.619923,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244700003,
+   "registry": null,
+   "name_ja": "海蔵寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24470",
+   "address_ja": null,
+   "town_ja": "下久具",
+   "town_en": "Shimokugu",
+   "lat": 34.427013,
+   "lon": 136.617266,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244700004,
+   "registry": null,
+   "name_ja": "一之瀬神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24470",
+   "address_ja": null,
+   "town_ja": "脇出",
+   "town_en": "Wakide",
+   "lat": 34.350904,
+   "lon": 136.579908,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244700005,
+   "registry": null,
+   "name_ja": "宮リバー度会パーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24470",
+   "address_ja": null,
+   "town_ja": "棚橋",
+   "town_en": "Tanahashi",
+   "lat": 34.444273,
+   "lon": 136.619923,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 244700001,
+   "place": 244700001,
+   "name_ja": "麻加江かんこ踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "watarai-town",
+     "url": "https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=1169",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244700002,
+   "place": 244700002,
+   "name_ja": "棚橋の御頭神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SAT:2:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/35105",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "watarai-town",
+     "url": "https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=1169",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244700003,
+   "place": 244700003,
+   "name_ja": "下久具獅子神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:2:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "watarai-town",
+     "url": "https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=1169",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244700004,
+   "place": 244700004,
+   "name_ja": "一之瀬獅子神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:2:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/35107",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "watarai-town",
+     "url": "https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=1169",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244700005,
+   "place": 244700005,
+   "name_ja": "宮リバー度会パーク 春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/33798",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

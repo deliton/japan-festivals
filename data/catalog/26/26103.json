@@ -460,6 +460,23 @@
    "wikidata": null
   },
   {
+   "id": 261030028,
+   "registry": null,
+   "name_ja": "広河原下之町 観音堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 261030029,
    "registry": null,
    "name_ja": "花脊八桝町",
@@ -2522,6 +2539,52 @@
      "start": "2027-01-11",
      "end": "2027-01-11",
      "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-city-heritage",
+     "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-city",
+     "url": "https://www.city.kyoto.lg.jp/sakyo/cmsfiles/contents/0000020/20267/denntougyouzigururitabi2014.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261030041,
+   "place": 261030028,
+   "name_ja": "広河原ヤッサコサイ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

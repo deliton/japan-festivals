@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 243030001,
+   "registry": null,
+   "name_ja": "鍋田川堤",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24303",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 243030001,
+   "place": 243030001,
+   "name_ja": "木曽岬町さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/season/article/52",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

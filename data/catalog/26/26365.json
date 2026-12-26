@@ -117,6 +117,47 @@
      "checked_on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": 263650003,
+   "place": 263650001,
+   "name_ja": "茶源郷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

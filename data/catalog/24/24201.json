@@ -1,0 +1,2077 @@
+{
+ "places": [
+  {
+   "id": 242010001,
+   "registry": null,
+   "name_ja": "専修寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "一身田町",
+   "town_en": "Isshindencho",
+   "lat": 34.762043,
+   "lon": 136.506841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010003,
+   "registry": null,
+   "name_ja": "津八幡宮",
+   "name_reading": null,
+   "name_en": "Tsuhachiman-gu Shrine",
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.696861,
+   "lon": 136.514278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137674123"
+  },
+  {
+   "id": 242010004,
+   "registry": null,
+   "name_ja": "阿漕浦海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 242010005,
+   "registry": null,
+   "name_ja": "久居",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 242010006,
+   "registry": null,
+   "name_ja": "一身田寺内町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "一身田町",
+   "town_en": "Isshindencho",
+   "lat": 34.762043,
+   "lon": 136.506841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010007,
+   "registry": null,
+   "name_ja": "香良洲神社",
+   "name_reading": "からすじんじゃ",
+   "name_en": "Karasu Shrine",
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "香良洲町",
+   "town_en": "Karasucho ",
+   "lat": 34.644389,
+   "lon": 136.543722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11667717"
+  },
+  {
+   "id": 242010008,
+   "registry": null,
+   "name_ja": "仲山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "美杉町下之川",
+   "town_en": "Misugicho Shimonogawa",
+   "lat": 34.558048,
+   "lon": 136.333666,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010009,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "河芸町一色",
+   "town_en": "Kawagecho Isshiki",
+   "lat": 34.78116,
+   "lon": 136.542294,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010010,
+   "registry": null,
+   "name_ja": "尾前神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "河芸町東千里",
+   "town_en": "Kawagecho Higashichisato",
+   "lat": 34.802198,
+   "lon": 136.559898,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010011,
+   "registry": null,
+   "name_ja": "北黒田公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "河芸町北黒田",
+   "town_en": "Kawagecho Kitakuroda",
+   "lat": 34.79011,
+   "lon": 136.517556,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010012,
+   "registry": null,
+   "name_ja": "射山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "榊原町",
+   "town_en": "Sakakibaracho",
+   "lat": 34.706676,
+   "lon": 136.355809,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010013,
+   "registry": null,
+   "name_ja": "敏太神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "戸木町",
+   "town_en": "Hekicho",
+   "lat": 34.682544,
+   "lon": 136.442415,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010014,
+   "registry": null,
+   "name_ja": "円福寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "雲出島貫町",
+   "town_en": "Kumozu Shimanukicho",
+   "lat": 34.655907,
+   "lon": 136.513407,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010015,
+   "registry": null,
+   "name_ja": "榊原町第二区集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "榊原町",
+   "town_en": "Sakakibaracho",
+   "lat": 34.706676,
+   "lon": 136.355809,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010016,
+   "registry": null,
+   "name_ja": "洞雲寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "美里町桂畑",
+   "town_en": "Misatocho Katsurahata",
+   "lat": 34.740719,
+   "lon": 136.326402,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010017,
+   "registry": null,
+   "name_ja": "北長野遊園地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "美里町北長野",
+   "town_en": "Misatocho Kitanagano",
+   "lat": 34.750621,
+   "lon": 136.368092,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010018,
+   "registry": null,
+   "name_ja": "薬師堂（丹生俣）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "美杉町丹生俣",
+   "town_en": "Misugicho Nyunomata",
+   "lat": 34.482125,
+   "lon": 136.306107,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010019,
+   "registry": null,
+   "name_ja": "津市美杉総合文化センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 242010020,
+   "registry": null,
+   "name_ja": "結城神社",
+   "name_reading": "ゆうきじんじゃ",
+   "name_en": "Yūki Shrine",
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.6977,
+   "lon": 136.515,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11606619"
+  },
+  {
+   "id": 242010021,
+   "registry": null,
+   "name_ja": "蓮光院初馬寺",
+   "name_reading": "れんこういん はつうまでら",
+   "name_en": "Renkō-in Temple",
+   "kind": "temple",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.732472,
+   "lon": 136.511917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11621643"
+  },
+  {
+   "id": 242010023,
+   "registry": null,
+   "name_ja": "北畠神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "美杉町上多気",
+   "town_en": "Misugicho Kamitage",
+   "lat": 34.506471,
+   "lon": 136.316649,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010025,
+   "registry": null,
+   "name_ja": "川上山若宮八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "美杉町川上",
+   "town_en": "Misugicho Kawakami",
+   "lat": 34.479833,
+   "lon": 136.252422,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010026,
+   "registry": null,
+   "name_ja": "三重県護国神社",
+   "name_reading": "みえけんごこくじんじゃ",
+   "name_en": "Mie Gokoku Shrine",
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.73278,
+   "lon": 136.50861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11357857"
+  },
+  {
+   "id": 242010027,
+   "registry": null,
+   "name_ja": "波氐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "一志町波瀬",
+   "town_en": "Ichishicho Haze",
+   "lat": 34.607075,
+   "lon": 136.373373,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010028,
+   "registry": null,
+   "name_ja": "波多神社",
+   "name_reading": null,
+   "name_en": "Hatano Shrine",
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "一志町八太",
+   "town_en": "Ichishicho Hata",
+   "lat": 34.654444,
+   "lon": 136.446111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137682746"
+  },
+  {
+   "id": 242010029,
+   "registry": null,
+   "name_ja": "お城西公園・フェニックス通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "中央",
+   "town_en": "Chuo",
+   "lat": 34.720241,
+   "lon": 136.508973,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242010030,
+   "registry": null,
+   "name_ja": "久居八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24201",
+   "address_ja": null,
+   "town_ja": "久居二ノ町",
+   "town_en": "Hisai Ninomachi",
+   "lat": 34.672876,
+   "lon": 136.472746,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 242010001,
+   "place": 242010001,
+   "name_ja": "高田本山専修寺 お七夜（報恩講）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:9:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-16",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/34902",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tsu-tourism",
+     "url": "https://tsukanko.jp/feature/feature-12094/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010003,
+   "place": 242010003,
+   "name_ja": "津八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津八幡宮",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010004,
+   "place": 242010004,
+   "name_ja": "津花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5011",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津花火大会",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010005,
+   "place": 242010005,
+   "name_ja": "久居花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5022",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久居花火大会",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010006,
+   "place": 242010006,
+   "name_ja": "一身田七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/39413",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010007,
+   "place": 242010007,
+   "name_ja": "夜がらす祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/香良洲神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010008,
+   "place": 242010007,
+   "name_ja": "香良洲町の宮踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013473.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/香良洲神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010009,
+   "place": 242010008,
+   "name_ja": "牛蒡祭（ごんぼ祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-11",
+     "end": "2026-02-11",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/kankou_citypromotion/1004518/1011148.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010010,
+   "place": 242010009,
+   "name_ja": "ざるやぶり神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013470.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/shisei/shiyakusho_annai/1004814/1001526/1008054/1008083/1008084.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010011,
+   "place": 242010010,
+   "name_ja": "尾前神社の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/shisei/shiyakusho_annai/1004814/1001526/1008054/1008083/1008084.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010012,
+   "place": 242010011,
+   "name_ja": "大般若経世だめし粥占い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/shisei/shiyakusho_annai/1004814/1001526/1008054/1008083/1008084.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010013,
+   "place": 242010012,
+   "name_ja": "湯立神事「みゆ」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/43341",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010014,
+   "place": 242010013,
+   "name_ja": "戸木西組かんこ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013738.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010015,
+   "place": 242010013,
+   "name_ja": "戸木中組かんこ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013740.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010016,
+   "place": 242010014,
+   "name_ja": "雲出島貫かんこ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013476.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010017,
+   "place": 242010015,
+   "name_ja": "榊原町第二区かんこ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013475.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010018,
+   "place": 242010016,
+   "name_ja": "桂畑地蔵踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013478.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010019,
+   "place": 242010017,
+   "name_ja": "北長野祇園踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013472.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010020,
+   "place": 242010018,
+   "name_ja": "丹生俣の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013471.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010021,
+   "place": 242010003,
+   "name_ja": "八幡獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-city",
+     "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1013469/1013741.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010022,
+   "place": 242010019,
+   "name_ja": "みすぎまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsu-tourism",
+     "url": "https://tsukanko.jp/event/tribe_events-21061/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010023,
+   "place": 242010020,
+   "name_ja": "結城神社 人形供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "人形供養祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/8190",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010024,
+   "place": 242010020,
+   "name_ja": "結城神社 どんど行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど行事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/11101",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010025,
+   "place": 242010020,
+   "name_ja": "結城神社 初えびす祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初えびす祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/8191",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010026,
+   "place": 242010020,
+   "name_ja": "結城神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:1:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/結城神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010027,
+   "place": 242010021,
+   "name_ja": "初馬寺 初午会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "UMA:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-04",
+     "end": "2027-03-04",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/蓮光院初馬寺",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010028,
+   "place": 242010029,
+   "name_ja": "津市物産まつり・高虎楽座",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/15833",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010029,
+   "place": 242010023,
+   "name_ja": "北畠神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北畠神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010030,
+   "place": 242010023,
+   "name_ja": "北畠神社 伊勢国司講社大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "伊勢国司講社大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北畠神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010031,
+   "place": 242010030,
+   "name_ja": "久居八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久居八幡宮",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010032,
+   "place": 242010025,
+   "name_ja": "川上山若宮八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/川上山若宮八幡宮",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010033,
+   "place": 242010026,
+   "name_ja": "三重県護国神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-22",
+     "end": "2027-04-22",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三重県護国神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010034,
+   "place": 242010026,
+   "name_ja": "三重県護国神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-22",
+     "end": "2027-10-22",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三重県護国神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010035,
+   "place": 242010027,
+   "name_ja": "波氐神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/波氐神社_(津市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010036,
+   "place": 242010028,
+   "name_ja": "波多神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/波多神社_(津市一志町八太)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242010037,
+   "place": 242010029,
+   "name_ja": "津まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "WD:10:2:0:-3:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5236",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津まつり",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

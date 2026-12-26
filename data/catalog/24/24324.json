@@ -1,0 +1,132 @@
+{
+ "places": [
+  {
+   "id": 243240001,
+   "registry": null,
+   "name_ja": "猪名部神社",
+   "name_reading": null,
+   "name_en": "Inabe Shrine",
+   "kind": "shrine",
+   "municipality": "24324",
+   "address_ja": null,
+   "town_ja": "大字北大社",
+   "town_en": null,
+   "lat": 35.076115,
+   "lon": 136.577154,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q20043146"
+  },
+  {
+   "id": 243240002,
+   "registry": null,
+   "name_ja": "御厨神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24324",
+   "address_ja": null,
+   "town_ja": "大字六把野新田",
+   "town_en": null,
+   "lat": 35.082292,
+   "lon": 136.59637,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 243240001,
+   "place": 243240001,
+   "name_ja": "猪名部神社 大社祭（上げ馬神事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大社祭（上げ馬神事）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "WD:4:1:5:0:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/41970",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "toin-town",
+     "url": "https://www.town.toin.lg.jp/join_toin/watch/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/猪名部神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 243240002,
+   "place": 243240002,
+   "name_ja": "六把野獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toin-town",
+     "url": "https://www.town.toin.lg.jp/join_toin/watch/index.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

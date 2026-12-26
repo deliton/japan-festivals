@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 263220005,
+   "registry": null,
+   "name_ja": "安養寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26322",
+   "address_ja": null,
+   "town_ja": "東一口",
+   "town_en": "Higashiimoarai",
+   "lat": 34.90481,
+   "lon": 135.744345,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 263220006,
    "registry": null,
    "name_ja": "佐古野神境内",
@@ -293,6 +310,47 @@
      "end": "2027-03-06",
      "month": 3,
      "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumiyama-town",
+     "url": "https://www.town.kumiyama.lg.jp/0000000280.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263220006,
+   "place": 263220005,
+   "name_ja": "安養寺春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

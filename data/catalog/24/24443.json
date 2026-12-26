@@ -1,0 +1,196 @@
+{
+ "places": [
+  {
+   "id": 244430001,
+   "registry": null,
+   "name_ja": "川添神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24443",
+   "address_ja": null,
+   "town_ja": "栃原",
+   "town_en": "Tochihara",
+   "lat": 34.445485,
+   "lon": 136.518153,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244430002,
+   "registry": null,
+   "name_ja": "水神様（本郷山）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24443",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 244430003,
+   "registry": null,
+   "name_ja": "大台町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24443",
+   "address_ja": null,
+   "town_ja": "佐原",
+   "town_en": "Sawara",
+   "lat": 34.40406,
+   "lon": 136.401487,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 244430001,
+   "place": 244430001,
+   "name_ja": "ごみかけ祭り（五身懸祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odai-tourism",
+     "url": "https://web-odai.info/look/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "odai-tourism",
+     "url": "https://web-odai.info/information/information-12589.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244430002,
+   "place": 244430002,
+   "name_ja": "水神様大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/43532",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244430003,
+   "place": 244430003,
+   "name_ja": "どんとこい大台まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "odai-tourism",
+     "url": "https://web-odai.info/information/information-10410.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/43426",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

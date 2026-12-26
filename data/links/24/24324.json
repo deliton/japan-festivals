@@ -1,0 +1,42 @@
+[
+ {
+  "id": "24324-001",
+  "url": "https://ja.wikipedia.org/wiki/猪名部神社",
+  "source": "wikipedia",
+  "events": [
+   243240001
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://ja.wikipedia.org/wiki/猪名部神社",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "24324-002",
+  "url": "https://www.kankomie.or.jp/event/41970",
+  "source": "mie-tourism",
+  "events": [
+   243240001
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "24324-003",
+  "url": "https://www.town.toin.lg.jp/join_toin/watch/index.html",
+  "source": "toin-town",
+  "events": [
+   243240001,
+   243240002
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.town.toin.lg.jp/join_toin/watch/index.html",
+  "checked_on": "2026-12-26"
+ }
+]

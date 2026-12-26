@@ -1,0 +1,261 @@
+{
+ "places": [
+  {
+   "id": 244720001,
+   "registry": null,
+   "name_ja": "古和浦",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24472",
+   "address_ja": null,
+   "town_ja": "古和浦",
+   "town_en": "Kowaura",
+   "lat": 34.269681,
+   "lon": 136.451053,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244720002,
+   "registry": null,
+   "name_ja": "神前浦",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24472",
+   "address_ja": null,
+   "town_ja": "神前浦",
+   "town_en": "Kamisakiura",
+   "lat": 34.260021,
+   "lon": 136.505371,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244720003,
+   "registry": null,
+   "name_ja": "浅間山（方座浦）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24472",
+   "address_ja": null,
+   "town_ja": "方座浦",
+   "town_en": "Hozaura",
+   "lat": 34.252618,
+   "lon": 136.506496,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 244720004,
+   "registry": null,
+   "name_ja": "ふれあいセンターなんとう",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24472",
+   "address_ja": null,
+   "town_ja": "村山",
+   "town_en": "Murayama",
+   "lat": 34.29957,
+   "lon": 136.480182,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 244720001,
+   "place": 244720001,
+   "name_ja": "古和浦 祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/report/2022",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244720002,
+   "place": 244720002,
+   "name_ja": "神前浦 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/report/2022",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244720003,
+   "place": 244720003,
+   "name_ja": "方座浦 浅間祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-06-21",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/report/2022",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244720004,
+   "place": 244720004,
+   "name_ja": "みなみいせまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/topic/1392",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/42377",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

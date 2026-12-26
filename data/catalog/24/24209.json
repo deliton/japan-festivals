@@ -1,0 +1,398 @@
+{
+ "places": [
+  {
+   "id": 242090001,
+   "registry": null,
+   "name_ja": "尾鷲神社",
+   "name_reading": "おわせじんじゃ",
+   "name_en": "Owase Shrine",
+   "kind": "shrine",
+   "municipality": "24209",
+   "address_ja": null,
+   "town_ja": "北浦町",
+   "town_en": "Kitauracho",
+   "lat": 34.07725,
+   "lon": 136.195833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q104353219"
+  },
+  {
+   "id": 242090002,
+   "registry": null,
+   "name_ja": "梶賀町魚市場周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24209",
+   "address_ja": null,
+   "town_ja": "梶賀町",
+   "town_en": "Kajikacho",
+   "lat": 33.960934,
+   "lon": 136.21676,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242090003,
+   "registry": null,
+   "name_ja": "尾鷲港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 242090004,
+   "registry": null,
+   "name_ja": "高宮神社",
+   "name_reading": "たかみやのじんじゃ",
+   "name_en": "Takamiyano Shrine",
+   "kind": "shrine",
+   "municipality": "24209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.103333,
+   "lon": 136.267861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137674466"
+  },
+  {
+   "id": 242090005,
+   "registry": null,
+   "name_ja": "飛鳥神社",
+   "name_reading": "あすかじんじゃ",
+   "name_en": "Asuka Shrine",
+   "kind": "shrine",
+   "municipality": "24209",
+   "address_ja": null,
+   "town_ja": "曽根町",
+   "town_en": "Sonecho",
+   "lat": 33.968824,
+   "lon": 136.166268,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 242090001,
+   "place": 242090001,
+   "name_ja": "尾鷲ヤーヤ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:2:1:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-01",
+     "end": "2027-02-05",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/43068",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "owase-tourism",
+     "url": "https://owasekankou.com/event/ya-ya_matsuri/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾鷲神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242090002,
+   "place": 242090002,
+   "name_ja": "ハラソ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/39003",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "owase-tourism",
+     "url": "https://owasekankou.com/event/sample-event2-2/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242090003,
+   "place": 242090003,
+   "name_ja": "おわせ港まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/43190",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/おわせ港まつり",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242090004,
+   "place": 242090001,
+   "name_ja": "尾鷲神社 大楠注連縄掛神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大楠注連縄掛神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾鷲神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242090005,
+   "place": 242090001,
+   "name_ja": "尾鷲神社 どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾鷲神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242090006,
+   "place": 242090004,
+   "name_ja": "高宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高宮神社_(尾鷲市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242090007,
+   "place": 242090005,
+   "name_ja": "飛鳥神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/飛鳥神社_(尾鷲市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

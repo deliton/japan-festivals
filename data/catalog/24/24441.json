@@ -1,0 +1,180 @@
+{
+ "places": [
+  {
+   "id": 244410002,
+   "registry": null,
+   "name_ja": "丹生神社",
+   "name_reading": null,
+   "name_en": "Niu Shrine",
+   "kind": "shrine",
+   "municipality": "24441",
+   "address_ja": null,
+   "town_ja": "丹生",
+   "town_en": "Niu",
+   "lat": 34.477593,
+   "lon": 136.493205,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17229562"
+  },
+  {
+   "id": 244410003,
+   "registry": null,
+   "name_ja": "佐那神社",
+   "name_reading": "さなじんじゃ",
+   "name_en": "Sana Shrine",
+   "kind": "shrine",
+   "municipality": "24441",
+   "address_ja": null,
+   "town_ja": "仁田",
+   "town_en": "Nita",
+   "lat": 34.480942,
+   "lon": 136.546151,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17226795"
+  },
+  {
+   "id": 244410004,
+   "registry": null,
+   "name_ja": "丹生大師",
+   "name_reading": null,
+   "name_en": "Jingū-ji Temple",
+   "kind": "temple",
+   "municipality": "24441",
+   "address_ja": null,
+   "town_ja": "丹生",
+   "town_en": "Niu",
+   "lat": 34.478611,
+   "lon": 136.492722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11589471"
+  }
+ ],
+ "events": [
+  {
+   "id": 244410001,
+   "place": 244410004,
+   "name_ja": "丹生大師の里・彦左衛門のあじさいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "里・彦左衛門のあじさいまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/9117",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244410002,
+   "place": 244410002,
+   "name_ja": "丹生神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/丹生神社_(多気町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 244410003,
+   "place": 244410003,
+   "name_ja": "佐那神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/佐那神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

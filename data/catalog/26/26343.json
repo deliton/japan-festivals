@@ -50,6 +50,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q48763553"
+  },
+  {
+   "id": 263430005,
+   "registry": null,
+   "name_ja": "井手町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26343",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -92,6 +109,47 @@
      "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
      "checked_on": "2026-12-25"
     },
+    {
+     "source": "ide-town",
+     "url": "https://www.town.ide.kyoto.jp/iju/live/1571184772424.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263430002,
+   "place": 263430005,
+   "name_ja": "時代絵巻行列",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
     {
      "source": "ide-town",
      "url": "https://www.town.ide.kyoto.jp/iju/live/1571184772424.html",

@@ -1,0 +1,180 @@
+{
+ "places": [
+  {
+   "id": 245620001,
+   "registry": null,
+   "name_ja": "烏止野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24562",
+   "address_ja": null,
+   "town_ja": "鵜殿",
+   "town_en": "Udono",
+   "lat": 33.734626,
+   "lon": 136.007072,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 245620002,
+   "registry": null,
+   "name_ja": "熊野川河口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24562",
+   "address_ja": null,
+   "town_ja": "鵜殿",
+   "town_en": "Udono",
+   "lat": 33.734626,
+   "lon": 136.007072,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 245620003,
+   "registry": null,
+   "name_ja": "神内神社（子安神社）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24562",
+   "address_ja": null,
+   "town_ja": "神内",
+   "town_en": "Konochi",
+   "lat": 33.757355,
+   "lon": 136.007457,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 245620001,
+   "place": 245620001,
+   "name_ja": "うどのまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:22:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-22",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/5582",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 245620002,
+   "place": 245620002,
+   "name_ja": "紀宝町花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/9498",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 245620003,
+   "place": 245620003,
+   "name_ja": "子安神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/子安神社_(紀宝町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

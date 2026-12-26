@@ -1,0 +1,306 @@
+{
+ "places": [
+  {
+   "id": 242140001,
+   "registry": null,
+   "name_ja": "大西神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24214",
+   "address_ja": null,
+   "town_ja": "北勢町阿下喜",
+   "town_en": "Hokuseicho Ageki",
+   "lat": 35.153489,
+   "lon": 136.518994,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242140002,
+   "registry": null,
+   "name_ja": "大井田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.101668,
+   "lon": 136.568402,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242140003,
+   "registry": null,
+   "name_ja": "鴨神社",
+   "name_reading": "かもじんじゃ",
+   "name_en": "Kamo Shrine",
+   "kind": "shrine",
+   "municipality": "24214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.121944,
+   "lon": 136.510833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137682633"
+  },
+  {
+   "id": 242140004,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine",
+   "kind": "shrine",
+   "municipality": "24214",
+   "address_ja": null,
+   "town_ja": "藤原町下野尻",
+   "town_en": "Fujiwaracho Shimonojiri",
+   "lat": 35.162861,
+   "lon": 136.501472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11513660"
+  },
+  {
+   "id": 242140005,
+   "registry": null,
+   "name_ja": "いなべ市農業公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "24214",
+   "address_ja": null,
+   "town_ja": "藤原町鼎",
+   "town_en": "Fujiwaracho Kanae",
+   "lat": 35.226512,
+   "lon": 136.488574,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 242140001,
+   "place": 242140001,
+   "name_ja": "阿下喜八幡祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/4999",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "inabe-city",
+     "url": "https://www.city.inabe.mie.jp/kyoiku/bunka/1001741/1001751.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242140002,
+   "place": 242140002,
+   "name_ja": "大井田弁天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "弁天祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "inabe-city",
+     "url": "https://www.city.inabe.mie.jp/kyoiku/bunka/1001741/1001752.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242140004,
+   "place": 242140004,
+   "name_ja": "下野尻春日神社 奉納獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "inabe-city",
+     "url": "https://www.city.inabe.mie.jp/kyoiku/bunka/1001741/1001755.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日神社_(いなべ市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242140005,
+   "place": 242140003,
+   "name_ja": "鴨神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鴨神社_(いなべ市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 242140006,
+   "place": 242140005,
+   "name_ja": "いなべ市梅林公園 梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/topic/1155",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

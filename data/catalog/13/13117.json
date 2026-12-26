@@ -745,7 +745,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://kitsune.tokyo-oji.jp/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -754,15 +754,25 @@
    "motif": "lantern",
    "rule": "F:12:31:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2027-01-01",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-12-31",
      "end": "2028-01-01",
      "month": 12,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -783,6 +793,11 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oji-kitsune",
+     "url": "https://kitsune.tokyo-oji.jp/",
      "checked_on": "2026-12-25"
     }
    ]

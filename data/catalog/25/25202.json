@@ -270,15 +270,25 @@
    "motif": "general",
    "rule": "F:12:31",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-12-31",
      "end": "2027-12-31",
      "month": 12,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -294,6 +304,11 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event06",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hikone-city",
+     "url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/event_information/26678.html",
      "checked_on": "2026-12-25"
     }
    ]

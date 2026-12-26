@@ -491,17 +491,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "ebisu",
-   "rule": "F:1:5",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-05",
-     "end": "2027-01-05",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -532,17 +532,17 @@
    "category": "temple",
    "scale": "regional",
    "motif": "ebisu",
-   "rule": "F:1:5",
+   "rule": "M:1",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-05",
-     "end": "2027-01-05",
+     "start": null,
+     "end": null,
      "month": 1,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

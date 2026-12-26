@@ -152,23 +152,6 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q1272708"
-  },
-  {
-   "id": 303920010,
-   "registry": null,
-   "name_ja": "川原河",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "30392",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
   }
  ],
  "events": [
@@ -708,52 +691,6 @@
     {
      "source": "wakayama-prefecture",
      "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 303920011,
-   "place": 303920010,
-   "name_ja": "川原河の虫送り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "虫送り",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "M:7",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wakayama-prefecture",
-     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "wakayama-prefecture",
-     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/musiokuri.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -409,17 +409,17 @@
    "category": "shrine",
    "scale": "national",
    "motif": "general",
-   "rule": "F:1:1",
+   "rule": "M:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-01",
-     "end": "2027-01-01",
-     "month": 1,
-     "state": "uncertain",
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -435,6 +435,11 @@
     {
      "source": "toba-city",
      "url": "https://www.city.toba.mie.jp/soshiki/k_shakaikyoiku/gyomu/rekishi_bunkazai/bunkazai/1/2954.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "toba-city",
+     "url": "https://www.city.toba.mie.jp/material/files/group/52/iinkaidayori-13kai.pdf",
      "checked_on": "2026-12-26"
     }
    ]

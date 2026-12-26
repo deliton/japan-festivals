@@ -166,17 +166,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "fire",
-   "rule": "F:1:5",
+   "rule": "NEAR:1:7:5:0:0",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-05",
-     "end": "2027-01-05",
+     "start": "2027-01-09",
+     "end": "2027-01-09",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -192,6 +192,16 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E5%A4%9C",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=43",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikugo-tourism",
+     "url": "https://chikugo.net/event/winterevent/%E9%AC%BC%E3%81%AE%E4%BF%AE%E6%AD%A3%E4%BC%9A/",
      "checked_on": "2026-12-25"
     }
    ]

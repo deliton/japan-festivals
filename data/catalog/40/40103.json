@@ -812,17 +812,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "ebisu",
-   "rule": "M:1",
+   "rule": "F:1:9:3",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -833,6 +833,11 @@
     {
      "source": "kitakyushu-city",
      "url": "https://www.city.kitakyushu.lg.jp/files/001093235.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakamatsu-ebisu",
+     "url": "https://wakamatsu-ebisu.jp/festival/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -853,17 +858,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:10",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -874,6 +879,16 @@
     {
      "source": "kitakyushu-city",
      "url": "https://www.city.kitakyushu.lg.jp/files/001093235.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-city",
+     "url": "https://www.city.kitakyushu.lg.jp/wakamatsu/file_0028.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13444",
      "checked_on": "2026-12-25"
     }
    ]

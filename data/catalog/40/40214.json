@@ -4177,8 +4177,8 @@
    "motif": "kagura",
    "rule": "F:1:1",
    "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2026,
@@ -4195,7 +4195,7 @@
      "start": "2027-01-01",
      "end": "2027-01-01",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4238,8 +4238,8 @@
    "motif": "kagura",
    "rule": "F:1:1",
    "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2026,
@@ -4256,7 +4256,7 @@
      "start": "2027-01-01",
      "end": "2027-01-01",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

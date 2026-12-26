@@ -237,6 +237,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q21018911"
+  },
+  {
+   "id": 131110015,
+   "registry": null,
+   "name_ja": "厳正寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13111",
+   "address_ja": null,
+   "town_ja": "大森東三丁目",
+   "town_en": "Omorihigashi 3",
+   "lat": 35.571921,
+   "lon": 139.740036,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -979,6 +996,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/御嶽神社_(大田区北嶺町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131110019,
+   "place": 131110015,
+   "name_ja": "水止舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ota-city",
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/gallary/omori/suishisai.html",
      "checked_on": "2026-12-25"
     }
    ]

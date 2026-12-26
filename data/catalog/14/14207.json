@@ -888,6 +888,47 @@
      "checked_on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": 142070017,
+   "place": 142070005,
+   "name_ja": "茅ヶ崎サザン芸術花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://southern-hanabi.com/",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

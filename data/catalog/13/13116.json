@@ -203,6 +203,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11552243"
+  },
+  {
+   "id": 131160014,
+   "registry": null,
+   "name_ja": "高岩寺（とげぬき地蔵尊）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13116",
+   "address_ja": null,
+   "town_ja": "巣鴨三丁目",
+   "town_en": "Sugamo 3",
+   "lat": 35.734158,
+   "lon": 139.734822,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -958,6 +975,134 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/池袋氷川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160017,
+   "place": 131160014,
+   "name_ja": "とげぬき地蔵尊 例大祭（1月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://togenuki.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160018,
+   "place": 131160014,
+   "name_ja": "とげぬき地蔵尊 例大祭（5月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-24",
+     "end": "2027-05-24",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://togenuki.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160019,
+   "place": 131160014,
+   "name_ja": "とげぬき地蔵尊 例大祭（9月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:24",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-24",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://togenuki.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://togenuki.jp/taisai159.html",
      "checked_on": "2026-12-25"
     }
    ]

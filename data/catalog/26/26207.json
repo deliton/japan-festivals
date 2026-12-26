@@ -203,6 +203,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 262070014,
+   "registry": null,
+   "name_ja": "平井神社",
+   "name_reading": null,
+   "name_en": "Hirai Shrine",
+   "kind": "shrine",
+   "municipality": "26207",
+   "address_ja": null,
+   "town_ja": "平川",
+   "town_en": "Hirakawa",
+   "lat": 34.865428,
+   "lon": 135.774414,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11482033"
   }
  ],
  "events": [
@@ -275,10 +292,10 @@
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-27",
+     "end": "2027-03-14",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -286,6 +303,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/907",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "kyoto-prefecture",
      "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
@@ -427,6 +449,11 @@
     {
      "source": "joyo-city",
      "url": "https://www.city.joyo.kyoto.jp/joint/0000003748.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/水度神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -714,6 +741,88 @@
     {
      "source": "joyo-city",
      "url": "https://www.city.joyo.kyoto.jp/joint/0000003748.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262070014,
+   "place": 262070014,
+   "name_ja": "平井神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-07",
+     "end": "2027-10-07",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平井神社_(城陽市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262070015,
+   "place": 262070014,
+   "name_ja": "御火焚祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-15",
+     "end": "2027-12-15",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平井神社_(城陽市)",
      "checked_on": "2026-12-25"
     }
    ]

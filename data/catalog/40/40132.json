@@ -135,6 +135,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 401320011,
+   "registry": null,
+   "name_ja": "櫛田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40132",
+   "address_ja": null,
+   "town_ja": "上川端町",
+   "town_en": "Kamikawabatamachi",
+   "lat": 33.593877,
+   "lon": 130.408683,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -531,6 +548,62 @@
    ]
   },
   {
+   "id": 401320009,
+   "place": 401320003,
+   "name_ja": "博多松ばやし",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:3:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/117",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city-heritage",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-city",
+     "url": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/0501/0201.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 401320011,
    "place": 401320009,
    "name_ja": "金隈の鳶の水",
@@ -664,6 +737,47 @@
     {
      "source": "fukuoka-jinjacho",
      "url": "https://fukuoka-jinjacho.or.jp/shinto/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401320014,
+   "place": 401320011,
+   "name_ja": "博多おくんち",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:10:23:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E3%81%8A%E3%81%8F%E3%82%93%E3%81%A1",
      "checked_on": "2026-12-25"
     }
    ]

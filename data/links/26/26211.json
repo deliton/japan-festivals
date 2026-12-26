@@ -1,6 +1,19 @@
 [
  {
   "id": "26211-001",
+  "url": "https://ja.wikipedia.org/wiki/月讀神社_(京田辺市)",
+  "source": "wikipedia",
+  "events": [
+   262110008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/月讀神社_(京田辺市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-002",
   "url": "https://ochanokyoto.jp/event/",
   "source": "other",
   "events": [],
@@ -11,7 +24,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26211-002",
+  "id": "26211-003",
   "url": "https://www.city.kyotanabe.lg.jp/cmsfiles/contents/0000022/22860/2510kyotanabe1.pdf",
   "source": "kyotanabe-city",
   "events": [
@@ -26,7 +39,57 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26211-003",
+  "id": "26211-004",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-005",
+  "url": "https://www.kyoto-kankou.or.jp/event/1435",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262110003
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1435",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-006",
+  "url": "https://www.kyoto-kankou.or.jp/event/1590",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262110002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1590",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-007",
+  "url": "https://www.kyoto-kankou.or.jp/event/787",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262110001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/787",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-008",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [
@@ -39,6 +102,30 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-009",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/8november.html",
+  "source": "kyoto-prefecture",
+  "events": [
+   262110009
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26211-010",
+  "url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/index.html",
+  "source": "kyoto-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/index.html",
   "checked_on": "2026-12-25"
  }
 ]

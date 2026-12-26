@@ -50,6 +50,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402240004,
+   "registry": null,
+   "name_ja": "東郷神社",
+   "name_reading": "とうごうじんじゃ",
+   "name_en": "Tōgō Shrine",
+   "kind": "shrine",
+   "municipality": "40224",
+   "address_ja": null,
+   "town_ja": "渡",
+   "town_en": "Watari",
+   "lat": 33.790025,
+   "lon": 130.4502,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11528549"
   }
  ],
  "events": [
@@ -69,19 +86,19 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:7",
+   "rule": "NEAR:7:19:6:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-25",
      "checked_on": "2026-12-25"
     }
    ],
@@ -95,6 +112,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/july",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%8B%E5%B4%8E%E7%A5%87%E5%9C%92%E5%B1%B1%E7%AC%A0",
      "checked_on": "2026-12-25"
     }
    ]
@@ -115,17 +137,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "F:9:21:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-21",
+     "end": "2027-09-23",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -141,6 +163,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/september",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]
@@ -207,17 +234,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "F:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -233,6 +260,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/summer-festival",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]
@@ -253,17 +285,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "lantern",
-   "rule": "M:10",
+   "rule": "F:10:21",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-21",
+     "end": "2027-10-21",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -279,6 +311,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/october",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]
@@ -555,6 +592,252 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/march",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402240013,
+   "place": 402240002,
+   "name_ja": "宮地嶽神社 玉替祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "玉替祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402240014,
+   "place": 402240002,
+   "name_ja": "宮地嶽神社 初不動祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初不動祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402240015,
+   "place": 402240002,
+   "name_ja": "宮地嶽神社 流し雛神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "流し雛神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-03",
+     "end": "2027-03-03",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402240016,
+   "place": 402240002,
+   "name_ja": "宮地嶽神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-06",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402240017,
+   "place": 402240002,
+   "name_ja": "宮地嶽神社 御遷座記念大祭（筑紫舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御遷座記念大祭（筑紫舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-22",
+     "end": "2027-10-22",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402240018,
+   "place": 402240004,
+   "name_ja": "東郷神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-27",
+     "end": "2027-05-27",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%83%B7%E7%A5%9E%E7%A4%BE_%28%E7%A6%8F%E6%B4%A5%E5%B8%82%29",
      "checked_on": "2026-12-25"
     }
    ]

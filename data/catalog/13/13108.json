@@ -33,6 +33,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131080004,
+   "registry": null,
+   "name_ja": "お台場・丸の内 行幸通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080005,
+   "registry": null,
+   "name_ja": "亀戸水神社",
+   "name_reading": null,
+   "name_en": "Kameido Suijin Shrine",
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸四丁目",
+   "town_en": "Kameido 4",
+   "lat": 35.701111,
+   "lon": 139.831528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q118213346"
+  },
+  {
+   "id": 131080006,
+   "registry": null,
+   "name_ja": "東大島神社",
+   "name_reading": "ひがしおおじまじんじゃ",
+   "name_en": "Higashi Ōjima Shrine",
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島七丁目",
+   "town_en": "Ojima 7",
+   "lat": 35.690786,
+   "lon": 139.840904,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11526478"
+  },
+  {
+   "id": 131080007,
+   "registry": null,
+   "name_ja": "大島稲荷神社",
+   "name_reading": null,
+   "name_en": "Ōshima Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島五丁目",
+   "town_en": "Ojima 5",
+   "lat": 35.686389,
+   "lon": 139.836611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11434948"
   }
  ],
  "events": [
@@ -416,6 +484,176 @@
     {
      "source": "kameido-tenjin",
      "url": "http://kameidotenjin.or.jp/events/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080010,
+   "place": 131080004,
+   "name_ja": "ドリーム夜さ来い祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev147/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080011,
+   "place": 131080005,
+   "name_ja": "亀戸水神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/亀戸水神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080012,
+   "place": 131080006,
+   "name_ja": "東大島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:8:1:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東大島神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080013,
+   "place": 131080007,
+   "name_ja": "大島稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大島稲荷神社",
      "checked_on": "2026-12-25"
     }
    ]

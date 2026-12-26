@@ -1,6 +1,19 @@
 [
  {
   "id": "14342-001",
+  "url": "https://www.kanagawa-kankou.or.jp/event/7240",
+  "source": "kanagawa-tourism",
+  "events": [
+   143420001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14342-002",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
   "source": "kanagawa-tourism",
   "events": [
@@ -13,10 +26,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14342-002",
+  "id": "14342-003",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
-  "events": [],
+  "events": [
+   143420001
+  ],
   "kind": "tourism_association",
   "dates": "both",
   "newest_year": 2027,
@@ -24,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14342-003",
+  "id": "14342-004",
   "url": "https://www.town.ninomiya.kanagawa.jp/0000000056.html",
   "source": "ninomiya-town",
   "events": [
@@ -38,6 +53,28 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.town.ninomiya.kanagawa.jp/0000000056.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14342-005",
+  "url": "https://www.town.ninomiya.kanagawa.jp/0000003353.html",
+  "source": "ninomiya-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.town.ninomiya.kanagawa.jp/0000003353.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14342-006",
+  "url": "https://www.town.ninomiya.kanagawa.jp/cmsfiles/contents/0000003/3353/gyoujiyotei.pdf",
+  "source": "ninomiya-town",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.town.ninomiya.kanagawa.jp/0000003353.html",
   "checked_on": "2026-12-25"
  }
 ]

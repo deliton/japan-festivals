@@ -118,6 +118,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 331040008,
+   "registry": null,
+   "name_ja": "呑海寺",
+   "name_reading": "どんかいじ",
+   "name_en": "Donkai-ji Temple",
+   "kind": "temple",
+   "municipality": "33104",
+   "address_ja": null,
+   "town_ja": "箕島",
+   "town_en": "Mishima",
+   "lat": 34.609917,
+   "lon": 133.8375,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48756308"
   }
  ],
  "events": [
@@ -855,6 +872,47 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331040019,
+   "place": 331040008,
+   "name_ja": "呑海寺 開山踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "開山踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/呑海寺",
      "checked_on": "2026-12-25"
     }
    ]

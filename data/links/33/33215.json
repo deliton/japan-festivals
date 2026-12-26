@@ -1,6 +1,46 @@
 [
  {
   "id": "33215-001",
+  "url": "https://ja.wikipedia.org/wiki/大聖寺_(美作市)",
+  "source": "wikipedia",
+  "events": [
+   332150038
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大聖寺_(美作市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33215-002",
+  "url": "https://ja.wikipedia.org/wiki/讃甘神社",
+  "source": "wikipedia",
+  "events": [
+   332150036,
+   332150037
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/讃甘神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33215-003",
+  "url": "https://ja.wikipedia.org/wiki/道仙寺",
+  "source": "wikipedia",
+  "events": [
+   332150012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/道仙寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33215-004",
   "url": "https://www.city.mimasaka.lg.jp/kanko/event/10/index.html",
   "source": "mimasaka-city",
   "events": [],
@@ -11,7 +51,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-002",
+  "id": "33215-005",
   "url": "https://www.city.mimasaka.lg.jp/kanko/event/summerevent/index.html",
   "source": "mimasaka-city",
   "events": [],
@@ -22,7 +62,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-003",
+  "id": "33215-006",
   "url": "https://www.okayama-jinjacho.or.jp/life/event/",
   "source": "okayama-jinjacho",
   "events": [
@@ -52,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-004",
+  "id": "33215-007",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -63,7 +103,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-005",
+  "id": "33215-008",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
   "events": [
@@ -76,11 +116,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-006",
+  "id": "33215-009",
+  "url": "https://www.okayama-kanko.jp/event/index_23.html",
+  "source": "okayama-tourism",
+  "events": [
+   332150039
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33215-010",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
-   332150009
+   332150009,
+   332150010
   ],
   "kind": "listing",
   "dates": "year",
@@ -89,7 +143,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-007",
+  "id": "33215-011",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -105,7 +159,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-008",
+  "id": "33215-012",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -116,7 +170,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-009",
+  "id": "33215-013",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -135,7 +189,38 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33215-010",
+  "id": "33215-014",
+  "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+  "source": "okayama-tourism",
+  "events": [
+   332150001,
+   332150002,
+   332150003,
+   332150004,
+   332150005,
+   332150006,
+   332150007,
+   332150008,
+   332150009,
+   332150010,
+   332150011,
+   332150012,
+   332150013,
+   332150040,
+   332150041,
+   332150042,
+   332150043,
+   332150044,
+   332150045
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33215-015",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [

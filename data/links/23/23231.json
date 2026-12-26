@@ -288,6 +288,47 @@
  },
  {
   "id": "23231-023",
+  "url": "https://ja.wikipedia.org/wiki/宝海天神社",
+  "source": "wikipedia",
+  "events": [
+   232310017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宝海天神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23231-024",
+  "url": "https://ja.wikipedia.org/wiki/崋山神社",
+  "source": "wikipedia",
+  "events": [
+   232310013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/崋山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23231-025",
+  "url": "https://ja.wikipedia.org/wiki/潮音寺_(田原市)",
+  "source": "wikipedia",
+  "events": [
+   232310014,
+   232310015,
+   232310016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/潮音寺_(田原市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23231-026",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -298,6 +339,41 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23231-027",
+  "url": "https://www.taharakankou.gr.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.taharakankou.gr.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23231-028",
+  "url": "https://www.taharakankou.gr.jp/event/?Mode=view&Sym=2025-09",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.taharakankou.gr.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23231-029",
+  "url": "https://www.taharakankou.gr.jp/event/detail.php?event_id=44",
+  "source": "other",
+  "events": [
+   232310001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.taharakankou.gr.jp/event/",
   "checked_on": "2026-12-25"
  }
 ]

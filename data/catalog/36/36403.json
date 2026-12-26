@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 364030001,
+   "registry": null,
+   "name_ja": "藍住町総合文化ホール 芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36403",
+   "address_ja": null,
+   "town_ja": "奥野",
+   "town_en": "Okuno",
+   "lat": 34.123194,
+   "lon": 134.489616,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 364030001,
+   "place": 364030001,
+   "name_ja": "あいずみ商工会納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizumi-town",
+     "url": "https://www.town.aizumi.lg.jp/docs/2025021500016/file_contents/2025_07.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

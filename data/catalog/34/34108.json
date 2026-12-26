@@ -1,7 +1,143 @@
 {
  "places": [
   {
+   "id": 341080001,
+   "registry": null,
+   "name_ja": "水内八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": "湯来町大字和田",
+   "town_en": null,
+   "lat": 34.504861,
+   "lon": 132.295444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496767"
+  },
+  {
    "id": 341080002,
+   "registry": null,
+   "name_ja": "五日市中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 341080004,
+   "registry": null,
+   "name_ja": "佐伯区民文化センター・五日市中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 341080005,
+   "registry": null,
+   "name_ja": "河内神社",
+   "name_reading": null,
+   "name_en": "Kōchi Shrine (Saeki-ku)",
+   "kind": "shrine",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": "五日市町",
+   "town_en": "Itsukaichicho Ishiuchi",
+   "lat": 34.361729,
+   "lon": 132.375349,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 341080006,
+   "registry": null,
+   "name_ja": "塩屋神社",
+   "name_reading": "しおやじんじゃ",
+   "name_en": "Shioya Shrine (Hiroshima)",
+   "kind": "shrine",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": "海老山町",
+   "town_en": "Kairoyamacho",
+   "lat": 34.362833,
+   "lon": 132.364917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17992427"
+  },
+  {
+   "id": 341080007,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": "湯来町大字麦谷",
+   "town_en": null,
+   "lat": 34.505722,
+   "lon": 132.300167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496768"
+  },
+  {
+   "id": 341080008,
+   "registry": null,
+   "name_ja": "湯来温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 341080009,
+   "registry": null,
+   "name_ja": "広島市湯来交流体験センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 341080010,
    "registry": null,
    "name_ja": "五日市中央公園",
    "name_reading": null,
@@ -19,6 +155,52 @@
   }
  ],
  "events": [
+  {
+   "id": 341080001,
+   "place": 341080001,
+   "name_ja": "水内八幡神社 五龍王神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "五龍王神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E6%B9%AF%E6%9D%A5%E7%94%BA%E5%92%8C%E7%94%B0)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 341080002,
    "place": 341080002,
@@ -56,6 +238,467 @@
     {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080003,
+   "place": 341080004,
+   "name_ja": "佐伯区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/saekiku/machi/1041368/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/saekiku/machi/1041368/1043932.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080004,
+   "place": 341080005,
+   "name_ja": "河内神社 秋祭（例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭（例大祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080005,
+   "place": 341080005,
+   "name_ja": "河内神社 夏祭・夏越の祓い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭・夏越の祓い",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080006,
+   "place": 341080005,
+   "name_ja": "河内神社 献灯祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "献灯祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080007,
+   "place": 341080005,
+   "name_ja": "河内神社 境内稲荷神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "境内稲荷神社例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080008,
+   "place": 341080005,
+   "name_ja": "河内神社 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080009,
+   "place": 341080006,
+   "name_ja": "塩屋神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B1%8B%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080010,
+   "place": 341080007,
+   "name_ja": "麦谷八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E6%B9%AF%E6%9D%A5%E7%94%BA%E9%BA%A6%E8%B0%B7)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080011,
+   "place": 341080008,
+   "name_ja": "湯来温泉ホタルまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ホタルまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080012,
+   "place": 341080009,
+   "name_ja": "湯来フェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341080013,
+   "place": 341080010,
+   "name_ja": "盛春桜花さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
      "checked_on": "2026-12-25"
     }
    ]

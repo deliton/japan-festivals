@@ -220,6 +220,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141040016,
+   "registry": null,
+   "name_ja": "横浜中華街 山下町公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14104",
+   "address_ja": null,
+   "town_ja": "山下町",
+   "town_en": "Yamashitacho",
+   "lat": 35.446005,
+   "lon": 139.656952,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141040017,
+   "registry": null,
+   "name_ja": "横濱関帝廟",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14104",
+   "address_ja": null,
+   "town_ja": "山下町",
+   "town_en": "Yamashitacho",
+   "lat": 35.446005,
+   "lon": 139.656952,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141040018,
+   "registry": null,
+   "name_ja": "吾妻神社",
+   "name_reading": "あづまじんじゃ",
+   "name_en": "Azuma Shrine (Yokohama)",
+   "kind": "shrine",
+   "municipality": "14104",
+   "address_ja": null,
+   "town_ja": "本牧原",
+   "town_en": "Hommoku Hara",
+   "lat": 35.422472,
+   "lon": 139.667583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134926948"
   }
  ],
  "events": [
@@ -670,6 +721,110 @@
    ]
   },
   {
+   "id": 141040011,
+   "place": 141040016,
+   "name_ja": "横浜中華街 春節",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.chinatown.or.jp/event/celebration/shunsetu2026/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.chinatown.or.jp/event/celebration/shunsetu2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141040012,
+   "place": 141040017,
+   "name_ja": "横浜中華街 関帝誕",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13271",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 141040013,
    "place": 141040010,
    "name_ja": "横浜中華街 国慶節",
@@ -890,6 +1045,88 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141040020,
+   "place": 141040018,
+   "name_ja": "吾妻神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吾妻神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141040021,
+   "place": 141040018,
+   "name_ja": "吾妻神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吾妻神社_(横浜市)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,45 @@
 [
  {
   "id": "13104-001",
+  "url": "https://ja.wikipedia.org/wiki/成子天神社",
+  "source": "wikipedia",
+  "events": [
+   131040050
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/成子天神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-002",
+  "url": "https://ja.wikipedia.org/wiki/神宮外苑花火大会",
+  "source": "wikipedia",
+  "events": [
+   131040048
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神宮外苑花火大会",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-003",
+  "url": "https://ja.wikipedia.org/wiki/西早稲田天祖神社",
+  "source": "wikipedia",
+  "events": [
+   131040049
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/西早稲田天祖神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-004",
   "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
   "source": "shinjuku-city",
   "events": [
@@ -33,6 +72,7 @@
    131040034,
    131040035,
    131040036,
+   131040038,
    131040039,
    131040040,
    131040041,
@@ -50,7 +90,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-002",
+  "id": "13104-005",
   "url": "https://www.city.shinjuku.lg.jp/content/000444613.pdf",
   "source": "shinjuku-city",
   "events": [
@@ -90,6 +130,7 @@
    131040034,
    131040035,
    131040036,
+   131040038,
    131040039,
    131040040,
    131040041,
@@ -106,7 +147,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-003",
+  "id": "13104-006",
   "url": "https://www.gotokyo.org/jp/spot/ev087/index.html",
   "source": "go-tokyo",
   "events": [
@@ -116,6 +157,30 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.gotokyo.org/jp/spot/ev087/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-007",
+  "url": "https://www.kanko-shinjuku.jp/event/-/article_4133.html",
+  "source": "other",
+  "events": [
+   131040038
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2025,
+  "index": "https://www.kanko-shinjuku.jp/spot/-/article_415.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-008",
+  "url": "https://www.kanko-shinjuku.jp/spot/-/article_415.html",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.kanko-shinjuku.jp/spot/-/article_415.html",
   "checked_on": "2026-12-25"
  }
 ]

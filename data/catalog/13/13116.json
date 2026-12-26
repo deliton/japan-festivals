@@ -135,6 +135,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131160010,
+   "registry": null,
+   "name_ja": "南大塚通り・トランパル大塚",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13116",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.728476,
+   "lon": 139.730867,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131160011,
+   "registry": null,
+   "name_ja": "眞性寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13116",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131160012,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13116",
+   "address_ja": null,
+   "town_ja": "高田二丁目",
+   "town_en": "Takada 2",
+   "lat": 35.714508,
+   "lon": 139.714123,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97478976"
+  },
+  {
+   "id": 131160013,
+   "registry": null,
+   "name_ja": "池袋氷川神社",
+   "name_reading": null,
+   "name_en": "Ikebukuro Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13116",
+   "address_ja": null,
+   "town_ja": "池袋本町三丁目",
+   "town_en": "Ikebukurohoncho 3",
+   "lat": 35.74364,
+   "lon": 139.71123,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11552243"
   }
  ],
  "events": [
@@ -593,6 +661,303 @@
     {
      "source": "toshima-city",
      "url": "https://www.city.toshima.lg.jp/documents/56995/20260701_4-5.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160010,
+   "place": 131160010,
+   "name_ja": "東京大塚阿波おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toshima-city",
+     "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/natsu/007172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160011,
+   "place": 131160007,
+   "name_ja": "雑司が谷鬼子母神 御会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:10:16:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toshima-city",
+     "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/009732.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160012,
+   "place": 131160011,
+   "name_ja": "すがも中山道菊まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:6:9",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toshima-city",
+     "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/022515.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160013,
+   "place": 131160012,
+   "name_ja": "高田氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(豊島区高田)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160014,
+   "place": 131160012,
+   "name_ja": "高田氷川神社 御奉射祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "MON:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(豊島区高田)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160015,
+   "place": 131160013,
+   "name_ja": "池袋氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/池袋氷川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131160016,
+   "place": 131160013,
+   "name_ja": "池袋氷川神社 お田植祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お田植祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/池袋氷川神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -33,16 +33,33 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 303810003,
+   "registry": null,
+   "name_ja": "松原王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30381",
+   "address_ja": null,
+   "town_ja": "大字吉原",
+   "town_en": null,
+   "lat": 33.889851,
+   "lon": 135.142204,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
   {
    "id": 303810001,
    "place": 303810001,
-   "name_ja": "御崎神社の例大祭",
+   "name_ja": "和田祭（御崎神社 例大祭）",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "例大祭",
+   "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
@@ -54,7 +71,7 @@
    "motif": "general",
    "rule": "WD:10:4:6:-1:0",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -62,7 +79,7 @@
      "start": "2027-10-23",
      "end": "2027-10-24",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -78,6 +95,16 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/misaki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御坊祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -124,6 +151,52 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/ryuuou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303810003,
+   "place": 303810003,
+   "name_ja": "吉原祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "NW:10:17",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御坊祭",
      "checked_on": "2026-12-25"
     }
    ]

@@ -14,6 +14,32 @@
  },
  {
   "id": "26210-002",
+  "url": "https://ja.wikipedia.org/wiki/内神社_(八幡市)",
+  "source": "wikipedia",
+  "events": [
+   262100015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/内神社_(八幡市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-003",
+  "url": "https://ja.wikipedia.org/wiki/石清水祭",
+  "source": "wikipedia",
+  "events": [
+   262100004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/石清水祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-004",
   "url": "https://ochanokyoto.jp/event/",
   "source": "other",
   "events": [],
@@ -24,7 +50,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26210-003",
+  "id": "26210-005",
   "url": "https://www.kankou-yawata.org/event_news/",
   "source": "yawata-tourism",
   "events": [
@@ -36,6 +62,7 @@
    262100007,
    262100008,
    262100009,
+   262100010,
    262100011,
    262100012
   ],
@@ -46,7 +73,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26210-004",
+  "id": "26210-006",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
   "events": [
@@ -59,7 +86,81 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26210-005",
+  "id": "26210-007",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-008",
+  "url": "https://www.kyoto-kankou.or.jp/event/1569",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262100013
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1569",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-009",
+  "url": "https://www.kyoto-kankou.or.jp/event/1605",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262100014
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1605",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-010",
+  "url": "https://www.kyoto-kankou.or.jp/event/1607",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262100001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1607",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-011",
+  "url": "https://www.kyoto-kankou.or.jp/event/1768",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262100010
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1768",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-012",
+  "url": "https://www.kyoto-kankou.or.jp/event/306",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/306",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26210-013",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [

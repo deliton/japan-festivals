@@ -1,0 +1,296 @@
+{
+ "places": [
+  {
+   "id": 293220001,
+   "registry": null,
+   "name_ja": "山添村ふるさとセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29322",
+   "address_ja": null,
+   "town_ja": "大字大西",
+   "town_en": null,
+   "lat": 34.683733,
+   "lon": 136.041524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293220002,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29322",
+   "address_ja": null,
+   "town_ja": "大字北野",
+   "town_en": null,
+   "lat": 34.683509,
+   "lon": 135.993502,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293220003,
+   "registry": null,
+   "name_ja": "六所神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29322",
+   "address_ja": null,
+   "town_ja": "大字峰寺",
+   "town_en": null,
+   "lat": 34.669525,
+   "lon": 135.979325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293220004,
+   "registry": null,
+   "name_ja": "戸隠神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29322",
+   "address_ja": null,
+   "town_ja": "大字桐山",
+   "town_en": null,
+   "lat": 34.68473,
+   "lon": 135.973056,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 293220005,
+   "registry": null,
+   "name_ja": "戸隠神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29322",
+   "address_ja": null,
+   "town_ja": "大字室津",
+   "town_en": null,
+   "lat": 34.681148,
+   "lon": 135.960928,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 293220001,
+   "place": 293220001,
+   "name_ja": "山添やんばい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/11-3yamazoe-yanbai-maturi/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293220002,
+   "place": 293220002,
+   "name_ja": "北野の豊田楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/284025/34.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293220003,
+   "place": 293220003,
+   "name_ja": "峰寺・松尾・的野の神拝",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/284025/34.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293220004,
+   "place": 293220004,
+   "name_ja": "桐山の秋祭り 田楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/284025/34.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293220005,
+   "place": 293220005,
+   "name_ja": "室津の秋祭り 田楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/284025/34.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

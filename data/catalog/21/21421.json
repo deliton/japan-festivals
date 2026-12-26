@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 214210002,
+   "registry": null,
+   "name_ja": "大井神社",
+   "name_reading": "おおいじんじゃ",
+   "name_en": "Oi Shrine",
+   "kind": "shrine",
+   "municipality": "21421",
+   "address_ja": null,
+   "town_ja": "北方",
+   "town_en": "Kitagata",
+   "lat": 35.437944,
+   "lon": 136.690972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11432215"
   }
  ],
  "events": [
@@ -56,6 +73,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214210002,
+   "place": 214210002,
+   "name_ja": "北方まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:5:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大井神社_(北方町)",
      "checked_on": "2026-12-25"
     }
    ]

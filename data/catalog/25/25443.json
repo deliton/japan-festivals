@@ -4,18 +4,18 @@
    "id": 254430001,
    "registry": null,
    "name_ja": "多賀大社 能舞殿",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "たがたいしゃ",
+   "name_en": "Taga Taisha",
    "kind": "shrine",
    "municipality": "25443",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字多賀",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "lat": 35.225127,
+   "lon": 136.291005,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q402091"
   },
   {
    "id": 254430002,
@@ -33,6 +33,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q402091"
+  },
+  {
+   "id": 254430004,
+   "registry": null,
+   "name_ja": "胡宮神社",
+   "name_reading": "こみやじんじゃ",
+   "name_en": "Komiya Shrine (Taga)",
+   "kind": "shrine",
+   "municipality": "25443",
+   "address_ja": null,
+   "town_ja": "大字敏満寺",
+   "town_en": null,
+   "lat": 35.215222,
+   "lon": 136.286667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q132188921"
   }
  ],
  "events": [
@@ -505,6 +522,88 @@
     {
      "source": "taga-taisha",
      "url": "https://www.tagataisya.or.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 254430010,
+   "place": 254430004,
+   "name_ja": "胡宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/胡宮神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 254430011,
+   "place": 254430002,
+   "name_ja": "多賀大社 講社大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "講社大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多賀大社",
      "checked_on": "2026-12-25"
     }
    ]

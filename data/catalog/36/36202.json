@@ -339,6 +339,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 362020022,
+   "registry": null,
+   "name_ja": "宇佐八幡神社",
+   "name_reading": "うさはちまんじんじゃ",
+   "name_en": "Usa Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "36202",
+   "address_ja": null,
+   "town_ja": "撫養町黒崎",
+   "town_en": "Muyacho Kurosaki",
+   "lat": 34.18475,
+   "lon": 134.592722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852650"
+  },
+  {
+   "id": 362020023,
+   "registry": null,
+   "name_ja": "阿波井神社",
+   "name_reading": "あわいじんじゃ",
+   "name_en": "Awai Shrine",
+   "kind": "shrine",
+   "municipality": "36202",
+   "address_ja": null,
+   "town_ja": "瀬戸町堂浦",
+   "town_en": "Setochodonora",
+   "lat": 34.216472,
+   "lon": 134.591833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758928"
   }
  ],
  "events": [
@@ -358,17 +392,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "SATSUN:11:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-13",
+     "end": "2027-11-14",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -379,6 +413,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1819",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "naruto-city-tokushima",
+     "url": "https://www.city.naruto.lg.jp/news/2025110600023/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -507,6 +546,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/鳴門市阿波おどり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -750,7 +794,7 @@
    "rule": "M:4",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -768,6 +812,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/2084",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "naruto-city-tokushima",
+     "url": "https://www.city.naruto.lg.jp/news/2025041400037/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1198,17 +1247,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "lion_dance",
-   "rule": "M:11",
+   "rule": "F:11:5",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-05",
+     "end": "2027-11-05",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1219,6 +1268,11 @@
     {
      "source": "naruto-city",
      "url": "https://www.city.naruto.tokushima.jp/docs/2024101100078/file_contents/r7katudouyotei.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/葛城神社_(鳴門市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1280,17 +1334,27 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
      "month": 10,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1301,6 +1365,144 @@
     {
      "source": "naruto-city",
      "url": "https://www.city.naruto.tokushima.jp/docs/2024101100078/file_contents/r7katudouyotei.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "naruto-city-tokushima",
+     "url": "https://www.city.naruto.lg.jp/news/2026092500059/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362020024,
+   "place": 362020022,
+   "name_ja": "宇佐八幡神社のお御供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お御供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:13",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naruto-city-tokushima",
+     "url": "https://www.city.naruto.lg.jp/docs/2025012100041",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宇佐八幡神社_(鳴門市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362020025,
+   "place": 362020023,
+   "name_ja": "阿波井神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿波井神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362020026,
+   "place": 362020015,
+   "name_ja": "阿波神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿波神社",
      "checked_on": "2026-12-25"
     }
    ]

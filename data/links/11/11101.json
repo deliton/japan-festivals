@@ -8,10 +8,23 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11101-002",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/148/",
+  "source": "saitama-prefecture",
+  "events": [
+   111010002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11101-003",
   "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -19,10 +32,23 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11101-004",
+  "url": "https://ja.wikipedia.org/wiki/永昌寺_(さいたま市)",
+  "source": "wikipedia",
+  "events": [
+   111010002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/永昌寺_(さいたま市)",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11101-003",
+  "id": "11101-005",
   "url": "https://visitsaitamacity.jp/annual_event",
   "source": "saitama-city-tourism",
   "events": [
@@ -32,10 +58,10 @@
   "dates": "year",
   "newest_year": 2027,
   "index": "https://visitsaitamacity.jp/annual_event",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11101-004",
+  "id": "11101-006",
   "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
   "source": "saitama-city",
   "events": [
@@ -45,10 +71,10 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11101-005",
+  "id": "11101-007",
   "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
   "source": "saitama-city",
   "events": [
@@ -58,6 +84,6 @@
   "dates": "year",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

@@ -900,6 +900,91 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q10856403"
+  },
+  {
+   "id": 22020057,
+   "registry": null,
+   "name_ja": "沢田神明宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字沢田",
+   "town_en": null,
+   "lat": 40.563371,
+   "lon": 140.32646,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22020058,
+   "registry": null,
+   "name_ja": "弘前市りんご公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字清水富田",
+   "town_en": null,
+   "lat": 40.588596,
+   "lon": 140.441524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22020059,
+   "registry": null,
+   "name_ja": "弘前市運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字豊田二丁目",
+   "town_en": " 2",
+   "lat": 40.591832,
+   "lon": 140.502821,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22020061,
+   "registry": null,
+   "name_ja": "久渡寺",
+   "name_reading": "くどじ",
+   "name_en": "Kudo-ji Temple",
+   "kind": "temple",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字坂元",
+   "town_en": null,
+   "lat": 40.539722,
+   "lon": 140.429167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11369466"
+  },
+  {
+   "id": 22020062,
+   "registry": null,
+   "name_ja": "弘前東照宮",
+   "name_reading": "ひろさきとうしょうぐう",
+   "name_en": "Hirosaki Tōshō-gū",
+   "kind": "shrine",
+   "municipality": "02202",
+   "address_ja": null,
+   "town_ja": "大字笹森町",
+   "town_en": null,
+   "lat": 40.608222,
+   "lon": 140.474583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11487289"
   }
  ],
  "events": [
@@ -945,6 +1030,68 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/index_2_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020002,
+   "place": 22020057,
+   "name_ja": "沢田ろうそくまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-03-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9015.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_8_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/沢田ろうそくまつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -992,6 +1139,63 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/detail_3624.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_8_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弘前さくらまつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020004,
+   "place": 22020058,
+   "name_ja": "弘前りんご花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_3759.html",
      "checked_on": "2026-12-25"
     },
     {
@@ -1092,6 +1296,11 @@
    ],
    "past": [
     {
+     "year": 2024,
+     "day": "2024-06-15",
+     "state": "held"
+    },
+    {
      "year": 2025,
      "day": "2025-06-21",
      "state": "held"
@@ -1116,6 +1325,11 @@
     {
      "source": "hirosaki-tourism",
      "url": "https://hirosaki-kanko.or.jp/individual/machinaka_event2025/event202506.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kenmin/ch-renkei/files/2024.6.1.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1183,6 +1397,58 @@
    ]
   },
   {
+   "id": 22020008,
+   "place": 22020059,
+   "name_ja": "津軽の食と産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://syoku-san.jp/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8964.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 22020009,
    "place": 22020001,
    "name_ja": "弘前城菊と紅葉まつり",
@@ -1231,6 +1497,11 @@
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/index_5_0________.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弘前城菊と紅葉まつり",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1253,7 +1524,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -1268,6 +1539,11 @@
    ],
    "past": [
     {
+     "year": 2025,
+     "day": "2025-05-14",
+     "state": "held"
+    },
+    {
      "year": 2026,
      "day": "2026-06-02",
      "state": "held"
@@ -1277,6 +1553,11 @@
     {
      "source": "hirosaki-tourism",
      "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hirosaki-city",
+     "url": "https://www.city.hirosaki.aomori.jp/city_promotion/topics/2025/05/2025514.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1599,17 +1880,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:6",
+   "rule": "F:6:24",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-24",
+     "end": "2027-06-24",
      "month": 6,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1626,6 +1907,11 @@
     {
      "source": "hirosaki-tourism",
      "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弘前天満宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1693,17 +1979,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "F:6:30",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1720,6 +2006,11 @@
     {
      "source": "hirosaki-tourism",
      "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/胸肩神社_(青森県弘前市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3583,6 +3874,129 @@
     {
      "source": "hirosaki-tourism",
      "url": "https://www.hirosaki-kanko.or.jp/individual/machinaka_event2026/event202606.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020063,
+   "place": 22020061,
+   "name_ja": "久渡寺 大白羅講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大白羅講",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久渡寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020064,
+   "place": 22020062,
+   "name_ja": "弘前東照宮 鎮火祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鎮火祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弘前東照宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22020065,
+   "place": 22020062,
+   "name_ja": "弘前東照宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弘前東照宮",
      "checked_on": "2026-12-25"
     }
    ]

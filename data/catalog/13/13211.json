@@ -1,0 +1,354 @@
+{
+ "places": [
+  {
+   "id": 132110001,
+   "registry": null,
+   "name_ja": "熊野宮",
+   "name_reading": null,
+   "name_en": "Kumano Gu (Kodaira)",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "仲町",
+   "town_en": "Nakamachi",
+   "lat": 35.728556,
+   "lon": 139.490056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q132125272"
+  },
+  {
+   "id": 132110002,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": "いなりじんじゃ",
+   "name_en": "Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "大沼町七丁目",
+   "town_en": "Onumacho 7",
+   "lat": 35.737028,
+   "lon": 139.497278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929557"
+  },
+  {
+   "id": 132110003,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "回田町",
+   "town_en": "Meguritacho",
+   "lat": 35.717889,
+   "lon": 139.493083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929559"
+  },
+  {
+   "id": 132110004,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": "いなりじんじゃ",
+   "name_en": "Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "上水本町二丁目",
+   "town_en": "Josuihoncho 2",
+   "lat": 35.71875,
+   "lon": 139.467472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929560"
+  },
+  {
+   "id": 132110005,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": "いなりじんじゃ",
+   "name_en": "Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "鈴木町一丁目",
+   "town_en": "Suzukicho 1",
+   "lat": 35.72225,
+   "lon": 139.495194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929558"
+  },
+  {
+   "id": 132110006,
+   "registry": null,
+   "name_ja": "小平神明宮",
+   "name_reading": "こだいらしんめいぐう",
+   "name_en": "Kodaira Shinmei-gu",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "栄町二丁目",
+   "town_en": "Sakaecho 2",
+   "lat": 35.732556,
+   "lon": 139.449028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q43594496"
+  }
+ ],
+ "events": [
+  {
+   "id": 132110001,
+   "place": 132110001,
+   "name_ja": "熊野宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野宮_(小平市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110002,
+   "place": 132110002,
+   "name_ja": "大沼町稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(小平市大沼町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110003,
+   "place": 132110003,
+   "name_ja": "回田氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-16",
+     "end": "2027-09-16",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(小平市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110004,
+   "place": 132110004,
+   "name_ja": "上水本町稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-22",
+     "end": "2027-09-22",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(小平市上水本町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110005,
+   "place": 132110005,
+   "name_ja": "鈴木町稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(小平市鈴木町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110006,
+   "place": 132110006,
+   "name_ja": "小平神明宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-17",
+     "end": "2027-09-17",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小平神明宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

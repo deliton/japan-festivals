@@ -16,6 +16,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342110002,
+   "registry": null,
+   "name_ja": "亀居公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342110004,
+   "registry": null,
+   "name_ja": "厳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342110005,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342110006,
+   "registry": null,
+   "name_ja": "大竹市総合市民会館・大竹消防署周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342110007,
+   "registry": null,
+   "name_ja": "マロンの里交流館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -61,6 +146,271 @@
     {
      "source": "hiroshima-city",
      "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2025100203.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2024100203.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342110002,
+   "place": 342110002,
+   "name_ja": "亀居城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-05",
+     "end": "2026-04-05",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/miryoku/season/spring/1456043057139.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/event/1552875726068.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342110003,
+   "place": 342110004,
+   "name_ja": "小方祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/miryoku/season/autumn/8394.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2025100203.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2024100203.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342110004,
+   "place": 342110005,
+   "name_ja": "玖波祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/miryoku/season/autumn/1507019524093.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2025100203.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2024100203.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342110005,
+   "place": 342110006,
+   "name_ja": "コイ・こいフェスティバル・イン・おおたけ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/miryoku/season/autumn/9230.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342110007,
+   "place": 342110007,
+   "name_ja": "マロンの里秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otake-city",
+     "url": "https://www.city.otake.hiroshima.jp/material/files/group/3/2024100203.pdf",
      "checked_on": "2026-12-25"
     }
    ]

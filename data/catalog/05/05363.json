@@ -1,0 +1,205 @@
+{
+ "places": [
+  {
+   "id": 53630003,
+   "registry": null,
+   "name_ja": "一日市神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05363",
+   "address_ja": null,
+   "town_ja": "字一日市",
+   "town_en": null,
+   "lat": 39.942403,
+   "lon": 140.075511,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 53630004,
+   "registry": null,
+   "name_ja": "一日市上町商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05363",
+   "address_ja": null,
+   "town_ja": "字一日市",
+   "town_en": null,
+   "lat": 39.942403,
+   "lon": 140.075511,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 53630005,
+   "registry": null,
+   "name_ja": "副川神社",
+   "name_reading": "そえがわじんじゃ",
+   "name_en": "Soegawa Shrine",
+   "kind": "shrine",
+   "municipality": "05363",
+   "address_ja": null,
+   "town_ja": "浦大町",
+   "town_en": "Uraomachi",
+   "lat": 39.968776,
+   "lon": 140.11094,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 53630001,
+   "place": 53630003,
+   "name_ja": "願人踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.akita-minzoku-geino.jp/archives/3969-2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53630002,
+   "place": 53630004,
+   "name_ja": "一日市の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "F:8:18:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hachirogata-town",
+     "url": "https://www.town.hachirogata.akita.jp/1003154/1004372.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hachirogata-town",
+     "url": "https://www.town.hachirogata.akita.jp/1003154/1004353.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53630004,
+   "place": 53630005,
+   "name_ja": "副川神社 例祭・梵天奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭・梵天奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/副川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

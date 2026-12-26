@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23109",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "神宮一丁目",
+   "town_en": "Jingu 1",
+   "lat": 35.125536,
+   "lon": 136.90908,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "23109",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "神宮一丁目",
+   "town_en": "Jingu 1",
+   "lat": 35.125536,
+   "lon": 136.90908,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -39,17 +39,17 @@
    "registry": null,
    "name_ja": "圓通寺",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Entsū-ji Temple",
    "kind": "temple",
    "municipality": "23109",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "神宮二丁目",
+   "town_en": "Jingu 2",
+   "lat": 35.122717,
+   "lon": 136.9106,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11394881"
   },
   {
    "id": 231090005,
@@ -94,12 +94,12 @@
    "kind": "shrine",
    "municipality": "23109",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "神宮一丁目",
+   "town_en": "Jingu 1",
+   "lat": 35.125536,
+   "lon": 136.90908,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -118,6 +118,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 231090013,
+   "registry": null,
+   "name_ja": "金山神社",
+   "name_reading": "かなやまじんじゃ",
+   "name_en": "Kanayama Shrine",
+   "kind": "shrine",
+   "municipality": "23109",
+   "address_ja": null,
+   "town_ja": "金山町一丁目",
+   "town_en": "Kanayamacho 1",
+   "lat": 35.140522,
+   "lon": 136.900539,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17225406"
   }
  ],
  "events": [
@@ -168,6 +185,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -225,6 +247,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -276,6 +303,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -326,6 +358,11 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -470,6 +507,11 @@
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -510,6 +552,11 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -552,6 +599,11 @@
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -592,6 +644,11 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -634,6 +691,11 @@
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -675,6 +737,11 @@
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -715,6 +782,11 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -798,6 +870,11 @@
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -820,7 +897,7 @@
    "rule": "F:7:31:1",
    "every_years": 1,
    "basis": "shrine",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
@@ -838,6 +915,11 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-07-05/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -879,6 +961,52 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231090019,
+   "place": 231090013,
+   "name_ja": "金山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-08",
+     "end": "2027-11-08",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金山神社_(名古屋市熱田区)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -84,6 +84,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 363210006,
+   "registry": null,
+   "name_ja": "御間都比古神社",
+   "name_reading": "みまつひこじんじゃ",
+   "name_en": "Mimatsuhiko Shrine",
+   "kind": "shrine",
+   "municipality": "36321",
+   "address_ja": null,
+   "town_ja": "下",
+   "town_en": "Shimo",
+   "lat": 33.994883,
+   "lon": 134.473324,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48759389"
   }
  ],
  "events": [
@@ -318,6 +335,129 @@
      "start": "2027-08-15",
      "end": "2027-08-15",
      "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanagochi-village",
+     "url": "https://www.vill.sanagochi.lg.jp/docs/2026011900014/file_contents/2026011911.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363210007,
+   "place": 363210005,
+   "name_ja": "嵯峨天一神社 鍬祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鍬祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanagochi-village",
+     "url": "https://www.vill.sanagochi.lg.jp/docs/2026011900014/file_contents/2026011911.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363210008,
+   "place": 363210006,
+   "name_ja": "御間都比古神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御間都比古神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363210009,
+   "place": 363210005,
+   "name_ja": "嵯峨天一神社 鍬祭り（夏）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鍬祭り（夏）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "month": 7,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,

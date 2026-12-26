@@ -35,6 +35,23 @@
    "wikidata": null
   },
   {
+   "id": 131220003,
+   "registry": null,
+   "name_ja": "堀切菖蒲園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "堀切二丁目",
+   "town_en": "Horikiri 2",
+   "lat": 35.74295,
+   "lon": 139.825995,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 131220004,
    "registry": null,
    "name_ja": "柴又野球場",
@@ -86,6 +103,23 @@
    "wikidata": null
   },
   {
+   "id": 131220008,
+   "registry": null,
+   "name_ja": "葛西神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東金町六丁目",
+   "town_en": "Higashikanamachi 6",
+   "lat": 35.772059,
+   "lon": 139.878852,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 131220009,
    "registry": null,
    "name_ja": "南蔵院",
@@ -101,6 +135,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 131220010,
+   "registry": null,
+   "name_ja": "葛飾柴又",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220011,
+   "registry": null,
+   "name_ja": "高砂天祖神社",
+   "name_reading": null,
+   "name_en": "Takasago Tenso Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "高砂二丁目",
+   "town_en": "Takasago 2",
+   "lat": 35.75034,
+   "lon": 139.86492,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97206557"
   }
  ],
  "events": [
@@ -228,6 +296,52 @@
    ]
   },
   {
+   "id": 131220004,
+   "place": 131220003,
+   "name_ja": "葛飾菖蒲まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev050/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131220005,
    "place": 131220004,
    "name_ja": "葛飾納涼花火大会",
@@ -275,6 +389,11 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/spot/ev042/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/葛飾納涼花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -403,6 +522,88 @@
    ]
   },
   {
+   "id": 131220009,
+   "place": 131220010,
+   "name_ja": "寅さんサミット",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://torasan-summit.jp/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220010,
+   "place": 131220008,
+   "name_ja": "葛西神社 酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "酉の市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "ebisu",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131220011,
    "place": 131220009,
    "name_ja": "南蔵院 しばられ地蔵縄解き供養",
@@ -439,6 +640,47 @@
     {
      "source": "katsushika-tourism",
      "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220012,
+   "place": 131220011,
+   "name_ja": "高砂天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-01",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天祖神社_(葛飾区高砂)",
      "checked_on": "2026-12-25"
     }
    ]

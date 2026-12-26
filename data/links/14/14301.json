@@ -1,6 +1,32 @@
 [
  {
   "id": "14301-001",
+  "url": "https://ja.wikipedia.org/wiki/御霊神社_(葉山町)",
+  "source": "wikipedia",
+  "events": [
+   143010011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御霊神社_(葉山町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14301-002",
+  "url": "https://ja.wikipedia.org/wiki/森戸大明神",
+  "source": "wikipedia",
+  "events": [
+   143010006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/森戸大明神",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14301-003",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -11,7 +37,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14301-002",
+  "id": "14301-004",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -26,7 +52,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14301-003",
+  "id": "14301-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -40,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14301-004",
+  "id": "14301-006",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -55,7 +81,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14301-005",
+  "id": "14301-007",
   "url": "https://www.hayama-kankou.jp/event/",
   "source": "hayama-tourism",
   "events": [
@@ -79,6 +105,19 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.hayama-kankou.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14301-008",
+  "url": "https://www.town.hayama.lg.jp/soshiki/sangyou/1/14061.html",
+  "source": "hayama-town",
+  "events": [
+   143010007
+  ],
+  "kind": "fireworks",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

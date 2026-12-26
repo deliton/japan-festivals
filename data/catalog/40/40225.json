@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402250004,
+   "registry": null,
+   "name_ja": "浮羽稲荷神社",
+   "name_reading": "うきはいなりじんじゃ",
+   "name_en": "Ukiha Inari Shrine",
+   "kind": "shrine",
+   "municipality": "40225",
+   "address_ja": null,
+   "town_ja": "浮羽町流川",
+   "town_en": "Ukihamachi Nagarekawa",
+   "lat": 33.323083,
+   "lon": 130.791722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929659"
   }
  ],
  "events": [
@@ -66,6 +83,88 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/theme/yamagasa",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402250004,
+   "place": 402250004,
+   "name_ja": "浮羽稲荷神社 初午祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%AE%E7%BE%BD%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402250005,
+   "place": 402250004,
+   "name_ja": "浮羽稲荷神社 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-06",
+     "end": "2027-04-06",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%AE%E7%BE%BD%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,32 @@
 [
  {
   "id": "14363-001",
+  "url": "https://ja.wikipedia.org/wiki/寒田神社",
+  "source": "wikipedia",
+  "events": [
+   143630012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/寒田神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-002",
+  "url": "https://kanagawa-kankou.or.jp/event/list?areaIds=34",
+  "source": "kanagawa-tourism",
+  "events": [
+   143630015
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://kanagawa-kankou.or.jp/event/list?areaIds=34",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-003",
   "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
   "source": "kanagawa-tourism",
   "events": [
@@ -13,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14363-002",
+  "id": "14363-004",
   "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
   "source": "matsuda-town",
   "events": [
@@ -35,7 +61,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14363-003",
+  "id": "14363-005",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
   "source": "kanagawa-tourism",
   "events": [
@@ -48,7 +74,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14363-004",
+  "id": "14363-006",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [],

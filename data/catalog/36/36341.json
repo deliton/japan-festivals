@@ -9,12 +9,12 @@
    "kind": "venue",
    "municipality": "36341",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "高川原",
+   "town_en": "Takagawara",
+   "lat": 34.080584,
+   "lon": 134.445787,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -67,6 +67,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 363410005,
+   "registry": null,
+   "name_ja": "東王子神社",
+   "name_reading": "ひがしおうじじんじゃ",
+   "name_en": "Higashiōji Shrine",
+   "kind": "shrine",
+   "municipality": "36341",
+   "address_ja": null,
+   "town_ja": "石井",
+   "town_en": "Ishii",
+   "lat": 34.059083,
+   "lon": 134.449111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106150629"
+  },
+  {
+   "id": 363410006,
+   "registry": null,
+   "name_ja": "多祁御奈刀弥神社",
+   "name_reading": "たけみなとみじんじゃ",
+   "name_en": "Takeminatomi Shrine",
+   "kind": "shrine",
+   "municipality": "36341",
+   "address_ja": null,
+   "town_ja": "浦庄",
+   "town_en": "Urasho",
+   "lat": 34.072398,
+   "lon": 134.411463,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48759404"
   }
  ],
  "events": [
@@ -104,6 +138,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "ishii-town",
+     "url": "https://www.town.ishii.lg.jp/docs/2026061500028/",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1764",
@@ -276,6 +315,88 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/73848",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363410006,
+   "place": 363410005,
+   "name_ja": "東王子神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東王子神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363410007,
+   "place": 363410006,
+   "name_ja": "多祁御奈刀弥神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多祁御奈刀弥神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,57 @@
 [
  {
   "id": "40204-001",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8A%94%E7%A5%9E%E7%A4%BE_%28%E7%9B%B4%E6%96%B9%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   402040009,
+   402040010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%8A%94%E7%A5%9E%E7%A4%BE_%28%E7%9B%B4%E6%96%B9%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40204-002",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BA%9A%E7%94%B3%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   402040011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%BA%9A%E7%94%B3%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40204-003",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%96%B9%E5%B1%B1%E7%AC%A0",
+  "source": "wikipedia",
+  "events": [
+   402040008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%96%B9%E5%B1%B1%E7%AC%A0",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40204-004",
+  "url": "https://k-i-lin.jp/topics/event/",
+  "source": "kitakyushu-area",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://k-i-lin.jp/topics/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40204-005",
   "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
   "source": "kitakyushu-area",
   "events": [
@@ -13,7 +64,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-002",
+  "id": "40204-006",
+  "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
+  "source": "kitakyushu-area",
+  "events": [
+   402040005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://k-i-lin.jp/topics/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40204-007",
   "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
   "source": "kitakyushu-area",
   "events": [
@@ -26,7 +90,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-003",
+  "id": "40204-008",
   "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
   "source": "kitakyushu-area",
   "events": [
@@ -39,7 +103,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-004",
+  "id": "40204-009",
+  "url": "https://www.crossroadfukuoka.jp/event/10398",
+  "source": "crossroad-fukuoka",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.crossroadfukuoka.jp/event/10398",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40204-010",
   "url": "https://www.crossroadfukuoka.jp/event/11401",
   "source": "crossroad-fukuoka",
   "events": [
@@ -52,7 +127,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-005",
+  "id": "40204-011",
   "url": "https://www.crossroadfukuoka.jp/event/13608",
   "source": "crossroad-fukuoka",
   "events": [
@@ -65,7 +140,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-006",
+  "id": "40204-012",
   "url": "https://www.crossroadfukuoka.jp/event/16927",
   "source": "crossroad-fukuoka",
   "events": [
@@ -78,7 +153,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-007",
+  "id": "40204-013",
   "url": "https://www.crossroadfukuoka.jp/feature/july",
   "source": "crossroad-fukuoka",
   "events": [
@@ -91,7 +166,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-008",
+  "id": "40204-014",
   "url": "https://www.crossroadfukuoka.jp/feature/march",
   "source": "crossroad-fukuoka",
   "events": [
@@ -105,7 +180,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40204-009",
+  "id": "40204-015",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],

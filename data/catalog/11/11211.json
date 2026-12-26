@@ -11,11 +11,11 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": 36.243334,
-   "lon": 139.193484,
-   "precision": "point",
-   "position_source": "wikidata",
-   "wikidata": "Q134887002"
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   },
   {
    "id": 112110004,
@@ -67,9 +67,390 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112110008,
+   "registry": null,
+   "name_ja": "利根川自由広場・緩傾斜堤防（本庄市側会場）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112110009,
+   "registry": null,
+   "name_ja": "石神神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町小平",
+   "town_en": "Kodamacho Kodaira",
+   "lat": 36.16021,
+   "lon": 139.116832,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112110010,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": "ひえじんじゃ",
+   "name_en": "Hie Shrine",
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町吉田林",
+   "town_en": "Kodamacho Kitabayashi",
+   "lat": 36.193854,
+   "lon": 139.139459,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886676"
+  },
+  {
+   "id": 112110011,
+   "registry": null,
+   "name_ja": "日本神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町小平",
+   "town_en": "Kodamacho Kodaira",
+   "lat": 36.16021,
+   "lon": 139.116832,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112110012,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112110013,
+   "registry": null,
+   "name_ja": "城山稲荷神社",
+   "name_reading": null,
+   "name_en": "Shiroyama Inari Shrine",
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "本庄三丁目",
+   "town_en": "Honjo 3",
+   "lat": 36.243823,
+   "lon": 139.192196,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887169"
+  },
+  {
+   "id": 112110014,
+   "registry": null,
+   "name_ja": "大正院",
+   "name_reading": "だいしょういん",
+   "name_en": "Daishō-in Temple",
+   "kind": "temple",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "本庄二丁目",
+   "town_en": "Honjo 2",
+   "lat": 36.239517,
+   "lon": 139.191376,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134736237"
+  },
+  {
+   "id": 112110015,
+   "registry": null,
+   "name_ja": "普寛霊場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112110016,
+   "registry": null,
+   "name_ja": "産泰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112110017,
+   "registry": null,
+   "name_ja": "若泉公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112110018,
+   "registry": null,
+   "name_ja": "岩上神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町太駄",
+   "town_en": "Kodamacho Oda",
+   "lat": 36.133118,
+   "lon": 139.073797,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112110019,
+   "registry": null,
+   "name_ja": "御嶽山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112110021,
+   "registry": null,
+   "name_ja": "阿夫利天神社",
+   "name_reading": null,
+   "name_en": "Afuri Tenjin Shrine",
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "中央三丁目",
+   "town_en": "Chuo 3",
+   "lat": 36.243423,
+   "lon": 139.183594,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886492"
+  },
+  {
+   "id": 112110022,
+   "registry": null,
+   "name_ja": "立岩寺",
+   "name_reading": null,
+   "name_en": "Tateiwa-ji Temple",
+   "kind": "temple",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "滝瀬",
+   "town_en": "Takise",
+   "lat": 36.230843,
+   "lon": 139.241745,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134735867"
+  },
+  {
+   "id": 112110023,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町児玉",
+   "town_en": "Kodamacho Kodama",
+   "lat": 36.18889,
+   "lon": 139.133472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929445"
+  },
+  {
+   "id": 112110024,
+   "registry": null,
+   "name_ja": "稲聚神社",
+   "name_reading": "いなとりじんじゃ",
+   "name_en": "Inatori Shrine",
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "児玉町稲沢",
+   "town_en": "Kodamacho Inazawa",
+   "lat": 36.161,
+   "lon": 139.085722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85882964"
+  },
+  {
+   "id": 112110025,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": "やさかじんじゃ",
+   "name_en": "Yasaka Shrine",
+   "kind": "shrine",
+   "municipality": "11211",
+   "address_ja": null,
+   "town_ja": "本庄三丁目",
+   "town_en": "Honjo 3",
+   "lat": 36.243334,
+   "lon": 139.193484,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887002"
   }
  ],
  "events": [
+  {
+   "id": 112110001,
+   "place": 112110025,
+   "name_ja": "台町の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110002,
+   "place": 112110025,
+   "name_ja": "本庄祇園まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/honjogionmatsuri/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-city",
+     "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/tantoujouhou/1375758066578.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "honjo-city",
+     "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/news/15048.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112110003,
    "place": 112110003,
@@ -99,7 +480,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -107,7 +488,7 @@
     {
      "source": "honjo-city",
      "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/tantoujouhou/1375758066578.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -140,7 +521,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -148,7 +529,7 @@
     {
      "source": "honjo-city",
      "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/tantoujouhou/1375758066578.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -181,7 +562,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -189,7 +570,12 @@
     {
      "source": "honjo-city",
      "url": "https://www.city.honjo.lg.jp/soshiki/keizaikankyo/shoukoukankou/tantoujouhou/1375758066578.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -222,15 +608,854 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
    "sources": [
     {
      "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/kodamasenbonzakuramatsuri/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
      "url": "https://www.honjo-kanko.jp/topics/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/topics/none/20261225_10863/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110007,
+   "place": 112110008,
+   "name_ja": "利根川坂東大橋花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/topics/none/20260914_10631/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/topics/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.city.isesaki.lg.jp/soshiki/keizai/bunka/kankou/gyoji/1429.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110008,
+   "place": 112110009,
+   "name_ja": "石神神社秋祭り 小平の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り 小平の獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/sekijinjinjaaki-matsurikodairashishi-mai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110009,
+   "place": 112110010,
+   "name_ja": "日枝神社秋まつり 吉田林の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋まつり 吉田林の獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/hiejinjaakimatsuri-kitabayashishishimai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110010,
+   "place": 112110011,
+   "name_ja": "日本神社春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/nihonshrineharu-maturi/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110011,
+   "place": 112110012,
+   "name_ja": "日枝神社春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/hiedashrineharu-maturi/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110012,
+   "place": 112110013,
+   "name_ja": "城山稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/shiroyamainarijinjareitaisai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110013,
+   "place": 112110014,
+   "name_ja": "大正院 成田山不動尊大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "成田山不動尊大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/daisho-innarita-sanfudosontaisai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110014,
+   "place": 112110015,
+   "name_ja": "普寛霊場春季大祭 火渡り・刃渡り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭 火渡り・刃渡り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/fukanreijoshunkitaisai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110015,
+   "place": 112110015,
+   "name_ja": "普寛霊場秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/fukanreijoshuukitaisai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110016,
+   "place": 112110016,
+   "name_ja": "産泰神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/saitaijinjyareitaisai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110017,
+   "place": 112110017,
+   "name_ja": "若泉公園桜まつり＆本庄クラフト・アートフェア",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり＆本庄クラフト・アートフェア",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/wakaizumikoensakuramatsuri/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110018,
+   "place": 112110018,
+   "name_ja": "太駄岩上神社例大祭「太駄神楽」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/isogamijinjareitaisai-odakaguramai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110019,
+   "place": 112110019,
+   "name_ja": "御嶽山春祭り「火渡り」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り「火渡り」",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/mt-ontake-sanharu-maturihi-watari/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110022,
+   "place": 112110021,
+   "name_ja": "阿夫利天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/afuritenjinjareitaiasai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110024,
+   "place": 112110022,
+   "name_ja": "元三大師大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/ganzandaishitaisai/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110026,
+   "place": 112110023,
+   "name_ja": "八幡神社春祭り・植木市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り・植木市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/hachimanjinjaharumatsuri-uekiichi/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://www.honjo-kanko.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110027,
+   "place": 112110024,
+   "name_ja": "稲聚神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲聚神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112110028,
+   "place": 112110024,
+   "name_ja": "稲聚神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲聚神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

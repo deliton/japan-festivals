@@ -84,6 +84,91 @@
    "precision": "town_group",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212040006,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": "はくさんじんじゃ",
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "21204",
+   "address_ja": null,
+   "town_ja": "白山町三丁目",
+   "town_en": "Hakusancho 3",
+   "lat": 35.33857,
+   "lon": 137.118286,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496750"
+  },
+  {
+   "id": 212040007,
+   "registry": null,
+   "name_ja": "笠原神明宮",
+   "name_reading": "かさはらしんめいぐう",
+   "name_en": "Kasahara-shinmeigū",
+   "kind": "shrine",
+   "municipality": "21204",
+   "address_ja": null,
+   "town_ja": "笠原町",
+   "town_en": "Kasaharacho",
+   "lat": 35.301444,
+   "lon": 137.154753,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11599837"
+  },
+  {
+   "id": 212040008,
+   "registry": null,
+   "name_ja": "新羅神社",
+   "name_reading": null,
+   "name_en": "Shinra Shrine (Tajimi)",
+   "kind": "shrine",
+   "municipality": "21204",
+   "address_ja": null,
+   "town_ja": "御幸町二丁目",
+   "town_en": "Miyukimachi 2",
+   "lat": 35.330561,
+   "lon": 137.127469,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11503945"
+  },
+  {
+   "id": 212040009,
+   "registry": null,
+   "name_ja": "本土神社",
+   "name_reading": "ほんどじんじゃ",
+   "name_en": "Hondo Shrine",
+   "kind": "shrine",
+   "municipality": "21204",
+   "address_ja": null,
+   "town_ja": "小田町一丁目",
+   "town_en": "Odamachi 1",
+   "lat": 35.339111,
+   "lon": 137.128361,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11519913"
+  },
+  {
+   "id": 212040010,
+   "registry": null,
+   "name_ja": "長福寺",
+   "name_reading": null,
+   "name_en": "Chōfuku-ji Temple",
+   "kind": "temple",
+   "municipality": "21204",
+   "address_ja": null,
+   "town_ja": "弁天町一丁目",
+   "town_en": "Bentencho 1",
+   "lat": 35.339111,
+   "lon": 137.127611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q110554945"
   }
  ],
  "events": [
@@ -129,6 +214,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/多治見まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -309,6 +399,252 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212040006,
+   "place": 212040006,
+   "name_ja": "白山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山神社_(多治見市白山町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212040007,
+   "place": 212040007,
+   "name_ja": "笠原神明宮 秋季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/笠原神明宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212040008,
+   "place": 212040008,
+   "name_ja": "新羅神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/新羅神社_(多治見市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212040009,
+   "place": 212040008,
+   "name_ja": "新羅神社 初えびす",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初えびす",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/新羅神社_(多治見市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212040010,
+   "place": 212040009,
+   "name_ja": "本土神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/本土神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212040011,
+   "place": 212040010,
+   "name_ja": "長福寺 節分豆まき祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分豆まき祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/長福寺_(多治見市)",
      "checked_on": "2026-12-25"
     }
    ]

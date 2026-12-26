@@ -62,6 +62,46 @@
  },
  {
   "id": "26107-006",
+  "url": "https://ja.wikipedia.org/wiki/六孫王神社",
+  "source": "wikipedia",
+  "events": [
+   261070014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/六孫王神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-007",
+  "url": "https://ja.wikipedia.org/wiki/吉祥院天満宮",
+  "source": "wikipedia",
+  "events": [
+   261070012,
+   261070013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/吉祥院天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-008",
+  "url": "https://ja.wikipedia.org/wiki/綾戸国中神社",
+  "source": "wikipedia",
+  "events": [
+   261070015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/綾戸国中神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-009",
   "url": "https://kyo-tsunagu.city.kyoto.lg.jp/oyako/calendar/",
   "source": "kyoto-heritage",
   "events": [
@@ -76,7 +116,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26107-007",
+  "id": "26107-010",
   "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf",
   "source": "kyoto-city-heritage",
   "events": [
@@ -91,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26107-008",
+  "id": "26107-011",
   "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/1118.pdf",
   "source": "kyoto-city",
   "events": [
@@ -106,7 +146,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26107-009",
+  "id": "26107-012",
   "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/R8ecoevent1ran.pdf",
   "source": "kyoto-city",
   "events": [
@@ -118,6 +158,56 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-013",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-014",
+  "url": "https://www.kyoto-kankou.or.jp/event/1272",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   261070013
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1272",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-015",
+  "url": "https://www.kyoto-kankou.or.jp/event/1444",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   261070005
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1444",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26107-016",
+  "url": "https://www.kyoto-kankou.or.jp/event/648",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   261070016
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/648",
   "checked_on": "2026-12-25"
  }
 ]

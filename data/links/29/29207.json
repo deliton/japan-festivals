@@ -1,6 +1,84 @@
 [
  {
   "id": "29207-001",
+  "url": "https://ja.wikipedia.org/wiki/地福寺%20(五條市)",
+  "source": "wikipedia",
+  "events": [
+   292070015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/地福寺%20(五條市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-002",
+  "url": "https://ja.wikipedia.org/wiki/宇智神社",
+  "source": "wikipedia",
+  "events": [
+   292070013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宇智神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-003",
+  "url": "https://ja.wikipedia.org/wiki/御霊神社%20(五條市霊安寺町)",
+  "source": "wikipedia",
+  "events": [
+   292070011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御霊神社%20(五條市霊安寺町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-004",
+  "url": "https://ja.wikipedia.org/wiki/波宝神社",
+  "source": "wikipedia",
+  "events": [
+   292070014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/波宝神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-005",
+  "url": "https://ja.wikipedia.org/wiki/金剛寺%20(五條市)",
+  "source": "wikipedia",
+  "events": [
+   292070016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金剛寺%20(五條市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-006",
+  "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+  "source": "nara-blue",
+  "events": [
+   292070004
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-007",
   "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
   "source": "nara-blue",
   "events": [
@@ -13,7 +91,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29207-002",
+  "id": "29207-008",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   292070001
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-009",
   "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
   "source": "gojo-city",
   "events": [
@@ -22,7 +113,9 @@
    292070003,
    292070005,
    292070006,
-   292070007
+   292070007,
+   292070008,
+   292070009
   ],
   "kind": "city_culture",
   "dates": "rule",
@@ -31,7 +124,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29207-003",
+  "id": "29207-010",
+  "url": "https://www.pref.nara.jp/secure/324015/kenmin12.pdf",
+  "source": "other",
+  "events": [
+   292070004
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-011",
+  "url": "https://www.pref.nara.jp/secure/330673/kenmin13.pdf",
+  "source": "other",
+  "events": [
+   292070001
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-012",
+  "url": "https://www.pref.nara.lg.jp/documents/24514/guide2607.pdf",
+  "source": "nara-prefecture",
+  "events": [],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29207-013",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
   "source": "nara-prefecture",
   "events": [
@@ -46,7 +176,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29207-004",
+  "id": "29207-014",
   "url": "https://www.pref.nara.lg.jp/n138/17610.html",
   "source": "nara-prefecture",
   "events": [
@@ -60,7 +190,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29207-005",
+  "id": "29207-015",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=5",
   "source": "nara-tourism",
   "events": [
@@ -73,7 +203,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29207-006",
+  "id": "29207-016",
   "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
   "source": "nara-tourism",
   "events": [

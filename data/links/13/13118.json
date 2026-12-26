@@ -1,6 +1,19 @@
 [
  {
   "id": "13118-001",
+  "url": "https://ja.wikipedia.org/wiki/胡録神社_(荒川区)",
+  "source": "wikipedia",
+  "events": [
+   131180003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/胡録神社_(荒川区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13118-002",
   "url": "https://susanoo.or.jp/saigi/",
   "source": "susanoo-shrine-arakawa",
   "events": [
@@ -18,11 +31,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13118-002",
+  "id": "13118-003",
   "url": "https://www.city.arakawa.tokyo.jp/a022/bunkageijutsu/dento/omatsuri.html",
   "source": "arakawa-city",
   "events": [
    131180001,
+   131180003,
    131180004,
    131180005,
    131180006

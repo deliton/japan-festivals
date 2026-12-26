@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11203-002",
@@ -21,17 +21,126 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11203-003",
+  "url": "https://ja.wikipedia.org/wiki/たたら祭り",
+  "source": "wikipedia",
+  "events": [
+   112030004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/たたら祭り",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11203-004",
+  "url": "https://ja.wikipedia.org/wiki/元郷氷川神社",
+  "source": "wikipedia",
+  "events": [
+   112030008,
+   112030009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/元郷氷川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11203-005",
+  "url": "https://ja.wikipedia.org/wiki/前川神社",
+  "source": "wikipedia",
+  "events": [
+   112030012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/前川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11203-006",
+  "url": "https://ja.wikipedia.org/wiki/峯ヶ岡八幡神社",
+  "source": "wikipedia",
+  "events": [
+   112030011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/峯ヶ岡八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11203-007",
+  "url": "https://ja.wikipedia.org/wiki/川口神社_(川口市)",
+  "source": "wikipedia",
+  "events": [
+   112030005,
+   112030006,
+   112030007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/川口神社_(川口市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11203-008",
+  "url": "https://ja.wikipedia.org/wiki/鎮守氷川神社",
+  "source": "wikipedia",
+  "events": [
+   112030010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鎮守氷川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11203-009",
+  "url": "https://www.city.kawaguchi.lg.jp/material/files/group/3/2026_09-02.pdf",
+  "source": "kawaguchi-city",
+  "events": [
+   112030004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11203-010",
   "url": "https://www.city.kawaguchi.lg.jp/soshiki/01060/010/26040.html",
   "source": "kawaguchi-city",
-  "events": [],
+  "events": [
+   112030004
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.kawaguchi.lg.jp/soshiki/01060/010/26040.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11203-011",
+  "url": "https://www.city.kawaguchi.lg.jp/soshiki/05010/060/kouzi/Kouzi_1.html",
+  "source": "kawaguchi-city",
+  "events": [
+   112030005
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.kawaguchi.lg.jp/soshiki/05010/060/kouzi/Kouzi_1.html",
   "checked_on": "2026-12-25"
  }
 ]

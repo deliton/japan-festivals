@@ -1,0 +1,307 @@
+{
+ "places": [
+  {
+   "id": 132100002,
+   "registry": null,
+   "name_ja": "武蔵小金井駅南北駅前広場・小金井街道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "本町六丁目",
+   "town_en": "Honcho 6",
+   "lat": 35.699889,
+   "lon": 139.503165,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100003,
+   "registry": null,
+   "name_ja": "小金井神社",
+   "name_reading": "こがねいじんじゃ",
+   "name_en": "Koganei Shrine",
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "中町四丁目",
+   "town_en": "Nakacho 4",
+   "lat": 35.695028,
+   "lon": 139.509333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q38277625"
+  },
+  {
+   "id": 132100004,
+   "registry": null,
+   "name_ja": "八重垣稲荷神社",
+   "name_reading": "やえがきいなりじんじゃ",
+   "name_en": "Yaegaki Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "中町三丁目",
+   "town_en": "Nakacho 3",
+   "lat": 35.698333,
+   "lon": 139.513889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11391783"
+  },
+  {
+   "id": 132100005,
+   "registry": null,
+   "name_ja": "貫井神社",
+   "name_reading": "ぬくいじんじゃ",
+   "name_en": "Nukui Shrine",
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "貫井南町三丁目",
+   "town_en": "Nukuiminamicho 3",
+   "lat": 35.698611,
+   "lon": 139.493806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28685916"
+  },
+  {
+   "id": 132100006,
+   "registry": null,
+   "name_ja": "都立小金井公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 132100001,
+   "place": 132100002,
+   "name_ja": "小金井阿波おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://matsuri.koganei-kanko.jp/event/1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小金井阿波おどり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100002,
+   "place": 132100003,
+   "name_ja": "小金井神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小金井神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100003,
+   "place": 132100004,
+   "name_ja": "八重垣稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八重垣稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100004,
+   "place": 132100005,
+   "name_ja": "貫井神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貫井神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100005,
+   "place": 132100006,
+   "name_ja": "小金井桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-03-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小金井桜まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

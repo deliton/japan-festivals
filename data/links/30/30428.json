@@ -1,6 +1,20 @@
 [
  {
   "id": "30428-001",
+  "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/benten.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   304280009,
+   304280010
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/benten.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30428-002",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -14,7 +28,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-002",
+  "id": "30428-003",
+  "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kozajinja.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   304280008
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kozajinja.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30428-004",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kusimoto.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -27,7 +54,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-003",
+  "id": "30428-005",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/maturi.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -40,7 +67,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-004",
+  "id": "30428-006",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [
@@ -53,7 +80,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-005",
+  "id": "30428-007",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -68,7 +95,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-006",
+  "id": "30428-008",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -82,7 +109,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-007",
+  "id": "30428-009",
   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/",
   "source": "kushimoto-town",
   "events": [],
@@ -93,7 +120,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-008",
+  "id": "30428-010",
   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/himaturi.html",
   "source": "kushimoto-town",
   "events": [
@@ -106,7 +133,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-009",
+  "id": "30428-011",
   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/koutimaturi.html",
   "source": "kushimoto-town",
   "events": [
@@ -119,20 +146,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-010",
+  "id": "30428-012",
   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/kusimotomaturi.html",
   "source": "kushimoto-town",
   "events": [
    304280004
   ],
   "kind": "city_events",
-  "dates": "rule",
-  "newest_year": null,
+  "dates": "year",
+  "newest_year": 2026,
   "index": "https://www.town.kushimoto.wakayama.jp/kanko/event/kusimotomaturi.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-011",
+  "id": "30428-013",
   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/minatomaturi.html",
   "source": "kushimoto-town",
   "events": [
@@ -145,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-012",
+  "id": "30428-014",
   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/nennneko.html",
   "source": "kushimoto-town",
   "events": [
@@ -158,7 +185,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-013",
+  "id": "30428-015",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_20.html",
   "source": "wakayama-tourism",
   "events": [
@@ -171,7 +198,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-014",
+  "id": "30428-016",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_4058.html",
   "source": "wakayama-tourism",
   "events": [
@@ -184,7 +211,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-015",
+  "id": "30428-017",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_4521.html",
   "source": "wakayama-tourism",
   "events": [
@@ -197,7 +224,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-016",
+  "id": "30428-018",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_74.html",
   "source": "wakayama-tourism",
   "events": [
@@ -210,7 +237,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-017",
+  "id": "30428-019",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_81.html",
   "source": "wakayama-tourism",
   "events": [
@@ -223,7 +250,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-018",
+  "id": "30428-020",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [
@@ -236,7 +263,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-019",
+  "id": "30428-021",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__8.html",
   "source": "wakayama-tourism",
   "events": [
@@ -250,7 +277,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30428-020",
+  "id": "30428-022",
   "url": "https://www.wakayama-kanko.or.jp/events/index_3_2__7____.html",
   "source": "wakayama-tourism",
   "events": [

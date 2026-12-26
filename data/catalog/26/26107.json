@@ -135,6 +135,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 261070009,
+   "registry": null,
+   "name_ja": "六孫王神社",
+   "name_reading": "ろくそんのうじんじゃ",
+   "name_en": "Rokusonnō Shrine",
+   "kind": "shrine",
+   "municipality": "26107",
+   "address_ja": null,
+   "town_ja": "八条町",
+   "town_en": "Hachijocho",
+   "lat": 34.984619,
+   "lon": 135.74495,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11392320"
+  },
+  {
+   "id": 261070010,
+   "registry": null,
+   "name_ja": "綾戸国中神社",
+   "name_reading": "あやとくなかじんじゃ",
+   "name_en": "Ayatokunaka Shrine",
+   "kind": "shrine",
+   "municipality": "26107",
+   "address_ja": null,
+   "town_ja": "久世上久世町",
+   "town_en": "Kuze Kamikuzecho",
+   "lat": 34.963917,
+   "lon": 135.716005,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11607305"
   }
  ],
  "events": [
@@ -360,7 +394,7 @@
    "motif": "general",
    "rule": "F:1:21",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -376,6 +410,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1444",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "kyoto-heritage",
      "url": "https://kyo-tsunagu.city.kyoto.lg.jp/oyako/calendar/",
@@ -527,17 +566,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "F:8:25",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
      "month": 8,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -640,6 +679,216 @@
     {
      "source": "kyoto-city",
      "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/1118.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261070012,
+   "place": 261070005,
+   "name_ja": "例祭（秋祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉祥院天満宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261070013,
+   "place": 261070005,
+   "name_ja": "春季大祭（六斎念仏）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1272",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉祥院天満宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261070014,
+   "place": 261070009,
+   "name_ja": "宝永祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/六孫王神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261070015,
+   "place": 261070010,
+   "name_ja": "綾戸国中神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:5:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/綾戸国中神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261070016,
+   "place": 261070001,
+   "name_ja": "正御影供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/648",
      "checked_on": "2026-12-25"
     }
    ]

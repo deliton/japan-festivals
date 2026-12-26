@@ -16,6 +16,91 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112250005,
+   "registry": null,
+   "name_ja": "入間市産業文化センター周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "向陽台一丁目",
+   "town_en": "Koyodai 1",
+   "lat": 35.839582,
+   "lon": 139.392333,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112250006,
+   "registry": null,
+   "name_ja": "金子神社",
+   "name_reading": "かねこじんじゃ",
+   "name_en": "Kaneko Shrine",
+   "kind": "shrine",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "大字西三ツ木",
+   "town_en": null,
+   "lat": 35.816944,
+   "lon": 139.339722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11646841"
+  },
+  {
+   "id": 112250007,
+   "registry": null,
+   "name_ja": "出雲祝神社",
+   "name_reading": "いずもいわいじんじゃ",
+   "name_en": "Izumoiwai Shrine (Iruma)",
+   "kind": "shrine",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "宮寺",
+   "town_en": "Miyadera",
+   "lat": 35.787735,
+   "lon": 139.376418,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q70280025"
+  },
+  {
+   "id": 112250008,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": "あたごじんじゃ",
+   "name_en": "Atago Shrine",
+   "kind": "shrine",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "豊岡三丁目",
+   "town_en": "Toyoka 3",
+   "lat": 35.834722,
+   "lon": 139.388056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q111547566"
+  },
+  {
+   "id": 112250009,
+   "registry": null,
+   "name_ja": "高倉寺",
+   "name_reading": null,
+   "name_en": "Takakura-ji Temple",
+   "kind": "temple",
+   "municipality": "11225",
+   "address_ja": null,
+   "town_ja": "高倉三丁目",
+   "town_en": "Takakura 3",
+   "lat": 35.83944,
+   "lon": 139.37833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60986714"
   }
  ],
  "events": [
@@ -48,7 +133,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,7 +141,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -89,7 +174,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -97,7 +182,268 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250003,
+   "place": 112250005,
+   "name_ja": "入間万燈まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iruma-city",
+     "url": "https://www.city.iruma.saitama.jp/soshiki/hisho-kouhou/14135.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250006,
+   "place": 112250006,
+   "name_ja": "金子神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SATSUN:4:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金子神社祭礼",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金子神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250007,
+   "place": 112250007,
+   "name_ja": "出雲祝神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲祝神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250008,
+   "place": 112250008,
+   "name_ja": "愛宕神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/愛宕神社_(入間市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250009,
+   "place": 112250009,
+   "name_ja": "高倉寺 観音堂大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観音堂大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高倉寺_(入間市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112250010,
+   "place": 112250009,
+   "name_ja": "高倉寺 文殊尊祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "文殊尊祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "MON:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高倉寺_(入間市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

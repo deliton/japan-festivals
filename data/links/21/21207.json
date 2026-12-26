@@ -1,6 +1,19 @@
 [
  {
   "id": "21207-001",
+  "url": "https://ja.wikipedia.org/wiki/上神神社",
+  "source": "wikipedia",
+  "events": [
+   212070006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/上神神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21207-002",
   "url": "https://ja.wikipedia.org/wiki/大矢田のヒンココ",
   "source": "wikipedia",
   "events": [
@@ -13,10 +26,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21207-002",
+  "id": "21207-003",
   "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
   "source": "wikipedia",
-  "events": [],
+  "events": [
+   212070005
+  ],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
@@ -24,7 +39,34 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21207-003",
+  "id": "21207-004",
+  "url": "https://ja.wikipedia.org/wiki/洲原神社",
+  "source": "wikipedia",
+  "events": [
+   212070009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/洲原神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21207-005",
+  "url": "https://ja.wikipedia.org/wiki/真木倉神社",
+  "source": "wikipedia",
+  "events": [
+   212070007,
+   212070008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/真木倉神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21207-006",
   "url": "https://ja.wikipedia.org/wiki/美濃まつり",
   "source": "wikipedia",
   "events": [
@@ -37,7 +79,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21207-004",
+  "id": "21207-007",
   "url": "https://ja.wikipedia.org/wiki/美濃市民花火大会",
   "source": "wikipedia",
   "events": [
@@ -50,7 +92,34 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21207-005",
+  "id": "21207-008",
+  "url": "https://ja.wikipedia.org/wiki/金龍寺_(美濃市)",
+  "source": "wikipedia",
+  "events": [
+   212070011,
+   212070012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金龍寺_(美濃市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21207-009",
+  "url": "https://minokanko.com/news/event/p10968/",
+  "source": "other",
+  "events": [
+   212070005
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21207-010",
   "url": "https://www.kankou-gifu.jp/event/detail_1022.html",
   "source": "gifu-tourism",
   "events": [
@@ -64,7 +133,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21207-006",
+  "id": "21207-011",
   "url": "https://www.kankou-gifu.jp/event/detail_1307.html",
   "source": "gifu-tourism",
   "events": [
@@ -77,7 +146,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21207-007",
+  "id": "21207-012",
   "url": "https://www.kankou-gifu.jp/event/detail_3220.html",
   "source": "gifu-tourism",
   "events": [
@@ -87,6 +156,20 @@
   "dates": "both",
   "newest_year": 2026,
   "index": "https://www.kankou-gifu.jp/event/detail_3220.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21207-013",
+  "url": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212070002,
+   212070003
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
   "checked_on": "2026-12-25"
  }
 ]

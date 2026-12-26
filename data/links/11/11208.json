@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11208-002",
@@ -21,10 +21,79 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11208-003",
+  "url": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市)",
+  "source": "wikipedia",
+  "events": [
+   112080017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11208-004",
+  "url": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市三ケ島)",
+  "source": "wikipedia",
+  "events": [
+   112080015,
+   112080016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市三ケ島)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11208-005",
+  "url": "https://ja.wikipedia.org/wiki/愛宕神社_(所沢市狭山ヶ丘)",
+  "source": "wikipedia",
+  "events": [
+   112080014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/愛宕神社_(所沢市狭山ヶ丘)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11208-006",
+  "url": "https://ja.wikipedia.org/wiki/所澤神明社",
+  "source": "wikipedia",
+  "events": [
+   112080003,
+   112080006,
+   112080018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/所澤神明社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11208-007",
+  "url": "https://ja.wikipedia.org/wiki/鳩峯八幡神社_(所沢市)",
+  "source": "wikipedia",
+  "events": [
+   112080002,
+   112080019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鳩峯八幡神社_(所沢市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11208-008",
   "url": "https://tokoro-kankou.jp/?page_id=1009",
   "source": "tokorozawa-tourism",
   "events": [
@@ -46,6 +115,6 @@
   "dates": "rule",
   "newest_year": 2024,
   "index": "https://tokoro-kankou.jp/?page_id=1009",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

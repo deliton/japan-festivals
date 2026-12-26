@@ -186,6 +186,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 132030012,
+   "registry": null,
+   "name_ja": "杵築大社",
+   "name_reading": "きづきたいしゃ",
+   "name_en": "Kizuki-taisha",
+   "kind": "shrine",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": "境南町二丁目",
+   "town_en": "Kyonancho 2",
+   "lat": 35.69975,
+   "lon": 139.546222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11528832"
+  },
+  {
+   "id": 132030013,
+   "registry": null,
+   "name_ja": "武蔵野八幡宮・吉祥寺駅北口",
+   "name_reading": "むさしのはちまんぐう",
+   "name_en": "Musashino-hachimangū",
+   "kind": "venue",
+   "municipality": "13203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.707719,
+   "lon": 139.580203,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q107410079"
   }
  ],
  "events": [
@@ -636,6 +670,88 @@
     {
      "source": "musashino-tourism",
      "url": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030012,
+   "place": 132030012,
+   "name_ja": "杵築大社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杵築大社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132030013,
+   "place": 132030013,
+   "name_ja": "吉祥寺秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉祥寺秋まつり",
      "checked_on": "2026-12-25"
     }
    ]

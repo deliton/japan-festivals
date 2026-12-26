@@ -38,18 +38,18 @@
    "id": 232010003,
    "registry": null,
    "name_ja": "湊神明社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "みなとちくしまべんてんしゃ",
+   "name_en": "Minatochikushimabentensha Shrine",
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "湊町",
+   "town_en": "Minatomachi",
+   "lat": 34.771917,
+   "lon": 137.384694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135013511"
   },
   {
    "id": 232010004,
@@ -60,12 +60,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "前芝町",
+   "town_en": "Maeshibacho",
+   "lat": 34.782641,
+   "lon": 137.338136,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -226,16 +226,16 @@
    "registry": null,
    "name_ja": "牟呂八幡宮",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Muro-hachiman-gû",
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "牟呂町",
+   "town_en": "Murocho",
+   "lat": 34.755124,
+   "lon": 137.344772,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -264,12 +264,12 @@
    "kind": "venue",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大清水町",
+   "town_en": "Oshimizucho",
+   "lat": 34.700213,
+   "lon": 137.357157,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -366,12 +366,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "小浜町",
+   "town_en": "Kohamacho",
+   "lat": 34.739498,
+   "lon": 137.367556,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -434,12 +434,12 @@
    "kind": "venue",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "若松町",
+   "town_en": "Wakamatsucho",
+   "lat": 34.689069,
+   "lon": 137.389565,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -468,12 +468,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "瓦町",
+   "town_en": "Kawaramachi",
+   "lat": 34.760495,
+   "lon": 137.40916,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -485,12 +485,12 @@
    "kind": "venue",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "三ノ輪町",
+   "town_en": "Minowacho",
+   "lat": 34.749235,
+   "lon": 137.410428,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -502,12 +502,12 @@
    "kind": "venue",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大岩町",
+   "town_en": "Oiwacho ",
+   "lat": 34.723127,
+   "lon": 137.438066,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -519,12 +519,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "天伯町",
+   "town_en": "Tempakucho",
+   "lat": 34.708411,
+   "lon": 137.412944,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -536,12 +536,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "小池町",
+   "town_en": "Koikecho",
+   "lat": 34.749157,
+   "lon": 137.38944,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -570,12 +570,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "吉川町",
+   "town_en": "Yoshikawacho",
+   "lat": 34.771481,
+   "lon": 137.363456,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -587,12 +587,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "新栄町",
+   "town_en": "Shinsakaecho",
+   "lat": 34.765094,
+   "lon": 137.36466,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -672,12 +672,12 @@
    "kind": "shrine",
    "municipality": "23201",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "天伯町",
+   "town_en": "Tempakucho",
+   "lat": 34.708411,
+   "lon": 137.412944,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -968,6 +968,125 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 232010073,
+   "registry": null,
+   "name_ja": "西幸町 御幸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "西幸町",
+   "town_en": "Nishimiyukicho",
+   "lat": 34.728191,
+   "lon": 137.413531,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 232010074,
+   "registry": null,
+   "name_ja": "石巻神社",
+   "name_reading": "いしまきじんじゃ",
+   "name_en": "Ishimaki Shrine",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "石巻町",
+   "town_en": "Ishimakicho",
+   "lat": 34.789155,
+   "lon": 137.455951,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11586490"
+  },
+  {
+   "id": 232010075,
+   "registry": null,
+   "name_ja": "塩釜神社",
+   "name_reading": "しおがまじんじゃ",
+   "name_en": "Shiogama Shrine",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "大山町",
+   "town_en": "Oyamacho",
+   "lat": 34.724361,
+   "lon": 137.361417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97181650"
+  },
+  {
+   "id": 232010076,
+   "registry": null,
+   "name_ja": "二川伏見稲荷",
+   "name_reading": "ふたがわふしみいなり",
+   "name_en": "Futagawa-fushimi-inari",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "大岩町",
+   "town_en": "Oiwacho ",
+   "lat": 34.72769,
+   "lon": 137.44414,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17212862"
+  },
+  {
+   "id": 232010077,
+   "registry": null,
+   "name_ja": "進雄神社",
+   "name_reading": null,
+   "name_en": "Susanoo Shrine",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "南栄町",
+   "town_en": "Minamisakaecho",
+   "lat": 34.73431,
+   "lon": 137.38433,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18337115"
+  },
+  {
+   "id": 232010078,
+   "registry": null,
+   "name_ja": "野依八幡社",
+   "name_reading": "のよりはちまんしゃ",
+   "name_en": "Noyori-hachiman-sha",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "野依町",
+   "town_en": "Noyoricho",
+   "lat": 34.703056,
+   "lon": 137.387917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18338781"
+  },
+  {
+   "id": 232010079,
+   "registry": null,
+   "name_ja": "琴平神社",
+   "name_reading": "ことひらじんじゃ",
+   "name_en": "Kotohira Shrine",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "中岩田一丁目",
+   "town_en": "Nakaiwata 1",
+   "lat": 34.755813,
+   "lon": 137.426076,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q27595500"
   }
  ],
  "events": [
@@ -1144,7 +1263,7 @@
    "id": 232010005,
    "place": 232010005,
    "name_ja": "豊橋祇園祭",
-   "name_reading": null,
+   "name_reading": "とよはしぎおんまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -1156,17 +1275,17 @@
    "category": "shrine",
    "scale": "national",
    "motif": "fire",
-   "rule": "M:7",
+   "rule": "WD:7:3:4:0:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-16",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1198,6 +1317,16 @@
      "source": "toyohashi-tourism",
      "url": "https://www.honokuni.or.jp/toyohashi/event-info/?Mode=detail&code=960",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉田神社_(豊橋市)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊橋祇園祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1217,17 +1346,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "fire",
-   "rule": null,
+   "rule": "W:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1253,6 +1382,11 @@
     {
      "source": "toyohashi-tourism",
      "url": "https://www.honokuni.or.jp/toyohashi/event-info/?Mode=detail&code=1010",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/羽田八幡宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1299,6 +1433,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/3102/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/炎の祭典",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1391,6 +1530,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊橋まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2830,17 +2974,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "fire",
-   "rule": null,
+   "rule": "W:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2851,6 +2995,11 @@
     {
      "source": "toyohashi-tourism",
      "url": "https://www.honokuni.or.jp/toyohashi/tezutsuhanabi/search.cgi?Mode=calendar&Sym=2025-10",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岩田八幡宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3146,7 +3295,7 @@
    "id": 232010052,
    "place": 232010052,
    "name_ja": "豊橋鬼祭",
-   "name_reading": null,
+   "name_reading": "とよはしおにまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -3399,6 +3548,375 @@
     {
      "source": "toyohashi-tourism",
      "url": "https://www.honokuni.or.jp/toyohashi/tezutsuhanabi/search.cgi?Mode=calendar&Sym=2026-04&Sdate=2026-04-11",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010058,
+   "place": 232010073,
+   "name_ja": "豊橋花祭り（西幸町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:1:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-04",
+     "end": "2027-01-04",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊橋花祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010059,
+   "place": 232010074,
+   "name_ja": "石巻神社 鬼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/石巻神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010060,
+   "place": 232010075,
+   "name_ja": "塩釜神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/塩釜神社_(豊橋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010061,
+   "place": 232010076,
+   "name_ja": "二川伏見稲荷 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/二川伏見稲荷",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010062,
+   "place": 232010076,
+   "name_ja": "二川伏見稲荷 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/二川伏見稲荷",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010063,
+   "place": 232010077,
+   "name_ja": "進雄神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/進雄神社_(豊橋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010064,
+   "place": 232010014,
+   "name_ja": "牟呂八幡社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/牟呂八幡社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010065,
+   "place": 232010078,
+   "name_ja": "野依八幡社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/野依八幡社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010066,
+   "place": 232010079,
+   "name_ja": "琴平神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/琴平神社_(豊橋市)",
      "checked_on": "2026-12-25"
     }
    ]

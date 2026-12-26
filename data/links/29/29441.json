@@ -1,9 +1,164 @@
 [
  {
   "id": "29441-001",
+  "url": "https://ja.wikipedia.org/wiki/吉野水分神社",
+  "source": "wikipedia",
+  "events": [
+   294410011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/吉野水分神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-002",
+  "url": "https://ja.wikipedia.org/wiki/国栖奏",
+  "source": "wikipedia",
+  "events": [
+   294410009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/国栖奏",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-003",
+  "url": "https://ja.wikipedia.org/wiki/大名持神社",
+  "source": "wikipedia",
+  "events": [
+   294410010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大名持神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-004",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   294410001
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-005",
+  "url": "https://www.kinpusen.or.jp/event/",
+  "source": "other",
+  "events": [],
+  "kind": "temple",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.kinpusen.or.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-006",
+  "url": "https://www.kinpusen.or.jp/event/3dai.html",
+  "source": "other",
+  "events": [
+   294410001,
+   294410003,
+   294410004,
+   294410006
+  ],
+  "kind": "temple",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.kinpusen.or.jp/event/3dai.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-007",
+  "url": "https://www.kinpusen.or.jp/info/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.kinpusen.or.jp/info/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-008",
+  "url": "https://www.kinpusen.or.jp/info/2026/post-31.html",
+  "source": "other",
+  "events": [
+   294410006
+  ],
+  "kind": "temple",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kinpusen.or.jp/info/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-009",
+  "url": "https://www.pref.nara.jp/secure/284025/15.pdf",
+  "source": "other",
+  "events": [
+   294410009
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.nara.jp/secure/284025/15.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-010",
+  "url": "https://www.pref.nara.jp/secure/284025/39.pdf",
+  "source": "other",
+  "events": [
+   294410006
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-011",
+  "url": "https://www.pref.nara.jp/secure/330673/kenmin13.pdf",
+  "source": "other",
+  "events": [],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-012",
+  "url": "https://www.pref.nara.lg.jp/documents/22443/kenmin10.pdf",
+  "source": "nara-prefecture",
+  "events": [
+   294410004
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-013",
   "url": "https://www.pref.nara.lg.jp/n138/17610.html",
   "source": "nara-prefecture",
-  "events": [],
+  "events": [
+   294410009
+  ],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2026,
@@ -11,7 +166,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29441-002",
+  "id": "29441-014",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=3",
   "source": "nara-tourism",
   "events": [],
@@ -22,7 +177,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29441-003",
+  "id": "29441-015",
+  "url": "https://yoshino-kankou.jp/news/news-001/002301.html",
+  "source": "yoshino-visitors",
+  "events": [
+   294410009
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-016",
   "url": "https://yoshino-kankou.jp/tour/schedule/",
   "source": "yoshino-visitors",
   "events": [
@@ -39,6 +207,34 @@
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://yoshino-kankou.jp/tour/schedule/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29441-017",
+  "url": "https://yoshinoyama-kankou.com/event/",
+  "source": "other",
+  "events": [
+   294410002,
+   294410003,
+   294410005,
+   294410007,
+   294410008,
+   294410012,
+   294410013,
+   294410014,
+   294410015,
+   294410016,
+   294410017,
+   294410018,
+   294410019,
+   294410020,
+   294410021,
+   294410022
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://yoshinoyama-kankou.com/event/",
   "checked_on": "2026-12-25"
  }
 ]

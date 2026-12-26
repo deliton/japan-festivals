@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 54340004,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05434",
+   "address_ja": null,
+   "town_ja": "六郷",
+   "town_en": "Rokugo",
+   "lat": 39.42134,
+   "lon": 140.537548,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 54340005,
+   "registry": null,
+   "name_ja": "秋田諏訪宮",
+   "name_reading": "あきたすわぐう",
+   "name_en": "Akita Suwa-gū",
+   "kind": "shrine",
+   "municipality": "05434",
+   "address_ja": null,
+   "town_ja": "六郷",
+   "town_en": "Rokugo",
+   "lat": 39.423611,
+   "lon": 140.542778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17191063"
   }
  ],
  "events": [
@@ -124,6 +158,93 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 54340005,
+   "place": 54340004,
+   "name_ja": "全県かけ唄大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.misato.akita.jp/zenkenkakeutataikai/1162",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:23",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "misato-town",
+     "url": "https://www.town.misato.akita.jp/archive/contents-2588",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misato-town",
+     "url": "https://www.town.misato.akita.jp/zenkenkakeutataikai/1162",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 54340006,
+   "place": 54340005,
+   "name_ja": "秋田諏訪宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秋田諏訪宮",
      "checked_on": "2026-12-25"
     }
    ]

@@ -33,6 +33,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141070003,
+   "registry": null,
+   "name_ja": "日枝大神",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14107",
+   "address_ja": null,
+   "town_ja": "磯子四丁目",
+   "town_en": "Isogo 4",
+   "lat": 35.408833,
+   "lon": 139.619306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142382638"
+  },
+  {
+   "id": 141070004,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "14107",
+   "address_ja": null,
+   "town_ja": "杉田四丁目",
+   "town_en": "Sugita 4",
+   "lat": 35.382111,
+   "lon": 139.619944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q138823544"
+  },
+  {
+   "id": 141070005,
+   "registry": null,
+   "name_ja": "八幡橋八幡神社",
+   "name_reading": null,
+   "name_en": "Yahatabashi Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "14107",
+   "address_ja": null,
+   "town_ja": "中浜町",
+   "town_en": "Nakahamacho",
+   "lat": 35.415556,
+   "lon": 139.627611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60989285"
+  },
+  {
+   "id": 141070006,
+   "registry": null,
+   "name_ja": "森浅間神社",
+   "name_reading": "もりせんげんじんじゃ",
+   "name_en": "Mori Sengen Shrine",
+   "kind": "shrine",
+   "municipality": "14107",
+   "address_ja": null,
+   "town_ja": "森二丁目",
+   "town_en": "Mori 2",
+   "lat": 35.398,
+   "lon": 139.612667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11539974"
   }
  ],
  "events": [
@@ -124,6 +192,211 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r808_r811.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141070003,
+   "place": 141070003,
+   "name_ja": "日枝大神 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日枝大神_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141070004,
+   "place": 141070004,
+   "name_ja": "杉田八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉田八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141070005,
+   "place": 141070001,
+   "name_ja": "根岸八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/根岸八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141070006,
+   "place": 141070005,
+   "name_ja": "八幡橋八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:8:2:6:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡橋八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141070007,
+   "place": 141070006,
+   "name_ja": "森浅間神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/森浅間神社",
      "checked_on": "2026-12-25"
     }
    ]

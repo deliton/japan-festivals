@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402150003,
+   "registry": null,
+   "name_ja": "梅安天満宮",
+   "name_reading": "うめやすてんまんぐう",
+   "name_en": "Umeyasu-tenmangū",
+   "kind": "shrine",
+   "municipality": "40215",
+   "address_ja": null,
+   "town_ja": "中央一丁目",
+   "town_en": "Chuo 1",
+   "lat": 33.820778,
+   "lon": 130.717611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11538438"
+  },
+  {
+   "id": 402150004,
+   "registry": null,
+   "name_ja": "埴生神社",
+   "name_reading": null,
+   "name_en": "Hanyū Shrine",
+   "kind": "shrine",
+   "municipality": "40215",
+   "address_ja": null,
+   "town_ja": "大字垣生",
+   "town_en": null,
+   "lat": 33.815833,
+   "lon": 130.699722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11426348"
   }
  ],
  "events": [
@@ -98,17 +132,17 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -119,6 +153,93 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402150003,
+   "place": 402150003,
+   "name_ja": "梅安天満宮 夏祭り（木うそ）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り（木うそ）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E5%AE%89%E5%A4%A9%E6%BA%80%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402150004,
+   "place": 402150004,
+   "name_ja": "埴生神社 例祭（筑前御殿神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（筑前御殿神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:10:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9F%B4%E7%94%9F%E7%A5%9E%E7%A4%BE_%28%E4%B8%AD%E9%96%93%E5%B8%82%29",
      "checked_on": "2026-12-25"
     }
    ]

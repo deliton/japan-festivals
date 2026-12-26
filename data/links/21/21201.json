@@ -29,7 +29,9 @@
   "id": "21201-003",
   "url": "https://ja.wikipedia.org/wiki/こよみのよぶね",
   "source": "wikipedia",
-  "events": [],
+  "events": [
+   212010008
+  ],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
@@ -38,6 +40,72 @@
  },
  {
   "id": "21201-004",
+  "url": "https://ja.wikipedia.org/wiki/三輪神社_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三輪神社_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-005",
+  "url": "https://ja.wikipedia.org/wiki/伊波乃西神社",
+  "source": "wikipedia",
+  "events": [
+   212010033
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊波乃西神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-006",
+  "url": "https://ja.wikipedia.org/wiki/加納天満宮",
+  "source": "wikipedia",
+  "events": [
+   212010011,
+   212010032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/加納天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-007",
+  "url": "https://ja.wikipedia.org/wiki/善光寺_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010037
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/善光寺_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-008",
+  "url": "https://ja.wikipedia.org/wiki/地蔵寺_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010039
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/地蔵寺_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-009",
   "url": "https://ja.wikipedia.org/wiki/境川ふれあい夏祭り",
   "source": "wikipedia",
   "events": [
@@ -50,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-005",
+  "id": "21201-010",
   "url": "https://ja.wikipedia.org/wiki/岐阜まつり",
   "source": "wikipedia",
   "events": [
@@ -63,7 +131,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-006",
+  "id": "21201-011",
+  "url": "https://ja.wikipedia.org/wiki/岐阜東照宮",
+  "source": "wikipedia",
+  "events": [
+   212010018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岐阜東照宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-012",
   "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
   "source": "wikipedia",
   "events": [
@@ -80,7 +161,23 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-007",
+  "id": "21201-013",
+  "url": "https://ja.wikipedia.org/wiki/岐阜護國神社",
+  "source": "wikipedia",
+  "events": [
+   212010021,
+   212010022,
+   212010023,
+   212010024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岐阜護國神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-014",
   "url": "https://ja.wikipedia.org/wiki/手力の火祭",
   "source": "wikipedia",
   "events": [
@@ -94,7 +191,86 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-008",
+  "id": "21201-015",
+  "url": "https://ja.wikipedia.org/wiki/手力雄神社_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/手力雄神社_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-016",
+  "url": "https://ja.wikipedia.org/wiki/本荘神社_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010028,
+   212010029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/本荘神社_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-017",
+  "url": "https://ja.wikipedia.org/wiki/橿森神社",
+  "source": "wikipedia",
+  "events": [
+   212010026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/橿森神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-018",
+  "url": "https://ja.wikipedia.org/wiki/正覚院_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010041
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/正覚院_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-019",
+  "url": "https://ja.wikipedia.org/wiki/比奈守神社",
+  "source": "wikipedia",
+  "events": [
+   212010036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/比奈守神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-020",
+  "url": "https://ja.wikipedia.org/wiki/水薬師寺_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010040
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/水薬師寺_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-021",
   "url": "https://ja.wikipedia.org/wiki/池ノ上みそぎ祭",
   "source": "wikipedia",
   "events": [
@@ -107,7 +283,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-009",
+  "id": "21201-022",
   "url": "https://ja.wikipedia.org/wiki/濃姫まつり",
   "source": "wikipedia",
   "events": [],
@@ -118,7 +294,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-010",
+  "id": "21201-023",
+  "url": "https://ja.wikipedia.org/wiki/美江寺",
+  "source": "wikipedia",
+  "events": [
+   212010038
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/美江寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-024",
+  "url": "https://ja.wikipedia.org/wiki/若江神社",
+  "source": "wikipedia",
+  "events": [
+   212010034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/若江神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-025",
+  "url": "https://ja.wikipedia.org/wiki/茜部神社",
+  "source": "wikipedia",
+  "events": [
+   212010035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/茜部神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-026",
   "url": "https://ja.wikipedia.org/wiki/道三まつり",
   "source": "wikipedia",
   "events": [
@@ -131,7 +346,35 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-011",
+  "id": "21201-027",
+  "url": "https://ja.wikipedia.org/wiki/金神社_(岐阜市)",
+  "source": "wikipedia",
+  "events": [
+   212010019,
+   212010020
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金神社_(岐阜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-028",
+  "url": "https://ja.wikipedia.org/wiki/長良天神神社",
+  "source": "wikipedia",
+  "events": [
+   212010030,
+   212010031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/長良天神神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-029",
   "url": "https://ja.wikipedia.org/wiki/鞍馬車",
   "source": "wikipedia",
   "events": [
@@ -144,7 +387,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-012",
+  "id": "21201-030",
   "url": "https://www.gifucvb.or.jp/event/winter.php",
   "source": "gifu-city-tourism",
   "events": [
@@ -159,7 +402,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-013",
+  "id": "21201-031",
   "url": "https://www.hida-kankou.jp/event/list?categoryIds=3&sort=access&page=1",
   "source": "hida-tourism",
   "events": [],
@@ -170,7 +413,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-014",
+  "id": "21201-032",
   "url": "https://www.hidatakayama.or.jp/event/index_1_1____0____.html",
   "source": "hida-takayama-tourism",
   "events": [],
@@ -181,7 +424,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-015",
+  "id": "21201-033",
   "url": "https://www.kankou-ena.jp/event/eventcat/traditionalculture",
   "source": "ena-tourism",
   "events": [],
@@ -192,7 +435,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-016",
+  "id": "21201-034",
   "url": "https://www.kankou-gifu.jp/article/detail_120.html",
   "source": "gifu-tourism",
   "events": [],
@@ -203,7 +446,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-017",
+  "id": "21201-035",
   "url": "https://www.kankou-gifu.jp/event/detail_1298.html",
   "source": "gifu-tourism",
   "events": [
@@ -216,7 +459,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-018",
+  "id": "21201-036",
   "url": "https://www.kankou-gifu.jp/event/detail_1302.html",
   "source": "gifu-tourism",
   "events": [
@@ -229,7 +472,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-019",
+  "id": "21201-037",
   "url": "https://www.kankou-gifu.jp/event/detail_3786.html",
   "source": "gifu-tourism",
   "events": [
@@ -242,7 +485,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-020",
+  "id": "21201-038",
   "url": "https://www.kankou-gifu.jp/event/detail_4002.html",
   "source": "gifu-tourism",
   "events": [
@@ -255,7 +498,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-021",
+  "id": "21201-039",
   "url": "https://www.kankou-gifu.jp/event/detail_6040.html",
   "source": "gifu-tourism",
   "events": [
@@ -268,7 +511,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-022",
+  "id": "21201-040",
   "url": "https://www.kankou-gifu.jp/event/detail_975.html",
   "source": "gifu-tourism",
   "events": [
@@ -281,7 +524,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-023",
+  "id": "21201-041",
   "url": "https://www.kankou-gifu.jp/event/index_1_2__34____.html",
   "source": "gifu-tourism",
   "events": [],
@@ -292,7 +535,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-024",
+  "id": "21201-042",
   "url": "https://www.kankou-gifu.jp/event/index_1_2__35.html",
   "source": "gifu-tourism",
   "events": [],
@@ -303,7 +546,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-025",
+  "id": "21201-043",
   "url": "https://www.kankou-gifu.jp/event/index_1_2__36.html",
   "source": "gifu-tourism",
   "events": [],
@@ -314,7 +557,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21201-026",
+  "id": "21201-044",
+  "url": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212010017
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-045",
+  "url": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212010009
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21201-046",
   "url": "https://www.pref.gifu.lg.jp/page/12321.html",
   "source": "gifu-prefecture",
   "events": [],

@@ -254,6 +254,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 336060018,
+   "registry": null,
+   "name_ja": "越畑ふるさと村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33606",
+   "address_ja": null,
+   "town_ja": "越畑",
+   "town_en": "Koshiwata",
+   "lat": 35.231946,
+   "lon": 133.984958,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1262,6 +1279,58 @@
     {
      "source": "kagamino-tourism",
      "url": "https://www.kagamino.holiday/special/season/entry-998.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 336060027,
+   "place": 336060018,
+   "name_ja": "越畑ふるさと村 ミニもみじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ミニもみじ祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kagamino-tourism",
+     "url": "https://www.kagamino.holiday/special/season/entry-998.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]

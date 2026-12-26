@@ -16,6 +16,91 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11570647"
+  },
+  {
+   "id": 133640003,
+   "registry": null,
+   "name_ja": "阿波命神社",
+   "name_reading": null,
+   "name_en": "Awa-no-Mikoto Shrine",
+   "kind": "shrine",
+   "municipality": "13364",
+   "address_ja": null,
+   "town_ja": "長浜",
+   "town_en": null,
+   "lat": 34.228424,
+   "lon": 139.139712,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17218974"
+  },
+  {
+   "id": 133640004,
+   "registry": null,
+   "name_ja": "前浜海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133640005,
+   "registry": null,
+   "name_ja": "前浜・多幸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133640006,
+   "registry": null,
+   "name_ja": "前浜駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133640007,
+   "registry": null,
+   "name_ja": "前浜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -56,6 +141,272 @@
     {
      "source": "other",
      "url": "https://www.syougai.metro.tokyo.lg.jp/image/tbunka10901.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神津島のかつお釣り行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133640002,
+   "place": 133640003,
+   "name_ja": "長浜祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kozushima-village",
+     "url": "https://www.vill.kouzushima.tokyo.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133640004,
+   "place": 133640001,
+   "name_ja": "物忌奈命神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:31:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-02",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/物忌奈命神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kozushima-village",
+     "url": "https://www.vill.kouzushima.tokyo.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133640006,
+   "place": 133640004,
+   "name_ja": "神津島 渚の花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kozushima-village",
+     "url": "https://www.vill.kouzushima.tokyo.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133640007,
+   "place": 133640005,
+   "name_ja": "神津島 乗り初め",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:1:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kozushima-village",
+     "url": "https://www.vill.kouzushima.tokyo.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133640008,
+   "place": 133640006,
+   "name_ja": "神津島 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kozushima-village",
+     "url": "https://www.vill.kouzushima.tokyo.jp/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133640009,
+   "place": 133640007,
+   "name_ja": "神津島マリン太鼓フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kozushima-village",
+     "url": "https://www.vill.kouzushima.tokyo.jp/event/",
      "checked_on": "2026-12-25"
     }
    ]

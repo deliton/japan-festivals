@@ -152,6 +152,85 @@
  },
  {
   "id": "40135-012",
+  "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%E7%A6%8F%E5%B2%A1%E5%88%86%E9%99%A2",
+  "source": "wikipedia",
+  "events": [
+   401350023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%E7%A6%8F%E5%B2%A1%E5%88%86%E9%99%A2",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-013",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E7%A5%9E%E7%A4%BE_%28%E7%A6%8F%E5%B2%A1%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   401350016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E7%A5%9E%E7%A4%BE_%28%E7%A6%8F%E5%B2%A1%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-014",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%9B%9B%E7%A5%9E%E7%A4%BE_%28%E7%A6%8F%E5%B2%A1%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   401350003,
+   401350017,
+   401350018,
+   401350019,
+   401350020,
+   401350021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%9B%9B%E7%A5%9E%E7%A4%BE_%28%E7%A6%8F%E5%B2%A1%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-015",
+  "url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E5%B0%BE%E6%84%9B%E5%AE%95%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   401350022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E5%B0%BE%E6%84%9B%E5%AE%95%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-016",
+  "url": "https://www.city.fukuoka.lg.jp/nishiku/c-shinko/kusei/siseidayori-nisiku/documents/P15_16_nishi_20260715_web.pdf",
+  "source": "fukuoka-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.city.fukuoka.lg.jp/nishiku/c-shinko/kusei/siseidayori-nisiku/siseidayori.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-017",
+  "url": "https://www.city.fukuoka.lg.jp/nishiku/c-shinko/kusei/siseidayori-nisiku/siseidayori.html",
+  "source": "fukuoka-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.fukuoka.lg.jp/nishiku/c-shinko/kusei/siseidayori-nisiku/siseidayori.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40135-018",
   "url": "https://www.crossroadfukuoka.jp/event/11571",
   "source": "crossroad-fukuoka",
   "events": [
@@ -164,7 +243,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-013",
+  "id": "40135-019",
   "url": "https://www.crossroadfukuoka.jp/event/16583",
   "source": "crossroad-fukuoka",
   "events": [
@@ -177,7 +256,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-014",
+  "id": "40135-020",
   "url": "https://www.crossroadfukuoka.jp/feature/december",
   "source": "crossroad-fukuoka",
   "events": [
@@ -190,7 +269,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-015",
+  "id": "40135-021",
   "url": "https://www.crossroadfukuoka.jp/feature/october",
   "source": "crossroad-fukuoka",
   "events": [
@@ -203,7 +282,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-016",
+  "id": "40135-022",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -214,10 +293,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-017",
+  "id": "40135-023",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
-  "events": [],
+  "events": [
+   401350003
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2026,
@@ -225,7 +306,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40135-018",
+  "id": "40135-024",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [

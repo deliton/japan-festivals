@@ -1,6 +1,72 @@
 [
  {
   "id": "26463-001",
+  "url": "https://ja.wikipedia.org/wiki/おべっさん",
+  "source": "wikipedia",
+  "events": [
+   264630011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/おべっさん",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-002",
+  "url": "https://ja.wikipedia.org/wiki/伊根祭",
+  "source": "wikipedia",
+  "events": [
+   264630006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊根祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-003",
+  "url": "https://ja.wikipedia.org/wiki/新井崎神社",
+  "source": "wikipedia",
+  "events": [
+   264630010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/新井崎神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-004",
+  "url": "https://ja.wikipedia.org/wiki/浦嶋神社",
+  "source": "wikipedia",
+  "events": [
+   264630008,
+   264630009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/浦嶋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-005",
+  "url": "https://ja.wikipedia.org/wiki/阿字野神社",
+  "source": "wikipedia",
+  "events": [
+   264630007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/阿字野神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-006",
   "url": "https://www.ine-kankou.jp/2026",
   "source": "other",
   "events": [],
@@ -11,7 +77,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26463-002",
+  "id": "26463-007",
   "url": "https://www.ine-kankou.jp/view/ine-festival",
   "source": "other",
   "events": [
@@ -24,10 +90,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26463-003",
+  "id": "26463-008",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
   "events": [
+   264630002,
    264630006
   ],
   "kind": "city_culture",
@@ -37,7 +104,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26463-004",
+  "id": "26463-009",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-010",
+  "url": "https://www.kyoto-kankou.or.jp/event/1538",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264630002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1538",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-011",
+  "url": "https://www.kyoto-kankou.or.jp/event/1579",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264630008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kyoto-kankou.or.jp/event/1579",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26463-012",
   "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
   "source": "kyoto-tourism-federation",
   "events": [

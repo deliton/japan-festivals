@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232170006,
+   "registry": null,
+   "name_ja": "永正寺 (江南市)",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "23217",
+   "address_ja": null,
+   "town_ja": "高屋町中屋舗",
+   "town_en": "Takayacho Nakayashiki",
+   "lat": 35.350058,
+   "lon": 136.880372,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11550141"
   }
  ],
  "events": [
@@ -255,6 +272,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-03-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232170006,
+   "place": 232170006,
+   "name_ja": "永正寺 大施餓鬼法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-17",
+     "end": "2027-08-17",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/永正寺_(江南市)",
      "checked_on": "2026-12-25"
     }
    ]

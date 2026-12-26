@@ -118,9 +118,78 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 23610009,
+   "registry": null,
+   "name_ja": "スポーツプラザ藤崎",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02361",
+   "address_ja": null,
+   "town_ja": "大字西豊田一丁目",
+   "town_en": " 1",
+   "lat": 40.655928,
+   "lon": 140.501966,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 23610001,
+   "place": 23610009,
+   "name_ja": "ふじさき秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8983.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 23610002,
    "place": 23610002,

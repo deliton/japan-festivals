@@ -237,6 +237,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232030016,
+   "registry": null,
+   "name_ja": "木曽川河川敷（尾張猿田彦神社奥宮付近）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23203",
+   "address_ja": null,
+   "town_ja": "奥町",
+   "town_en": "Okucho",
+   "lat": 35.327706,
+   "lon": 136.760436,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 232030017,
+   "registry": null,
+   "name_ja": "若栗神社",
+   "name_reading": "わぐりじんじゃ",
+   "name_en": "Waguri Shrine",
+   "kind": "shrine",
+   "municipality": "23203",
+   "address_ja": null,
+   "town_ja": "島村",
+   "town_en": "Shimamura",
+   "lat": 35.345183,
+   "lon": 136.814533,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616546"
   }
  ],
  "events": [
@@ -511,19 +545,19 @@
    "category": "community",
    "scale": "national",
    "motif": "tanabata",
-   "rule": "M:7",
+   "rule": "WD:7:4:6:-3:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-22",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-29",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -548,6 +582,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/一宮七夕まつり",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -555,7 +594,7 @@
    "id": 232030007,
    "place": 232030006,
    "name_ja": "一宮市びさい夏まつり",
-   "name_reading": null,
+   "name_reading": "いちのみやしびさいなつまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -567,23 +606,29 @@
    "category": "community",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "SAT:8:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2022,
+     "day": "2022-08-13",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-now",
@@ -598,6 +643,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/一宮市びさい夏まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -710,23 +760,29 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "SATSUN:10:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-25",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-now",
@@ -736,6 +792,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ichinomiya-city",
+     "url": "https://www.city.ichinomiya.aichi.jp/mayor/1010183/1068214.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1104,6 +1165,182 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/2454/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232030020,
+   "place": 232030016,
+   "name_ja": "奥町花火",
+   "name_reading": "おくちょうはなび",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:14:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/奥町花火",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232030021,
+   "place": 232030017,
+   "name_ja": "若栗神社 稚児祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "稚児祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/若栗神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232030022,
+   "place": 232030004,
+   "name_ja": "真清田神社 駒牽神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "駒牽神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/真清田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232030023,
+   "place": 232030014,
+   "name_ja": "御裳神社 織物まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "織物まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "ichinomiya-city",
+     "url": "https://www.city.ichinomiya.aichi.jp/mayor/1010183/1068214.html",
      "checked_on": "2026-12-25"
     }
    ]

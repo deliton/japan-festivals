@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 345450003,
+   "registry": null,
+   "name_ja": "鶴岡八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34545",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 345450005,
    "registry": null,
    "name_ja": "帝釈峡スコラ高原 神石コスモドーム",
@@ -95,25 +112,25 @@
    ]
   },
   {
-   "id": 345450005,
-   "place": 345450005,
-   "name_ja": "帝釈峡スコラ神楽共演会",
+   "id": 345450003,
+   "place": 345450003,
+   "name_ja": "鶴岡八幡神社 秋祭り（渡り拍子・御湯立神事・やぶさめ神事）",
    "name_reading": null,
    "name_en": null,
-   "title_ja": null,
+   "title_ja": "秋祭り（渡り拍子・御湯立神事・やぶさめ神事）",
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
-   "category": "community",
+   "category": "shrine",
    "scale": "regional",
-   "motif": "kagura",
+   "motif": "general",
    "rule": "M:10",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -129,8 +146,54 @@
    "past": [],
    "sources": [
     {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 345450005,
+   "place": 345450005,
+   "name_ja": "帝釈峡スコラ神楽共演会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2025&mon=10",
      "checked_on": "2026-12-25"
     }
    ]

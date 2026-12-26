@@ -3,7 +3,9 @@
   "id": "02307-001",
   "url": "https://aomori-tourism.com/event/detail_9184.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   23070001
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2025,
@@ -34,6 +36,30 @@
  },
  {
   "id": "02307-004",
+  "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+  "source": "aomori-tourism",
+  "events": [
+   23070001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02307-005",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02307-006",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [],
@@ -44,7 +70,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02307-005",
+  "id": "02307-007",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -55,7 +81,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02307-006",
+  "id": "02307-008",
   "url": "https://www.town.sotogahama.lg.jp/oshirase/news/sotogahama_matsuri2026.html",
   "source": "sotogahama-town",
   "events": [

@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23210",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "小垣江町",
+   "town_en": "Ogakiecho",
+   "lat": 34.962935,
+   "lon": 137.000598,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -43,8 +43,8 @@
    "kind": "shrine",
    "municipality": "23210",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "司町八丁目",
+   "town_en": "Tsukasacho 8",
    "lat": 34.986194,
    "lon": 136.982306,
    "precision": "point",
@@ -118,6 +118,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232100009,
+   "registry": null,
+   "name_ja": "今川八幡宮",
+   "name_reading": null,
+   "name_en": "Imagawa-hachimangu",
+   "kind": "shrine",
+   "municipality": "23210",
+   "address_ja": null,
+   "town_ja": "今川町",
+   "town_en": "Imagawacho",
+   "lat": 35.027944,
+   "lon": 137.015611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q126018388"
+  },
+  {
+   "id": 232100010,
+   "registry": null,
+   "name_ja": "八王子神社",
+   "name_reading": "はちおうじじんじゃ",
+   "name_en": "Hachiōji Shrine",
+   "kind": "shrine",
+   "municipality": "23210",
+   "address_ja": null,
+   "town_ja": "泉田町",
+   "town_en": "Izumidacho",
+   "lat": 35.021889,
+   "lon": 137.002139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q96820108"
   }
  ],
  "events": [
@@ -204,6 +238,57 @@
    ]
   },
   {
+   "id": 232100003,
+   "place": 232100003,
+   "name_ja": "刈谷山車祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:5:5:1",
+   "every_years": 2,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kariya-city",
+     "url": "https://www.city.kariya.lg.jp/_res/projects/default_project/_page_/001/012/474/r7keirokisei.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/市原稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 232100004,
    "place": 232100004,
    "name_ja": "刈谷万燈祭",
@@ -250,6 +335,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/万燈祭_(刈谷市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -389,6 +479,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/刈谷わんさか祭り",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -485,6 +580,88 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232100010,
+   "place": 232100009,
+   "name_ja": "今川八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/今川八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232100011,
+   "place": 232100010,
+   "name_ja": "八王子神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八王子神社_(刈谷市)",
      "checked_on": "2026-12-25"
     }
    ]

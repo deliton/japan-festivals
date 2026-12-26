@@ -67,6 +67,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 401330005,
+   "registry": null,
+   "name_ja": "鳥飼八幡宮",
+   "name_reading": null,
+   "name_en": "Torikai Hachimangū",
+   "kind": "shrine",
+   "municipality": "40133",
+   "address_ja": null,
+   "town_ja": "今川二丁目",
+   "town_en": "Imagawa 2",
+   "lat": 33.587111,
+   "lon": 130.366083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q113649399"
+  },
+  {
+   "id": 401330006,
+   "registry": null,
+   "name_ja": "光雲神社",
+   "name_reading": "てるもじんじゃ",
+   "name_en": "Terumo Shrine",
+   "kind": "shrine",
+   "municipality": "40133",
+   "address_ja": null,
+   "town_ja": "西公園",
+   "town_en": "Nishikoen",
+   "lat": 33.597486,
+   "lon": 130.376539,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11388585"
+  },
+  {
+   "id": 401330007,
+   "registry": null,
+   "name_ja": "八橋神社",
+   "name_reading": "やつはしじんじゃ",
+   "name_en": "Yatsuhashi Shrine",
+   "kind": "shrine",
+   "municipality": "40133",
+   "address_ja": null,
+   "town_ja": "唐人町三丁目",
+   "town_en": "Tojimmachi 3",
+   "lat": 33.591667,
+   "lon": 130.370878,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q43594508"
   }
  ],
  "events": [
@@ -255,6 +306,252 @@
     {
      "source": "yokanavi",
      "url": "https://yokanavi.com/events/232536",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401330006,
+   "place": 401330005,
+   "name_ja": "鳥飼八幡宮 星祭節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "星祭節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E9%A3%BC%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401330007,
+   "place": 401330005,
+   "name_ja": "鳥飼八幡宮 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E9%A3%BC%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401330008,
+   "place": 401330005,
+   "name_ja": "鳥飼八幡宮 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E9%A3%BC%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401330009,
+   "place": 401330006,
+   "name_ja": "光雲神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E9%9B%B2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401330010,
+   "place": 401330006,
+   "name_ja": "光雲神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-04",
+     "end": "2027-10-04",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E9%9B%B2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401330011,
+   "place": 401330007,
+   "name_ja": "八橋神社 初午祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%A9%8B%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

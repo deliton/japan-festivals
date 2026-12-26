@@ -84,6 +84,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 22060007,
+   "registry": null,
+   "name_ja": "十和田市中央公園 やぶさめ会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": "西三番町",
+   "town_en": "Nishi3-Bancho",
+   "lat": 40.611161,
+   "lon": 141.211346,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22060008,
+   "registry": null,
+   "name_ja": "十和田市中央公園緑地 流鏑馬会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": "西三番町",
+   "town_en": "Nishi3-Bancho",
+   "lat": 40.611161,
+   "lon": 141.211346,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22060009,
+   "registry": null,
+   "name_ja": "十和田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": "大字奥瀬",
+   "town_en": null,
+   "lat": 40.571653,
+   "lon": 141.033628,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22060010,
+   "registry": null,
+   "name_ja": "法量神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "02206",
+   "address_ja": null,
+   "town_ja": "大字法量",
+   "town_en": null,
+   "lat": 40.612695,
+   "lon": 141.07332,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -129,6 +197,58 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060003,
+   "place": 22060007,
+   "name_ja": "桜流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8558.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_3_0________.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -402,6 +522,140 @@
     {
      "source": "towada-city",
      "url": "https://www.city.towada.lg.jp/kanko/event/2026matsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060008,
+   "place": 22060008,
+   "name_ja": "世界流鏑馬選手権",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8963.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_7_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060009,
+   "place": 22060009,
+   "name_ja": "十和田神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-14",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/十和田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22060010,
+   "place": 22060010,
+   "name_ja": "法量神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/法量神社",
      "checked_on": "2026-12-25"
     }
    ]

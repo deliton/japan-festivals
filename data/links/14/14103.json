@@ -1,6 +1,73 @@
 [
  {
   "id": "14103-001",
+  "url": "https://ja.wikipedia.org/wiki/みなとみらいスマートフェスティバル",
+  "source": "wikipedia",
+  "events": [
+   141030011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/みなとみらいスマートフェスティバル",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-002",
+  "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市西区)",
+  "source": "wikipedia",
+  "events": [
+   141030014,
+   141030015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市西区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-003",
+  "url": "https://ja.wikipedia.org/wiki/横浜開港祭",
+  "source": "wikipedia",
+  "events": [
+   141030004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/横浜開港祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-004",
+  "url": "https://ja.wikipedia.org/wiki/水天宮平沼神社",
+  "source": "wikipedia",
+  "events": [
+   141030012,
+   141030013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/水天宮平沼神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-005",
+  "url": "https://ja.wikipedia.org/wiki/浅間神社_(横浜市西区)",
+  "source": "wikipedia",
+  "events": [
+   141030016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/浅間神社_(横浜市西区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-006",
   "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
   "source": "kanagawa-tourism",
   "events": [
@@ -13,7 +80,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14103-002",
+  "id": "14103-007",
   "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
   "source": "kanagawa-tourism",
   "events": [
@@ -26,7 +93,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14103-003",
+  "id": "14103-008",
   "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/ichiran.html",
   "source": "yokohama-city",
   "events": [],
@@ -37,7 +104,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14103-004",
+  "id": "14103-009",
   "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r808_r811.html",
   "source": "yokohama-city",
   "events": [
@@ -51,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14103-005",
+  "id": "14103-010",
   "url": "https://www.iseyama.jp/about/annual_events",
   "source": "iseyama-kotaijingu",
   "events": [
@@ -68,7 +135,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14103-006",
+  "id": "14103-011",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -81,7 +148,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14103-007",
+  "id": "14103-012",
   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
   "source": "yokohama-tourism",
   "events": [
@@ -92,6 +159,32 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-013",
+  "url": "https://www.welcome.city.yokohama.jp/hottopics/hanabi/",
+  "source": "yokohama-tourism",
+  "events": [
+   141030005
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.welcome.city.yokohama.jp/hottopics/hanabi/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14103-014",
+  "url": "https://www.welcome.city.yokohama.jp/hottopics/kaiko/",
+  "source": "yokohama-tourism",
+  "events": [
+   141030004
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.welcome.city.yokohama.jp/hottopics/kaiko/",
   "checked_on": "2026-12-25"
  }
 ]

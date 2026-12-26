@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11217-002",
@@ -19,10 +19,62 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11217-003",
+  "url": "https://ja.wikipedia.org/wiki/鴻巣雛",
+  "source": "wikipedia",
+  "events": [
+   112170006,
+   112170011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鴻巣雛",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11217-004",
+  "url": "https://ja.wikipedia.org/wiki/鴻神社",
+  "source": "wikipedia",
+  "events": [
+   112170012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鴻神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11217-005",
+  "url": "https://www.city.kounosu.saitama.jp/site/event/1308.html",
+  "source": "konosu-city",
+  "events": [
+   112170001,
+   112170003,
+   112170004,
+   112170005,
+   112170006,
+   112170007,
+   112170008,
+   112170010,
+   112170011,
+   112170012,
+   112170013,
+   112170014,
+   112170015
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2023,
+  "index": "https://www.city.kounosu.saitama.jp/site/event/1308.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11217-006",
   "url": "https://www.city.kounosu.saitama.jp/site/event/1311.html",
   "source": "konosu-city",
   "events": [
@@ -32,10 +84,62 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.kounosu.saitama.jp/site/event/1311.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11217-007",
+  "url": "https://www.city.kounosu.saitama.jp/site/event/1375.html",
+  "source": "konosu-city",
+  "events": [
+   112170007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kounosu.saitama.jp/site/event/1375.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11217-004",
+  "id": "11217-008",
+  "url": "https://www.city.kounosu.saitama.jp/site/event/20380.html",
+  "source": "konosu-city",
+  "events": [
+   112170006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kounosu.saitama.jp/site/event/20380.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11217-009",
+  "url": "https://www.city.kounosu.saitama.jp/site/event/7698.html",
+  "source": "konosu-city",
+  "events": [
+   112170003
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kounosu.saitama.jp/site/event/7698.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11217-010",
+  "url": "https://www.city.kounosu.saitama.jp/site/event/7744.html",
+  "source": "konosu-city",
+  "events": [
+   112170004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kounosu.saitama.jp/site/event/7744.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11217-011",
   "url": "https://www.city.kounosu.saitama.jp/site/event/list51.html",
   "source": "konosu-city",
   "events": [],
@@ -43,21 +147,49 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.city.kounosu.saitama.jp/site/event/list51.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11217-012",
+  "url": "https://www.city.kounosu.saitama.jp/site/event/list55-129.html",
+  "source": "konosu-city",
+  "events": [
+   112170005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kounosu.saitama.jp/site/event/list55-129.html",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11217-005",
+  "id": "11217-013",
+  "url": "https://www.city.kounosu.saitama.jp/site/hanamatsuri/",
+  "source": "konosu-city",
+  "events": [
+   112170008
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kounosu.saitama.jp/site/hanamatsuri/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11217-014",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
-  "events": [],
+  "events": [
+   112170001
+  ],
   "kind": "other",
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11217-006",
+  "id": "11217-015",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -65,6 +197,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

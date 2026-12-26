@@ -16,7 +16,9 @@
   "id": "36208-002",
   "url": "https://ja.wikipedia.org/wiki/西祖谷の神代踊",
   "source": "wikipedia",
-  "events": [],
+  "events": [
+   362080020
+  ],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
@@ -25,6 +27,32 @@
  },
  {
   "id": "36208-003",
+  "url": "https://ja.wikipedia.org/wiki/賢見神社",
+  "source": "wikipedia",
+  "events": [
+   362080028,
+   362080029,
+   362080030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/賢見神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-004",
+  "url": "https://miyoshi-tourism.jp/news/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://miyoshi-tourism.jp/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-005",
   "url": "https://miyoshi-tourism.jp/news/24449/",
   "source": "other",
   "events": [
@@ -37,7 +65,34 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-004",
+  "id": "36208-006",
+  "url": "https://miyoshi-tourism.jp/news/24516/",
+  "source": "other",
+  "events": [
+   362080025
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://miyoshi-tourism.jp/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-007",
+  "url": "https://miyoshi-tourism.jp/news/24845/",
+  "source": "other",
+  "events": [
+   362080004,
+   362080006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://miyoshi-tourism.jp/news/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-008",
   "url": "https://miyoshi-tourism.jp/news/25748/",
   "source": "other",
   "events": [
@@ -50,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-005",
+  "id": "36208-009",
   "url": "https://nishi-awa.jp/contents/3587/",
   "source": "nishi-awa",
   "events": [
@@ -63,33 +118,60 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-006",
+  "id": "36208-010",
   "url": "https://nishi-awa.jp/contents/3655/",
   "source": "nishi-awa",
   "events": [
    362080011
   ],
   "kind": "tourism_association",
-  "dates": "both",
-  "newest_year": 2026,
+  "dates": "rule",
+  "newest_year": null,
   "index": "https://nishi-awa.jp/contents/3655/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-007",
+  "id": "36208-011",
+  "url": "https://nishi-awa.jp/contents/3692/",
+  "source": "nishi-awa",
+  "events": [
+   362080020
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://nishi-awa.jp/contents/3692/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-012",
   "url": "https://nishi-awa.jp/contents/3717/",
   "source": "nishi-awa",
   "events": [
-   362080008
+   362080008,
+   362080009
   ],
   "kind": "tourism_association",
-  "dates": "both",
+  "dates": "year",
   "newest_year": 2026,
   "index": "https://nishi-awa.jp/contents/3717/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-008",
+  "id": "36208-013",
+  "url": "https://nishi-awa.jp/contents/3771/",
+  "source": "nishi-awa",
+  "events": [
+   362080025
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nishi-awa.jp/contents/3771/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-014",
   "url": "https://nishi-awa.jp/contents/3843/",
   "source": "nishi-awa",
   "events": [
@@ -102,7 +184,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-009",
+  "id": "36208-015",
   "url": "https://nishi-awa.jp/contents/3857/",
   "source": "nishi-awa",
   "events": [
@@ -115,7 +197,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-010",
+  "id": "36208-016",
   "url": "https://nishi-awa.jp/contents/3873/",
   "source": "nishi-awa",
   "events": [
@@ -128,20 +210,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-011",
+  "id": "36208-017",
   "url": "https://nishi-awa.jp/contents/3879/",
   "source": "nishi-awa",
   "events": [
    362080013
   ],
   "kind": "tourism_association",
-  "dates": "both",
+  "dates": "year",
   "newest_year": 2026,
   "index": "https://nishi-awa.jp/contents/3879/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-012",
+  "id": "36208-018",
   "url": "https://nishi-awa.jp/contents/3922/",
   "source": "nishi-awa",
   "events": [
@@ -149,26 +231,26 @@
    362080023
   ],
   "kind": "tourism_association",
-  "dates": "both",
-  "newest_year": 2026,
+  "dates": "rule",
+  "newest_year": null,
   "index": "https://nishi-awa.jp/contents/3922/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-013",
+  "id": "36208-019",
   "url": "https://nishi-awa.jp/contents/3943/",
   "source": "nishi-awa",
   "events": [
    362080010
   ],
   "kind": "tourism_association",
-  "dates": "both",
-  "newest_year": 2026,
+  "dates": "rule",
+  "newest_year": null,
   "index": "https://nishi-awa.jp/contents/3943/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-014",
+  "id": "36208-020",
   "url": "https://nishi-awa.jp/contents/4522/",
   "source": "nishi-awa",
   "events": [
@@ -181,7 +263,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-015",
+  "id": "36208-021",
   "url": "https://nishi-awa.jp/contents/4523/",
   "source": "nishi-awa",
   "events": [
@@ -194,7 +276,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-016",
+  "id": "36208-022",
   "url": "https://nishi-awa.jp/contents/4570/",
   "source": "nishi-awa",
   "events": [
@@ -207,14 +289,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-017",
+  "id": "36208-023",
   "url": "https://nishi-awa.jp/contents/?category1=event",
   "source": "nishi-awa",
   "events": [
-   362080003,
-   362080011,
-   362080023,
    362080024,
+   362080025,
    362080026
   ],
   "kind": "tourism_association",
@@ -224,7 +304,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-018",
+  "id": "36208-024",
   "url": "https://tokushima-kayaku.com/category2/entry7.html",
   "source": "tokushima-explosives",
   "events": [
@@ -241,7 +321,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-019",
+  "id": "36208-025",
   "url": "https://www.awanavi.jp/archives/event/1263",
   "source": "awa-navi",
   "events": [
@@ -254,7 +334,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-020",
+  "id": "36208-026",
   "url": "https://www.awanavi.jp/archives/event/1496",
   "source": "awa-navi",
   "events": [
@@ -267,7 +347,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-021",
+  "id": "36208-027",
   "url": "https://www.awanavi.jp/archives/event/1542",
   "source": "awa-navi",
   "events": [
@@ -280,7 +360,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-022",
+  "id": "36208-028",
   "url": "https://www.awanavi.jp/archives/event/1721",
   "source": "awa-navi",
   "events": [
@@ -293,7 +373,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-023",
+  "id": "36208-029",
   "url": "https://www.awanavi.jp/archives/event/1738",
   "source": "awa-navi",
   "events": [
@@ -306,7 +386,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-024",
+  "id": "36208-030",
   "url": "https://www.awanavi.jp/archives/event/1794",
   "source": "awa-navi",
   "events": [
@@ -319,7 +399,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-025",
+  "id": "36208-031",
   "url": "https://www.awanavi.jp/archives/event/1797",
   "source": "awa-navi",
   "events": [
@@ -332,7 +412,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-026",
+  "id": "36208-032",
   "url": "https://www.awanavi.jp/archives/event/1822",
   "source": "awa-navi",
   "events": [
@@ -345,7 +425,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-027",
+  "id": "36208-033",
   "url": "https://www.awanavi.jp/archives/event/1830",
   "source": "awa-navi",
   "events": [
@@ -358,7 +438,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-028",
+  "id": "36208-034",
   "url": "https://www.awanavi.jp/archives/event/2002",
   "source": "awa-navi",
   "events": [
@@ -371,7 +451,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-029",
+  "id": "36208-035",
   "url": "https://www.awanavi.jp/archives/event/2155",
   "source": "awa-navi",
   "events": [
@@ -384,7 +464,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-030",
+  "id": "36208-036",
   "url": "https://www.awanavi.jp/archives/event/62610",
   "source": "awa-navi",
   "events": [
@@ -397,7 +477,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-031",
+  "id": "36208-037",
   "url": "https://www.awanavi.jp/archives/event/62618",
   "source": "awa-navi",
   "events": [
@@ -410,7 +490,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-032",
+  "id": "36208-038",
   "url": "https://www.awanavi.jp/archives/event/66516",
   "source": "awa-navi",
   "events": [
@@ -423,7 +503,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-033",
+  "id": "36208-039",
   "url": "https://www.awanavi.jp/archives/event/69386",
   "source": "awa-navi",
   "events": [
@@ -436,7 +516,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-034",
+  "id": "36208-040",
   "url": "https://www.awanavi.jp/event/page/18",
   "source": "awa-navi",
   "events": [],
@@ -447,7 +527,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-035",
+  "id": "36208-041",
   "url": "https://www.miyoshi.i-tokushima.jp/education/docs/6111002.html",
   "source": "other",
   "events": [
@@ -461,10 +541,36 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-036",
+  "id": "36208-042",
+  "url": "https://www.miyoshi.i-tokushima.jp/fs/6/0/5/1/0/2/_/(%E4%BF%AE%E6%AD%A3)%E5%B8%82%E5%A0%B1%E3%81%BF%E3%82%88%E3%81%972025.9%E6%9C%88%E5%8F%B7all.pdf",
+  "source": "other",
+  "events": [],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-043",
+  "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
+  "source": "tokushima-prefecture",
+  "events": [
+   362080011
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36208-044",
   "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00033756/",
   "source": "tokushima-prefecture",
-  "events": [],
+  "events": [
+   362080020
+  ],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
@@ -472,10 +578,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-037",
+  "id": "36208-045",
   "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
   "source": "tokushima-prefecture",
   "events": [
+   362080020,
    362080021,
    362080022
   ],
@@ -486,7 +593,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36208-038",
+  "id": "36208-046",
   "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
   "source": "tsurugi-town",
   "events": [

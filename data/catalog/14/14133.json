@@ -101,6 +101,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q111281153"
+  },
+  {
+   "id": 141330007,
+   "registry": null,
+   "name_ja": "八幡大神",
+   "name_reading": "はちまんだいじん",
+   "name_en": "Hachiman Daijin Shrine",
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "上平間",
+   "town_en": "Kamihirama",
+   "lat": 35.561583,
+   "lon": 139.675389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134893128"
+  },
+  {
+   "id": 141330008,
+   "registry": null,
+   "name_ja": "京濱伏見稲荷神社",
+   "name_reading": "けいひんふしみいなりじんじゃ",
+   "name_en": "Keihin Fushimi Inari Shrine",
+   "kind": "shrine",
+   "municipality": "14133",
+   "address_ja": null,
+   "town_ja": "新丸子東二丁目",
+   "town_en": "Shimmarukohigashi 2",
+   "lat": 35.578847,
+   "lon": 139.662117,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q20044132"
   }
  ],
  "events": [
@@ -366,6 +400,52 @@
    ]
   },
   {
+   "id": 141330007,
+   "place": 141330006,
+   "name_ja": "日枝神社の歩射神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "歩射神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawasaki-city",
+     "url": "https://www.city.kawasaki.jp/250/page/0000001872.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日枝神社_(川崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 141330008,
    "place": 141330006,
    "name_ja": "日枝神社例大祭（丸子山王祭）",
@@ -381,17 +461,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:8",
+   "rule": "F:8:13:3",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-13",
+     "end": "2027-08-15",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -402,6 +482,134 @@
     {
      "source": "kawasaki-city",
      "url": "https://www.city.kawasaki.jp/250/page/0000001872.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日枝神社_(川崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330009,
+   "place": 141330007,
+   "name_ja": "八幡大神 例祭（上平間）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（上平間）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡大神_(川崎市中原区上平間)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330010,
+   "place": 141330008,
+   "name_ja": "京濱伏見稲荷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/京濱伏見稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141330011,
+   "place": 141330006,
+   "name_ja": "日枝神社 やまぶき祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "やまぶき祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日枝神社_(川崎市)",
      "checked_on": "2026-12-25"
     }
    ]

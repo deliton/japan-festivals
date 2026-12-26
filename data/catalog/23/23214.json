@@ -38,18 +38,18 @@
    "id": 232140003,
    "registry": null,
    "name_ja": "八劔神社・若宮神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "やつるぎじんじゃ",
+   "name_en": "Yatsurugi Shrine",
    "kind": "shrine",
    "municipality": "23214",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "三谷町",
+   "town_en": "Miyacho",
+   "lat": 34.8165,
+   "lon": 137.248056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17222029"
   },
   {
    "id": 232140004,
@@ -275,7 +275,7 @@
    "id": 232140003,
    "place": 232140003,
    "name_ja": "三谷祭",
-   "name_reading": null,
+   "name_reading": "みやまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -476,17 +476,17 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": "M:7",
+   "rule": "S:7:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -512,6 +512,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/蒲郡まつり納涼花火大会",
      "checked_on": "2026-12-25"
     }
    ]

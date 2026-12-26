@@ -43,12 +43,12 @@
    "kind": "shrine",
    "municipality": "30390",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字松原",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 33.878396,
+   "lon": 135.280308,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -186,6 +186,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 303900014,
+   "registry": null,
+   "name_ja": "腰神の小祠",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30390",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 303900015,
+   "registry": null,
+   "name_ja": "印南漁港周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30390",
+   "address_ja": null,
+   "town_ja": "大字印南",
+   "town_en": null,
+   "lat": 33.821209,
+   "lon": 135.214708,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -231,6 +265,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -278,6 +317,16 @@
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/yamaguti.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/sosiki/sangyokensetu/syoko/tanto/kankou/maturi/1382941972502.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -319,16 +368,21 @@
      "source": "inami-town-wakayama",
      "url": "https://www.town.wakayama-inami.lg.jp/0000000403.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
   {
    "id": 303900004,
    "place": 303900004,
-   "name_ja": "大歳神社 秋祭り",
+   "name_ja": "稲原祭（大歳神社 秋祭り）",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "秋祭り",
+   "title_ja": null,
    "title_en": "Autumn Festival",
    "highlight_ja": null,
    "official_url": null,
@@ -359,6 +413,11 @@
     {
      "source": "inami-town-wakayama",
      "url": "https://www.town.wakayama-inami.lg.jp/0000000403.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -646,6 +705,93 @@
     {
      "source": "inami-town-wakayama",
      "url": "https://www.town.wakayama-inami.lg.jp/0000000403.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303900012,
+   "place": 303900014,
+   "name_ja": "腰神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kosigami.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303900013,
+   "place": 303900015,
+   "name_ja": "印南かえるのフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_5_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_2851.html",
      "checked_on": "2026-12-25"
     }
    ]

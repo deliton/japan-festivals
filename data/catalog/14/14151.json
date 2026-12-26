@@ -322,6 +322,125 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141510021,
+   "registry": null,
+   "name_ja": "橋本七夕通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 141510022,
+   "registry": null,
+   "name_ja": "神明大神宮",
+   "name_reading": null,
+   "name_en": "Shinmei Daijingū",
+   "kind": "shrine",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": "橋本七丁目",
+   "town_en": "Hashimoto 7",
+   "lat": 35.5985,
+   "lon": 139.339083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q116864718"
+  },
+  {
+   "id": 141510023,
+   "registry": null,
+   "name_ja": "佐野川 和田バス停付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": "佐野川",
+   "town_en": "Sanogawa",
+   "lat": 35.651835,
+   "lon": 139.141826,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141510024,
+   "registry": null,
+   "name_ja": "県立津久井湖城山公園 水の苑地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": "太井",
+   "town_en": "Oi",
+   "lat": 35.585065,
+   "lon": 139.273573,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141510025,
+   "registry": null,
+   "name_ja": "小松コスモス園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": "川尻",
+   "town_en": "Kawashiri",
+   "lat": 35.605021,
+   "lon": 139.282294,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141510026,
+   "registry": null,
+   "name_ja": "小原宿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": "小原",
+   "town_en": "Obara",
+   "lat": 35.635405,
+   "lon": 139.196444,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141510027,
+   "registry": null,
+   "name_ja": "相模湖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14151",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -754,17 +873,17 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "F:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -786,6 +905,11 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/さがみ湖湖上祭花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -890,8 +1014,8 @@
    "motif": "general",
    "rule": "M:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -904,11 +1028,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-03-28",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -931,8 +1066,8 @@
    "motif": "mikoshi",
    "rule": "M:7",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -950,6 +1085,11 @@
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -972,8 +1112,8 @@
    "motif": "mikoshi",
    "rule": "M:8",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -991,6 +1131,11 @@
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1054,8 +1199,8 @@
    "motif": "general",
    "rule": "M:10",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -1073,6 +1218,11 @@
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1136,8 +1286,8 @@
    "motif": "general",
    "rule": "M:10",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -1155,6 +1305,11 @@
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1237,6 +1392,352 @@
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510022,
+   "place": 141510021,
+   "name_ja": "橋本七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "WD:8:1:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/橋本七夕まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510023,
+   "place": 141510022,
+   "name_ja": "神明大神宮 例大祭・八坂祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭・八坂祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神明大神宮_(相模原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510024,
+   "place": 141510023,
+   "name_ja": "佐野川鯉のぼり谷渡し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sagamihara-tourism",
+     "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510025,
+   "place": 141510024,
+   "name_ja": "つくい湖湖上祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sagamihara-tourism",
+     "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510026,
+   "place": 141510025,
+   "name_ja": "小松コスモスまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sagamihara-tourism",
+     "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510027,
+   "place": 141510026,
+   "name_ja": "小原宿灯りまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "灯りまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510028,
+   "place": 141510027,
+   "name_ja": "さがみ湖さくら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141510029,
+   "place": 141510011,
+   "name_ja": "みんなの津久井湖夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sagamihara-city",
+     "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
      "checked_on": "2026-12-25"
     }
    ]

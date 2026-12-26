@@ -49,6 +49,59 @@
  },
  {
   "id": "23101-005",
+  "url": "https://ja.wikipedia.org/wiki/上野天満宮",
+  "source": "wikipedia",
+  "events": [
+   231010005,
+   231010006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/上野天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23101-006",
+  "url": "https://ja.wikipedia.org/wiki/名古屋晴明神社",
+  "source": "wikipedia",
+  "events": [
+   231010008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/名古屋晴明神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23101-007",
+  "url": "https://ja.wikipedia.org/wiki/覚王山日泰寺",
+  "source": "wikipedia",
+  "events": [
+   231010009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/覚王山日泰寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23101-008",
+  "url": "https://ja.wikipedia.org/wiki/高牟神社",
+  "source": "wikipedia",
+  "events": [
+   231010007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高牟神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23101-009",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
   "source": "nagoya-city",
   "events": [
@@ -61,7 +114,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23101-006",
+  "id": "23101-010",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -71,6 +124,32 @@
   "dates": "both",
   "newest_year": 2026,
   "index": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23101-011",
+  "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1042769.html",
+  "source": "nagoya-city",
+  "events": [
+   231010010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23101-012",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231010001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

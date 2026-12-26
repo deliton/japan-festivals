@@ -118,6 +118,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112180008,
+   "registry": null,
+   "name_ja": "瀧宮神社",
+   "name_reading": "たきのみやじんじゃ",
+   "name_en": "Takinomiya Shrine",
+   "kind": "shrine",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": "西島五丁目",
+   "town_en": "Nishijimacho 5",
+   "lat": 36.190611,
+   "lon": 139.279306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887403"
+  },
+  {
+   "id": 112180009,
+   "registry": null,
+   "name_ja": "楡山神社",
+   "name_reading": "にれやまじんじゃ",
+   "name_en": "Nireyama Shrine",
+   "kind": "shrine",
+   "municipality": "11218",
+   "address_ja": null,
+   "town_ja": "原郷",
+   "town_en": "Harago",
+   "lat": 36.203899,
+   "lon": 139.298386,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887071"
   }
  ],
  "events": [
@@ -150,7 +184,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -158,7 +192,7 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -191,7 +225,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -199,7 +233,7 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -232,7 +266,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -240,7 +274,12 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/深谷まつり",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -273,7 +312,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -281,7 +320,7 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -314,7 +353,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -322,7 +361,7 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -355,7 +394,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -363,7 +402,7 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -396,7 +435,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -404,7 +443,130 @@
     {
      "source": "fukaya-city",
      "url": "https://www.city.fukaya.saitama.jp/doraku/guide/guide05.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112180008,
+   "place": 112180008,
+   "name_ja": "瀧宮神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/瀧宮神社_(深谷市西島)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112180009,
+   "place": 112180008,
+   "name_ja": "瀧宮神社 酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "酉の市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/瀧宮神社_(深谷市西島)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112180010,
+   "place": 112180009,
+   "name_ja": "楡山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/楡山神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

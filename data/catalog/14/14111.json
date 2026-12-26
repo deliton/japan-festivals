@@ -271,6 +271,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141110018,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine (Yokohama)",
+   "kind": "shrine",
+   "municipality": "14111",
+   "address_ja": null,
+   "town_ja": "日野中央二丁目",
+   "town_en": "Hinochuo 2",
+   "lat": 35.386333,
+   "lon": 139.581806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17223867"
+  },
+  {
+   "id": 141110019,
+   "registry": null,
+   "name_ja": "永谷天満宮",
+   "name_reading": "ながやてんまんぐう",
+   "name_en": "Nagaya Tenmangu",
+   "kind": "shrine",
+   "municipality": "14111",
+   "address_ja": null,
+   "town_ja": "上永谷二丁目",
+   "town_en": "Kaminagaya 2",
+   "lat": 35.403417,
+   "lon": 139.570806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11550353"
+  },
+  {
+   "id": 141110020,
+   "registry": null,
+   "name_ja": "貞昌院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14111",
+   "address_ja": null,
+   "town_ja": "上永谷二丁目",
+   "town_en": "Kaminagaya 2",
+   "lat": 35.403778,
+   "lon": 139.57015,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11634525"
   }
  ],
  "events": [
@@ -1200,6 +1251,129 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/konan/kusei/kucho/machihito202508.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141110021,
+   "place": 141110018,
+   "name_ja": "春日神社 夏季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:31",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-31",
+     "end": "2027-08-31",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141110022,
+   "place": 141110019,
+   "name_ja": "永谷天満宮 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/永谷天満宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141110023,
+   "place": 141110020,
+   "name_ja": "貞昌院 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貞昌院",
      "checked_on": "2026-12-25"
     }
    ]

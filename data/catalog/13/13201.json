@@ -67,6 +67,125 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 132010005,
+   "registry": null,
+   "name_ja": "若松神社",
+   "name_reading": "わかまつじんじゃ",
+   "name_en": "Wakamatsu Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "宮下町",
+   "town_en": "Miyashitamachi",
+   "lat": 35.707,
+   "lon": 139.306444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q110776578"
+  },
+  {
+   "id": 132010006,
+   "registry": null,
+   "name_ja": "子安神社",
+   "name_reading": "こやすじんじゃ",
+   "name_en": "Koyasu Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "明神町四丁目",
+   "town_en": "Myojincho 4",
+   "lat": 35.659083,
+   "lon": 139.341306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q116768256"
+  },
+  {
+   "id": 132010007,
+   "registry": null,
+   "name_ja": "梶原八幡神社",
+   "name_reading": "かじわらはちまんじんじゃ",
+   "name_en": "Kajiwara Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "元八王子町三丁目",
+   "town_en": "Motohachiojimachi 3",
+   "lat": 35.656475,
+   "lon": 139.276695,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q98082797"
+  },
+  {
+   "id": 132010008,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": "はくさんじんじゃ",
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "北野台一丁目",
+   "town_en": "Kitanodai 1",
+   "lat": 35.629389,
+   "lon": 139.358861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11579591"
+  },
+  {
+   "id": 132010009,
+   "registry": null,
+   "name_ja": "八幡八雲神社",
+   "name_reading": "はちまんやくもじんじゃ",
+   "name_en": "Hachiman-Yagumo Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "元横山町二丁目",
+   "town_en": "Motoyokoyamacho 2",
+   "lat": 35.661222,
+   "lon": 139.335139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11390921"
+  },
+  {
+   "id": 132010010,
+   "registry": null,
+   "name_ja": "榛名神社",
+   "name_reading": "はるなじんじゃ",
+   "name_en": "Haruna Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "寺田町",
+   "town_en": "Teradamachi",
+   "lat": 35.628444,
+   "lon": 139.306667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85881569"
+  },
+  {
+   "id": 132010011,
+   "registry": null,
+   "name_ja": "多賀神社",
+   "name_reading": "たがじんじゃ",
+   "name_en": "Taga Shrine",
+   "kind": "shrine",
+   "municipality": "13201",
+   "address_ja": null,
+   "town_ja": "元本郷町四丁目",
+   "town_en": "Motohongocho 4",
+   "lat": 35.663872,
+   "lon": 139.313089,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85878617"
   }
  ],
  "events": [
@@ -276,6 +395,11 @@
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八王子いちょう祭り",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -295,10 +419,10 @@
    "category": "community",
    "scale": "national",
    "motif": "danjiri",
-   "rule": "M:8",
+   "rule": "WD:8:1:4:0:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -312,12 +436,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
      "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-08-13",
+     "alternative_end": "2027-08-15",
      "checked_on": "2026-12-25"
     }
    ],
@@ -326,6 +450,11 @@
     {
      "source": "hachioji-city",
      "url": "https://www.city.hachioji.tokyo.jp/kankobunka/001/001/p003251.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八王子まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -632,6 +761,416 @@
     {
      "source": "takaosan-yakuoin",
      "url": "https://www.takaosan.or.jp/calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010012,
+   "place": 132010005,
+   "name_ja": "若松神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/若松神社_(八王子市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010013,
+   "place": 132010006,
+   "name_ja": "子安神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-20",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/子安神社_(八王子市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010014,
+   "place": 132010006,
+   "name_ja": "子安神社 初こんぴら祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初こんぴら祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/子安神社_(八王子市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010015,
+   "place": 132010006,
+   "name_ja": "子安神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/子安神社_(八王子市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010016,
+   "place": 132010007,
+   "name_ja": "梶原八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梶原八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010017,
+   "place": 132010008,
+   "name_ja": "白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-02",
+     "end": "2027-09-02",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山神社_(八王子市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010018,
+   "place": 132010009,
+   "name_ja": "八幡八雲神社 八雲神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八雲神社例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡八雲神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010019,
+   "place": 132010009,
+   "name_ja": "八幡八雲神社 八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八幡神社例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡八雲神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010020,
+   "place": 132010010,
+   "name_ja": "榛名神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/榛名神社_(八王子市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132010021,
+   "place": 132010011,
+   "name_ja": "多賀神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "WD:8:1:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多賀神社_(八王子市)",
      "checked_on": "2026-12-25"
     }
    ]

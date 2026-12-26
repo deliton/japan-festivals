@@ -424,6 +424,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 332030029,
+   "registry": null,
+   "name_ja": "津山城址入口（津山観光センター前）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33203",
+   "address_ja": null,
+   "town_ja": "山下",
+   "town_en": "Sange",
+   "lat": 35.061717,
+   "lon": 134.004087,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332030030,
+   "registry": null,
+   "name_ja": "千代稲荷神社",
+   "name_reading": null,
+   "name_en": "Sendai Inari Shrine",
+   "kind": "shrine",
+   "municipality": "33203",
+   "address_ja": null,
+   "town_ja": "山下",
+   "town_en": "Sange",
+   "lat": 35.063444,
+   "lon": 134.006833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q58793580"
+  },
+  {
+   "id": 332030031,
+   "registry": null,
+   "name_ja": "髙野神社",
+   "name_reading": "たかのじんじゃ",
+   "name_en": "Takano Shrine (Ninomiya, Tsuyama)",
+   "kind": "shrine",
+   "municipality": "33203",
+   "address_ja": null,
+   "town_ja": "二宮",
+   "town_en": "Ninomiya",
+   "lat": 35.059156,
+   "lon": 133.964296,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11673131"
+  },
+  {
+   "id": 332030032,
+   "registry": null,
+   "name_ja": "美作総社宮",
+   "name_reading": null,
+   "name_en": "Sōja Shrine",
+   "kind": "shrine",
+   "municipality": "33203",
+   "address_ja": null,
+   "town_ja": "総社",
+   "town_en": "Soja",
+   "lat": 35.074083,
+   "lon": 133.994297,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11608754"
+  },
+  {
+   "id": 332030033,
+   "registry": null,
+   "name_ja": "本源寺",
+   "name_reading": null,
+   "name_en": "Hongen-ji Temple",
+   "kind": "temple",
+   "municipality": "33203",
+   "address_ja": null,
+   "town_ja": "小田中",
+   "town_en": "Odanaka",
+   "lat": 35.062297,
+   "lon": 133.993725,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24864528"
   }
  ],
  "events": [
@@ -443,7 +528,7 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "WD:1:-1:5:0:2",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -464,6 +549,67 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/福力荒神社大祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030002,
+   "place": 332030029,
+   "name_ja": "津山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://tsuyamamatsuri.com/",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "WD:10:3:6:-1:7",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-23",
+     "alternative_end": "2027-10-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://tsuyamamatsuri.com/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.e-tsuyama.com/special/2025/10-tsuyamamatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津山まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2170,6 +2316,293 @@
     {
      "source": "other",
      "url": "https://www.e-tsuyama.com/special/2025/10-tsuyamamatsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030050,
+   "place": 332030030,
+   "name_ja": "千代稲荷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-28",
+     "end": "2027-10-28",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/千代稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030051,
+   "place": 332030031,
+   "name_ja": "髙野神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "NEAR:10:22:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高野神社_(津山市二宮)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030052,
+   "place": 332030031,
+   "name_ja": "髙野神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高野神社_(津山市二宮)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030053,
+   "place": 332030032,
+   "name_ja": "美作総社宮 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030054,
+   "place": 332030032,
+   "name_ja": "美作総社宮 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030055,
+   "place": 332030032,
+   "name_ja": "美作総社宮 湯立神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯立神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-10",
+     "end": "2027-12-10",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332030056,
+   "place": 332030033,
+   "name_ja": "本源寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/本源寺_(津山市)",
      "checked_on": "2026-12-25"
     }
    ]

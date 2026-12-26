@@ -373,6 +373,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 143820024,
+   "registry": null,
+   "name_ja": "富士屋ホテル駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14382",
+   "address_ja": null,
+   "town_ja": "宮ノ下",
+   "town_en": "Miyanoshita",
+   "lat": 35.240245,
+   "lon": 139.061394,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143820025,
+   "registry": null,
+   "name_ja": "箱根園湾",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14382",
+   "address_ja": null,
+   "town_ja": "元箱根",
+   "town_en": "Motohakone",
+   "lat": 35.216444,
+   "lon": 139.010472,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -838,21 +872,32 @@
    "motif": "mikoshi",
    "rule": "F:8:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-01",
      "end": "2027-08-01",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-01",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hakone-shrine",
@@ -862,6 +907,16 @@
     {
      "source": "hakone-tourism",
      "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -884,21 +939,32 @@
    "motif": "sea_procession",
    "rule": "F:8:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-02",
      "end": "2027-08-02",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-02",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hakone-shrine",
@@ -908,6 +974,16 @@
     {
      "source": "hakone-tourism",
      "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -930,6 +1006,73 @@
    "motif": "general",
    "rule": "F:8:3",
    "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-03",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-03",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/hakone/celebration.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143820016,
+   "place": 143820024,
+   "name_ja": "太閤ひょうたん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:3",
+   "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
@@ -947,13 +1090,13 @@
    "past": [],
    "sources": [
     {
-     "source": "hakone-shrine",
-     "url": "https://hakonejinja.or.jp/hakone/celebration.html",
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/6340",
      "checked_on": "2026-12-25"
     },
     {
      "source": "hakone-tourism",
-     "url": "https://www.hakone.or.jp/6340",
+     "url": "https://www.hakone.or.jp/10197",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1022,21 +1165,32 @@
    "motif": "lantern",
    "rule": "F:7:31",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-31",
      "end": "2027-07-31",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-31",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-31",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hakone-shrine",
@@ -1046,6 +1200,16 @@
     {
      "source": "hakone-tourism",
      "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1068,21 +1232,32 @@
    "motif": "fireworks",
    "rule": "F:8:4",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-04",
      "end": "2027-08-04",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-04",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-04",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hakone-shrine",
@@ -1092,6 +1267,16 @@
     {
      "source": "hakone-tourism",
      "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1114,21 +1299,32 @@
    "motif": "fire",
    "rule": "F:8:5",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-05",
      "end": "2027-08-05",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-05",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-05",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hakone-shrine",
@@ -1138,6 +1334,16 @@
     {
      "source": "hakone-tourism",
      "url": "https://www.hakone.or.jp/6340",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1676,6 +1882,63 @@
     {
      "source": "hakone-shrine",
      "url": "https://hakonejinja.or.jp/hakone/celebration.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143820035,
+   "place": 143820025,
+   "name_ja": "箱根園サマーナイトフェスタ納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:2:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-02",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "hakone-tourism",
+     "url": "https://www.hakone.or.jp/10197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hakone-shrine",
+     "url": "https://hakonejinja.or.jp/info/20250725_1600/",
      "checked_on": "2026-12-25"
     }
    ]

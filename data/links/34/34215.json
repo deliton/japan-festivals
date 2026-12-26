@@ -56,9 +56,35 @@
  },
  {
   "id": "34215-004",
+  "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/12348",
+  "source": "etajima-city",
+  "events": [
+   342150001
+  ],
+  "kind": "fireworks",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.etajima.hiroshima.jp/cms/categories/articles/174",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34215-005",
+  "url": "https://www.city.etajima.hiroshima.jp/cms/categories/articles/174",
+  "source": "etajima-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.etajima.hiroshima.jp/cms/categories/articles/174",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34215-006",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
-  "events": [],
+  "events": [
+   342150001
+  ],
   "kind": "city_events",
   "dates": "both",
   "newest_year": 2023,
@@ -66,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34215-005",
+  "id": "34215-007",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [],

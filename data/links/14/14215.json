@@ -1,6 +1,32 @@
 [
  {
   "id": "14215-001",
+  "url": "https://ja.wikipedia.org/wiki/有鹿神社",
+  "source": "wikipedia",
+  "events": [
+   142150013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/有鹿神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14215-002",
+  "url": "https://ja.wikipedia.org/wiki/総持院_(海老名市)",
+  "source": "wikipedia",
+  "events": [
+   142150012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/総持院_(海老名市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14215-003",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -11,7 +37,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14215-002",
+  "id": "14215-004",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -24,7 +50,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14215-003",
+  "id": "14215-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -40,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14215-004",
+  "id": "14215-006",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -57,7 +83,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14215-005",
+  "id": "14215-007",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -71,14 +97,53 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14215-006",
+  "id": "14215-008",
+  "url": "https://www.city.ebina.kanagawa.jp/_res/projects/default_project/_page_/001/018/322/2.pdf",
+  "source": "ebina-city",
+  "events": [
+   142150014
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.ebina.kanagawa.jp/shisei/profile/1008687/1008890.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14215-009",
   "url": "https://www.city.ebina.kanagawa.jp/_res/projects/default_project/_page_/001/019/143/7gyoji.pdf",
-  "source": "other",
+  "source": "ebina-city",
   "events": [],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14215-010",
+  "url": "https://www.city.ebina.kanagawa.jp/shisei/profile/1008687/1008890.html",
+  "source": "ebina-city",
+  "events": [
+   142150014
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.ebina.kanagawa.jp/shisei/profile/1008687/1008890.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14215-011",
+  "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
+  "source": "kanagawa-prefecture",
+  "events": [
+   142150005
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
   "checked_on": "2026-12-25"
  }
 ]

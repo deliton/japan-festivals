@@ -50,6 +50,108 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232120005,
+   "registry": null,
+   "name_ja": "本證寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "23212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232120006,
+   "registry": null,
+   "name_ja": "桜井駅前公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232120007,
+   "registry": null,
+   "name_ja": "古井住宅広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232120008,
+   "registry": null,
+   "name_ja": "榎前八剱神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232120009,
+   "registry": null,
+   "name_ja": "高棚こども園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232120010,
+   "registry": null,
+   "name_ja": "福釜神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -98,7 +200,7 @@
    "id": 232120002,
    "place": 232120002,
    "name_ja": "安城七夕まつり",
-   "name_reading": null,
+   "name_reading": "あんじょうたなばたまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -110,19 +212,19 @@
    "category": "community",
    "scale": "national",
    "motif": "tanabata",
-   "rule": "M:8",
+   "rule": "WD:8:1:4:0:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
      "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-08-13",
+     "alternative_end": "2027-08-15",
      "checked_on": "2026-12-25"
     }
    ],
@@ -141,6 +243,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/安城七夕まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -187,6 +294,352 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-04-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232120005,
+   "place": 232120005,
+   "name_ja": "本證寺フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "フェスティバル",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-05-25/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232120006,
+   "place": 232120006,
+   "name_ja": "桜井町夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-16",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-16",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2026/8-2.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2025/8-2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232120007,
+   "place": 232120007,
+   "name_ja": "古井住宅・古井新町 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2026/8-2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232120008,
+   "place": 232120008,
+   "name_ja": "榎前町内会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2026/8-2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232120009,
+   "place": 232120009,
+   "name_ja": "高棚町盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:14:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2026/8-2.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2025/8-2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232120010,
+   "place": 232120010,
+   "name_ja": "福釜町盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-12",
+     "end": "2026-08-12",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "anjo-city",
+     "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2026/8-2.html",
      "checked_on": "2026-12-25"
     }
    ]

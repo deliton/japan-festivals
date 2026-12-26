@@ -16,6 +16,23 @@
    "precision": "town_group",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 341030002,
+   "registry": null,
+   "name_ja": "邇保姫神社",
+   "name_reading": "にほひめじんじゃ",
+   "name_en": "Nihohime Shrine",
+   "kind": "shrine",
+   "municipality": "34103",
+   "address_ja": null,
+   "town_ja": "西本浦町",
+   "town_en": "Nishihonuracho",
+   "lat": 34.376083,
+   "lon": 132.487306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11642702"
   }
  ],
  "events": [
@@ -81,6 +98,47 @@
     {
      "source": "hiroshima-city",
      "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1050817/1051991.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341030002,
+   "place": 341030002,
+   "name_ja": "邇保姫神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:10:25:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%82%87%E4%BF%9D%E5%A7%AB%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

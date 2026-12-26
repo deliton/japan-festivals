@@ -84,6 +84,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 114080007,
+   "registry": null,
+   "name_ja": "小被神社",
+   "name_reading": "おぶすまじんじゃ",
+   "name_en": "Obusuma Shrine",
+   "kind": "shrine",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": "大字富田",
+   "town_en": null,
+   "lat": 36.110373,
+   "lon": 139.240181,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q66105394"
+  },
+  {
+   "id": 114080008,
+   "registry": null,
+   "name_ja": "出雲乃伊波比神社",
+   "name_reading": "いずものいわいじんじゃ",
+   "name_en": "Izumo-no-Iwai Shrine",
+   "kind": "shrine",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": "大字赤浜",
+   "town_en": null,
+   "lat": 36.112441,
+   "lon": 139.242076,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q66085122"
   }
  ],
  "events": [
@@ -116,7 +150,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -124,7 +158,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -157,7 +191,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -165,12 +199,17 @@
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/topics.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/tamayodo.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寄居玉淀水天宮祭",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -203,7 +242,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -211,12 +250,12 @@
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/topics.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/natumaturi.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -249,7 +288,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -257,12 +296,12 @@
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/topics.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/akimaturi.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -295,7 +334,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -303,7 +342,89 @@
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/topics.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 114080007,
+   "place": 114080007,
+   "name_ja": "小被神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-14",
+     "end": "2027-04-14",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小被神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 114080008,
+   "place": 114080008,
+   "name_ja": "出雲乃伊波比神社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲乃伊波比神社_(寄居町)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

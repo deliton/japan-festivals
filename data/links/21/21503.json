@@ -1,6 +1,19 @@
 [
  {
   "id": "21503-001",
+  "url": "https://ja.wikipedia.org/wiki/太部神社",
+  "source": "wikipedia",
+  "events": [
+   215030005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/太部神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-002",
   "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
   "source": "wikipedia",
   "events": [
@@ -13,7 +26,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21503-002",
+  "id": "21503-003",
+  "url": "https://ja.wikipedia.org/wiki/阿夫志奈神社",
+  "source": "wikipedia",
+  "events": [
+   215030004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/阿夫志奈神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-004",
+  "url": "https://www.kankou-gifu.jp/event/detail_4170.html",
+  "source": "gifu-tourism",
+  "events": [
+   215030001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_4170.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-005",
   "url": "https://www.kankou-gifu.jp/event/detail_6614.html",
   "source": "gifu-tourism",
   "events": [
@@ -26,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21503-003",
+  "id": "21503-006",
   "url": "https://www.kankou-gifu.jp/event/detail_6615.html",
   "source": "gifu-tourism",
   "events": [
@@ -36,6 +75,61 @@
   "dates": "both",
   "newest_year": null,
   "index": "https://www.kankou-gifu.jp/event/detail_6615.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-007",
+  "url": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   215030002
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-008",
+  "url": "https://www.kankou-gifu.jp/event/index_5_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   215030003
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_5_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-009",
+  "url": "https://www.kawabe-gifu.jp/?p=57447",
+  "source": "other",
+  "events": [
+   215030001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21503-010",
+  "url": "https://www.kawabe-gifu.jp/?page_id=366",
+  "source": "other",
+  "events": [
+   215030001,
+   215030002,
+   215030003,
+   215030004
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.kawabe-gifu.jp/?page_id=366",
   "checked_on": "2026-12-25"
  }
 ]

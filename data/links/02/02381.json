@@ -38,6 +38,17 @@
  },
  {
   "id": "02381-004",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02381-005",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -51,7 +62,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02381-005",
+  "id": "02381-006",
   "url": "https://www.hirosaki-kanko.or.jp/individual/machinaka_event2026/event202606.pdf",
   "source": "hirosaki-tourism",
   "events": [],
@@ -62,7 +73,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02381-006",
+  "id": "02381-007",
   "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
   "source": "hirosaki-tourism",
   "events": [
@@ -75,7 +86,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02381-007",
+  "id": "02381-008",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -86,7 +97,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02381-008",
+  "id": "02381-009",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
+  "source": "aomori-prefecture",
+  "events": [
+   23810004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02381-010",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

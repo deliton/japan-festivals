@@ -1,9 +1,89 @@
 [
  {
   "id": "40108-001",
+  "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E7%A5%87%E5%9C%92%E5%B1%B1%E7%AC%A0",
+  "source": "wikipedia",
+  "events": [
+   401080002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E7%A5%87%E5%9C%92%E5%B1%B1%E7%AC%A0",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40108-002",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9E%9D%E5%85%89%E5%85%AB%E5%B9%A1%E5%AE%AE",
+  "source": "wikipedia",
+  "events": [
+   401080005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9E%9D%E5%85%89%E5%85%AB%E5%B9%A1%E5%AE%AE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40108-003",
+  "url": "https://ja.wikipedia.org/wiki/%E8%B5%B7%E6%A5%AD%E7%A5%AD",
+  "source": "wikipedia",
+  "events": [
+   401080001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%B5%B7%E6%A5%AD%E7%A5%AD",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40108-004",
+  "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%A6%8B%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   401080004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%A6%8B%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40108-005",
+  "url": "https://www.city.kitakyushu.lg.jp/yahatahigashi/file_0070_00001.html",
+  "source": "kitakyushu-city",
+  "events": [
+   401080002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40108-006",
+  "url": "https://www.crossroadfukuoka.jp/event/13552",
+  "source": "crossroad-fukuoka",
+  "events": [
+   401080001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/13552",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40108-007",
   "url": "https://www.crossroadfukuoka.jp/feature/november",
   "source": "crossroad-fukuoka",
-  "events": [],
+  "events": [
+   401080001
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,

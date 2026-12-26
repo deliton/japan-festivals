@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 212210002,
+   "registry": null,
+   "name_ja": "月見の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21221",
+   "address_ja": null,
+   "town_ja": "南濃町羽沢",
+   "town_en": "Nannocho Hazawa",
+   "lat": 35.213297,
+   "lon": 136.606538,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 212210003,
    "registry": null,
    "name_ja": "治水神社",
@@ -33,6 +50,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11554418"
+  },
+  {
+   "id": 212210005,
+   "registry": null,
+   "name_ja": "アクアワールド水郷パークセンター",
+   "name_reading": null,
+   "name_en": "Aqua World Suigō Park Center",
+   "kind": "venue",
+   "municipality": "21221",
+   "address_ja": null,
+   "town_ja": "海津町福江",
+   "town_en": "Kaizucho Fukue",
+   "lat": 35.178,
+   "lon": 136.657917,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11282866"
+  },
+  {
+   "id": 212210006,
+   "registry": null,
+   "name_ja": "今尾神社",
+   "name_reading": "いまおじんじゃ",
+   "name_en": "Imao Shrine",
+   "kind": "shrine",
+   "municipality": "21221",
+   "address_ja": null,
+   "town_ja": "平田町今尾",
+   "town_en": "Hiratacho Imao",
+   "lat": 35.251944,
+   "lon": 136.625278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11376891"
   }
  ],
  "events": [
@@ -54,15 +105,15 @@
    "motif": "fire",
    "rule": "S:2:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-14",
      "end": "2027-02-14",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -88,6 +139,57 @@
     {
      "source": "kaizu-tourism",
      "url": "https://kaizukanko.jp/event02.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_1_2__35.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212210002,
+   "place": 212210002,
+   "name_ja": "月見の森 観月会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観月会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_6146.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -134,6 +236,134 @@
     {
      "source": "kaizu-tourism",
      "url": "https://kaizukanko.jp/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212210004,
+   "place": 212210005,
+   "name_ja": "海津市夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kaizu-tourism",
+     "url": "https://kaizukanko.jp/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaizu-tourism",
+     "url": "https://kaizukanko.jp/1679723263128071.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212210005,
+   "place": 212210006,
+   "name_ja": "今尾神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/今尾神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212210006,
+   "place": 212210003,
+   "name_ja": "治水神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/治水神社",
      "checked_on": "2026-12-25"
     }
    ]

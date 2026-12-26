@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212150005,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": "はくさんじんじゃ",
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "21215",
+   "address_ja": null,
+   "town_ja": "東深瀬",
+   "town_en": "Higashifukase",
+   "lat": 35.521028,
+   "lon": 136.794944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929603"
+  },
+  {
+   "id": 212150006,
+   "registry": null,
+   "name_ja": "十五社神社",
+   "name_reading": "じゅうごしゃじんじゃ",
+   "name_en": "Jūgosha Shrine",
+   "kind": "shrine",
+   "municipality": "21215",
+   "address_ja": null,
+   "town_ja": "大桑",
+   "town_en": "Oga",
+   "lat": 35.545111,
+   "lon": 136.759611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11404828"
   }
  ],
  "events": [
@@ -119,6 +153,88 @@
     {
      "source": "yamagata-city",
      "url": "https://www.city.yamagata.gifu.jp/site/yamanavi/1112.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212150006,
+   "place": 212150005,
+   "name_ja": "白山神社（東深瀬） 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山神社_(山県市東深瀬)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212150007,
+   "place": 212150006,
+   "name_ja": "十五社神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/十五社神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -356,9 +356,82 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 342150023,
+   "registry": null,
+   "name_ja": "海上自衛隊第1術科学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 342150001,
+   "place": 342150023,
+   "name_ja": "オータムフェスタ江田島・江田島湾海上花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "etajima-city",
+     "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/12348",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 342150002,
    "place": 342150002,

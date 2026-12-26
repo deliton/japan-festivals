@@ -12,6 +12,30 @@
  },
  {
   "id": "26343-002",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26343-003",
+  "url": "https://www.kyoto-kankou.or.jp/event/1564",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263430004
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.kyoto-kankou.or.jp/event/1564",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26343-004",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [
@@ -24,7 +48,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26343-003",
+  "id": "26343-005",
   "url": "https://www.town.ide.kyoto.jp/iju/live/1571184772424.html",
   "source": "ide-town",
   "events": [

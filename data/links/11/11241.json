@@ -8,10 +8,23 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11241-002",
+  "url": "https://buntama.pref.saitama.lg.jp/bunka/173/",
+  "source": "saitama-prefecture",
+  "events": [
+   112410002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11241-003",
   "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -19,10 +32,49 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11241-004",
+  "url": "https://features.japantimes.co.jp/japanese-weather-rituals-rain/",
+  "source": "other",
+  "events": [
+   112410001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11241-003",
+  "id": "11241-005",
+  "url": "https://ja.wikipedia.org/wiki/日枝神社_(鶴ヶ島市高倉)",
+  "source": "wikipedia",
+  "events": [
+   112410002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日枝神社_(鶴ヶ島市高倉)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11241-006",
+  "url": "https://ja.wikipedia.org/wiki/白鬚神社_(鶴ヶ島市)",
+  "source": "wikipedia",
+  "events": [
+   112410003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白鬚神社_(鶴ヶ島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11241-007",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -30,10 +82,23 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11241-008",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [
+   112410001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11241-004",
+  "id": "11241-009",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -41,6 +106,19 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11241-010",
+  "url": "https://www.pref.saitama.lg.jp/wabunka/event/kawagoe/tsurugashima-suneoriamagoi.html",
+  "source": "saitama-prefecture",
+  "events": [
+   112410001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2028,
+  "index": "https://www.pref.saitama.lg.jp/wabunka/event/kawagoe/tsurugashima-suneoriamagoi.html",
+  "checked_on": "2026-12-26"
  }
 ]

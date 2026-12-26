@@ -28,10 +28,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.934856,
+   "lon": 136.831929,
+   "precision": "town_group",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -45,10 +45,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.929619,
+   "lon": 136.827412,
+   "precision": "town_group",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -60,12 +60,12 @@
    "kind": "shrine",
    "municipality": "23216",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "矢田",
+   "town_en": "Yata",
+   "lat": 34.93341,
+   "lon": 136.872674,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -111,12 +111,12 @@
    "kind": "shrine",
    "municipality": "23216",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "古場",
+   "town_en": "Koba",
+   "lat": 34.858818,
+   "lon": 136.868604,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -128,12 +128,12 @@
    "kind": "shrine",
    "municipality": "23216",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大谷",
+   "town_en": "Otani",
+   "lat": 34.840352,
+   "lon": 136.875137,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -193,7 +193,7 @@
    "id": 232160001,
    "place": 232160001,
    "name_ja": "大野祭り",
-   "name_reading": null,
+   "name_reading": "おおのまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -226,6 +226,11 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大野祭り",
      "checked_on": "2026-12-25"
     }
    ]

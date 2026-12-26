@@ -137,6 +137,23 @@
    "wikidata": null
   },
   {
+   "id": 363420009,
+   "registry": null,
+   "name_ja": "上一宮大粟神社",
+   "name_reading": null,
+   "name_en": "Kamiichinomiya Ōawa Shrine",
+   "kind": "shrine",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.971006,
+   "lon": 134.366969,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11358379"
+  },
+  {
    "id": 363420010,
    "registry": null,
    "name_ja": "天王山",
@@ -149,6 +166,57 @@
    "town_en": "Jinryo",
    "lat": 33.960897,
    "lon": 134.357144,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 363420012,
+   "registry": null,
+   "name_ja": "十二社神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": "下分",
+   "town_en": "Shimobun",
+   "lat": 33.967008,
+   "lon": 134.310976,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 363420013,
+   "registry": null,
+   "name_ja": "妙法寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": "上分",
+   "town_en": "Kamibun",
+   "lat": 33.949571,
+   "lon": 134.258262,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 363420014,
+   "registry": null,
+   "name_ja": "焼山寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": "下分",
+   "town_en": "Shimobun",
+   "lat": 33.967008,
+   "lon": 134.310976,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -233,6 +301,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/2217",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/明王寺_(徳島県神山町)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -525,6 +598,58 @@
    ]
   },
   {
+   "id": 363420010,
+   "place": 363420009,
+   "name_ja": "上一宮大粟神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.in-kamiyama.jp/events/34060/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.in-kamiyama.jp/diary/83438/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 363420011,
    "place": 363420010,
    "name_ja": "天王山打上花火",
@@ -561,6 +686,129 @@
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420013,
+   "place": 363420012,
+   "name_ja": "十二社神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/十二社神社_(神山町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420014,
+   "place": 363420013,
+   "name_ja": "妙法寺 曼荼羅祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "曼荼羅祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/妙法寺_(徳島県神山町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420015,
+   "place": 363420014,
+   "name_ja": "焼山寺 おこもり法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おこもり法要",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:8:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-30",
+     "end": "2027-08-30",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/焼山寺",
      "checked_on": "2026-12-25"
     }
    ]

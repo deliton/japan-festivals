@@ -50,6 +50,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141130004,
+   "registry": null,
+   "name_ja": "大石神社",
+   "name_reading": "おおいしじんじゃ",
+   "name_en": "Ōishi Shrine",
+   "kind": "shrine",
+   "municipality": "14113",
+   "address_ja": null,
+   "town_ja": "長津田七丁目",
+   "town_en": "Nagatsuta 7",
+   "lat": 35.530164,
+   "lon": 139.492608,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q56061879"
+  },
+  {
+   "id": 141130005,
+   "registry": null,
+   "name_ja": "王子神社",
+   "name_reading": "おうじじんじゃ",
+   "name_en": "Ōji Shrine",
+   "kind": "shrine",
+   "municipality": "14113",
+   "address_ja": null,
+   "town_ja": "長津田七丁目",
+   "town_en": "Nagatsuta 7",
+   "lat": 35.527625,
+   "lon": 139.494325,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q43594812"
+  },
+  {
+   "id": 141130006,
+   "registry": null,
+   "name_ja": "杉山神社 (横浜市緑区西八朔町)",
+   "name_reading": null,
+   "name_en": "Sugiyama Shrine",
+   "kind": "shrine",
+   "municipality": "14113",
+   "address_ja": null,
+   "town_ja": "西八朔町",
+   "town_en": "Nishihassakucho",
+   "lat": 35.52848,
+   "lon": 139.527073,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11521945"
   }
  ],
  "events": [
@@ -268,6 +319,129 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141130005,
+   "place": 141130004,
+   "name_ja": "大石神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大石神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141130006,
+   "place": 141130005,
+   "name_ja": "王子神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/王子神社_(横浜市緑区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141130007,
+   "place": 141130006,
+   "name_ja": "杉山神社 例大祭（西八朔）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-01",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市緑区西八朔町)",
      "checked_on": "2026-12-25"
     }
    ]

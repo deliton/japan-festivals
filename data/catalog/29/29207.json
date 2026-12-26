@@ -118,6 +118,108 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 292070008,
+   "registry": null,
+   "name_ja": "西吉野町大日川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292070009,
+   "registry": null,
+   "name_ja": "阿太・北宇智",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292070010,
+   "registry": null,
+   "name_ja": "御霊神社",
+   "name_reading": "ごりょうじんじゃ",
+   "name_en": "Goryō Shrine",
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "霊安寺町",
+   "town_en": "Ryoanjicho",
+   "lat": 34.327664,
+   "lon": 135.71284,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292070011,
+   "registry": null,
+   "name_ja": "宇智神社",
+   "name_reading": "うちじんじゃ",
+   "name_en": "Uchi Shrine",
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "今井四丁目",
+   "town_en": "Imai 4",
+   "lat": 34.353964,
+   "lon": 135.706584,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q88535800"
+  },
+  {
+   "id": 292070012,
+   "registry": null,
+   "name_ja": "地福寺 (五條市)",
+   "name_reading": null,
+   "name_en": "Jifuku-ji Temple",
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "久留野町",
+   "town_en": "Kurunocho",
+   "lat": 34.383056,
+   "lon": 135.694722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11424646"
+  },
+  {
+   "id": 292070013,
+   "registry": null,
+   "name_ja": "金剛寺",
+   "name_reading": "こんごうじ",
+   "name_en": "Kongō-ji Temple",
+   "kind": "temple",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "野原西三丁目",
+   "town_en": "Noharanishi 3",
+   "lat": 34.345722,
+   "lon": 135.701919,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17223150"
   }
  ],
  "events": [
@@ -168,6 +270,16 @@
     {
      "source": "gojo-city",
      "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/330673/kenmin13.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -282,7 +394,7 @@
    "motif": "fireworks",
    "rule": "F:8:15:1",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -311,6 +423,16 @@
     {
      "source": "nara-prefecture",
      "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/324015/kenmin12.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -439,6 +561,88 @@
    ]
   },
   {
+   "id": 292070008,
+   "place": 292070008,
+   "name_ja": "賀名生秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070009,
+   "place": 292070009,
+   "name_ja": "御仮屋",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292070010,
    "place": 292070004,
    "name_ja": "辨天宗 盆供養灯籠流し",
@@ -475,6 +679,211 @@
     {
      "source": "nara-prefecture",
      "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070011,
+   "place": 292070010,
+   "name_ja": "御霊神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:10:4:6:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御霊神社%20(五條市霊安寺町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070013,
+   "place": 292070011,
+   "name_ja": "宇智神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宇智神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070014,
+   "place": 292070007,
+   "name_ja": "波宝神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/波宝神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070015,
+   "place": 292070012,
+   "name_ja": "地福寺 蓮華祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/地福寺%20(五條市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070016,
+   "place": 292070013,
+   "name_ja": "金剛寺 菊薬師会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "菊薬師会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金剛寺%20(五條市)",
      "checked_on": "2026-12-25"
     }
    ]

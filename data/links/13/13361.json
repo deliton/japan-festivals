@@ -1,11 +1,88 @@
 [
  {
   "id": "13361-001",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(大島町)",
+  "source": "wikipedia",
+  "events": [
+   133610009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(大島町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-002",
+  "url": "https://ja.wikipedia.org/wiki/大宮神社_(大島町)",
+  "source": "wikipedia",
+  "events": [
+   133610005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大宮神社_(大島町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-003",
+  "url": "https://ja.wikipedia.org/wiki/春日神社_(大島町)",
+  "source": "wikipedia",
+  "events": [
+   133610008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/春日神社_(大島町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-004",
+  "url": "https://ja.wikipedia.org/wiki/椿祭り_(東京都)",
+  "source": "wikipedia",
+  "events": [
+   133610004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/椿祭り_(東京都)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-005",
+  "url": "https://ja.wikipedia.org/wiki/波布比咩命神社",
+  "source": "wikipedia",
+  "events": [
+   133610007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/波布比咩命神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-006",
+  "url": "https://ja.wikipedia.org/wiki/波治加麻神社",
+  "source": "wikipedia",
+  "events": [
+   133610006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/波治加麻神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13361-007",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
   "events": [
-   133610001,
-   133610002
+   133610001
   ],
   "kind": "tourism_association",
   "dates": "rule",
@@ -14,12 +91,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13361-002",
+  "id": "13361-008",
   "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
   "source": "oshima-town",
   "events": [
    133610001,
-   133610003
+   133610003,
+   133610004
   ],
   "kind": "city_events",
   "dates": "year",

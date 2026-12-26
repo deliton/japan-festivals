@@ -38,6 +38,19 @@
  },
  {
   "id": "05434-004",
+  "url": "https://ja.wikipedia.org/wiki/秋田諏訪宮",
+  "source": "wikipedia",
+  "events": [
+   54340006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秋田諏訪宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05434-005",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [
@@ -50,10 +63,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05434-005",
+  "id": "05434-006",
   "url": "https://www.town.misato.akita.jp/archive/contents-2588",
   "source": "misato-town",
-  "events": [],
+  "events": [
+   54340005
+  ],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": 2024,
@@ -61,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05434-006",
+  "id": "05434-007",
   "url": "https://www.town.misato.akita.jp/kanko/experience/rokugo_kamakura",
   "source": "misato-town",
   "events": [
@@ -71,6 +86,19 @@
   "dates": "none",
   "newest_year": null,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05434-008",
+  "url": "https://www.town.misato.akita.jp/zenkenkakeutataikai/1162",
+  "source": "misato-town",
+  "events": [
+   54340005
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.town.misato.akita.jp/zenkenkakeutataikai/1162",
   "checked_on": "2026-12-25"
  }
 ]

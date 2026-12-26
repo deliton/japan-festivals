@@ -1,6 +1,19 @@
 [
  {
   "id": "29452-001",
+  "url": "https://ja.wikipedia.org/wiki/丹生川上神社上社",
+  "source": "wikipedia",
+  "events": [
+   294520003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/丹生川上神社上社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29452-002",
   "url": "https://nara.blue/8gatu-bonodori/",
   "source": "nara-blue",
   "events": [
@@ -13,10 +26,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29452-002",
+  "id": "29452-003",
+  "url": "https://www.mlit.go.jp/tagengo-db/R6-00116.html",
+  "source": "other",
+  "events": [
+   294520002
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.mlit.go.jp/tagengo-db/R6-00116.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29452-004",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
   "source": "nara-prefecture",
-  "events": [],
+  "events": [
+   294520002
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,

@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 403810004,
+   "registry": null,
+   "name_ja": "岡湊神社",
+   "name_reading": "おかのみなとじんじゃ",
+   "name_en": "Okanominato-jinja",
+   "kind": "shrine",
+   "municipality": "40381",
+   "address_ja": null,
+   "town_ja": "船頭町",
+   "town_en": "Sendomachi",
+   "lat": 33.891556,
+   "lon": 130.670306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q138713330"
   }
  ],
  "events": [
@@ -71,6 +88,88 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 403810005,
+   "place": 403810004,
+   "name_ja": "あしや人形感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%97%E3%82%84%E4%BA%BA%E5%BD%A2%E6%84%9F%E8%AC%9D%E7%A5%AD",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 403810006,
+   "place": 403810004,
+   "name_ja": "岡湊神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%B9%8A%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

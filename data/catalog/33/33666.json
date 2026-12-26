@@ -203,6 +203,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 336660014,
+   "registry": null,
+   "name_ja": "柵原学園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33666",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -222,27 +239,38 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:8",
+   "rule": "F:8:13",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-13",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumenan-town",
+     "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/202508.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -304,17 +332,17 @@
    "category": "temple",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:8",
+   "rule": "F:8:14",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -330,6 +358,11 @@
     {
      "source": "okayama-prefecture",
      "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/護法祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1068,6 +1101,53 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 336660025,
+   "place": 336660014,
+   "name_ja": "みさき秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]

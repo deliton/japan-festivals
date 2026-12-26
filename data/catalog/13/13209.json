@@ -438,9 +438,43 @@
    "town_en": null,
    "lat": 35.546667,
    "lon": 139.453056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21653359"
+  },
+  {
+   "id": 132090028,
+   "registry": null,
+   "name_ja": "芹ヶ谷公園 多目的広場",
+   "name_reading": null,
+   "name_en": "Serigaya Park",
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "原町田五丁目",
+   "town_en": "Haramachida 5",
+   "lat": 35.546667,
+   "lon": 139.453056,
    "precision": "venue",
    "position_source": "wikidata",
    "wikidata": "Q21653359"
+  },
+  {
+   "id": 132090029,
+   "registry": null,
+   "name_ja": "箭幹八幡宮",
+   "name_reading": "やがらはちまんぐう",
+   "name_en": "Yagara Hachimangū",
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "矢部町",
+   "town_en": "Yabemachi",
+   "lat": 35.579306,
+   "lon": 139.4055,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q123118557"
   }
  ],
  "events": [
@@ -1280,17 +1314,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:8",
+   "rule": "F:8:25",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1301,6 +1335,11 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/菅原神社_(町田市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1547,6 +1586,104 @@
     {
      "source": "oshima-town",
      "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090028,
+   "place": 132090028,
+   "name_ja": "町田時代祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "machida-city",
+     "url": "https://www.city.machida.tokyo.jp/kanko/miru_aso/ibe_gyou_matu/machida-jidaimatsuri.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090029,
+   "place": 132090029,
+   "name_ja": "箭幹八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(町田市)",
      "checked_on": "2026-12-25"
     }
    ]

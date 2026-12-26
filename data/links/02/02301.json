@@ -27,10 +27,37 @@
  },
  {
   "id": "02301-003",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02301-004",
+  "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
+  "source": "aomori-prefecture",
+  "events": [
+   23010001,
+   23010003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02301-005",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
+   23010001,
    23010002,
+   23010003,
    23010004,
    23010005
   ],
@@ -41,7 +68,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02301-004",
+  "id": "02301-006",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

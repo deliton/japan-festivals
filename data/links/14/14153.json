@@ -1,6 +1,45 @@
 [
  {
   "id": "14153-001",
+  "url": "https://ja.wikipedia.org/wiki/三嶋神社_(相模原市)",
+  "source": "wikipedia",
+  "events": [
+   141530007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三嶋神社_(相模原市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14153-002",
+  "url": "https://ja.wikipedia.org/wiki/東林間サマーわぁ!ニバル",
+  "source": "wikipedia",
+  "events": [
+   141530002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/東林間サマーわぁ!ニバル",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14153-003",
+  "url": "https://ja.wikipedia.org/wiki/無量光寺_(相模原市)",
+  "source": "wikipedia",
+  "events": [
+   141530008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/無量光寺_(相模原市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14153-004",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -11,7 +50,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14153-002",
+  "id": "14153-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -24,7 +63,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14153-003",
+  "id": "14153-006",
   "url": "https://www.city.zama.kanagawa.jp/shisei/mayor/doukou/1011418/1012380.html",
   "source": "zama-city",
   "events": [
@@ -37,14 +76,15 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14153-004",
+  "id": "14153-007",
   "url": "https://www.e-sagamihara.com/season/",
   "source": "sagamihara-tourism",
   "events": [
    141530001,
    141530002,
    141530003,
-   141530004
+   141530004,
+   141530005
   ],
   "kind": "tourism_association",
   "dates": "both",
@@ -53,7 +93,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14153-005",
+  "id": "14153-008",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
   "source": "kanagawa-tourism",
   "events": [
@@ -66,7 +106,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14153-006",
+  "id": "14153-009",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [],
@@ -77,7 +117,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14153-007",
+  "id": "14153-010",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [

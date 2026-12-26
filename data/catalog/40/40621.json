@@ -252,7 +252,7 @@
    "rule": "M:4",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -285,6 +285,11 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]

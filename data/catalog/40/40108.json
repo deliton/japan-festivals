@@ -1,0 +1,253 @@
+{
+ "places": [
+  {
+   "id": 401080002,
+   "registry": null,
+   "name_ja": "大谷会館・八幡東区中央町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401080003,
+   "registry": null,
+   "name_ja": "仲宿八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401080004,
+   "registry": null,
+   "name_ja": "高見神社",
+   "name_reading": "たかみじんじゃ",
+   "name_en": "Takami Shrine",
+   "kind": "shrine",
+   "municipality": "40108",
+   "address_ja": null,
+   "town_ja": "高見一丁目",
+   "town_en": "Takami 1",
+   "lat": 33.866472,
+   "lon": 130.824694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11672831"
+  },
+  {
+   "id": 401080005,
+   "registry": null,
+   "name_ja": "枝光八幡宮",
+   "name_reading": "えだみつはちまんぐう",
+   "name_en": "Edamitsu-hachimangū",
+   "kind": "shrine",
+   "municipality": "40108",
+   "address_ja": null,
+   "town_ja": "諏訪二丁目",
+   "town_en": "Suwa 2",
+   "lat": 33.871833,
+   "lon": 130.820167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11533519"
+  }
+ ],
+ "events": [
+  {
+   "id": 401080001,
+   "place": 401080002,
+   "name_ja": "まつり起業祭八幡",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13552",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B5%B7%E6%A5%AD%E7%A5%AD",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401080002,
+   "place": 401080003,
+   "name_ja": "前田祇園山笠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:7:3:0:-2:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitakyushu-city",
+     "url": "https://www.city.kitakyushu.lg.jp/yahatahigashi/file_0070_00001.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E7%A5%87%E5%9C%92%E5%B1%B1%E7%AC%A0",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401080004,
+   "place": 401080004,
+   "name_ja": "高見神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%A6%8B%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401080005,
+   "place": 401080005,
+   "name_ja": "枝光八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-21",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9E%9D%E5%85%89%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

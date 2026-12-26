@@ -9,8 +9,8 @@
    "kind": "shrine",
    "municipality": "30207",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "神倉一丁目",
+   "town_en": "Kamikura 1",
    "lat": 33.72225,
    "lon": 135.982833,
    "precision": "point",
@@ -118,6 +118,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 302070009,
+   "registry": null,
+   "name_ja": "中央通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 302070010,
+   "registry": null,
+   "name_ja": "阿須賀神社",
+   "name_reading": "あすかじんじゃ",
+   "name_en": "Asuka Shrine",
+   "kind": "shrine",
+   "municipality": "30207",
+   "address_ja": null,
+   "town_ja": "阿須賀一丁目",
+   "town_en": "Asuka 1",
+   "lat": 33.728475,
+   "lon": 135.997292,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11658011"
+  },
+  {
+   "id": 302070011,
+   "registry": null,
+   "name_ja": "浜王子",
+   "name_reading": "はまおうじ",
+   "name_en": "Hama Ōji Shrine",
+   "kind": "shrine",
+   "municipality": "30207",
+   "address_ja": null,
+   "town_ja": "王子町一丁目",
+   "town_en": "Ojicho 1",
+   "lat": 33.717056,
+   "lon": 136.002194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11557908"
   }
  ],
  "events": [
@@ -571,6 +622,144 @@
     {
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_4372.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302070010,
+   "place": 302070009,
+   "name_ja": "新宮秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_4_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_2849.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302070011,
+   "place": 302070010,
+   "name_ja": "阿須賀神社 例祭（神馬巡業の儀）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（神馬巡業の儀）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿須賀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302070012,
+   "place": 302070011,
+   "name_ja": "浜王子 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-17",
+     "end": "2027-02-17",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浜王子",
      "checked_on": "2026-12-25"
     }
    ]

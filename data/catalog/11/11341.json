@@ -16,6 +16,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 113410003,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": "くまの じんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "11341",
+   "address_ja": null,
+   "town_ja": "大字福田",
+   "town_en": null,
+   "lat": 36.078873,
+   "lon": 139.349647,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60988994"
+  },
+  {
+   "id": 113410004,
+   "registry": null,
+   "name_ja": "伊古乃速御玉比売神社",
+   "name_reading": "いこのはやみたまひめじんじゃ",
+   "name_en": "Iko-no-hayamitama Hime-no Shrine",
+   "kind": "shrine",
+   "municipality": "11341",
+   "address_ja": null,
+   "town_ja": "大字伊古",
+   "town_en": null,
+   "lat": 36.074083,
+   "lon": 139.339722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q67200466"
   }
  ],
  "events": [
@@ -48,7 +82,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,7 +90,171 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113410003,
+   "place": 113410003,
+   "name_ja": "滑川 熊野神社 春の祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(滑川町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113410004,
+   "place": 113410003,
+   "name_ja": "滑川 熊野神社 夏の大祭（天王様）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(滑川町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113410005,
+   "place": 113410003,
+   "name_ja": "滑川 熊野神社 秋の大祭（お日待）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(滑川町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113410006,
+   "place": 113410004,
+   "name_ja": "伊古乃速御玉比売神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊古乃速御玉比売神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

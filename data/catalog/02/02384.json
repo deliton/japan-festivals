@@ -16,6 +16,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 23840003,
+   "registry": null,
+   "name_ja": "富士見湖パーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02384",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 23840004,
+   "registry": null,
+   "name_ja": "鶴田町役場駐車場・富士見湖パーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02384",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -77,6 +111,125 @@
     {
      "source": "tsuruta-town",
      "url": "https://www.town.tsuruta.lg.jp/event/20261025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 23840002,
+   "place": 23840003,
+   "name_ja": "鶴の舞橋春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tsuruta-town",
+     "url": "https://www.town.tsuruta.lg.jp/archive_event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tsuruta-town",
+     "url": "https://www.town.tsuruta.lg.jp/event/post-1305.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/topics/detail_4.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r804.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 23840003,
+   "place": 23840004,
+   "name_ja": "つるたまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tsuruta-town",
+     "url": "https://www.town.tsuruta.lg.jp/archive_event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tsuruta-town",
+     "url": "https://www.town.tsuruta.lg.jp/event/2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -84,6 +84,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232150007,
+   "registry": null,
+   "name_ja": "寂光院",
+   "name_reading": null,
+   "name_en": "Jakko-in Temple",
+   "kind": "temple",
+   "municipality": "23215",
+   "address_ja": null,
+   "town_ja": "大字継鹿尾",
+   "town_en": null,
+   "lat": 35.395306,
+   "lon": 136.963667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11455665"
+  },
+  {
+   "id": 232150008,
+   "registry": null,
+   "name_ja": "尾張冨士大宮浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23215",
+   "address_ja": null,
+   "town_ja": "字富士山",
+   "town_en": null,
+   "lat": 35.344748,
+   "lon": 136.981629,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -91,7 +125,7 @@
    "id": 232150001,
    "place": 232150001,
    "name_ja": "犬山祭",
-   "name_reading": null,
+   "name_reading": "いぬやままつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -139,6 +173,11 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/soshiki/bunkazai/yamahokoyatai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/犬山祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -200,17 +239,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:3",
+   "rule": "NS:3:12",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -226,6 +265,62 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/2125/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://inuyama.gr.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大縣神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232150004,
+   "place": 232150002,
+   "name_ja": "大縣神社 梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梅まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/2005/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-02-01/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -246,17 +341,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "F:5:5:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -272,6 +367,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1236/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://inuyama.gr.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/桃太郎神社_(犬山市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -410,6 +515,134 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232150010,
+   "place": 232150007,
+   "name_ja": "寂光院 初観音祈願会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初観音祈願会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-18",
+     "end": "2027-01-18",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寂光院_(犬山市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232150011,
+   "place": 232150007,
+   "name_ja": "寂光院 九万九千日功徳万倍日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "九万九千日功徳万倍日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寂光院_(犬山市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232150012,
+   "place": 232150008,
+   "name_ja": "石上げ祭",
+   "name_reading": "いしあげまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://inuyama.gr.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://inuyama.gr.jp/event/detail/4/",
      "checked_on": "2026-12-25"
     }
    ]

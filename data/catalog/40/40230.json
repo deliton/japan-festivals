@@ -38,18 +38,18 @@
    "id": 402300003,
    "registry": null,
    "name_ja": "高祖神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "たかすじんじゃ",
+   "name_en": "Takasu Shrine",
    "kind": "shrine",
    "municipality": "40230",
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "lat": 33.544806,
+   "lon": 130.260519,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11672660"
   },
   {
    "id": 402300004,
@@ -117,6 +117,23 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402300009,
+   "registry": null,
+   "name_ja": "桜井二見ヶ浦",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "志摩桜井",
+   "town_en": "Shima Sakurai",
+   "lat": 33.620101,
+   "lon": 130.190956,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -203,6 +220,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402300018,
+   "registry": null,
+   "name_ja": "稲留神社",
+   "name_reading": "いなどめじんじゃ",
+   "name_en": "Inadome Shrine",
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "志摩稲留",
+   "town_en": "Shima Inadome",
+   "lat": 33.588147,
+   "lon": 130.172153,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q123048076"
+  },
+  {
+   "id": 402300019,
+   "registry": null,
+   "name_ja": "雷神社",
+   "name_reading": "いかづちじんじゃ",
+   "name_en": "Ikazuchi Shrine",
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "雷山",
+   "town_en": "Raizan",
+   "lat": 33.492111,
+   "lon": 130.224194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11660192"
+  },
+  {
+   "id": 402300020,
+   "registry": null,
+   "name_ja": "若宮神社",
+   "name_reading": "わかみやじんじゃ",
+   "name_en": "Wakamiya Shrine",
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "志摩船越",
+   "town_en": "Shima Funakoshi",
+   "lat": 33.556049,
+   "lon": 130.122757,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11538213"
+  },
+  {
+   "id": 402300021,
+   "registry": null,
+   "name_ja": "細石神社",
+   "name_reading": "さざれいしじんじゃ",
+   "name_en": "Sazareishi Shrine",
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "三雲",
+   "town_en": "Mikumo",
+   "lat": 33.536994,
+   "lon": 130.242511,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11606084"
   }
  ],
  "events": [
@@ -314,6 +399,62 @@
     {
      "source": "itoshima-tourism",
      "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300003,
+   "place": 402300003,
+   "name_ja": "高祖神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:4:26",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-26",
+     "end": "2027-04-26",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/takasu-kagura/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A5%96%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]
@@ -462,6 +603,57 @@
    ]
   },
   {
+   "id": 402300010,
+   "place": 402300009,
+   "name_ja": "桜井二見ヶ浦 大注連縄掛祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大注連縄掛祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11217",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/meotoiwaooshimenawa/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 402300011,
    "place": 402300010,
    "name_ja": "深江神社 追儺祭",
@@ -503,6 +695,72 @@
     {
      "source": "itoshima-tourism",
      "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300014,
+   "place": 402300001,
+   "name_ja": "前原夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:7:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/10852",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/maebaruyamakasa/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/page/2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11253",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/theme/yamagasa",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/event/maebaruyamakasa2024",
      "checked_on": "2026-12-25"
     }
    ]
@@ -779,6 +1037,252 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/june",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300024,
+   "place": 402300018,
+   "name_ja": "稲留神社 風止祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風止祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%95%99%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300025,
+   "place": 402300018,
+   "name_ja": "稲留神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%95%99%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300026,
+   "place": 402300003,
+   "name_ja": "高祖神社 夏大祭（千度潮井）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A5%96%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300027,
+   "place": 402300019,
+   "name_ja": "雷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-16",
+     "end": "2027-09-16",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E7%A5%9E%E7%A4%BE_%28%E7%B3%B8%E5%B3%B6%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300028,
+   "place": 402300020,
+   "name_ja": "若宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE_%28%E7%B3%B8%E5%B3%B6%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300029,
+   "place": 402300021,
+   "name_ja": "細石神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E7%9F%B3%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

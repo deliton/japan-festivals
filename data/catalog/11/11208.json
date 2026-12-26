@@ -169,6 +169,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112080011,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": "あたごじんじゃ",
+   "name_en": "Atago Shrine",
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "狭山ケ丘一丁目",
+   "town_en": "Sayamagaoka 1",
+   "lat": 35.809889,
+   "lon": 139.41675,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30925099"
+  },
+  {
+   "id": 112080012,
+   "registry": null,
+   "name_ja": "中氷川神社",
+   "name_reading": "なかひかわじんじゃ",
+   "name_en": "Nakahikawa Shrine",
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "三ケ島五丁目",
+   "town_en": "Mikajima 5",
+   "lat": 35.78944,
+   "lon": 139.39778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17226968"
+  },
+  {
+   "id": 112080013,
+   "registry": null,
+   "name_ja": "中氷川神社",
+   "name_reading": null,
+   "name_en": "Naka-Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "大字山口",
+   "town_en": null,
+   "lat": 35.778833,
+   "lon": 139.430222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11366320"
+  },
+  {
+   "id": 112080014,
+   "registry": null,
+   "name_ja": "鳩峯八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "11208",
+   "address_ja": null,
+   "town_ja": "大字久米",
+   "town_en": null,
+   "lat": 35.776944,
+   "lon": 139.457778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3128320"
   }
  ],
  "events": [
@@ -201,7 +269,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -209,7 +277,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -242,7 +310,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -250,7 +318,12 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鳩峯八幡神社_(所沢市)",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -283,7 +356,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -291,7 +364,12 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/所澤神明社",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -324,7 +402,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -332,7 +410,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -365,7 +443,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -373,7 +451,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -406,7 +484,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -414,7 +492,12 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/所澤神明社",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -447,7 +530,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -455,7 +538,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -488,7 +571,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -496,7 +579,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -529,7 +612,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -537,7 +620,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -570,7 +653,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -578,7 +661,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -611,7 +694,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -619,12 +702,12 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -657,7 +740,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -665,7 +748,7 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -698,7 +781,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -706,7 +789,253 @@
     {
      "source": "tokorozawa-tourism",
      "url": "https://tokoro-kankou.jp/?page_id=1009",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112080014,
+   "place": 112080011,
+   "name_ja": "愛宕神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/愛宕神社_(所沢市狭山ヶ丘)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112080015,
+   "place": 112080012,
+   "name_ja": "中氷川神社（三ケ島）春大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市三ケ島)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112080016,
+   "place": 112080012,
+   "name_ja": "中氷川神社（三ケ島）秋大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市三ケ島)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112080017,
+   "place": 112080013,
+   "name_ja": "中氷川神社（山口）春例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中氷川神社_(所沢市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112080018,
+   "place": 112080001,
+   "name_ja": "所澤神明社 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/所澤神明社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112080019,
+   "place": 112080014,
+   "name_ja": "鳩峯八幡神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鳩峯八幡神社_(所沢市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

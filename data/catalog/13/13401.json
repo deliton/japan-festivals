@@ -26,6 +26,74 @@
    "kind": "shrine",
    "municipality": "13401",
    "address_ja": null,
+   "town_ja": "大賀郷",
+   "town_en": "Okago",
+   "lat": 33.120906,
+   "lon": 139.766238,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 134010004,
+   "registry": null,
+   "name_ja": "八形山フリージアまつり畑",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 134010005,
+   "registry": null,
+   "name_ja": "八丈町役場庁舎特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 134010006,
+   "registry": null,
+   "name_ja": "底土海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 134010007,
+   "registry": null,
+   "name_ja": "島内各地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
    "town_ja": null,
    "town_en": null,
    "lat": null,
@@ -36,6 +104,165 @@
   }
  ],
  "events": [
+  {
+   "id": 134010001,
+   "place": 134010004,
+   "name_ja": "八丈島フリージアまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-03-20",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/events",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev167/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010002,
+   "place": 134010005,
+   "name_ja": "八丈島夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/events",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010003,
+   "place": 134010006,
+   "name_ja": "八丈島納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/events",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 134010004,
    "place": 134010002,
@@ -92,11 +319,11 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "regional",
-   "motif": "general",
+   "motif": "mikoshi",
    "rule": "M:11",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -114,6 +341,57 @@
     {
      "source": "tokyo-islands",
      "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/優婆夷宝明神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/events",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010006,
+   "place": 134010007,
+   "name_ja": "八丈島各地区の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.hachijo.gr.jp/events",
      "checked_on": "2026-12-25"
     }
    ]

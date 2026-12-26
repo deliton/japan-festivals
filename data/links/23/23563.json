@@ -144,13 +144,44 @@
  },
  {
   "id": "23563-012",
+  "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+  "source": "wikipedia",
+  "events": [
+   235630001,
+   235630005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23563-013",
   "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
   "source": "aichi-prefecture",
-  "events": [],
+  "events": [
+   235630005
+  ],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2019,
   "index": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23563-014",
+  "url": "https://www.vill.toyone.aichi.jp/soshiki/sangyo/kanko/945.html",
+  "source": "toyone-village",
+  "events": [
+   235630001,
+   235630002,
+   235630005
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.vill.toyone.aichi.jp/soshiki/sangyo/kanko/945.html",
   "checked_on": "2026-12-25"
  }
 ]

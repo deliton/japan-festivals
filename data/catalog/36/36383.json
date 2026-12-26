@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 363830005,
+   "registry": null,
+   "name_ja": "内妻旧国道沿い",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36383",
+   "address_ja": null,
+   "town_ja": "大字内妻",
+   "town_en": null,
+   "lat": 33.66781,
+   "lon": 134.382554,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -235,6 +252,47 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/65482",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363830005,
+   "place": 363830005,
+   "name_ja": "内妻あじさい祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "anan-city",
+     "url": "https://www.city.anan.tokushima.jp/docs/2025052200039/file_contents/02506_all.pdf",
      "checked_on": "2026-12-25"
     }
    ]

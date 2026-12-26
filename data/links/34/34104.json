@@ -23,6 +23,57 @@
  },
  {
   "id": "34104-003",
+  "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%B3%B0%E5%AF%BA_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+  "source": "wikipedia",
+  "events": [
+   341040002,
+   341040003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%B3%B0%E5%AF%BA_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-004",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%BE%97%E5%AF%BA",
+  "source": "wikipedia",
+  "events": [
+   341040004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%BE%97%E5%AF%BA",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-005",
+  "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   341040001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-006",
+  "url": "https://www.city.hiroshima.lg.jp/faq/chiikishakai/1001604/1006412.html",
+  "source": "hiroshima-city",
+  "events": [],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-007",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [],
@@ -33,7 +84,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34104-004",
+  "id": "34104-008",
+  "url": "https://www.city.hiroshima.lg.jp/nishiku/machi/1027693/index.html",
+  "source": "hiroshima-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.hiroshima.lg.jp/nishiku/machi/1027693/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-009",
+  "url": "https://www.city.hiroshima.lg.jp/nishiku/machi/1040159/1040163.html",
+  "source": "hiroshima-city",
+  "events": [
+   341040005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.hiroshima.lg.jp/nishiku/machi/1040159/1040163.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-010",
+  "url": "https://www.city.hiroshima.lg.jp/nishiku/machi/1042019.html",
+  "source": "hiroshima-city",
+  "events": [
+   341040005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.hiroshima.lg.jp/nishiku/machi/1027693/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34104-011",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [],

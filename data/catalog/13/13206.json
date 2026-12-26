@@ -16,6 +16,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q611678"
+  },
+  {
+   "id": 132060002,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13206",
+   "address_ja": null,
+   "town_ja": "若松町一丁目",
+   "town_en": "Wakamatsucho 1",
+   "lat": 35.670028,
+   "lon": 139.500917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929548"
+  },
+  {
+   "id": 132060003,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13206",
+   "address_ja": null,
+   "town_ja": "白糸台一丁目",
+   "town_en": "Shiraitodai 1",
+   "lat": 35.671,
+   "lon": 139.505667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929549"
+  },
+  {
+   "id": 132060004,
+   "registry": null,
+   "name_ja": "小野神社",
+   "name_reading": "おのじんじゃ",
+   "name_en": "Ono Shrine",
+   "kind": "shrine",
+   "municipality": "13206",
+   "address_ja": null,
+   "town_ja": "住吉町三丁目",
+   "town_en": "Sumiyoshicho 3",
+   "lat": 35.664217,
+   "lon": 139.456383,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11464226"
   }
  ],
  "events": [
@@ -189,6 +240,129 @@
     {
      "source": "okunitama-shrine",
      "url": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132060005,
+   "place": 132060002,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(東京都府中市若松町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132060006,
+   "place": 132060003,
+   "name_ja": "白糸台八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(東京都府中市白糸台一丁目)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132060007,
+   "place": 132060004,
+   "name_ja": "小野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小野神社_(東京都府中市)",
      "checked_on": "2026-12-25"
     }
    ]

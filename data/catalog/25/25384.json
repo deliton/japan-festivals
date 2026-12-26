@@ -52,6 +52,91 @@
    "wikidata": null
   },
   {
+   "id": 253840004,
+   "registry": null,
+   "name_ja": "仁王尊（西光寺跡）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字鏡",
+   "town_en": null,
+   "lat": 35.083646,
+   "lon": 136.083761,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 253840007,
+   "registry": null,
+   "name_ja": "龍王寺",
+   "name_reading": "りゅうおうじ",
+   "name_en": "Ryūō-ji Temple",
+   "kind": "temple",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字川守",
+   "town_en": null,
+   "lat": 35.072306,
+   "lon": 136.143417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11679301"
+  },
+  {
+   "id": 253840008,
+   "registry": null,
+   "name_ja": "吉水神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字西川",
+   "town_en": null,
+   "lat": 35.086935,
+   "lon": 136.099778,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 253840009,
+   "registry": null,
+   "name_ja": "鏡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字鏡",
+   "town_en": null,
+   "lat": 35.083646,
+   "lon": 136.083761,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 253840010,
+   "registry": null,
+   "name_ja": "石部神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字七里",
+   "town_en": null,
+   "lat": 35.069791,
+   "lon": 136.100593,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 253840011,
    "registry": null,
    "name_ja": "八幡神社",
@@ -123,6 +208,11 @@
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event05",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/苗村神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -178,6 +268,11 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/苗村神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -341,6 +436,302 @@
     {
      "source": "shiga-prefecture",
      "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840006,
+   "place": 253840004,
+   "name_ja": "千日祭・千日会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/2023sennichie/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/sen-nichi/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840009,
+   "place": 253840007,
+   "name_ja": "へちま加持祈祷",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuohji.ryuoh.org/hechimakaji.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840010,
+   "place": 253840008,
+   "name_ja": "千燈祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/sentou_sai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840011,
+   "place": 253840009,
+   "name_ja": "鏡の里元服式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/kagaminosato-genpukushiki/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840012,
+   "place": 253840009,
+   "name_ja": "とがらい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/yoshitsune_genpuku/togarai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840013,
+   "place": 253840010,
+   "name_ja": "弓始め神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/historic/kyudo/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
      "checked_on": "2026-12-25"
     }
    ]

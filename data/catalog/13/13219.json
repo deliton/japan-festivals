@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 132190001,
+   "registry": null,
+   "name_ja": "岩戸八幡神社",
+   "name_reading": "いわどはちまんじんじゃ",
+   "name_en": "Iwado Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13219",
+   "address_ja": null,
+   "town_ja": "岩戸南二丁目",
+   "town_en": "Iwado Minami 2",
+   "lat": 35.629444,
+   "lon": 139.588056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852451"
+  }
+ ],
+ "events": [
+  {
+   "id": 132190001,
+   "place": 132190001,
+   "name_ja": "岩戸八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岩戸八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,108 @@
 [
  {
   "id": "26303-001",
+  "url": "https://ja.wikipedia.org/wiki/小倉神社_(大山崎町)",
+  "source": "wikipedia",
+  "events": [
+   263030008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/小倉神社_(大山崎町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-002",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-003",
+  "url": "https://www.kyoto-kankou.or.jp/event/1098",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263030015
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1098",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-004",
+  "url": "https://www.kyoto-kankou.or.jp/event/1524",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263030009
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1524",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-005",
+  "url": "https://www.kyoto-kankou.or.jp/event/1543",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263030002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1543",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-006",
+  "url": "https://www.kyoto-kankou.or.jp/event/1562",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263030017
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1562",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-007",
+  "url": "https://www.kyoto-kankou.or.jp/event/1732",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263030016
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1732",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-008",
+  "url": "https://www.kyoto-kankou.or.jp/event/256",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263030008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/256",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26303-009",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [
@@ -15,7 +117,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26303-002",
+  "id": "26303-010",
   "url": "https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kanko/machinokankosupotto/912.html",
   "source": "oyamazaki-town",
   "events": [
@@ -26,6 +128,7 @@
    263030005,
    263030006,
    263030007,
+   263030008,
    263030009,
    263030010,
    263030011,

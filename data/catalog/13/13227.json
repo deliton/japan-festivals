@@ -1,0 +1,231 @@
+{
+ "places": [
+  {
+   "id": 132270002,
+   "registry": null,
+   "name_ja": "羽村市水上公園・根がらみ前水田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132270003,
+   "registry": null,
+   "name_ja": "阿蘇神社",
+   "name_reading": "あそじんじゃ",
+   "name_en": "Aso Shrine",
+   "kind": "shrine",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "羽加美四丁目",
+   "town_en": "Hanekami 4",
+   "lat": 35.762861,
+   "lon": 139.297917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22117774"
+  },
+  {
+   "id": 132270004,
+   "registry": null,
+   "name_ja": "宗禅寺",
+   "name_reading": "そうぜんじ",
+   "name_en": "Souzenji-temple",
+   "kind": "temple",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "川崎二丁目",
+   "town_en": "Kawasaki 2",
+   "lat": 35.751694,
+   "lon": 139.318583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18457919"
+  }
+ ],
+ "events": [
+  {
+   "id": 132270002,
+   "place": 132270002,
+   "name_ja": "はむら花と水のまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-28",
+     "end": "2026-04-15",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hamura-city",
+     "url": "https://www.city.hamura.tokyo.jp/prsite/0000020180.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270003,
+   "place": 132270003,
+   "name_ja": "阿蘇神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-01",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿蘇神社_(羽村市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270004,
+   "place": 132270004,
+   "name_ja": "宗禅寺 薬師如来大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "薬師如来大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宗禅寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270005,
+   "place": 132270004,
+   "name_ja": "宗禅寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宗禅寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

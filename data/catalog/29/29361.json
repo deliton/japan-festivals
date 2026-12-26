@@ -93,17 +93,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -114,6 +114,11 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
      "checked_on": "2026-12-25"
     }
    ]

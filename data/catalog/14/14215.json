@@ -169,6 +169,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 142150011,
+   "registry": null,
+   "name_ja": "総持院",
+   "name_reading": null,
+   "name_en": "Sōji-in Temple",
+   "kind": "temple",
+   "municipality": "14215",
+   "address_ja": null,
+   "town_ja": "河原口三丁目",
+   "town_en": "Kawaraguchi 3",
+   "lat": 35.452306,
+   "lon": 139.376778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22119183"
+  },
+  {
+   "id": 142150012,
+   "registry": null,
+   "name_ja": "海老名運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14215",
+   "address_ja": null,
+   "town_ja": "社家",
+   "town_en": "Shake",
+   "lat": 35.422593,
+   "lon": 139.37852,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -188,17 +222,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:7",
+   "rule": "NW:7:14",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-10",
+     "end": "2027-07-11",
      "month": 7,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -368,11 +402,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-29",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -624,6 +669,155 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142150012,
+   "place": 142150011,
+   "name_ja": "総持院 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/総持院_(海老名市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142150013,
+   "place": 142150001,
+   "name_ja": "有鹿神社 水引祭（還御祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "水引祭（還御祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-14",
+     "end": "2027-06-14",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/有鹿神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142150014,
+   "place": 142150012,
+   "name_ja": "えびな市民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:11:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-15",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-16",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-11-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "ebina-city",
+     "url": "https://www.city.ebina.kanagawa.jp/shisei/profile/1008687/1008890.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ebina-city",
+     "url": "https://www.city.ebina.kanagawa.jp/_res/projects/default_project/_page_/001/018/322/2.pdf",
      "checked_on": "2026-12-25"
     }
    ]

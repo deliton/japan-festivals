@@ -67,6 +67,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141020005,
+   "registry": null,
+   "name_ja": "神明社",
+   "name_reading": null,
+   "name_en": "Shinmei-sha",
+   "kind": "shrine",
+   "municipality": "14102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.4972,
+   "lon": 139.608447,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24863430"
+  },
+  {
+   "id": 141020006,
+   "registry": null,
+   "name_ja": "大綱金刀比羅神社",
+   "name_reading": null,
+   "name_en": "Otsuna Konpira Shrine",
+   "kind": "shrine",
+   "municipality": "14102",
+   "address_ja": null,
+   "town_ja": "台町",
+   "town_en": "Daimachi",
+   "lat": 35.471028,
+   "lon": 139.624972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117062765"
+  },
+  {
+   "id": 141020007,
+   "registry": null,
+   "name_ja": "笠䅣稲荷神社",
+   "name_reading": null,
+   "name_en": "Kasanogi Inari Shrine",
+   "kind": "shrine",
+   "municipality": "14102",
+   "address_ja": null,
+   "town_ja": "新町",
+   "town_en": "Shimmachi",
+   "lat": 35.48025,
+   "lon": 139.63775,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30932700"
+  },
+  {
+   "id": 141020008,
+   "registry": null,
+   "name_ja": "杉山神社",
+   "name_reading": "すぎやまじんじゃ",
+   "name_en": "Sugiyama Shrine (Katakura)",
+   "kind": "shrine",
+   "municipality": "14102",
+   "address_ja": null,
+   "town_ja": "片倉五丁目",
+   "town_en": "Katakura 5",
+   "lat": 35.490064,
+   "lon": 139.608453,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24863397"
+  },
+  {
+   "id": 141020009,
+   "registry": null,
+   "name_ja": "一之宮神社",
+   "name_reading": "スサノオ",
+   "name_en": "Ichinomiya Shrine Yokohama",
+   "kind": "shrine",
+   "municipality": "14102",
+   "address_ja": null,
+   "town_ja": "入江一丁目",
+   "town_en": "Irie 1",
+   "lat": 35.486944,
+   "lon": 139.650278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11352355"
   }
  ],
  "events": [
@@ -336,6 +421,211 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141020006,
+   "place": 141020005,
+   "name_ja": "神明社 例大祭（三枚町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（三枚町）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:10:7:5:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神明社_(横浜市神奈川区三枚町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141020007,
+   "place": 141020006,
+   "name_ja": "大綱金刀比羅神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-17",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大綱金刀比羅神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141020008,
+   "place": 141020007,
+   "name_ja": "笠䅣稲荷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:8:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/笠䅣稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141020009,
+   "place": 141020008,
+   "name_ja": "杉山神社 例大祭（片倉）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（片倉）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市神奈川区片倉)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141020010,
+   "place": 141020009,
+   "name_ja": "一之宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:8:21:5:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/一之宮神社_(横浜市)",
      "checked_on": "2026-12-25"
     }
    ]

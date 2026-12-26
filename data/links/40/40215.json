@@ -1,6 +1,43 @@
 [
  {
   "id": "40215-001",
+  "url": "https://ja.wikipedia.org/wiki/%E5%9F%B4%E7%94%9F%E7%A5%9E%E7%A4%BE_%28%E4%B8%AD%E9%96%93%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   402150004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%9F%B4%E7%94%9F%E7%A5%9E%E7%A4%BE_%28%E4%B8%AD%E9%96%93%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40215-002",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E5%AE%89%E5%A4%A9%E6%BA%80%E5%AE%AE",
+  "source": "wikipedia",
+  "events": [
+   402150003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%A2%85%E5%AE%89%E5%A4%A9%E6%BA%80%E5%AE%AE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40215-003",
+  "url": "https://k-i-lin.jp/topics/event/",
+  "source": "kitakyushu-area",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://k-i-lin.jp/topics/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40215-004",
   "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
   "source": "kitakyushu-area",
   "events": [
@@ -13,7 +50,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40215-002",
+  "id": "40215-005",
+  "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
+  "source": "kitakyushu-area",
+  "events": [
+   402150002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://k-i-lin.jp/topics/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40215-006",
   "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
   "source": "kitakyushu-area",
   "events": [
@@ -26,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40215-003",
+  "id": "40215-007",
   "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
   "source": "kitakyushu-area",
   "events": [

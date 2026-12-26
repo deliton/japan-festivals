@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11464-002",
@@ -19,7 +19,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11464-003",
@@ -32,6 +32,46 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://chocotabi-saitama.jp/event/47970/",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11464-004",
+  "url": "https://chocotabi-saitama.jp/event/69632/",
+  "source": "chocotabi-saitama",
+  "events": [
+   114640002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11464-005",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(杉戸町大字下野)",
+  "source": "wikipedia",
+  "events": [
+   114640007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(杉戸町大字下野)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11464-006",
+  "url": "https://ja.wikipedia.org/wiki/木々子神社",
+  "source": "wikipedia",
+  "events": [
+   114640005,
+   114640006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/木々子神社",
   "checked_on": "2026-12-25"
  }
 ]

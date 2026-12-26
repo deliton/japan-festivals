@@ -798,6 +798,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131230048,
+   "registry": null,
+   "name_ja": "真蔵院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13123",
+   "address_ja": null,
+   "town_ja": "東葛西四丁目",
+   "town_en": "Higashikasai 4",
+   "lat": 35.659083,
+   "lon": 139.884083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97192958"
   }
  ],
  "events": [
@@ -2347,23 +2364,28 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-24",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-01",
@@ -2374,6 +2396,11 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/spot/ev084/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/江戸川区花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3241,6 +3268,47 @@
     {
      "source": "oshima-town",
      "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131230049,
+   "place": 131230048,
+   "name_ja": "雷の大般若",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:2:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/雷の大般若",
      "checked_on": "2026-12-25"
     }
    ]

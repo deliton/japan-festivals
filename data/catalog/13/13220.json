@@ -1,0 +1,122 @@
+{
+ "places": [
+  {
+   "id": 132200001,
+   "registry": null,
+   "name_ja": "豊鹿嶋神社",
+   "name_reading": "とよかしまじんじゃ",
+   "name_en": "Toyokashima Shrine",
+   "kind": "shrine",
+   "municipality": "13220",
+   "address_ja": null,
+   "town_ja": "芋窪一丁目",
+   "town_en": "Imokubo 1",
+   "lat": 35.757917,
+   "lon": 139.412833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85883840"
+  },
+  {
+   "id": 132200002,
+   "registry": null,
+   "name_ja": "慶性院",
+   "name_reading": "けいしょういん",
+   "name_en": "Keishō-in Temple",
+   "kind": "temple",
+   "municipality": "13220",
+   "address_ja": null,
+   "town_ja": "芋窪六丁目",
+   "town_en": "Imokubo 6",
+   "lat": 35.751381,
+   "lon": 139.409615,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85880419"
+  }
+ ],
+ "events": [
+  {
+   "id": 132200001,
+   "place": 132200001,
+   "name_ja": "豊鹿嶋神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊鹿嶋神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132200002,
+   "place": 132200002,
+   "name_ja": "慶性院 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/慶性院",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

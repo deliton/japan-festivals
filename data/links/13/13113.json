@@ -1,6 +1,98 @@
 [
  {
   "id": "13113-001",
+  "url": "https://ja.wikipedia.org/wiki/グリーン_アイルランド_フェスティバル",
+  "source": "wikipedia",
+  "events": [
+   131130010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/グリーン_アイルランド_フェスティバル",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-002",
+  "url": "https://ja.wikipedia.org/wiki/セントパトリックスデーパレード東京",
+  "source": "wikipedia",
+  "events": [
+   131130009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/セントパトリックスデーパレード東京",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-003",
+  "url": "https://ja.wikipedia.org/wiki/北谷稲荷神社",
+  "source": "wikipedia",
+  "events": [
+   131130006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/北谷稲荷神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-004",
+  "url": "https://ja.wikipedia.org/wiki/原宿表参道元氣祭り・スーパーよさこい",
+  "source": "wikipedia",
+  "events": [
+   131130008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/原宿表参道元氣祭り・スーパーよさこい",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-005",
+  "url": "https://ja.wikipedia.org/wiki/平田神社_(渋谷区)",
+  "source": "wikipedia",
+  "events": [
+   131130007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/平田神社_(渋谷区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-006",
+  "url": "https://ja.wikipedia.org/wiki/氷川神社_(渋谷区本町)",
+  "source": "wikipedia",
+  "events": [
+   131130005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/氷川神社_(渋谷区本町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-007",
+  "url": "https://www.city.shibuya.tokyo.jp/contents/koho-news/1611/20260701_special_mini.html",
+  "source": "shibuya-city",
+  "events": [
+   131130004,
+   131130013
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-008",
   "url": "https://www.gotokyo.org/jp/spot/ev009/index.html",
   "source": "go-tokyo",
   "events": [
@@ -13,7 +105,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13113-002",
+  "id": "13113-009",
+  "url": "https://www.gotokyo.org/jp/spot/ev067/index.html",
+  "source": "go-tokyo",
+  "events": [
+   131130008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.gotokyo.org/jp/spot/ev067/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-010",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
   "events": [
@@ -26,7 +131,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13113-003",
+  "id": "13113-011",
+  "url": "https://www.konno-hachimangu.jp/nenkangyouzi.html",
+  "source": "konno-hachimangu",
+  "events": [
+   131130003,
+   131130011,
+   131130012
+  ],
+  "kind": "shrine",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.konno-hachimangu.jp/nenkangyouzi.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13113-012",
   "url": "https://www.meijijingu.or.jp/event/",
   "source": "meiji-jingu",
   "events": [

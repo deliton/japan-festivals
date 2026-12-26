@@ -4,18 +4,18 @@
    "id": 215060001,
    "registry": null,
    "name_ja": "佐久良太神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "さくらだじんじゃ",
+   "name_en": "Sakurada Shrine",
    "kind": "shrine",
    "municipality": "21506",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "黒川",
+   "town_en": "Kurokawa",
+   "lat": 35.598472,
+   "lon": 137.315361,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496747"
   },
   {
    "id": 215060002,
@@ -30,6 +30,23 @@
    "town_en": "Kirii",
    "lat": 35.550886,
    "lon": 137.313523,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 215060005,
+   "registry": null,
+   "name_ja": "大山白山神社",
+   "name_reading": "おおやまはくさんじんじゃ",
+   "name_en": "Ōyama Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "21506",
+   "address_ja": null,
+   "town_ja": "水戸野",
+   "town_en": "Midono",
+   "lat": 35.605126,
+   "lon": 137.227978,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -52,17 +69,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "S:4:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -73,6 +90,11 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_5230.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/佐久良太神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -114,6 +136,52 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_5229.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_6_2__35__0__.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215060005,
+   "place": 215060005,
+   "name_ja": "大山白山神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大山白山神社",
      "checked_on": "2026-12-25"
     }
    ]

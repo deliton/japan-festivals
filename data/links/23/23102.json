@@ -27,6 +27,20 @@
  },
  {
   "id": "23102-003",
+  "url": "https://ja.wikipedia.org/wiki/筒井町出来町天王祭",
+  "source": "wikipedia",
+  "events": [
+   231020001,
+   231020002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/筒井町出来町天王祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23102-004",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
   "source": "nagoya-city",
   "events": [
@@ -39,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23102-004",
+  "id": "23102-005",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -52,7 +66,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23102-005",
+  "id": "23102-006",
+  "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1042769.html",
+  "source": "nagoya-city",
+  "events": [
+   231020005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23102-007",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -63,6 +90,21 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23102-008",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231020001,
+   231020002,
+   231020003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

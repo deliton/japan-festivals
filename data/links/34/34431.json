@@ -25,6 +25,19 @@
  },
  {
   "id": "34431-003",
+  "url": "https://osakikamijima-navi.jp/archives/1033",
+  "source": "osakikamijima-tourism",
+  "events": [
+   344310004
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://osakikamijima-navi.jp/archives/1033",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34431-004",
   "url": "https://osakikamijima-navi.jp/archives/275",
   "source": "osakikamijima-tourism",
   "events": [
@@ -37,7 +50,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34431-004",
+  "id": "34431-005",
   "url": "https://osakikamijima-navi.jp/archives/289",
   "source": "osakikamijima-tourism",
   "events": [
@@ -50,7 +63,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34431-005",
+  "id": "34431-006",
   "url": "https://osakikamijima-navi.jp/archives/309",
   "source": "osakikamijima-tourism",
   "events": [
@@ -63,11 +76,40 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34431-006",
+  "id": "34431-007",
+  "url": "https://osakikamijima-navi.jp/archives/315",
+  "source": "osakikamijima-tourism",
+  "events": [
+   344310007
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://osakikamijima-navi.jp/archives/315",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34431-008",
+  "url": "https://osakikamijima-navi.jp/archives/category/event",
+  "source": "osakikamijima-tourism",
+  "events": [
+   344310004,
+   344310007
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://osakikamijima-navi.jp/archives/category/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34431-009",
   "url": "https://osakikamijima-navi.jp/archives/tag/%e7%a7%8b%e7%a5%ad%e3%82%8a",
   "source": "osakikamijima-tourism",
   "events": [
-   344310005
+   344310004,
+   344310005,
+   344310007
   ],
   "kind": "tourism_association",
   "dates": "rule",
@@ -76,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34431-007",
+  "id": "34431-010",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [
@@ -89,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34431-008",
+  "id": "34431-011",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [],

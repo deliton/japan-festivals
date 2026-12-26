@@ -33,6 +33,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 132080004,
+   "registry": null,
+   "name_ja": "糟嶺神社",
+   "name_reading": "かすみねじんじゃ",
+   "name_en": "Kasumine Shrine",
+   "kind": "shrine",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": "入間町二丁目",
+   "town_en": "Irimacho 2",
+   "lat": 35.649889,
+   "lon": 139.583083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929550"
+  },
+  {
+   "id": 132080005,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": "いなりじんじゃ",
+   "name_en": "Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": "柴崎二丁目",
+   "town_en": "Shibasaki 2",
+   "lat": 35.66083,
+   "lon": 139.56525,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929551"
+  },
+  {
+   "id": 132080006,
+   "registry": null,
+   "name_ja": "虎狛神社",
+   "name_reading": "こはくじんじゃ",
+   "name_en": "Kohaku Shrine",
+   "kind": "shrine",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": "佐須町一丁目",
+   "town_en": "Sazumachi 1",
+   "lat": 35.661506,
+   "lon": 139.550368,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q72707416"
+  },
+  {
+   "id": 132080007,
+   "registry": null,
+   "name_ja": "布多天神社",
+   "name_reading": null,
+   "name_en": "Fudaten Shrine",
+   "kind": "shrine",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": "調布ケ丘一丁目",
+   "town_en": "Chofugaoka 1",
+   "lat": 35.656912,
+   "lon": 139.545814,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11480773"
+  },
+  {
+   "id": 132080008,
+   "registry": null,
+   "name_ja": "國領神社",
+   "name_reading": "こくりょうじんじゃ",
+   "name_en": "Kokuryō Shrine",
+   "kind": "shrine",
+   "municipality": "13208",
+   "address_ja": null,
+   "town_ja": "国領町一丁目",
+   "town_en": "Kokuryocho 1",
+   "lat": 35.652797,
+   "lon": 139.552372,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11422761"
   }
  ],
  "events": [
@@ -88,12 +173,22 @@
      "year": 2024,
      "day": "2024-09-21",
      "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-09-12",
+     "state": "cancelled"
     }
    ],
    "sources": [
     {
      "source": "chofu-tourism",
      "url": "https://hanabi.csa.gr.jp/about/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/調布市花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -218,6 +313,11 @@
      "source": "chofu-tourism",
      "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/深大寺鬼燈まつり",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -299,6 +399,252 @@
     {
      "source": "chofu-tourism",
      "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080008,
+   "place": 132080004,
+   "name_ja": "糟嶺神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/糟嶺神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080009,
+   "place": 132080005,
+   "name_ja": "稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(調布市柴崎)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080010,
+   "place": 132080006,
+   "name_ja": "虎狛神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/虎狛神社_(調布市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080011,
+   "place": 132080007,
+   "name_ja": "布多天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/布多天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080012,
+   "place": 132080008,
+   "name_ja": "國領神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-12",
+     "end": "2027-04-12",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/國領神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132080013,
+   "place": 132080008,
+   "name_ja": "國領神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "WD:10:2:0:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/國領神社",
      "checked_on": "2026-12-25"
     }
    ]

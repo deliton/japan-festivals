@@ -67,6 +67,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q132040923"
+  },
+  {
+   "id": 293420005,
+   "registry": null,
+   "name_ja": "平群神社",
+   "name_reading": "へぐりじんじゃ",
+   "name_en": "Heguri Shrine",
+   "kind": "shrine",
+   "municipality": "29342",
+   "address_ja": null,
+   "town_ja": "西宮一丁目",
+   "town_en": "Nishinomiya 1",
+   "lat": 34.622471,
+   "lon": 135.703951,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97220447"
+  },
+  {
+   "id": 293420006,
+   "registry": null,
+   "name_ja": "平群坐紀氏神社",
+   "name_reading": "へぐりにいますきうじのじんじや",
+   "name_en": "Heguri Nimasukishi Shrine",
+   "kind": "shrine",
+   "municipality": "29342",
+   "address_ja": null,
+   "town_ja": "上庄五丁目",
+   "town_en": "Kamisho 5",
+   "lat": 34.635519,
+   "lon": 135.703294,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11483495"
+  },
+  {
+   "id": 293420007,
+   "registry": null,
+   "name_ja": "平群町総合スポーツセンターグラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 293420008,
+   "registry": null,
+   "name_ja": "平群町総合文化センター周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -312,6 +380,231 @@
     {
      "source": "nara-prefecture",
      "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293420007,
+   "place": 293420005,
+   "name_ja": "平群神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平群神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293420008,
+   "place": 293420006,
+   "name_ja": "平群坐紀氏神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平群坐紀氏神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293420009,
+   "place": 293420007,
+   "name_ja": "へぐり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/25086/guide.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/9-12heguri-hanabi-taikai2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/nara-9gatu-ibento/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293420010,
+   "place": 293420002,
+   "name_ja": "信貴山 寅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/朝護孫子寺",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/331551/kenmin12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293420011,
+   "place": 293420008,
+   "name_ja": "へぐり時代祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/22443/kenmin10.pdf",
      "checked_on": "2026-12-25"
     }
    ]

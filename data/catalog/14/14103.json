@@ -84,6 +84,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11378990"
+  },
+  {
+   "id": 141030006,
+   "registry": null,
+   "name_ja": "水天宮平沼神社",
+   "name_reading": null,
+   "name_en": "Suitengu Hiranuma Shrine",
+   "kind": "shrine",
+   "municipality": "14103",
+   "address_ja": null,
+   "town_ja": "平沼二丁目",
+   "town_en": "Hiranuma 2",
+   "lat": 35.458667,
+   "lon": 139.616028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11548437"
+  },
+  {
+   "id": 141030007,
+   "registry": null,
+   "name_ja": "杉山神社 (横浜市西区)",
+   "name_reading": null,
+   "name_en": "Sugiyama Shrine",
+   "kind": "shrine",
+   "municipality": "14103",
+   "address_ja": null,
+   "town_ja": "中央一丁目",
+   "town_en": "Chuo 1",
+   "lat": 35.454444,
+   "lon": 139.616944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11521946"
+  },
+  {
+   "id": 141030008,
+   "registry": null,
+   "name_ja": "浅間神社",
+   "name_reading": "せんげんじんじゃ",
+   "name_en": "Sengen Shrine",
+   "kind": "shrine",
+   "municipality": "14103",
+   "address_ja": null,
+   "town_ja": "浅間台",
+   "town_en": "Sengendai",
+   "lat": 35.465278,
+   "lon": 139.609444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11557475"
   }
  ],
  "events": [
@@ -252,27 +303,43 @@
    "category": "city",
    "scale": "national",
    "motif": "general",
-   "rule": "M:6",
+   "rule": "F:6:1:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-01",
+     "end": "2027-06-02",
      "month": 6,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-01",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "yokohama-tourism",
      "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/hottopics/kaiko/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/横浜開港祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -295,8 +362,8 @@
    "motif": "bon_dance",
    "rule": "M:8",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -309,11 +376,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-28",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "yokohama-tourism",
      "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/hottopics/hanabi/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -571,6 +649,216 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/みなとみらいスマートフェスティバル",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141030012,
+   "place": 141030006,
+   "name_ja": "水天宮平沼神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/水天宮平沼神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141030013,
+   "place": 141030006,
+   "name_ja": "水天宮平沼神社 湯の花神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯の花神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/水天宮平沼神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141030014,
+   "place": 141030007,
+   "name_ja": "杉山神社 例祭（西区）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市西区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141030015,
+   "place": 141030007,
+   "name_ja": "杉山神社 鎮火祭（西区）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-01",
+     "end": "2027-12-01",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市西区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141030016,
+   "place": 141030008,
+   "name_ja": "浅間神社 例大祭（浅間さまのお祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（浅間さまのお祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浅間神社_(横浜市西区)",
      "checked_on": "2026-12-25"
     }
    ]

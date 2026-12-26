@@ -8,10 +8,89 @@
   "dates": "none",
   "newest_year": null,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11225-002",
+  "url": "https://ja.wikipedia.org/wiki/出雲祝神社",
+  "source": "wikipedia",
+  "events": [
+   112250007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/出雲祝神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11225-003",
+  "url": "https://ja.wikipedia.org/wiki/愛宕神社_(入間市)",
+  "source": "wikipedia",
+  "events": [
+   112250008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/愛宕神社_(入間市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11225-004",
+  "url": "https://ja.wikipedia.org/wiki/金子神社",
+  "source": "wikipedia",
+  "events": [
+   112250006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金子神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11225-005",
+  "url": "https://ja.wikipedia.org/wiki/金子神社祭礼",
+  "source": "wikipedia",
+  "events": [
+   112250006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金子神社祭礼",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11225-006",
+  "url": "https://ja.wikipedia.org/wiki/高倉寺_(入間市)",
+  "source": "wikipedia",
+  "events": [
+   112250009,
+   112250010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高倉寺_(入間市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11225-007",
+  "url": "https://www.city.iruma.saitama.jp/soshiki/hisho-kouhou/14135.html",
+  "source": "iruma-city",
+  "events": [
+   112250003
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11225-008",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -22,10 +101,10 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11225-003",
+  "id": "11225-009",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -33,6 +112,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

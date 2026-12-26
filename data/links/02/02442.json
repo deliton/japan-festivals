@@ -29,7 +29,9 @@
   "id": "02442-003",
   "url": "https://aomori-tourism.com/event/detail_8992.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24420003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -40,7 +42,9 @@
   "id": "02442-004",
   "url": "https://aomori-tourism.com/event/index_1_0_________.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24420003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2027,
@@ -75,11 +79,22 @@
  },
  {
   "id": "02442-007",
-  "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02442-008",
+  "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
   "source": "aomori-prefecture",
   "events": [
-   24420001,
-   24420002
+   24420004,
+   24420005
   ],
   "kind": "other",
   "dates": "year",
@@ -88,7 +103,23 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02442-008",
+  "id": "02442-009",
+  "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+  "source": "aomori-prefecture",
+  "events": [
+   24420001,
+   24420002,
+   24420004,
+   24420005
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02442-010",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -99,7 +130,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02442-009",
+  "id": "02442-011",
   "url": "https://www.town.gonohe.aomori.jp/kankou/event/",
   "source": "gonohe-town",
   "events": [],
@@ -110,7 +141,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02442-010",
+  "id": "02442-012",
   "url": "https://www.town.gonohe.aomori.jp/kankou/event/001.html",
   "source": "gonohe-town",
   "events": [
@@ -120,6 +151,19 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.town.gonohe.aomori.jp/kankou/event/001.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02442-013",
+  "url": "https://www.town.gonohe.aomori.jp/kurashi/sougouseisaku/2026-0721-1331-95.html",
+  "source": "gonohe-town",
+  "events": [
+   24420004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

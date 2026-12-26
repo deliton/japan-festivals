@@ -35,6 +35,74 @@
    "wikidata": null
   },
   {
+   "id": 294020003,
+   "registry": null,
+   "name_ja": "岡寺",
+   "name_reading": null,
+   "name_en": "Oka-dera Temple",
+   "kind": "temple",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.471789,
+   "lon": 135.828372,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3349998"
+  },
+  {
+   "id": 294020004,
+   "registry": null,
+   "name_ja": "甘樫丘",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294020005,
+   "registry": null,
+   "name_ja": "石舞台古墳",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294020007,
+   "registry": null,
+   "name_ja": "甘樫坐神社",
+   "name_reading": null,
+   "name_en": "Amakashi-ni-imasu Shrine",
+   "kind": "shrine",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.481901,
+   "lon": 135.812359,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11574285"
+  },
+  {
    "id": 294020008,
    "registry": null,
    "name_ja": "稲渕棚田",
@@ -47,6 +115,108 @@
    "town_en": null,
    "lat": 34.455511,
    "lon": 135.82547,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 294020009,
+   "registry": null,
+   "name_ja": "飛鳥川 稲渕の男綱",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": "大字稲渕",
+   "town_en": null,
+   "lat": 34.455511,
+   "lon": 135.82547,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 294020010,
+   "registry": null,
+   "name_ja": "櫛玉命神社",
+   "name_reading": "くしたまのみことじんじゃ",
+   "name_en": "Kushitamanomikoto Shrine",
+   "kind": "shrine",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": "大字真弓",
+   "town_en": null,
+   "lat": 34.460311,
+   "lon": 135.794747,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153271"
+  },
+  {
+   "id": 294020011,
+   "registry": null,
+   "name_ja": "於美阿志神社",
+   "name_reading": "おみあしじんじゃ",
+   "name_en": "Omiashi Shrine",
+   "kind": "shrine",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": "大字檜前",
+   "town_en": null,
+   "lat": 34.456833,
+   "lon": 135.802897,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q61058050"
+  },
+  {
+   "id": 294020012,
+   "registry": null,
+   "name_ja": "国営飛鳥歴史公園 高松塚周辺地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294020014,
+   "registry": null,
+   "name_ja": "石舞台古墳・飛鳥寺・橘寺ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294020015,
+   "registry": null,
+   "name_ja": "飛鳥川 栢森の女綱",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29402",
+   "address_ja": null,
+   "town_ja": "大字栢森",
+   "town_en": null,
+   "lat": 34.439221,
+   "lon": 135.835876,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -72,7 +242,7 @@
    "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -90,6 +260,11 @@
     {
      "source": "nara-tourism",
      "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -136,12 +311,53 @@
    ]
   },
   {
-   "id": 294020008,
-   "place": 294020008,
-   "name_ja": "稲渕棚田 案山子祭り",
+   "id": 294020003,
+   "place": 294020003,
+   "name_ja": "岡寺 初午会",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "案山子祭り",
+   "title_ja": "初午会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asuka-village",
+     "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020004,
+   "place": 294020004,
+   "name_ja": "甘樫丘 観月会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観月会",
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
@@ -149,12 +365,12 @@
    "type": "matsuri",
    "has_fireworks": false,
    "category": "community",
-   "scale": "regional",
+   "scale": "neighbourhood",
    "motif": "general",
    "rule": "M:9",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -170,8 +386,443 @@
    "past": [],
    "sources": [
     {
+     "source": "asuka-village",
+     "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020005,
+   "place": 294020005,
+   "name_ja": "古墳祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asuka-village",
+     "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020006,
+   "place": 294020009,
+   "name_ja": "稲渕の綱掛神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "MON:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://asukamura.com/sightseeing/tsunakake-sai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "asuka-village",
+     "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020007,
+   "place": 294020007,
+   "name_ja": "甘樫坐神社 盟神探湯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盟神探湯",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asuka-village",
+     "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/甘樫坐神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020008,
+   "place": 294020008,
+   "name_ja": "稲渕棚田 案山子祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "案山子祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
      "source": "nara-blue",
      "url": "https://nara.blue/matsuri-gyuji/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020009,
+   "place": 294020010,
+   "name_ja": "櫛玉命神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/櫛玉命神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020010,
+   "place": 294020011,
+   "name_ja": "於美阿志神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/於美阿志神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020011,
+   "place": 294020011,
+   "name_ja": "於美阿志神社 連座祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "連座祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/於美阿志神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020012,
+   "place": 294020012,
+   "name_ja": "明日香音魂祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/8-15asuka-ontama-sai2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020014,
+   "place": 294020014,
+   "name_ja": "飛鳥光の回廊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/飛鳥光の回廊",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294020015,
+   "place": 294020015,
+   "name_ja": "栢森の綱掛神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://asukamura.com/sightseeing/tsunakake-sai/",
      "checked_on": "2026-12-25"
     }
    ]

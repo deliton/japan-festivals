@@ -33,6 +33,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q48744"
+  },
+  {
+   "id": 143210003,
+   "registry": null,
+   "name_ja": "倉見神社",
+   "name_reading": "くらみじんじゃ",
+   "name_en": "Kurami Shrine",
+   "kind": "shrine",
+   "municipality": "14321",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.399583,
+   "lon": 139.393333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135504626"
+  },
+  {
+   "id": 143210004,
+   "registry": null,
+   "name_ja": "八幡大神 (神奈川県寒川町)",
+   "name_reading": "はちまんおおかみ",
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14321",
+   "address_ja": null,
+   "town_ja": "一之宮一丁目",
+   "town_en": "Ichinomiya 1",
+   "lat": 35.363889,
+   "lon": 139.386111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q140478056"
   }
  ],
  "events": [
@@ -139,17 +173,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:8",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -160,6 +194,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寒川神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -201,6 +240,252 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143210005,
+   "place": 143210002,
+   "name_ja": "寒川神社 例大祭・流鏑馬神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭・流鏑馬神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:19:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寒川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143210006,
+   "place": 143210003,
+   "name_ja": "倉見神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/倉見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143210007,
+   "place": 143210003,
+   "name_ja": "倉見神社 神輿渡御",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神輿渡御",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/倉見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143210008,
+   "place": 143210003,
+   "name_ja": "倉見神社 虫送祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "虫送祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/倉見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143210009,
+   "place": 143210004,
+   "name_ja": "八幡大神 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡大神_(神奈川県寒川町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143210011,
+   "place": 143210002,
+   "name_ja": "寒川神社 浜降古式祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "浜降古式祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寒川神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -23,7 +23,8 @@
   "events": [
    336060004,
    336060025,
-   336060026
+   336060026,
+   336060027
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -62,6 +63,17 @@
  },
  {
   "id": "33606-004",
+  "url": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33606-005",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -74,7 +86,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33606-005",
+  "id": "33606-006",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
   "events": [],
@@ -85,7 +97,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33606-006",
+  "id": "33606-007",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -96,7 +108,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33606-007",
+  "id": "33606-008",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -107,7 +119,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33606-008",
+  "id": "33606-009",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -120,7 +132,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33606-009",
+  "id": "33606-010",
+  "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   336060027
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33606-011",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -133,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33606-010",
+  "id": "33606-012",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [

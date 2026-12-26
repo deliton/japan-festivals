@@ -375,27 +375,38 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ibara-city",
+     "url": "https://www.city.ibara.okayama.jp/site/mayor/16940.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -634,6 +645,11 @@
      "source": "ibara-tourism",
      "url": "https://www.ibarakankou.jp/info/info_event/index_16.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/6/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -786,17 +802,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "SAT:11:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -812,6 +828,11 @@
     {
      "source": "ibara-tourism",
      "url": "https://www.ibarakankou.jp/info/info_event/2026111415.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三原渡り拍子",
      "checked_on": "2026-12-25"
     }
    ]
@@ -832,19 +853,19 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "WD:11:2:5:1:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
      "month": 11,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-11-21",
+     "alternative_end": "2027-11-21",
      "checked_on": "2026-12-25"
     }
    ],
@@ -858,6 +879,11 @@
     {
      "source": "ibara-tourism",
      "url": "https://www.ibarakankou.jp/info/info_event/2026111415.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三原渡り拍子",
      "checked_on": "2026-12-25"
     }
    ]
@@ -880,8 +906,8 @@
    "motif": "general",
    "rule": "M:10",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -894,11 +920,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "cancelled"
+    }
+   ],
    "sources": [
     {
      "source": "ibara-tourism",
      "url": "https://www.ibarakankou.jp/event/event_2.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_11_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]

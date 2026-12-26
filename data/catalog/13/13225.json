@@ -1,0 +1,347 @@
+{
+ "places": [
+  {
+   "id": 132250002,
+   "registry": null,
+   "name_ja": "稲城市中央文化センター ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13225",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132250003,
+   "registry": null,
+   "name_ja": "青渭神社",
+   "name_reading": "あおいじんじゃ",
+   "name_en": "Aoi Shrine",
+   "kind": "shrine",
+   "municipality": "13225",
+   "address_ja": null,
+   "town_ja": "東長沼",
+   "town_en": "Higashinaganuma",
+   "lat": 35.642918,
+   "lon": 139.501526,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q130307206"
+  },
+  {
+   "id": 132250004,
+   "registry": null,
+   "name_ja": "穴澤天神社",
+   "name_reading": "あなざわてんじんしゃ",
+   "name_en": "Anazawa Tenjinsha",
+   "kind": "shrine",
+   "municipality": "13225",
+   "address_ja": null,
+   "town_ja": "矢野口",
+   "town_en": "Yanokuchi",
+   "lat": 35.632883,
+   "lon": 139.522483,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11597242"
+  },
+  {
+   "id": 132250005,
+   "registry": null,
+   "name_ja": "大麻止乃豆乃天神社",
+   "name_reading": "おおまとのつのあまつかみのやしろ",
+   "name_en": "Ōmatonotsunoten Shrine",
+   "kind": "shrine",
+   "municipality": "13225",
+   "address_ja": null,
+   "town_ja": "大丸",
+   "town_en": "Omaru",
+   "lat": 35.646172,
+   "lon": 139.491988,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11442032"
+  },
+  {
+   "id": 132250006,
+   "registry": null,
+   "name_ja": "竪神社",
+   "name_reading": "たてじんじゃ",
+   "name_en": "Tate Shrine",
+   "kind": "shrine",
+   "municipality": "13225",
+   "address_ja": null,
+   "town_ja": "百村",
+   "town_en": "Momura",
+   "lat": 35.635278,
+   "lon": 139.4875,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11598496"
+  }
+ ],
+ "events": [
+  {
+   "id": 132250001,
+   "place": 132250002,
+   "name_ja": "稲城市ふるさと郷土芸能まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": null,
+   "every_years": 2,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-01",
+     "end": "2026-03-01",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "inagi-city",
+     "url": "https://www.city.inagi.tokyo.jp/event/bunka/1013622.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132250002,
+   "place": 132250003,
+   "name_ja": "青渭神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青渭神社_(青梅市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132250003,
+   "place": 132250004,
+   "name_ja": "穴澤天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/穴澤天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132250004,
+   "place": 132250005,
+   "name_ja": "大麻止乃豆乃天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:10:1:5:0:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大麻止乃豆乃天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132250005,
+   "place": 132250005,
+   "name_ja": "大麻止乃豆乃天神社 津島神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "津島神社例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "MON:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大麻止乃豆乃天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132250006,
+   "place": 132250006,
+   "name_ja": "竪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/竪神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

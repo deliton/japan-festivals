@@ -14,6 +14,19 @@
  },
  {
   "id": "40132-002",
+  "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/117",
+  "source": "fukuoka-city-heritage",
+  "events": [
+   401320009
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/117",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40132-003",
   "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/119",
   "source": "fukuoka-city-heritage",
   "events": [
@@ -26,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-003",
+  "id": "40132-004",
   "url": "https://bunkazai.city.fukuoka.lg.jp/cultural-properties/detail/796",
   "source": "fukuoka-city-heritage",
   "events": [
@@ -39,11 +52,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-004",
+  "id": "40132-005",
   "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
   "source": "fukuoka-city-heritage",
   "events": [
    401320003,
+   401320009,
    401320011,
    401320012
   ],
@@ -54,7 +68,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-005",
+  "id": "40132-006",
   "url": "https://fukuoka-jinjacho.or.jp/shinto/",
   "source": "fukuoka-jinjacho",
   "events": [
@@ -67,7 +81,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-006",
+  "id": "40132-007",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E3%81%8A%E3%81%8F%E3%82%93%E3%81%A1",
+  "source": "wikipedia",
+  "events": [
+   401320014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E3%81%8A%E3%81%8F%E3%82%93%E3%81%A1",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40132-008",
+  "url": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/0501/0201.html",
+  "source": "fukuoka-city",
+  "events": [
+   401320009
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40132-009",
   "url": "https://www.crossroadfukuoka.jp/event/11387",
   "source": "crossroad-fukuoka",
   "events": [
@@ -80,7 +120,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-007",
+  "id": "40132-010",
   "url": "https://www.crossroadfukuoka.jp/event/11429",
   "source": "crossroad-fukuoka",
   "events": [
@@ -93,7 +133,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-008",
+  "id": "40132-011",
   "url": "https://www.crossroadfukuoka.jp/event/11962",
   "source": "crossroad-fukuoka",
   "events": [
@@ -106,7 +146,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-009",
+  "id": "40132-012",
   "url": "https://www.crossroadfukuoka.jp/event/13461",
   "source": "crossroad-fukuoka",
   "events": [
@@ -119,7 +159,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-010",
+  "id": "40132-013",
   "url": "https://www.crossroadfukuoka.jp/event/13560",
   "source": "crossroad-fukuoka",
   "events": [
@@ -132,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-011",
+  "id": "40132-014",
   "url": "https://www.crossroadfukuoka.jp/event/15948",
   "source": "crossroad-fukuoka",
   "events": [
@@ -145,7 +185,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-012",
+  "id": "40132-015",
   "url": "https://www.crossroadfukuoka.jp/event/17022",
   "source": "crossroad-fukuoka",
   "events": [
@@ -158,7 +198,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-013",
+  "id": "40132-016",
   "url": "https://www.crossroadfukuoka.jp/feature/1year",
   "source": "crossroad-fukuoka",
   "events": [
@@ -174,7 +214,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-014",
+  "id": "40132-017",
   "url": "https://www.crossroadfukuoka.jp/feature/april",
   "source": "crossroad-fukuoka",
   "events": [
@@ -187,7 +227,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-015",
+  "id": "40132-018",
   "url": "https://www.crossroadfukuoka.jp/feature/february",
   "source": "crossroad-fukuoka",
   "events": [
@@ -200,7 +240,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-016",
+  "id": "40132-019",
   "url": "https://www.crossroadfukuoka.jp/feature/january",
   "source": "crossroad-fukuoka",
   "events": [
@@ -214,7 +254,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-017",
+  "id": "40132-020",
   "url": "https://www.crossroadfukuoka.jp/feature/july",
   "source": "crossroad-fukuoka",
   "events": [
@@ -227,7 +267,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-018",
+  "id": "40132-021",
   "url": "https://www.crossroadfukuoka.jp/feature/may",
   "source": "crossroad-fukuoka",
   "events": [
@@ -240,7 +280,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-019",
+  "id": "40132-022",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -251,10 +291,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-020",
+  "id": "40132-023",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
-  "events": [],
+  "events": [
+   401320009
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2026,
@@ -262,7 +304,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-021",
+  "id": "40132-024",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
@@ -275,7 +317,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-022",
+  "id": "40132-025",
   "url": "https://yokanavi.com/calendar",
   "source": "yokanavi",
   "events": [
@@ -291,7 +333,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-023",
+  "id": "40132-026",
   "url": "https://yokanavi.com/events/134916",
   "source": "yokanavi",
   "events": [
@@ -304,7 +346,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-024",
+  "id": "40132-027",
   "url": "https://yokanavi.com/events/177576",
   "source": "yokanavi",
   "events": [
@@ -317,7 +359,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-025",
+  "id": "40132-028",
   "url": "https://yokanavi.com/events/232033",
   "source": "yokanavi",
   "events": [
@@ -330,7 +372,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-026",
+  "id": "40132-029",
   "url": "https://yokanavi.com/events/232376",
   "source": "yokanavi",
   "events": [
@@ -343,7 +385,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40132-027",
+  "id": "40132-030",
   "url": "https://yokanavi.com/events/274296",
   "source": "yokanavi",
   "events": [

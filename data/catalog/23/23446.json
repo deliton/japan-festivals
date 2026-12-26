@@ -60,13 +60,47 @@
    "kind": "shrine",
    "municipality": "23446",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字北方",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.789895,
+   "lon": 136.901941,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 234460008,
+   "registry": null,
+   "name_ja": "野間神社ほか上野間地区の寺社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23446",
+   "address_ja": null,
+   "town_ja": "大字上野間",
+   "town_en": null,
+   "lat": 34.804393,
+   "lon": 136.88181,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 234460009,
+   "registry": null,
+   "name_ja": "阿奈志神社 (愛知県美浜町)",
+   "name_reading": null,
+   "name_en": "Anashi Shrine, Mihama",
+   "kind": "shrine",
+   "municipality": "23446",
+   "address_ja": null,
+   "town_ja": "大字豊丘",
+   "town_en": null,
+   "lat": 34.751611,
+   "lon": 136.932806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q141109003"
   }
  ],
  "events": [
@@ -230,6 +264,88 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234460007,
+   "place": 234460008,
+   "name_ja": "上野間の裸まいり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:31:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2028-01-01",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/上野間の裸まいり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234460008,
+   "place": 234460009,
+   "name_ja": "阿奈志神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿奈志神社_(愛知県美浜町)",
      "checked_on": "2026-12-25"
     }
    ]

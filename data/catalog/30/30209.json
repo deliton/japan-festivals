@@ -9,8 +9,8 @@
    "kind": "temple",
    "municipality": "30209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "根来",
+   "town_en": "Negoro",
    "lat": 34.28715,
    "lon": 135.31665,
    "precision": "point",
@@ -26,13 +26,30 @@
    "kind": "shrine",
    "municipality": "30209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "宮",
+   "town_en": "Miya",
    "lat": 34.254222,
    "lon": 135.312417,
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11434451"
+  },
+  {
+   "id": 302090005,
+   "registry": null,
+   "name_ja": "荒田神社",
+   "name_reading": null,
+   "name_en": "Arata Shrine",
+   "kind": "shrine",
+   "municipality": "30209",
+   "address_ja": null,
+   "town_ja": "森",
+   "town_en": "Mori",
+   "lat": 34.272631,
+   "lon": 135.308013,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17191921"
   }
  ],
  "events": [
@@ -134,6 +151,211 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/oomiya.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302090004,
+   "place": 302090005,
+   "name_ja": "荒田神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-19",
+     "end": "2027-02-19",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/荒田神社_(岩出市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302090005,
+   "place": 302090005,
+   "name_ja": "荒田神社 祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/荒田神社_(岩出市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302090006,
+   "place": 302090005,
+   "name_ja": "荒田神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-19",
+     "end": "2027-08-19",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/荒田神社_(岩出市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302090007,
+   "place": 302090005,
+   "name_ja": "荒田神社 たのも祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "たのも祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:31",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-31",
+     "end": "2027-08-31",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/荒田神社_(岩出市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302090008,
+   "place": 302090005,
+   "name_ja": "荒田神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/荒田神社_(岩出市)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,9 +1,81 @@
 [
  {
   "id": "13401-001",
+  "url": "https://ja.wikipedia.org/wiki/優婆夷宝明神社",
+  "source": "wikipedia",
+  "events": [
+   134010005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/優婆夷宝明神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13401-002",
+  "url": "https://www.gotokyo.org/jp/spot/ev167/index.html",
+  "source": "go-tokyo",
+  "events": [
+   134010001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.gotokyo.org/jp/spot/ev167/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13401-003",
+  "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/",
+  "source": "other",
+  "events": [
+   134010003
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.hachijo.gr.jp/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13401-004",
+  "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/",
+  "source": "other",
+  "events": [
+   134010002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.hachijo.gr.jp/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13401-005",
+  "url": "https://www.hachijo.gr.jp/events",
+  "source": "other",
+  "events": [
+   134010001,
+   134010002,
+   134010003,
+   134010005,
+   134010006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.hachijo.gr.jp/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13401-006",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
   "events": [
+   134010001,
+   134010002,
+   134010003,
    134010004,
    134010005
   ],

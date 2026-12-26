@@ -79,6 +79,45 @@
  },
  {
   "id": "23105-007",
+  "url": "https://ja.wikipedia.org/wiki/七所社",
+  "source": "wikipedia",
+  "events": [
+   231050004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/七所社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23105-008",
+  "url": "https://ja.wikipedia.org/wiki/下中八幡宮",
+  "source": "wikipedia",
+  "events": [
+   231050006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/下中八幡宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23105-009",
+  "url": "https://ja.wikipedia.org/wiki/豊国神社_(名古屋市)",
+  "source": "wikipedia",
+  "events": [
+   231050005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/豊国神社_(名古屋市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23105-010",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
   "source": "nagoya-city",
   "events": [
@@ -91,7 +130,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23105-008",
+  "id": "23105-011",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -104,7 +143,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23105-009",
+  "id": "23105-012",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -114,6 +153,19 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23105-013",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231050003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

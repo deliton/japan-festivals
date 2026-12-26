@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "23233",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "朝日天王",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 35.219282,
+   "lon": 136.84596,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -101,6 +101,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232330008,
+   "registry": null,
+   "name_ja": "河原神社 (清須市)",
+   "name_reading": null,
+   "name_en": "Kawara Shrine, Kiyosu",
+   "kind": "shrine",
+   "municipality": "23233",
+   "address_ja": null,
+   "town_ja": "阿原宮東",
+   "town_en": null,
+   "lat": 35.212675,
+   "lon": 136.857597,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17209213"
   }
  ],
  "events": [
@@ -376,6 +393,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-03-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232330007,
+   "place": 232330008,
+   "name_ja": "河原神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/河原神社_(清須市)",
      "checked_on": "2026-12-25"
     }
    ]

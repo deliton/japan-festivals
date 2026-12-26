@@ -101,6 +101,91 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q119929646"
+  },
+  {
+   "id": 252110009,
+   "registry": null,
+   "name_ja": "旧東海道沿い",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 252110010,
+   "registry": null,
+   "name_ja": "夏見神社",
+   "name_reading": "なつみじんじゃ",
+   "name_en": "Natsumi Shrine",
+   "kind": "shrine",
+   "municipality": "25211",
+   "address_ja": null,
+   "town_ja": "夏見",
+   "town_en": "Natsumi",
+   "lat": 34.989944,
+   "lon": 136.089056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929647"
+  },
+  {
+   "id": 252110011,
+   "registry": null,
+   "name_ja": "斎神社",
+   "name_reading": "いつきじんじゃ",
+   "name_en": "Itsuki Shrine",
+   "kind": "shrine",
+   "municipality": "25211",
+   "address_ja": null,
+   "town_ja": "北山台三丁目",
+   "town_en": "Kitayamadai 3",
+   "lat": 35.025194,
+   "lon": 136.067639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852418"
+  },
+  {
+   "id": 252110012,
+   "registry": null,
+   "name_ja": "川田神社",
+   "name_reading": null,
+   "name_en": "Kawata Shrine",
+   "kind": "shrine",
+   "municipality": "25211",
+   "address_ja": null,
+   "town_ja": "北山台一丁目",
+   "town_en": "Kitayamadai 1",
+   "lat": 35.022155,
+   "lon": 136.074532,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11479033"
+  },
+  {
+   "id": 252110013,
+   "registry": null,
+   "name_ja": "常楽寺",
+   "name_reading": null,
+   "name_en": "Jōraku-ji Temple",
+   "kind": "temple",
+   "municipality": "25211",
+   "address_ja": null,
+   "town_ja": "西寺六丁目",
+   "town_en": "Nishitera 6",
+   "lat": 34.990125,
+   "lon": 136.048567,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11481425"
   }
  ],
  "events": [
@@ -483,6 +568,252 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110010,
+   "place": 252110009,
+   "name_ja": "愛宕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:7:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-23",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "konan-tourism",
+     "url": "https://www.burari-konan.jp/kanko/event/post_77/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110011,
+   "place": 252110010,
+   "name_ja": "夏見神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/夏見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110012,
+   "place": 252110011,
+   "name_ja": "斎神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/斎神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110013,
+   "place": 252110012,
+   "name_ja": "川田神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/川田神社_(湖南市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110014,
+   "place": 252110007,
+   "name_ja": "松尾神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松尾神社_(湖南市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252110015,
+   "place": 252110013,
+   "name_ja": "常楽寺 鬼ばしり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼ばしり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/常楽寺_(湖南市)",
      "checked_on": "2026-12-25"
     }
    ]

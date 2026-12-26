@@ -1,1 +1,41 @@
-[]
+[
+ {
+  "id": "13204-001",
+  "url": "https://ja.wikipedia.org/wiki/八幡大神社_(三鷹市)",
+  "source": "wikipedia",
+  "events": [
+   132040003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡大神社_(三鷹市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-002",
+  "url": "https://ja.wikipedia.org/wiki/天神社_(三鷹市)",
+  "source": "wikipedia",
+  "events": [
+   132040002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/天神社_(三鷹市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-003",
+  "url": "https://www.city.mitaka.lg.jp/c_event/120/120053.html",
+  "source": "mitaka-city",
+  "events": [
+   132040001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

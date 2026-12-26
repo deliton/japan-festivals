@@ -7,6 +7,7 @@
    292020001,
    292020002,
    292020003,
+   292020004,
    292020005,
    292020006,
    292020007,
@@ -14,8 +15,10 @@
    292020009,
    292020010,
    292020012,
+   292020013,
    292020014,
    292020015,
+   292020016,
    292020017,
    292020018,
    292020019
@@ -28,8 +31,21 @@
  },
  {
   "id": "29202-002",
+  "url": "https://www.city.yamatotakada.nara.jp/kanko/eventcalender/7134.html",
+  "source": "yamatotakada-city",
+  "events": [
+   292020016
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2023,
+  "index": "https://www.city.yamatotakada.nara.jp/kanko/eventcalender/7134.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-003",
   "url": "https://www.city.yamatotakada.nara.jp/kanko/eventcalender/index.html",
-  "source": "other",
+  "source": "yamatotakada-city",
   "events": [],
   "kind": "city_tourism",
   "dates": "none",
@@ -38,7 +54,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29202-003",
+  "id": "29202-004",
+  "url": "https://www.kinpusen.or.jp/event/3dai.html",
+  "source": "other",
+  "events": [
+   292020005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-005",
+  "url": "https://www.kinpusen.or.jp/info/2026/post-31.html",
+  "source": "other",
+  "events": [
+   292020005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-006",
+  "url": "https://www.pref.nara.jp/secure/284025/39.pdf",
+  "source": "other",
+  "events": [
+   292020005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29202-007",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
   "source": "nara-prefecture",
   "events": [
@@ -51,7 +106,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29202-004",
+  "id": "29202-008",
   "url": "https://www.pref.nara.lg.jp/n138/17610.html",
   "source": "nara-prefecture",
   "events": [

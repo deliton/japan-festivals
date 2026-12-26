@@ -25,7 +25,9 @@
   "id": "05368-003",
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
-  "events": [],
+  "events": [
+   53680001
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
@@ -41,6 +43,19 @@
   "dates": "none",
   "newest_year": 2019,
   "index": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05368-005",
+  "url": "https://www.vill.ogata.akita.jp/archive/contents-186",
+  "source": "ogata-village",
+  "events": [
+   53680001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.vill.ogata.akita.jp/archive/contents-186",
   "checked_on": "2026-12-25"
  }
 ]

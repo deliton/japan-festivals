@@ -1,6 +1,86 @@
 [
  {
   "id": "30208-001",
+  "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+  "source": "wakayama-prefecture",
+  "events": [
+   302080002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-002",
+  "url": "https://ja.wikipedia.org/wiki/大國主神社_(紀の川市)",
+  "source": "wikipedia",
+  "events": [
+   302080015,
+   302080017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大國主神社_(紀の川市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-003",
+  "url": "https://ja.wikipedia.org/wiki/春日神社_(紀の川市)",
+  "source": "wikipedia",
+  "events": [
+   302080014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/春日神社_(紀の川市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-004",
+  "url": "https://ja.wikipedia.org/wiki/粉河産土神社",
+  "source": "wikipedia",
+  "events": [
+   302080002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/粉河産土神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-005",
+  "url": "https://ja.wikipedia.org/wiki/貴志川八幡宮",
+  "source": "wikipedia",
+  "events": [
+   302080016,
+   302080018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/貴志川八幡宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-006",
+  "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/akiba.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   302080009
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/akiba.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-007",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -15,7 +95,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-002",
+  "id": "30208-008",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kinokawa.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -28,7 +108,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-003",
+  "id": "30208-009",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kinokawahitaki.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -41,7 +121,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-004",
+  "id": "30208-010",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/mihune.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -54,7 +134,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-005",
+  "id": "30208-011",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [
@@ -68,7 +148,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-006",
+  "id": "30208-012",
   "url": "https://www.city.kinokawa.lg.jp/032/2020-0520-1150-12.html",
   "source": "kinokawa-city",
   "events": [
@@ -84,7 +164,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-007",
+  "id": "30208-013",
+  "url": "https://www.kanko-kinokawa.jp/%E5%9B%9B%E5%AD%A3%E3%81%A8%E3%81%BE%E3%81%A4%E3%82%8A",
+  "source": "other",
+  "events": [
+   302080002
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.kanko-kinokawa.jp/%E5%9B%9B%E5%AD%A3%E3%81%A8%E3%81%BE%E3%81%A4%E3%82%8A",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30208-014",
   "url": "https://www.kokawadera.org/event/",
   "source": "kokawadera",
   "events": [
@@ -100,7 +193,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-008",
+  "id": "30208-015",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -113,7 +206,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-009",
+  "id": "30208-016",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -126,7 +219,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-010",
+  "id": "30208-017",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_2855.html",
   "source": "wakayama-tourism",
   "events": [
@@ -139,7 +232,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-011",
+  "id": "30208-018",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_3738.html",
   "source": "wakayama-tourism",
   "events": [
@@ -152,7 +245,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-012",
+  "id": "30208-019",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_3739.html",
   "source": "wakayama-tourism",
   "events": [
@@ -165,7 +258,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-013",
+  "id": "30208-020",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],
@@ -176,7 +269,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30208-014",
+  "id": "30208-021",
   "url": "https://www.wakayama-kanko.or.jp/events/index_6_2__7____.html",
   "source": "wakayama-tourism",
   "events": [

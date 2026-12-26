@@ -135,6 +135,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 214010012,
+   "registry": null,
+   "name_ja": "白髭神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": "東津汲",
+   "town_en": "Higashitsukumi",
+   "lat": 35.551185,
+   "lon": 136.518336,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 214010013,
+   "registry": null,
+   "name_ja": "三倉峯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": "三倉",
+   "town_en": "Mikura",
+   "lat": 35.51911,
+   "lon": 136.51248,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 214010014,
+   "registry": null,
+   "name_ja": "川上八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": "坂内川上",
+   "town_en": "Sakauchi Kawakami",
+   "lat": 35.609995,
+   "lon": 136.348134,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 214010015,
+   "registry": null,
+   "name_ja": "花長下神社",
+   "name_reading": "はなながしもじんじゃ",
+   "name_en": "Hananagashimo Shrine",
+   "kind": "shrine",
+   "municipality": "21401",
+   "address_ja": null,
+   "town_ja": "谷汲名礼",
+   "town_en": "Tanigumi Nare",
+   "lat": 35.513885,
+   "lon": 136.594845,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11615718"
   }
  ],
  "events": [
@@ -252,6 +320,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -368,6 +441,88 @@
    ]
   },
   {
+   "id": 214010005,
+   "place": 214010012,
+   "name_ja": "東津汲鎌倉踊",
+   "name_reading": "ひがしつぐみかまくらおどり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6777.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010006,
+   "place": 214010013,
+   "name_ja": "三倉の太鼓踊",
+   "name_reading": "みくらのたいこおどり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6779.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 214010007,
    "place": 214010007,
    "name_ja": "下ヶ流の燈籠まつり",
@@ -404,6 +559,47 @@
     {
      "source": "gifu-prefecture",
      "url": "https://www.pref.gifu.lg.jp/page/6780.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010008,
+   "place": 214010014,
+   "name_ja": "川上ほうろ踊り",
+   "name_reading": "かわかみほうろおどり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "NEAR:9:23:5:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/15822.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -598,6 +794,47 @@
     {
      "source": "ibigawa-town",
      "url": "https://www.town.ibigawa.lg.jp/site/kankou/2431.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214010014,
+   "place": 214010015,
+   "name_ja": "花長下神社・花長上神社 祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "・花長上神社 祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-07",
+     "end": "2027-09-07",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花長下神社",
      "checked_on": "2026-12-25"
     }
    ]

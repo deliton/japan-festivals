@@ -154,6 +154,23 @@
    "wikidata": null
   },
   {
+   "id": 332110012,
+   "registry": null,
+   "name_ja": "寒河八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33211",
+   "address_ja": null,
+   "town_ja": "日生町寒河",
+   "town_en": "Hinasecho Sogo",
+   "lat": 34.744779,
+   "lon": 134.29341,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 332110013,
    "registry": null,
    "name_ja": "春日神社",
@@ -309,16 +326,16 @@
   {
    "id": 332110022,
    "registry": null,
-   "name_ja": "神根神社",
+   "name_ja": "日生（日生湾）",
    "name_reading": null,
    "name_en": null,
-   "kind": "shrine",
+   "kind": "venue",
    "municipality": "33211",
    "address_ja": null,
-   "town_ja": "吉永町神根本",
-   "town_en": "Yoshinagacho Konehon",
-   "lat": 34.84654,
-   "lon": 134.23503,
+   "town_ja": "日生町日生",
+   "town_en": "Hinasecho Hinase",
+   "lat": 34.734865,
+   "lon": 134.275084,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -603,6 +620,52 @@
    ]
   },
   {
+   "id": 332110008,
+   "place": 332110022,
+   "name_ja": "源平放水合戦",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_5_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332110009,
    "place": 332110009,
    "name_ja": "ひなせランタン夜市",
@@ -713,6 +776,88 @@
     {
      "year": 2027,
      "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bizen-city",
+     "url": "https://www.city.bizen.okayama.jp/site/bizen/670.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332110012,
+   "place": 332110012,
+   "name_ja": "寒河八幡宮 浦安の舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "浦安の舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bizen-city",
+     "url": "https://www.city.bizen.okayama.jp/site/bizen/670.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332110013,
+   "place": 332110013,
+   "name_ja": "日生 春日神社の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
      "end": "2027-10-17",
      "month": 10,
      "state": "expected",
@@ -1130,6 +1275,47 @@
      "start": "2027-07-19",
      "end": "2027-07-19",
      "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332110024,
+   "place": 332110022,
+   "name_ja": "神根神社 厄神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

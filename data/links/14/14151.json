@@ -1,6 +1,45 @@
 [
  {
   "id": "14151-001",
+  "url": "https://ja.wikipedia.org/wiki/さがみ湖湖上祭花火大会",
+  "source": "wikipedia",
+  "events": [
+   141510010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/さがみ湖湖上祭花火大会",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14151-002",
+  "url": "https://ja.wikipedia.org/wiki/橋本七夕まつり",
+  "source": "wikipedia",
+  "events": [
+   141510022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/橋本七夕まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14151-003",
+  "url": "https://ja.wikipedia.org/wiki/神明大神宮_(相模原市)",
+  "source": "wikipedia",
+  "events": [
+   141510023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神明大神宮_(相模原市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14151-004",
   "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
   "source": "kanagawa-tourism",
   "events": [
@@ -13,7 +52,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-002",
+  "id": "14151-005",
   "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
   "source": "kanagawa-tourism",
   "events": [
@@ -26,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-003",
+  "id": "14151-006",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -37,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-004",
+  "id": "14151-007",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -55,7 +94,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-005",
+  "id": "14151-008",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -66,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-006",
+  "id": "14151-009",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -79,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-007",
+  "id": "14151-010",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -92,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-008",
+  "id": "14151-011",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -110,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-009",
+  "id": "14151-012",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -121,7 +160,27 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-010",
+  "id": "14151-013",
+  "url": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
+  "source": "sagamihara-city",
+  "events": [
+   141510013,
+   141510014,
+   141510015,
+   141510017,
+   141510019,
+   141510027,
+   141510028,
+   141510029
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://midori.city.sagamihara.kanagawa.jp/event-calender/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14151-014",
   "url": "https://www.e-sagamihara.com/season/",
   "source": "sagamihara-tourism",
   "events": [
@@ -140,16 +199,19 @@
    141510018,
    141510019,
    141510020,
-   141510021
+   141510021,
+   141510024,
+   141510025,
+   141510026
   ],
   "kind": "tourism_association",
   "dates": "both",
-  "newest_year": 2026,
+  "newest_year": 2027,
   "index": "https://www.e-sagamihara.com/season/",
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-011",
+  "id": "14151-015",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -164,7 +226,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14151-012",
+  "id": "14151-016",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p520285.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -176,6 +238,17 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p520285.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14151-017",
+  "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
+  "source": "kanagawa-prefecture",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
   "checked_on": "2026-12-25"
  }
 ]

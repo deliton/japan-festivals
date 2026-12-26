@@ -33,6 +33,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212160003,
+   "registry": null,
+   "name_ja": "天神神社",
+   "name_reading": null,
+   "name_en": "Tenjin Shrine (Mizuhoshi City)",
+   "kind": "shrine",
+   "municipality": "21216",
+   "address_ja": null,
+   "town_ja": "居倉",
+   "town_en": "Ikura",
+   "lat": 35.422444,
+   "lon": 136.643722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11443289"
   }
  ],
  "events": [
@@ -114,6 +131,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/汽車まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212160003,
+   "place": 212160003,
+   "name_ja": "天神神社（居倉） 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-11",
+     "end": "2027-03-11",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天神神社_(瑞穂市)",
      "checked_on": "2026-12-25"
     }
    ]

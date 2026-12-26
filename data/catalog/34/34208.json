@@ -1,6 +1,40 @@
 {
  "places": [
   {
+   "id": 342080003,
+   "registry": null,
+   "name_ja": "上下の白壁の町並み",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342080004,
+   "registry": null,
+   "name_ja": "出口通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": "出口町",
+   "town_en": "Deguchicho",
+   "lat": 34.586572,
+   "lon": 133.225454,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 342080005,
    "registry": null,
    "name_ja": "十輪院",
@@ -33,9 +67,312 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342080007,
+   "registry": null,
+   "name_ja": "安楽寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342080008,
+   "registry": null,
+   "name_ja": "出口川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342080009,
+   "registry": null,
+   "name_ja": "神宮寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342080010,
+   "registry": null,
+   "name_ja": "須佐神社（小童）",
+   "name_reading": "すさじんじゃ",
+   "name_en": "Susa-jinja (Miyoshi, Hiroshima)",
+   "kind": "shrine",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.687872,
+   "lon": 133.070783,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142888793"
+  },
+  {
+   "id": 342080011,
+   "registry": null,
+   "name_ja": "府中市街一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": "府中町",
+   "town_en": "Fuchucho",
+   "lat": 34.577183,
+   "lon": 133.232682,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342080012,
+   "registry": null,
+   "name_ja": "甘南備神社",
+   "name_reading": "かんなびじんじゃ",
+   "name_en": "Kannabi Shrine (Fuchu city, Hiroshima)",
+   "kind": "shrine",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": "出口町",
+   "town_en": "Deguchicho",
+   "lat": 34.582625,
+   "lon": 133.223484,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q104660635"
+  },
+  {
+   "id": 342080013,
+   "registry": null,
+   "name_ja": "府中八幡神社",
+   "name_reading": null,
+   "name_en": "Fuchu-Hachiman-jinja",
+   "kind": "shrine",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": "出口町",
+   "town_en": "Deguchicho",
+   "lat": 34.584929,
+   "lon": 133.232618,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142891093"
   }
  ],
  "events": [
+  {
+   "id": 342080001,
+   "place": 342080010,
+   "name_ja": "矢野の神儀",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%BD%90%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E6%AC%A1%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080003,
+   "place": 342080011,
+   "name_ja": "備後国府まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ufaqs/ufaq-436/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1067/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080004,
+   "place": 342080003,
+   "name_ja": "天領上下ひなまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1050/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080005,
+   "place": 342080004,
+   "name_ja": "出口通りひなまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ひなまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1049/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 342080006,
    "place": 342080005,
@@ -124,6 +461,272 @@
     {
      "source": "fuchu-tourism-hiroshima",
      "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080009,
+   "place": 342080003,
+   "name_ja": "天領じょうげ 端午の節句まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1078/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080010,
+   "place": 342080007,
+   "name_ja": "安楽寺さつき祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さつき祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1076/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080011,
+   "place": 342080008,
+   "name_ja": "ほたる祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1073/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080012,
+   "place": 342080009,
+   "name_ja": "神宮寺あじさい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "あじさい祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1072/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080013,
+   "place": 342080012,
+   "name_ja": "甘南備神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%94%98%E5%8D%97%E5%82%99%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%9C%E4%B8%AD%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080014,
+   "place": 342080013,
+   "name_ja": "府中八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E7%9C%8C)",
      "checked_on": "2026-12-25"
     }
    ]

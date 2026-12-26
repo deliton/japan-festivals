@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 364050003,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": "やさかじんじゃ",
+   "name_en": "Yasaka Shrine",
+   "kind": "shrine",
+   "municipality": "36405",
+   "address_ja": null,
+   "town_ja": "引野",
+   "town_en": "Hikino",
+   "lat": 34.130361,
+   "lon": 134.397583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q131431787"
+  },
+  {
+   "id": 364050004,
+   "registry": null,
+   "name_ja": "葦稲葉神社",
+   "name_reading": "あしいなばじんじゃ",
+   "name_en": "Ashiinaba Shrine",
+   "kind": "shrine",
+   "municipality": "36405",
+   "address_ja": null,
+   "town_ja": "西分",
+   "town_en": "Nishibun",
+   "lat": 34.130276,
+   "lon": 134.412463,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11621139"
   }
  ],
  "events": [
@@ -73,6 +107,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1858",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大山寺_(徳島県上板町)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -155,6 +194,88 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/2001",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364050004,
+   "place": 364050003,
+   "name_ja": "八坂神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-28",
+     "end": "2027-10-28",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八坂神社_(徳島県上板町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364050005,
+   "place": 364050004,
+   "name_ja": "葦稲葉神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-22",
+     "end": "2027-10-22",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/葦稲葉神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,30 @@
 [
  {
   "id": "30344-001",
+  "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+  "source": "wakayama-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30344-002",
+  "url": "https://ja.wikipedia.org/wiki/明王院_(和歌山県高野町)",
+  "source": "wikipedia",
+  "events": [
+   303440013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/明王院_(和歌山県高野町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30344-003",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/huki.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -13,7 +37,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-002",
+  "id": "30344-004",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -27,7 +51,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-003",
+  "id": "30344-005",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kasahoko.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -40,7 +64,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-004",
+  "id": "30344-006",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [
@@ -53,7 +77,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-005",
+  "id": "30344-007",
   "url": "https://www.koya.org/event/",
   "source": "koya-tourism",
   "events": [
@@ -61,6 +85,7 @@
    303440004,
    303440005,
    303440006,
+   303440007,
    303440008,
    303440009,
    303440010,
@@ -74,7 +99,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-006",
+  "id": "30344-008",
+  "url": "https://www.koyasan.or.jp/sp/kongobuji/event.html/kyusho/",
+  "source": "other",
+  "events": [
+   303440007
+  ],
+  "kind": "temple",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.koyasan.or.jp/sp/kongobuji/event.html/kyusho/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30344-009",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/000200/gyouji/calendar/2025/202503.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   303440005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30344-010",
   "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent04.html",
   "source": "wakayama-prefecture",
   "events": [],
@@ -85,7 +136,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-007",
+  "id": "30344-011",
   "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent08.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -98,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-008",
+  "id": "30344-012",
   "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent11.html",
   "source": "wakayama-prefecture",
   "events": [],
@@ -109,7 +160,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-009",
+  "id": "30344-013",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [],
@@ -120,7 +171,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-010",
+  "id": "30344-014",
+  "url": "https://www.town.koya.wakayama.jp/sangyo/event/21836.html",
+  "source": "koya-town",
+  "events": [
+   303440014
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.town.koya.wakayama.jp/sangyo/event/21836.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30344-015",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],
@@ -131,7 +195,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30344-011",
+  "id": "30344-016",
   "url": "https://www.wakayama-kanko.or.jp/spots/EV250/",
   "source": "wakayama-tourism",
   "events": [

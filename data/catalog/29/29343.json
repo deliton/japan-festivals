@@ -78,6 +78,47 @@
    ]
   },
   {
+   "id": 293430002,
+   "place": 293430001,
+   "name_ja": "龍田大社 節分祭・御火焚祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭・御火焚祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatsuta-taisha",
+     "url": "https://tatsutataisha.jp/gyouji.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 293430003,
    "place": 293430001,
    "name_ja": "龍田大社 例大祭（瀧祭・放魚祭）",
@@ -124,6 +165,108 @@
    ]
   },
   {
+   "id": 293430004,
+   "place": 293430001,
+   "name_ja": "風鎮大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatsuta-taisha",
+     "url": "https://tatsutataisha.jp/gyouji.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sango-town",
+     "url": "https://www.town.sango.nara.jp/site/kanko/1128.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/龍田大社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293430005,
+   "place": 293430001,
+   "name_ja": "龍田大社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "WD:10:3:6:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sango-town",
+     "url": "https://www.town.sango.nara.jp/site/kanko/1269.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tatsuta-taisha",
+     "url": "https://tatsutataisha.jp/gyouji.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/龍田大社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 293430006,
    "place": 293430002,
    "name_ja": "大和川フェスティバル",
@@ -139,17 +282,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:8",
+   "rule": "F:8:23:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -160,6 +303,11 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
      "checked_on": "2026-12-25"
     }
    ]

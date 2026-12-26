@@ -1,0 +1,379 @@
+{
+ "places": [
+  {
+   "id": 112210002,
+   "registry": null,
+   "name_ja": "まつばら綾瀬川公園・草加松原遊歩道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112210003,
+   "registry": null,
+   "name_ja": "草加駅西口周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112210004,
+   "registry": null,
+   "name_ja": "そうか公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11221",
+   "address_ja": null,
+   "town_ja": "柿木町",
+   "town_en": "Kakinokicho",
+   "lat": 35.862083,
+   "lon": 139.827444,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11270262"
+  },
+  {
+   "id": 112210005,
+   "registry": null,
+   "name_ja": "旧日光街道（草加宿）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112210006,
+   "registry": null,
+   "name_ja": "草加宿の旧町（草加駅東口周辺の8つの寺社）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 112210001,
+   "place": 112210002,
+   "name_ja": "草加ふささら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-31",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1401/020/010/010/PAGE000000000000084817.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112210002,
+   "place": 112210003,
+   "name_ja": "草加よさこいサンバフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1401/020/010/010/PAGE000000000000084856.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112210003,
+   "place": 112210004,
+   "name_ja": "草加市民納涼大花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1401/020/010/010/PAGE000000000000084681.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112210004,
+   "place": 112210005,
+   "name_ja": "草加宿場まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-07",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1401/020/010/010/PAGE000000000000084575.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112210006,
+   "place": 112210006,
+   "name_ja": "草加宿七福神めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1410/010/040/060/PAGE000000000000085378.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

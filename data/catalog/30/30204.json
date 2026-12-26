@@ -39,17 +39,17 @@
    "registry": null,
    "name_ja": "須佐神社",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Susa Shrine",
    "kind": "shrine",
    "municipality": "30204",
    "address_ja": null,
    "town_ja": "千田",
    "town_en": "Chida",
-   "lat": 34.065398,
-   "lon": 135.147608,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "lat": 34.064976,
+   "lon": 135.141519,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11664501"
   },
   {
    "id": 302040005,
@@ -77,8 +77,8 @@
    "kind": "shrine",
    "municipality": "30204",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "宮原町道",
+   "town_en": "Miyaharacho Do",
    "lat": 34.084678,
    "lon": 135.177656,
    "precision": "point",
@@ -101,6 +101,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 302040008,
+   "registry": null,
+   "name_ja": "新鮮市場 浜のうたせ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": "宮崎町",
+   "town_en": "Miyazakicho",
+   "lat": 34.075218,
+   "lon": 135.105893,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302040009,
+   "registry": null,
+   "name_ja": "立神社",
+   "name_reading": "たてじんじゃ",
+   "name_en": "Tate Shrine",
+   "kind": "shrine",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": "野",
+   "town_en": "No",
+   "lat": 34.076917,
+   "lon": 135.131667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11598112"
   }
  ],
  "events": [
@@ -234,6 +268,11 @@
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_3166.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/得生寺_(有田市)",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -284,6 +323,57 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/須佐神社_(有田市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040004,
+   "place": 302040008,
+   "name_ja": "たっちょ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_6_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3957.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -468,6 +558,129 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/ebisu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040009,
+   "place": 302040003,
+   "name_ja": "須佐神社 粥占神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "粥占神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/須佐神社_(有田市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040010,
+   "place": 302040003,
+   "name_ja": "須佐神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:13:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/須佐神社_(有田市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040011,
+   "place": 302040009,
+   "name_ja": "立神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/立神社_(有田市)",
      "checked_on": "2026-12-25"
     }
    ]

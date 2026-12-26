@@ -1,6 +1,19 @@
 [
  {
   "id": "36201-001",
+  "url": "http://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/text/2025/1015.html",
+  "source": "tokushima-city",
+  "events": [
+   362010005
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-002",
   "url": "https://ja.wikipedia.org/wiki/えびす祭り_(徳島市)",
   "source": "wikipedia",
   "events": [
@@ -13,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-002",
+  "id": "36201-003",
   "url": "https://ja.wikipedia.org/wiki/はな・はる・フェスタ",
   "source": "wikipedia",
   "events": [
@@ -26,7 +39,196 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-003",
+  "id": "36201-004",
+  "url": "https://ja.wikipedia.org/wiki/一宮神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010028
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/一宮神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-005",
+  "url": "https://ja.wikipedia.org/wiki/三島神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010031,
+   362010032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三島神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-006",
+  "url": "https://ja.wikipedia.org/wiki/事代主神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/事代主神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-007",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010044,
+   362010045
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-008",
+  "url": "https://ja.wikipedia.org/wiki/勝占神社",
+  "source": "wikipedia",
+  "events": [
+   362010039,
+   362010040
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/勝占神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-009",
+  "url": "https://ja.wikipedia.org/wiki/吉野川フェスティバル",
+  "source": "wikipedia",
+  "events": [
+   362010010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/吉野川フェスティバル",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-010",
+  "url": "https://ja.wikipedia.org/wiki/四所神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010033,
+   362010034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/四所神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-011",
+  "url": "https://ja.wikipedia.org/wiki/大麻比古神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大麻比古神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-012",
+  "url": "https://ja.wikipedia.org/wiki/天佐自能和氣神社",
+  "source": "wikipedia",
+  "events": [
+   362010020
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/天佐自能和氣神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-013",
+  "url": "https://ja.wikipedia.org/wiki/宅宮神社",
+  "source": "wikipedia",
+  "events": [
+   362010029,
+   362010030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宅宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-014",
+  "url": "https://ja.wikipedia.org/wiki/宇母理比古神社",
+  "source": "wikipedia",
+  "events": [
+   362010025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宇母理比古神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-015",
+  "url": "https://ja.wikipedia.org/wiki/山方比古神社",
+  "source": "wikipedia",
+  "events": [
+   362010026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/山方比古神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-016",
+  "url": "https://ja.wikipedia.org/wiki/建治寺",
+  "source": "wikipedia",
+  "events": [
+   362010048,
+   362010049,
+   362010050
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/建治寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-017",
+  "url": "https://ja.wikipedia.org/wiki/徳島ひょうたん島水都祭",
+  "source": "wikipedia",
+  "events": [
+   362010011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/徳島ひょうたん島水都祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-018",
   "url": "https://ja.wikipedia.org/wiki/徳島市阿波おどり",
   "source": "wikipedia",
   "events": [
@@ -39,7 +241,140 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-004",
+  "id": "36201-019",
+  "url": "https://ja.wikipedia.org/wiki/徳島縣護國神社",
+  "source": "wikipedia",
+  "events": [
+   362010041,
+   362010042
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/徳島縣護國神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-020",
+  "url": "https://ja.wikipedia.org/wiki/忌部神社",
+  "source": "wikipedia",
+  "events": [
+   362010024,
+   362010038
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/忌部神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-021",
+  "url": "https://ja.wikipedia.org/wiki/春日神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010036,
+   362010037
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/春日神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-022",
+  "url": "https://ja.wikipedia.org/wiki/森神社",
+  "source": "wikipedia",
+  "events": [
+   362010023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/森神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-023",
+  "url": "https://ja.wikipedia.org/wiki/椎宮八幡神社",
+  "source": "wikipedia",
+  "events": [
+   362010043
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/椎宮八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-024",
+  "url": "https://ja.wikipedia.org/wiki/滝薬師",
+  "source": "wikipedia",
+  "events": [
+   362010047
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/滝薬師",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-025",
+  "url": "https://ja.wikipedia.org/wiki/諏訪神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/諏訪神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-026",
+  "url": "https://ja.wikipedia.org/wiki/金刀比羅神社_(徳島市)",
+  "source": "wikipedia",
+  "events": [
+   362010021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金刀比羅神社_(徳島市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-027",
+  "url": "https://ja.wikipedia.org/wiki/阿波の狸まつり",
+  "source": "wikipedia",
+  "events": [
+   362010004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/阿波の狸まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-028",
+  "url": "https://ja.wikipedia.org/wiki/雨降神社",
+  "source": "wikipedia",
+  "events": [
+   362010046
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/雨降神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-029",
   "url": "https://tokushima-kayaku.com/category2/entry7.html",
   "source": "tokushima-explosives",
   "events": [
@@ -53,7 +388,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-005",
+  "id": "36201-030",
   "url": "https://www.awanavi.jp/archives/event/1706",
   "source": "awa-navi",
   "events": [
@@ -66,7 +401,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-006",
+  "id": "36201-031",
   "url": "https://www.awanavi.jp/archives/event/1712",
   "source": "awa-navi",
   "events": [
@@ -79,7 +414,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-007",
+  "id": "36201-032",
   "url": "https://www.awanavi.jp/archives/event/1731",
   "source": "awa-navi",
   "events": [
@@ -92,7 +427,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-008",
+  "id": "36201-033",
   "url": "https://www.awanavi.jp/archives/event/1815",
   "source": "awa-navi",
   "events": [
@@ -105,7 +440,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-009",
+  "id": "36201-034",
   "url": "https://www.awanavi.jp/archives/event/1816",
   "source": "awa-navi",
   "events": [
@@ -118,7 +453,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-010",
+  "id": "36201-035",
   "url": "https://www.awanavi.jp/archives/event/1851",
   "source": "awa-navi",
   "events": [
@@ -131,7 +466,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-011",
+  "id": "36201-036",
   "url": "https://www.awanavi.jp/archives/event/1856",
   "source": "awa-navi",
   "events": [
@@ -144,7 +479,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-012",
+  "id": "36201-037",
   "url": "https://www.awanavi.jp/archives/event/18983",
   "source": "awa-navi",
   "events": [
@@ -157,7 +492,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-013",
+  "id": "36201-038",
   "url": "https://www.awanavi.jp/archives/event/63990",
   "source": "awa-navi",
   "events": [
@@ -170,7 +505,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-014",
+  "id": "36201-039",
   "url": "https://www.awanavi.jp/archives/event/64164",
   "source": "awa-navi",
   "events": [
@@ -183,7 +518,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-015",
+  "id": "36201-040",
   "url": "https://www.awanavi.jp/archives/event/64970",
   "source": "awa-navi",
   "events": [
@@ -196,7 +531,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-016",
+  "id": "36201-041",
   "url": "https://www.awanavi.jp/archives/event/65038",
   "source": "awa-navi",
   "events": [
@@ -209,7 +544,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-017",
+  "id": "36201-042",
   "url": "https://www.awanavi.jp/archives/event/65229",
   "source": "awa-navi",
   "events": [
@@ -222,7 +557,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-018",
+  "id": "36201-043",
   "url": "https://www.awanavi.jp/archives/event/71862",
   "source": "awa-navi",
   "events": [
@@ -235,7 +570,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-019",
+  "id": "36201-044",
   "url": "https://www.awanavi.jp/archives/event/72944",
   "source": "awa-navi",
   "events": [
@@ -248,7 +583,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-020",
+  "id": "36201-045",
   "url": "https://www.awanavi.jp/archives/event/74803",
   "source": "awa-navi",
   "events": [
@@ -261,7 +596,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-021",
+  "id": "36201-046",
   "url": "https://www.awanavi.jp/event/page/18",
   "source": "awa-navi",
   "events": [],
@@ -272,10 +607,145 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-022",
+  "id": "36201-047",
+  "url": "https://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/text/2025/0701.html",
+  "source": "tokushima-city",
+  "events": [
+   362010011
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-048",
+  "url": "https://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/text/2025/0801.html",
+  "source": "tokushima-city",
+  "events": [
+   362010008,
+   362010017
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-049",
+  "url": "https://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/text/2025/1001.html",
+  "source": "tokushima-city",
+  "events": [],
+  "kind": "city_policy",
+  "dates": "none",
+  "newest_year": 2025,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-050",
+  "url": "https://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/text/2025/1101.html",
+  "source": "tokushima-city",
+  "events": [
+   362010003
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-051",
+  "url": "https://www.city.tokushima.tokushima.jp/shisei/mayor/mayor_diary/2024/7gatsunosityou.html",
+  "source": "tokushima-city",
+  "events": [
+   362010010
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/mayor/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-052",
+  "url": "https://www.city.tokushima.tokushima.jp/shisei/mayor/mayor_diary/2024/8gatsuikounosityou.html",
+  "source": "tokushima-city",
+  "events": [],
+  "kind": "city_policy",
+  "dates": "none",
+  "newest_year": 2024,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-053",
+  "url": "https://www.city.tokushima.tokushima.jp/smph/kankou/bunkazai/inugai-joruri.html",
+  "source": "tokushima-city",
+  "events": [
+   362010005
+  ],
+  "kind": "city_culture",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/kankou/bunkazai/inugai-joruri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-054",
+  "url": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "source": "tokushima-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-055",
+  "url": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/text/2025/0401.html",
+  "source": "tokushima-city",
+  "events": [
+   362010012
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/saishin.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-056",
+  "url": "https://www.city.tokushima.tokushima.jp/smph/shisei/mayor/index.html",
+  "source": "tokushima-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tokushima.tokushima.jp/smph/shisei/mayor/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-057",
+  "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
+  "source": "tokushima-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-058",
   "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00033756/",
   "source": "tokushima-prefecture",
   "events": [
+   362010017,
    362010018
   ],
   "kind": "city_culture",
@@ -285,10 +755,24 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-023",
+  "id": "36201-059",
+  "url": "https://www.pref.tokushima.lg.jp/file/attachment/1020721.pdf",
+  "source": "tokushima-prefecture",
+  "events": [
+   362010004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36201-060",
   "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
   "source": "tokushima-prefecture",
   "events": [
+   362010017,
    362010018
   ],
   "kind": "city_culture",
@@ -298,7 +782,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36201-024",
+  "id": "36201-061",
   "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/kanko/7318566",
   "source": "tokushima-prefecture",
   "events": [

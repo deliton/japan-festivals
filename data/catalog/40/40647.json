@@ -101,9 +101,225 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 406470009,
+   "registry": null,
+   "name_ja": "清池神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字下香楽",
+   "town_en": null,
+   "lat": 33.640381,
+   "lon": 131.006606,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470010,
+   "registry": null,
+   "name_ja": "葛城神社妙見宮",
+   "name_reading": "かつらぎじんじゃ",
+   "name_en": "Katsuragi Shrine",
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字奈古",
+   "town_en": null,
+   "lat": 33.631139,
+   "lon": 131.030417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620917"
+  },
+  {
+   "id": 406470011,
+   "registry": null,
+   "name_ja": "金富神社",
+   "name_reading": "きんとみじんじゃ",
+   "name_en": "Kintomi Shrine",
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字湊",
+   "town_en": null,
+   "lat": 33.650833,
+   "lon": 131.066944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11646920"
+  },
+  {
+   "id": 406470012,
+   "registry": null,
+   "name_ja": "小原正八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字小原",
+   "town_en": null,
+   "lat": 33.630812,
+   "lon": 131.052332,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470013,
+   "registry": null,
+   "name_ja": "赤幡八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字赤幡",
+   "town_en": null,
+   "lat": 33.655445,
+   "lon": 131.017801,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470014,
+   "registry": null,
+   "name_ja": "山霊神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字寒田",
+   "town_en": null,
+   "lat": 33.541058,
+   "lon": 130.987615,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470015,
+   "registry": null,
+   "name_ja": "築上町交流促進センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字本庄",
+   "town_en": null,
+   "lat": 33.585809,
+   "lon": 130.975485,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470016,
+   "registry": null,
+   "name_ja": "西八田公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字西八田",
+   "town_en": null,
+   "lat": 33.681623,
+   "lon": 131.047013,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470017,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字越路",
+   "town_en": null,
+   "lat": 33.654332,
+   "lon": 131.041546,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 406470018,
+   "registry": null,
+   "name_ja": "松丸集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40647",
+   "address_ja": null,
+   "town_ja": "大字松丸",
+   "town_en": null,
+   "lat": 33.628052,
+   "lon": 130.987959,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 406470001,
+   "place": 406470009,
+   "name_ja": "円座餅搗行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:12:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/10402",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 406470002,
    "place": 406470002,
@@ -120,10 +336,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": null,
+   "rule": "F:4:29",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -137,10 +353,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -156,6 +372,11 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -176,10 +397,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": null,
+   "rule": "F:5:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -193,10 +414,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -212,6 +433,11 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -232,10 +458,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": null,
+   "rule": "F:5:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -249,10 +475,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -268,6 +494,11 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -288,10 +519,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": "M:5",
+   "rule": "F:5:4:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -305,10 +536,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -324,6 +555,11 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -385,11 +621,312 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470009,
+   "place": 406470010,
+   "name_ja": "葛城神社妙見宮 春季神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E5%9F%8E%E7%A5%9E%E7%A4%BE%E5%A6%99%E8%A6%8B%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470010,
+   "place": 406470010,
+   "name_ja": "葛城神社妙見宮 秋季祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E5%9F%8E%E7%A5%9E%E7%A4%BE%E5%A6%99%E8%A6%8B%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470011,
+   "place": 406470011,
+   "name_ja": "金富神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-17",
+     "end": "2027-05-18",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AF%8C%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470012,
+   "place": 406470012,
+   "name_ja": "小原正八幡神社 秋神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "NS:10:9",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2024_kagura_sukejyu-ru.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2025_kagura_sukejyu-ru_akiikou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_hounokagurakagura_sukejyu-ru_2aki.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470013,
+   "place": 406470013,
+   "name_ja": "赤幡八幡神社 くんち祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "くんち祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-08",
+     "end": "2026-10-08",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2024_kagura_sukejyu-ru.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2025_kagura_sukejyu-ru_akiikou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_hounokagurakagura_sukejyu-ru_2aki.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470014,
+   "place": 406470014,
+   "name_ja": "山霊神社 くんち祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "くんち祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
    "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": null,
@@ -404,8 +941,314 @@
    "past": [],
    "sources": [
     {
-     "source": "kitakyushu-area",
-     "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2024_kagura_sukejyu-ru.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2025_kagura_sukejyu-ru_akiikou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_hounokagurakagura_sukejyu-ru_2aki.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470015,
+   "place": 406470011,
+   "name_ja": "金富神社 元旦祭の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "元旦祭の神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-01",
+     "end": "2026-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2025_kagura_sukejyu-ru_akiikou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_hounokagurakagura_sukejyu-ru_2aki.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2024_kagura_sukejyu-ru.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470016,
+   "place": 406470013,
+   "name_ja": "赤幡八幡神社 新年祭の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新年祭の神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-01",
+     "end": "2026-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2025_kagura_sukejyu-ru_akiikou.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_hounokagurakagura_sukejyu-ru_2aki.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/2024_kagura_sukejyu-ru.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470017,
+   "place": 406470015,
+   "name_ja": "櫟原 春の神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470018,
+   "place": 406470016,
+   "name_ja": "八津田地区 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470019,
+   "place": 406470017,
+   "name_ja": "越路地区 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406470020,
+   "place": 406470018,
+   "name_ja": "松丸 神幸祭（伝法寺岩戸楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-04",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyako-town",
+     "url": "https://www.town.miyako.lg.jp/gyouseikeiei/seisaku/kagura/documents/R8_honokagura_spring2.pdf",
      "checked_on": "2026-12-25"
     }
    ]

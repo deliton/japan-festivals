@@ -231,6 +231,51 @@
  },
  {
   "id": "23562-018",
+  "url": "https://ja.wikipedia.org/wiki/槻神社",
+  "source": "wikipedia",
+  "events": [
+   235620020
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/槻神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23562-019",
+  "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+  "source": "wikipedia",
+  "events": [
+   235620004,
+   235620006,
+   235620007,
+   235620009,
+   235620010,
+   235620011,
+   235620012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23562-020",
+  "url": "https://ja.wikipedia.org/wiki/諏訪南宮神社",
+  "source": "wikipedia",
+  "events": [
+   235620001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/諏訪南宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23562-021",
   "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
   "source": "aichi-prefecture",
   "events": [
@@ -244,7 +289,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23562-019",
+  "id": "23562-022",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -255,6 +300,40 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23562-023",
+  "url": "https://www.town.toei.aichi.jp/3633.htm",
+  "source": "toei-town",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.toei.aichi.jp/3633.htm",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23562-024",
+  "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+  "source": "toei-town",
+  "events": [
+   235620004,
+   235620005,
+   235620006,
+   235620007,
+   235620008,
+   235620009,
+   235620010,
+   235620011,
+   235620012,
+   235620013,
+   235620014
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.town.toei.aichi.jp/3633.htm",
   "checked_on": "2026-12-25"
  }
 ]

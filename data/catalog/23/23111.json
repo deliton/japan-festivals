@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 231110003,
+   "registry": null,
+   "name_ja": "築地神社",
+   "name_reading": "つきじじんじゃ",
+   "name_en": "Tsukiji Shrine",
+   "kind": "shrine",
+   "municipality": "23111",
+   "address_ja": null,
+   "town_ja": "千鳥一丁目",
+   "town_en": "Chidori 1",
+   "lat": 35.0969,
+   "lon": 136.886,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q7850069"
   }
  ],
  "events": [
@@ -23,7 +40,7 @@
    "id": 231110002,
    "place": 231110002,
    "name_ja": "海の日名古屋みなと祭",
-   "name_reading": null,
+   "name_reading": "うみのひなごやみなとまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -35,27 +52,38 @@
    "category": "community",
    "scale": "national",
    "motif": "sea_procession",
-   "rule": "M:7",
+   "rule": "MON:7:3",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
      "month": 7,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2016,
+     "day": "2016-07-18",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1014028/1014045/1014053.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/海の日名古屋みなと祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -97,6 +125,129 @@
     {
      "source": "nagoya-tourism",
      "url": "https://www.nagoya-info.jp/event/detail/105/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231110004,
+   "place": 231110003,
+   "name_ja": "築地神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/築地神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231110005,
+   "place": 231110003,
+   "name_ja": "築地神社 わくぐり神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "わくぐり神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:30:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-30",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/築地神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231110006,
+   "place": 231110003,
+   "name_ja": "築地神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/築地神社",
      "checked_on": "2026-12-25"
     }
    ]

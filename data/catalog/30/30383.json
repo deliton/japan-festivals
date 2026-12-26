@@ -39,17 +39,17 @@
    "registry": null,
    "name_ja": "興国寺",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Kōkoku-ji Temple",
    "kind": "temple",
    "municipality": "30383",
    "address_ja": null,
    "town_ja": "大字門前",
    "town_en": null,
-   "lat": 33.97358,
-   "lon": 135.126228,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "lat": 33.977028,
+   "lon": 135.12525,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11613364"
   }
  ],
  "events": [
@@ -100,6 +100,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/yura.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/由良祭",
      "checked_on": "2026-12-25"
     }
    ]

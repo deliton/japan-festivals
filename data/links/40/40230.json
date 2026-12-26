@@ -1,13 +1,95 @@
 [
  {
   "id": "40230-001",
+  "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%95%99%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   402300024,
+   402300025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%95%99%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-002",
+  "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E7%9F%B3%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   402300029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E7%9F%B3%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-003",
+  "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE_%28%E7%B3%B8%E5%B3%B6%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   402300028
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E7%A5%9E%E7%A4%BE_%28%E7%B3%B8%E5%B3%B6%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-004",
+  "url": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E7%A5%9E%E7%A4%BE_%28%E7%B3%B8%E5%B3%B6%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   402300027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E7%A5%9E%E7%A4%BE_%28%E7%B3%B8%E5%B3%B6%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-005",
+  "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A5%96%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   402300003,
+   402300026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A5%96%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-006",
+  "url": "https://kanko-itoshima.jp/event/maebaruyamakasa2024",
+  "source": "itoshima-tourism",
+  "events": [
+   402300014
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-007",
   "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
   "source": "itoshima-tourism",
   "events": [
    402300001,
    402300002,
+   402300003,
    402300007,
    402300008,
+   402300010,
    402300011
   ],
   "kind": "tourism_association",
@@ -17,11 +99,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-002",
+  "id": "40230-008",
   "url": "https://kanko-itoshima.jp/spot/category/watch/event/page/2/",
   "source": "itoshima-tourism",
   "events": [
    402300004,
+   402300014,
    402300016,
    402300017,
    402300019,
@@ -35,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-003",
+  "id": "40230-009",
   "url": "https://kanko-itoshima.jp/spot/dainyukazura/",
   "source": "itoshima-tourism",
   "events": [
@@ -48,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-004",
+  "id": "40230-010",
   "url": "https://kanko-itoshima.jp/spot/fukaejinjatsuinasai/",
   "source": "itoshima-tourism",
   "events": [
@@ -61,7 +144,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-005",
+  "id": "40230-011",
   "url": "https://kanko-itoshima.jp/spot/fukaekawamatsuri/",
   "source": "itoshima-tourism",
   "events": [
@@ -74,7 +157,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-006",
+  "id": "40230-012",
   "url": "https://kanko-itoshima.jp/spot/fukui-kagura/",
   "source": "itoshima-tourism",
   "events": [
@@ -87,7 +170,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-007",
+  "id": "40230-013",
   "url": "https://kanko-itoshima.jp/spot/keyakazedomesumou/",
   "source": "itoshima-tourism",
   "events": [
@@ -100,7 +183,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-008",
+  "id": "40230-014",
+  "url": "https://kanko-itoshima.jp/spot/maebaruyamakasa/",
+  "source": "itoshima-tourism",
+  "events": [
+   402300014
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kanko-itoshima.jp/spot/maebaruyamakasa/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-015",
+  "url": "https://kanko-itoshima.jp/spot/meotoiwaooshimenawa/",
+  "source": "itoshima-tourism",
+  "events": [
+   402300010
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kanko-itoshima.jp/spot/meotoiwaooshimenawa/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-016",
   "url": "https://kanko-itoshima.jp/spot/momotematoi-matsuri/",
   "source": "itoshima-tourism",
   "events": [
@@ -113,7 +222,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-009",
+  "id": "40230-017",
   "url": "https://kanko-itoshima.jp/spot/nogitagionmatsuri/",
   "source": "itoshima-tourism",
   "events": [
@@ -126,7 +235,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-010",
+  "id": "40230-018",
   "url": "https://kanko-itoshima.jp/spot/oimatsujinjatuinasai/",
   "source": "itoshima-tourism",
   "events": [
@@ -139,7 +248,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-011",
+  "id": "40230-019",
   "url": "https://kanko-itoshima.jp/spot/sakuraijinjamochioshi/",
   "source": "itoshima-tourism",
   "events": [
@@ -152,7 +261,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-012",
+  "id": "40230-020",
   "url": "https://kanko-itoshima.jp/spot/shiraitokanmisogi/",
   "source": "itoshima-tourism",
   "events": [
@@ -165,7 +274,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-013",
+  "id": "40230-021",
+  "url": "https://kanko-itoshima.jp/spot/takasu-kagura/",
+  "source": "itoshima-tourism",
+  "events": [
+   402300003
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://kanko-itoshima.jp/spot/takasu-kagura/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-022",
   "url": "https://kanko-itoshima.jp/spot/takasuyokagura/",
   "source": "itoshima-tourism",
   "events": [
@@ -178,7 +300,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-014",
+  "id": "40230-023",
+  "url": "https://www.crossroadfukuoka.jp/event/10852",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402300014
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.crossroadfukuoka.jp/event/10852",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-024",
+  "url": "https://www.crossroadfukuoka.jp/event/11217",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402300010
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/11217",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-025",
+  "url": "https://www.crossroadfukuoka.jp/event/11253",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402300014
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.crossroadfukuoka.jp/event/11253",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40230-026",
   "url": "https://www.crossroadfukuoka.jp/event/13557",
   "source": "crossroad-fukuoka",
   "events": [
@@ -191,7 +352,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-015",
+  "id": "40230-027",
   "url": "https://www.crossroadfukuoka.jp/event/13576",
   "source": "crossroad-fukuoka",
   "events": [
@@ -204,7 +365,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-016",
+  "id": "40230-028",
   "url": "https://www.crossroadfukuoka.jp/event/16079",
   "source": "crossroad-fukuoka",
   "events": [
@@ -217,7 +378,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-017",
+  "id": "40230-029",
   "url": "https://www.crossroadfukuoka.jp/feature/december",
   "source": "crossroad-fukuoka",
   "events": [
@@ -230,7 +391,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-018",
+  "id": "40230-030",
   "url": "https://www.crossroadfukuoka.jp/feature/january",
   "source": "crossroad-fukuoka",
   "events": [
@@ -243,7 +404,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-019",
+  "id": "40230-031",
   "url": "https://www.crossroadfukuoka.jp/feature/june",
   "source": "crossroad-fukuoka",
   "events": [
@@ -256,10 +417,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-020",
+  "id": "40230-032",
   "url": "https://www.crossroadfukuoka.jp/theme/yamagasa",
   "source": "crossroad-fukuoka",
-  "events": [],
+  "events": [
+   402300014
+  ],
   "kind": "tourism_association",
   "dates": "none",
   "newest_year": null,
@@ -267,10 +430,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-021",
+  "id": "40230-033",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
+   402300003,
    402300004
   ],
   "kind": "city_culture",
@@ -280,7 +444,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40230-022",
+  "id": "40230-034",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],

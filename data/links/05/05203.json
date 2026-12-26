@@ -31,11 +31,16 @@
    52030001,
    52030002,
    52030003,
+   52030004,
+   52030005,
    52030006,
    52030007,
    52030008,
+   52030009,
    52030010,
+   52030011,
    52030012,
+   52030013,
    52030014,
    52030017
   ],
@@ -47,6 +52,62 @@
  },
  {
   "id": "05203-004",
+  "url": "https://ja.wikipedia.org/wiki/保呂羽山波宇志別神社",
+  "source": "wikipedia",
+  "events": [
+   52030041
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/保呂羽山波宇志別神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-005",
+  "url": "https://ja.wikipedia.org/wiki/旭岡山神社",
+  "source": "wikipedia",
+  "events": [
+   52030038,
+   52030039
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/旭岡山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-006",
+  "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "source": "wikipedia",
+  "events": [
+   52030033,
+   52030035,
+   52030036,
+   52030040
+  ],
+  "kind": "wikipedia",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-007",
+  "url": "https://ja.wikipedia.org/wiki/荒処の沼入り梵天",
+  "source": "wikipedia",
+  "events": [
+   52030001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/荒処の沼入り梵天",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-008",
   "url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/295/r8.3-2.pdf",
   "source": "yokote-city",
   "events": [
@@ -65,7 +126,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-005",
+  "id": "05203-009",
+  "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004525.html",
+  "source": "yokote-city",
+  "events": [
+   52030009
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1001534/1004525.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-010",
+  "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004526.html",
+  "source": "yokote-city",
+  "events": [
+   52030004
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1001534/1004526.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-011",
+  "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004527.html",
+  "source": "yokote-city",
+  "events": [
+   52030022
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2021,
+  "index": "https://www.city.yokote.lg.jp/kanko/1001534/1004527.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-012",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004528.html",
   "source": "yokote-city",
   "events": [
@@ -78,7 +178,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-006",
+  "id": "05203-013",
   "url": "https://www.city.yokote.lg.jp/kanko/1001534/1004568.html",
   "source": "yokote-city",
   "events": [
@@ -91,7 +191,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-007",
+  "id": "05203-014",
+  "url": "https://www.city.yokote.lg.jp/kanko/1001534/1008859.html",
+  "source": "yokote-city",
+  "events": [
+   52030023
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.city.yokote.lg.jp/kanko/1001534/1008859.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-015",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004511.html",
+  "source": "yokote-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004511.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-016",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004514.html",
   "source": "yokote-city",
   "events": [
@@ -104,7 +228,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-008",
+  "id": "05203-017",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004515.html",
   "source": "yokote-city",
   "events": [
@@ -117,7 +241,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-009",
+  "id": "05203-018",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004516.html",
   "source": "yokote-city",
   "events": [
@@ -130,7 +254,72 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-010",
+  "id": "05203-019",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004517.html",
+  "source": "yokote-city",
+  "events": [
+   52030032
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004517.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-020",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004518.html",
+  "source": "yokote-city",
+  "events": [
+   52030033
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004518.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-021",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004519.html",
+  "source": "yokote-city",
+  "events": [
+   52030036
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004519.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-022",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004561.html",
+  "source": "yokote-city",
+  "events": [
+   52030027
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004561.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-023",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004566.html",
+  "source": "yokote-city",
+  "events": [
+   52030035
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004566.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-024",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html",
   "source": "yokote-city",
   "events": [
@@ -143,7 +332,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-011",
+  "id": "05203-025",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004591.html",
+  "source": "yokote-city",
+  "events": [
+   52030013
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1004591.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-026",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005091.html",
   "source": "yokote-city",
   "events": [
@@ -156,7 +358,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-012",
+  "id": "05203-027",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005094.html",
+  "source": "yokote-city",
+  "events": [
+   52030005
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1005094.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-028",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005095.html",
   "source": "yokote-city",
   "events": [
@@ -169,7 +384,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-013",
+  "id": "05203-029",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005096.html",
+  "source": "yokote-city",
+  "events": [
+   52030031
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1005096.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-030",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005097.html",
   "source": "yokote-city",
   "events": [
@@ -182,7 +410,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-014",
+  "id": "05203-031",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005098.html",
+  "source": "yokote-city",
+  "events": [
+   52030011
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2021,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1005098.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-032",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005105.html",
   "source": "yokote-city",
   "events": [
@@ -195,10 +436,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-015",
+  "id": "05203-033",
+  "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005106.html",
+  "source": "yokote-city",
+  "events": [
+   52030034
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.yokote.lg.jp/kanko/1004035/1005106.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-034",
   "url": "https://www.city.yokote.lg.jp/kanko/1004035/index.html",
   "source": "yokote-city",
-  "events": [],
+  "events": [
+   52030027,
+   52030031,
+   52030032,
+   52030033,
+   52030034,
+   52030035,
+   52030036
+  ],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": 2026,
@@ -206,12 +468,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-016",
+  "id": "05203-035",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [
    52030001,
-   52030003
+   52030003,
+   52030005
   ],
   "kind": "city_culture",
   "dates": "none",
@@ -220,12 +483,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-017",
+  "id": "05203-036",
   "url": "https://www.yokotekamakura.com/event/",
   "source": "yokote-tourism",
   "events": [
    52030003,
-   52030014
+   52030013,
+   52030014,
+   52030022
   ],
   "kind": "tourism_association",
   "dates": "both",
@@ -234,7 +499,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05203-018",
+  "id": "05203-037",
+  "url": "https://www.yokotekamakura.com/event/3-6/sparkler2026/",
+  "source": "yokote-tourism",
+  "events": [
+   52030022
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05203-038",
   "url": "https://www.yokotekamakura.com/okuribon-2026/",
   "source": "yokote-tourism",
   "events": [

@@ -205,6 +205,23 @@
    "wikidata": null
   },
   {
+   "id": 212190014,
+   "registry": null,
+   "name_ja": "白山中居神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": "白鳥町石徹白",
+   "town_en": "Shirotoricho Itoshiro",
+   "lat": 36.007596,
+   "lon": 136.781594,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 212190016,
    "registry": null,
    "name_ja": "白鳥神社",
@@ -213,13 +230,30 @@
    "kind": "shrine",
    "municipality": "21219",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "白鳥町白鳥",
+   "town_en": "Shirotoricho Shirotori",
    "lat": 35.888861,
    "lon": 136.858083,
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11580600"
+  },
+  {
+   "id": 212190017,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": "ひよしじんじゃ",
+   "name_en": "Hiyoshi Shrine",
+   "kind": "shrine",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": "八幡町島谷",
+   "town_en": "Hachimancho Shimadani",
+   "lat": 35.747622,
+   "lon": 136.959272,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11505071"
   },
   {
    "id": 212190021,
@@ -254,6 +288,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212190023,
+   "registry": null,
+   "name_ja": "小駄良川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212190024,
+   "registry": null,
+   "name_ja": "牧歌の里温泉 特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": "高鷲町鷲見",
+   "town_en": "Takasucho Washimi",
+   "lat": 35.968805,
+   "lon": 136.930759,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212190025,
+   "registry": null,
+   "name_ja": "平谷白山神社・栃洞白山神社・位山秋葉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": "白鳥町六ノ里",
+   "town_en": "Shirotoricho Rokunori",
+   "lat": 35.900279,
+   "lon": 136.944564,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212190027,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": "やさかじんじゃ",
+   "name_en": "Yasaka Shrine",
+   "kind": "shrine",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": "八幡町初音",
+   "town_en": "Hachimancho Hatsune",
+   "lat": 35.784,
+   "lon": 136.960035,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212190028,
+   "registry": null,
+   "name_ja": "洞泉寺",
+   "name_reading": null,
+   "name_en": "Tōsen-ji Temple",
+   "kind": "temple",
+   "municipality": "21219",
+   "address_ja": null,
+   "town_ja": "八幡町本町",
+   "town_en": "Hachimancho Hommachi",
+   "lat": 35.750333,
+   "lon": 136.955306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q29408025"
   }
  ],
  "events": [
@@ -483,6 +602,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/寒水の掛踊",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -836,6 +960,52 @@
    ]
   },
   {
+   "id": 212190015,
+   "place": 212190023,
+   "name_ja": "郡上本染鯉のぼり寒ざらし",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-20",
+     "end": "2027-01-20",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_1290.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_1_2__35.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212190016,
    "place": 212190013,
    "name_ja": "郡上長良川夢花火",
@@ -872,6 +1042,282 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_4195.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190017,
+   "place": 212190014,
+   "name_ja": "白山中居神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/spots/shirotori/%E7%99%BD%E5%B1%B1%E4%B8%AD%E5%B1%85%E7%A5%9E%E7%A4%BE%E6%98%A5%E5%AD%A3%E4%BE%8B%E7%A5%AD/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山中居神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190018,
+   "place": 212190014,
+   "name_ja": "白山中居神社 創業祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "創業祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/spots/shirotori/%E7%99%BD%E5%B1%B1%E4%B8%AD%E5%B1%85%E7%A5%9E%E7%A4%BE%E5%89%B5%E6%A5%AD%E7%A5%AD/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山中居神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190020,
+   "place": 212190024,
+   "name_ja": "郡上たかす雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/spots/takasu/%E9%83%A1%E4%B8%8A%E3%81%9F%E3%81%8B%E3%81%99%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/event/%E9%83%A1%E4%B8%8A%E3%81%9F%E3%81%8B%E3%81%99%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190021,
+   "place": 212190016,
+   "name_ja": "白鳥秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/spots/shirotori/%E7%99%BD%E9%B3%A5%E7%A7%8B%E7%A5%AD%E3%82%8A/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shirotori-tourism",
+     "url": "https://shirotori-gujo.com/html/akimatsurishirotori.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白鳥神社_(郡上市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190022,
+   "place": 212190017,
+   "name_ja": "日吉神社大神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/spots/hachiman/%E6%97%A5%E5%90%89%E7%A5%9E%E7%A4%BE%E5%A4%A7%E7%A5%9E%E6%A5%BD/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日吉神社_(郡上市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190024,
+   "place": 212190025,
+   "name_ja": "六ノ里三社拝殿踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gujo-tourism",
+     "url": "https://tabitabigujo.com/event/%E5%85%AD%E3%83%8E%E9%87%8C%E4%B8%89%E7%A4%BE%E6%8B%9D%E6%AE%BF%E8%B8%8A%E3%82%8A/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -995,6 +1441,129 @@
     {
      "source": "shirotori-tourism",
      "url": "https://shirotori-gujo.com/html/odorinittei.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190030,
+   "place": 212190027,
+   "name_ja": "八坂神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:7:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八坂神社_(郡上市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190031,
+   "place": 212190014,
+   "name_ja": "ゲド投げ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山中居神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212190032,
+   "place": 212190028,
+   "name_ja": "洞泉寺 弁天七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "弁天七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/洞泉寺_(郡上市)",
      "checked_on": "2026-12-25"
     }
    ]

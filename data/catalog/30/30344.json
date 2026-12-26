@@ -103,6 +103,23 @@
    "wikidata": null
   },
   {
+   "id": 303440007,
+   "registry": null,
+   "name_ja": "壇上伽藍 御影堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "30344",
+   "address_ja": null,
+   "town_ja": "大字高野山",
+   "town_en": null,
+   "lat": 34.212105,
+   "lon": 135.582004,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 303440008,
    "registry": null,
    "name_ja": "壇上伽藍 大塔",
@@ -140,6 +157,40 @@
    "id": 303440010,
    "registry": null,
    "name_ja": "金剛峯寺〜壇上伽藍",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "30344",
+   "address_ja": null,
+   "town_ja": "大字高野山",
+   "town_en": null,
+   "lat": 34.212105,
+   "lon": 135.582004,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 303440011,
+   "registry": null,
+   "name_ja": "明王院",
+   "name_reading": null,
+   "name_en": "Myōō-in Temple",
+   "kind": "temple",
+   "municipality": "30344",
+   "address_ja": null,
+   "town_ja": "大字高野山",
+   "town_en": null,
+   "lat": 34.21475,
+   "lon": 135.580611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11512451"
+  },
+  {
+   "id": 303440012,
+   "registry": null,
+   "name_ja": "壇上伽藍 山王院",
    "name_reading": null,
    "name_en": null,
    "kind": "temple",
@@ -357,15 +408,15 @@
    "motif": "fire",
    "rule": "S:3:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-03-07",
      "end": "2027-03-07",
      "month": 3,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -381,6 +432,11 @@
     {
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/spots/EV250/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/000200/gyouji/calendar/2025/202503.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -422,6 +478,52 @@
     {
      "source": "koya-tourism",
      "url": "https://www.koya.org/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303440007,
+   "place": 303440007,
+   "name_ja": "高野山 旧正御影供（萬燈萬華会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koya-tourism",
+     "url": "https://www.koya.org/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.koyasan.or.jp/sp/kongobuji/event.html/kyusho/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -627,6 +729,88 @@
     {
      "source": "koya-tourism",
      "url": "https://www.koya.org/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303440013,
+   "place": 303440011,
+   "name_ja": "明王院 赤不動大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "赤不動大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-28",
+     "end": "2027-04-28",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/明王院_(和歌山県高野町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303440014,
+   "place": 303440012,
+   "name_ja": "山王院竪精",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koya-town",
+     "url": "https://www.town.koya.wakayama.jp/sangyo/event/21836.html",
      "checked_on": "2026-12-25"
     }
    ]

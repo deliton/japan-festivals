@@ -1,9 +1,37 @@
 [
  {
   "id": "13218-001",
+  "url": "https://ja.wikipedia.org/wiki/福生七夕まつり",
+  "source": "wikipedia",
+  "events": [
+   132180002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/福生七夕まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13218-002",
+  "url": "https://www.gotokyo.org/jp/spot/ev036/index.html",
+  "source": "go-tokyo",
+  "events": [
+   132180001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.gotokyo.org/jp/spot/ev036/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13218-003",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
-  "events": [],
+  "events": [
+   132180001
+  ],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2026,

@@ -16,6 +16,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 213020002,
+   "registry": null,
+   "name_ja": "八剣神社",
+   "name_reading": "やつるぎじんじゃ",
+   "name_en": "Yatsurugi Shrine (Ginan)",
+   "kind": "shrine",
+   "municipality": "21302",
+   "address_ja": null,
+   "town_ja": "みやまち四丁目",
+   "town_en": "Miyamachi 4",
+   "lat": 35.389861,
+   "lon": 136.775417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11390592"
+  },
+  {
+   "id": 213020003,
+   "registry": null,
+   "name_ja": "石作神社",
+   "name_reading": "いしずくりじんじゃ",
+   "name_en": "Ishizukuri Shrine",
+   "kind": "shrine",
+   "municipality": "21302",
+   "address_ja": null,
+   "town_ja": "三宅九丁目",
+   "town_en": "Miyake 9",
+   "lat": 35.388052,
+   "lon": 136.794609,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11585161"
   }
  ],
  "events": [
@@ -61,6 +95,88 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/伏屋の獅子芝居",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213020002,
+   "place": 213020002,
+   "name_ja": "八剣神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八剣神社_(岐南町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213020003,
+   "place": 213020003,
+   "name_ja": "石作神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/石作神社_(岐南町)",
      "checked_on": "2026-12-25"
     }
    ]

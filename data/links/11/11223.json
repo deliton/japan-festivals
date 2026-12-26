@@ -8,6 +8,78 @@
   "dates": "none",
   "newest_year": 2025,
   "index": "https://chocotabi-saitama.jp/cat_event/festival/page/3/",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11223-002",
+  "url": "https://chocotabi-saitama.jp/event/100853/",
+  "source": "chocotabi-saitama",
+  "events": [
+   112230001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11223-003",
+  "url": "https://chocotabi-saitama.jp/event/82324/",
+  "source": "chocotabi-saitama",
+  "events": [
+   112230003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11223-004",
+  "url": "https://ja.wikipedia.org/wiki/和樂備神社",
+  "source": "wikipedia",
+  "events": [
+   112230004,
+   112230005,
+   112230006,
+   112230007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/和樂備神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11223-005",
+  "url": "https://www.city.warabi.saitama.jp/event/shiminseikatsu/1000800/1008714.html",
+  "source": "warabi-city",
+  "events": [
+   112230002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11223-006",
+  "url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+  "source": "warabi-city",
+  "events": [
+   112230001,
+   112230002,
+   112230003,
+   112230008,
+   112230009
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+  "checked_on": "2026-12-26"
  }
 ]

@@ -1,0 +1,163 @@
+{
+ "places": [
+  {
+   "id": 294240001,
+   "registry": null,
+   "name_ja": "伊邪那岐神社",
+   "name_reading": "いざなぎじんじゃ",
+   "name_en": "Izanagi Shrine",
+   "kind": "shrine",
+   "municipality": "29424",
+   "address_ja": null,
+   "town_ja": "大字下牧",
+   "town_en": null,
+   "lat": 34.574951,
+   "lon": 135.707052,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11380920"
+  },
+  {
+   "id": 294240002,
+   "registry": null,
+   "name_ja": "上牧町文化センター・2000年会館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29424",
+   "address_ja": null,
+   "town_ja": "大字上牧",
+   "town_en": null,
+   "lat": 34.559949,
+   "lon": 135.720024,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294240001,
+   "place": 294240001,
+   "name_ja": "伊邪那岐神社 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊邪那岐神社%20(上牧町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294240002,
+   "place": 294240001,
+   "name_ja": "伊邪那岐神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊邪那岐神社%20(上牧町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294240003,
+   "place": 294240002,
+   "name_ja": "ペガサスフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/327487/kenmin11.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

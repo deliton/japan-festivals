@@ -1,6 +1,19 @@
 [
  {
   "id": "23109-001",
+  "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-07-05/",
+  "source": "aichi-now",
+  "events": [
+   231090017
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23109-002",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
   "source": "aichi-now",
   "events": [
@@ -13,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-002",
+  "id": "23109-003",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
   "source": "aichi-now",
   "events": [
@@ -27,7 +40,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-003",
+  "id": "23109-004",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
   "source": "aichi-now",
   "events": [
@@ -40,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-004",
+  "id": "23109-005",
   "url": "https://aichinow.pref.aichi.jp/events/detail/1318/",
   "source": "aichi-now",
   "events": [
@@ -53,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-005",
+  "id": "23109-006",
   "url": "https://aichinow.pref.aichi.jp/events/detail/1332/",
   "source": "aichi-now",
   "events": [
@@ -66,7 +79,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-006",
+  "id": "23109-007",
   "url": "https://aichinow.pref.aichi.jp/events/detail/1922/",
   "source": "aichi-now",
   "events": [
@@ -79,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-007",
+  "id": "23109-008",
   "url": "https://aichinow.pref.aichi.jp/events/detail/2394/",
   "source": "aichi-now",
   "events": [
@@ -92,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-008",
+  "id": "23109-009",
   "url": "https://aichinow.pref.aichi.jp/events/detail/3673/",
   "source": "aichi-now",
   "events": [
@@ -105,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-009",
+  "id": "23109-010",
   "url": "https://aichinow.pref.aichi.jp/features/detail/132/",
   "source": "aichi-now",
   "events": [
@@ -118,7 +131,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-010",
+  "id": "23109-011",
+  "url": "https://ja.wikipedia.org/wiki/金山神社_(名古屋市熱田区)",
+  "source": "wikipedia",
+  "events": [
+   231090019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金山神社_(名古屋市熱田区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23109-012",
   "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
   "source": "atsuta-jingu",
   "events": [
@@ -145,7 +171,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-011",
+  "id": "23109-013",
   "url": "https://www.atsutajingu.or.jp/jingu/about/event/event_detail12.html",
   "source": "atsuta-jingu",
   "events": [
@@ -158,7 +184,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-012",
+  "id": "23109-014",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
   "source": "nagoya-city",
   "events": [
@@ -171,7 +197,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23109-013",
+  "id": "23109-015",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -181,6 +207,31 @@
   "dates": "both",
   "newest_year": 2026,
   "index": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23109-016",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231090001,
+   231090003,
+   231090004,
+   231090005,
+   231090008,
+   231090009,
+   231090010,
+   231090011,
+   231090012,
+   231090013,
+   231090014,
+   231090016,
+   231090018
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

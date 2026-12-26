@@ -1,6 +1,124 @@
 [
  {
   "id": "13119-001",
+  "url": "https://itabashi-kanko.jp/pickup/detail?id=1799",
+  "source": "other",
+  "events": [
+   131190004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/1006858.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-002",
+  "url": "https://ja.wikipedia.org/wiki/いたばし花火大会",
+  "source": "wikipedia",
+  "events": [
+   131190003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/いたばし花火大会",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-003",
+  "url": "https://ja.wikipedia.org/wiki/天祖神社_(板橋区南常盤台)",
+  "source": "wikipedia",
+  "events": [
+   131190008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/天祖神社_(板橋区南常盤台)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-004",
+  "url": "https://ja.wikipedia.org/wiki/天祖神社_(板橋区西台)",
+  "source": "wikipedia",
+  "events": [
+   131190005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/天祖神社_(板橋区西台)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-005",
+  "url": "https://ja.wikipedia.org/wiki/御嶽神社_(板橋区)",
+  "source": "wikipedia",
+  "events": [
+   131190010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御嶽神社_(板橋区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-006",
+  "url": "https://ja.wikipedia.org/wiki/氷川神社_(板橋区大谷口上町)",
+  "source": "wikipedia",
+  "events": [
+   131190009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/氷川神社_(板橋区大谷口上町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-007",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区志村)",
+  "source": "wikipedia",
+  "events": [
+   131190012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区志村)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-008",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区熊野町)",
+  "source": "wikipedia",
+  "events": [
+   131190006,
+   131190007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区熊野町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-009",
+  "url": "https://ja.wikipedia.org/wiki/轡神社",
+  "source": "wikipedia",
+  "events": [
+   131190011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/轡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-010",
   "url": "https://www.city.itabashi.tokyo.jp/bunka/bunkazi/bunkazai/1004839.html",
   "source": "itabashi-city",
   "events": [
@@ -14,7 +132,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13119-002",
+  "id": "13119-011",
+  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/1006858.html",
+  "source": "itabashi-city",
+  "events": [
+   131190004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/1006858.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13119-012",
   "url": "https://www.gotokyo.org/jp/spot/ev046/index.html",
   "source": "go-tokyo",
   "events": [

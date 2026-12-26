@@ -1,9 +1,25 @@
 [
  {
   "id": "33216-001",
+  "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
+  "source": "takahashi-river-basin",
+  "events": [
+   332160013,
+   332160015
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-002",
   "url": "https://takahashiryuiki.com/feature/%E9%AB%98%E6%A2%81%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD",
   "source": "takahashi-river-basin",
-  "events": [],
+  "events": [
+   332160013
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
@@ -11,7 +27,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-002",
+  "id": "33216-003",
   "url": "https://www.city.asakuchi.lg.jp/page/6000.html",
   "source": "asakuchi-city",
   "events": [
@@ -27,7 +43,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-003",
+  "id": "33216-004",
+  "url": "https://www.city.asakuchi.lg.jp/site/shicho/17855.html",
+  "source": "asakuchi-city",
+  "events": [
+   332160001
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.asakuchi.lg.jp/site/shicho/7863.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-005",
+  "url": "https://www.city.asakuchi.lg.jp/site/shicho/7863.html",
+  "source": "asakuchi-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.asakuchi.lg.jp/site/shicho/7863.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-006",
   "url": "https://www.okayama-jinjacho.or.jp/life/event/",
   "source": "okayama-jinjacho",
   "events": [
@@ -45,7 +85,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-004",
+  "id": "33216-007",
   "url": "https://www.okayama-kanko.jp/event/detail_12634.html",
   "source": "okayama-tourism",
   "events": [
@@ -58,7 +98,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-005",
+  "id": "33216-008",
+  "url": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-009",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -69,7 +120,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-006",
+  "id": "33216-010",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
   "events": [],
@@ -80,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-007",
+  "id": "33216-011",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -93,7 +144,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-008",
+  "id": "33216-012",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -104,7 +155,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-009",
+  "id": "33216-013",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -115,7 +166,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-010",
+  "id": "33216-014",
+  "url": "https://www.okayama-kanko.jp/event/index_5_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_5_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-015",
+  "url": "https://www.okayama-kanko.jp/event/index_6_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   332160010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-016",
+  "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   332160001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33216-017",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [],
@@ -126,7 +214,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33216-011",
+  "id": "33216-018",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [],

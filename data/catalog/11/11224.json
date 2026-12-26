@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112240005,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine (Toda)",
+   "kind": "shrine",
+   "municipality": "11224",
+   "address_ja": null,
+   "town_ja": "上戸田三丁目",
+   "town_en": "Kamitoda 3",
+   "lat": 35.813889,
+   "lon": 139.67525,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q114978113"
+  },
+  {
+   "id": 112240006,
+   "registry": null,
+   "name_ja": "妙顕寺",
+   "name_reading": null,
+   "name_en": "Myōken-ji Temple",
+   "kind": "temple",
+   "municipality": "11224",
+   "address_ja": null,
+   "town_ja": "大字新曽",
+   "town_en": null,
+   "lat": 35.813389,
+   "lon": 139.658333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11447080"
   }
  ],
  "events": [
@@ -52,10 +86,10 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -65,17 +99,17 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -83,12 +117,17 @@
     {
      "source": "todabashi-fireworks",
      "url": "https://www.todabashi-hanabi.jp/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "toda-city",
      "url": "https://www.city.toda.saitama.jp/site/press/hisyo-press2026-60thkinenhanabi.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/戸田橋花火大会",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -121,7 +160,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -131,7 +170,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -139,7 +178,89 @@
     {
      "source": "toda-city",
      "url": "https://www.city.toda.saitama.jp/koho-toda/260501/tokusyu01.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112240004,
+   "place": 112240005,
+   "name_ja": "上戸田氷川神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(戸田市上戸田)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112240005,
+   "place": 112240006,
+   "name_ja": "妙顕寺 御会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/妙顕寺_(戸田市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

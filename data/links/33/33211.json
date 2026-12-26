@@ -22,6 +22,8 @@
   "events": [
    332110010,
    332110011,
+   332110012,
+   332110013,
    332110014
   ],
   "kind": "city_events",
@@ -45,6 +47,7 @@
    332110021,
    332110022,
    332110023,
+   332110024,
    332110025,
    332110026,
    332110027,
@@ -100,7 +103,9 @@
   "id": "33211-007",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
-  "events": [],
+  "events": [
+   332110008
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2027,
@@ -131,6 +136,19 @@
  },
  {
   "id": "33211-010",
+  "url": "https://www.okayama-kanko.jp/event/index_5_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   332110008
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_5_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33211-011",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -146,7 +164,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33211-011",
+  "id": "33211-012",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [

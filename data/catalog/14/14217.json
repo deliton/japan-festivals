@@ -50,6 +50,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 142170006,
+   "registry": null,
+   "name_ja": "足柄峠広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142170007,
+   "registry": null,
+   "name_ja": "大雄山最乗寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": "大雄町",
+   "town_en": "Daiyucho",
+   "lat": 35.306475,
+   "lon": 139.079271,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142170008,
+   "registry": null,
+   "name_ja": "足柄神社",
+   "name_reading": "あしがらじんじゃ",
+   "name_en": "Ashigara Shrine",
+   "kind": "shrine",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": "弘西寺",
+   "town_en": "Kosaiji",
+   "lat": 35.332806,
+   "lon": 139.080889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q116869415"
+  },
+  {
+   "id": 142170009,
+   "registry": null,
+   "name_ja": "南足柄神社",
+   "name_reading": "みなみあしがらじんじゃ",
+   "name_en": "Minamiashigara Shrine",
+   "kind": "shrine",
+   "municipality": "14217",
+   "address_ja": null,
+   "town_ja": "関本",
+   "town_en": "Sekimoto",
+   "lat": 35.314889,
+   "lon": 139.099222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q116782734"
   }
  ],
  "events": [
@@ -203,6 +271,57 @@
    ]
   },
   {
+   "id": 142170008,
+   "place": 142170006,
+   "name_ja": "足柄峠笛まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamiashigara-city",
+     "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 142170010,
    "place": 142170003,
    "name_ja": "大雄山最乗寺 道了尊五月大祭",
@@ -292,6 +411,176 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170012,
+   "place": 142170007,
+   "name_ja": "あしがら灯りの祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-21",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/7907",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170013,
+   "place": 142170008,
+   "name_ja": "足柄神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-03",
+     "end": "2027-03-03",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/足柄神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170014,
+   "place": 142170008,
+   "name_ja": "足柄神社 秋季祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/足柄神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142170015,
+   "place": 142170009,
+   "name_ja": "南足柄神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-07",
+     "end": "2027-04-07",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/南足柄神社",
      "checked_on": "2026-12-25"
     }
    ]

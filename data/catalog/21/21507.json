@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 215070002,
+   "registry": null,
+   "name_ja": "神田神社",
+   "name_reading": null,
+   "name_en": "Kanda Shrine",
+   "kind": "shrine",
+   "municipality": "21507",
+   "address_ja": null,
+   "town_ja": "神土",
+   "town_en": "Kando",
+   "lat": 35.64372,
+   "lon": 137.324114,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11590647"
+  }
+ ],
+ "events": [
+  {
+   "id": 215070002,
+   "place": 215070002,
+   "name_ja": "神田神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神田神社_(東白川村)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

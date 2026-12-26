@@ -118,9 +118,84 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112060009,
+   "registry": null,
+   "name_ja": "下中条地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": "大字下中条",
+   "town_en": null,
+   "lat": 36.182544,
+   "lon": 139.465204,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112060010,
+   "registry": null,
+   "name_ja": "前玉神社",
+   "name_reading": "さきたまじんじゃ",
+   "name_en": "Sakitama Shrine",
+   "kind": "shrine",
+   "municipality": "11206",
+   "address_ja": null,
+   "town_ja": "大字埼玉",
+   "town_en": null,
+   "lat": 36.117615,
+   "lon": 139.496434,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 112060001,
+   "place": 112060009,
+   "name_ja": "下中条の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NS:8:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112060002,
    "place": 112060002,
@@ -150,7 +225,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -158,7 +233,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -191,7 +266,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -199,7 +274,7 @@
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -232,7 +307,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -240,17 +315,17 @@
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/event/130971/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/cat_event/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -283,7 +358,7 @@
      "state": "uncertain",
      "alternative_start": "2027-07-24",
      "alternative_end": "2027-07-25",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -291,17 +366,17 @@
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/event/137061/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/cat_event/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -334,7 +409,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -342,17 +417,17 @@
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/event/136984/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/cat_event/festival/page/2/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -385,7 +460,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -393,17 +468,17 @@
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/event/101130/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/cat_event/festival/page/2/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -436,7 +511,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -444,12 +519,94 @@
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "gyoda-tourism",
      "url": "https://www.gyoda-kankoukyoukai.jp/22653",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112060009,
+   "place": 112060010,
+   "name_ja": "前玉神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/前玉神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112060010,
+   "place": 112060010,
+   "name_ja": "前玉神社 燈籠祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "燈籠祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/前玉神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

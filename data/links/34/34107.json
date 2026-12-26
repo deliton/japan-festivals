@@ -25,7 +25,9 @@
   "id": "34107-003",
   "url": "https://www.city.hiroshima.lg.jp/akiku/machi/1045749.html",
   "source": "hiroshima-city",
-  "events": [],
+  "events": [
+   341070001
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
@@ -34,6 +36,17 @@
  },
  {
   "id": "34107-004",
+  "url": "https://www.city.hiroshima.lg.jp/akiku/machi/index.html",
+  "source": "hiroshima-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.hiroshima.lg.jp/akiku/machi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34107-005",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [],
@@ -44,7 +57,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34107-005",
+  "id": "34107-006",
+  "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1033044/1042741/1044205.html",
+  "source": "hiroshima-city",
+  "events": [
+   341070001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.hiroshima.lg.jp/akiku/machi/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34107-007",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [],

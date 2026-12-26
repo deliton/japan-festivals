@@ -135,6 +135,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 52010010,
+   "registry": null,
+   "name_ja": "勝平神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "保戸野鉄砲町",
+   "town_en": "Hodono Teppomachi",
+   "lat": 39.723416,
+   "lon": 140.110858,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52010011,
+   "registry": null,
+   "name_ja": "通町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52010012,
+   "registry": null,
+   "name_ja": "彌高神社",
+   "name_reading": "いやたかじんじゃ",
+   "name_en": "Iyataka Shrine",
+   "kind": "shrine",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "千秋公園",
+   "town_en": "Senshu Koen",
+   "lat": 39.723056,
+   "lon": 140.125,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11487798"
+  },
+  {
+   "id": 52010013,
+   "registry": null,
+   "name_ja": "日吉八幡神社",
+   "name_reading": "ひえはちまんじんじゃ",
+   "name_en": "Hie-hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "八橋本町一丁目",
+   "town_en": "Yabase Honcho 1",
+   "lat": 39.722222,
+   "lon": 140.097222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11505030"
+  },
+  {
+   "id": 52010014,
+   "registry": null,
+   "name_ja": "古四王神社",
+   "name_reading": "こしおうじんじゃ",
+   "name_en": "Koshiō Shrine",
+   "kind": "shrine",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "寺内児桜一丁目",
+   "town_en": "Terauchi Kozakura 1",
+   "lat": 39.736264,
+   "lon": 140.083172,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11410984"
+  },
+  {
+   "id": 52010015,
+   "registry": null,
+   "name_ja": "秋田県護国神社",
+   "name_reading": "あきたけんごこくじんじゃ",
+   "name_en": "Akita Gokoku Shrine",
+   "kind": "shrine",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "寺内大畑",
+   "town_en": "Terauchi Ohata",
+   "lat": 39.741139,
+   "lon": 140.079194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11595542"
+  },
+  {
+   "id": 52010016,
+   "registry": null,
+   "name_ja": "八幡秋田神社",
+   "name_reading": null,
+   "name_en": "Hachiman-Akita-jinja",
+   "kind": "shrine",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "千秋公園",
+   "town_en": "Senshu Koen",
+   "lat": 39.721589,
+   "lon": 140.123157,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q139997386"
+  },
+  {
+   "id": 52010017,
+   "registry": null,
+   "name_ja": "千秋公園付近・広小路",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05201",
+   "address_ja": null,
+   "town_ja": "千秋公園",
+   "town_en": "Senshu Koen",
+   "lat": 39.722074,
+   "lon": 140.124087,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -358,6 +494,52 @@
    ]
   },
   {
+   "id": 52010005,
+   "place": 52010011,
+   "name_ja": "ヤートセ秋田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:6:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-yulala",
+     "url": "https://www.akita-yulala.jp/event/5000034274",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52010007,
    "place": 52010006,
    "name_ja": "三吉梵天祭",
@@ -547,6 +729,52 @@
    ]
   },
   {
+   "id": 52010011,
+   "place": 52010010,
+   "name_ja": "勝平神社 地口絵灯ろう祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "地口絵灯ろう祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-city",
+     "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/052/441/202607new2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-city",
+     "url": "http://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/021/656/r0803_katsuhirajinjadiguchietouroumatsuri.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52010013,
    "place": 52010004,
    "name_ja": "日吉神社 山王祭",
@@ -588,6 +816,416 @@
     {
      "source": "akita-yulala",
      "url": "https://www.akita-yulala.jp/event/5000039934",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010014,
+   "place": 52010006,
+   "name_ja": "太平山三吉神社 春の例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/太平山三吉神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010015,
+   "place": 52010006,
+   "name_ja": "太平山三吉神社 秋の例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/太平山三吉神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010016,
+   "place": 52010012,
+   "name_ja": "彌高神社 神輿渡御祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神輿渡御祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:4:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/彌高神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010017,
+   "place": 52010012,
+   "name_ja": "彌高神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-02",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/彌高神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010018,
+   "place": 52010013,
+   "name_ja": "日吉八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日吉八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010019,
+   "place": 52010014,
+   "name_ja": "古四王神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/古四王神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010020,
+   "place": 52010015,
+   "name_ja": "秋田県護国神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秋田県護国神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010021,
+   "place": 52010015,
+   "name_ja": "秋田県護国神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秋田県護国神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010022,
+   "place": 52010016,
+   "name_ja": "八幡秋田神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡秋田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52010023,
+   "place": 52010017,
+   "name_ja": "千秋花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://akita-fun.jp/events/1497",
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/events/1497",
      "checked_on": "2026-12-25"
     }
    ]

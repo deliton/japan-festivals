@@ -26,6 +26,40 @@
    "kind": "shrine",
    "municipality": "02209",
    "address_ja": null,
+   "town_ja": "牛潟町",
+   "town_en": "Ushigatacho",
+   "lat": 40.928951,
+   "lon": 140.33464,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22090004,
+   "registry": null,
+   "name_ja": "平滝沼公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22090005,
+   "registry": null,
+   "name_ja": "伊藤鉱業アリーナつがる（つがる市総合体育館）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02209",
+   "address_ja": null,
    "town_ja": null,
    "town_en": null,
    "lat": null,
@@ -36,6 +70,63 @@
   }
  ],
  "events": [
+  {
+   "id": 22090001,
+   "place": 22090004,
+   "name_ja": "つがる市春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9877.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_8_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r804.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 22090002,
    "place": 22090002,
@@ -89,6 +180,63 @@
     {
      "source": "aomori-prefecture",
      "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22090003,
+   "place": 22090005,
+   "name_ja": "つがる市メロン・スイカフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9186.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -177,6 +325,120 @@
     {
      "source": "takayama-inari",
      "url": "https://takayamainari.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22090006,
+   "place": 22090003,
+   "name_ja": "高山稲荷神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-04-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takayama-inari",
+     "url": "https://takayamainari.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takayama-inari",
+     "url": "https://takayamainari.jp/news/%E3%80%90-%E5%8D%AF%E6%9C%88%E3%80%80%E7%A5%AD%E4%BA%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22090007,
+   "place": 22090003,
+   "name_ja": "高山稲荷神社 夏季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-22",
+     "end": "2026-07-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takayama-inari",
+     "url": "https://takayamainari.jp/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takayama-inari",
+     "url": "http://takayamainari.jp/news/%E3%80%90-%E6%96%87%E6%9C%88-%E7%A5%AD%E4%BA%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%8F%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88-%E4%B8%80%E7%B2%92%E4%B8%87%E5%80%8D%E6%97%A5%E3%81%AE/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -300,6 +562,167 @@
     {
      "source": "takayama-inari",
      "url": "https://takayamainari.jp/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22090011,
+   "place": 22090003,
+   "name_ja": "三五郎稲荷社例祭（高山稲荷神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-09",
+     "end": "2026-07-10",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takayama-inari",
+     "url": "http://takayamainari.jp/news/%E3%80%90-%E6%96%87%E6%9C%88-%E7%A5%AD%E4%BA%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%8F%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88-%E4%B8%80%E7%B2%92%E4%B8%87%E5%80%8D%E6%97%A5%E3%81%AE/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22090012,
+   "place": 22090003,
+   "name_ja": "千代稲荷社例祭（高山稲荷神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takayama-inari",
+     "url": "http://takayamainari.jp/news/%E3%80%90-%E6%96%87%E6%9C%88-%E7%A5%AD%E4%BA%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%8F%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88-%E4%B8%80%E7%B2%92%E4%B8%87%E5%80%8D%E6%97%A5%E3%81%AE/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22090013,
+   "place": 22090003,
+   "name_ja": "龍神宮例大祭（高山稲荷神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-04-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "takayama-inari",
+     "url": "https://takayamainari.jp/news/%E3%80%90-%E5%8D%AF%E6%9C%88%E3%80%80%E7%A5%AD%E4%BA%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91/",
      "checked_on": "2026-12-25"
     }
    ]

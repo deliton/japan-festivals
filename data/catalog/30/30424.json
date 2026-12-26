@@ -16,9 +16,67 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 304240003,
+   "registry": null,
+   "name_ja": "神戸神社前 芳流館互盟社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30424",
+   "address_ja": null,
+   "town_ja": "高池",
+   "town_en": "Takaike",
+   "lat": 33.529897,
+   "lon": 135.820498,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 304240001,
+   "place": 304240003,
+   "name_ja": "高池の天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/tenjin.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 304240002,
    "place": 304240002,

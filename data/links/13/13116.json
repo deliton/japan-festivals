@@ -1,6 +1,34 @@
 [
  {
   "id": "13116-001",
+  "url": "https://ja.wikipedia.org/wiki/氷川神社_(豊島区高田)",
+  "source": "wikipedia",
+  "events": [
+   131160013,
+   131160014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/氷川神社_(豊島区高田)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13116-002",
+  "url": "https://ja.wikipedia.org/wiki/池袋氷川神社",
+  "source": "wikipedia",
+  "events": [
+   131160015,
+   131160016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/池袋氷川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13116-003",
   "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/007170.html",
   "source": "toshima-city",
   "events": [
@@ -14,7 +42,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13116-002",
+  "id": "13116-004",
+  "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/009732.html",
+  "source": "toshima-city",
+  "events": [
+   131160011
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/009732.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13116-005",
+  "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/022515.html",
+  "source": "toshima-city",
+  "events": [
+   131160012
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/aki/022515.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13116-006",
+  "url": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/natsu/007172.html",
+  "source": "toshima-city",
+  "events": [
+   131160010
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.city.toshima.lg.jp/132/bunka/kanko/moyoshi/natsu/007172.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13116-007",
   "url": "https://www.city.toshima.lg.jp/documents/56995/20260701_4-5.pdf",
   "source": "toshima-city",
   "events": [
@@ -33,7 +100,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13116-003",
+  "id": "13116-008",
   "url": "https://www.city.toshima.lg.jp/miryoku/gyoji/index.html",
   "source": "toshima-city",
   "events": [],
@@ -44,7 +111,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13116-004",
+  "id": "13116-009",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
   "events": [],

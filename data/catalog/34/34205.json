@@ -1,6 +1,57 @@
 {
  "places": [
   {
+   "id": 342050002,
+   "registry": null,
+   "name_ja": "高御調八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342050006,
+   "registry": null,
+   "name_ja": "艮神社",
+   "name_reading": "うしとらじんじゃ",
+   "name_en": "Ushitora Shrine",
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "因島椋浦町",
+   "town_en": "Innoshima Mukunoracho",
+   "lat": 34.31756,
+   "lon": 133.20068,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050007,
+   "registry": null,
+   "name_ja": "中庄八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "因島中庄町",
+   "town_en": "Innoshima Nakanoshocho",
+   "lat": 34.322329,
+   "lon": 133.169868,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 342050008,
    "registry": null,
    "name_ja": "土生港周辺",
@@ -84,9 +135,273 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342050016,
+   "registry": null,
+   "name_ja": "因島アメニティ公園（しまなみビーチ）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "因島大浜町",
+   "town_en": "Innoshima Ohamacho",
+   "lat": 34.345926,
+   "lon": 133.167003,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050017,
+   "registry": null,
+   "name_ja": "尾道市街一帯（尾道市東御所町）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "東御所町",
+   "town_en": "Higashigoshocho",
+   "lat": 34.40435,
+   "lon": 133.193082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050018,
+   "registry": null,
+   "name_ja": "八坂神社（久保）・尾道渡船桟橋前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "久保二丁目",
+   "town_en": "Kubo 2",
+   "lat": 34.410953,
+   "lon": 133.206052,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050019,
+   "registry": null,
+   "name_ja": "御袖天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "長江一丁目",
+   "town_en": "Nagae 1",
+   "lat": 34.413223,
+   "lon": 133.200853,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050020,
+   "registry": null,
+   "name_ja": "高根厳島神社・瀬戸田水道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "瀬戸田町高根",
+   "town_en": "Setodacho Kone",
+   "lat": 34.317709,
+   "lon": 133.074092,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050022,
+   "registry": null,
+   "name_ja": "山波町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "山波町",
+   "town_en": "Sambacho",
+   "lat": 34.417717,
+   "lon": 133.225492,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050023,
+   "registry": null,
+   "name_ja": "大山神社",
+   "name_reading": null,
+   "name_en": "Oyama Shrine",
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "因島土生町",
+   "town_en": "Innoshima Habucho",
+   "lat": 34.293682,
+   "lon": 133.176224,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496778"
+  },
+  {
+   "id": 342050024,
+   "registry": null,
+   "name_ja": "西國寺",
+   "name_reading": null,
+   "name_en": "Saikoku-ji Temple",
+   "kind": "temple",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "西久保町",
+   "town_en": "Nishikubocho",
+   "lat": 34.415917,
+   "lon": 133.203389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11627445"
   }
  ],
  "events": [
+  {
+   "id": 342050002,
+   "place": 342050002,
+   "name_ja": "みあがりおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050006,
+   "place": 342050006,
+   "name_ja": "椋浦の法楽おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A4%8B%E6%B5%A6%E3%81%AE%E6%B3%95%E6%A5%BD%E3%81%8A%E3%81%A9%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050007,
+   "place": 342050007,
+   "name_ja": "中庄神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 342050008,
    "place": 342050008,
@@ -149,19 +464,19 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": "M:7",
+   "rule": "SAT:7:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-24",
      "checked_on": "2026-12-25"
     }
    ],
@@ -175,6 +490,11 @@
     {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/feature/feature-97522/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%AE%E3%81%BF%E3%81%A1%E4%BD%8F%E5%90%89%E8%8A%B1%E7%81%AB%E3%81%BE%E3%81%A4%E3%82%8A",
      "checked_on": "2026-12-25"
     }
    ]
@@ -221,6 +541,11 @@
     {
      "source": "innoshima-tourism",
      "url": "https://kanko-innoshima.jp/archives/29843",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E5%B3%B6%E6%B0%B4%E8%BB%8D%E3%81%BE%E3%81%A4%E3%82%8A",
      "checked_on": "2026-12-25"
     }
    ]
@@ -308,6 +633,482 @@
     {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/events/events-106997/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%83%E3%83%81%E3%83%A3%E3%83%BC%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050013,
+   "place": 342050016,
+   "name_ja": "因島水軍まつり（海まつり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "innoshima-tourism",
+     "url": "https://kanko-innoshima.jp/archives/29843",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E5%B3%B6%E6%B0%B4%E8%BB%8D%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050014,
+   "place": 342050017,
+   "name_ja": "尾道みなと祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:4:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/sightseeing/event/detail.html?detail_id=197",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/detail.html?detail_id=197",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050015,
+   "place": 342050018,
+   "name_ja": "尾道 祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/sightseeing/event/detail.html?detail_id=204",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/detail.html?detail_id=204",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050016,
+   "place": 342050019,
+   "name_ja": "尾道 天神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/sightseeing/event/detail.html?detail_id=203",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=3424&ym=202407",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050017,
+   "place": 342050020,
+   "name_ja": "ホーランエ（高根厳島神社 管絃祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%A8_(%E5%BA%83%E5%B3%B6%E7%9C%8C)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050020,
+   "place": 342050022,
+   "name_ja": "山波とんど行事（神明祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050021,
+   "place": 342050023,
+   "name_ja": "大山神社 節分厄祓大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分厄祓大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050022,
+   "place": 342050012,
+   "name_ja": "吉備津彦神社（一宮神社） 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050023,
+   "place": 342050024,
+   "name_ja": "西國寺 節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050024,
+   "place": 342050023,
+   "name_ja": "大山神社 耳祭り・人形供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "耳祭り・人形供養祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050028,
+   "place": 342050023,
+   "name_ja": "大山神社 天神夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天神夏越祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
    ]

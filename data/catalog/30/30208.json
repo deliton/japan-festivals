@@ -77,8 +77,8 @@
    "kind": "shrine",
    "municipality": "30208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "桃山町神田",
+   "town_en": "Momoyamacho Koda",
    "lat": 34.23164,
    "lon": 135.355408,
    "precision": "point",
@@ -94,8 +94,8 @@
    "kind": "temple",
    "municipality": "30208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "粉河",
+   "town_en": "Kokawa",
    "lat": 34.280961,
    "lon": 135.405908,
    "precision": "point",
@@ -118,6 +118,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 302080009,
+   "registry": null,
+   "name_ja": "秋葉大権現神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30208",
+   "address_ja": null,
+   "town_ja": "中鞆渕",
+   "town_en": "Nakatomobuchi",
+   "lat": 34.222325,
+   "lon": 135.45216,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302080010,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine",
+   "kind": "shrine",
+   "municipality": "30208",
+   "address_ja": null,
+   "town_ja": "中三谷",
+   "town_en": "Nakamitani",
+   "lat": 34.291306,
+   "lon": 135.344278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11513672"
+  },
+  {
+   "id": 302080011,
+   "registry": null,
+   "name_ja": "大國主神社",
+   "name_reading": "おおくにぬしじんじゃ",
+   "name_en": "Ōkuninushi Shrine",
+   "kind": "shrine",
+   "municipality": "30208",
+   "address_ja": null,
+   "town_ja": "貴志川町国主",
+   "town_en": "Kishigawacho Kunishi",
+   "lat": 34.204004,
+   "lon": 135.310851,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852584"
+  },
+  {
+   "id": 302080012,
+   "registry": null,
+   "name_ja": "貴志川八幡宮",
+   "name_reading": "きしがわはちまんぐう",
+   "name_en": "Kishigawa-hachimangū",
+   "kind": "shrine",
+   "municipality": "30208",
+   "address_ja": null,
+   "town_ja": "貴志川町岸宮",
+   "town_en": "Kishigawacho Kishimiya",
+   "lat": 34.225139,
+   "lon": 135.297333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852407"
   }
  ],
  "events": [
@@ -229,6 +297,21 @@
     {
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_3739.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kanko-kinokawa.jp/%E5%9B%9B%E5%AD%A3%E3%81%A8%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/粉河産土神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -505,6 +588,47 @@
    ]
   },
   {
+   "id": 302080009,
+   "place": 302080009,
+   "name_ja": "秋葉大権現神社の秋葉祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋葉祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/akiba.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 302080010,
    "place": 302080007,
    "name_ja": "粉河寺 とんど会",
@@ -623,6 +747,211 @@
     {
      "source": "kokawadera",
      "url": "https://www.kokawadera.org/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302080014,
+   "place": 302080010,
+   "name_ja": "春日神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日神社_(紀の川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302080015,
+   "place": 302080011,
+   "name_ja": "大國主神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大國主神社_(紀の川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302080016,
+   "place": 302080012,
+   "name_ja": "貴志川八幡宮 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貴志川八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302080017,
+   "place": 302080011,
+   "name_ja": "大國主神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大國主神社_(紀の川市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302080018,
+   "place": 302080012,
+   "name_ja": "貴志川八幡宮 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貴志川八幡宮",
      "checked_on": "2026-12-25"
     }
    ]

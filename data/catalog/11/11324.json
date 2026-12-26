@@ -1,0 +1,90 @@
+{
+ "places": [
+  {
+   "id": 113240002,
+   "registry": null,
+   "name_ja": "三芳町運動公園・三芳町役場周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11324",
+   "address_ja": null,
+   "town_ja": "大字藤久保",
+   "town_en": null,
+   "lat": 35.83725,
+   "lon": 139.531206,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 113240001,
+   "place": 113240002,
+   "name_ja": "みよしまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "miyoshi-town",
+     "url": "https://www.town.saitama-miyoshi.lg.jp/news/2023-0427-1600-24.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "miyoshi-town",
+     "url": "https://www.town.saitama-miyoshi.lg.jp/life/community/33miyoshimatsuri.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "miyoshi-town",
+     "url": "https://www.town.saitama-miyoshi.lg.jp/kanko/matsuri/sonota/miyoshiMatsuri.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

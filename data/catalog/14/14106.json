@@ -84,6 +84,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141060006,
+   "registry": null,
+   "name_ja": "八幡社 (横浜市保土ケ谷区)",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14106",
+   "address_ja": null,
+   "town_ja": "瀬戸ケ谷町",
+   "town_en": "Setogayacho",
+   "lat": 35.443056,
+   "lon": 139.590861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q140469757"
+  },
+  {
+   "id": 141060007,
+   "registry": null,
+   "name_ja": "子神社",
+   "name_reading": "ねじんじゃ",
+   "name_en": "Ne Shrine",
+   "kind": "shrine",
+   "municipality": "14106",
+   "address_ja": null,
+   "town_ja": "新桜ケ丘一丁目",
+   "town_en": "Shinsakuragaoka 1",
+   "lat": 35.4485,
+   "lon": 139.562194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134892418"
+  },
+  {
+   "id": 141060008,
+   "registry": null,
+   "name_ja": "橘樹神社 (横浜市)",
+   "name_reading": null,
+   "name_en": "Tachibana Shrine (Yokohama)",
+   "kind": "shrine",
+   "municipality": "14106",
+   "address_ja": null,
+   "town_ja": "天王町一丁目",
+   "town_en": "Tennocho 1",
+   "lat": 35.455556,
+   "lon": 139.603611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11544301"
+  },
+  {
+   "id": 141060009,
+   "registry": null,
+   "name_ja": "神明社",
+   "name_reading": null,
+   "name_en": "Shinmeisha Shrine",
+   "kind": "shrine",
+   "municipality": "14106",
+   "address_ja": null,
+   "town_ja": "神戸町",
+   "town_en": "Godocho",
+   "lat": 35.4525,
+   "lon": 139.598056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q674313"
   }
  ],
  "events": [
@@ -343,6 +411,170 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141060006,
+   "place": 141060006,
+   "name_ja": "八幡社 夏季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡社_(横浜市保土ケ谷区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141060007,
+   "place": 141060007,
+   "name_ja": "子神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:9:15:5:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/子神社_(横浜市保土ケ谷区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141060008,
+   "place": 141060008,
+   "name_ja": "橘樹神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:6:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-12",
+     "end": "2027-06-13",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/橘樹神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141060009,
+   "place": 141060009,
+   "name_ja": "神明社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神明社_(横浜市保土ケ谷区)",
      "checked_on": "2026-12-25"
     }
    ]

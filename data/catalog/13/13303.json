@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 133030001,
+   "registry": null,
+   "name_ja": "阿豆佐味天神社",
+   "name_reading": "あずさみてんじんしゃ",
+   "name_en": "Azusami Tenjinsha",
+   "kind": "shrine",
+   "municipality": "13303",
+   "address_ja": null,
+   "town_ja": "大字殿ケ谷",
+   "town_en": null,
+   "lat": 35.761085,
+   "lon": 139.358706,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 133030001,
+   "place": 133030001,
+   "name_ja": "阿豆佐味天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-04",
+     "end": "2027-03-04",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿豆佐味天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

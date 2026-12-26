@@ -1,0 +1,168 @@
+{
+ "places": [
+  {
+   "id": 294440001,
+   "registry": null,
+   "name_ja": "河分神社",
+   "name_reading": "かわわけじんじゃ",
+   "name_en": "Kawawake Shrine",
+   "kind": "shrine",
+   "municipality": "29444",
+   "address_ja": null,
+   "town_ja": "大字中戸",
+   "town_en": null,
+   "lat": 34.306944,
+   "lon": 135.854722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17209251"
+  },
+  {
+   "id": 294440002,
+   "registry": null,
+   "name_ja": "やまなみステージ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29444",
+   "address_ja": null,
+   "town_ja": "大字寺戸",
+   "town_en": null,
+   "lat": 34.310429,
+   "lon": 135.847976,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294440001,
+   "place": 294440001,
+   "name_ja": "河分神社 夏の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/河分神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294440002,
+   "place": 294440001,
+   "name_ja": "河分神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/河分神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294440003,
+   "place": 294440002,
+   "name_ja": "サマーフェスティバルinくろたき",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:11:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/324015/kenmin12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/25086/guide.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

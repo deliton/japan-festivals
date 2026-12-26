@@ -14,6 +14,19 @@
  },
  {
   "id": "21303-002",
+  "url": "https://ja.wikipedia.org/wiki/笠松の奴行列",
+  "source": "wikipedia",
+  "events": [
+   213030001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/笠松の奴行列",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21303-003",
   "url": "https://ja.wikipedia.org/wiki/笠松川まつり",
   "source": "wikipedia",
   "events": [
@@ -26,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21303-003",
+  "id": "21303-004",
   "url": "https://ja.wikipedia.org/wiki/笠松春まつり",
   "source": "wikipedia",
   "events": [
@@ -39,10 +52,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21303-004",
+  "id": "21303-005",
   "url": "https://ja.wikipedia.org/wiki/芭蕉踊",
   "source": "wikipedia",
-  "events": [],
+  "events": [
+   213030002
+  ],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
@@ -50,7 +65,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21303-005",
+  "id": "21303-006",
+  "url": "https://ja.wikipedia.org/wiki/魂生大明神_(笠松町)",
+  "source": "wikipedia",
+  "events": [
+   213030005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/魂生大明神_(笠松町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21303-007",
   "url": "https://www.kankou-gifu.jp/event/detail_4082.html",
   "source": "gifu-tourism",
   "events": [
@@ -63,7 +91,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21303-006",
+  "id": "21303-008",
   "url": "https://www.kankou-gifu.jp/event/detail_4665.html",
   "source": "gifu-tourism",
   "events": [
@@ -73,6 +101,19 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.kankou-gifu.jp/event/detail_4665.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21303-009",
+  "url": "https://www.pref.gifu.lg.jp/page/6756.html",
+  "source": "gifu-prefecture",
+  "events": [
+   213030002
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.gifu.lg.jp/page/6756.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -1,6 +1,20 @@
 [
  {
   "id": "14104-001",
+  "url": "https://ja.wikipedia.org/wiki/吾妻神社_(横浜市)",
+  "source": "wikipedia",
+  "events": [
+   141040020,
+   141040021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/吾妻神社_(横浜市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-002",
   "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
   "source": "kanagawa-tourism",
   "events": [],
@@ -11,7 +25,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-002",
+  "id": "14104-003",
   "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
   "source": "kanagawa-tourism",
   "events": [
@@ -24,7 +38,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-003",
+  "id": "14104-004",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -35,7 +49,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-004",
+  "id": "14104-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -48,7 +62,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-005",
+  "id": "14104-006",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -61,7 +75,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-006",
+  "id": "14104-007",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -74,7 +88,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-007",
+  "id": "14104-008",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -88,7 +102,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-008",
+  "id": "14104-009",
+  "url": "https://www.chinatown.or.jp/event/celebration/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.chinatown.or.jp/event/celebration/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-010",
+  "url": "https://www.chinatown.or.jp/event/celebration/shunsetu2026/",
+  "source": "other",
+  "events": [
+   141040011
+  ],
+  "kind": "organiser",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.chinatown.or.jp/event/celebration/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-011",
   "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/ichiran.html",
   "source": "yokohama-city",
   "events": [],
@@ -99,7 +137,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-009",
+  "id": "14104-012",
   "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r7/r708_r711.html",
   "source": "yokohama-city",
   "events": [
@@ -112,7 +150,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-010",
+  "id": "14104-013",
   "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
   "source": "yokohama-city",
   "events": [
@@ -126,7 +164,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-011",
+  "id": "14104-014",
   "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r808_r811.html",
   "source": "yokohama-city",
   "events": [
@@ -141,7 +179,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-012",
+  "id": "14104-015",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -155,7 +193,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-013",
+  "id": "14104-016",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -168,7 +206,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-014",
+  "id": "14104-017",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p590282.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -181,13 +219,28 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14104-015",
+  "id": "14104-018",
+  "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13271",
+  "source": "yokohama-tourism",
+  "events": [
+   141040012
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-019",
   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
   "source": "yokohama-tourism",
   "events": [
    141040002,
    141040007,
    141040009,
+   141040011,
+   141040012,
    141040013,
    141040015
   ],
@@ -195,6 +248,39 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-020",
+  "url": "https://www.welcome.city.yokohama.jp/hottopics/hanabi/",
+  "source": "yokohama-tourism",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.welcome.city.yokohama.jp/hottopics/hanabi/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-021",
+  "url": "https://www.welcome.city.yokohama.jp/hottopics/kaiko/",
+  "source": "yokohama-tourism",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.welcome.city.yokohama.jp/hottopics/kaiko/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14104-022",
+  "url": "https://yokohama-kanteibyo.com/en/events/",
+  "source": "other",
+  "events": [],
+  "kind": "temple",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://yokohama-kanteibyo.com/en/events/",
   "checked_on": "2026-12-25"
  }
 ]

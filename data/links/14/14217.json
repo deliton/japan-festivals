@@ -1,6 +1,33 @@
 [
  {
   "id": "14217-001",
+  "url": "https://ja.wikipedia.org/wiki/南足柄神社",
+  "source": "wikipedia",
+  "events": [
+   142170015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/南足柄神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-002",
+  "url": "https://ja.wikipedia.org/wiki/足柄神社",
+  "source": "wikipedia",
+  "events": [
+   142170013,
+   142170014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/足柄神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-003",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -11,11 +38,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-002",
+  "id": "14217-004",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
-   142170007
+   142170007,
+   142170008
   ],
   "kind": "preservation",
   "dates": "year",
@@ -24,11 +52,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-003",
+  "id": "14217-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
-   142170007
+   142170007,
+   142170008
   ],
   "kind": "preservation",
   "dates": "year",
@@ -37,13 +66,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-004",
+  "id": "14217-006",
   "url": "https://www.city.minamiashigara.kanagawa.jp/welcome/event/",
   "source": "minamiashigara-city",
   "events": [
    142170001,
    142170006,
-   142170007
+   142170007,
+   142170008
   ],
   "kind": "city_events",
   "dates": "rule",
@@ -52,7 +82,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-005",
+  "id": "14217-007",
+  "url": "https://www.kanagawa-kankou.or.jp/event/7907",
+  "source": "kanagawa-tourism",
+  "events": [
+   142170012
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14217-008",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
   "source": "kanagawa-tourism",
   "events": [
@@ -66,7 +109,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-006",
+  "id": "14217-009",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -79,7 +122,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14217-007",
+  "id": "14217-010",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
   "source": "kanagawa-prefecture",
   "events": [

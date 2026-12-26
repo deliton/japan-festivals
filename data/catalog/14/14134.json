@@ -67,6 +67,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141340005,
+   "registry": null,
+   "name_ja": "二子神社",
+   "name_reading": "ふたこじんじゃ",
+   "name_en": "Futako Shrine",
+   "kind": "shrine",
+   "municipality": "14134",
+   "address_ja": null,
+   "town_ja": "二子一丁目",
+   "town_en": "Futago 1",
+   "lat": 35.608611,
+   "lon": 139.621389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21480958"
+  },
+  {
+   "id": 141340006,
+   "registry": null,
+   "name_ja": "橘樹神社 (川崎市)",
+   "name_reading": null,
+   "name_en": "Tachibana Shrine (Kawasaki City)",
+   "kind": "shrine",
+   "municipality": "14134",
+   "address_ja": null,
+   "town_ja": "子母口富士見台",
+   "town_en": null,
+   "lat": 35.572736,
+   "lon": 139.626058,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11544300"
   }
  ],
  "events": [
@@ -170,6 +204,16 @@
      "source": "kanagawa-tourism",
      "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多摩川花火大会_(世田谷区・川崎市)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.k-kankou.jp/fireworks/overview/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -251,6 +295,88 @@
     {
      "source": "kawasaki-city",
      "url": "https://www.city.kawasaki.jp/250/page/0000001881.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141340005,
+   "place": 141340005,
+   "name_ja": "二子神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/二子神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141340006,
+   "place": 141340006,
+   "name_ja": "橘樹神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/橘樹神社_(川崎市)",
      "checked_on": "2026-12-25"
     }
    ]

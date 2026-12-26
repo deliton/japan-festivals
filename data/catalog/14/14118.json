@@ -84,6 +84,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141180007,
+   "registry": null,
+   "name_ja": "センター南駅周辺（都筑区総合庁舎周辺）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14118",
+   "address_ja": null,
+   "town_ja": "茅ケ崎中央",
+   "town_en": "Chigasakichuo",
+   "lat": 35.546939,
+   "lon": 139.573405,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 141180008,
+   "registry": null,
+   "name_ja": "杉山神社",
+   "name_reading": "すぎやまじんじゃ",
+   "name_en": "Sugiyama Shrine",
+   "kind": "shrine",
+   "municipality": "14118",
+   "address_ja": null,
+   "town_ja": "中川六丁目",
+   "town_en": "Nakagawa 6",
+   "lat": 35.55455,
+   "lon": 139.576311,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17994300"
+  },
+  {
+   "id": 141180009,
+   "registry": null,
+   "name_ja": "杉山神社",
+   "name_reading": "すぎやまじんじゃ",
+   "name_en": "Sugiyama Shrine (Chigasaki)",
+   "kind": "shrine",
+   "municipality": "14118",
+   "address_ja": null,
+   "town_ja": "茅ケ崎中央",
+   "town_en": "Chigasakichuo",
+   "lat": 35.548725,
+   "lon": 139.572983,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17994298"
   }
  ],
  "events": [
@@ -191,6 +242,73 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/tsuzuki/shokai/fuoto/hello_kutyo2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141180003,
+   "place": 141180007,
+   "name_ja": "都筑区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yokohama-city",
+     "url": "https://www.city.yokohama.lg.jp/tsuzuki/shokai/fuoto/hello_kutyo2026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokohama-city",
+     "url": "https://www.city.yokohama.lg.jp/tsuzuki/kurashi/kyodo_manabi/kyodo_shien/shien/tsuzukikuminnmaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokohama-city",
+     "url": "https://www.city.yokohama.lg.jp/faq/kukyoku/tsuzuki/tsuzuki-chiiki/20211014153527647.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -362,6 +480,88 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/tsuzuki/shokai/fuoto/hello_kutyo2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141180015,
+   "place": 141180008,
+   "name_ja": "杉山神社 例大祭（中川）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（中川）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市都筑区中川)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141180016,
+   "place": 141180009,
+   "name_ja": "杉山神社 例大祭（茅ケ崎中央）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（茅ケ崎中央）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市都筑区茅ケ崎中央)",
      "checked_on": "2026-12-25"
     }
    ]

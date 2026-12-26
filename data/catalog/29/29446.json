@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 294460003,
+   "registry": null,
+   "name_ja": "みたらい渓谷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29446",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294460004,
+   "registry": null,
+   "name_ja": "天河大弁財天社",
+   "name_reading": "てんかわだいべんざいてんしゃ",
+   "name_en": "Tenkawa Daibenzaiten-sha",
+   "kind": "shrine",
+   "municipality": "29446",
+   "address_ja": null,
+   "town_ja": "大字坪内",
+   "town_en": null,
+   "lat": 34.202991,
+   "lon": 135.872759,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -52,17 +86,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "fire",
-   "rule": null,
+   "rule": "F:8:3:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-03",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -73,6 +107,16 @@
     {
      "source": "nara-tourism",
      "url": "https://yamatoji.nara-kankou.or.jp/page/page_61.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tenkawa-village",
+     "url": "https://www.vill.tenkawa.nara.jp/tourism/news/5455/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -360,6 +404,221 @@
     {
      "source": "tenkawa-shrine",
      "url": "https://www.tenkawa-jinja.or.jp/saitenshinji",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294460009,
+   "place": 294460002,
+   "name_ja": "天河大辨財天社 おんだ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おんだ祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tenkawa-shrine",
+     "url": "https://www.tenkawa-jinja.or.jp/saitenshinji",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294460010,
+   "place": 294460002,
+   "name_ja": "天河大辨財天社 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tenkawa-shrine",
+     "url": "https://www.tenkawa-jinja.or.jp/saitenshinji",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294460011,
+   "place": 294460002,
+   "name_ja": "天河大辨財天社 観月祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観月祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tenkawa-shrine",
+     "url": "https://www.tenkawa-jinja.or.jp/saitenshinji",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294460012,
+   "place": 294460003,
+   "name_ja": "天の川もみじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/327487/kenmin11.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294460013,
+   "place": 294460004,
+   "name_ja": "天河大辨財天社 弥山奥宮大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天河大弁財天社",
      "checked_on": "2026-12-25"
     }
    ]

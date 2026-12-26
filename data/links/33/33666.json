@@ -1,6 +1,19 @@
 [
  {
   "id": "33666-001",
+  "url": "https://ja.wikipedia.org/wiki/護法祭",
+  "source": "wikipedia",
+  "events": [
+   336660003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/護法祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33666-002",
   "url": "https://www.okayama-jinjacho.or.jp/life/event/",
   "source": "okayama-jinjacho",
   "events": [
@@ -30,7 +43,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-002",
+  "id": "33666-003",
+  "url": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33666-004",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -41,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-003",
+  "id": "33666-005",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
   "events": [],
@@ -52,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-004",
+  "id": "33666-006",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -65,7 +89,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-005",
+  "id": "33666-007",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -76,7 +100,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-006",
+  "id": "33666-008",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -87,7 +111,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-007",
+  "id": "33666-009",
+  "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   336660025
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33666-010",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -101,7 +138,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33666-008",
+  "id": "33666-011",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [
@@ -111,6 +148,30 @@
   "dates": "none",
   "newest_year": 2023,
   "index": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33666-012",
+  "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/",
+  "source": "kumenan-town",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33666-013",
+  "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/202508.html",
+  "source": "kumenan-town",
+  "events": [
+   336660001
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/",
   "checked_on": "2026-12-25"
  }
 ]

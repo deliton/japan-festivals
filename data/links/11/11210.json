@@ -21,7 +21,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11210-003",
@@ -36,7 +36,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11210-004",
@@ -47,10 +47,78 @@
   "dates": "none",
   "newest_year": 2025,
   "index": "https://chocotabi-saitama.jp/cat_event/festival/page/3/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11210-005",
+  "url": "https://chocotabi-saitama.jp/event/24327/",
+  "source": "chocotabi-saitama",
+  "events": [
+   112100010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11210-006",
+  "url": "https://ja.wikipedia.org/wiki/千方神社_(加須市中央)",
+  "source": "wikipedia",
+  "events": [
+   112100014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/千方神社_(加須市中央)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11210-007",
+  "url": "https://ja.wikipedia.org/wiki/玉敷神社",
+  "source": "wikipedia",
+  "events": [
+   112100002,
+   112100003,
+   112100011,
+   112100012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/玉敷神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11210-008",
+  "url": "https://ja.wikipedia.org/wiki/總願寺",
+  "source": "wikipedia",
+  "events": [
+   112100009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/總願寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11210-009",
+  "url": "https://kazo-kankou.jp/?page_id=271",
+  "source": "other",
+  "events": [
+   112100010
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://kazo-kankou.jp/?page_id=271",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11210-010",
   "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34730.html",
   "source": "kazo-city",
   "events": [
@@ -63,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11210-006",
+  "id": "11210-011",
   "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34733.html",
   "source": "kazo-city",
   "events": [
@@ -76,7 +144,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11210-007",
+  "id": "11210-012",
   "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34740.html",
   "source": "kazo-city",
   "events": [
@@ -89,7 +157,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11210-008",
+  "id": "11210-013",
   "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/36850.html",
   "source": "kazo-city",
   "events": [
@@ -102,7 +170,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11210-009",
+  "id": "11210-014",
+  "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/15525.html",
+  "source": "kazo-city",
+  "events": [
+   112100009
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/15525.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11210-015",
   "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/36824.html",
   "source": "kazo-city",
   "events": [
@@ -116,6 +197,6 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

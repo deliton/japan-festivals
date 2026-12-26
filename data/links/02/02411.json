@@ -12,6 +12,17 @@
  },
  {
   "id": "02411-002",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02411-003",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [],
@@ -22,7 +33,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02411-003",
+  "id": "02411-004",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+  "source": "aomori-prefecture",
+  "events": [
+   24110001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02411-005",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -33,7 +57,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02411-004",
+  "id": "02411-006",
   "url": "https://www.rokkasho.jp/index.cfm/8,316,18,html",
   "source": "other",
   "events": [

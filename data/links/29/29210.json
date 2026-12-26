@@ -1,11 +1,28 @@
 [
  {
   "id": "29210-001",
+  "url": "https://ja.wikipedia.org/wiki/鹿島神社%20(香芝市)",
+  "source": "wikipedia",
+  "events": [
+   292100004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鹿島神社%20(香芝市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29210-002",
   "url": "https://local-media.heteml.net/archives/76312",
   "source": "localog",
   "events": [
    292100001,
-   292100003
+   292100002,
+   292100003,
+   292100004,
+   292100005,
+   292100006
   ],
   "kind": "local_news",
   "dates": "rule",
@@ -14,7 +31,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29210-002",
+  "id": "29210-003",
   "url": "https://nara.blue/8gatu-bonodori/",
   "source": "nara-blue",
   "events": [
@@ -28,7 +45,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29210-003",
+  "id": "29210-004",
+  "url": "https://www.city.kashiba.lg.jp/site/press-release/",
+  "source": "kashiba-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kashiba.lg.jp/site/press-release/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29210-005",
+  "url": "https://www.city.kashiba.lg.jp/site/press-release/61491.html",
+  "source": "kashiba-city",
+  "events": [
+   292100006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.kashiba.lg.jp/site/press-release/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29210-006",
+  "url": "https://www.pref.nara.lg.jp/documents/22443/kenmin10.pdf",
+  "source": "nara-prefecture",
+  "events": [
+   292100010
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29210-007",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
   "source": "nara-prefecture",
   "events": [],

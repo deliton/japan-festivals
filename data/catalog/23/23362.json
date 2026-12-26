@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 233620001,
+   "registry": null,
+   "name_ja": "船塚神社",
+   "name_reading": "ふなつかじんじゃ",
+   "name_en": "Funatsuka Shrine",
+   "kind": "shrine",
+   "municipality": "23362",
+   "address_ja": null,
+   "town_ja": "大字高雄",
+   "town_en": null,
+   "lat": 35.357178,
+   "lon": 136.917131,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109603263"
+  }
+ ],
+ "events": [
+  {
+   "id": 233620001,
+   "place": 233620001,
+   "name_ja": "船塚神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/船塚神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

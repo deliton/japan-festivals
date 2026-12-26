@@ -70,7 +70,9 @@
   "id": "34213-006",
   "url": "https://hatsu-navi.jp/event/goryoesai/",
   "source": "hatsukaichi-tourism",
-  "events": [],
+  "events": [
+   342130040
+  ],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
@@ -124,7 +126,10 @@
    342130036,
    342130041,
    342130042,
-   342130043
+   342130043,
+   342130044,
+   342130045,
+   342130046
   ],
   "kind": "tourism_association",
   "dates": "rule",
@@ -134,6 +139,61 @@
  },
  {
   "id": "34213-011",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   342130048
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34213-012",
+  "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%BE%A1%E5%89%8D%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   342130040
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%BE%A1%E5%89%8D%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34213-013",
+  "url": "https://ja.wikipedia.org/wiki/%E7%AE%A1%E7%B5%83%E7%A5%AD",
+  "source": "wikipedia",
+  "events": [
+   342130015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%AE%A1%E7%B5%83%E7%A5%AD",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34213-014",
+  "url": "https://ja.wikipedia.org/wiki/%E9%80%9F%E8%B0%B7%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   342130050,
+   342130051,
+   342130052,
+   342130053
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%80%9F%E8%B0%B7%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34213-015",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [
@@ -146,7 +206,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34213-012",
+  "id": "34213-016",
   "url": "https://www.miyajima.or.jp/event/event01.html",
   "source": "miyajima-tourism",
   "events": [
@@ -160,7 +220,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34213-013",
+  "id": "34213-017",
   "url": "https://www.miyajima.or.jp/event/event03.html",
   "source": "miyajima-tourism",
   "events": [
@@ -176,14 +236,15 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34213-014",
+  "id": "34213-018",
   "url": "https://www.miyajima.or.jp/event/event04.html",
   "source": "miyajima-tourism",
   "events": [
    342130001,
    342130011,
    342130020,
-   342130024
+   342130024,
+   342130048
   ],
   "kind": "tourism_association",
   "dates": "rule",
@@ -192,7 +253,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34213-015",
+  "id": "34213-019",
   "url": "https://www.miyajima.or.jp/event/pdf/print.pdf",
   "source": "miyajima-tourism",
   "events": [
@@ -237,7 +298,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34213-016",
+  "id": "34213-020",
+  "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=9",
+  "source": "other",
+  "events": [
+   342130054
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34213-021",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [

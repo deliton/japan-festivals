@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23114",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 35.074444,
-   "lon": 136.943333,
-   "precision": "point",
-   "position_source": "wikidata",
+   "town_ja": "鳴海町",
+   "town_en": "Narumicho ",
+   "lat": 35.086478,
+   "lon": 136.953366,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": "Q11675363"
   },
   {
@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "23114",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "鳴海町",
+   "town_en": "Narumicho ",
    "lat": 35.086417,
    "lon": 136.953238,
    "precision": "point",
@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 231140005,
+   "registry": null,
+   "name_ja": "大高緑地",
+   "name_reading": null,
+   "name_en": "Ōdaka Ryokuchi",
+   "kind": "venue",
+   "municipality": "23114",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.063532,
+   "lon": 136.954451,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11441972"
+  },
+  {
    "id": 231140006,
    "registry": null,
    "name_ja": "大高町一帯（氷上姉子神社）",
@@ -77,12 +94,12 @@
    "kind": "shrine",
    "municipality": "23114",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大高町",
+   "town_en": "Odakacho",
+   "lat": 35.058498,
+   "lon": 136.948783,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -94,12 +111,12 @@
    "kind": "venue",
    "municipality": "23114",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "有松",
+   "town_en": "Arimatsu",
+   "lat": 35.066532,
+   "lon": 136.970207,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -451,12 +468,12 @@
    "kind": "shrine",
    "municipality": "23114",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大高町",
+   "town_en": "Odakacho",
+   "lat": 35.058498,
+   "lon": 136.948783,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -468,13 +485,47 @@
    "kind": "shrine",
    "municipality": "23114",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大高町",
+   "town_en": "Odakacho",
+   "lat": 35.058498,
+   "lon": 136.948783,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 231140037,
+   "registry": null,
+   "name_ja": "八ツ尾八幡社",
+   "name_reading": "やつおはちまんしゃ",
+   "name_en": "Yatsuo Hachiman-sha",
+   "kind": "shrine",
+   "municipality": "23114",
+   "address_ja": null,
+   "town_ja": "八つ松一丁目",
+   "town_en": "Yatsumatsu 1",
+   "lat": 35.077556,
+   "lon": 136.9855,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135409984"
+  },
+  {
+   "id": 231140038,
+   "registry": null,
+   "name_ja": "桶狭間神明社",
+   "name_reading": null,
+   "name_en": "Okehazama-Shimmei-sha",
+   "kind": "shrine",
+   "municipality": "23114",
+   "address_ja": null,
+   "town_ja": "桶狭間神明",
+   "town_en": "Okehazamashimmei",
+   "lat": 35.052278,
+   "lon": 136.968444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17224724"
   }
  ],
  "events": [
@@ -516,6 +567,11 @@
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -556,6 +612,16 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/成海神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -661,7 +727,7 @@
    "id": 231140006,
    "place": 231140006,
    "name_ja": "大高祭り",
-   "name_reading": null,
+   "name_reading": "おおだかまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -715,6 +781,11 @@
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大高祭り",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -734,17 +805,17 @@
    "category": "community",
    "scale": "national",
    "motif": "general",
-   "rule": "M:6",
+   "rule": "SATSUN:6:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-05",
+     "end": "2027-06-06",
      "month": 6,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -760,6 +831,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://shibori-kaikan.com/recomended/maturi/41th",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/有松天満社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1853,6 +1934,211 @@
     {
      "source": "atsuta-jingu",
      "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231140033,
+   "place": 231140037,
+   "name_ja": "八ツ尾八幡社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八ツ尾八幡社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231140034,
+   "place": 231140038,
+   "name_ja": "桶狭間神明社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/桶狭間神明社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231140035,
+   "place": 231140003,
+   "name_ja": "有松天満社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/有松天満社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231140036,
+   "place": 231140001,
+   "name_ja": "鳴海八幡宮 輪くぐり神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "輪くぐり神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:30:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-30",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鳴海八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231140037,
+   "place": 231140005,
+   "name_ja": "緑区区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/033/557/2506_midori_ren.pdf",
      "checked_on": "2026-12-25"
     }
    ]

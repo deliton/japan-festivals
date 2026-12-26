@@ -103,6 +103,40 @@
    "wikidata": null
   },
   {
+   "id": 262030008,
+   "registry": null,
+   "name_ja": "島万神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262030009,
+   "registry": null,
+   "name_ja": "阿須々岐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 262030010,
    "registry": null,
    "name_ja": "於与岐八幡宮",
@@ -135,9 +169,327 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 262030012,
+   "registry": null,
+   "name_ja": "由良川河川敷（綾部）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262030013,
+   "registry": null,
+   "name_ja": "あやべグンゼスクエア",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262030014,
+   "registry": null,
+   "name_ja": "弥仙会館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": "於与岐町",
+   "town_en": "Oyogicho",
+   "lat": 35.378037,
+   "lon": 135.358027,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262030015,
+   "registry": null,
+   "name_ja": "厄除神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262030016,
+   "registry": null,
+   "name_ja": "山家城址公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": "広瀬町",
+   "town_en": "Hirosecho",
+   "lat": 35.303148,
+   "lon": 135.326678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262030017,
+   "registry": null,
+   "name_ja": "京都府中丹文化会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": "里町",
+   "town_en": "Satocho",
+   "lat": 35.312801,
+   "lon": 135.264069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262030018,
+   "registry": null,
+   "name_ja": "あやべグンゼスクエア",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": "青野町",
+   "town_en": "Aonocho",
+   "lat": 35.305678,
+   "lon": 135.259105,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262030019,
+   "registry": null,
+   "name_ja": "あやべ・日東精工アリーナ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": "西町三丁目",
+   "town_en": "Nishimachi 3",
+   "lat": 35.302601,
+   "lon": 135.255917,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262030020,
+   "registry": null,
+   "name_ja": "綾部天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 262030021,
+   "registry": null,
+   "name_ja": "楞厳寺",
+   "name_reading": null,
+   "name_en": "Ryōgon-ji Temple",
+   "kind": "temple",
+   "municipality": "26203",
+   "address_ja": null,
+   "town_ja": "舘町",
+   "town_en": "Tachicho",
+   "lat": 35.324139,
+   "lon": 135.224333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17214062"
   }
  ],
  "events": [
+  {
+   "id": 262030001,
+   "place": 262030012,
+   "name_ja": "あやべ水無月まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/ayabeminatsuki_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030002,
+   "place": 262030013,
+   "name_ja": "あやべ丹の国まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/699",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/ninokunimatsuri_2025/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030003,
+   "place": 262030014,
+   "name_ja": "山菜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1529",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/sansaimatsuri_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 262030004,
    "place": 262030002,
@@ -279,13 +631,13 @@
    "motif": "setsubun",
    "rule": "SETSU",
    "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-03",
-     "end": "2027-02-03",
+     "end": "2027-02-04",
      "month": 2,
      "state": "expected",
      "alternative_start": null,
@@ -296,8 +648,64 @@
    "past": [],
    "sources": [
     {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1595",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "ayabe-tourism",
      "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030008,
+   "place": 262030015,
+   "name_ja": "綾部厄除大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-17",
+     "end": "2027-02-18",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1585",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-city-tourism",
+     "url": "https://ja.kyoto.travel/event/single.php?event_id=13423",
      "checked_on": "2026-12-25"
     }
    ]
@@ -377,6 +785,190 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030011,
+   "place": 262030016,
+   "name_ja": "さくら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/sakuramatsuri_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030012,
+   "place": 262030017,
+   "name_ja": "ドンドコ夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/dondoko_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030013,
+   "place": 262030018,
+   "name_ja": "あやべ夏あかり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:11:5",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/natsuakari_2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030014,
+   "place": 262030019,
+   "name_ja": "あやべオータムフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ayabe-tourism",
+     "url": "https://www.ayabe-kankou.net/event/autumnfesta_2026/",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "ayabe-tourism",
      "url": "https://www.ayabe-kankou.net/event/",
@@ -530,8 +1122,8 @@
    "motif": "ebisu",
    "rule": "F:1:9:2",
    "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -547,6 +1139,11 @@
    "past": [],
    "sources": [
     {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1623",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "ayabe-tourism",
      "url": "https://www.ayabe-kankou.net/event/",
      "checked_on": "2026-12-25"
@@ -554,6 +1151,211 @@
     {
      "source": "ayabe-tourism",
      "url": "https://www.ayabe-kankou.net/spot/hatsuebisu/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030021,
+   "place": 262030020,
+   "name_ja": "初天神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-25",
+     "end": "2027-01-25",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1609",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030022,
+   "place": 262030021,
+   "name_ja": "初弘法・柴燈大護摩祈願",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-21",
+     "end": "2027-01-21",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/楞厳寺_(綾部市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030023,
+   "place": 262030004,
+   "name_ja": "春季大祭・お田植式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/700",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030024,
+   "place": 262030009,
+   "name_ja": "茗荷祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1604",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262030025,
+   "place": 262030008,
+   "name_ja": "筍祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-04",
+     "end": "2027-02-04",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1593",
      "checked_on": "2026-12-25"
     }
    ]

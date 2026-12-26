@@ -15,11 +15,36 @@
  },
  {
   "id": "29385-002",
+  "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+  "source": "nara-blue",
+  "events": [
+   293850001
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29385-003",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29385-004",
   "url": "https://sonimura.com/event/",
   "source": "soni-tourism",
   "events": [
    293850001,
-   293850003
+   293850003,
+   293850005
   ],
   "kind": "tourism_association",
   "dates": "both",
@@ -28,7 +53,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-003",
+  "id": "29385-005",
+  "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
+  "source": "other",
+  "events": [
+   293850003
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29385-006",
+  "url": "https://www.pref.nara.lg.jp/documents/25086/guide.pdf",
+  "source": "nara-prefecture",
+  "events": [
+   293850002
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29385-007",
   "url": "https://www.pref.nara.lg.jp/documents/25638/11_guide.pdf",
   "source": "nara-prefecture",
   "events": [
@@ -41,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-004",
+  "id": "29385-008",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
   "source": "nara-prefecture",
   "events": [
@@ -54,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-005",
+  "id": "29385-009",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?ym=202610",
   "source": "nara-tourism",
   "events": [
@@ -67,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29385-006",
+  "id": "29385-010",
   "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
   "source": "nara-tourism",
   "events": [

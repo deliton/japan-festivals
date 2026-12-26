@@ -14,6 +14,37 @@
  },
  {
   "id": "14214-002",
+  "url": "https://isehara-kanko.com/annual-schedule/",
+  "source": "isehara-tourism",
+  "events": [
+   142140003,
+   142140007,
+   142140008,
+   142140032,
+   142140033,
+   142140034
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://isehara-kanko.com/annual-schedule/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-003",
+  "url": "https://isehara-kanko.com/dokan-festival/",
+  "source": "isehara-tourism",
+  "events": [
+   142140009
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://isehara-kanko.com/dokan-festival/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-004",
   "url": "https://isehara-kanko.com/fes/",
   "source": "isehara-tourism",
   "events": [
@@ -22,6 +53,7 @@
    142140006,
    142140007,
    142140008,
+   142140009,
    142140010
   ],
   "kind": "tourism_association",
@@ -31,7 +63,92 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-003",
+  "id": "14214-005",
+  "url": "https://ja.wikipedia.org/wiki/上粕屋神社",
+  "source": "wikipedia",
+  "events": [
+   142140028
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/上粕屋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-006",
+  "url": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
+  "source": "wikipedia",
+  "events": [
+   142140011,
+   142140015,
+   142140021,
+   142140024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-007",
+  "url": "https://ja.wikipedia.org/wiki/大山阿夫利神社",
+  "source": "wikipedia",
+  "events": [
+   142140013,
+   142140025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大山阿夫利神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-008",
+  "url": "https://ja.wikipedia.org/wiki/比々多神社",
+  "source": "wikipedia",
+  "events": [
+   142140006,
+   142140014,
+   142140030,
+   142140031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/比々多神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-009",
+  "url": "https://ja.wikipedia.org/wiki/比比多神社",
+  "source": "wikipedia",
+  "events": [
+   142140029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/比比多神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-010",
+  "url": "https://ja.wikipedia.org/wiki/高部屋神社",
+  "source": "wikipedia",
+  "events": [
+   142140027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高部屋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-011",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -42,7 +159,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-004",
+  "id": "14214-012",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -55,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-005",
+  "id": "14214-013",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -68,7 +185,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-006",
+  "id": "14214-014",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -81,7 +198,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-007",
+  "id": "14214-015",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -94,7 +211,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-008",
+  "id": "14214-016",
   "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
   "source": "isehara-city",
   "events": [
@@ -104,6 +221,7 @@
    142140006,
    142140007,
    142140008,
+   142140009,
    142140010,
    142140011,
    142140012,
@@ -128,7 +246,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-009",
+  "id": "14214-017",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -142,7 +260,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-010",
+  "id": "14214-018",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [

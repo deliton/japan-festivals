@@ -1,9 +1,50 @@
 [
  {
   "id": "13381-001",
+  "url": "https://ja.wikipedia.org/wiki/富賀神社",
+  "source": "wikipedia",
+  "events": [
+   133810004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/富賀神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13381-002",
+  "url": "https://ja.wikipedia.org/wiki/御祭神社",
+  "source": "wikipedia",
+  "events": [
+   133810003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御祭神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13381-003",
+  "url": "https://ja.wikipedia.org/wiki/御笏神社",
+  "source": "wikipedia",
+  "events": [
+   133810001,
+   133810002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御笏神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13381-004",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
   "events": [
+   133810001,
    133810002,
    133810003
   ],

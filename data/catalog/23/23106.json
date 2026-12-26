@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "栄三丁目",
+   "town_en": "Sakae 3",
+   "lat": 35.165759,
+   "lon": 136.905971,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "23106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "丸の内二丁目",
+   "town_en": "Marunochi 2",
+   "lat": 35.176481,
+   "lon": 136.898759,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -60,30 +60,30 @@
    "kind": "temple",
    "municipality": "23106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大須二丁目",
+   "town_en": "Osu 2",
+   "lat": 35.15976,
+   "lon": 136.90051,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
    "id": 231060005,
    "registry": null,
    "name_ja": "成田山萬福院",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "まんぷくいん",
+   "name_en": "Manpuku-in Temple",
    "kind": "temple",
    "municipality": "23106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "栄五丁目",
+   "town_en": "Sakae 5",
+   "lat": 35.162317,
+   "lon": 136.912739,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620491"
   },
   {
    "id": 231060006,
@@ -141,17 +141,17 @@
    "registry": null,
    "name_ja": "洲崎神社",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Suzaki Shrine",
    "kind": "shrine",
    "municipality": "23106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "栄一丁目",
+   "town_en": "Sakae 1",
+   "lat": 35.163056,
+   "lon": 136.893056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11556515"
   },
   {
    "id": 231060010,
@@ -186,6 +186,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 231060017,
+   "registry": null,
+   "name_ja": "大須商店街・大須観音",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 231060018,
+   "registry": null,
+   "name_ja": "闇之森八幡社",
+   "name_reading": null,
+   "name_en": "Kuragarinomori Hachimansha",
+   "kind": "shrine",
+   "municipality": "23106",
+   "address_ja": null,
+   "town_ja": "正木二丁目",
+   "town_en": "Masaki 2",
+   "lat": 35.148333,
+   "lon": 136.896389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11656548"
+  },
+  {
+   "id": 231060019,
+   "registry": null,
+   "name_ja": "三輪神社",
+   "name_reading": "みわじんじゃ",
+   "name_en": "Miwa Shrine",
+   "kind": "shrine",
+   "municipality": "23106",
+   "address_ja": null,
+   "town_ja": "大須三丁目",
+   "town_en": "Osu 3",
+   "lat": 35.160889,
+   "lon": 136.905583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60297838"
+  },
+  {
+   "id": 231060020,
+   "registry": null,
+   "name_ja": "桜天神社",
+   "name_reading": "さくらてんじんしゃ",
+   "name_en": "Sakura-tenjinsha",
+   "kind": "shrine",
+   "municipality": "23106",
+   "address_ja": null,
+   "town_ja": "錦二丁目",
+   "town_en": "Nishiki 2",
+   "lat": 35.17275,
+   "lon": 136.90125,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11537963"
+  },
+  {
+   "id": 231060021,
+   "registry": null,
+   "name_ja": "泥江縣神社",
+   "name_reading": "ひじえあがたじんじゃ",
+   "name_en": "Hijieagata Shrine",
+   "kind": "shrine",
+   "municipality": "23106",
+   "address_ja": null,
+   "town_ja": "錦一丁目",
+   "town_en": "Nishiki 1",
+   "lat": 35.171297,
+   "lon": 136.893831,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60441200"
   }
  ],
  "events": [
@@ -237,6 +322,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -277,6 +367,11 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -386,6 +481,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/58/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -431,6 +531,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/2019/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -559,23 +664,29 @@
    "category": "city",
    "scale": "national",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "SATSUN:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-18",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-now",
@@ -586,6 +697,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/62/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1042769.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -593,7 +709,7 @@
    "id": 231060009,
    "place": 231060008,
    "name_ja": "にっぽんど真ん中祭り",
-   "name_reading": null,
+   "name_reading": "にっぽんどまんなかまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -605,23 +721,28 @@
    "category": "community",
    "scale": "national",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "WD:8:-1:6:-2:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-27",
+     "end": "2027-08-29",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-29",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-28",
@@ -647,6 +768,16 @@
     {
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1049524/1053686.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1037758.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/にっぽんど真ん中祭り",
      "checked_on": "2026-12-25"
     }
    ]
@@ -849,7 +980,7 @@
    "id": 231060014,
    "place": 231060011,
    "name_ja": "広小路夏まつり",
-   "name_reading": null,
+   "name_reading": "ひろこうじなつまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -861,10 +992,10 @@
    "category": "community",
    "scale": "national",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "SAT:8:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -878,16 +1009,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-22",
@@ -903,6 +1039,16 @@
     {
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1049524/1053686.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/広小路夏まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1037758.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -945,6 +1091,11 @@
      "source": "nagoya-tourism",
      "url": "https://www.nagoya-info.jp/event/detail/105/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -985,6 +1136,257 @@
     {
      "source": "nagoya-tourism",
      "url": "https://www.nagoya-info.jp/event/detail/105/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231060017,
+   "place": 231060017,
+   "name_ja": "大須大道町人祭",
+   "name_reading": "おおすだいどうちょうにんまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大須大道町人祭",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1014028/1014045/1014049.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231060018,
+   "place": 231060018,
+   "name_ja": "闇之森八幡社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/闇之森八幡社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231060019,
+   "place": 231060019,
+   "name_ja": "三輪神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三輪神社_(名古屋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231060020,
+   "place": 231060020,
+   "name_ja": "桜天神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-24",
+     "end": "2027-03-25",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/桜天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231060021,
+   "place": 231060009,
+   "name_ja": "洲崎神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:13:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/洲崎神社_(名古屋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231060022,
+   "place": 231060021,
+   "name_ja": "泥江縣神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泥江縣神社",
      "checked_on": "2026-12-25"
     }
    ]

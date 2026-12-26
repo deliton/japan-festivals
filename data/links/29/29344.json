@@ -1,9 +1,22 @@
 [
  {
   "id": "29344-001",
-  "url": "https://ikaruga-kanko.com/season/details.php?mode=3",
+  "url": "https://ikaruga-kanko.com/season/details.php?mode=2",
   "source": "other",
   "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://ikaruga-kanko.com/season/details.php?mode=2",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-002",
+  "url": "https://ikaruga-kanko.com/season/details.php?mode=3",
+  "source": "other",
+  "events": [
+   293440004
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -11,7 +24,135 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29344-002",
+  "id": "29344-003",
+  "url": "https://ja.wikipedia.org/wiki/斑鳩神社",
+  "source": "wikipedia",
+  "events": [
+   293440005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/斑鳩神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-004",
+  "url": "https://ja.wikipedia.org/wiki/法輪寺%20(奈良県斑鳩町)",
+  "source": "wikipedia",
+  "events": [
+   293440008,
+   293440009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/法輪寺%20(奈良県斑鳩町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-005",
+  "url": "https://ja.wikipedia.org/wiki/法隆寺",
+  "source": "wikipedia",
+  "events": [
+   293440007,
+   293440010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/法隆寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-006",
+  "url": "https://ja.wikipedia.org/wiki/聖徳太子のお会式",
+  "source": "wikipedia",
+  "events": [
+   293440007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/聖徳太子のお会式",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-007",
+  "url": "https://ja.wikipedia.org/wiki/龍田神社",
+  "source": "wikipedia",
+  "events": [
+   293440006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/龍田神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-008",
+  "url": "https://nara.blue/2026-7-naraken-hanabi-taikai/",
+  "source": "nara-blue",
+  "events": [
+   293440012
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-009",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   293440011
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-010",
+  "url": "https://www.horyuji.or.jp/gyouji/",
+  "source": "other",
+  "events": [
+   293440001,
+   293440002,
+   293440003,
+   293440007,
+   293440011,
+   293440013,
+   293440014,
+   293440015,
+   293440016,
+   293440017
+  ],
+  "kind": "temple",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.horyuji.or.jp/gyouji/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-011",
+  "url": "https://www.town.ikaruga.nara.jp/0000002433.html",
+  "source": "ikaruga-town",
+  "events": [
+   293440004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.town.ikaruga.nara.jp/0000002433.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29344-012",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa",
   "source": "nara-tourism",
   "events": [
@@ -24,7 +165,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29344-003",
+  "id": "29344-013",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
   "source": "nara-tourism",
   "events": [
@@ -37,7 +178,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29344-004",
+  "id": "29344-014",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=5",
   "source": "nara-tourism",
   "events": [

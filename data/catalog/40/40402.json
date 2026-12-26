@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 404020002,
+   "registry": null,
+   "name_ja": "長谷寺",
+   "name_reading": null,
+   "name_en": "Chōkoku-ji Temple",
+   "kind": "temple",
+   "municipality": "40402",
+   "address_ja": null,
+   "town_ja": "大字長谷",
+   "town_en": null,
+   "lat": 33.758861,
+   "lon": 130.675444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153008"
   }
  ],
  "events": [
@@ -35,16 +52,16 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 11,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -56,6 +73,93 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404020002,
+   "place": 404020002,
+   "name_ja": "長谷寺 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%AF%BA_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%9E%8D%E6%89%8B%E7%94%BA%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404020003,
+   "place": 404020002,
+   "name_ja": "長谷寺 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%AF%BA_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%9E%8D%E6%89%8B%E7%94%BA%29",
      "checked_on": "2026-12-25"
     }
    ]

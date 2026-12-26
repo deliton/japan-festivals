@@ -1,10 +1,36 @@
 [
  {
   "id": "13421-001",
+  "url": "https://ja.wikipedia.org/wiki/大神山神社_(東京都)",
+  "source": "wikipedia",
+  "events": [
+   134210005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大神山神社_(東京都)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13421-002",
+  "url": "https://www.ogasawaramura.com/11035/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13421-003",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
   "events": [
+   134210002,
    134210003,
+   134210004,
    134210005,
    134210006
   ],
@@ -12,6 +38,47 @@
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://www.tokyo-islands.com/calendar/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13421-004",
+  "url": "https://www.vill.ogasawara.tokyo.jp/category/panel-top_topics/",
+  "source": "ogasawara-village",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.vill.ogasawara.tokyo.jp/category/panel-top_topics/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13421-005",
+  "url": "https://www.vill.ogasawara.tokyo.jp/panel-top_topics/soumuka/6%E6%9C%8822%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E7%88%B6%E5%B3%B6%E8%BF%94%E9%82%84%E7%A5%AD%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99.html/42703/",
+  "source": "ogasawara-village",
+  "events": [
+   134210002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": "https://www.vill.ogasawara.tokyo.jp/category/panel-top_topics/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13421-006",
+  "url": "https://www.visitogasawara.com/eventisland/",
+  "source": "other",
+  "events": [
+   134210002,
+   134210003,
+   134210004,
+   134210005,
+   134210006
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.visitogasawara.com/eventisland/",
   "checked_on": "2026-12-25"
  }
 ]

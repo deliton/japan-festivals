@@ -84,6 +84,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232090007,
+   "registry": null,
+   "name_ja": "新川神社",
+   "name_reading": "しんかわじんじゃ",
+   "name_en": "Shinkawa Shrine",
+   "kind": "shrine",
+   "municipality": "23209",
+   "address_ja": null,
+   "town_ja": "千福町一丁目",
+   "town_en": "Sembukumachi 1",
+   "lat": 34.900364,
+   "lon": 136.992422,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153254"
+  },
+  {
+   "id": 232090008,
+   "registry": null,
+   "name_ja": "八柱神社 (碧南市)",
+   "name_reading": null,
+   "name_en": "Yahashira Shrine (Hekinan)",
+   "kind": "shrine",
+   "municipality": "23209",
+   "address_ja": null,
+   "town_ja": "弥生町三丁目",
+   "town_en": "Yayoimachi 3",
+   "lat": 34.868861,
+   "lon": 136.988889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q86194281"
   }
  ],
  "events": [
@@ -303,6 +337,88 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232090007,
+   "place": 232090007,
+   "name_ja": "新川神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/新川神社_(碧南市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232090008,
+   "place": 232090008,
+   "name_ja": "八柱神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八柱神社_(碧南市)",
      "checked_on": "2026-12-25"
     }
    ]

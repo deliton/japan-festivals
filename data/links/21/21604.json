@@ -4,7 +4,8 @@
   "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
   "source": "wikipedia",
   "events": [
-   216040001
+   216040001,
+   216040002
   ],
   "kind": "wikipedia",
   "dates": "rule",
@@ -14,6 +15,32 @@
  },
  {
   "id": "21604-002",
+  "url": "https://www.pref.gifu.lg.jp/page/6854.html",
+  "source": "gifu-prefecture",
+  "events": [
+   216040002
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.pref.gifu.lg.jp/page/6854.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21604-003",
+  "url": "https://www.vill.shirakawa.lg.jp/2221.htm",
+  "source": "shirakawa-village",
+  "events": [
+   216040002
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.vill.shirakawa.lg.jp/2221.htm",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21604-004",
   "url": "https://www.vill.shirakawa.lg.jp/2223.htm",
   "source": "shirakawa-village",
   "events": [

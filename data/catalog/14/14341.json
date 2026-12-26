@@ -118,6 +118,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 143410008,
+   "registry": null,
+   "name_ja": "六所神社 (大磯町)",
+   "name_reading": null,
+   "name_en": "Rokusho Shrine, Oiso",
+   "kind": "shrine",
+   "municipality": "14341",
+   "address_ja": null,
+   "town_ja": "国府新宿",
+   "town_en": "Kokufushinshuku",
+   "lat": 35.306944,
+   "lon": 139.274444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11392352"
+  },
+  {
+   "id": 143410009,
+   "registry": null,
+   "name_ja": "延台寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "14341",
+   "address_ja": null,
+   "town_ja": "大磯",
+   "town_en": "Oiso",
+   "lat": 35.310111,
+   "lon": 139.3165,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11486483"
   }
  ],
  "events": [
@@ -300,17 +334,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "S:3:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -321,6 +355,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白岩神社_(大磯町)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -341,19 +380,19 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:4",
+   "rule": "NEAR:4:18:5:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
      "month": 4,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-04-24",
+     "alternative_end": "2027-04-25",
      "checked_on": "2026-12-25"
     }
    ],
@@ -362,6 +401,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高来神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -470,17 +514,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "danjiri",
-   "rule": "M:7",
+   "rule": "NS:7:18",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -491,6 +535,93 @@
     {
      "source": "oiso-town",
      "url": "https://www.town.oiso.kanagawa.jp/isotabi/meguru/pagedate/14416.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高来神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143410009,
+   "place": 143410008,
+   "name_ja": "六所神社 例大祭（櫛魂祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/六所神社_(大磯町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143410010,
+   "place": 143410009,
+   "name_ja": "延台寺 虎御石まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "虎御石まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/延台寺",
      "checked_on": "2026-12-25"
     }
    ]

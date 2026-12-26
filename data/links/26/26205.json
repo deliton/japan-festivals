@@ -1,6 +1,88 @@
 [
  {
   "id": "26205-001",
+  "url": "https://ja.wikipedia.org/wiki/奈具神社",
+  "source": "wikipedia",
+  "events": [
+   262050018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/奈具神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-002",
+  "url": "https://ja.wikipedia.org/wiki/宮津祭",
+  "source": "wikipedia",
+  "events": [
+   262050017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宮津祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-003",
+  "url": "https://ja.wikipedia.org/wiki/山王宮日吉神社",
+  "source": "wikipedia",
+  "events": [
+   262050016,
+   262050017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/山王宮日吉神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-004",
+  "url": "https://ja.wikipedia.org/wiki/智源寺",
+  "source": "wikipedia",
+  "events": [
+   262050019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/智源寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-005",
+  "url": "https://ja.wikipedia.org/wiki/由良神社",
+  "source": "wikipedia",
+  "events": [
+   262050015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/由良神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-006",
+  "url": "https://ja.wikipedia.org/wiki/籠神社",
+  "source": "wikipedia",
+  "events": [
+   262050009,
+   262050012,
+   262050013,
+   262050014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/籠神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-007",
   "url": "https://www.amanohashidate.jp/event/miyazu-toro2025/",
   "source": "other",
   "events": [
@@ -13,7 +95,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-002",
+  "id": "26205-008",
   "url": "https://www.city.miyazu.kyoto.jp/site/citypro/13279.html",
   "source": "miyazu-city",
   "events": [
@@ -28,7 +110,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-003",
+  "id": "26205-009",
   "url": "https://www.city.miyazu.kyoto.jp/site/citypro/15018.html",
   "source": "miyazu-city",
   "events": [
@@ -41,7 +123,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-004",
+  "id": "26205-010",
   "url": "https://www.city.miyazu.kyoto.jp/site/citypro/8946.html",
   "source": "miyazu-city",
   "events": [
@@ -54,7 +136,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-005",
+  "id": "26205-011",
   "url": "https://www.city.miyazu.kyoto.jp/soshiki/9/10359.html",
   "source": "miyazu-city",
   "events": [
@@ -67,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-006",
+  "id": "26205-012",
   "url": "https://www.kyotango.gr.jp/past-event/",
   "source": "kyotango-tourism",
   "events": [
@@ -80,7 +162,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-007",
+  "id": "26205-013",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
   "events": [
@@ -94,7 +176,92 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-008",
+  "id": "26205-014",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-015",
+  "url": "https://www.kyoto-kankou.or.jp/event/1517",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262050008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1517",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-016",
+  "url": "https://www.kyoto-kankou.or.jp/event/1540",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262050009
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1540",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-017",
+  "url": "https://www.kyoto-kankou.or.jp/event/1587",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1587",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-018",
+  "url": "https://www.kyoto-kankou.or.jp/event/1612",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1612",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-019",
+  "url": "https://www.kyoto-kankou.or.jp/event/1622",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262050022
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1622",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-020",
+  "url": "https://www.kyoto-kankou.or.jp/event/221",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262050011
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/221",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26205-021",
   "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
   "source": "kyoto-tourism-federation",
   "events": [
@@ -108,7 +275,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26205-009",
+  "id": "26205-022",
   "url": "https://www.motoise.jp/event/",
   "source": "other",
   "events": [],

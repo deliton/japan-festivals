@@ -31,6 +31,11 @@
   "events": [
    52150002,
    52150003,
+   52150004,
+   52150005,
+   52150006,
+   52150007,
+   52150008,
    52150012
   ],
   "kind": "tourism_association",
@@ -41,12 +46,136 @@
  },
  {
   "id": "05215-004",
+  "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+  "source": "akita-prefecture",
+  "events": [
+   52150004
+  ],
+  "kind": "listing",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-005",
+  "url": "https://ja.wikipedia.org/wiki/御座石神社",
+  "source": "wikipedia",
+  "events": [
+   52150016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御座石神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-006",
+  "url": "https://www.akita-minzoku-geino.jp/archives/ja/6915/",
+  "source": "other",
+  "events": [
+   52150013
+  ],
+  "kind": "preservation",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-007",
+  "url": "https://www.bunka.go.jp/prmagazine/rensai/matsuri/matsuri_026.html",
+  "source": "other",
+  "events": [
+   52150005
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-008",
+  "url": "https://www.city.semboku.akita.jp/event/event.php?id=1321",
+  "source": "semboku-city",
+  "events": [
+   52150009
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": "https://www.city.semboku.akita.jp/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-009",
+  "url": "https://www.city.semboku.akita.jp/event/event.php?id=1369",
+  "source": "semboku-city",
+  "events": [
+   52150010
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.semboku.akita.jp/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-010",
+  "url": "https://www.city.semboku.akita.jp/event/event.php?id=926",
+  "source": "semboku-city",
+  "events": [
+   52150007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2018,
+  "index": "https://www.city.semboku.akita.jp/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-011",
+  "url": "https://www.city.semboku.akita.jp/event/event.php?id=960",
+  "source": "semboku-city",
+  "events": [
+   52150006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2019,
+  "index": "https://www.city.semboku.akita.jp/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-012",
+  "url": "https://www.city.semboku.akita.jp/event/event.php?id=998",
+  "source": "semboku-city",
+  "events": [
+   52150008
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2019,
+  "index": "https://www.city.semboku.akita.jp/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-013",
   "url": "https://www.city.semboku.akita.jp/event/index.php",
   "source": "semboku-city",
   "events": [
    52150001,
    52150002,
    52150003,
+   52150004,
+   52150005,
+   52150006,
+   52150007,
+   52150008,
+   52150009,
+   52150010,
    52150011,
    52150012
   ],
@@ -57,16 +186,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05215-005",
+  "id": "05215-014",
+  "url": "https://www.city.semboku.akita.jp/sightseeing/spot/05_shiro-sasara.html",
+  "source": "semboku-city",
+  "events": [
+   52150013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-015",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [
-   52150001
+   52150001,
+   52150005,
+   52150013
   ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2019,
   "index": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05215-016",
+  "url": "https://www.sakigake.jp/news/article/20260120AK0005/",
+  "source": "other",
+  "events": [
+   52150005
+  ],
+  "kind": "local_news",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

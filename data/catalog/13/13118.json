@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 131180003,
+   "registry": null,
+   "name_ja": "胡録神社",
+   "name_reading": "ころくじんじゃ",
+   "name_en": "Koroku Shrine",
+   "kind": "shrine",
+   "municipality": "13118",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.738524,
+   "lon": 139.807114,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97216001"
+  },
+  {
    "id": 131180004,
    "registry": null,
    "name_ja": "八幡神社",
@@ -163,6 +180,52 @@
     {
      "source": "susanoo-shrine-arakawa",
      "url": "https://susanoo.or.jp/saigi/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131180003,
+   "place": 131180003,
+   "name_ja": "胡録神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arakawa-city",
+     "url": "https://www.city.arakawa.tokyo.jp/a022/bunkageijutsu/dento/omatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/胡録神社_(荒川区)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -118,6 +118,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 142070009,
+   "registry": null,
+   "name_ja": "諏訪神社 (茅ヶ崎市)",
+   "name_reading": "すわじんじゃ",
+   "name_en": "Suwa Shrine",
+   "kind": "shrine",
+   "municipality": "14207",
+   "address_ja": null,
+   "town_ja": "香川二丁目",
+   "town_en": "Kagawa 2",
+   "lat": 35.356333,
+   "lon": 139.403333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11631936"
+  },
+  {
+   "id": 142070010,
+   "registry": null,
+   "name_ja": "腰掛神社",
+   "name_reading": "こしかけじんじゃ",
+   "name_en": "Koshikake Shrine",
+   "kind": "shrine",
+   "municipality": "14207",
+   "address_ja": null,
+   "town_ja": "芹沢",
+   "town_en": "Serizawa",
+   "lat": 35.381314,
+   "lon": 139.419219,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11612332"
+  },
+  {
+   "id": 142070011,
+   "registry": null,
+   "name_ja": "鶴嶺八幡宮",
+   "name_reading": null,
+   "name_en": "Tsurumine Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "14207",
+   "address_ja": null,
+   "town_ja": "浜之郷",
+   "town_en": "Hamanogo",
+   "lat": 35.338439,
+   "lon": 139.391194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q199699"
+  },
+  {
+   "id": 142070012,
+   "registry": null,
+   "name_ja": "高田熊野神社",
+   "name_reading": null,
+   "name_en": "Takada Kumano Shrine (Chigasaki)",
+   "kind": "shrine",
+   "municipality": "14207",
+   "address_ja": null,
+   "town_ja": "高田一丁目",
+   "town_en": "Takata 1",
+   "lat": 35.348778,
+   "lon": 139.415167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11672169"
+  },
+  {
+   "id": 142070013,
+   "registry": null,
+   "name_ja": "第六天神社",
+   "name_reading": null,
+   "name_en": "Dairokuten Shrine",
+   "kind": "shrine",
+   "municipality": "14207",
+   "address_ja": null,
+   "town_ja": "十間坂二丁目",
+   "town_en": "Jukkenzaka 2",
+   "lat": 35.330214,
+   "lon": 139.396678,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18337197"
   }
  ],
  "events": [
@@ -554,6 +639,252 @@
     {
      "source": "chigasaki-city",
      "url": "https://www.city.chigasaki.kanagawa.jp/kankou_list/event/1006902.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142070011,
+   "place": 142070009,
+   "name_ja": "諏訪神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(茅ヶ崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142070012,
+   "place": 142070010,
+   "name_ja": "腰掛神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/腰掛神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142070013,
+   "place": 142070011,
+   "name_ja": "鶴嶺八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鶴嶺八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142070014,
+   "place": 142070012,
+   "name_ja": "高田熊野神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高田熊野神社_(茅ヶ崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142070015,
+   "place": 142070013,
+   "name_ja": "第六天神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/第六天神社_(茅ヶ崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142070016,
+   "place": 142070013,
+   "name_ja": "第六天神社 どんどん焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんどん焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/第六天神社_(茅ヶ崎市)",
      "checked_on": "2026-12-25"
     }
    ]

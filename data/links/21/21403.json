@@ -1,6 +1,19 @@
 [
  {
   "id": "21403-001",
+  "url": "https://ja.wikipedia.org/wiki/来振神社",
+  "source": "wikipedia",
+  "events": [
+   214030005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/来振神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21403-002",
   "url": "https://www.town-ono.jp/0000000413.html",
   "source": "ono-town-gifu",
   "events": [
@@ -10,6 +23,19 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.town-ono.jp/0000000413.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21403-003",
+  "url": "https://www.town-ono.jp/0000002423.html",
+  "source": "ono-town-gifu",
+  "events": [
+   214030002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.town-ono.jp/0000002423.html",
   "checked_on": "2026-12-25"
  }
 ]

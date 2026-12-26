@@ -22,7 +22,7 @@
    "registry": null,
    "name_ja": "森戸大明神",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Morito Daimyōjin Shrine",
    "kind": "shrine",
    "municipality": "14301",
    "address_ja": null,
@@ -472,6 +472,11 @@
      "source": "hayama-tourism",
      "url": "https://www.hayama-kankou.jp/event/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/森戸大明神",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -493,9 +498,19 @@
    "motif": "fireworks",
    "rule": "M:7",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-22",
+     "end": "2026-07-24",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": null,
@@ -507,11 +522,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-22",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "hayama-tourism",
      "url": "https://www.hayama-kankou.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hayama-town",
+     "url": "https://www.town.hayama.lg.jp/soshiki/sangyou/1/14061.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -676,6 +702,11 @@
     {
      "source": "hayama-tourism",
      "url": "https://www.hayama-kankou.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御霊神社_(葉山町)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -169,6 +169,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 142110011,
+   "registry": null,
+   "name_ja": "東田原神社",
+   "name_reading": "ひがしたはらじんじゃ",
+   "name_en": "Higashitahara Shrine",
+   "kind": "shrine",
+   "municipality": "14211",
+   "address_ja": null,
+   "town_ja": "東田原",
+   "town_en": "Higashitawara",
+   "lat": 35.39167,
+   "lon": 139.220917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929570"
+  },
+  {
+   "id": 142110012,
+   "registry": null,
+   "name_ja": "落幡神社",
+   "name_reading": "おちはたじんじゃ",
+   "name_en": "Ochihata Shrine",
+   "kind": "shrine",
+   "municipality": "14211",
+   "address_ja": null,
+   "town_ja": "鶴巻南四丁目",
+   "town_en": "Tsurumakiminami 4",
+   "lat": 35.377386,
+   "lon": 139.281031,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11620641"
   }
  ],
  "events": [
@@ -210,6 +244,11 @@
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲大社相模分祠",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -229,23 +268,28 @@
    "category": "city",
    "scale": "national",
    "motif": "fire",
-   "rule": "M:9",
+   "rule": "WD:9:-1:6:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-25",
+     "end": "2027-09-26",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2017,
+     "day": "2017-09-23",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-09-26",
@@ -261,6 +305,16 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秦野たばこ祭",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2017/topics_20170922.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -303,6 +357,11 @@
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲大社相模分祠",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -343,6 +402,11 @@
     {
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲大社相模分祠",
      "checked_on": "2026-12-25"
     }
    ]
@@ -467,6 +531,21 @@
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2018/topics_20180420.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2016/topics_20160415.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2015/topics_20150324.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -549,6 +628,11 @@
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/曽屋神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -589,6 +673,21 @@
     {
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2017/topics_20170809.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2016/topics_20160801.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2015/topics_20150729.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -713,6 +812,21 @@
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2017/topics_20171122b.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2016/topics_20161117.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hadano-tourism",
+     "url": "https://www.kankou-hadano.org/hadano_topics/topics_2015/topics_20151119.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -753,6 +867,170 @@
     {
      "source": "hadano-tourism",
      "url": "https://www.kankou-hadano.org/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142110015,
+   "place": 142110011,
+   "name_ja": "東田原神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-18",
+     "end": "2027-03-18",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東田原神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142110016,
+   "place": 142110012,
+   "name_ja": "落幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/落幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142110017,
+   "place": 142110004,
+   "name_ja": "白笹稲荷神社 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白笹稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142110018,
+   "place": 142110001,
+   "name_ja": "出雲大社相模分祠 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-14",
+     "end": "2027-05-14",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出雲大社相模分祠",
      "checked_on": "2026-12-25"
     }
    ]

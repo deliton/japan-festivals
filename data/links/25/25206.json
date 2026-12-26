@@ -1,6 +1,71 @@
 [
  {
   "id": "25206-001",
+  "url": "http://www.city.kusatsu.shiga.jp/citysales/odekakenavi/shokan20260214.html",
+  "source": "kusatsu-city",
+  "events": [
+   252060008
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25206-002",
+  "url": "http://www.city.kusatsu.shiga.jp/citysales/odekakenavi/syukubamatsuri.html",
+  "source": "kusatsu-city",
+  "events": [
+   252060008
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "http://www.city.kusatsu.shiga.jp/citysales/odekakenavi/syukubamatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25206-003",
+  "url": "https://ja.wikipedia.org/wiki/小槻神社",
+  "source": "wikipedia",
+  "events": [
+   252060011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/小槻神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25206-004",
+  "url": "https://ja.wikipedia.org/wiki/小汐井神社",
+  "source": "wikipedia",
+  "events": [
+   252060009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/小汐井神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25206-005",
+  "url": "https://ja.wikipedia.org/wiki/立木神社",
+  "source": "wikipedia",
+  "events": [
+   252060012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/立木神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25206-006",
   "url": "https://staff.biwako-visitors.jp/blog/detail/shiga-natsumatsuri2026/",
   "source": "biwako-visitors",
   "events": [],
@@ -11,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-002",
+  "id": "25206-007",
   "url": "https://www.biwako-visitors.jp/event/",
   "source": "biwako-visitors",
   "events": [],
@@ -22,7 +87,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-003",
+  "id": "25206-008",
   "url": "https://www.biwako-visitors.jp/event/?ec=event05",
   "source": "biwako-visitors",
   "events": [],
@@ -33,7 +98,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-004",
+  "id": "25206-009",
   "url": "https://www.biwako-visitors.jp/event/?ec=event06",
   "source": "biwako-visitors",
   "events": [],
@@ -44,7 +109,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-005",
+  "id": "25206-010",
   "url": "https://www.biwako-visitors.jp/event/?ec=event07",
   "source": "biwako-visitors",
   "events": [],
@@ -55,7 +120,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-006",
+  "id": "25206-011",
   "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
   "source": "kusatsu-city",
   "events": [
@@ -72,7 +137,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-007",
+  "id": "25206-012",
+  "url": "https://www.city.kusatsu.shiga.jp/kosodate/kyoiku/kyoiku/report/r7/kyoikusomu0509.html",
+  "source": "kusatsu-city",
+  "events": [
+   252060008
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25206-013",
   "url": "https://www.pref.shiga.lg.jp/file/attachment/5153409.pdf",
   "source": "shiga-prefecture",
   "events": [],
@@ -83,7 +161,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-008",
+  "id": "25206-014",
   "url": "https://www.pref.shiga.lg.jp/menu/32082.html",
   "source": "shiga-prefecture",
   "events": [],
@@ -94,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25206-009",
+  "id": "25206-015",
   "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
   "source": "shiga-prefecture",
   "events": [],

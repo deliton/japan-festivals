@@ -1,6 +1,51 @@
 [
  {
   "id": "30304-001",
+  "url": "https://ja.wikipedia.org/wiki/十三神社",
+  "source": "wikipedia",
+  "events": [
+   303040008,
+   303040009,
+   303040010,
+   303040015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/十三神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-002",
+  "url": "https://ja.wikipedia.org/wiki/野上八幡宮",
+  "source": "wikipedia",
+  "events": [
+   303040011,
+   303040012,
+   303040013,
+   303040014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/野上八幡宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-003",
+  "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/harukuwa.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   303040001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/harukuwa.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-004",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [],
@@ -11,7 +56,38 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30304-002",
+  "id": "30304-005",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_April_March.pdf",
+  "source": "wakayama-prefecture",
+  "events": [
+   303040004,
+   303040005,
+   303040006,
+   303040007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-006",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_R8.pdf",
+  "source": "wakayama-prefecture",
+  "events": [
+   303040004,
+   303040005,
+   303040006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-007",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [],
@@ -22,7 +98,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30304-003",
+  "id": "30304-008",
+  "url": "https://www.town.kimino.wakayama.jp/material/files/group/2/56382999.pdf",
+  "source": "kimino-town",
+  "events": [
+   303040004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-009",
+  "url": "https://www.town.kimino.wakayama.jp/sagasu/kyoikuka/event/4730.html",
+  "source": "kimino-town",
+  "events": [
+   303040004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30304-010",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],

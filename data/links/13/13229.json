@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "id": "13229-001",
+  "url": "https://ja.wikipedia.org/wiki/天神社_(西東京市)",
+  "source": "wikipedia",
+  "events": [
+   132290004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/天神社_(西東京市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13229-002",
+  "url": "https://ja.wikipedia.org/wiki/田無神社",
+  "source": "wikipedia",
+  "events": [
+   132290002,
+   132290003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/田無神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13229-003",
+  "url": "https://www.city.nishitokyo.lg.jp/enjoy/bunkasai/matsuri/23_nishitokyoshiminmatsuri.html",
+  "source": "nishitokyo-city",
+  "events": [
+   132290001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ }
+]

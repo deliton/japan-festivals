@@ -11,10 +11,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 35.13793,
+   "lon": 136.884263,
+   "precision": "town_group",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 231100006,
+   "registry": null,
+   "name_ja": "国玉神社・八劔社合殿",
+   "name_reading": null,
+   "name_en": "Kunitama Shrine, Nagoya",
+   "kind": "shrine",
+   "municipality": "23110",
+   "address_ja": null,
+   "town_ja": "万場二丁目",
+   "town_en": "Mamba 2",
+   "lat": 35.154972,
+   "lon": 136.831889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q139923304"
   }
  ],
  "events": [
@@ -255,6 +272,47 @@
     {
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231100005,
+   "place": 231100006,
+   "name_ja": "国玉神社・八劔社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/国玉神社・八劔社合殿",
      "checked_on": "2026-12-25"
     }
    ]

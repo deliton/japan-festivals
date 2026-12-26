@@ -67,6 +67,159 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 294410005,
+   "registry": null,
+   "name_ja": "浄見原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": "大字南国栖",
+   "town_en": null,
+   "lat": 34.376633,
+   "lon": 135.926869,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 294410006,
+   "registry": null,
+   "name_ja": "大名持神社",
+   "name_reading": "おおなもちじんじゃ",
+   "name_en": "Ōnamochi Shrine",
+   "kind": "shrine",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": "大字河原屋",
+   "town_en": null,
+   "lat": 34.393943,
+   "lon": 135.868912,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q43594663"
+  },
+  {
+   "id": 294410007,
+   "registry": null,
+   "name_ja": "大峯山寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294410008,
+   "registry": null,
+   "name_ja": "金峯山寺 龍王院（脳天大神）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294410009,
+   "registry": null,
+   "name_ja": "弘願寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294410010,
+   "registry": null,
+   "name_ja": "櫻本坊",
+   "name_reading": "さくらもとぼう",
+   "name_en": "Sakuramoto-bō Temple",
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": "大字吉野山",
+   "town_en": null,
+   "lat": 34.36125,
+   "lon": 135.863694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11538100"
+  },
+  {
+   "id": 294410011,
+   "registry": null,
+   "name_ja": "東南院",
+   "name_reading": null,
+   "name_en": "Tōnan-in Temple",
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": "大字吉野山",
+   "town_en": null,
+   "lat": 34.365806,
+   "lon": 135.860889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11526291"
+  },
+  {
+   "id": 294410012,
+   "registry": null,
+   "name_ja": "喜蔵院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294410013,
+   "registry": null,
+   "name_ja": "竹林院",
+   "name_reading": null,
+   "name_en": "Chikurin-in Temple",
+   "kind": "temple",
+   "municipality": "29441",
+   "address_ja": null,
+   "town_ja": "大字吉野山",
+   "town_en": null,
+   "lat": 34.360528,
+   "lon": 135.863056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11599250"
   }
  ],
  "events": [
@@ -88,15 +241,15 @@
    "motif": "setsubun",
    "rule": "F:2:1:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-01",
      "end": "2027-02-03",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -105,8 +258,18 @@
    "past": [],
    "sources": [
     {
+     "source": "other",
+     "url": "https://www.kinpusen.or.jp/event/3dai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -155,6 +318,11 @@
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -193,8 +361,18 @@
    "past": [],
    "sources": [
     {
+     "source": "other",
+     "url": "https://www.kinpusen.or.jp/event/3dai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -208,7 +386,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.kinpusen.or.jp/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -217,15 +395,15 @@
    "motif": "general",
    "rule": "F:4:11:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-04-11",
      "end": "2027-04-12",
      "month": 4,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -234,8 +412,18 @@
    "past": [],
    "sources": [
     {
+     "source": "other",
+     "url": "https://www.kinpusen.or.jp/event/3dai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/22443/kenmin10.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -278,6 +466,11 @@
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -290,7 +483,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.kinpusen.or.jp/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -299,15 +492,15 @@
    "motif": "general",
    "rule": "F:7:7:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-07",
      "end": "2027-07-07",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -316,8 +509,23 @@
    "past": [],
    "sources": [
     {
+     "source": "other",
+     "url": "https://www.kinpusen.or.jp/event/3dai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/284025/39.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kinpusen.or.jp/info/2026/post-31.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -360,6 +568,11 @@
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -400,6 +613,600 @@
     {
      "source": "yoshino-visitors",
      "url": "https://yoshino-kankou.jp/tour/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410009,
+   "place": 294410005,
+   "name_ja": "国栖奏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshino-visitors",
+     "url": "https://yoshino-kankou.jp/news/news-001/002301.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/284025/15.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/国栖奏",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410010,
+   "place": 294410006,
+   "name_ja": "大名持神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大名持神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410011,
+   "place": 294410002,
+   "name_ja": "吉野水分神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉野水分神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410012,
+   "place": 294410001,
+   "name_ja": "吉野花燈火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:2:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-01",
+     "end": "2027-02-02",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410013,
+   "place": 294410007,
+   "name_ja": "大峯山戸開け式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410014,
+   "place": 294410008,
+   "name_ja": "脳天大神 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:5:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-19",
+     "end": "2027-05-19",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410015,
+   "place": 294410008,
+   "name_ja": "脳天大神 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410016,
+   "place": 294410008,
+   "name_ja": "脳天大神 新春大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-19",
+     "end": "2027-01-19",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410017,
+   "place": 294410009,
+   "name_ja": "弘願寺 歯がため地蔵祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "歯がため地蔵祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410018,
+   "place": 294410003,
+   "name_ja": "吉野神宮 茅の輪くぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "茅の輪くぐり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:31:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410019,
+   "place": 294410010,
+   "name_ja": "櫻本坊 吉野聖天秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "吉野聖天秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-01",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410020,
+   "place": 294410011,
+   "name_ja": "東南院大祭 採灯大護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭 採灯大護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "S:11:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410021,
+   "place": 294410012,
+   "name_ja": "喜蔵院 壽稲荷大明神大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "壽稲荷大明神大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "S:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294410022,
+   "place": 294410013,
+   "name_ja": "竹林院 太子行者講 柴灯大護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太子行者講 柴灯大護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "S:12:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-12",
+     "end": "2027-12-12",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://yoshinoyama-kankou.com/event/",
      "checked_on": "2026-12-25"
     }
    ]

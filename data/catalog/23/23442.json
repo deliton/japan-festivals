@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23442",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字生路",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.95278,
+   "lon": 136.973066,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -26,7 +26,7 @@
    "kind": "shrine",
    "municipality": "23442",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字森岡",
    "town_en": null,
    "lat": 34.992783,
    "lon": 136.965029,
@@ -43,12 +43,12 @@
    "kind": "shrine",
    "municipality": "23442",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字緒川",
    "town_en": null,
-   "lat": 34.985528,
-   "lon": 136.969333,
-   "precision": "point",
-   "position_source": "wikidata",
+   "lat": 34.972812,
+   "lon": 136.936685,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": "Q123222277"
   },
   {
@@ -60,12 +60,12 @@
    "kind": "shrine",
    "municipality": "23442",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字藤江",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.942841,
+   "lon": 136.960119,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -83,6 +83,23 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 234420009,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23442",
+   "address_ja": null,
+   "town_ja": "大字石浜",
+   "town_en": null,
+   "lat": 34.960303,
+   "lon": 136.954754,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -103,17 +120,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "S:9:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -129,6 +146,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1084/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -149,17 +171,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "S:9:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -175,6 +197,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1084/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -195,17 +222,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -221,6 +248,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1084/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -241,17 +273,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -267,6 +299,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1084/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -287,17 +324,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "lion_dance",
-   "rule": "M:10",
+   "rule": "S:10:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -313,6 +350,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -333,23 +375,29 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "SAT:4:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-17",
+     "end": "2027-04-17",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-04-19",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-now",
@@ -359,6 +407,93 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1083/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/於大まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234420008,
+   "place": 234420009,
+   "name_ja": "石浜 おまんと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234420009,
+   "place": 234420001,
+   "name_ja": "伊久智神社 お神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:9:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashiura-town",
+     "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
      "checked_on": "2026-12-25"
     }
    ]

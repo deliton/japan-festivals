@@ -16,6 +16,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 344620003,
+   "registry": null,
+   "name_ja": "康徳寺",
+   "name_reading": null,
+   "name_en": "Kōtoku-ji (Sera, Hiroshima)",
+   "kind": "temple",
+   "municipality": "34462",
+   "address_ja": null,
+   "town_ja": "大字寺町",
+   "town_en": null,
+   "lat": 34.608016,
+   "lon": 133.01926,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -56,6 +73,47 @@
     {
      "source": "hiroshima-prefecture",
      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 344620003,
+   "place": 344620003,
+   "name_ja": "康徳寺 花供養会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花供養会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%B7%E5%BE%B3%E5%AF%BA",
      "checked_on": "2026-12-25"
     }
    ]

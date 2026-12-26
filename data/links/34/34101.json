@@ -88,9 +88,49 @@
  },
  {
   "id": "34101-008",
+  "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%86%E3%81%8B%E3%81%95%E3%82%93",
+  "source": "wikipedia",
+  "events": [
+   341010004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%86%E3%81%8B%E3%81%95%E3%82%93",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34101-009",
+  "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%86%E3%82%8D%E3%81%86%E6%B5%81%E3%81%97_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+  "source": "wikipedia",
+  "events": [
+   341010009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%86%E3%82%8D%E3%81%86%E6%B5%81%E3%81%97_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34101-010",
+  "url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+  "source": "wikipedia",
+  "events": [
+   341010001
+  ],
+  "kind": "wikipedia",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34101-011",
   "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA)",
   "source": "wikipedia",
   "events": [
+   341010006,
    341010007
   ],
   "kind": "wikipedia",
@@ -100,7 +140,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34101-009",
+  "id": "34101-012",
   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%82%A4%E3%83%8E%E3%82%B3%E7%A5%AD%E3%82%8A",
   "source": "wikipedia",
   "events": [
@@ -113,7 +153,50 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34101-010",
+  "id": "34101-013",
+  "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   341010010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34101-014",
+  "url": "https://ja.wikipedia.org/wiki/%E8%83%A1%E5%AD%90%E8%AC%9B",
+  "source": "wikipedia",
+  "events": [
+   341010003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%83%A1%E5%AD%90%E8%AC%9B",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34101-015",
+  "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
+  "source": "hiroshima-city",
+  "events": [
+   341010003,
+   341010006,
+   341010009,
+   341010012,
+   341010013
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2018,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34101-016",
   "url": "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028191/1006396.html",
   "source": "hiroshima-city",
   "events": [
@@ -127,7 +210,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34101-011",
+  "id": "34101-017",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [
@@ -140,7 +223,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34101-012",
+  "id": "34101-018",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [],

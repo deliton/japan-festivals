@@ -84,6 +84,71 @@
  },
  {
   "id": "26110-008",
+  "url": "https://ja.wikipedia.org/wiki/山科神社",
+  "source": "wikipedia",
+  "events": [
+   261100009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/山科神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-009",
+  "url": "https://ja.wikipedia.org/wiki/岩屋神社_(京都市)",
+  "source": "wikipedia",
+  "events": [
+   261100008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岩屋神社_(京都市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-010",
+  "url": "https://ja.wikipedia.org/wiki/日向大神宮",
+  "source": "wikipedia",
+  "events": [
+   261100010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日向大神宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-011",
+  "url": "https://ja.wikipedia.org/wiki/阿含の星まつり",
+  "source": "wikipedia",
+  "events": [
+   261100011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/阿含の星まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-012",
+  "url": "https://ja.wikipedia.org/wiki/随心院",
+  "source": "wikipedia",
+  "events": [
+   261100005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/随心院",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-013",
   "url": "https://kyo-tsunagu.city.kyoto.lg.jp/oyako/calendar/",
   "source": "kyoto-heritage",
   "events": [
@@ -96,7 +161,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26110-009",
+  "id": "26110-014",
   "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf",
   "source": "kyoto-city-heritage",
   "events": [
@@ -109,7 +174,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26110-010",
+  "id": "26110-015",
   "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/1118.pdf",
   "source": "kyoto-city",
   "events": [
@@ -122,7 +187,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26110-011",
+  "id": "26110-016",
   "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000099/99681/R8ecoevent1ran.pdf",
   "source": "kyoto-city",
   "events": [
@@ -132,6 +197,56 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-017",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-018",
+  "url": "https://www.kyoto-kankou.or.jp/event/1575",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   261100005
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1575",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-019",
+  "url": "https://www.kyoto-kankou.or.jp/event/316",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   261100007
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/316",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26110-020",
+  "url": "https://www.kyoto-kankou.or.jp/event/748",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   261100012
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/748",
   "checked_on": "2026-12-25"
  }
 ]

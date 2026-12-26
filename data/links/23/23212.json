@@ -1,6 +1,19 @@
 [
  {
   "id": "23212-001",
+  "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-05-25/",
+  "source": "aichi-now",
+  "events": [
+   232120005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23212-002",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-04-01/",
   "source": "aichi-now",
   "events": [
@@ -13,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23212-002",
+  "id": "23212-003",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
   "source": "aichi-now",
   "events": [
@@ -26,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23212-003",
+  "id": "23212-004",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
   "source": "aichi-now",
   "events": [],
@@ -37,7 +50,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23212-004",
+  "id": "23212-005",
   "url": "https://aichinow.pref.aichi.jp/events/detail/1299/",
   "source": "aichi-now",
   "events": [
@@ -50,7 +63,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23212-005",
+  "id": "23212-006",
   "url": "https://aichinow.pref.aichi.jp/events/detail/136/",
   "source": "aichi-now",
   "events": [
@@ -63,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23212-006",
+  "id": "23212-007",
   "url": "https://aichinow.pref.aichi.jp/features/detail/105/",
   "source": "aichi-now",
   "events": [
@@ -76,7 +89,62 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23212-007",
+  "id": "23212-008",
+  "url": "https://ja.wikipedia.org/wiki/安城七夕まつり",
+  "source": "wikipedia",
+  "events": [
+   232120002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/安城七夕まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23212-009",
+  "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2025/8-2.html",
+  "source": "anjo-city",
+  "events": [
+   232120006,
+   232120009
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.anjo.aichi.jp/mayor/schedule/kako.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23212-010",
+  "url": "https://www.city.anjo.aichi.jp/mayor/schedule/2026/8-2.html",
+  "source": "anjo-city",
+  "events": [
+   232120006,
+   232120007,
+   232120008,
+   232120009,
+   232120010
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.anjo.aichi.jp/mayor/schedule/kako.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23212-011",
+  "url": "https://www.city.anjo.aichi.jp/mayor/schedule/kako.html",
+  "source": "anjo-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.anjo.aichi.jp/mayor/schedule/kako.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23212-012",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [

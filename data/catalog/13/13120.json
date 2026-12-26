@@ -424,6 +424,108 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131200026,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": "あたごじんじゃ",
+   "name_en": "Atago Shrine",
+   "kind": "shrine",
+   "municipality": "13120",
+   "address_ja": null,
+   "town_ja": "田柄二丁目",
+   "town_en": "Tagara 2",
+   "lat": 35.764408,
+   "lon": 139.643707,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97188434"
+  },
+  {
+   "id": 131200027,
+   "registry": null,
+   "name_ja": "中村八幡神社",
+   "name_reading": "なかむらはちまんじんじゃ",
+   "name_en": "Hachiman Shrine, Nakamura, Nerima",
+   "kind": "shrine",
+   "municipality": "13120",
+   "address_ja": null,
+   "town_ja": "中村南三丁目",
+   "town_en": "Nakamuraminami 3",
+   "lat": 35.729722,
+   "lon": 139.641389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q52728642"
+  },
+  {
+   "id": 131200028,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": "はくさんじんじゃ",
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "13120",
+   "address_ja": null,
+   "town_ja": "練馬四丁目",
+   "town_en": "Nerima 4",
+   "lat": 35.740611,
+   "lon": 139.650333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11579601"
+  },
+  {
+   "id": 131200029,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine (Nerima-ku)",
+   "kind": "shrine",
+   "municipality": "13120",
+   "address_ja": null,
+   "town_ja": "氷川台四丁目",
+   "town_en": "Hikawadai 4",
+   "lat": 35.751944,
+   "lon": 139.664722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11549615"
+  },
+  {
+   "id": 131200030,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Toyotama Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13120",
+   "address_ja": null,
+   "town_ja": "豊玉南二丁目",
+   "town_en": "Toyotamaminami 2",
+   "lat": 35.728138,
+   "lon": 139.656281,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11549616"
+  },
+  {
+   "id": 131200031,
+   "registry": null,
+   "name_ja": "本立寺",
+   "name_reading": null,
+   "name_en": "Honryū-ji Temple",
+   "kind": "temple",
+   "municipality": "13120",
+   "address_ja": null,
+   "town_ja": "関町北四丁目",
+   "town_en": "Sekimachikita 4",
+   "lat": 35.728472,
+   "lon": 139.574639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21019539"
   }
  ],
  "events": [
@@ -1847,6 +1949,293 @@
     {
      "source": "nerima-city",
      "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20250617103208700.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200026,
+   "place": 131200026,
+   "name_ja": "愛宕神社 金魚市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "金魚市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/愛宕神社_(練馬区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200027,
+   "place": 131200027,
+   "name_ja": "中村八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中村八幡神社_(練馬区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200028,
+   "place": 131200028,
+   "name_ja": "白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山神社_(練馬区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200029,
+   "place": 131200029,
+   "name_ja": "氷川台氷川神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(練馬区氷川台)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200030,
+   "place": 131200029,
+   "name_ja": "氷川台氷川神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(練馬区氷川台)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200031,
+   "place": 131200030,
+   "name_ja": "豊玉氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-07",
+     "end": "2027-09-07",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(練馬区豊玉南)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131200032,
+   "place": 131200031,
+   "name_ja": "関のボロ市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-09",
+     "end": "2027-12-10",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/関のボロ市",
      "checked_on": "2026-12-25"
     }
    ]

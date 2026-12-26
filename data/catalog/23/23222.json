@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23222",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "大田町",
+   "town_en": "Otamachi",
+   "lat": 35.018963,
+   "lon": 136.896771,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "23222",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "横須賀町",
+   "town_en": "Yokosukamachi",
    "lat": 35.013778,
    "lon": 136.885028,
    "precision": "point",
@@ -43,12 +43,12 @@
    "kind": "venue",
    "municipality": "23222",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "中央町三丁目",
+   "town_en": "Chuomachi 3",
+   "lat": 35.025344,
+   "lon": 136.905132,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -77,13 +77,30 @@
    "kind": "venue",
    "municipality": "23222",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "荒尾町",
+   "town_en": "Araomachi",
+   "lat": 35.034974,
+   "lon": 136.917496,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 232220010,
+   "registry": null,
+   "name_ja": "船津神社",
+   "name_reading": "ふなつじんじゃ",
+   "name_en": "Funatsu Shrine",
+   "kind": "shrine",
+   "municipality": "23222",
+   "address_ja": null,
+   "town_ja": "名和町",
+   "town_en": "Nawamachi",
+   "lat": 35.052531,
+   "lon": 136.913058,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97819166"
   }
  ],
  "events": [
@@ -135,6 +152,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/2372/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tokaikanko.com/event/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -142,7 +164,7 @@
    "id": 232220002,
    "place": 232220002,
    "name_ja": "尾張横須賀まつり",
-   "name_reading": null,
+   "name_reading": "おわりよこすかまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -185,6 +207,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/83/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾張横須賀まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tokaikanko.com/event/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -231,6 +263,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tokaikanko.com/event/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -370,6 +407,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tokaikanko.com/event/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -415,6 +457,93 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232220009,
+   "place": 232220002,
+   "name_ja": "愛宕神社 千日詣",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "千日詣",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:31:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/愛宕神社_(東海市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232220010,
+   "place": 232220010,
+   "name_ja": "猩々メッタ（船津神社 例祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "W:9:4",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/船津神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tokaikanko.com/event/",
      "checked_on": "2026-12-25"
     }
    ]

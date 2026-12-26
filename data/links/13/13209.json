@@ -1,6 +1,32 @@
 [
  {
   "id": "13209-001",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(町田市)",
+  "source": "wikipedia",
+  "events": [
+   132090029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(町田市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13209-002",
+  "url": "https://ja.wikipedia.org/wiki/菅原神社_(町田市)",
+  "source": "wikipedia",
+  "events": [
+   132090021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/菅原神社_(町田市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13209-003",
   "url": "https://machida-guide.or.jp/omatsuri2026/",
   "source": "machida-guide",
   "events": [
@@ -38,7 +64,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13209-002",
+  "id": "13209-004",
+  "url": "https://www.city.machida.tokyo.jp/kanko/miru_aso/ibe_gyou_matu/machida-jidaimatsuri.html",
+  "source": "machida-city",
+  "events": [
+   132090028
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.machida.tokyo.jp/kanko/miru_aso/ibe_gyou_matu/machida-jidaimatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13209-005",
   "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
   "source": "oshima-town",
   "events": [

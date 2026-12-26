@@ -50,6 +50,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 143640007,
+   "registry": null,
+   "name_ja": "高杉神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14364",
+   "address_ja": null,
+   "town_ja": "皆瀬川",
+   "town_en": "Minasegawa",
+   "lat": 35.372118,
+   "lon": 139.06368,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143640008,
+   "registry": null,
+   "name_ja": "山北駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14364",
+   "address_ja": null,
+   "town_ja": "山北",
+   "town_en": "Yamakita",
+   "lat": 35.361235,
+   "lon": 139.08105,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143640009,
+   "registry": null,
+   "name_ja": "山北鉄道公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14364",
+   "address_ja": null,
+   "town_ja": "山北",
+   "town_en": "Yamakita",
+   "lat": 35.361235,
+   "lon": 139.08105,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 143640010,
+   "registry": null,
+   "name_ja": "旧三保中学校グラウンド（鹿島山北高等学校）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 143640011,
+   "registry": null,
+   "name_ja": "線守稲荷神社",
+   "name_reading": null,
+   "name_en": "Senmori Inari Shrine",
+   "kind": "shrine",
+   "municipality": "14364",
+   "address_ja": null,
+   "town_ja": "都夫良野",
+   "town_en": "Tsuburano",
+   "lat": 35.360361,
+   "lon": 139.058972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11607954"
   }
  ],
  "events": [
@@ -100,6 +185,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/世附の百万遍念仏",
      "checked_on": "2026-12-25"
     }
    ]
@@ -166,6 +256,125 @@
    ]
   },
   {
+   "id": 143640003,
+   "place": 143640007,
+   "name_ja": "山北のお峯入り",
+   "name_reading": "やまきたのおみねいり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 5,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2017,
+     "day": "2017-10-08",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-10-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yamakita-town",
+     "url": "https://www.town.yamakita.kanagawa.jp/0000000574.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143640004,
+   "place": 143640008,
+   "name_ja": "山北の道祖神祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "NEAR:1:14:6:0:0",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-01-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yamakita-town",
+     "url": "https://www.town.yamakita.kanagawa.jp/0000004630.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yamakita-tourism",
+     "url": "https://www.yamakita.net/news/614",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 143640005,
    "place": 143640005,
    "name_ja": "丹沢湖花火大会",
@@ -208,6 +417,151 @@
     {
      "source": "yamakita-tourism",
      "url": "https://www.yamakita.net/event/145",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143640006,
+   "place": 143640009,
+   "name_ja": "D52フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yamakita-tourism",
+     "url": "https://www.yamakita.net/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yamakita-tourism",
+     "url": "https://www.yamakita.net/event/148",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143640007,
+   "place": 143640010,
+   "name_ja": "西丹沢もみじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-21",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "yamakita-tourism",
+     "url": "https://www.yamakita.net/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yamakita-tourism",
+     "url": "https://www.yamakita.net/event/146",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143640008,
+   "place": 143640011,
+   "name_ja": "線守稲荷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-09",
+     "end": "2027-04-09",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/線守稲荷神社",
      "checked_on": "2026-12-25"
     }
    ]

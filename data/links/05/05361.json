@@ -26,6 +26,7 @@
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
+   53610001,
    53610003
   ],
   "kind": "tourism_association",
@@ -47,6 +48,19 @@
  },
  {
   "id": "05361-005",
+  "url": "https://www.sakigake.jp/news/article/20260519AK0019/",
+  "source": "other",
+  "events": [
+   53610001
+  ],
+  "kind": "local_news",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05361-006",
   "url": "https://www.town.gojome.akita.jp/kanko/kankousupotto/gojoumematinoibento/2563",
   "source": "gojome-town",
   "events": [

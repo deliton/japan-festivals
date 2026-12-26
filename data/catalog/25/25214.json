@@ -120,21 +120,55 @@
    "wikidata": null
   },
   {
-   "id": 252140011,
+   "id": 252140008,
    "registry": null,
-   "name_ja": "湯谷神社",
+   "name_ja": "福田寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "25214",
+   "address_ja": null,
+   "town_ja": "長沢",
+   "town_en": "Nagasawa",
+   "lat": 35.351139,
+   "lon": 136.285056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11594131"
+  },
+  {
+   "id": 252140010,
+   "registry": null,
+   "name_ja": "八幡神社",
    "name_reading": null,
    "name_en": null,
    "kind": "shrine",
    "municipality": "25214",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "朝日",
+   "town_en": "Asahi",
+   "lat": 35.384458,
+   "lon": 136.342846,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 252140011,
+   "registry": null,
+   "name_ja": "湯谷神社",
+   "name_reading": null,
+   "name_en": "Yutani Shrine (Maibara)",
+   "kind": "shrine",
+   "municipality": "25214",
+   "address_ja": null,
+   "town_ja": "米原",
+   "town_en": "Maihara",
+   "lat": 35.31278,
+   "lon": 136.29528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11563793"
   },
   {
    "id": 252140012,
@@ -326,6 +360,11 @@
     {
      "source": "shiga-prefecture",
      "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/筑摩神社_(米原市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -520,6 +559,103 @@
    ]
   },
   {
+   "id": 252140008,
+   "place": 252140008,
+   "name_ja": "福田寺の公家奴振り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "公家奴振り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/kanko_info/spot/saiji/3509.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/kanko/guide/spot/omaturi/6127.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252140010,
+   "place": 252140010,
+   "name_ja": "朝日豊年太鼓踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagahama-tourism",
+     "url": "https://kitabiwako.jp/spot/spot_29568",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/kanko/guide/spot/omaturi/23590.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/kanko_info/spot/saiji/23589.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 252140011,
    "place": 252140011,
    "name_ja": "米原曳山まつり",
@@ -678,6 +814,52 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/detail/14954/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/kanko_info/spot/saiji/3509.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252140015,
+   "place": 252140001,
+   "name_ja": "坂田神明宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/坂田神明宮",
      "checked_on": "2026-12-25"
     }
    ]

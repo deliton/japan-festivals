@@ -135,6 +135,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 52130012,
+   "registry": null,
+   "name_ja": "根子番楽伝承館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "阿仁根子",
+   "town_en": "Ani Nekko",
+   "lat": 39.930097,
+   "lon": 140.382359,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130013,
+   "registry": null,
+   "name_ja": "大太鼓の館（道の駅たかのす）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "綴子",
+   "town_en": "Tsuzureko",
+   "lat": 40.293036,
+   "lon": 140.361431,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130014,
+   "registry": null,
+   "name_ja": "三吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "森吉",
+   "town_en": "Moriyoshi",
+   "lat": 40.012099,
+   "lon": 140.59342,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130015,
+   "registry": null,
+   "name_ja": "浦田集落の田んぼ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "浦田",
+   "town_en": "Urata",
+   "lat": 40.103326,
+   "lon": 140.399389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130016,
+   "registry": null,
+   "name_ja": "浦田集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "浦田",
+   "town_en": "Urata",
+   "lat": 40.103326,
+   "lon": 140.399389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130017,
+   "registry": null,
+   "name_ja": "根森田・巻渕集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "根森田",
+   "town_en": "Nemorita",
+   "lat": 40.036624,
+   "lon": 140.436717,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130018,
+   "registry": null,
+   "name_ja": "葛黒集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "七日市",
+   "town_en": "Nanukaichi",
+   "lat": 40.127107,
+   "lon": 140.508981,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52130019,
+   "registry": null,
+   "name_ja": "鷹巣銀座通り〜米代児童公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05213",
+   "address_ja": null,
+   "town_ja": "鷹巣",
+   "town_en": "Takanosu",
+   "lat": 40.221387,
+   "lon": 140.364592,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -236,6 +372,57 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130003,
+   "place": 52130012,
+   "name_ja": "根子番楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.kitaakita.akita.jp/archive/contents-6025",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6025",
      "checked_on": "2026-12-25"
     }
    ]
@@ -420,6 +607,57 @@
    ]
   },
   {
+   "id": 52130009,
+   "place": 52130013,
+   "name_ja": "綴子大太鼓叩き初め",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitaakita-city",
+     "url": "https://www.city.kitaakita.akita.jp/archive/contents-6042",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/綴子大太鼓",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52130010,
    "place": 52130009,
    "name_ja": "合川万灯火",
@@ -507,6 +745,293 @@
     {
      "source": "kitaakita-city",
      "url": "https://www.city.kitaakita.akita.jp/genre/kankou/category/maturi_event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130015,
+   "place": 52130014,
+   "name_ja": "三吉神社 サギサギ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "サギサギ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130016,
+   "place": 52130015,
+   "name_ja": "浦田の虫祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130017,
+   "place": 52130016,
+   "name_ja": "浦田のねぶ流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-06",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130018,
+   "place": 52130016,
+   "name_ja": "浦田の万灯火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130019,
+   "place": 52130017,
+   "name_ja": "根森田の万灯火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130020,
+   "place": 52130018,
+   "name_ja": "葛黒の火まつりかまくら",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52130021,
+   "place": 52130019,
+   "name_ja": "大喝祭ふるさと踊りフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/綴子大太鼓",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,0 +1,439 @@
+{
+ "places": [
+  {
+   "id": 131140002,
+   "registry": null,
+   "name_ja": "中野四季の森公園・中野区役所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": "中野四丁目",
+   "town_en": "Nakano 4",
+   "lat": 35.707746,
+   "lon": 139.66175,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131140003,
+   "registry": null,
+   "name_ja": "五柱五成神社",
+   "name_reading": "ごしゃいなりじんじゃ",
+   "name_en": "Gosha Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": "本町四丁目",
+   "town_en": "Honcho 4",
+   "lat": 35.69719,
+   "lon": 139.67122,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q121840419"
+  },
+  {
+   "id": 131140004,
+   "registry": null,
+   "name_ja": "多田神社",
+   "name_reading": "ただじんじゃ",
+   "name_en": "Tada Shrine",
+   "kind": "shrine",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": "南台三丁目",
+   "town_en": "Minamidai 3",
+   "lat": 35.68325,
+   "lon": 139.66375,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97310665"
+  },
+  {
+   "id": 131140005,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": "本町四丁目",
+   "town_en": "Honcho 4",
+   "lat": 35.69425,
+   "lon": 139.673389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97310704"
+  },
+  {
+   "id": 131140006,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": "沼袋一丁目",
+   "town_en": "Numabukuro 1",
+   "lat": 35.719606,
+   "lon": 139.666861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11549605"
+  },
+  {
+   "id": 131140007,
+   "registry": null,
+   "name_ja": "鷺宮八幡神社",
+   "name_reading": "さぎのみやはちまんじんじゃ",
+   "name_en": "Saginomiya Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": "白鷺一丁目",
+   "town_en": "Shirasagi 1",
+   "lat": 35.721667,
+   "lon": 139.638333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q52729406"
+  },
+  {
+   "id": 131140008,
+   "registry": null,
+   "name_ja": "中野セントラルパーク パークアベニュー",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13114",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 131140001,
+   "place": 131140002,
+   "name_ja": "なかの東北絆まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "nakano-city",
+     "url": "https://www.city.tokyo-nakano.lg.jp/event/kanko/nakanotohokukizunamaturi2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131140002,
+   "place": 131140003,
+   "name_ja": "五柱五成神社 初午祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/五柱五成神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131140003,
+   "place": 131140004,
+   "name_ja": "多田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多田神社_(中野区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131140004,
+   "place": 131140005,
+   "name_ja": "本町氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(中野区本町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131140005,
+   "place": 131140006,
+   "name_ja": "沼袋氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:8:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(中野区沼袋)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131140006,
+   "place": 131140007,
+   "name_ja": "鷺宮八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷺宮八幡神社_(中野区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131140007,
+   "place": 131140008,
+   "name_ja": "中野駅前大盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-03",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中野駅前大盆踊り大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

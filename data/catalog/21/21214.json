@@ -21,18 +21,18 @@
    "id": 212140002,
    "registry": null,
    "name_ja": "白鬚神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "しらひげじんじゃ",
+   "name_en": "Shirahige Shrine",
    "kind": "shrine",
    "municipality": "21214",
    "address_ja": null,
    "town_ja": "土田",
    "town_en": "Dota",
-   "lat": 35.425242,
-   "lon": 137.01843,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "lat": 35.428222,
+   "lon": 137.011111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496748"
   },
   {
    "id": 212140004,
@@ -203,6 +203,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212140014,
+   "registry": null,
+   "name_ja": "貴船神社",
+   "name_reading": "きふねじんじゃ",
+   "name_en": "Kifune Shrine",
+   "kind": "shrine",
+   "municipality": "21214",
+   "address_ja": null,
+   "town_ja": "兼山",
+   "town_en": "Kaneyama",
+   "lat": 35.453361,
+   "lon": 137.08725,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11634807"
   }
  ],
  "events": [
@@ -800,6 +817,47 @@
     {
      "source": "kani-tourism",
      "url": "http://kani-kankou.jp/?page_id=383",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212140015,
+   "place": 212140014,
+   "name_ja": "兼山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貴船神社_(可児市兼山)",
      "checked_on": "2026-12-25"
     }
    ]

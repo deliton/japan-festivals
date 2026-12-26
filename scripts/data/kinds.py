@@ -55,7 +55,8 @@ RULES = (
     ("danjiri", r"だんじり|地車|ダンジリ|壇尻|檀尻"),
     ("taikodai", r"布団太鼓|ふとん太鼓|太鼓台|太鼓まつり|太鼓祭|屋台(?!村|まつり)|台場|一気差し"),
     ("mikoshi", r"神輿|みこし|神幸|渡御|御輿|おわたり|お渡り|お走り"),
-    ("gion", r"祇園|ぎおん|山鉾|曳山|山車|引山"),
+    ("gion", r"祇園|祗園|ぎおん"),
+    ("floats", r"山鉾|曳山|山車|引山"),
     (
         "kagura",
         r"神楽|湯立|献湯|巫女|探湯|深湯|湯の花",
@@ -142,6 +143,7 @@ MOTIF_KINDS = {
     "ebisu": "ebisu",
 }
 FLOATS = ("danjiri", "futon_daiko")
+DANJIRI_LAND = (27, 28, 29, 30, 33, 36)
 QUIET_RITES = ("nagoshi", "thanksgiving", "moon")
 FLOATING_DAYS = {"UMA": "hatsuuma", "SETSU": "setsubun"}
 TOWN_SUMMER = re.compile(r"夏|なつ|サマー|納涼|夕涼|ゆかた|浴衣")
@@ -180,6 +182,8 @@ def kind_by_motif(event: dict) -> str | None:
         return "goma"
     if event["motif"] == "lantern" and event["category"] != "shrine":
         return "lights"
+    if event["motif"] == "danjiri" and int(event["id"]) // 10_000_000 not in DANJIRI_LAND:
+        return "floats"
     return MOTIF_KINDS.get(event["motif"])
 
 

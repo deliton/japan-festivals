@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 294010001,
+   "registry": null,
+   "name_ja": "高取城下町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 294010001,
+   "place": 294010001,
+   "name_ja": "たかとり城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takatori-tourism",
+     "url": "https://sightseeing2.takatori.info/annual-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

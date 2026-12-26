@@ -1,0 +1,241 @@
+{
+ "places": [
+  {
+   "id": 294490001,
+   "registry": null,
+   "name_ja": "十津川村の小原・武蔵・西川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29449",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294490002,
+   "registry": null,
+   "name_ja": "昴の郷多目的広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29449",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 294490003,
+   "registry": null,
+   "name_ja": "玉置神社",
+   "name_reading": "たまきじんじゃ",
+   "name_en": "Tamaki Shrine",
+   "kind": "shrine",
+   "municipality": "29449",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.924996,
+   "lon": 135.830685,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11572767"
+  }
+ ],
+ "events": [
+  {
+   "id": 294490001,
+   "place": 294490001,
+   "name_ja": "十津川の大踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "F:8:13:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "totsukawa-village",
+     "url": "https://www.vill.totsukawa.lg.jp/traveling_guide/bonodori/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "totsukawa-village",
+     "url": "https://www.vill.totsukawa.lg.jp/traveling_guide/calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294490002,
+   "place": 294490002,
+   "name_ja": "昴の郷ふれあい物語 十津川村の夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "totsukawa-village",
+     "url": "https://www.vill.totsukawa.lg.jp/traveling_guide/bonodori/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "totsukawa-village",
+     "url": "https://www.vill.totsukawa.lg.jp/traveling_guide/calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294490003,
+   "place": 294490003,
+   "name_ja": "玉置神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:24:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "totsukawa-village",
+     "url": "https://www.vill.totsukawa.lg.jp/traveling_guide/calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294490004,
+   "place": 294490003,
+   "name_ja": "玉置神社 大日堂祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大日堂祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "totsukawa-village",
+     "url": "https://www.vill.totsukawa.lg.jp/traveling_guide/calendar/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

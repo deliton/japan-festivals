@@ -1,0 +1,183 @@
+{
+ "places": [
+  {
+   "id": 252080001,
+   "registry": null,
+   "name_ja": "大宝神社",
+   "name_reading": "だいほじんじゃ",
+   "name_en": "Daiho Shrine",
+   "kind": "shrine",
+   "municipality": "25208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.040556,
+   "lon": 135.980556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q130638515"
+  },
+  {
+   "id": 252080002,
+   "registry": null,
+   "name_ja": "小槻大社",
+   "name_reading": "おつきたいしゃ",
+   "name_en": "Otsuki-taisha",
+   "kind": "shrine",
+   "municipality": "25208",
+   "address_ja": null,
+   "town_ja": "下戸山",
+   "town_en": "Shimodoyama",
+   "lat": 35.006748,
+   "lon": 135.992561,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11462126"
+  }
+ ],
+ "events": [
+  {
+   "id": 252080001,
+   "place": 252080001,
+   "name_ja": "大宝神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:5:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/201/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252080002,
+   "place": 252080001,
+   "name_ja": "サンヤレ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/27184/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252080003,
+   "place": 252080002,
+   "name_ja": "小杖祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ritto-city",
+     "url": "https://www.city.ritto.lg.jp/soshiki/kyoiku/sports_bunka/bunkazai/12661.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/20967/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

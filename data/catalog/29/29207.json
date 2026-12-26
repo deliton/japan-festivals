@@ -1,0 +1,483 @@
+{
+ "places": [
+  {
+   "id": 292070001,
+   "registry": null,
+   "name_ja": "念仏寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "大津町",
+   "town_en": "Ozucho",
+   "lat": 34.329459,
+   "lon": 135.672904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292070002,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "大塔町篠原",
+   "town_en": "Otocho Shinohara",
+   "lat": 34.166766,
+   "lon": 135.851715,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292070003,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "大塔町阪本",
+   "town_en": "Otocho Sakamoto",
+   "lat": 34.213306,
+   "lon": 135.724901,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292070004,
+   "registry": null,
+   "name_ja": "吉野川大川橋上流河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292070005,
+   "registry": null,
+   "name_ja": "天神社（惣谷）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "大塔町惣谷",
+   "town_en": "Otocho Sotani",
+   "lat": 34.152106,
+   "lon": 135.804282,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292070006,
+   "registry": null,
+   "name_ja": "源龍寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "南阿田町",
+   "town_en": "Minamiadacho",
+   "lat": 34.367629,
+   "lon": 135.761315,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292070007,
+   "registry": null,
+   "name_ja": "波宝神社",
+   "name_reading": "はほうじんじゃ",
+   "name_en": "Hahō Shrine",
+   "kind": "shrine",
+   "municipality": "29207",
+   "address_ja": null,
+   "town_ja": "西吉野町夜中",
+   "town_en": "Nishiyoshinocho Yonaka",
+   "lat": 34.310915,
+   "lon": 135.736798,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 292070001,
+   "place": 292070001,
+   "name_ja": "陀々堂の鬼はしり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "F:1:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=5",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070002,
+   "place": 292070002,
+   "name_ja": "篠原踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": "S:1:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070003,
+   "place": 292070003,
+   "name_ja": "阪本踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070004,
+   "place": 292070004,
+   "name_ja": "吉野川祭り納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070005,
+   "place": 292070005,
+   "name_ja": "惣谷狂言",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:1:25:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-25",
+     "end": "2027-01-25",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070006,
+   "place": 292070006,
+   "name_ja": "流し雛",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070007,
+   "place": 292070007,
+   "name_ja": "岳祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gojo-city",
+     "url": "https://www.city.gojo.lg.jp/soshiki/bunka/9/1183.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292070010,
+   "place": 292070004,
+   "name_ja": "辨天宗 盆供養灯籠流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/n138/17610.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

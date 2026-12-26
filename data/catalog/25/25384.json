@@ -1,0 +1,400 @@
+{
+ "places": [
+  {
+   "id": 253840001,
+   "registry": null,
+   "name_ja": "苗村神社",
+   "name_reading": "なむらじんじゃ",
+   "name_en": "Namura Shrine",
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.064861,
+   "lon": 136.127917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616123"
+  },
+  {
+   "id": 253840002,
+   "registry": null,
+   "name_ja": "小日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 253840003,
+   "registry": null,
+   "name_ja": "杉之木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 253840011,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字田中",
+   "town_en": null,
+   "lat": 35.059629,
+   "lon": 136.133874,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 253840001,
+   "place": 253840001,
+   "name_ja": "苗村祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/namura-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/123/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840002,
+   "place": 253840001,
+   "name_ja": "節句祭・流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/yabusame-sekku-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/7731/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840003,
+   "place": 253840001,
+   "name_ja": "苗村神社 大護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:8:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-03",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/12362/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840004,
+   "place": 253840002,
+   "name_ja": "弓削の火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/fire-festival/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/7730/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840005,
+   "place": 253840003,
+   "name_ja": "ケンケト祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/kenketo-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/3735/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shiga-prefecture",
+     "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840015,
+   "place": 253840011,
+   "name_ja": "田中の粥占い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/kayu-uranai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/7734/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "places": [
+  {
+   "id": 252060002,
+   "registry": null,
+   "name_ja": "老杉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "下笠町",
+   "town_en": "Shimogasacho",
+   "lat": 35.038686,
+   "lon": 135.929684,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 252060003,
+   "registry": null,
+   "name_ja": "印岐志呂神社",
+   "name_reading": "いきしろじんじゃ",
+   "name_en": "Ikishiro Shrine",
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "片岡町",
+   "town_en": "Kataokacho",
+   "lat": 35.05649,
+   "lon": 135.951329,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11409089"
+  },
+  {
+   "id": 252060005,
+   "registry": null,
+   "name_ja": "志那神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "志那町",
+   "town_en": "Shinacho",
+   "lat": 35.050145,
+   "lon": 135.92733,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 252060006,
+   "registry": null,
+   "name_ja": "三大神社",
+   "name_reading": null,
+   "name_en": "Sandai Shrine",
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.04833,
+   "lon": 135.93722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11354833"
+  },
+  {
+   "id": 252060007,
+   "registry": null,
+   "name_ja": "惣社神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "志那中町",
+   "town_en": "Shinanakacho",
+   "lat": 35.05439,
+   "lon": 135.937069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 252060002,
+   "place": 252060002,
+   "name_ja": "下笠のサンヤレ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-city",
+     "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060003,
+   "place": 252060003,
+   "name_ja": "片岡のサンヤレ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-city",
+     "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060005,
+   "place": 252060005,
+   "name_ja": "志那のサンヤレ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-city",
+     "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060006,
+   "place": 252060006,
+   "name_ja": "吉田のサンヤレ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-city",
+     "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060007,
+   "place": 252060007,
+   "name_ja": "志那中のサンヤレ踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-city",
+     "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "places": [
+  {
+   "id": 293440001,
+   "registry": null,
+   "name_ja": "法隆寺",
+   "name_reading": null,
+   "name_en": "Hōryū-ji Temple",
+   "kind": "temple",
+   "municipality": "29344",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.614444,
+   "lon": 135.734167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q261932"
+  }
+ ],
+ "events": [
+  {
+   "id": 293440001,
+   "place": 293440001,
+   "name_ja": "法隆寺 金堂修正会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "金堂修正会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293440002,
+   "place": 293440001,
+   "name_ja": "法隆寺 舎利講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "舎利講",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293440003,
+   "place": 293440001,
+   "name_ja": "法隆寺 金堂壁画焼損自粛法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "金堂壁画焼損自粛法要",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-26",
+     "end": "2027-01-26",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-tourism",
+     "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=5",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

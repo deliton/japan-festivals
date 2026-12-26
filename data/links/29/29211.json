@@ -1,0 +1,47 @@
+[
+ {
+  "id": "29211-001",
+  "url": "https://local-media.heteml.net/archives/76454",
+  "source": "localog",
+  "events": [
+   292110001,
+   292110005,
+   292110012,
+   292110015
+  ],
+  "kind": "local_news",
+  "dates": "rule",
+  "newest_year": 2025,
+  "index": "https://local-media.heteml.net/archives/76454",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29211-002",
+  "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+  "source": "nara-prefecture",
+  "events": [
+   292110001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29211-003",
+  "url": "https://www.taimadera.org/purpose/3/p8.html",
+  "source": "taimadera-nakanobo",
+  "events": [
+   292110001,
+   292110002,
+   292110003,
+   292110004
+  ],
+  "kind": "temple",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.taimadera.org/purpose/3/p8.html",
+  "checked_on": "2026-12-25"
+ }
+]

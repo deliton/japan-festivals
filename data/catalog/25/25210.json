@@ -1,0 +1,243 @@
+{
+ "places": [
+  {
+   "id": 252100001,
+   "registry": null,
+   "name_ja": "兵主大社",
+   "name_reading": "ひょうずたいしゃ",
+   "name_en": "Hyōzu Taisha",
+   "kind": "shrine",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.115336,
+   "lon": 136.010135,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11392795"
+  },
+  {
+   "id": 252100002,
+   "registry": null,
+   "name_ja": "御上神社",
+   "name_reading": "みかみじんじゃ",
+   "name_en": "Mikami Shrine",
+   "kind": "shrine",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.049809,
+   "lon": 136.027388,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11488762"
+  },
+  {
+   "id": 252100003,
+   "registry": null,
+   "name_ja": "菅原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": "永原",
+   "town_en": "Nagahara",
+   "lat": 35.089418,
+   "lon": 136.03707,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 252100007,
+   "registry": null,
+   "name_ja": "妓王寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 252100001,
+   "place": 252100001,
+   "name_ja": "兵主祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/82698",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100002,
+   "place": 252100002,
+   "name_ja": "ずいき祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "MON:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/82698",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100003,
+   "place": 252100003,
+   "name_ja": "菅原神社 火渡り神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火渡り神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:2:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-25",
+     "end": "2027-02-25",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/82698",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100007,
+   "place": 252100007,
+   "name_ja": "妓王命日法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/20978/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

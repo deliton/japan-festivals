@@ -1280,7 +1280,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": null,
+     "state": "cancelled"
+    }
+   ],
    "sources": [
     {
      "source": "minoh-city",

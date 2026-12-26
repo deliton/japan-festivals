@@ -97,6 +97,12 @@ class KindTests(unittest.TestCase):
             self.assertEqual(kind_of(event(name, "shrine")), "floats", name)
         self.assertEqual(kind_of(event("亀崎祇園まつり", "shrine", "danjiri") | {"id": 232050001}), "gion")
 
+    def test_the_eve_of_a_shrine_is_a_night_fair_in_aomori(self):
+        eve = event("普門院 宵宮", "temple")
+        self.assertEqual(kind_of(eve | {"id": 22020010}), "yomiya")
+        self.assertEqual(kind_of(eve), "temple_festival")
+        self.assertEqual(kind_of(event("身代地蔵尊 宵宮", "temple") | {"id": 22010041}), "yomiya")
+
     def test_the_name_of_the_place_does_not_count_wherever_it_stands(self):
         autumn = event("池上 春日神社 秋祭り", "shrine")
         self.assertEqual(kind_of(autumn, "春日神社"), "shrine_autumn")

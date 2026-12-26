@@ -1,6 +1,23 @@
 {
  "places": [
   {
+   "id": 112330002,
+   "registry": null,
+   "name_ja": "東間浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11233",
+   "address_ja": null,
+   "town_ja": "東間一丁目",
+   "town_en": "Azuma 1",
+   "lat": 36.034883,
+   "lon": 139.532483,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 112330004,
    "registry": null,
    "name_ja": "本宿天神社・北本駅東口駅前ロータリー",
@@ -88,6 +105,47 @@
     {
      "source": "chocotabi-saitama",
      "url": "https://chocotabi-saitama.jp/event/144808/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112330002,
+   "place": 112330002,
+   "name_ja": "初山参り（東間浅間神社の例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-07-01",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitamoto-city",
+     "url": "https://www.city.kitamoto.lg.jp/kanko/event/natsu/1433225958789.html",
      "checked_on": "2026-12-26"
     }
    ]

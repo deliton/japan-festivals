@@ -50,9 +50,82 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 53480006,
+   "registry": null,
+   "name_ja": "釜谷浜海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05348",
+   "address_ja": null,
+   "town_ja": "大口",
+   "town_en": "Okuchi",
+   "lat": 40.093217,
+   "lon": 139.971003,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 53480001,
+   "place": 53480006,
+   "name_ja": "みたねサンドクラフト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitane-town",
+     "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/shokokankokoryuka/2/306.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "http://sand-mitane.com/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/spots/104",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 53480003,
    "place": 53480002,

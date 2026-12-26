@@ -58,6 +58,7 @@
   "events": [
    212080001,
    212080004,
+   212080005,
    212080006,
    212080007,
    212080008,
@@ -65,6 +66,7 @@
    212080010,
    212080011,
    212080012,
+   212080013,
    212080014,
    212080015,
    212080016,
@@ -113,6 +115,19 @@
   "dates": "both",
   "newest_year": 2026,
   "index": "https://www.kankou-gifu.jp/event/detail_3514.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21208-009",
+  "url": "https://www.kankou-gifu.jp/event/detail_3515.html",
+  "source": "gifu-tourism",
+  "events": [
+   212080002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_3515.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -118,6 +118,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q66085122"
+  },
+  {
+   "id": 114080009,
+   "registry": null,
+   "name_ja": "玉淀河原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11408",
+   "address_ja": null,
+   "town_ja": "大字寄居",
+   "town_en": null,
+   "lat": 36.117617,
+   "lon": 139.192595,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -342,6 +359,52 @@
     {
      "source": "yorii-tourism",
      "url": "https://yorii-kanko.jp/topics.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 114080006,
+   "place": 114080009,
+   "name_ja": "寄居北條まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yorii-town",
+     "url": "https://www.town.yorii.saitama.jp/soshiki/13/yorii-hojyofestival2026.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "yorii-town",
+     "url": "https://www.town.yorii.saitama.jp/soshiki/13/63ndhozyoumatsui.html",
      "checked_on": "2026-12-26"
     }
    ]

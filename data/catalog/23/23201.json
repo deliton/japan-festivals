@@ -1087,6 +1087,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q27595500"
+  },
+  {
+   "id": 232010080,
+   "registry": null,
+   "name_ja": "賀茂神社",
+   "name_reading": "かもじんじゃ",
+   "name_en": "Kamo Shrine",
+   "kind": "shrine",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "賀茂町",
+   "town_en": "Kamocho",
+   "lat": 34.83958,
+   "lon": 137.44528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18991609"
+  },
+  {
+   "id": 232010082,
+   "registry": null,
+   "name_ja": "ポートインフォメーションセンター「カモメリア」一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23201",
+   "address_ja": null,
+   "town_ja": "神野ふ頭町",
+   "town_en": "Jinno Futocho",
+   "lat": 34.732769,
+   "lon": 137.331649,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -3917,6 +3951,93 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/琴平神社_(豊橋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010067,
+   "place": 232010080,
+   "name_ja": "賀茂神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:4:15:5:0:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/賀茂神社_(豊橋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232010068,
+   "place": 232010082,
+   "name_ja": "豊橋みなとフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "MON:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-07-05/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyohashi-tourism",
+     "url": "https://www.honokuni.or.jp/toyohashi/event-info/?Mode=detail&code=966",
      "checked_on": "2026-12-25"
     }
    ]

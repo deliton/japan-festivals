@@ -26,7 +26,8 @@
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
-   53680001
+   53680001,
+   53680002
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -56,6 +57,19 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.vill.ogata.akita.jp/archive/contents-186",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05368-006",
+  "url": "https://www.vill.ogata.akita.jp/news/p20250704083403",
+  "source": "ogata-village",
+  "events": [
+   53680002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

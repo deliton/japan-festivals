@@ -169,6 +169,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131070012,
+   "registry": null,
+   "name_ja": "旧中川水辺公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "立花六丁目",
+   "town_en": "Tachibana 6",
+   "lat": 35.710736,
+   "lon": 139.836197,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131070013,
+   "registry": null,
+   "name_ja": "両国 江戸NOREN",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "横網一丁目",
+   "town_en": "Yokoami 1",
+   "lat": 35.697613,
+   "lon": 139.794076,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131070014,
+   "registry": null,
+   "name_ja": "あずま百樹園（キャンパスコモン）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "文花一丁目",
+   "town_en": "Bunka 1",
+   "lat": 35.709004,
+   "lon": 139.821865,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -311,6 +362,52 @@
     {
      "source": "sumida-tourism",
      "url": "https://visit-sumida.jp/event/sakuramatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070004,
+   "place": 131070012,
+   "name_ja": "中川さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/nakagawasakuramatsuri2026/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -500,6 +597,52 @@
    ]
   },
   {
+   "id": 131070009,
+   "place": 131070013,
+   "name_ja": "両国妖怪夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/ryougoku_youkainatsumaturi2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131070010,
    "place": 131070010,
    "name_ja": "すみだ錦糸町河内音頭大盆踊り",
@@ -587,6 +730,67 @@
     {
      "source": "sumida-tourism",
      "url": "https://visit-sumida.jp/event/soramachi-natsumatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070013,
+   "place": 131070014,
+   "name_ja": "大学のあるまちの夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/daigaku_natsumaturi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-city",
+     "url": "https://www.city.sumida.lg.jp/kuseijoho/sumida_kihon/daigakuyuuti/event/natsumatsuri2026.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -22,7 +22,8 @@
    142140008,
    142140032,
    142140033,
-   142140034
+   142140034,
+   142140035
   ],
   "kind": "tourism_association",
   "dates": "both",
@@ -212,6 +213,19 @@
  },
  {
   "id": "14214-016",
+  "url": "https://oyamadera.jp/event/",
+  "source": "oyama-dera",
+  "events": [
+   142140035
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14214-017",
   "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
   "source": "isehara-city",
   "events": [
@@ -246,7 +260,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-017",
+  "id": "14214-018",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -260,7 +274,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14214-018",
+  "id": "14214-019",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [

@@ -28,9 +28,11 @@
   "events": [
    52100001,
    52100002,
+   52100003,
    52100004,
    52100005,
    52100006,
+   52100007,
    52100008,
    52100009,
    52100010,
@@ -71,6 +73,32 @@
  },
  {
   "id": "05210-006",
+  "url": "https://www.city.yurihonjo.lg.jp/1001505/1002163/1012093.html",
+  "source": "yurihonjo-city",
+  "events": [
+   52100007
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05210-007",
+  "url": "https://www.city.yurihonjo.lg.jp/1001505/1002163/1013674.html",
+  "source": "yurihonjo-city",
+  "events": [
+   52100003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05210-008",
   "url": "https://www.city.yurihonjo.lg.jp/1001506/1001551/1001583/1001695/1012148.html",
   "source": "yurihonjo-city",
   "events": [
@@ -83,10 +111,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-007",
+  "id": "05210-009",
+  "url": "https://www.city.yurihonjo.lg.jp/yashima/kinenkan/musiyoke01.htm",
+  "source": "yurihonjo-city",
+  "events": [
+   52100017
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05210-010",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
-  "events": [],
+  "events": [
+   52100017
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2019,
@@ -94,7 +137,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-008",
+  "id": "05210-011",
   "url": "https://yurihonjo-kanko.jp/%E5%AD%A3%E7%AF%80%E3%81%AE%E8%A1%8C%E4%BA%8B/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -118,7 +161,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-009",
+  "id": "05210-012",
   "url": "https://yurihonjo-kanko.jp/event/%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E7%B4%B9%E4%BB%8B/",
   "source": "yurihonjo-tourism",
   "events": [],
@@ -129,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-010",
+  "id": "05210-013",
   "url": "https://yurihonjo-kanko.jp/event/honjo-hachimanjinnja-saiten/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -142,7 +185,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-011",
+  "id": "05210-014",
+  "url": "https://yurihonjo-kanko.jp/event/isiwaki-summer-festival/",
+  "source": "yurihonjo-tourism",
+  "events": [
+   52100021
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://yurihonjo-kanko.jp/event/isiwaki-summer-festival/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05210-015",
   "url": "https://yurihonjo-kanko.jp/event/maegou-hiejinnja-festival/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -155,7 +211,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-012",
+  "id": "05210-016",
   "url": "https://yurihonjo-kanko.jp/yrdb/akatanodaibutsumatsuri/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -168,7 +224,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-013",
+  "id": "05210-017",
   "url": "https://yurihonjo-kanko.jp/yrdb/chokaishishimatsuri/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -181,7 +237,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-014",
+  "id": "05210-018",
   "url": "https://yurihonjo-kanko.jp/yrdb/hadakamairi/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -194,7 +250,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-015",
+  "id": "05210-019",
   "url": "https://yurihonjo-kanko.jp/yrdb/hatsujizokanjikimairi/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -207,7 +263,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-016",
+  "id": "05210-020",
   "url": "https://yurihonjo-kanko.jp/yrdb/higashiyuri-kizakuramatsuri/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -220,7 +276,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-017",
+  "id": "05210-021",
   "url": "https://yurihonjo-kanko.jp/yrdb/kyuuhansai/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -233,7 +289,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-018",
+  "id": "05210-022",
   "url": "https://yurihonjo-kanko.jp/yrdb/maegohiejinja-sairei/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -246,7 +302,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-019",
+  "id": "05210-023",
   "url": "https://yurihonjo-kanko.jp/yrdb/nagasakainarijinja-bontenmatsuri/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -259,7 +315,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-020",
+  "id": "05210-024",
   "url": "https://yurihonjo-kanko.jp/yrdb/yashima-winterfestival/",
   "source": "yurihonjo-tourism",
   "events": [
@@ -272,7 +328,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05210-021",
+  "id": "05210-025",
   "url": "https://yurihonjo-kanko.jp/yrdb/yashimahassaku/",
   "source": "yurihonjo-tourism",
   "events": [

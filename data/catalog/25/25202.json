@@ -611,6 +611,47 @@
    ]
   },
   {
+   "id": 252020011,
+   "place": 252020009,
+   "name_ja": "石清水神社 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/石清水神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 252020012,
    "place": 252020009,
    "name_ja": "石清水神社 秋祭り",

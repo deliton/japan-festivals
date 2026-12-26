@@ -196,6 +196,23 @@
    "kind": "venue",
    "municipality": "34214",
    "address_ja": null,
+   "town_ja": "美土里町本郷",
+   "town_en": "Midoricho Hongo",
+   "lat": 34.715157,
+   "lon": 132.612542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342140018,
+   "registry": null,
+   "name_ja": "安芸高田市民文化センター クリスタルアージョ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34214",
+   "address_ja": null,
    "town_ja": null,
    "town_en": null,
    "lat": null,
@@ -205,9 +222,9 @@
    "wikidata": null
   },
   {
-   "id": 342140018,
+   "id": 342140020,
    "registry": null,
-   "name_ja": "安芸高田市民文化センター クリスタルアージョ",
+   "name_ja": "土師ダム",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
@@ -886,6 +903,98 @@
     {
      "source": "akitakata-tourism",
      "url": "https://akitakata-kankou.jp/event/21900/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342140020,
+   "place": 342140017,
+   "name_ja": "美土里神楽まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akitakata-tourism",
+     "url": "https://akitakata-kankou.jp/touristspot/8109/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akitakata-tourism",
+     "url": "https://akitakata-kankou.jp/touristspot/spotcategory/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342140021,
+   "place": 342140020,
+   "name_ja": "土師ダム桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akitakata-tourism",
+     "url": "https://akitakata-kankou.jp/touristspot/379/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akitakata-tourism",
+     "url": "https://akitakata-kankou.jp/touristspot/spotcategory/event/",
      "checked_on": "2026-12-25"
     }
    ]

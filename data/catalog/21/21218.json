@@ -169,6 +169,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q119929602"
+  },
+  {
+   "id": 212180013,
+   "registry": null,
+   "name_ja": "根尾樽見地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21218",
+   "address_ja": null,
+   "town_ja": "根尾樽見",
+   "town_en": "Neo Tarumi",
+   "lat": 35.638367,
+   "lon": 136.618502,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -494,6 +511,57 @@
     {
      "source": "motosu-city",
      "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212180007,
+   "place": 212180013,
+   "name_ja": "樽見の十一日祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-17",
+     "end": "2027-02-17",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001082.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "motosu-city",
+     "url": "https://www.city.motosu.lg.jp/0000001167.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/7252.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -133,7 +133,9 @@
   "id": "02442-011",
   "url": "https://www.town.gonohe.aomori.jp/kankou/event/",
   "source": "gonohe-town",
-  "events": [],
+  "events": [
+   24420008
+  ],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": null,
@@ -155,6 +157,19 @@
  },
  {
   "id": "02442-013",
+  "url": "https://www.town.gonohe.aomori.jp/kankou/event/006.html",
+  "source": "gonohe-town",
+  "events": [
+   24420008
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.gonohe.aomori.jp/kankou/event/006.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02442-014",
   "url": "https://www.town.gonohe.aomori.jp/kurashi/sougouseisaku/2026-0721-1331-95.html",
   "source": "gonohe-town",
   "events": [

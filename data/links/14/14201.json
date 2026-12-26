@@ -414,9 +414,13 @@
  {
   "id": "14201-031",
   "url": "https://www.cocoyoko.net/event/calendar/?yy=now",
-  "source": "other",
+  "source": "yokosuka-tourism",
   "events": [
-   142010051
+   142010050,
+   142010051,
+   142010052,
+   142010054,
+   142010055
   ],
   "kind": "tourism_association",
   "dates": "rule",
@@ -427,7 +431,7 @@
  {
   "id": "14201-032",
   "url": "https://www.cocoyoko.net/event/furusatomatsuri.html",
-  "source": "other",
+  "source": "yokosuka-tourism",
   "events": [
    142010045
   ],
@@ -440,7 +444,7 @@
  {
   "id": "14201-033",
   "url": "https://www.cocoyoko.net/event/geinoutaikai.html",
-  "source": "other",
+  "source": "yokosuka-tourism",
   "events": [
    142010048
   ],
@@ -453,7 +457,7 @@
  {
   "id": "14201-034",
   "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
-  "source": "other",
+  "source": "yokosuka-tourism",
   "events": [
    142010001,
    142010007,
@@ -473,7 +477,7 @@
  {
   "id": "14201-035",
   "url": "https://www.cocoyoko.net/event/harikuyou.html",
-  "source": "other",
+  "source": "yokosuka-tourism",
   "events": [
    142010046
   ],
@@ -485,8 +489,60 @@
  },
  {
   "id": "14201-036",
+  "url": "https://www.cocoyoko.net/event/kamoiminato-fes.html",
+  "source": "yokosuka-tourism",
+  "events": [
+   142010054
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-037",
+  "url": "https://www.cocoyoko.net/event/kinugasa-sakura.html",
+  "source": "yokosuka-tourism",
+  "events": [
+   142010050
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-038",
+  "url": "https://www.cocoyoko.net/event/oppamafes.html",
+  "source": "yokosuka-tourism",
+  "events": [
+   142010052
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-039",
+  "url": "https://www.cocoyoko.net/event/oryou-fes.html",
+  "source": "yokosuka-tourism",
+  "events": [
+   142010055
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-040",
   "url": "https://www.cocoyoko.net/event/uraga-fes.html",
-  "source": "other",
+  "source": "yokosuka-tourism",
   "events": [
    142010020
   ],
@@ -497,7 +553,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-037",
+  "id": "14201-041",
   "url": "https://www.kanagawa-kankou.or.jp/event/7881",
   "source": "kanagawa-tourism",
   "events": [
@@ -510,7 +566,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-038",
+  "id": "14201-042",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?areaIds=10%2Flist&page=1&sort=update%2Flist",
   "source": "kanagawa-tourism",
   "events": [
@@ -523,7 +579,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-039",
+  "id": "14201-043",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -536,7 +592,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-040",
+  "id": "14201-044",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update&page=3",
   "source": "kanagawa-tourism",
   "events": [
@@ -550,7 +606,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-041",
+  "id": "14201-045",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p399767.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -563,7 +619,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-042",
+  "id": "14201-046",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [

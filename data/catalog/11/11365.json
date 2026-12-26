@@ -188,6 +188,23 @@
    "wikidata": null
   },
   {
+   "id": 113650013,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "両神薄",
+   "town_en": "Ryokamisusuki",
+   "lat": 36.015459,
+   "lon": 138.925755,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 113650014,
    "registry": null,
    "name_ja": "八幡神社",
@@ -336,6 +353,40 @@
    "town_en": "Ryokamisusuki",
    "lat": 36.015459,
    "lon": 138.925755,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650023,
+   "registry": null,
+   "name_ja": "両神小森 間庭",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "両神小森",
+   "town_en": "Ryokamikomori",
+   "lat": 35.993724,
+   "lon": 138.915121,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650024,
+   "registry": null,
+   "name_ja": "小鹿野市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "小鹿野",
+   "town_en": "Ogano",
+   "lat": 36.023045,
+   "lon": 139.002881,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -818,6 +869,98 @@
    ]
   },
   {
+   "id": 113650011,
+   "place": 113650023,
+   "name_ja": "間庭の甘酒まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/jul-02/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650012,
+   "place": 113650024,
+   "name_ja": "七夕フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/aug-01/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 113650013,
    "place": 113650010,
    "name_ja": "奈倉妙見宮例大祭（女歌舞伎）",
@@ -946,6 +1089,52 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/oct-03/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650016,
+   "place": 113650013,
+   "name_ja": "竹平諏訪神社例大祭（竹平の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SD:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/oct-04/",
      "checked_on": "2026-12-26"
     },
     {

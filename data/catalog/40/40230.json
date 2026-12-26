@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 402300005,
+   "registry": null,
+   "name_ja": "淀川天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "二丈深江",
+   "town_en": "Nijo Fukae",
+   "lat": 33.506658,
+   "lon": 130.135552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 402300006,
    "registry": null,
    "name_ja": "白山神社",
@@ -111,12 +128,12 @@
    "kind": "shrine",
    "municipality": "40230",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "志摩桜井",
+   "town_en": "Shima Sakurai",
+   "lat": 33.620101,
+   "lon": 130.190956,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -154,6 +171,40 @@
    "wikidata": null
   },
   {
+   "id": 402300011,
+   "registry": null,
+   "name_ja": "深江神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "二丈深江",
+   "town_en": "Nijo Fukae",
+   "lat": 33.506658,
+   "lon": 130.135552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 402300012,
+   "registry": null,
+   "name_ja": "松末五郎稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "二丈松末",
+   "town_en": "Nijo Masue",
+   "lat": 33.529084,
+   "lon": 130.142948,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 402300013,
    "registry": null,
    "name_ja": "白糸の滝",
@@ -162,12 +213,12 @@
    "kind": "venue",
    "municipality": "40230",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "白糸",
+   "town_en": "Shiraito",
+   "lat": 33.481179,
+   "lon": 130.176451,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -288,6 +339,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11606084"
+  },
+  {
+   "id": 402300022,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40230",
+   "address_ja": null,
+   "town_ja": "二丈福井",
+   "town_en": "Nijo Fukui",
+   "lat": 33.495394,
+   "lon": 130.104097,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -511,6 +579,108 @@
    ]
   },
   {
+   "id": 402300005,
+   "place": 402300005,
+   "name_ja": "大飯喰らい・百手祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:1:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/momotematsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300006,
+   "place": 402300006,
+   "name_ja": "福吉神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/fukuyoshijinkousai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 402300007,
    "place": 402300007,
    "name_ja": "野北祇園祭",
@@ -593,6 +763,52 @@
     {
      "source": "itoshima-tourism",
      "url": "https://kanko-itoshima.jp/spot/takasuyokagura/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300009,
+   "place": 402300008,
+   "name_ja": "櫻井神社 流鏑馬神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "流鏑馬神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/sakuraiyabusame/",
      "checked_on": "2026-12-25"
     },
     {
@@ -700,6 +916,98 @@
    ]
   },
   {
+   "id": 402300012,
+   "place": 402300011,
+   "name_ja": "深江神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/fukaeshinkousai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300013,
+   "place": 402300012,
+   "name_ja": "ふいご大祭 目隠し女相撲",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:12:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/fuigotaisai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 402300014,
    "place": 402300001,
    "name_ja": "前原夏祭り",
@@ -761,6 +1069,52 @@
     {
      "source": "itoshima-tourism",
      "url": "https://kanko-itoshima.jp/event/maebaruyamakasa2024",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300015,
+   "place": 402300013,
+   "name_ja": "白糸の滝開き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "開き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/shiraitonotakibiraki/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/page/2/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -848,6 +1202,52 @@
     {
      "source": "itoshima-tourism",
      "url": "https://kanko-itoshima.jp/spot/dainyukazura/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/category/watch/event/page/2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402300018,
+   "place": 402300022,
+   "name_ja": "福井夜神楽（冬）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itoshima-tourism",
+     "url": "https://kanko-itoshima.jp/spot/fukuiyokagura/",
      "checked_on": "2026-12-25"
     },
     {

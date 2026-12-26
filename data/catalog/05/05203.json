@@ -273,6 +273,57 @@
    "wikidata": null
   },
   {
+   "id": 52030020,
+   "registry": null,
+   "name_ja": "藤巻",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05203",
+   "address_ja": null,
+   "town_ja": "大雄",
+   "town_en": "Taiyu Akanuma",
+   "lat": 39.34104,
+   "lon": 140.470512,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52030022,
+   "registry": null,
+   "name_ja": "永泉寺（祇園社）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "05203",
+   "address_ja": null,
+   "town_ja": "十文字町",
+   "town_en": "Jumonjimachi Akebonocho",
+   "lat": 39.2247,
+   "lon": 140.52234,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52030023,
+   "registry": null,
+   "name_ja": "深間内伊多子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05203",
+   "address_ja": null,
+   "town_ja": "平鹿町上吉田",
+   "town_en": "Hirakamachi Kamiyoshida",
+   "lat": 39.292309,
+   "lon": 140.515824,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 52030026,
    "registry": null,
    "name_ja": "長太郎稲荷神社",
@@ -523,6 +574,40 @@
    "town_en": "Omorimachi Yasawagi",
    "lat": 39.360439,
    "lon": 140.351329,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52030045,
+   "registry": null,
+   "name_ja": "狙半内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05203",
+   "address_ja": null,
+   "town_ja": "増田町狙半内",
+   "town_en": "Masudamachi Saruhannai",
+   "lat": 39.139375,
+   "lon": 140.652088,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52030046,
+   "registry": null,
+   "name_ja": "横手公園・金沢公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05203",
+   "address_ja": null,
+   "town_ja": "城山町",
+   "town_en": "Shiroyamamachi",
+   "lat": 39.321721,
+   "lon": 140.56988,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -1241,6 +1326,98 @@
    ]
   },
   {
+   "id": 52030015,
+   "place": 52030045,
+   "name_ja": "元祖さるはんない幻灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/illumi/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52030016,
+   "place": 52030046,
+   "name_ja": "よこて桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokote-tourism",
+     "url": "https://www.yokotekamakura.com/sakura2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52030017,
    "place": 52030012,
    "name_ja": "浅舞公園あやめまつり",
@@ -1630,6 +1807,52 @@
    ]
   },
   {
+   "id": 52030026,
+   "place": 52030020,
+   "name_ja": "藤巻の厄神立て",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄神立て",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004509.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/kanko/1004035/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52030027,
    "place": 52030038,
    "name_ja": "田楽灯ろう",
@@ -1666,6 +1889,98 @@
     {
      "source": "yokote-city",
      "url": "https://www.city.yokote.lg.jp/kanko/1004035/1004561.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/kanko/1004035/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52030029,
+   "place": 52030022,
+   "name_ja": "今泉祇園囃子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005092.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/kanko/1004035/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52030030,
+   "place": 52030023,
+   "name_ja": "深間内神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:8:23",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokote-city",
+     "url": "https://www.city.yokote.lg.jp/kanko/1004035/1005093.html",
      "checked_on": "2026-12-25"
     },
     {

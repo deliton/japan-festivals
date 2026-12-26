@@ -1121,6 +1121,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212030073,
+   "registry": null,
+   "name_ja": "阿多由太神社（荒城川）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212030074,
+   "registry": null,
+   "name_ja": "伊太祁曽神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21203",
+   "address_ja": null,
+   "town_ja": "丹生川町旗鉾",
+   "town_en": "Nyukawacho Hatahoko",
+   "lat": 36.194246,
+   "lon": 137.468402,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212030075,
+   "registry": null,
+   "name_ja": "飛騨・世界生活文化センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21203",
+   "address_ja": null,
+   "town_ja": "千島町",
+   "town_en": "Chishimamachi",
+   "lat": 36.122284,
+   "lon": 137.250979,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1350,6 +1401,57 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_6291.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hida-takayama-tourism",
+     "url": "https://www.hidatakayama.or.jp/event/index_1_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212030006,
+   "place": 212030073,
+   "name_ja": "師走の大祓いと禊神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:30",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-30",
+     "end": "2027-12-30",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-takayama-tourism",
+     "url": "https://www.hidatakayama.or.jp/event/detail_2606.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_8855.html",
      "checked_on": "2026-12-25"
     },
     {
@@ -1713,6 +1815,52 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_9114.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212030016,
+   "place": 212030074,
+   "name_ja": "管粥神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_6334.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_7_2__35__0__.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3535,6 +3683,47 @@
     {
      "source": "hida-takayama-tourism",
      "url": "https://www.hidatakayama.or.jp/event/index_1_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212030059,
+   "place": 212030075,
+   "name_ja": "氷と灯りの祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hida-takayama-tourism",
+     "url": "https://www.hidatakayama.or.jp/event/detail_2032.html",
      "checked_on": "2026-12-25"
     }
    ]

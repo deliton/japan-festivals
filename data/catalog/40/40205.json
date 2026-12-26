@@ -52,6 +52,23 @@
    "wikidata": null
   },
   {
+   "id": 402050006,
+   "registry": null,
+   "name_ja": "飯塚市中心商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 402050009,
    "registry": null,
    "name_ja": "曩祖八幡宮",
@@ -67,6 +84,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11515065"
+  },
+  {
+   "id": 402050010,
+   "registry": null,
+   "name_ja": "飯塚市コスモスコモン広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402050011,
+   "registry": null,
+   "name_ja": "飯塚市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -260,6 +311,164 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/february",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402050006,
+   "place": 402050006,
+   "name_ja": "飯塚観光子ども山笠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11255",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/theme/yamagasa",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402050008,
+   "place": 402050010,
+   "name_ja": "飯塚神功女神輿",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iizuka-city",
+     "url": "https://www.city.iizuka.lg.jp/soshiki/18/2347.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iizuka-city",
+     "url": "https://www.city.iizuka.lg.jp/shokokanko/maturievent/ichiran.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402050009,
+   "place": 402050011,
+   "name_ja": "筑前の國いいづか街道まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iizuka-city",
+     "url": "https://www.city.iizuka.lg.jp/soshiki/18/1307.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iizuka-city",
+     "url": "https://www.city.iizuka.lg.jp/shokokanko/maturievent/ichiran.html",
      "checked_on": "2026-12-25"
     }
    ]

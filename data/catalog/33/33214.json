@@ -747,6 +747,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332140052,
+   "registry": null,
+   "name_ja": "落合垂水地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "落合垂水",
+   "town_en": "Ochiaitarumi",
+   "lat": 35.013228,
+   "lon": 133.748688,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140053,
+   "registry": null,
+   "name_ja": "久世地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "久世",
+   "town_en": "Kuse",
+   "lat": 35.091739,
+   "lon": 133.735383,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140054,
+   "registry": null,
+   "name_ja": "蒜山地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -1620,6 +1671,47 @@
    ]
   },
   {
+   "id": 332140019,
+   "place": 332140052,
+   "name_ja": "落合祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332140020,
    "place": 332140049,
    "name_ja": "北房コスモスまつり",
@@ -1672,6 +1764,47 @@
    ]
   },
   {
+   "id": 332140021,
+   "place": 332140053,
+   "name_ja": "作州くせ ぼっこう祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332140023,
    "place": 332140021,
    "name_ja": "湯原温泉 しし（ジビエ）祭り",
@@ -1713,6 +1846,47 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_4_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140025,
+   "place": 332140054,
+   "name_ja": "蒜山キャンドルナイト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2825,6 +2999,88 @@
    ]
   },
   {
+   "id": 332140053,
+   "place": 332140039,
+   "name_ja": "久見神社 蓮華祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "蓮華祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140054,
+   "place": 332140038,
+   "name_ja": "八幡神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332140055,
    "place": 332140026,
    "name_ja": "八幡神社 夏越祭",
@@ -2850,6 +3106,47 @@
      "start": null,
      "end": null,
      "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140056,
+   "place": 332140040,
+   "name_ja": "高岡神社 大祓祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祓祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,

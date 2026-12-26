@@ -154,6 +154,23 @@
    "wikidata": null
   },
   {
+   "id": 112140012,
+   "registry": null,
+   "name_ja": "赤沼神社",
+   "name_reading": "あかぬまじんじゃ",
+   "name_en": "Akanuma Shrine",
+   "kind": "shrine",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": "赤沼",
+   "town_en": "Akanuma",
+   "lat": 35.950417,
+   "lon": 139.800889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929504"
+  },
+  {
    "id": 112140013,
    "registry": null,
    "name_ja": "香取神社",
@@ -186,6 +203,57 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q113555528"
+  },
+  {
+   "id": 112140015,
+   "registry": null,
+   "name_ja": "ふれあいキューブ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112140016,
+   "registry": null,
+   "name_ja": "春日部駅東口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": "粕壁",
+   "town_en": "Kasukabe",
+   "lat": 35.980828,
+   "lon": 139.74596,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112140017,
+   "registry": null,
+   "name_ja": "東中野香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": "東中野",
+   "town_en": "Higashinakano",
+   "lat": 35.970709,
+   "lon": 139.819623,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -323,6 +391,52 @@
    ]
   },
   {
+   "id": 112140004,
+   "place": 112140015,
+   "name_ja": "粕壁エイサーまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasukabe-city",
+     "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kasukabe-tourism",
+     "url": "https://www.visit-kasukabe.jp/calendar.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 112140005,
    "place": 112140005,
    "name_ja": "春日部大凧花火大会",
@@ -374,6 +488,52 @@
     {
      "source": "kasukabe-city",
      "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/shiminsankasuishinka/eventjoho/32193.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112140006,
+   "place": 112140016,
+   "name_ja": "かすかべ押絵羽子板と特産品まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasukabe-city",
+     "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kasukabe-tourism",
+     "url": "https://www.visit-kasukabe.jp/calendar.html",
      "checked_on": "2026-12-26"
     }
    ]
@@ -630,6 +790,103 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112140013,
+   "place": 112140017,
+   "name_ja": "東中野の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/403/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kasukabe-tourism",
+     "url": "https://www.visit-kasukabe.jp/calendar.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112140014,
+   "place": 112140012,
+   "name_ja": "赤沼の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/232/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/赤沼神社",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kasukabe-tourism",
+     "url": "https://www.visit-kasukabe.jp/calendar.html",
      "checked_on": "2026-12-26"
     }
    ]

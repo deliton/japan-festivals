@@ -30,7 +30,9 @@
   "id": "23209-003",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
   "source": "aichi-now",
-  "events": [],
+  "events": [
+   232090006
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
@@ -52,6 +54,19 @@
  },
  {
   "id": "23209-005",
+  "url": "https://aichinow.pref.aichi.jp/events/detail/1356/",
+  "source": "aichi-now",
+  "events": [
+   232090006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://aichinow.pref.aichi.jp/events/detail/1356/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23209-006",
   "url": "https://aichinow.pref.aichi.jp/events/detail/1535/",
   "source": "aichi-now",
   "events": [
@@ -64,7 +79,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23209-006",
+  "id": "23209-007",
   "url": "https://aichinow.pref.aichi.jp/events/detail/92/",
   "source": "aichi-now",
   "events": [
@@ -77,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23209-007",
+  "id": "23209-008",
   "url": "https://ja.wikipedia.org/wiki/八柱神社_(碧南市)",
   "source": "wikipedia",
   "events": [
@@ -90,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23209-008",
+  "id": "23209-009",
   "url": "https://ja.wikipedia.org/wiki/新川神社_(碧南市)",
   "source": "wikipedia",
   "events": [
@@ -103,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23209-009",
+  "id": "23209-010",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [

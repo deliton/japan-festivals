@@ -32,7 +32,10 @@
   "id": "40205-003",
   "url": "https://www.city.iizuka.lg.jp/shokokanko/maturievent/ichiran.html",
   "source": "iizuka-city",
-  "events": [],
+  "events": [
+   402050008,
+   402050009
+  ],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": null,
@@ -41,6 +44,19 @@
  },
  {
   "id": "40205-004",
+  "url": "https://www.city.iizuka.lg.jp/soshiki/18/1307.html",
+  "source": "iizuka-city",
+  "events": [
+   402050009
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.iizuka.lg.jp/soshiki/18/1307.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40205-005",
   "url": "https://www.city.iizuka.lg.jp/soshiki/18/1531.html",
   "source": "iizuka-city",
   "events": [],
@@ -51,7 +67,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-005",
+  "id": "40205-006",
+  "url": "https://www.city.iizuka.lg.jp/soshiki/18/2347.html",
+  "source": "iizuka-city",
+  "events": [
+   402050008
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.iizuka.lg.jp/soshiki/18/2347.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40205-007",
   "url": "https://www.crossroadfukuoka.jp/event/10666",
   "source": "crossroad-fukuoka",
   "events": [
@@ -64,7 +93,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-006",
+  "id": "40205-008",
+  "url": "https://www.crossroadfukuoka.jp/event/11255",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402050006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.crossroadfukuoka.jp/event/11255",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40205-009",
   "url": "https://www.crossroadfukuoka.jp/event/11578",
   "source": "crossroad-fukuoka",
   "events": [
@@ -77,7 +119,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-007",
+  "id": "40205-010",
   "url": "https://www.crossroadfukuoka.jp/event/11925",
   "source": "crossroad-fukuoka",
   "events": [
@@ -90,7 +132,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-008",
+  "id": "40205-011",
   "url": "https://www.crossroadfukuoka.jp/event/13308",
   "source": "crossroad-fukuoka",
   "events": [
@@ -103,7 +145,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-009",
+  "id": "40205-012",
   "url": "https://www.crossroadfukuoka.jp/feature/february",
   "source": "crossroad-fukuoka",
   "events": [
@@ -116,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-010",
+  "id": "40205-013",
   "url": "https://www.crossroadfukuoka.jp/feature/july",
   "source": "crossroad-fukuoka",
   "events": [
@@ -129,7 +171,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-011",
+  "id": "40205-014",
   "url": "https://www.crossroadfukuoka.jp/feature/september",
   "source": "crossroad-fukuoka",
   "events": [
@@ -143,11 +185,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-012",
+  "id": "40205-015",
   "url": "https://www.crossroadfukuoka.jp/theme/yamagasa",
   "source": "crossroad-fukuoka",
   "events": [
-   402050001
+   402050001,
+   402050006
   ],
   "kind": "tourism_association",
   "dates": "none",
@@ -156,7 +199,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40205-013",
+  "id": "40205-016",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=78",
+  "source": "fukuoka-bunkazai",
+  "events": [],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40205-017",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],

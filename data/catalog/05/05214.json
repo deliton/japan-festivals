@@ -169,6 +169,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52140017,
+   "registry": null,
+   "name_ja": "仁賀保勤労青少年ホーム",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -367,6 +384,47 @@
     {
      "source": "akita-prefecture",
      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000093447_00/重要無形民俗文化財の新指定%E3%80%80『鳥海山北麓獅子舞番楽』.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140005,
+   "place": 52140017,
+   "name_ja": "日本海に響け！太鼓の祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nikaho-tourism",
+     "url": "https://nikaho-kanko.jp/event/",
      "checked_on": "2026-12-25"
     }
    ]

@@ -373,6 +373,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 292120028,
+   "registry": null,
+   "name_ja": "かぎろひの丘万葉公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": "大宇陀中庄",
+   "town_en": "Ouda Nakanosho",
+   "lat": 34.477287,
+   "lon": 135.926888,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1272,6 +1289,52 @@
     {
      "source": "uda-tourism",
      "url": "https://www.uda-kankou.jp/event/2554",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120021,
+   "place": 292120028,
+   "name_ja": "かぎろひを観る会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2492",
      "checked_on": "2026-12-25"
     }
    ]

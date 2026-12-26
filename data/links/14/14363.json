@@ -17,6 +17,7 @@
   "url": "https://kanagawa-kankou.or.jp/event/list?areaIds=34",
   "source": "kanagawa-tourism",
   "events": [
+   143630005,
    143630015
   ],
   "kind": "tourism_association",
@@ -46,10 +47,12 @@
    143630001,
    143630002,
    143630004,
+   143630005,
    143630006,
    143630007,
    143630009,
    143630010,
+   143630011,
    143630012,
    143630013,
    143630014
@@ -62,6 +65,32 @@
  },
  {
   "id": "14363-005",
+  "url": "https://town.matsuda.kanagawa.jp/site/roubai10/",
+  "source": "matsuda-town",
+  "events": [
+   143630005
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-006",
+  "url": "https://town.matsuda.kanagawa.jp/site/wakaba-fes/",
+  "source": "matsuda-town",
+  "events": [
+   143630011
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14363-007",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
   "source": "kanagawa-tourism",
   "events": [
@@ -74,7 +103,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14363-006",
+  "id": "14363-008",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [],

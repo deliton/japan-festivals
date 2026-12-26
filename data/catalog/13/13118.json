@@ -135,6 +135,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131180011,
+   "registry": null,
+   "name_ja": "南千住野球場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13118",
+   "address_ja": null,
+   "town_ja": "南千住六丁目",
+   "town_en": "Minamisenju 6",
+   "lat": 35.737924,
+   "lon": 139.792827,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -554,6 +571,62 @@
     {
      "source": "susanoo-shrine-arakawa",
      "url": "https://susanoo.or.jp/saigi/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131180012,
+   "place": 131180011,
+   "name_ja": "川の手荒川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-29",
+     "end": "2026-04-29",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arakawa-city",
+     "url": "https://www.city.arakawa.tokyo.jp/a003/kunogaiyou/kucho/photodiary/2026/4/08_0429diary.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "arakawa-city",
+     "url": "https://www.city.arakawa.tokyo.jp/a022/event/40th_kawanote.html",
      "checked_on": "2026-12-25"
     }
    ]

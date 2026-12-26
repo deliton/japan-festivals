@@ -5,6 +5,7 @@
   "source": "aichi-now",
   "events": [
    232200001,
+   232200016,
    232200017
   ],
   "kind": "other",
@@ -329,6 +330,19 @@
  },
  {
   "id": "23220-026",
+  "url": "https://www.city.inazawa.aichi.jp/0000003390.html",
+  "source": "inazawa-city",
+  "events": [
+   232200016
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23220-027",
   "url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000000/910/12345.pdf",
   "source": "inazawa-city",
   "events": [
@@ -341,7 +355,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23220-027",
+  "id": "23220-028",
   "url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000006/6049/inazawamatsuri2026.pdf",
   "source": "inazawa-city",
   "events": [
@@ -354,7 +368,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23220-028",
+  "id": "23220-029",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [

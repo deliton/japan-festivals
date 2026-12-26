@@ -186,6 +186,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q142891093"
+  },
+  {
+   "id": 342080014,
+   "registry": null,
+   "name_ja": "府中市街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34208",
+   "address_ja": null,
+   "town_ja": "府中町",
+   "town_en": "Fuchucho",
+   "lat": 34.577183,
+   "lon": 133.232682,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -456,6 +473,52 @@
     {
      "source": "fuchu-tourism-hiroshima",
      "url": "https://fuchu-kanko.jp/ssevent/ssevent-1075/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342080008,
+   "place": 342080014,
+   "name_ja": "府中市花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fuchu-tourism-hiroshima",
+     "url": "https://fuchu-kanko.jp/ssevent/ssevent-1080/",
      "checked_on": "2026-12-25"
     },
     {

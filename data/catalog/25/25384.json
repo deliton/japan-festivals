@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 253840006,
+   "registry": null,
+   "name_ja": "妹背の里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25384",
+   "address_ja": null,
+   "town_ja": "大字川守",
+   "town_en": null,
+   "lat": 35.070032,
+   "lon": 136.139436,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 253840007,
    "registry": null,
    "name_ja": "龍王寺",
@@ -492,6 +509,63 @@
     {
      "source": "ryuo-tourism",
      "url": "https://ryuoh.org/gyoji-matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253840008,
+   "place": 253840006,
+   "name_ja": "ふるさと竜王夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/gyoji-matsuri/2023natsu-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ryuo-tourism",
+     "url": "https://ryuoh.org/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.town.ryuoh.shiga.jp/parliament/gijiroku/r08teirei/08_1_4.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -33,6 +33,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q3129557"
+  },
+  {
+   "id": 112300004,
+   "registry": null,
+   "name_ja": "ふるさと新座館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11230",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.79824,
+   "lon": 139.563463,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -119,6 +136,52 @@
     {
      "source": "niiza-city",
      "url": "https://www.city.niiza.lg.jp/site/bunkazai/hansouboutaisai.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112300003,
+   "place": 112300004,
+   "name_ja": "大江戸新座祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niiza-city",
+     "url": "https://www.city.niiza.lg.jp/site/sityouaisatu/mayorcolumn20250914.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "niiza-city",
+     "url": "https://www.city.niiza.lg.jp/soshiki/18/niibasu-unnkoumaturi.html",
      "checked_on": "2026-12-26"
     }
    ]

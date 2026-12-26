@@ -135,6 +135,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52070010,
+   "registry": null,
+   "name_ja": "前森公園・愛宕公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -173,7 +190,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/689.html",
      "checked_on": "2026-12-25"
     },
@@ -224,7 +241,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/687.html",
      "checked_on": "2026-12-25"
     },
@@ -262,6 +279,16 @@
    "stability": "single_year",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": null,
      "end": null,
@@ -281,7 +308,7 @@
    ],
    "sources": [
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/4836.html",
      "checked_on": "2026-12-25"
     },
@@ -314,6 +341,16 @@
    "stability": "single_year",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": null,
      "end": null,
@@ -327,7 +364,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/690.html",
      "checked_on": "2026-12-25"
     },
@@ -360,6 +397,16 @@
    "stability": "unchecked",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-02-07",
+     "end": "2026-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": "2027-02-06",
      "end": "2027-02-06",
@@ -378,7 +425,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/4956.html",
      "checked_on": "2026-12-25"
     }
@@ -460,7 +507,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/686.html",
      "checked_on": "2026-12-25"
     },
@@ -498,6 +545,16 @@
    "stability": "unchecked",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-02-14",
+     "end": "2026-02-14",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": "2027-02-13",
      "end": "2027-02-13",
@@ -516,8 +573,54 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/4956.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52070012,
+   "place": 52070010,
+   "name_ja": "湯沢市さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yuzawa-city",
+     "url": "https://www.city-yuzawa.jp/uploaded/attachment/35235.pdf",
      "checked_on": "2026-12-25"
     }
    ]

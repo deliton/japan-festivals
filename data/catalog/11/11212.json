@@ -69,6 +69,40 @@
    "wikidata": null
   },
   {
+   "id": 112120007,
+   "registry": null,
+   "name_ja": "岩殿観音正法寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字岩殿",
+   "town_en": null,
+   "lat": 36.001268,
+   "lon": 139.371069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112120009,
+   "registry": null,
+   "name_ja": "物見山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字岩殿",
+   "town_en": null,
+   "lat": 36.001268,
+   "lon": 139.371069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 112120013,
    "registry": null,
    "name_ja": "氷川神社",
@@ -84,6 +118,91 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112120014,
+   "registry": null,
+   "name_ja": "東松山市本町・箭弓町ほかの通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112120015,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字上野本",
+   "town_en": null,
+   "lat": 36.022443,
+   "lon": 139.403542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112120016,
+   "registry": null,
+   "name_ja": "唐子神社",
+   "name_reading": "からこじんじゃ",
+   "name_en": "Karako Shrine",
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字下唐子",
+   "town_en": null,
+   "lat": 36.025867,
+   "lon": 139.363541,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135000785"
+  },
+  {
+   "id": 112120017,
+   "registry": null,
+   "name_ja": "神戸神社",
+   "name_reading": "ごうどじんじゃ",
+   "name_en": "Gōdo Shrine",
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字神戸",
+   "town_en": null,
+   "lat": 36.01889,
+   "lon": 139.351242,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887366"
+  },
+  {
+   "id": 112120018,
+   "registry": null,
+   "name_ja": "赤城神社",
+   "name_reading": "あかぎじんじゃ",
+   "name_en": "Akagi Shrine",
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字野田",
+   "town_en": null,
+   "lat": 36.059422,
+   "lon": 139.389297,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887030"
   }
  ],
  "events": [
@@ -124,6 +243,62 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120002,
+   "place": 112120014,
+   "name_ja": "東松山夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "higashimatsuyama-city",
+     "url": "https://www.city.higashimatsuyama.lg.jp/soshiki/18/1502.html",
      "checked_on": "2026-12-26"
     }
    ]
@@ -358,6 +533,308 @@
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/events/wakamizuaragyou2027/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120008,
+   "place": 112120007,
+   "name_ja": "岩殿観音正法寺 しりあぶり護摩修行",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "しりあぶり護摩修行",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/shiriaburi-2026/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120009,
+   "place": 112120007,
+   "name_ja": "岩殿とうろう祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/touroumatsuri-2026/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120010,
+   "place": 112120009,
+   "name_ja": "物見山つつじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "higashimatsuyama-tourism",
+     "url": "https://higashimatsuyama-kanko.com/events/tsutsuji-matsuri-2026/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120011,
+   "place": 112120015,
+   "name_ja": "上野本の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/163/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120012,
+   "place": 112120016,
+   "name_ja": "下唐子の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/164/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120013,
+   "place": 112120017,
+   "name_ja": "神戸の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/165/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120014,
+   "place": 112120018,
+   "name_ja": "野田の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NS:10:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/166/",
      "checked_on": "2026-12-26"
     }
    ]

@@ -883,6 +883,47 @@
    ]
   },
   {
+   "id": 141040014,
+   "place": 141040010,
+   "name_ja": "横浜中華街 雙十節",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "雙十節",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yokohama-tourism",
+     "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 141040015,
    "place": 141040011,
    "name_ja": "セントパトリックデー・パレード横浜元町",

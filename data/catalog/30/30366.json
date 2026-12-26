@@ -52,6 +52,23 @@
    "wikidata": null
   },
   {
+   "id": 303660006,
+   "registry": null,
+   "name_ja": "吉祥寺薬師堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "30366",
+   "address_ja": null,
+   "town_ja": "大字粟生",
+   "town_en": null,
+   "lat": 34.043888,
+   "lon": 135.350324,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 303660007,
    "registry": null,
    "name_ja": "城山神社",
@@ -544,6 +561,47 @@
     {
      "source": "aridagawa-town",
      "url": "https://www.town.aridagawa.lg.jp/material/files/group/11/2025-2-24.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303660009,
+   "place": 303660006,
+   "name_ja": "粟生のおも講と堂徒式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
      "checked_on": "2026-12-25"
     }
    ]

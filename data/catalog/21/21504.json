@@ -1,6 +1,23 @@
 {
  "places": [
   {
+   "id": 215040001,
+   "registry": null,
+   "name_ja": "神渕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21504",
+   "address_ja": null,
+   "town_ja": "神渕",
+   "town_en": "Kabuchi",
+   "lat": 35.589429,
+   "lon": 137.082972,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 215040002,
    "registry": null,
    "name_ja": "赤池弁財天",
@@ -19,6 +36,52 @@
   }
  ],
  "events": [
+  {
+   "id": 215040001,
+   "place": 215040001,
+   "name_ja": "神渕神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NS:4:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hichiso-town",
+     "url": "https://www.hichiso.jp/top/kanko/sightseeing/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/spot/detail_4255.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 215040002,
    "place": 215040002,

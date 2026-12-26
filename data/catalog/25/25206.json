@@ -474,6 +474,47 @@
    ]
   },
   {
+   "id": 252060010,
+   "place": 252060006,
+   "name_ja": "三大神社 藤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "藤まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三大神社_(草津市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 252060011,
    "place": 252060011,
    "name_ja": "小槻神社 例大祭",

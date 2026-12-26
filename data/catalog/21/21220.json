@@ -339,6 +339,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q30934797"
+  },
+  {
+   "id": 212200024,
+   "registry": null,
+   "name_ja": "小坂町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -1091,6 +1108,47 @@
      "start": null,
      "end": null,
      "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1385.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212200017,
+   "place": 212200024,
+   "name_ja": "御嶽山祈願祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,

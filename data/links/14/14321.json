@@ -44,6 +44,19 @@
  },
  {
   "id": "14321-004",
+  "url": "https://kanagawa-kankou.or.jp/event/6207",
+  "source": "kanagawa-tourism",
+  "events": [
+   143210010
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14321-005",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -54,7 +67,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14321-005",
+  "id": "14321-006",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -67,7 +80,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14321-006",
+  "id": "14321-007",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -82,7 +95,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14321-007",
+  "id": "14321-008",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -95,7 +108,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14321-008",
+  "id": "14321-009",
   "url": "https://samukawajinjya.jp/info/307.html",
   "source": "other",
   "events": [],
@@ -106,7 +119,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14321-009",
+  "id": "14321-010",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [],
@@ -117,10 +130,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14321-010",
+  "id": "14321-011",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update&page=3",
   "source": "kanagawa-tourism",
-  "events": [],
+  "events": [
+   143210010
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2025,

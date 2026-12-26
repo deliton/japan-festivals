@@ -227,8 +227,54 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "nara-prefecture-archive",
      "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293850004,
+   "place": 293850002,
+   "name_ja": "曽爾高原の山焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "山焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soni-tourism",
+     "url": "https://sonimura.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soni-tourism",
+     "url": "https://sonimura.com/event/4/",
      "checked_on": "2026-12-25"
     }
    ]

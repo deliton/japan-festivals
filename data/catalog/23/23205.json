@@ -594,6 +594,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232050041,
+   "registry": null,
+   "name_ja": "衣浦港中央ふ頭",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23205",
+   "address_ja": null,
+   "town_ja": "十一号地",
+   "town_en": "Juichigochi",
+   "lat": 34.879696,
+   "lon": 136.953703,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1880,6 +1897,52 @@
     {
      "source": "handa-city",
      "url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/480/1596_0901_029.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232050027,
+   "place": 232050041,
+   "name_ja": "衣浦みなとまつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-07-05/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1062/",
      "checked_on": "2026-12-25"
     }
    ]

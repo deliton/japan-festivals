@@ -356,6 +356,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52090024,
+   "registry": null,
+   "name_ja": "尾去沢字東在家地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05209",
+   "address_ja": null,
+   "town_ja": "尾去沢",
+   "town_en": "Osarizawa",
+   "lat": 40.179767,
+   "lon": 140.741629,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -462,6 +479,118 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/松館天満宮三台山獅子大権現舞",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52090003,
+   "place": 52090024,
+   "name_ja": "大森親山獅子大権現舞（春）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kazuno-city",
+     "url": "https://www.city.kazuno.lg.jp/material/files/group/23/kazunochiikibunkazaihozonkatuyouchiikikeikaku_Mainstory_JanuaryChange.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kazuno-city",
+     "url": "https://www.city.kazuno.lg.jp/kanko_bunka_sports/kankojoho/9/3/3682.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52090004,
+   "place": 52090024,
+   "name_ja": "大森親山獅子大権現舞（秋）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kazuno-city",
+     "url": "https://www.city.kazuno.lg.jp/material/files/group/23/kazunochiikibunkazaihozonkatuyouchiikikeikaku_Mainstory_JanuaryChange.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kazuno-city",
+     "url": "https://www.city.kazuno.lg.jp/kanko_bunka_sports/kankojoho/9/3/3682.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
      "checked_on": "2026-12-25"
     }
    ]

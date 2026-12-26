@@ -72,6 +72,7 @@
    131040034,
    131040035,
    131040036,
+   131040037,
    131040038,
    131040039,
    131040040,
@@ -130,6 +131,7 @@
    131040034,
    131040035,
    131040036,
+   131040037,
    131040038,
    131040039,
    131040040,
@@ -148,6 +150,19 @@
  },
  {
   "id": "13104-006",
+  "url": "https://www.city.shinjuku.lg.jp/kanko/shinjuku_festival2026_00001.html",
+  "source": "shinjuku-city",
+  "events": [
+   131040037
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-007",
   "url": "https://www.gotokyo.org/jp/spot/ev087/index.html",
   "source": "go-tokyo",
   "events": [
@@ -160,7 +175,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-007",
+  "id": "13104-008",
   "url": "https://www.kanko-shinjuku.jp/event/-/article_4133.html",
   "source": "other",
   "events": [
@@ -173,7 +188,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-008",
+  "id": "13104-009",
   "url": "https://www.kanko-shinjuku.jp/spot/-/article_415.html",
   "source": "other",
   "events": [],

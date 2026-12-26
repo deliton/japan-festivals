@@ -15,12 +15,26 @@
   "url": "https://www.hichiso.jp/top/kanko/sightseeing/fes/",
   "source": "hichiso-town",
   "events": [
+   215040001,
    215040002
   ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
   "index": "https://www.hichiso.jp/top/kanko/sightseeing/fes/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21504-003",
+  "url": "https://www.kankou-gifu.jp/spot/detail_4255.html",
+  "source": "gifu-tourism",
+  "events": [
+   215040001
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

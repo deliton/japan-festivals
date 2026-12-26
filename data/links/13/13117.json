@@ -96,7 +96,9 @@
    131170012,
    131170013,
    131170014,
+   131170015,
    131170016,
+   131170017,
    131170018,
    131170019
   ],
@@ -147,6 +149,19 @@
  },
  {
   "id": "13117-011",
+  "url": "https://kanko.city.kita.lg.jp/event/540-2/",
+  "source": "kita-tourism",
+  "events": [
+   131170017
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13117-012",
   "url": "https://kanko.city.kita.lg.jp/event/586-2/",
   "source": "kita-tourism",
   "events": [
@@ -159,7 +174,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13117-012",
+  "id": "13117-013",
   "url": "https://kanko.city.kita.lg.jp/event/589-2/",
   "source": "kita-tourism",
   "events": [
@@ -172,7 +187,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13117-013",
+  "id": "13117-014",
   "url": "https://kanko.city.kita.lg.jp/event/593-2/",
   "source": "kita-tourism",
   "events": [
@@ -185,7 +200,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13117-014",
+  "id": "13117-015",
+  "url": "https://kanko.city.kita.lg.jp/event/595-2/",
+  "source": "kita-tourism",
+  "events": [
+   131170015
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://kanko.city.kita.lg.jp/event/595-2/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13117-016",
   "url": "https://kanko.city.kita.lg.jp/event/597-2/",
   "source": "kita-tourism",
   "events": [
@@ -198,7 +226,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13117-015",
+  "id": "13117-017",
   "url": "https://www.city.kita.lg.jp/living/community/1018228/1018632.html",
   "source": "kita-city",
   "events": [
@@ -211,7 +239,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13117-016",
+  "id": "13117-018",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
   "events": [

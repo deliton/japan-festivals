@@ -84,6 +84,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112210007,
+   "registry": null,
+   "name_ja": "草加松原（百代橋の南側）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -371,6 +388,57 @@
     {
      "source": "soka-city",
      "url": "https://www.city.soka.saitama.jp/cont/s1410/010/040/060/PAGE000000000000085378.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112210007,
+   "place": 112210007,
+   "name_ja": "草加朝顔市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/li/040/040/010/index.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1410/010/040/035/PAGE000000000000060787.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "soka-city",
+     "url": "https://www.city.soka.saitama.jp/cont/s1410/010/010/010/asagao.html",
      "checked_on": "2026-12-26"
     }
    ]

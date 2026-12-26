@@ -152,6 +152,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11651343"
+  },
+  {
+   "id": 131020012,
+   "registry": null,
+   "name_ja": "京橋エドグラン 京橋中央ひろば",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13102",
+   "address_ja": null,
+   "town_ja": "京橋二丁目",
+   "town_en": "Kyobashi 2",
+   "lat": 35.676656,
+   "lon": 139.771221,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -208,6 +225,52 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/べったら市",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131020002,
+   "place": 131020012,
+   "name_ja": "京橋盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chuo-tourism",
+     "url": "https://www.chuo-kanko.or.jp/blogs/event/20260729",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chuo-tourism",
+     "url": "https://www.chuo-kanko.or.jp/blogs/event/tagged/2026%E5%B9%B4%E5%A4%8F%E7%89%B9%E9%9B%86",
      "checked_on": "2026-12-25"
     }
    ]

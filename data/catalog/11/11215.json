@@ -101,6 +101,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q131274491"
+  },
+  {
+   "id": 112150009,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": "すわじんじゃ",
+   "name_en": "Suwa Shrine",
+   "kind": "shrine",
+   "municipality": "11215",
+   "address_ja": null,
+   "town_ja": "入間川",
+   "town_en": "Irumagawa",
+   "lat": 35.842359,
+   "lon": 139.411611,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -233,6 +250,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/狭山市入間川七夕まつり",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112150004,
+   "place": 112150009,
+   "name_ja": "お諏訪さまのなすとっかえ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:8:26:5:0:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/180/",
      "checked_on": "2026-12-26"
     }
    ]

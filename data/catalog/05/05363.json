@@ -50,6 +50,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 53630006,
+   "registry": null,
+   "name_ja": "一日市コミュニティ防災センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05363",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -156,6 +173,52 @@
     {
      "source": "hachirogata-town",
      "url": "https://www.town.hachirogata.akita.jp/1003154/1004353.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53630003,
+   "place": 53630006,
+   "name_ja": "一日市裸参り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/events/1139",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -72,6 +72,7 @@ function Covered({ prefecture, lang }: { prefecture: PrefectureAreas; lang: Lang
       <p className={styles.lead}>
         {coverageText(
           areas.filter((area) => area.events > 0),
+          "city",
           events.length,
           lang,
         )}

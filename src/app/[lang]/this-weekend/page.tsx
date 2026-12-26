@@ -15,7 +15,7 @@ function japan(lang: Lang): Place {
     code: null,
     name: WEEKEND[lang].japan,
     path: "",
-    coverage: coverageText(covered, events, lang),
+    coverage: coverageText(covered, "prefecture", events, lang),
     trail: [],
     listed: events > 0,
   };

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { sitePages } from "@/app/_data/site-pages";
 import { isForSearch, weekendOn } from "@/app/_data/weekend";
+import { coverageText } from "@/components/areas/copy";
 import { monthsText, nearestText, weekendText } from "@/components/weekend/copy";
 import { weekendsAt } from "@/components/weekend/days";
 import { must } from "@/lib/must";
@@ -72,6 +73,14 @@ describe("around the page of a weekend", () => {
   it("names both months of a weekend between two", () => {
     expect(monthsText({ from: "2027-07-31", to: "2027-08-01" }, "ja")).toBe("2027年7月か2027年8月");
     expect(monthsText({ from: "2027-07-24", to: "2027-07-25" }, "en")).toBe("July 2027");
+  });
+
+  it("counts prefectures as prefectures and towns as towns", () => {
+    const areas = ["兵庫県", "大阪府", "京都府"].map((name_ja) => ({ name_ja, name_en: name_ja }));
+    expect(coverageText(areas, "prefecture", 1200, "ja")).toBe("いまは3都道府県の1,200件を掲載しています。");
+    expect(coverageText(areas, "city", 1200, "ja")).toBe("いまは3市区町村の1,200件を掲載しています。");
+    expect(coverageText(areas, "prefecture", 1200, "en")).toBe("So far we list 1,200 events in 3 of 47 prefectures.");
+    expect(coverageText(areas, "city", 1200, "en")).toBe("So far we list 1,200 events in 3 cities and towns.");
   });
 
   it("is in the sitemap where there is enough to show", () => {

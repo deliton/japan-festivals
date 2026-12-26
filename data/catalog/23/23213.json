@@ -1918,9 +1918,9 @@
    "scale": "regional",
    "motif": "fire",
    "rule": "F:8:14:1",
-   "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "every_years": 2,
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -1954,6 +1954,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishio-tourism",
+     "url": "https://nishiokanko.com/list/news/26799/",
      "checked_on": "2026-12-25"
     }
    ]

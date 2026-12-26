@@ -475,6 +475,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q28690064"
+  },
+  {
+   "id": 232070041,
+   "registry": null,
+   "name_ja": "砥鹿神社 奥宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23207",
+   "address_ja": null,
+   "town_ja": "上長山町",
+   "town_en": "Kaminagayamacho",
+   "lat": 34.884905,
+   "lon": 137.414736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -789,14 +806,14 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "fire",
-   "rule": "WD:4:2:5:-1:1",
+   "rule": "SATSUN:4:2",
    "every_years": 1,
    "basis": "two_sources",
    "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-04-09",
+     "start": "2027-04-10",
      "end": "2027-04-11",
      "month": 4,
      "state": "expected",
@@ -820,6 +837,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1207/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/菟足神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2261,11 +2283,11 @@
   },
   {
    "id": 232070038,
-   "place": 232070008,
+   "place": 232070041,
    "name_ja": "砥鹿神社 粥占祭",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "粥占祭",
+   "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
@@ -2285,7 +2307,7 @@
      "start": "2027-01-15",
      "end": "2027-01-15",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2296,6 +2318,16 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/砥鹿神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toga-shrine",
+     "url": "https://www.togajinja.or.jp/annual/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1930/",
      "checked_on": "2026-12-25"
     }
    ]

@@ -111,6 +111,19 @@
  },
  {
   "id": "23442-009",
+  "url": "https://higashiura-kanko.com/culture/",
+  "source": "higashiura-tourism",
+  "events": [
+   234420008
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23442-010",
   "url": "https://ja.wikipedia.org/wiki/於大まつり",
   "source": "wikipedia",
   "events": [
@@ -123,7 +136,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23442-010",
+  "id": "23442-011",
   "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
   "source": "higashiura-town",
   "events": [
@@ -139,6 +152,19 @@
   "dates": "rule",
   "newest_year": 2017,
   "index": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23442-012",
+  "url": "https://www.town.aichi-higashiura.lg.jp/kanko_bunka/bunkazai/TraditionalCulture/9351.html",
+  "source": "higashiura-town",
+  "events": [
+   234420008
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": 2020,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

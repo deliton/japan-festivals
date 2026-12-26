@@ -188,23 +188,6 @@
    "wikidata": null
   },
   {
-   "id": 302020014,
-   "registry": null,
-   "name_ja": "日限地蔵尊",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "temple",
-   "municipality": "30202",
-   "address_ja": null,
-   "town_ja": "鳥居",
-   "town_en": "Torii",
-   "lat": 34.144398,
-   "lon": 135.220318,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 302020015,
    "registry": null,
    "name_ja": "橘本神社",
@@ -1072,52 +1055,6 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/tategami.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 302020016,
-   "place": 302020014,
-   "name_ja": "日限地蔵尊の餅まき",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "餅まき",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "temple",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:4:24",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-04-24",
-     "end": "2027-04-24",
-     "month": 4,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wakayama-prefecture",
-     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "wakayama-prefecture",
-     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kainanmotimaki.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -101,6 +101,7 @@ class KindTests(unittest.TestCase):
         eve = event("普門院 宵宮", "temple")
         self.assertEqual(kind_of(eve | {"id": 22020010}), "yomiya")
         self.assertEqual(kind_of(eve), "temple_festival")
+        self.assertEqual(kind_of(event("身代地蔵尊 宵宮", "temple") | {"id": 22010041}), "yomiya")
 
     def test_the_name_of_the_place_does_not_count_wherever_it_stands(self):
         autumn = event("池上 春日神社 秋祭り", "shrine")

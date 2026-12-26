@@ -193,17 +193,27 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:12",
+   "rule": "F:12:31:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": "2027-01-01",
+     "year": 2026,
+     "start": "2026-12-31",
      "end": "2027-01-01",
-     "month": 1,
+     "month": 12,
      "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2028-01-01",
+     "month": 12,
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

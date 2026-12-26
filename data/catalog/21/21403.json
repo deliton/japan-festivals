@@ -35,6 +35,23 @@
    "wikidata": null
   },
   {
+   "id": 214030004,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21403",
+   "address_ja": null,
+   "town_ja": "大字上磯",
+   "town_en": null,
+   "lat": 35.44175,
+   "lon": 136.624556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142029587"
+  },
+  {
    "id": 214030005,
    "registry": null,
    "name_ja": "来振神社",
@@ -147,6 +164,47 @@
     {
      "source": "ono-town-gifu",
      "url": "https://www.town-ono.jp/0000002423.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214030004,
+   "place": 214030004,
+   "name_ja": "上磯神田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(大野町上磯)",
      "checked_on": "2026-12-25"
     }
    ]

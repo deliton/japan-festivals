@@ -67,6 +67,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 406210007,
+   "registry": null,
+   "name_ja": "苅田町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40621",
+   "address_ja": null,
+   "town_ja": "富久町一丁目",
+   "town_en": "Tomihisacho 1",
+   "lat": 33.77378,
+   "lon": 130.979485,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -127,6 +144,52 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 406210002,
+   "place": 406210007,
+   "name_ja": "かんだ港まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/10443",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/feature/may",
      "checked_on": "2026-12-25"
     }
    ]

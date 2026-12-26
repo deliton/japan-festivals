@@ -254,6 +254,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q2928994"
+  },
+  {
+   "id": 342040021,
+   "registry": null,
+   "name_ja": "三原市大和支所周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "大和町下徳良",
+   "town_en": "Daiwacho Shimotokura",
+   "lat": 34.542646,
+   "lon": 132.939475,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342040022,
+   "registry": null,
+   "name_ja": "宗光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "本町三丁目",
+   "town_en": "Hommachi 3",
+   "lat": 34.405237,
+   "lon": 133.077059,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -733,6 +767,88 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BA%95%E7%A8%B2%E7%94%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040013,
+   "place": 342040021,
+   "name_ja": "だいわ元気まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-142498/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040014,
+   "place": 342040022,
+   "name_ja": "三原義士祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-16",
+     "end": "2027-01-16",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mihara-tourism",
+     "url": "https://www.mihara-kankou.com/news/7266",
      "checked_on": "2026-12-25"
     }
    ]

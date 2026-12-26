@@ -120,6 +120,23 @@
    "wikidata": "Q11636845"
   },
   {
+   "id": 232110008,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 232110009,
    "registry": null,
    "name_ja": "熊野神社",
@@ -579,6 +596,23 @@
    "wikidata": null
   },
   {
+   "id": 232110045,
+   "registry": null,
+   "name_ja": "足助の町並み",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23211",
+   "address_ja": null,
+   "town_ja": "足助町",
+   "town_en": "Asukecho",
+   "lat": 35.135354,
+   "lon": 137.318206,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 232110046,
    "registry": null,
    "name_ja": "若林八幡宮",
@@ -1029,6 +1063,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1195/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232110009,
+   "place": 232110008,
+   "name_ja": "霧山の祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2337,6 +2412,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232110041,
+   "place": 232110045,
+   "name_ja": "中馬のおひなさん",
+   "name_reading": "ちゅうまのおひなさん",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中馬のおひなさん",
      "checked_on": "2026-12-25"
     }
    ]

@@ -28,6 +28,32 @@
  },
  {
   "id": "34214-003",
+  "url": "https://akitakata-kankou.jp/touristspot/379/",
+  "source": "akitakata-tourism",
+  "events": [
+   342140021
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-004",
+  "url": "https://akitakata-kankou.jp/touristspot/8109/",
+  "source": "akitakata-tourism",
+  "events": [
+   342140020
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34214-005",
   "url": "https://akitakata-kankou.jp/touristspot/8115/",
   "source": "akitakata-tourism",
   "events": [
@@ -40,11 +66,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-004",
+  "id": "34214-006",
   "url": "https://akitakata-kankou.jp/touristspot/spotcategory/event/",
   "source": "akitakata-tourism",
   "events": [
-   342140015
+   342140015,
+   342140020,
+   342140021
   ],
   "kind": "tourism_association",
   "dates": "none",
@@ -53,7 +81,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-005",
+  "id": "34214-007",
   "url": "https://dive-hiroshima.com/feature/feature-140337/",
   "source": "dive-hiroshima",
   "events": [
@@ -67,7 +95,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-006",
+  "id": "34214-008",
   "url": "https://dive-hiroshima.com/feature/feature-97522/",
   "source": "dive-hiroshima",
   "events": [],
@@ -78,7 +106,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-007",
+  "id": "34214-009",
   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%A5%9E%E7%A4%BE_(%E5%AE%89%E8%8A%B8%E9%AB%98%E7%94%B0%E5%B8%82)",
   "source": "wikipedia",
   "events": [
@@ -91,7 +119,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-008",
+  "id": "34214-010",
   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E7%A5%9E%E7%A4%BE",
   "source": "wikipedia",
   "events": [
@@ -104,7 +132,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-009",
+  "id": "34214-011",
   "url": "https://www.akitakata.jp/ja/shisei/section/syoukou/u552/",
   "source": "other",
   "events": [
@@ -117,7 +145,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-010",
+  "id": "34214-012",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [
@@ -130,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-011",
+  "id": "34214-013",
   "url": "https://www.npo-hiroshima.jp/",
   "source": "other",
   "events": [],
@@ -141,7 +169,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-012",
+  "id": "34214-014",
   "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=10",
   "source": "other",
   "events": [
@@ -155,7 +183,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34214-013",
+  "id": "34214-015",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [

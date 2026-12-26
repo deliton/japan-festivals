@@ -137,6 +137,23 @@
    "wikidata": "Q11594131"
   },
   {
+   "id": 252140009,
+   "registry": null,
+   "name_ja": "日撫神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25214",
+   "address_ja": null,
+   "town_ja": "顔戸",
+   "town_en": "Godo",
+   "lat": 35.343034,
+   "lon": 136.305804,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 252140010,
    "registry": null,
    "name_ja": "八幡神社",
@@ -600,6 +617,62 @@
     {
      "source": "maibara-city",
      "url": "https://www.city.maibara.lg.jp/kanko/guide/spot/omaturi/6127.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252140009,
+   "place": 252140009,
+   "name_ja": "日撫神社 奉納角力と角力おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "奉納角力と角力おどり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "MON:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-20",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/kanko_info/spot/saiji/3503.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maibara-city",
+     "url": "https://www.city.maibara.lg.jp/kanko/guide/spot/omaturi/6123.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/spot/detail/367/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagahama-tourism",
+     "url": "https://kitabiwako.jp/spot/spot_280",
      "checked_on": "2026-12-25"
     }
    ]

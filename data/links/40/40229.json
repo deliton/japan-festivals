@@ -81,6 +81,32 @@
  },
  {
   "id": "40229-007",
+  "url": "https://www.crossroadfukuoka.jp/event/11371",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402290002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/11371",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-008",
+  "url": "https://www.crossroadfukuoka.jp/event/11424",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402290001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/11424",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-009",
   "url": "https://www.crossroadfukuoka.jp/feature/april",
   "source": "crossroad-fukuoka",
   "events": [
@@ -93,10 +119,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-008",
+  "id": "40229-010",
   "url": "https://www.crossroadfukuoka.jp/feature/may",
   "source": "crossroad-fukuoka",
-  "events": [],
+  "events": [
+   402290002
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -104,10 +132,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-009",
+  "id": "40229-011",
   "url": "https://www.crossroadfukuoka.jp/feature/summer-festival",
   "source": "crossroad-fukuoka",
-  "events": [],
+  "events": [
+   402290001
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -115,7 +145,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-010",
+  "id": "40229-012",
   "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=23",
   "source": "fukuoka-bunkazai",
   "events": [
@@ -128,7 +158,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-011",
+  "id": "40229-013",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=51",
+  "source": "fukuoka-bunkazai",
+  "events": [
+   402290006
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-014",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -139,12 +182,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-012",
+  "id": "40229-015",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
    402290004,
-   402290005
+   402290005,
+   402290006
   ],
   "kind": "city_culture",
   "dates": "none",

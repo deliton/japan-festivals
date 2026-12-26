@@ -411,6 +411,7 @@
    252010006,
    252010037,
    252010038,
+   252010039,
    252010040,
    252010041
   ],
@@ -691,9 +692,62 @@
  },
  {
   "id": "25201-052",
+  "url": "https://www.city.otsu.lg.jp/material/files/group/108/op20240515_03.pdf",
+  "source": "otsu-city",
+  "events": [
+   252010019
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25201-053",
+  "url": "https://www.city.otsu.lg.jp/material/files/group/108/op20250512_03.pdf",
+  "source": "otsu-city",
+  "events": [
+   252010019
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25201-054",
+  "url": "https://www.city.otsu.lg.jp/material/files/group/108/op20260512_2.pdf",
+  "source": "otsu-city",
+  "events": [
+   252010019
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25201-055",
+  "url": "https://www.city.otsu.lg.jp/soshiki/001/1003/od/R6/61142.html",
+  "source": "otsu-city",
+  "events": [
+   252010023
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25201-056",
   "url": "https://www.city.otsu.lg.jp/soshiki/001/1003/od/R8/74630.html",
   "source": "otsu-city",
   "events": [
+   252010019,
    252010020
   ],
   "kind": "city_events",
@@ -703,7 +757,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-053",
+  "id": "25201-057",
   "url": "https://www.city.otsu.lg.jp/soshiki/001/1003/od/R8/75547.html",
   "source": "otsu-city",
   "events": [
@@ -716,7 +770,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-054",
+  "id": "25201-058",
   "url": "https://www.city.otsu.lg.jp/soshiki/025/1604/g/kanko/18535.html",
   "source": "otsu-city",
   "events": [
@@ -729,7 +783,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-055",
+  "id": "25201-059",
   "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/01/２０２６年度主催大会等予定表.pdf",
   "source": "other",
   "events": [],
@@ -740,7 +794,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-056",
+  "id": "25201-060",
   "url": "https://www.keihan.co.jp/otsu_kotokoto/event/",
   "source": "other",
   "events": [
@@ -759,7 +813,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-057",
+  "id": "25201-061",
   "url": "https://www.pref.shiga.lg.jp/ab00/23205.html",
   "source": "shiga-prefecture",
   "events": [
@@ -772,7 +826,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-058",
+  "id": "25201-062",
   "url": "https://www.pref.shiga.lg.jp/file/attachment/5153409.pdf",
   "source": "shiga-prefecture",
   "events": [],
@@ -783,7 +837,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-059",
+  "id": "25201-063",
   "url": "https://www.pref.shiga.lg.jp/menu/32082.html",
   "source": "shiga-prefecture",
   "events": [],
@@ -794,7 +848,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-060",
+  "id": "25201-064",
   "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
   "source": "shiga-prefecture",
   "events": [
@@ -808,7 +862,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-061",
+  "id": "25201-065",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/009.html",
   "source": "otsu-museum",
   "events": [
@@ -821,7 +875,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-062",
+  "id": "25201-066",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/018.html",
   "source": "otsu-museum",
   "events": [
@@ -834,7 +888,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-063",
+  "id": "25201-067",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/019.html",
   "source": "otsu-museum",
   "events": [
@@ -847,7 +901,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-064",
+  "id": "25201-068",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/029.html",
   "source": "otsu-museum",
   "events": [
@@ -860,7 +914,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-065",
+  "id": "25201-069",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/033.html",
   "source": "otsu-museum",
   "events": [
@@ -873,7 +927,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-066",
+  "id": "25201-070",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/034.html",
   "source": "otsu-museum",
   "events": [
@@ -886,7 +940,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-067",
+  "id": "25201-071",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/054.html",
   "source": "otsu-museum",
   "events": [
@@ -899,7 +953,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-068",
+  "id": "25201-072",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/066.html",
   "source": "otsu-museum",
   "events": [
@@ -912,7 +966,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-069",
+  "id": "25201-073",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/067.html",
   "source": "otsu-museum",
   "events": [
@@ -925,7 +979,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-070",
+  "id": "25201-074",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/076.html",
   "source": "otsu-museum",
   "events": [
@@ -938,7 +992,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-071",
+  "id": "25201-075",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/080.html",
   "source": "otsu-museum",
   "events": [
@@ -951,7 +1005,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-072",
+  "id": "25201-076",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/081.html",
   "source": "otsu-museum",
   "events": [
@@ -964,7 +1018,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-073",
+  "id": "25201-077",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/089.html",
   "source": "otsu-museum",
   "events": [
@@ -977,10 +1031,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-074",
+  "id": "25201-078",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/090.html",
   "source": "otsu-museum",
-  "events": [],
+  "events": [
+   252010023
+  ],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": null,
@@ -988,7 +1044,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-075",
+  "id": "25201-079",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/116.html",
   "source": "otsu-museum",
   "events": [
@@ -1001,7 +1057,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-076",
+  "id": "25201-080",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/166.html",
   "source": "otsu-museum",
   "events": [
@@ -1014,7 +1070,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-077",
+  "id": "25201-081",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/167.html",
   "source": "otsu-museum",
   "events": [
@@ -1027,7 +1083,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-078",
+  "id": "25201-082",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/168.html",
   "source": "otsu-museum",
   "events": [
@@ -1040,7 +1096,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-079",
+  "id": "25201-083",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/245.html",
   "source": "otsu-museum",
   "events": [
@@ -1053,7 +1109,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-080",
+  "id": "25201-084",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/247.html",
   "source": "otsu-museum",
   "events": [
@@ -1066,7 +1122,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-081",
+  "id": "25201-085",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/248.html",
   "source": "otsu-museum",
   "events": [
@@ -1079,12 +1135,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25201-082",
+  "id": "25201-086",
   "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/genre/sairei.html",
   "source": "otsu-museum",
   "events": [
    252010021,
    252010022,
+   252010023,
    252010024,
    252010025,
    252010026,

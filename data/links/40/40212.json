@@ -19,7 +19,8 @@
   "events": [
    402120005,
    402120006,
-   402120007
+   402120007,
+   402120008
   ],
   "kind": "tourism_association",
   "dates": "none",
@@ -68,6 +69,19 @@
  },
  {
   "id": "40212-006",
+  "url": "https://okawa-kk.com/notice/post-3284/",
+  "source": "okawa-tourism",
+  "events": [
+   402120008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40212-007",
   "url": "https://www.crossroadfukuoka.jp/event/11109",
   "source": "crossroad-fukuoka",
   "events": [
@@ -80,7 +94,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40212-007",
+  "id": "40212-008",
   "url": "https://www.crossroadfukuoka.jp/event/11126",
   "source": "crossroad-fukuoka",
   "events": [
@@ -93,7 +107,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40212-008",
+  "id": "40212-009",
+  "url": "https://www.crossroadfukuoka.jp/event/11528",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402120001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/11528",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40212-010",
   "url": "https://www.crossroadfukuoka.jp/event/11939",
   "source": "crossroad-fukuoka",
   "events": [
@@ -106,7 +133,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40212-009",
+  "id": "40212-011",
   "url": "https://www.crossroadfukuoka.jp/feature/april",
   "source": "crossroad-fukuoka",
   "events": [
@@ -119,10 +146,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40212-010",
+  "id": "40212-012",
   "url": "https://www.crossroadfukuoka.jp/feature/august",
   "source": "crossroad-fukuoka",
-  "events": [],
+  "events": [
+   402120001
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -130,7 +159,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40212-011",
+  "id": "40212-013",
   "url": "https://www.crossroadfukuoka.jp/feature/october",
   "source": "crossroad-fukuoka",
   "events": [
@@ -143,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40212-012",
+  "id": "40212-014",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],

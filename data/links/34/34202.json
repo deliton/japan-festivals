@@ -40,7 +40,9 @@
   "id": "34202-004",
   "url": "https://kure-kankou.jp/",
   "source": "other",
-  "events": [],
+  "events": [
+   342020025
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -49,6 +51,19 @@
  },
  {
   "id": "34202-005",
+  "url": "https://kure-trip.jp/annual_events",
+  "source": "other",
+  "events": [
+   342020025
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34202-006",
   "url": "https://kure-trip.jp/events",
   "source": "other",
   "events": [
@@ -61,7 +76,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-006",
+  "id": "34202-007",
+  "url": "https://kure-trip.jp/events/134",
+  "source": "other",
+  "events": [
+   342020025
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34202-008",
   "url": "https://kure-trip.jp/events/180",
   "source": "other",
   "events": [
@@ -74,7 +102,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-007",
+  "id": "34202-009",
   "url": "https://kureto.city.kure.lg.jp/event/",
   "source": "kure-city",
   "events": [],
@@ -85,7 +113,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-008",
+  "id": "34202-010",
   "url": "https://kureto.city.kure.lg.jp/kure/feature/641/",
   "source": "kure-city",
   "events": [],
@@ -96,7 +124,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-009",
+  "id": "34202-011",
   "url": "https://kureto.city.kure.lg.jp/read/citizen-journal/3373/",
   "source": "kure-city",
   "events": [
@@ -109,7 +137,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-010",
+  "id": "34202-012",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [],
@@ -120,7 +148,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-011",
+  "id": "34202-013",
   "url": "https://www.city.kure.lg.jp/site/bunkazai/simubun-2.html",
   "source": "kure-city",
   "events": [
@@ -133,7 +161,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-012",
+  "id": "34202-014",
   "url": "https://www.city.kure.lg.jp/site/sichou/",
   "source": "kure-city",
   "events": [
@@ -159,7 +187,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-013",
+  "id": "34202-015",
   "url": "https://www.city.kure.lg.jp/site/sichou/page04dosei2508.html",
   "source": "kure-city",
   "events": [
@@ -177,7 +205,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-014",
+  "id": "34202-016",
   "url": "https://www.city.kure.lg.jp/site/sichou/page04dosei2510.html",
   "source": "kure-city",
   "events": [
@@ -193,7 +221,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-015",
+  "id": "34202-017",
   "url": "https://www.city.kure.lg.jp/site/sichou/page04dosei2607.html",
   "source": "kure-city",
   "events": [
@@ -208,7 +236,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-016",
+  "id": "34202-018",
   "url": "https://www.city.kure.lg.jp/site/sichou/page04dosei2610.html",
   "source": "kure-city",
   "events": [
@@ -225,7 +253,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-017",
+  "id": "34202-019",
   "url": "https://www.city.kure.lg.jp/soshiki/25/2025kawazirigennkimaturi.html",
   "source": "kure-city",
   "events": [
@@ -238,7 +266,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-018",
+  "id": "34202-020",
   "url": "https://www.city.kure.lg.jp/soshiki/25/2026kawazirigennkimaturi.html",
   "source": "kure-city",
   "events": [
@@ -251,7 +279,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-019",
+  "id": "34202-021",
   "url": "https://www.city.kure.lg.jp/soshiki/25/index-2.html",
   "source": "kure-city",
   "events": [],
@@ -262,7 +290,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-020",
+  "id": "34202-022",
   "url": "https://www.city.kure.lg.jp/soshiki/4/tiikik.html",
   "source": "kure-city",
   "events": [
@@ -287,7 +315,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-021",
+  "id": "34202-023",
   "url": "https://www.city.kure.lg.jp/soshiki/67/hanabi-zikkou.html",
   "source": "kure-city",
   "events": [],
@@ -298,7 +326,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-022",
+  "id": "34202-024",
   "url": "https://www.city.kure.lg.jp/soshiki/67/m000032.html",
   "source": "kure-city",
   "events": [
@@ -311,7 +339,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-023",
+  "id": "34202-025",
   "url": "https://www.city.kure.lg.jp/soshiki/7/otakaraphoto-dai2kan.html",
   "source": "kure-city",
   "events": [
@@ -323,6 +351,7 @@
    342020014,
    342020017,
    342020019,
+   342020025,
    342020026,
    342020028,
    342020031,
@@ -337,7 +366,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-024",
+  "id": "34202-026",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/104027.pdf",
   "source": "kure-city",
   "events": [
@@ -352,7 +381,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-025",
+  "id": "34202-027",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/104664.pdf",
   "source": "kure-city",
   "events": [],
@@ -363,7 +392,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-026",
+  "id": "34202-028",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/105255.pdf",
   "source": "kure-city",
   "events": [
@@ -377,7 +406,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-027",
+  "id": "34202-029",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/112072.pdf",
   "source": "kure-city",
   "events": [
@@ -393,7 +422,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-028",
+  "id": "34202-030",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/112726.pdf",
   "source": "kure-city",
   "events": [
@@ -411,7 +440,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-029",
+  "id": "34202-031",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/114232.pdf",
   "source": "kure-city",
   "events": [
@@ -426,7 +455,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-030",
+  "id": "34202-032",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/116281.pdf",
   "source": "kure-city",
   "events": [
@@ -439,7 +468,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-031",
+  "id": "34202-033",
   "url": "https://www.city.kure.lg.jp/uploaded/attachment/82606.pdf",
   "source": "kure-city",
   "events": [
@@ -452,7 +481,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-032",
+  "id": "34202-034",
   "url": "https://www.npo-hiroshima.jp/",
   "source": "other",
   "events": [],
@@ -463,7 +492,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-033",
+  "id": "34202-035",
   "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=10",
   "source": "other",
   "events": [
@@ -479,7 +508,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-034",
+  "id": "34202-036",
   "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=9",
   "source": "other",
   "events": [
@@ -492,7 +521,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34202-035",
+  "id": "34202-037",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [],

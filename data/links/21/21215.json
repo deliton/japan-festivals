@@ -31,6 +31,8 @@
   "source": "yamagata-city",
   "events": [
    212150001,
+   212150002,
+   212150003,
    212150005
   ],
   "kind": "city_events",
@@ -41,6 +43,32 @@
  },
  {
   "id": "21215-004",
+  "url": "https://www.kankou-gifu.jp/event/detail_6044.html",
+  "source": "gifu-tourism",
+  "events": [
+   212150003
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": null,
+  "index": "https://www.kankou-gifu.jp/event/detail_6044.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21215-005",
+  "url": "https://www.kankou-gifu.jp/event/detail_6045.html",
+  "source": "gifu-tourism",
+  "events": [
+   212150002
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": null,
+  "index": "https://www.kankou-gifu.jp/event/detail_6045.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21215-006",
   "url": "https://www.kankou-gifu.jp/event/detail_6046.html",
   "source": "gifu-tourism",
   "events": [

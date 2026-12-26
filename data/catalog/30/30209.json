@@ -35,6 +35,23 @@
    "wikidata": "Q11434451"
   },
   {
+   "id": 302090004,
+   "registry": null,
+   "name_ja": "大宮緑地総合運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30209",
+   "address_ja": null,
+   "town_ja": "宮",
+   "town_en": "Miya",
+   "lat": 34.255849,
+   "lon": 135.315503,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 302090005,
    "registry": null,
    "name_ja": "荒田神社",
@@ -53,6 +70,57 @@
   }
  ],
  "events": [
+  {
+   "id": 302090001,
+   "place": 302090004,
+   "name_ja": "いわで夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwade-city",
+     "url": "https://www.city.iwade.lg.jp/soshiki/16/1593.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 302090002,
    "place": 302090002,

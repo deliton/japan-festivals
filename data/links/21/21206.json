@@ -44,7 +44,8 @@
   "source": "wikipedia",
   "events": [
    212060014,
-   212060015
+   212060015,
+   212060016
   ],
   "kind": "wikipedia",
   "dates": "rule",
@@ -238,7 +239,8 @@
   "url": "https://nakatsugawa.town/event/%E6%98%A5%E3%83%BB%E5%A4%8F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/",
   "source": "other",
   "events": [
-   212060020
+   212060020,
+   212060027
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -278,7 +280,9 @@
   "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/hirukawa/kanko/1253.html",
   "source": "nakatsugawa-city",
   "events": [
-   212060003
+   212060003,
+   212060010,
+   212060024
   ],
   "kind": "city_events",
   "dates": "rule",
@@ -314,7 +318,8 @@
    212060014,
    212060017,
    212060018,
-   212060020
+   212060020,
+   212060023
   ],
   "kind": "city_events",
   "dates": "rule",
@@ -400,6 +405,19 @@
  },
  {
   "id": "21206-031",
+  "url": "https://www.kankou-gifu.jp/event/detail_3244.html",
+  "source": "gifu-tourism",
+  "events": [
+   212060023
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21206-032",
   "url": "https://www.kankou-gifu.jp/event/detail_3799.html",
   "source": "gifu-tourism",
   "events": [
@@ -412,7 +430,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-032",
+  "id": "21206-033",
   "url": "https://www.kankou-gifu.jp/event/detail_4300.html",
   "source": "gifu-tourism",
   "events": [
@@ -425,7 +443,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-033",
+  "id": "21206-034",
   "url": "https://www.kankou-gifu.jp/event/detail_5265.html",
   "source": "gifu-tourism",
   "events": [
@@ -438,7 +456,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-034",
+  "id": "21206-035",
   "url": "https://www.kankou-gifu.jp/event/detail_5267.html",
   "source": "gifu-tourism",
   "events": [
@@ -451,7 +469,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-035",
+  "id": "21206-036",
   "url": "https://www.kankou-gifu.jp/event/detail_5268.html",
   "source": "gifu-tourism",
   "events": [
@@ -464,7 +482,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-036",
+  "id": "21206-037",
+  "url": "https://www.kankou-gifu.jp/event/detail_5271.html",
+  "source": "gifu-tourism",
+  "events": [
+   212060009
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_5271.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21206-038",
   "url": "https://www.kankou-gifu.jp/event/detail_5402.html",
   "source": "gifu-tourism",
   "events": [
@@ -477,7 +508,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-037",
+  "id": "21206-039",
+  "url": "https://www.kankou-gifu.jp/event/detail_5493.html",
+  "source": "gifu-tourism",
+  "events": [
+   212060010
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2025,
+  "index": "https://www.kankou-gifu.jp/event/detail_5493.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21206-040",
   "url": "https://www.kankou-gifu.jp/event/detail_5787.html",
   "source": "gifu-tourism",
   "events": [
@@ -490,7 +534,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-038",
+  "id": "21206-041",
   "url": "https://www.kankou-gifu.jp/event/detail_9874.html",
   "source": "gifu-tourism",
   "events": [
@@ -503,7 +547,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-039",
+  "id": "21206-042",
   "url": "https://www.kankou-gifu.jp/event/index_6_2__35__0__.html",
   "source": "gifu-tourism",
   "events": [
@@ -516,7 +560,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21206-040",
+  "id": "21206-043",
   "url": "https://www.pref.gifu.lg.jp/page/6809.html",
   "source": "gifu-prefecture",
   "events": [

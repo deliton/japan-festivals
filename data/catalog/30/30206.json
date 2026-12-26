@@ -154,6 +154,23 @@
    "wikidata": null
   },
   {
+   "id": 302060011,
+   "registry": null,
+   "name_ja": "継桜王子社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30206",
+   "address_ja": null,
+   "town_ja": "中辺路町野中",
+   "town_en": "Nakahechicho Nonaka",
+   "lat": 33.835511,
+   "lon": 135.637282,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 302060012,
    "registry": null,
    "name_ja": "大潟神社",
@@ -1294,6 +1311,52 @@
      "url": "https://www.hongutaisha.jp/event/",
      "checked_on": "2026-12-25"
     },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302060016,
+   "place": 302060011,
+   "name_ja": "野中の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
     {
      "source": "wakayama-prefecture",
      "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",

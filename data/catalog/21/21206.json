@@ -256,6 +256,23 @@
    "wikidata": null
   },
   {
+   "id": 212060024,
+   "registry": null,
+   "name_ja": "大杉地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "加子母",
+   "town_en": "Kashimo",
+   "lat": 35.733716,
+   "lon": 137.401406,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 212060025,
    "registry": null,
    "name_ja": "水無神社",
@@ -492,6 +509,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q48762416"
+  },
+  {
+   "id": 212060041,
+   "registry": null,
+   "name_ja": "落合地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "落合",
+   "town_en": "Ochiai",
+   "lat": 35.497236,
+   "lon": 137.550542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212060042,
+   "registry": null,
+   "name_ja": "蛭川地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "蛭川",
+   "town_en": "Hirukawa",
+   "lat": 35.523642,
+   "lon": 137.38301,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212060043,
+   "registry": null,
+   "name_ja": "付知町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "付知町",
+   "town_en": "Tsukechicho",
+   "lat": 35.664541,
+   "lon": 137.439574,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212060044,
+   "registry": null,
+   "name_ja": "馬籠宿 藤村記念館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21206",
+   "address_ja": null,
+   "town_ja": "馬籠",
+   "town_en": "Magome",
+   "lat": 35.528394,
+   "lon": 137.56527,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -828,6 +913,93 @@
    ]
   },
   {
+   "id": 212060009,
+   "place": 212060041,
+   "name_ja": "落合ふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5271.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060010,
+   "place": 212060042,
+   "name_ja": "ひるかわ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/hirukawa/kanko/1253.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5493.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212060011,
    "place": 212060020,
    "name_ja": "中津川ふるさとじまん祭・菓子まつり",
@@ -1058,6 +1230,47 @@
    ]
   },
   {
+   "id": 212060016,
+   "place": 212060043,
+   "name_ja": "付知年忘れ花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:12:31",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2027-12-31",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212060017,
    "place": 212060015,
    "name_ja": "恵那神社 恵那文楽奉納",
@@ -1206,6 +1419,93 @@
    ]
   },
   {
+   "id": 212060023,
+   "place": 212060044,
+   "name_ja": "氷雪の灯まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_3244.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060024,
+   "place": 212060042,
+   "name_ja": "ひるかわMAIKA祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakatsugawa-city",
+     "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/hirukawa/kanko/1253.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212060025,
    "place": 212060016,
    "name_ja": "中山道落合宿まつり",
@@ -1293,6 +1593,47 @@
     {
      "source": "nakatsugawa-city",
      "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/fukuoka/kanko/1229.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212060027,
+   "place": 212060024,
+   "name_ja": "大杉地蔵尊例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://nakatsugawa.town/event/%E6%98%A5%E3%83%BB%E5%A4%8F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/",
      "checked_on": "2026-12-25"
     }
    ]

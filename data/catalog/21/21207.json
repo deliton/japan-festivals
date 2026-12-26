@@ -549,6 +549,47 @@
    ]
   },
   {
+   "id": 212070010,
+   "place": 212070008,
+   "name_ja": "洲原神社 御田植祭・神送り祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御田植祭・神送り祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/洲原神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212070011,
    "place": 212070009,
    "name_ja": "金龍寺 百灯祭り",

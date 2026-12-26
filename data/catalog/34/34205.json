@@ -271,6 +271,91 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11627445"
+  },
+  {
+   "id": 342050026,
+   "registry": null,
+   "name_ja": "瀬戸田町名荷地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "瀬戸田町名荷",
+   "town_en": "Setodacho Myoga",
+   "lat": 34.304025,
+   "lon": 133.130519,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050027,
+   "registry": null,
+   "name_ja": "西國寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342050028,
+   "registry": null,
+   "name_ja": "百島町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "百島町",
+   "town_en": "Momoshimacho",
+   "lat": 34.372646,
+   "lon": 133.269177,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050029,
+   "registry": null,
+   "name_ja": "瀬戸田町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342050030,
+   "registry": null,
+   "name_ja": "浄土寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -311,6 +396,52 @@
     {
      "source": "hiroshima-prefecture",
      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050003,
+   "place": 342050026,
+   "name_ja": "名荷神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
    ]
@@ -868,6 +999,88 @@
    ]
   },
   {
+   "id": 342050018,
+   "place": 342050027,
+   "name_ja": "柴燈護摩（火渡り神事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:1:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050019,
+   "place": 342050028,
+   "name_ja": "百島 お弓神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 342050020,
    "place": 342050022,
    "name_ja": "山波とんど行事（神明祭）",
@@ -1058,6 +1271,129 @@
      "end": null,
      "month": 3,
      "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050025,
+   "place": 342050029,
+   "name_ja": "せとだレモン祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050026,
+   "place": 342050027,
+   "name_ja": "弘法大師正御影供（花供養）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342050027,
+   "place": 342050030,
+   "name_ja": "春観音まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

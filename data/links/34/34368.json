@@ -6,7 +6,10 @@
   "events": [
    343680008,
    343680010,
-   343680013
+   343680011,
+   343680012,
+   343680013,
+   343680014
   ],
   "kind": "tourism_association",
   "dates": "rule",
@@ -16,6 +19,19 @@
  },
  {
   "id": "34368-002",
+  "url": "https://cs-akiota.or.jp/enjoy/event/ebisukou-matsuri/",
+  "source": "akiota-chamber",
+  "events": [
+   343680012
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://cs-akiota.or.jp/enjoy/event/ebisukou-matsuri/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34368-003",
   "url": "https://cs-akiota.or.jp/enjoy/event/gosa-ichi/",
   "source": "akiota-chamber",
   "events": [],
@@ -26,7 +42,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-003",
+  "id": "34368-004",
   "url": "https://cs-akiota.or.jp/enjoy/event/kagura-kyoentaikai/",
   "source": "akiota-chamber",
   "events": [
@@ -39,7 +55,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-004",
+  "id": "34368-005",
   "url": "https://cs-akiota.or.jp/enjoy/event/nouryou-kakematsuri/",
   "source": "akiota-chamber",
   "events": [
@@ -52,7 +68,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-005",
+  "id": "34368-006",
+  "url": "https://cs-akiota.or.jp/enjoy/event/osorakan-setsubunsai/",
+  "source": "akiota-chamber",
+  "events": [
+   343680014
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://cs-akiota.or.jp/enjoy/event/osorakan-setsubunsai/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34368-007",
   "url": "https://cs-akiota.or.jp/enjoy/event/tonogahanadaue/",
   "source": "akiota-chamber",
   "events": [],
@@ -63,7 +92,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-006",
+  "id": "34368-008",
+  "url": "https://cs-akiota.or.jp/enjoy/event/tsutsugafurusatomatsuri/",
+  "source": "akiota-chamber",
+  "events": [
+   343680011
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://cs-akiota.or.jp/enjoy/event/tsutsugafurusatomatsuri/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34368-009",
   "url": "https://cs-akiota.or.jp/enjoy/event/yutate-kagura/",
   "source": "akiota-chamber",
   "events": [
@@ -76,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-007",
+  "id": "34368-010",
   "url": "https://cs-akiota.or.jp/special/3natsumatsuri/",
   "source": "akiota-chamber",
   "events": [
@@ -90,7 +132,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-008",
+  "id": "34368-011",
   "url": "https://dive-hiroshima.com/feature/feature-140337/",
   "source": "dive-hiroshima",
   "events": [
@@ -103,7 +145,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-009",
+  "id": "34368-012",
   "url": "https://dive-hiroshima.com/feature/feature-97522/",
   "source": "dive-hiroshima",
   "events": [
@@ -116,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-010",
+  "id": "34368-013",
   "url": "https://www.akiota.jp/soshiki/8/18054.html",
   "source": "other",
   "events": [
@@ -129,7 +171,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-011",
+  "id": "34368-014",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [
@@ -142,7 +184,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34368-012",
+  "id": "34368-015",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [

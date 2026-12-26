@@ -239,6 +239,23 @@
    "wikidata": null
   },
   {
+   "id": 252010016,
+   "registry": null,
+   "name_ja": "皇子が丘公園一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 252010019,
    "registry": null,
    "name_ja": "小椋神社",
@@ -730,6 +747,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11625756"
+  },
+  {
+   "id": 252010051,
+   "registry": null,
+   "name_ja": "近江舞子湖畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25201",
+   "address_ja": null,
+   "town_ja": "南小松",
+   "town_en": "Minamikomatsu",
+   "lat": 35.242514,
+   "lon": 135.946758,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1617,6 +1651,83 @@
    ]
   },
   {
+   "id": 252010019,
+   "place": 252010016,
+   "name_ja": "大津っ子まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-17",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-05-19",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-05-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "otsu-city",
+     "url": "https://www.city.otsu.lg.jp/soshiki/001/1003/od/R8/74630.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otsu-city",
+     "url": "https://www.city.otsu.lg.jp/material/files/group/108/op20240515_03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otsu-city",
+     "url": "https://www.city.otsu.lg.jp/material/files/group/108/op20250512_03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otsu-city",
+     "url": "https://www.city.otsu.lg.jp/material/files/group/108/op20260512_2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 252010020,
    "place": 252010028,
    "name_ja": "びわ湖開き",
@@ -1761,6 +1872,63 @@
     {
      "source": "otsu-museum",
      "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/genre/sairei.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252010023,
+   "place": 252010051,
+   "name_ja": "比良八講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:3:26",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-26",
+     "end": "2027-03-26",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-03-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "otsu-museum",
+     "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/data/090.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otsu-museum",
+     "url": "https://www.rekihaku.otsu.shiga.jp/db/jiten/genre/sairei.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "otsu-city",
+     "url": "https://www.city.otsu.lg.jp/soshiki/001/1003/od/R6/61142.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2476,6 +2644,47 @@
      "end": "2027-06-06",
      "month": 6,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://oumijingu.org/pages/132/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252010039,
+   "place": 252010003,
+   "name_ja": "燃水祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

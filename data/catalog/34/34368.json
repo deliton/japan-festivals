@@ -52,6 +52,40 @@
    "wikidata": null
   },
   {
+   "id": 343680010,
+   "registry": null,
+   "name_ja": "筒賀小学校体育館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34368",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 343680011,
+   "registry": null,
+   "name_ja": "大歳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34368",
+   "address_ja": null,
+   "town_ja": "大字戸河内",
+   "town_en": null,
+   "lat": 34.576773,
+   "lon": 132.227131,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 343680012,
    "registry": null,
    "name_ja": "長尾神社",
@@ -66,6 +100,23 @@
    "lon": 132.322024,
    "precision": "town",
    "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343680013,
+   "registry": null,
+   "name_ja": "恐羅漢ゲレンデ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34368",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
    "wikidata": null
   },
   {
@@ -340,6 +391,98 @@
    ]
   },
   {
+   "id": 343680011,
+   "place": 343680010,
+   "name_ja": "つつがふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/tsutsugafurusatomatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343680012,
+   "place": 343680011,
+   "name_ja": "とごうち胡子講まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/ebisukou-matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 343680013,
    "place": 343680012,
    "name_ja": "長尾神社 湯立神楽",
@@ -386,6 +529,52 @@
     {
      "source": "akiota-chamber",
      "url": "https://cs-akiota.or.jp/enjoy/event/yutate-kagura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343680014,
+   "place": 343680013,
+   "name_ja": "恐羅漢節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/osorakan-setsubunsai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/",
      "checked_on": "2026-12-25"
     }
    ]

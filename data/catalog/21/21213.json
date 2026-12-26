@@ -137,6 +137,23 @@
    "wikidata": "Q124668655"
   },
   {
+   "id": 212130010,
+   "registry": null,
+   "name_ja": "加佐美神社",
+   "name_reading": "かさみじんじゃ",
+   "name_en": "Kasami Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "蘇原古市場町五丁目",
+   "town_en": "Sohara Furuichibacho 5",
+   "lat": 35.422628,
+   "lon": 136.865485,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11398477"
+  },
+  {
    "id": 212130011,
    "registry": null,
    "name_ja": "手力雄神社",
@@ -550,6 +567,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/白鬚神社_(各務原市川島笠田町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130010,
+   "place": 212130010,
+   "name_ja": "加佐美神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/加佐美神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -277,15 +277,15 @@
    "motif": "fire",
    "rule": "F:2:9:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-09",
      "end": "2027-02-11",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -311,6 +311,11 @@
     {
      "source": "okawa-tourism",
      "url": "https://okawa-kk.com/members/ofurousan/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okawa-city",
+     "url": "https://www.city.okawa.lg.jp/s034/030/kankou/030/20150318151259.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,19 @@
 [
  {
   "id": "40211-001",
+  "url": "https://chikugo.net/event/winterevent/%E9%AC%BC%E3%81%AE%E4%BF%AE%E6%AD%A3%E4%BC%9A/",
+  "source": "chikugo-tourism",
+  "events": [
+   402110003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40211-002",
   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%94%B0%E5%A4%A9%E6%BA%80%E5%AE%AE",
   "source": "wikipedia",
   "events": [
@@ -19,7 +32,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40211-002",
+  "id": "40211-003",
   "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E5%A4%9C",
   "source": "wikipedia",
   "events": [
@@ -32,7 +45,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40211-003",
+  "id": "40211-004",
   "url": "https://www.crossroadfukuoka.jp/event/13541",
   "source": "crossroad-fukuoka",
   "events": [
@@ -45,7 +58,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40211-004",
+  "id": "40211-005",
   "url": "https://www.crossroadfukuoka.jp/event/13616",
   "source": "crossroad-fukuoka",
   "events": [
@@ -58,7 +71,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40211-005",
+  "id": "40211-006",
   "url": "https://www.crossroadfukuoka.jp/feature/august",
   "source": "crossroad-fukuoka",
   "events": [
@@ -71,7 +84,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40211-006",
+  "id": "40211-007",
+  "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=43",
+  "source": "fukuoka-bunkazai",
+  "events": [
+   402110003
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40211-008",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [

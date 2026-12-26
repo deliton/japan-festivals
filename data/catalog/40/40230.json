@@ -1243,7 +1243,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-01-01",
+     "state": "not_held"
+    }
+   ],
    "sources": [
     {
      "source": "itoshima-tourism",

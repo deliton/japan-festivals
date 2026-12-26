@@ -1,0 +1,74 @@
+{
+ "places": [
+  {
+   "id": 304270001,
+   "registry": null,
+   "name_ja": "おくとろ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30427",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 304270001,
+   "place": 304270001,
+   "name_ja": "北山村の柱松・盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_2_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3703.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kitayamahasiramatu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

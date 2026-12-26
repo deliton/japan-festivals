@@ -1,0 +1,309 @@
+{
+ "places": [
+  {
+   "id": 303430001,
+   "registry": null,
+   "name_ja": "道の駅「柿の郷くどやま」芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30343",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 303430002,
+   "registry": null,
+   "name_ja": "椎出巖嶋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30343",
+   "address_ja": null,
+   "town_ja": "大字椎出",
+   "town_en": null,
+   "lat": 34.261683,
+   "lon": 135.56569,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 303430003,
+   "registry": null,
+   "name_ja": "古沢嚴島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30343",
+   "address_ja": null,
+   "town_ja": "大字上古沢",
+   "town_en": null,
+   "lat": 34.251327,
+   "lon": 135.535773,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 303430004,
+   "registry": null,
+   "name_ja": "丹生官省符神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30343",
+   "address_ja": null,
+   "town_ja": "大字慈尊院",
+   "town_en": null,
+   "lat": 34.29415,
+   "lon": 135.543328,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 303430001,
+   "place": 303430001,
+   "name_ja": "紀州九度山真田まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303430002,
+   "place": 303430002,
+   "name_ja": "椎出の鬼舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent08.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303430003,
+   "place": 303430003,
+   "name_ja": "傘鉾（古沢嚴島神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent08.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303430004,
+   "place": 303430004,
+   "name_ja": "丹生官省符神社 花盛祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花盛祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent04.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303430005,
+   "place": 303430004,
+   "name_ja": "官省符祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kudoyama.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

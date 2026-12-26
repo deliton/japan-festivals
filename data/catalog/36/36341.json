@@ -1,0 +1,284 @@
+{
+ "places": [
+  {
+   "id": 363410001,
+   "registry": null,
+   "name_ja": "OKいしいパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363410002,
+   "registry": null,
+   "name_ja": "徳島大学石井農場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363410003,
+   "registry": null,
+   "name_ja": "童学寺",
+   "name_reading": null,
+   "name_en": "Dōgaku-ji Temple",
+   "kind": "temple",
+   "municipality": "36341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.058611,
+   "lon": 134.427778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3045641"
+  },
+  {
+   "id": 363410004,
+   "registry": null,
+   "name_ja": "地福寺・童学寺・徳蔵寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 363410001,
+   "place": 363410001,
+   "name_ja": "石井町納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1764",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363410002,
+   "place": 363410002,
+   "name_ja": "石井 桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1591",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363410003,
+   "place": 363410003,
+   "name_ja": "童学寺 まけまけ風鈴祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まけまけ風鈴祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/66270",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363410004,
+   "place": 363410004,
+   "name_ja": "石井 藤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/65939",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363410005,
+   "place": 363410001,
+   "name_ja": "石井町こいのぼりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/73848",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

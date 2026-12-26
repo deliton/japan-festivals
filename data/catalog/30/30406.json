@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": 304060001,
+   "registry": null,
+   "name_ja": "見老津漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30406",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 304060002,
+   "registry": null,
+   "name_ja": "周参見王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30406",
+   "address_ja": null,
+   "town_ja": "周参見",
+   "town_en": "Susami",
+   "lat": 33.566285,
+   "lon": 135.52394,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 304060003,
+   "registry": null,
+   "name_ja": "佐本",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30406",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 304060001,
+   "place": 304060001,
+   "name_ja": "みろづ花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304060002,
+   "place": 304060002,
+   "name_ja": "周参見王子神社の秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/susami.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304060003,
+   "place": 304060003,
+   "name_ja": "佐本の柱松",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "柱松",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/susamihasiramatu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,631 @@
+{
+ "places": [
+  {
+   "id": 364680001,
+   "registry": null,
+   "name_ja": "松尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680002,
+   "registry": null,
+   "name_ja": "旧永井家庄屋屋敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680003,
+   "registry": null,
+   "name_ja": "旧一宇中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680004,
+   "registry": null,
+   "name_ja": "貞光中学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680005,
+   "registry": null,
+   "name_ja": "久藪阿弥陀堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680006,
+   "registry": null,
+   "name_ja": "家賀集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680007,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": "貞光",
+   "town_en": "Sadamitsu",
+   "lat": 34.008746,
+   "lon": 134.087055,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 364680009,
+   "registry": null,
+   "name_ja": "多聞寺奥之院灌頂院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680010,
+   "registry": null,
+   "name_ja": "貞光中央商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364680011,
+   "registry": null,
+   "name_ja": "川見堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 364680001,
+   "place": 364680001,
+   "name_ja": "天の岩戸神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3510.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1853",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3870/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/?category1=event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680002,
+   "place": 364680002,
+   "name_ja": "貞光九市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/72169",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680003,
+   "place": 364680003,
+   "name_ja": "イチフェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/66673",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680004,
+   "place": 364680004,
+   "name_ja": "つるぎ町夏まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1692",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3877/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/?category1=event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680005,
+   "place": 364680005,
+   "name_ja": "久藪あじさいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1877",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680006,
+   "place": 364680006,
+   "name_ja": "家賀春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/73193",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680007,
+   "place": 364680007,
+   "name_ja": "八坂神社 ぎおんさん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ぎおんさん",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680009,
+   "place": 364680009,
+   "name_ja": "土々呂の滝まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:20",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-20",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680010,
+   "place": 364680010,
+   "name_ja": "つるぎ町夏まつり 阿波踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:15:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3668/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364680011,
+   "place": 364680011,
+   "name_ja": "川見の踊り念仏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3510.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

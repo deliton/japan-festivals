@@ -1,0 +1,142 @@
+{
+ "places": [
+  {
+   "id": 302090002,
+   "registry": null,
+   "name_ja": "根来寺",
+   "name_reading": null,
+   "name_en": "Negoro-ji Temple",
+   "kind": "temple",
+   "municipality": "30209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.28715,
+   "lon": 135.31665,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q1552446"
+  },
+  {
+   "id": 302090003,
+   "registry": null,
+   "name_ja": "大宮神社",
+   "name_reading": null,
+   "name_en": "Omiya Shrine",
+   "kind": "shrine",
+   "municipality": "30209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.254222,
+   "lon": 135.312417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11434451"
+  }
+ ],
+ "events": [
+  {
+   "id": 302090002,
+   "place": 302090002,
+   "name_ja": "紀州根来寺かくばん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwade-city",
+     "url": "https://www.city.iwade.lg.jp/soshiki/16/1593.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_3_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_2859.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302090003,
+   "place": 302090003,
+   "name_ja": "大宮祭（よみさし祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwade-city",
+     "url": "https://www.city.iwade.lg.jp/soshiki/16/1593.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/oomiya.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

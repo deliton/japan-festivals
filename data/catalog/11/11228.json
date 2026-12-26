@@ -170,8 +170,8 @@
    "motif": "mikoshi",
    "rule": "M:7",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -184,11 +184,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-12",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "shiki-city",
      "url": "https://www.city.shiki.lg.jp/uploaded/attachment/18571.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shiki-city",
+     "url": "https://www.city.shiki.lg.jp/soshiki/17/21229.html",
      "checked_on": "2026-12-25"
     }
    ]

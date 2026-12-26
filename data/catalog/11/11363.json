@@ -330,7 +330,7 @@
    "motif": "mikoshi",
    "rule": "F:7:20:1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -338,7 +338,7 @@
      "start": "2027-07-20",
      "end": "2027-07-20",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -349,6 +349,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/寳登山神社",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "hodosan-shrine",
+     "url": "https://www.hodosan-jinja.or.jp/matsuri/",
      "checked_on": "2026-12-26"
     }
    ]

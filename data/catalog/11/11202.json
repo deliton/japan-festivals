@@ -913,17 +913,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "lion_dance",
-   "rule": "M:8",
+   "rule": "NS:8:25",
    "every_years": 1,
-   "basis": "ward_office",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-22",
+     "end": "2027-08-22",
      "month": 8,
-     "state": "month_only",
+     "state": "cancelled",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"

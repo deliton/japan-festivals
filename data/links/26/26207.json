@@ -1,6 +1,33 @@
 [
  {
   "id": "26207-001",
+  "url": "https://ja.wikipedia.org/wiki/平井神社_(城陽市)",
+  "source": "wikipedia",
+  "events": [
+   262070014,
+   262070015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/平井神社_(城陽市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-002",
+  "url": "https://ja.wikipedia.org/wiki/水度神社",
+  "source": "wikipedia",
+  "events": [
+   262070005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/水度神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-003",
   "url": "https://ochanokyoto.jp/event/",
   "source": "other",
   "events": [],
@@ -11,7 +38,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26207-002",
+  "id": "26207-004",
   "url": "https://www.city.joyo.kyoto.jp/joint/0000003748.html",
   "source": "joyo-city",
   "events": [
@@ -35,7 +62,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26207-003",
+  "id": "26207-005",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-006",
+  "url": "https://www.kyoto-kankou.or.jp/event/907",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262070002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/907",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26207-007",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [
@@ -50,7 +101,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26207-004",
+  "id": "26207-008",
   "url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/r8october.html",
   "source": "kyoto-prefecture",
   "events": [

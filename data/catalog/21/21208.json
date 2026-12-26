@@ -237,6 +237,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212080018,
+   "registry": null,
+   "name_ja": "尋河神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "日吉町",
+   "town_en": "Hiyoshicho",
+   "lat": 35.431639,
+   "lon": 137.23841,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212080019,
+   "registry": null,
+   "name_ja": "大縣神社",
+   "name_reading": "おおあがたじんじゃ",
+   "name_en": "Ōagatajinja",
+   "kind": "shrine",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "釜戸町",
+   "town_en": "Kamadocho",
+   "lat": 35.4025,
+   "lon": 137.308611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134926820"
+  },
+  {
+   "id": 212080020,
+   "registry": null,
+   "name_ja": "天猷寺",
+   "name_reading": null,
+   "name_en": "Tennyu-ji Temple",
+   "kind": "temple",
+   "municipality": "21208",
+   "address_ja": null,
+   "town_ja": "釜戸町",
+   "town_en": "Kamadocho",
+   "lat": 35.407444,
+   "lon": 137.296722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54152977"
   }
  ],
  "events": [
@@ -866,6 +917,129 @@
     {
      "source": "mizunami-city",
      "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1011018/1002172.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080020,
+   "place": 212080018,
+   "name_ja": "尋河神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尋河神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080021,
+   "place": 212080019,
+   "name_ja": "大縣神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大縣神社_(瑞浪市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212080022,
+   "place": 212080020,
+   "name_ja": "天猷寺 観音まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観音まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天猷寺",
      "checked_on": "2026-12-25"
     }
    ]

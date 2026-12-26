@@ -26,12 +26,12 @@
    "kind": "temple",
    "municipality": "23107",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "八事本町",
+   "town_en": "Yagotohommachi",
+   "lat": 35.140571,
+   "lon": 136.963208,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -43,13 +43,47 @@
    "kind": "shrine",
    "municipality": "23107",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "川名本町四丁目",
+   "town_en": "Kawanahommachi 4",
+   "lat": 35.150964,
+   "lon": 136.943536,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 231070007,
+   "registry": null,
+   "name_ja": "御器所八幡宮",
+   "name_reading": null,
+   "name_en": "Gokiso Hachiman-gū",
+   "kind": "shrine",
+   "municipality": "23107",
+   "address_ja": null,
+   "town_ja": "御器所四丁目",
+   "town_en": "Gokiso 4",
+   "lat": 35.145639,
+   "lon": 136.923411,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3109957"
+  },
+  {
+   "id": 231070008,
+   "registry": null,
+   "name_ja": "尾陽神社",
+   "name_reading": "びようじんじゃ",
+   "name_en": "Biyō Shrine",
+   "kind": "shrine",
+   "municipality": "23107",
+   "address_ja": null,
+   "town_ja": "御器所二丁目",
+   "town_en": "Gokiso 2",
+   "lat": 35.147778,
+   "lon": 136.921389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11465530"
   }
  ],
  "events": [
@@ -188,6 +222,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -243,6 +282,175 @@
     {
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231070006,
+   "place": 231070007,
+   "name_ja": "御器所八幡宮 赤丸神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "赤丸神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:31:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御器所八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231070007,
+   "place": 231070007,
+   "name_ja": "御器所八幡宮 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御器所八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231070008,
+   "place": 231070008,
+   "name_ja": "尾陽神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-28",
+     "end": "2027-04-28",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾陽神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231070009,
+   "place": 231070008,
+   "name_ja": "尾陽神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-28",
+     "end": "2027-10-28",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾陽神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -50,6 +50,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 141370004,
+   "registry": null,
+   "name_ja": "月読神社 (川崎市)",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14137",
+   "address_ja": null,
+   "town_ja": "下麻生一丁目",
+   "town_en": "Shimoasao 1",
+   "lat": 35.580528,
+   "lon": 139.505,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q140476376"
+  },
+  {
+   "id": 141370005,
+   "registry": null,
+   "name_ja": "琴平神社",
+   "name_reading": "ことひらじんじゃ",
+   "name_en": "Kotohira Shrine",
+   "kind": "shrine",
+   "municipality": "14137",
+   "address_ja": null,
+   "town_ja": "王禅寺東五丁目",
+   "town_en": "Ozenjihigashi 5",
+   "lat": 35.581833,
+   "lon": 139.517833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30932918"
   }
  ],
  "events": [
@@ -212,6 +246,170 @@
     {
      "source": "kawasaki-city",
      "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141370004,
+   "place": 141370004,
+   "name_ja": "月読神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/月読神社_(川崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141370005,
+   "place": 141370005,
+   "name_ja": "琴平神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/琴平神社_(川崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141370006,
+   "place": 141370005,
+   "name_ja": "琴平神社 どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/琴平神社_(川崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141370007,
+   "place": 141370005,
+   "name_ja": "琴平神社 人形和め祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "人形和め祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/琴平神社_(川崎市)",
      "checked_on": "2026-12-25"
     }
    ]

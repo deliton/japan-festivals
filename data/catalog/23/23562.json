@@ -237,6 +237,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 235620016,
+   "registry": null,
+   "name_ja": "槻神社",
+   "name_reading": "つきじんじゃ",
+   "name_en": "Tsuki Shrine",
+   "kind": "shrine",
+   "municipality": "23562",
+   "address_ja": null,
+   "town_ja": "大字月",
+   "town_en": null,
+   "lat": 35.08075,
+   "lon": 137.662167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758696"
   }
  ],
  "events": [
@@ -277,6 +294,11 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪南宮神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -394,17 +416,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "kagura",
-   "rule": null,
+   "rule": "F:11:3:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -420,6 +442,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1133/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -443,7 +475,7 @@
    "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -467,6 +499,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1640/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -489,7 +526,7 @@
    "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -513,6 +550,16 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1641/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -535,7 +582,7 @@
    "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -559,6 +606,16 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1642/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -581,7 +638,7 @@
    "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -605,6 +662,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1643/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -627,7 +689,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -651,6 +713,16 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1644/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -673,7 +745,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -697,6 +769,16 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1645/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -716,17 +798,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:12",
+   "rule": "W:12:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-12-04",
+     "end": "2027-12-05",
      "month": 12,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -742,6 +824,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1646/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -762,17 +854,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:12",
+   "rule": "S:12:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-12-12",
+     "end": "2027-12-12",
      "month": 12,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -788,6 +880,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1647/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -840,6 +942,11 @@
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -890,6 +997,52 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toei-town",
+     "url": "https://www.town.toei.aichi.jp/secure/1918/R7hanamaturi...AJAHDF.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235620020,
+   "place": 235620016,
+   "name_ja": "槻神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/槻神社",
      "checked_on": "2026-12-25"
     }
    ]

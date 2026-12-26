@@ -1,10 +1,116 @@
 [
  {
   "id": "29208-001",
+  "url": "https://ja.wikipedia.org/wiki/葛城一言主神社",
+  "source": "wikipedia",
+  "events": [
+   292080024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/葛城一言主神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-002",
+  "url": "https://ja.wikipedia.org/wiki/葛木御歳神社",
+  "source": "wikipedia",
+  "events": [
+   292080025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/葛木御歳神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-003",
+  "url": "https://ja.wikipedia.org/wiki/葛木水分神社",
+  "source": "wikipedia",
+  "events": [
+   292080022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/葛木水分神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-004",
+  "url": "https://ja.wikipedia.org/wiki/長柄神社%20(御所市)",
+  "source": "wikipedia",
+  "events": [
+   292080019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/長柄神社%20(御所市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-005",
+  "url": "https://ja.wikipedia.org/wiki/高天彦神社",
+  "source": "wikipedia",
+  "events": [
+   292080018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高天彦神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-006",
+  "url": "https://ja.wikipedia.org/wiki/高鴨神社",
+  "source": "wikipedia",
+  "events": [
+   292080023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高鴨神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-007",
+  "url": "https://ja.wikipedia.org/wiki/鴨山口神社",
+  "source": "wikipedia",
+  "events": [
+   292080020,
+   292080021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鴨山口神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-008",
+  "url": "https://ja.wikipedia.org/wiki/鴨都波神社",
+  "source": "wikipedia",
+  "events": [
+   292080013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鴨都波神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-009",
   "url": "https://local-media.heteml.net/archives/76550",
   "source": "localog",
   "events": [
    292080001,
+   292080002,
    292080003,
    292080004,
    292080005,
@@ -12,8 +118,10 @@
    292080007,
    292080008,
    292080009,
+   292080010,
    292080011,
    292080012,
+   292080013,
    292080014,
    292080015,
    292080016,
@@ -26,7 +134,81 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29208-002",
+  "id": "29208-010",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   292080001,
+   292080002
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-011",
+  "url": "https://www.city.gose.nara.jp/kankou/0000001572.html",
+  "source": "gose-city",
+  "events": [
+   292080001,
+   292080002,
+   292080003,
+   292080004,
+   292080005,
+   292080006,
+   292080007,
+   292080008,
+   292080009,
+   292080010,
+   292080011,
+   292080012,
+   292080013,
+   292080014,
+   292080015,
+   292080016,
+   292080017,
+   292080020,
+   292080021,
+   292080024,
+   292080026,
+   292080027,
+   292080028,
+   292080029,
+   292080030,
+   292080031,
+   292080032,
+   292080033,
+   292080034,
+   292080035,
+   292080036,
+   292080037,
+   292080038,
+   292080039,
+   292080040
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.gose.nara.jp/kankou/0000001572.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-012",
+  "url": "https://www.pref.nara.jp/secure/327487/kenmin11.pdf",
+  "source": "other",
+  "events": [
+   292080016
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29208-013",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
   "source": "nara-prefecture",
   "events": [
@@ -40,7 +222,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29208-003",
+  "id": "29208-014",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
   "source": "nara-prefecture",
   "events": [
@@ -53,7 +235,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29208-004",
+  "id": "29208-015",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
   "source": "nara-tourism",
   "events": [

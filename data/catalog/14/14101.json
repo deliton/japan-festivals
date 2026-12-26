@@ -118,6 +118,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141010008,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": "いなりじんじゃ",
+   "name_en": "Inari Shrine",
+   "kind": "shrine",
+   "municipality": "14101",
+   "address_ja": null,
+   "town_ja": "生麦四丁目",
+   "town_en": "Namamugi 4",
+   "lat": 35.496028,
+   "lon": 139.673639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q141573525"
+  },
+  {
+   "id": 141010009,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": "ひえじんじゃ",
+   "name_en": "Hie Shrine",
+   "kind": "shrine",
+   "municipality": "14101",
+   "address_ja": null,
+   "town_ja": "矢向四丁目",
+   "town_en": "Yako 4",
+   "lat": 35.53325,
+   "lon": 139.682528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134893104"
+  },
+  {
+   "id": 141010010,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": "くまのじんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "14101",
+   "address_ja": null,
+   "town_ja": "市場東中町",
+   "town_en": "Ichiba Higashinakacho",
+   "lat": 35.51975,
+   "lon": 139.685917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q110987366"
+  },
+  {
+   "id": 141010011,
+   "registry": null,
+   "name_ja": "潮田神社",
+   "name_reading": "うしおだじんじゃ",
+   "name_en": "Ushioda Shrine",
+   "kind": "shrine",
+   "municipality": "14101",
+   "address_ja": null,
+   "town_ja": "潮田町三丁目",
+   "town_en": "Ushiodacho 3",
+   "lat": 35.504333,
+   "lon": 139.688833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117087432"
+  },
+  {
+   "id": 141010012,
+   "registry": null,
+   "name_ja": "東漸寺",
+   "name_reading": null,
+   "name_en": "Tōzen-ji Temple",
+   "kind": "temple",
+   "municipality": "14101",
+   "address_ja": null,
+   "town_ja": "潮田町四丁目",
+   "town_en": "Ushiodacho 4",
+   "lat": 35.5025,
+   "lon": 139.691111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97169415"
   }
  ],
  "events": [
@@ -137,17 +222,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:4:29",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -158,6 +243,16 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鶴見の田祭り",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鶴見神社_(横浜市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -178,17 +273,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:6",
+   "rule": "S:6:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
      "month": 6,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -199,6 +294,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/蛇も蚊も",
      "checked_on": "2026-12-25"
     }
    ]
@@ -219,17 +319,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:6",
+   "rule": "S:6:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
      "month": 6,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -240,6 +340,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/蛇も蚊も",
      "checked_on": "2026-12-25"
     }
    ]
@@ -430,6 +535,293 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010008,
+   "place": 141010008,
+   "name_ja": "稲荷神社 初午祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(横浜市鶴見区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010009,
+   "place": 141010009,
+   "name_ja": "日枝神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日枝神社_(横浜市鶴見区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010010,
+   "place": 141010010,
+   "name_ja": "熊野神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(横浜市鶴見区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010011,
+   "place": 141010011,
+   "name_ja": "潮田神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:6:1:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-04",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/潮田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010012,
+   "place": 141010001,
+   "name_ja": "鶴見神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:7:4:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鶴見神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010013,
+   "place": 141010012,
+   "name_ja": "東漸寺 初不動大護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初不動大護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東漸寺_(横浜市鶴見区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141010014,
+   "place": 141010012,
+   "name_ja": "東漸寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東漸寺_(横浜市鶴見区)",
      "checked_on": "2026-12-25"
     }
    ]

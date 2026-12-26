@@ -169,6 +169,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 142030011,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine",
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": "平塚四丁目",
+   "town_en": "Hiratsuka 4",
+   "lat": 35.328333,
+   "lon": 139.334056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11513664"
+  },
+  {
+   "id": 142030012,
+   "registry": null,
+   "name_ja": "真田神社 (平塚市)",
+   "name_reading": null,
+   "name_en": "Sanada Shrine, Hiratsuka",
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": "真田一丁目",
+   "town_en": "Sanada 1",
+   "lat": 35.370087,
+   "lon": 139.287098,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11583405"
+  },
+  {
+   "id": 142030013,
+   "registry": null,
+   "name_ja": "北金目神社",
+   "name_reading": "きたかなめじんじゃ",
+   "name_en": "Kitakaname Shrine",
+   "kind": "shrine",
+   "municipality": "14203",
+   "address_ja": null,
+   "town_ja": "北金目三丁目",
+   "town_en": "Kitakaname 3",
+   "lat": 35.365506,
+   "lon": 139.280789,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11404334"
   }
  ],
  "events": [
@@ -311,6 +362,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三嶋神社_(平塚市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -462,6 +518,11 @@
      "source": "hiratsuka-city",
      "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平塚八幡宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -522,17 +583,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "sea_procession",
-   "rule": "M:7",
+   "rule": "SATSUN:7:3",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -543,6 +604,11 @@
     {
      "source": "hiratsuka-city",
      "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三嶋神社_(平塚市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -585,6 +651,11 @@
      "source": "hiratsuka-city",
      "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平塚八幡宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -625,6 +696,11 @@
     {
      "source": "hiratsuka-city",
      "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平塚八幡宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -749,6 +825,11 @@
      "source": "hiratsuka-city",
      "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平塚八幡宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -789,6 +870,11 @@
     {
      "source": "hiratsuka-city",
      "url": "https://www.city.hiratsuka.kanagawa.jp/kanko/page-c_01094.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平塚八幡宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -840,6 +926,211 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030017,
+   "place": 142030003,
+   "name_ja": "三嶋神社 新春えびすまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新春えびすまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "S:1:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三嶋神社_(平塚市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030018,
+   "place": 142030011,
+   "name_ja": "春日神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日神社_(平塚市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030019,
+   "place": 142030012,
+   "name_ja": "真田神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/真田神社_(平塚市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030020,
+   "place": 142030013,
+   "name_ja": "北金目神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北金目神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142030021,
+   "place": 142030002,
+   "name_ja": "前鳥神社 八坂神社例祭・こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八坂神社例祭・こどもまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/前鳥神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -145,12 +145,12 @@
    "kind": "venue",
    "municipality": "36204",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "羽ノ浦町岩脇",
+   "town_en": "Hanoracho Iwawaki",
+   "lat": 33.946513,
+   "lon": 134.614746,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -186,6 +186,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q108551880"
+  },
+  {
+   "id": 362040012,
+   "registry": null,
+   "name_ja": "古庄駅前広場 那賀川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36204",
+   "address_ja": null,
+   "town_ja": "羽ノ浦町古庄",
+   "town_en": "Hanoracho Furusho",
+   "lat": 33.943543,
+   "lon": 134.628098,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 362040013,
+   "registry": null,
+   "name_ja": "楠根桜づつみ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36204",
+   "address_ja": null,
+   "town_ja": "楠根町",
+   "town_en": "Kusunecho",
+   "lat": 33.931027,
+   "lon": 134.56073,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 362040014,
+   "registry": null,
+   "name_ja": "羽浦神社",
+   "name_reading": "はのうらじんじゃ",
+   "name_en": "Hanoura Shrine",
+   "kind": "shrine",
+   "municipality": "36204",
+   "address_ja": null,
+   "town_ja": "羽ノ浦町中庄",
+   "town_en": "Hanoracho Nakanosho",
+   "lat": 33.964836,
+   "lon": 134.629643,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758315"
+  },
+  {
+   "id": 362040015,
+   "registry": null,
+   "name_ja": "佐田神社",
+   "name_reading": "さたじんじゃ",
+   "name_en": "Sata Shrine",
+   "kind": "shrine",
+   "municipality": "36204",
+   "address_ja": null,
+   "town_ja": "椿泊町",
+   "town_en": "Tsubakidomaricho",
+   "lat": 33.845188,
+   "lon": 134.713783,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929730"
   }
  ],
  "events": [
@@ -287,17 +355,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "W:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -313,6 +381,11 @@
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "anan-city",
+     "url": "https://www.city.anan.tokushima.jp/docs/2025052200039/file_contents/02506_all.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -415,19 +488,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "WD:4:3:6:0:21",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-18",
+     "end": "2027-05-09",
      "month": 4,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-04-25",
+     "alternative_end": "2027-05-16",
      "checked_on": "2026-12-25"
     }
    ],
@@ -436,6 +509,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1926",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "anan-city",
+     "url": "https://www.city.anan.tokushima.jp/docs/2025052200039/file_contents/02506_all.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -625,27 +703,38 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "F:8:16",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-16",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -738,6 +827,304 @@
     {
      "source": "tokushima-prefecture",
      "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/橘けんかだんじり祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040014,
+   "place": 362040012,
+   "name_ja": "古庄納涼祭（花火大会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-16",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040015,
+   "place": 362040013,
+   "name_ja": "楠根桜づつみ公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040016,
+   "place": 362040014,
+   "name_ja": "羽浦神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/羽浦神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040017,
+   "place": 362040015,
+   "name_ja": "佐田神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "WD:9:2:5:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-13",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/佐田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040018,
+   "place": 362040015,
+   "name_ja": "佐田神社 夏祭（ごさい）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭（ごさい）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-13",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/佐田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040019,
+   "place": 362040004,
+   "name_ja": "津峯神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:11:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-17",
+     "end": "2027-11-18",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津峯神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362040020,
+   "place": 362040004,
+   "name_ja": "津峯神社 春季大祭（太々神楽祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭（太々神楽祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:4:17:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津峯神社",
      "checked_on": "2026-12-25"
     }
    ]

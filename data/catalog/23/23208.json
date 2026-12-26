@@ -74,7 +74,7 @@
    "id": 232080001,
    "place": 232080001,
    "name_ja": "尾張津島天王祭",
-   "name_reading": null,
+   "name_reading": "おわりつしまてんのうまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -89,20 +89,26 @@
    "rule": "SATSUN:7:4",
    "every_years": 1,
    "basis": "past_dates",
-   "stability": "unstable",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-24",
      "end": "2027-07-25",
      "month": 7,
-     "state": "uncertain",
-     "alternative_start": "2027-07-31",
-     "alternative_end": "2027-08-01",
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-07-22",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-prefecture",
@@ -128,6 +134,11 @@
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/soshiki/bunkazai/yamahokoyatai.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾張津島天王祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -135,7 +146,7 @@
    "id": 232080002,
    "place": 232080002,
    "name_ja": "尾張津島秋まつり",
-   "name_reading": null,
+   "name_reading": "おわりつしまあきまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -178,6 +189,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/75/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾張津島秋まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -317,6 +333,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-03-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/開扉祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -408,6 +429,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1926/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232080008,
+   "place": 232080003,
+   "name_ja": "津島神社 夏越大祓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越大祓",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events?page=47",
      "checked_on": "2026-12-25"
     }
    ]

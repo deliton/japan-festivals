@@ -67,6 +67,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141050005,
+   "registry": null,
+   "name_ja": "若宮八幡宮",
+   "name_reading": null,
+   "name_en": "Wakamiya Hachiman‑gū",
+   "kind": "shrine",
+   "municipality": "14105",
+   "address_ja": null,
+   "town_ja": "大岡一丁目",
+   "town_en": "Ooka 1",
+   "lat": 35.42475,
+   "lon": 139.607306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q138840883"
+  },
+  {
+   "id": 141050006,
+   "registry": null,
+   "name_ja": "杉山神社",
+   "name_reading": "すぎやまじんじゃ",
+   "name_en": "Sugiyama Shrine",
+   "kind": "shrine",
+   "municipality": "14105",
+   "address_ja": null,
+   "town_ja": "宮元町三丁目",
+   "town_en": "Miyamotocho 3",
+   "lat": 35.430194,
+   "lon": 139.609806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q138841016"
+  },
+  {
+   "id": 141050007,
+   "registry": null,
+   "name_ja": "子之神社",
+   "name_reading": "ねのじんじゃ",
+   "name_en": "Neno Shrine",
+   "kind": "shrine",
+   "municipality": "14105",
+   "address_ja": null,
+   "town_ja": "蒔田町",
+   "town_en": "Maitacho",
+   "lat": 35.428417,
+   "lon": 139.614611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134892417"
   }
  ],
  "events": [
@@ -255,6 +306,129 @@
     {
      "source": "yokohama-tourism",
      "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_year.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141050005,
+   "place": 141050005,
+   "name_ja": "若宮八幡宮 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/若宮八幡宮_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141050006,
+   "place": 141050006,
+   "name_ja": "杉山神社 例祭（宮元町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（宮元町）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-03",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/杉山神社_(横浜市南区宮元町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141050007,
+   "place": 141050007,
+   "name_ja": "子之神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/子之神社_(横浜市南区)",
      "checked_on": "2026-12-25"
     }
    ]

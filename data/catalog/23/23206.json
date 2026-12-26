@@ -50,6 +50,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232060004,
+   "registry": null,
+   "name_ja": "落合公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23206",
+   "address_ja": null,
+   "town_ja": "東野町",
+   "town_en": "Higashinocho",
+   "lat": 35.271097,
+   "lon": 136.989753,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 232060005,
+   "registry": null,
+   "name_ja": "伊多波刀神社",
+   "name_reading": "いたはとじんじゃ",
+   "name_en": "Itahato Shrine",
+   "kind": "shrine",
+   "municipality": "23206",
+   "address_ja": null,
+   "town_ja": "上田楽町",
+   "town_en": "Kamitaragacho",
+   "lat": 35.276252,
+   "lon": 136.955157,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11379270"
+  },
+  {
+   "id": 232060006,
+   "registry": null,
+   "name_ja": "八幡社",
+   "name_reading": null,
+   "name_en": "Kashiwai Hachiman-sha",
+   "kind": "shrine",
+   "municipality": "23206",
+   "address_ja": null,
+   "town_ja": "柏井町二丁目",
+   "town_en": "Kashiwaicho 2",
+   "lat": 35.235593,
+   "lon": 136.959451,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65962628"
+  },
+  {
+   "id": 232060007,
+   "registry": null,
+   "name_ja": "松原神社 (春日井市)",
+   "name_reading": null,
+   "name_en": "Matsubara Shrine",
+   "kind": "shrine",
+   "municipality": "23206",
+   "address_ja": null,
+   "town_ja": "東山町",
+   "town_en": "Higashiyamacho",
+   "lat": 35.27667,
+   "lon": 136.98833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11529439"
+  },
+  {
+   "id": 232060008,
+   "registry": null,
+   "name_ja": "白山神社 (春日井市二子町)",
+   "name_reading": null,
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "23206",
+   "address_ja": null,
+   "town_ja": "二子町二丁目",
+   "town_en": "Futagocho 2",
+   "lat": 35.227267,
+   "lon": 136.936965,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11579597"
   }
  ],
  "events": [
@@ -177,6 +262,257 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232060004,
+   "place": 232060004,
+   "name_ja": "春日井市民納涼まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日井市民納涼まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasugai-city",
+     "url": "https://www.city.kasugai.lg.jp/_res/projects/default_project/_page_/001/037/249/20250609_6_nouryoumaturi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232060005,
+   "place": 232060005,
+   "name_ja": "伊多波刀神社 例祭（流鏑馬神事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（流鏑馬神事）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "MON:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊多波刀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232060006,
+   "place": 232060006,
+   "name_ja": "八幡社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡社_(春日井市柏井町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232060007,
+   "place": 232060006,
+   "name_ja": "八幡社 人形供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "人形供養祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:5:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-30",
+     "end": "2027-05-30",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡社_(春日井市柏井町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232060008,
+   "place": 232060007,
+   "name_ja": "松原神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松原神社_(春日井市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232060009,
+   "place": 232060008,
+   "name_ja": "白山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "MON:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山神社_(春日井市二子町)",
      "checked_on": "2026-12-25"
     }
    ]

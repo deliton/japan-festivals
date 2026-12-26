@@ -305,6 +305,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 234450019,
+   "registry": null,
+   "name_ja": "日間賀神社",
+   "name_reading": "ひまかじんじゃ",
+   "name_en": "Himaka Shrine",
+   "kind": "shrine",
+   "municipality": "23445",
+   "address_ja": null,
+   "town_ja": "大字日間賀島",
+   "town_en": null,
+   "lat": 34.706778,
+   "lon": 137.011556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97182245"
   }
  ],
  "events": [
@@ -711,7 +728,7 @@
    "id": 234450010,
    "place": 234450009,
    "name_ja": "豊浜鯛まつり",
-   "name_reading": null,
+   "name_reading": "とよはまたいまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -815,17 +832,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "sea_procession",
-   "rule": "M:7",
+   "rule": "SATSUN:7:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-10",
+     "end": "2027-07-11",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -841,6 +858,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "http://www.shinojima-aichi.com/event/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -861,17 +883,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "sea_procession",
-   "rule": "M:10",
+   "rule": "F:10:12:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -887,6 +909,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-10-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "http://www.shinojima-aichi.com/event/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1096,7 +1123,7 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:3:2",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -1122,6 +1149,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1086/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "http://www.shinojima-aichi.com/event/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1168,6 +1200,129 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234450020,
+   "place": 234450019,
+   "name_ja": "日間賀神社 甘酒祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "甘酒祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日間賀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234450021,
+   "place": 234450019,
+   "name_ja": "日間賀神社 屋形祭・タコ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "屋形祭・タコ祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日間賀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 234450022,
+   "place": 234450019,
+   "name_ja": "日間賀神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日間賀神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,32 @@
 [
  {
   "id": "36368-001",
+  "url": "https://ja.wikipedia.org/wiki/蛭子神社_(那賀町)",
+  "source": "wikipedia",
+  "events": [
+   363680018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/蛭子神社_(那賀町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36368-002",
+  "url": "https://ja.wikipedia.org/wiki/黒瀧寺",
+  "source": "wikipedia",
+  "events": [
+   363680019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/黒瀧寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36368-003",
   "url": "https://tokushima-kayaku.com/category2/entry7.html",
   "source": "tokushima-explosives",
   "events": [
@@ -16,7 +42,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-002",
+  "id": "36368-004",
   "url": "https://www.awanavi.jp/archives/event/1715",
   "source": "awa-navi",
   "events": [],
@@ -27,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-003",
+  "id": "36368-005",
   "url": "https://www.awanavi.jp/archives/event/1770",
   "source": "awa-navi",
   "events": [
@@ -40,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-004",
+  "id": "36368-006",
   "url": "https://www.awanavi.jp/archives/event/1809",
   "source": "awa-navi",
   "events": [
@@ -53,7 +79,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-005",
+  "id": "36368-007",
   "url": "https://www.awanavi.jp/archives/event/1866",
   "source": "awa-navi",
   "events": [
@@ -66,10 +92,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-006",
+  "id": "36368-008",
   "url": "https://www.awanavi.jp/archives/event/1886",
   "source": "awa-navi",
-  "events": [],
+  "events": [
+   363680007
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -77,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-007",
+  "id": "36368-009",
   "url": "https://www.awanavi.jp/archives/event/61429",
   "source": "awa-navi",
   "events": [
@@ -90,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-008",
+  "id": "36368-010",
   "url": "https://www.awanavi.jp/archives/event/61830",
   "source": "awa-navi",
   "events": [],
@@ -101,7 +129,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-009",
+  "id": "36368-011",
   "url": "https://www.awanavi.jp/archives/event/64041",
   "source": "awa-navi",
   "events": [
@@ -114,7 +142,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-010",
+  "id": "36368-012",
   "url": "https://www.awanavi.jp/archives/event/69997",
   "source": "awa-navi",
   "events": [
@@ -127,7 +155,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-011",
+  "id": "36368-013",
   "url": "https://www.awanavi.jp/event/page/18",
   "source": "awa-navi",
   "events": [],
@@ -138,7 +166,41 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-012",
+  "id": "36368-014",
+  "url": "https://www.skr.mlit.go.jp/nakagawa/event/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.skr.mlit.go.jp/nakagawa/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36368-015",
+  "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+  "source": "other",
+  "events": [
+   363680001,
+   363680002,
+   363680005,
+   363680006,
+   363680007,
+   363680010,
+   363680011,
+   363680013,
+   363680014,
+   363680015,
+   363680017
+  ],
+  "kind": "other",
+  "dates": "both",
+  "newest_year": 2025,
+  "index": "https://www.skr.mlit.go.jp/nakagawa/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36368-016",
   "url": "https://www.skr.mlit.go.jp/nakagawa/notice/pdf/r8/r80611nakagawaevent.pdf",
   "source": "other",
   "events": [
@@ -152,12 +214,40 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36368-013",
+  "id": "36368-017",
+  "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/naka237.pdf",
+  "source": "naka-town",
+  "events": [
+   363680014
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36368-018",
+  "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/play/3626.html",
+  "source": "naka-town",
+  "events": [
+   363680006
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/play/3626.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36368-019",
   "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/event/4694.html",
   "source": "naka-town",
   "events": [
+   363680007,
    363680009,
    363680012,
+   363680013,
    363680014,
    363680015
   ],

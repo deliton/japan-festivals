@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11216-002",
@@ -19,6 +19,19 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11216-003",
+  "url": "https://www.city.hanyu.lg.jp/docs/2020051100052/",
+  "source": "hanyu-city",
+  "events": [
+   112160002
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.city.hanyu.lg.jp/docs/2020051100052/",
+  "checked_on": "2026-12-26"
  }
 ]

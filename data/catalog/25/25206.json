@@ -84,6 +84,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 252060009,
+   "registry": null,
+   "name_ja": "旧東海道 草津宿一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 252060010,
+   "registry": null,
+   "name_ja": "小汐井神社",
+   "name_reading": "おしおいじんじゃ",
+   "name_en": "Oshioi Shrine",
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "大路一丁目",
+   "town_en": "Oji 1",
+   "lat": 35.019444,
+   "lon": 135.963889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11462224"
+  },
+  {
+   "id": 252060011,
+   "registry": null,
+   "name_ja": "小槻神社",
+   "name_reading": "おつきじんじゃ",
+   "name_en": "Otsuki Shrine",
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "青地町",
+   "town_en": "Aojicho",
+   "lat": 35.001051,
+   "lon": 135.977347,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11462132"
+  },
+  {
+   "id": 252060012,
+   "registry": null,
+   "name_ja": "立木神社",
+   "name_reading": "たちきじんじゃ",
+   "name_en": "Tachiki Shrine",
+   "kind": "shrine",
+   "municipality": "25206",
+   "address_ja": null,
+   "town_ja": "草津四丁目",
+   "town_en": "Kusatsu 4",
+   "lat": 35.013278,
+   "lon": 135.956139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q77807498"
   }
  ],
  "events": [
@@ -288,6 +356,201 @@
     {
      "source": "kusatsu-city",
      "url": "https://www.city.kusatsu.shiga.jp/bunka/rekishi/2021sanyare.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060008,
+   "place": 252060009,
+   "name_ja": "草津宿場まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-26",
+     "end": "2026-04-26",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-04-27",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-04-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kusatsu-city",
+     "url": "http://www.city.kusatsu.shiga.jp/citysales/odekakenavi/shokan20260214.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kusatsu-city",
+     "url": "http://www.city.kusatsu.shiga.jp/citysales/odekakenavi/syukubamatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kusatsu-city",
+     "url": "https://www.city.kusatsu.shiga.jp/kosodate/kyoiku/kyoiku/report/r7/kyoikusomu0509.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060009,
+   "place": 252060010,
+   "name_ja": "小汐井神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小汐井神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060011,
+   "place": 252060011,
+   "name_ja": "小槻神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小槻神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252060012,
+   "place": 252060012,
+   "name_ja": "立木神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/立木神社",
      "checked_on": "2026-12-25"
     }
    ]

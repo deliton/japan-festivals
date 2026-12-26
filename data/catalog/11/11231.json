@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112310003,
+   "registry": null,
+   "name_ja": "多気比売神社",
+   "name_reading": "たけひめじんじゃ",
+   "name_en": "Takehime Shrine",
+   "kind": "shrine",
+   "municipality": "11231",
+   "address_ja": null,
+   "town_ja": "大字篠津",
+   "town_en": null,
+   "lat": 36.032111,
+   "lon": 139.57028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65734340"
   }
  ],
  "events": [
@@ -48,7 +65,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,7 +73,53 @@
     {
      "source": "okegawa-city",
      "url": "https://www.city.okegawa.lg.jp/soshiki/kyoiku/rekishi/rekishi-bunka/15081.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/桶川祇園祭",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112310003,
+   "place": 112310003,
+   "name_ja": "多気比売神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多気比売神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

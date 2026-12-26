@@ -79,11 +79,11 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": 35.057611,
-   "lon": 137.531278,
-   "precision": "point",
-   "position_source": "wikidata",
-   "wikidata": "Q98972336"
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   },
   {
    "id": 235610008,
@@ -117,6 +117,57 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 235610010,
+   "registry": null,
+   "name_ja": "津島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23561",
+   "address_ja": null,
+   "town_ja": "三都橋",
+   "town_en": "Mitsuhashi",
+   "lat": 35.063828,
+   "lon": 137.515034,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 235610011,
+   "registry": null,
+   "name_ja": "津具八幡宮",
+   "name_reading": "つぐはちまんぐう",
+   "name_en": "Tsugu Hachimangu",
+   "kind": "shrine",
+   "municipality": "23561",
+   "address_ja": null,
+   "town_ja": "津具",
+   "town_en": "Tsugu",
+   "lat": 35.175889,
+   "lon": 137.622417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852410"
+  },
+  {
+   "id": 235610012,
+   "registry": null,
+   "name_ja": "白鳥神社",
+   "name_reading": "しらとりじんじゃ",
+   "name_en": "Shiratori Shrine",
+   "kind": "shrine",
+   "municipality": "23561",
+   "address_ja": null,
+   "town_ja": "田峯",
+   "town_en": "Damine",
+   "lat": 35.104392,
+   "lon": 137.48289,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -362,6 +413,52 @@
    ]
   },
   {
+   "id": 235610007,
+   "place": 235610010,
+   "name_ja": "参候祭",
+   "name_reading": "さんぞろまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SAT:11:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/参候祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 235610008,
    "place": 235610008,
    "name_ja": "津具ほたる祭り",
@@ -449,6 +546,88 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235610010,
+   "place": 235610012,
+   "name_ja": "田峯 白鳥神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白鳥神社_(設楽町田峯)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235610011,
+   "place": 235610011,
+   "name_ja": "津具八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/津具八幡宮",
      "checked_on": "2026-12-25"
     }
    ]

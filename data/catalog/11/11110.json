@@ -33,6 +33,142 @@
    "precision": "venue",
    "position_source": "wikidata",
    "wikidata": "Q28683332"
+  },
+  {
+   "id": 111100004,
+   "registry": null,
+   "name_ja": "岩槻城址公園 菖蒲池",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": "大字太田",
+   "town_en": null,
+   "lat": 35.959814,
+   "lon": 139.698751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 111100005,
+   "registry": null,
+   "name_ja": "岩槻城址公園 人形塚",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": "大字太田",
+   "town_en": null,
+   "lat": 35.959814,
+   "lon": 139.698751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 111100006,
+   "registry": null,
+   "name_ja": "釣上神明社",
+   "name_reading": "しんめいしゃ",
+   "name_en": "Shinmeisha",
+   "kind": "shrine",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": "大字釣上",
+   "town_en": null,
+   "lat": 35.896667,
+   "lon": 139.746389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q111280040"
+  },
+  {
+   "id": 111100008,
+   "registry": null,
+   "name_ja": "久伊豆神社",
+   "name_reading": "ひさいずじんじゃ",
+   "name_en": "Hisaizu Shrine",
+   "kind": "shrine",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": "宮町二丁目",
+   "town_en": "Miyacho 2",
+   "lat": 35.959611,
+   "lon": 139.702972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11368930"
+  },
+  {
+   "id": 111100009,
+   "registry": null,
+   "name_ja": "岩槻城址公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": "大字太田",
+   "town_en": null,
+   "lat": 35.959814,
+   "lon": 139.698751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 111100010,
+   "registry": null,
+   "name_ja": "慈恩寺",
+   "name_reading": null,
+   "name_en": "Jion-ji Temple (Saitama)",
+   "kind": "temple",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": "大字慈恩寺",
+   "town_en": null,
+   "lat": 35.979444,
+   "lon": 139.710778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11494996"
+  },
+  {
+   "id": 111100011,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": "あたごじんじゃ",
+   "name_en": "Atago Shrine",
+   "kind": "shrine",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.952087,
+   "lon": 139.696167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886757"
+  },
+  {
+   "id": 111100012,
+   "registry": null,
+   "name_ja": "岩槻駅周辺商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11110",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -65,7 +201,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -73,17 +209,17 @@
     {
      "source": "saitama-city-tourism",
      "url": "https://visitsaitamacity.jp/annual_event",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-city",
      "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-city",
      "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -116,7 +252,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -124,17 +260,401 @@
     {
      "source": "saitama-city-tourism",
      "url": "https://visitsaitamacity.jp/annual_event",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-city",
      "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-city",
      "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100003,
+   "place": 111100004,
+   "name_ja": "流しびな",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100004,
+   "place": 111100005,
+   "name_ja": "人形供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city-tourism",
+     "url": "https://visitsaitamacity.jp/annual_event",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100005,
+   "place": 111100006,
+   "name_ja": "岩槻の古式土俵入り（釣上地区）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/140/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100007,
+   "place": 111100008,
+   "name_ja": "岩槻久伊豆神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-19",
+     "end": "2027-04-19",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久伊豆神社_(さいたま市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100008,
+   "place": 111100008,
+   "name_ja": "岩槻久伊豆神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久伊豆神社_(さいたま市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100009,
+   "place": 111100009,
+   "name_ja": "岩槻城址公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100010,
+   "place": 111100010,
+   "name_ja": "玄奘祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100011,
+   "place": 111100011,
+   "name_ja": "人形のまち岩槻朝顔市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 111100012,
+   "place": 111100012,
+   "name_ja": "人形のまち岩槻 まちかど雛めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-city",
+     "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
     }
    ]
   }

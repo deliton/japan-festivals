@@ -52,6 +52,23 @@
    "wikidata": null
   },
   {
+   "id": 344310004,
+   "registry": null,
+   "name_ja": "恵美須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34431",
+   "address_ja": null,
+   "town_ja": "沖浦",
+   "town_en": "Okiura",
+   "lat": 34.215906,
+   "lon": 132.899463,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 344310005,
    "registry": null,
    "name_ja": "古社八幡神社",
@@ -64,6 +81,23 @@
    "town_en": "Higashino",
    "lat": 34.263558,
    "lon": 132.921579,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 344310007,
+   "registry": null,
+   "name_ja": "御串山八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34431",
+   "address_ja": null,
+   "town_ja": "明石",
+   "town_en": "Akashi",
+   "lat": 34.215049,
+   "lon": 132.865658,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -199,6 +233,57 @@
    ]
   },
   {
+   "id": 344310004,
+   "place": 344310004,
+   "name_ja": "恵美須神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osakikamijima-tourism",
+     "url": "https://osakikamijima-navi.jp/archives/tag/%e7%a7%8b%e7%a5%ad%e3%82%8a",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakikamijima-tourism",
+     "url": "https://osakikamijima-navi.jp/archives/category/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakikamijima-tourism",
+     "url": "https://osakikamijima-navi.jp/archives/1033",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 344310005,
    "place": 344310005,
    "name_ja": "古社八幡神社 秋祭り",
@@ -240,6 +325,57 @@
     {
      "source": "osakikamijima-tourism",
      "url": "https://osakikamijima-navi.jp/archives/tag/%e7%a7%8b%e7%a5%ad%e3%82%8a",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 344310007,
+   "place": 344310007,
+   "name_ja": "御串山八幡神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "osakikamijima-tourism",
+     "url": "https://osakikamijima-navi.jp/archives/tag/%e7%a7%8b%e7%a5%ad%e3%82%8a",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakikamijima-tourism",
+     "url": "https://osakikamijima-navi.jp/archives/category/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "osakikamijima-tourism",
+     "url": "https://osakikamijima-navi.jp/archives/315",
      "checked_on": "2026-12-25"
     }
    ]

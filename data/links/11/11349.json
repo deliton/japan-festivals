@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11349-002",
@@ -19,7 +19,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11349-003",
@@ -27,13 +27,14 @@
   "source": "saitama-prefecture",
   "events": [
    113490001,
+   113490002,
    113490003
   ],
   "kind": "other",
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11349-004",
@@ -44,6 +45,19 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11349-005",
+  "url": "https://www.town.tokigawa.lg.jp/info/1176",
+  "source": "tokigawa-town",
+  "events": [
+   113490002
+  ],
+  "kind": "city_culture",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.town.tokigawa.lg.jp/info/1176",
+  "checked_on": "2026-12-26"
  }
 ]

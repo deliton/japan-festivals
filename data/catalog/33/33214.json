@@ -628,6 +628,125 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332140045,
+   "registry": null,
+   "name_ja": "久世商店街周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "久世",
+   "town_en": "Kuse",
+   "lat": 35.091739,
+   "lon": 133.735383,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140046,
+   "registry": null,
+   "name_ja": "新町商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "勝山",
+   "town_en": "Katsuyama",
+   "lat": 35.087017,
+   "lon": 133.704618,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140047,
+   "registry": null,
+   "name_ja": "勝山町並み保存地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "勝山",
+   "town_en": "Katsuyama",
+   "lat": 35.087017,
+   "lon": 133.704618,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140048,
+   "registry": null,
+   "name_ja": "福田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "蒜山中福田",
+   "town_en": "Hiruzen Nakafukuda",
+   "lat": 35.30213,
+   "lon": 133.648838,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140049,
+   "registry": null,
+   "name_ja": "北房コスモス広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "上水田",
+   "town_en": "Kamimizuta",
+   "lat": 34.966032,
+   "lon": 133.649743,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140050,
+   "registry": null,
+   "name_ja": "美甘小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "美甘",
+   "town_en": "Mikamo",
+   "lat": 35.157154,
+   "lon": 133.616209,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332140051,
+   "registry": null,
+   "name_ja": "真庭市中和出張所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33214",
+   "address_ja": null,
+   "town_ja": "蒜山下和",
+   "town_en": "Hiruzen Shitao",
+   "lat": 35.246651,
+   "lon": 133.792059,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -827,6 +946,11 @@
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/14934",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/detail_12616.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1020,6 +1144,164 @@
    ]
   },
   {
+   "id": 332140009,
+   "place": 332140045,
+   "name_ja": "久世祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "F:10:25:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-26",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/detail_12698.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久世祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140010,
+   "place": 332140046,
+   "name_ja": "勝山喧嘩だんじり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "F:10:19:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/勝山喧嘩だんじり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140011,
+   "place": 332140047,
+   "name_ja": "勝山のお雛まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-03",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_5_1____0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/勝山のお雛まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332140012,
    "place": 332140011,
    "name_ja": "吉の念仏踊",
@@ -1163,17 +1445,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "S:2:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1189,6 +1471,11 @@
     {
      "source": "maniwa-tourism",
      "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北房ぶり市",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1235,6 +1522,63 @@
    ]
   },
   {
+   "id": 332140017,
+   "place": 332140048,
+   "name_ja": "大宮踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/detail_12616.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=spot-2&pk=3742",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332140018,
    "place": 332140017,
    "name_ja": "キャンドルファンタジーin湯原温泉",
@@ -1276,6 +1620,58 @@
    ]
   },
   {
+   "id": 332140020,
+   "place": 332140049,
+   "name_ja": "北房コスモスまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "maniwa-tourism",
+     "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_13_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 332140023,
    "place": 332140021,
    "name_ja": "湯原温泉 しし（ジビエ）祭り",
@@ -1293,15 +1689,15 @@
    "motif": "general",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-10",
+     "end": "2027-01-11",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1312,6 +1708,11 @@
     {
      "source": "maniwa-tourism",
      "url": "https://www.maniwa.or.jp/web/?c=event-1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_4_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2829,6 +3230,241 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140066,
+   "place": 332140050,
+   "name_ja": "美甘ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_11_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140067,
+   "place": 332140047,
+   "name_ja": "ふるさと勝山もみじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140068,
+   "place": 332140051,
+   "name_ja": "中和紅葉祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_10_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140069,
+   "place": 332140012,
+   "name_ja": "おやまの紅葉祭 in 木山寺",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332140070,
+   "place": 332140013,
+   "name_ja": "普門寺 桜と紅葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜と紅葉まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]

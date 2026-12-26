@@ -50,6 +50,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232040004,
+   "registry": null,
+   "name_ja": "深川神社",
+   "name_reading": "ふかがわじんじゃ",
+   "name_en": "Fukagawa Shrine",
+   "kind": "shrine",
+   "municipality": "23204",
+   "address_ja": null,
+   "town_ja": "深川町",
+   "town_en": "Fukagawacho",
+   "lat": 35.227941,
+   "lon": 137.102684,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11560019"
+  },
+  {
+   "id": 232040005,
+   "registry": null,
+   "name_ja": "妻神社",
+   "name_reading": "さいのかみしゃ",
+   "name_en": "Sanokamisha",
+   "kind": "shrine",
+   "municipality": "23204",
+   "address_ja": null,
+   "town_ja": "下半田川町",
+   "town_en": "Shimohadagawacho",
+   "lat": 35.289375,
+   "lon": 137.125425,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11447212"
   }
  ],
  "events": [
@@ -137,6 +171,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1190/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.seto-marutto.info/event-post/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%AE%E4%B8%BB%E3%81%AA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%A8%8B/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -156,17 +195,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "NW:9:29",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-25",
+     "end": "2027-09-26",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -182,6 +221,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1576/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/来る福招き猫まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.seto-marutto.info/event-post/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%AE%E4%B8%BB%E3%81%AA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%A8%8B/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -233,6 +282,175 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-09-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.seto-marutto.info/event-post/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%AE%E4%B8%BB%E3%81%AA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%A8%8B/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232040005,
+   "place": 232040004,
+   "name_ja": "深川神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/深川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232040006,
+   "place": 232040004,
+   "name_ja": "深川神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/深川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232040007,
+   "place": 232040005,
+   "name_ja": "妻神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/妻神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232040008,
+   "place": 232040003,
+   "name_ja": "陶のまち 瀬戸のお雛めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-30",
+     "end": "2027-03-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.seto-marutto.info/event-post/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%AE%E4%B8%BB%E3%81%AA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%A8%8B/",
      "checked_on": "2026-12-25"
     }
    ]

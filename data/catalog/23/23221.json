@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23221",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "富永",
+   "town_en": "Tominaga",
+   "lat": 34.918331,
+   "lon": 137.514023,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -141,17 +141,17 @@
    "registry": null,
    "name_ja": "鳳来寺 田楽堂",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Hōrai-ji Temple",
    "kind": "temple",
    "municipality": "23221",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "門谷",
+   "town_en": "Kadoya ",
+   "lat": 34.978739,
+   "lon": 137.586189,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11675275"
   },
   {
    "id": 232210011,
@@ -179,12 +179,12 @@
    "kind": "venue",
    "municipality": "23221",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "乗本",
+   "town_en": "Norimoto",
+   "lat": 34.917285,
+   "lon": 137.577137,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -276,6 +276,23 @@
    "id": 232210018,
    "registry": null,
    "name_ja": "鳳来寺山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23221",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232210022,
+   "registry": null,
+   "name_ja": "亀山城址・道の駅つくで手作り村",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
@@ -834,7 +851,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-15",
+     "state": "not_held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-prefecture",
@@ -844,6 +867,11 @@
     {
      "source": "shinshiro-city",
      "url": "https://www.city.shinshiro.lg.jp/kanko/minzokugeino/hiondori.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-08-01/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1146,6 +1174,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232210021,
+   "place": 232210022,
+   "name_ja": "作手古城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-05-25/",
      "checked_on": "2026-12-25"
     }
    ]

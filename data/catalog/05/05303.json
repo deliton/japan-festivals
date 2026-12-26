@@ -33,6 +33,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 53030006,
+   "registry": null,
+   "name_ja": "小坂中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05303",
+   "address_ja": null,
+   "town_ja": "小坂",
+   "town_en": "Kosaka",
+   "lat": 40.381163,
+   "lon": 140.750691,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 53030007,
+   "registry": null,
+   "name_ja": "川上公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05303",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -83,6 +117,68 @@
    ]
   },
   {
+   "id": 53030002,
+   "place": 53030006,
+   "name_ja": "小坂町アカシアまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/2123.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-06",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kosaka-town",
+     "url": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/2123.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 53030005,
    "place": 53030005,
    "name_ja": "濁川の虫送り",
@@ -119,6 +215,88 @@
     {
      "source": "kazuno-city",
      "url": "https://www.city.kazuno.lg.jp/material/files/group/23/kazunochiikibunkazaihozonkatuyouchiikikeikaku_Mainstory_JanuaryChange.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53030006,
+   "place": 53030007,
+   "name_ja": "川上太鼓と盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 53030007,
+   "place": 53030007,
+   "name_ja": "濁川の雪中田植え",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
      "checked_on": "2026-12-25"
     }
    ]

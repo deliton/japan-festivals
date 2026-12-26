@@ -18,6 +18,23 @@
    "wikidata": "Q705154"
   },
   {
+   "id": 303410002,
+   "registry": null,
+   "name_ja": "遍照寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "30341",
+   "address_ja": null,
+   "town_ja": "大字花園梁瀬",
+   "town_en": null,
+   "lat": 34.145192,
+   "lon": 135.516947,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 303410003,
    "registry": null,
    "name_ja": "下花園神社",
@@ -84,6 +101,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 303410007,
+   "registry": null,
+   "name_ja": "寶來山神社",
+   "name_reading": "ほうらいさんじんじゃ",
+   "name_en": "Hōraisan Shrine",
+   "kind": "shrine",
+   "municipality": "30341",
+   "address_ja": null,
+   "town_ja": "大字萩原",
+   "town_en": null,
+   "lat": 34.291667,
+   "lon": 135.468806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11457652"
+  },
+  {
+   "id": 303410008,
+   "registry": null,
+   "name_ja": "北辰妙見神社",
+   "name_reading": "ほくしんみょうけんじんじゃ",
+   "name_en": "Hokushin Myōken Shrine",
+   "kind": "shrine",
+   "municipality": "30341",
+   "address_ja": null,
+   "town_ja": "大字滝",
+   "town_en": null,
+   "lat": 34.327444,
+   "lon": 135.496944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852427"
+  },
+  {
+   "id": 303410009,
+   "registry": null,
+   "name_ja": "丹生酒殿神社",
+   "name_reading": "にうさかどのじんじゃ",
+   "name_en": "Niusakadono Shrine",
+   "kind": "shrine",
+   "municipality": "30341",
+   "address_ja": null,
+   "town_ja": "大字三谷",
+   "town_en": null,
+   "lat": 34.289222,
+   "lon": 135.52,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q79590006"
   }
  ],
  "events": [
@@ -323,6 +391,62 @@
    ]
   },
   {
+   "id": 303410006,
+   "place": 303410002,
+   "name_ja": "花園の御田舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 2,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsuragi-town",
+     "url": "https://www.town.katsuragi.wakayama.jp/teijyu/050/20150214161602.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.katsuragi-kanko.jp/2026/01/%E3%80%90%E8%8A%B1%E5%9C%92%E3%81%AE%E5%BE%A1%E7%94%B0%E8%88%9E%E3%80%91/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花園の御田舞",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 303410008,
    "place": 303410003,
    "name_ja": "下花園神社のたい松押し",
@@ -507,6 +631,170 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://www.pref.wakayama.lg.jp/prefg/130300/ivent08.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303410012,
+   "place": 303410007,
+   "name_ja": "寶來山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寶來山神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303410013,
+   "place": 303410008,
+   "name_ja": "北辰妙見神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-23",
+     "end": "2027-04-23",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北辰妙見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303410014,
+   "place": 303410009,
+   "name_ja": "丹生酒殿神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-21",
+     "end": "2027-10-21",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/丹生酒殿神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303410015,
+   "place": 303410009,
+   "name_ja": "三谷の笹踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/丹生酒殿神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,58 @@
 [
  {
   "id": "13212-001",
+  "url": "https://ja.wikipedia.org/wiki/ひの新選組まつり",
+  "source": "wikipedia",
+  "events": [
+   132120012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/ひの新選組まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-002",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(日野市百草)",
+  "source": "wikipedia",
+  "events": [
+   132120007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(日野市百草)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-003",
+  "url": "https://ja.wikipedia.org/wiki/大宮神社_(日野市)",
+  "source": "wikipedia",
+  "events": [
+   132120045
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大宮神社_(日野市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-004",
+  "url": "https://ja.wikipedia.org/wiki/日野宮神社",
+  "source": "wikipedia",
+  "events": [
+   132120046
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日野宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-005",
   "url": "https://shinsenhino.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E6%97%A5%E9%87%8E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A.php",
   "source": "hino-tourism",
   "events": [
@@ -19,7 +71,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-002",
+  "id": "13212-006",
+  "url": "https://shinsenhino.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E7%AC%AC29%E5%9B%9E%E3%80%8C%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A%E3%80%8D%E9%96%8B%E5%82%AC.php",
+  "source": "hino-tourism",
+  "events": [
+   132120012
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://shinsenhino.com/tag/%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-007",
+  "url": "https://shinsenhino.com/tag/%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A",
+  "source": "hino-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://shinsenhino.com/tag/%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-008",
   "url": "https://www.city.hino.lg.jp/kurashi/shiminkatsudo/1031074.html",
   "source": "hino-city",
   "events": [
@@ -57,7 +133,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-003",
+  "id": "13212-009",
   "url": "https://www.gotokyo.org/jp/spot/ev177/index.html",
   "source": "go-tokyo",
   "events": [
@@ -70,7 +146,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-004",
+  "id": "13212-010",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
   "events": [],
@@ -81,7 +157,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-005",
+  "id": "13212-011",
   "url": "https://www.takahatafudoson.or.jp/?page_id=9",
   "source": "takahata-fudo",
   "events": [
@@ -89,6 +165,7 @@
    132120009,
    132120010,
    132120011,
+   132120012,
    132120013,
    132120014,
    132120015,

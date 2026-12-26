@@ -205,6 +205,23 @@
    "wikidata": null
   },
   {
+   "id": 131050013,
+   "registry": null,
+   "name_ja": "巣鴨大鳥神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 131050014,
    "registry": null,
    "name_ja": "法真寺",
@@ -220,6 +237,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131050015,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": "すわじんじゃ",
+   "name_en": "Suwa Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "後楽二丁目",
+   "town_en": "Koraku 2",
+   "lat": 35.706861,
+   "lon": 139.745444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852590"
+  },
+  {
+   "id": 131050016,
+   "registry": null,
+   "name_ja": "出世稲荷神社",
+   "name_reading": "しゅっせいなりじんじゃ",
+   "name_en": "Shusse Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本郷一丁目",
+   "town_en": "Hongo 1",
+   "lat": 35.70674,
+   "lon": 139.754785,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852591"
+  },
+  {
+   "id": 131050017,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": "いなりじんじゃ",
+   "name_en": "Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "千石四丁目",
+   "town_en": "Sengoku 4",
+   "lat": 35.730088,
+   "lon": 139.740099,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852593"
+  },
+  {
+   "id": 131050018,
+   "registry": null,
+   "name_ja": "腰掛稲荷神社",
+   "name_reading": "こしかけいなりじんじゃ",
+   "name_en": "Koshikake Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "目白台三丁目",
+   "town_en": "Mejirodai 3",
+   "lat": 35.71903,
+   "lon": 139.724807,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852431"
+  },
+  {
+   "id": 131050019,
+   "registry": null,
+   "name_ja": "吹上稲荷神社",
+   "name_reading": "ふきあげいなりじんじゃ",
+   "name_en": "Fukiage Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "大塚五丁目",
+   "town_en": "Otsuka 5",
+   "lat": 35.722592,
+   "lon": 139.729231,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852430"
+  },
+  {
+   "id": 131050020,
+   "registry": null,
+   "name_ja": "金刀比羅宮東京分社",
+   "name_reading": null,
+   "name_en": "Kotohira-gū Tokyo Branch",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本郷一丁目",
+   "town_en": "Hongo 1",
+   "lat": 35.703763,
+   "lon": 139.755923,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65286546"
+  },
+  {
+   "id": 131050021,
+   "registry": null,
+   "name_ja": "簸川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "千石二丁目",
+   "town_en": "Sengoku 2",
+   "lat": 35.721944,
+   "lon": 139.740278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11603911"
+  },
+  {
+   "id": 131050022,
+   "registry": null,
+   "name_ja": "三河稲荷神社",
+   "name_reading": "みかわいなりじんじゃ",
+   "name_en": "Mikawa Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本郷二丁目",
+   "town_en": "Hongo 2",
+   "lat": 35.704778,
+   "lon": 139.759111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q38277566"
   }
  ],
  "events": [
@@ -434,6 +587,11 @@
     {
      "source": "bunkyo-tourism",
      "url": "https://b-kanko.jp/calendar",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/文京つつじまつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -890,6 +1048,52 @@
    ]
   },
   {
+   "id": 131050017,
+   "place": 131050013,
+   "name_ja": "巣鴨大鳥神社 酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "酉の市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bunkyo-tourism",
+     "url": "https://b-kanko.jp/calendar",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(文京区千石)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131050018,
    "place": 131050014,
    "name_ja": "法真寺 文京一葉忌",
@@ -926,6 +1130,416 @@
     {
      "source": "bunkyo-tourism",
      "url": "https://b-kanko.jp/calendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050019,
+   "place": 131050015,
+   "name_ja": "諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-17",
+     "end": "2027-09-17",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(文京区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050020,
+   "place": 131050016,
+   "name_ja": "出世稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/出世稲荷神社_(文京区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050021,
+   "place": 131050017,
+   "name_ja": "稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲荷神社_(文京区千石)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050022,
+   "place": 131050018,
+   "name_ja": "腰掛稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/腰掛稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050023,
+   "place": 131050019,
+   "name_ja": "吹上稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吹上稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050024,
+   "place": 131050020,
+   "name_ja": "金刀比羅宮東京分社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-20",
+     "end": "2027-05-20",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金刀比羅宮東京分社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050025,
+   "place": 131050020,
+   "name_ja": "金刀比羅宮東京分社 初十日祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初十日祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金刀比羅宮東京分社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050026,
+   "place": 131050020,
+   "name_ja": "金刀比羅宮東京分社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金刀比羅宮東京分社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050027,
+   "place": 131050021,
+   "name_ja": "簸川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-09",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/簸川神社_(文京区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050028,
+   "place": 131050022,
+   "name_ja": "三河稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-29",
+     "end": "2027-05-30",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三河稲荷神社",
      "checked_on": "2026-12-25"
     }
    ]

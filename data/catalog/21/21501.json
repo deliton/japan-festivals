@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 215010002,
+   "registry": null,
+   "name_ja": "坂祝神社",
+   "name_reading": "さかほぎじんじゃ",
+   "name_en": "Sakahogi Shrine",
+   "kind": "shrine",
+   "municipality": "21501",
+   "address_ja": null,
+   "town_ja": "酒倉",
+   "town_en": "Sakakura",
+   "lat": 35.438397,
+   "lon": 136.98787,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11425559"
+  }
+ ],
+ "events": [
+  {
+   "id": 215010002,
+   "place": 215010002,
+   "name_ja": "坂祝神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/坂祝神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

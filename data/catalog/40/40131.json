@@ -77,12 +77,12 @@
    "kind": "shrine",
    "municipality": "40131",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "香椎四丁目",
+   "town_en": "Kashii 4",
+   "lat": 33.654254,
+   "lon": 130.450344,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -94,7 +94,7 @@
    "kind": "shrine",
    "municipality": "40131",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字志賀島",
    "town_en": null,
    "lat": 33.667891,
    "lon": 130.313194,
@@ -117,6 +117,23 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 401310011,
+   "registry": null,
+   "name_ja": "綿津見神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "40131",
+   "address_ja": null,
+   "town_ja": "大字三苫",
+   "town_en": null,
+   "lat": 33.698146,
+   "lon": 130.413171,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -586,6 +603,52 @@
    ]
   },
   {
+   "id": 401310012,
+   "place": 401310006,
+   "name_ja": "志賀海神社 歩射祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "歩射祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "NS:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11303",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 401310013,
    "place": 401310006,
    "name_ja": "志賀海神社 山ほめ祭",
@@ -678,6 +741,98 @@
     {
      "source": "fukuoka-city-heritage",
      "url": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310017,
+   "place": 401310005,
+   "name_ja": "香椎宮 春季氏子大祭・神幸式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季氏子大祭・神幸式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:4",
+   "every_years": 2,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11732",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310018,
+   "place": 401310005,
+   "name_ja": "香椎宮 秋季氏子大祭・流鏑馬神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季氏子大祭・流鏑馬神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/11693",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kashii-gu",
+     "url": "https://kashiigu.com/shinji-gyoji/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -806,6 +961,211 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/june",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310023,
+   "place": 401310001,
+   "name_ja": "筥崎宮 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%A5%E5%B4%8E%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310024,
+   "place": 401310006,
+   "name_ja": "志賀海神社 国土祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "国土祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "MON:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E8%B3%80%E6%B5%B7%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310025,
+   "place": 401310006,
+   "name_ja": "志賀海神社 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:6:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E8%B3%80%E6%B5%B7%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310026,
+   "place": 401310006,
+   "name_ja": "志賀海神社 山誉漁猟祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "山誉漁猟祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E8%B3%80%E6%B5%B7%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401310027,
+   "place": 401310011,
+   "name_ja": "綿津見神社 風止め奉納相撲大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風止め奉納相撲大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:28",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-28",
+     "end": "2027-07-28",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-city",
+     "url": "http://www.city.fukuoka.lg.jp/higashiku/k-shinko/annai-oshirase/documents/P15_16_higashi_20260715_web.pdf",
      "checked_on": "2026-12-25"
     }
    ]

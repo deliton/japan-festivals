@@ -577,6 +577,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 132120036,
+   "registry": null,
+   "name_ja": "日野宿本陣",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.679949,
+   "lon": 139.399362,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132120037,
+   "registry": null,
+   "name_ja": "大宮神社",
+   "name_reading": null,
+   "name_en": "Omiya-jinja (Hino, Tokyo)",
+   "kind": "shrine",
+   "municipality": "13212",
+   "address_ja": null,
+   "town_ja": "落川",
+   "town_en": "Ochikawa",
+   "lat": 35.656269,
+   "lon": 139.431243,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142272608"
   }
  ],
  "events": [
@@ -842,17 +876,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:9",
+   "rule": "SATSUN:9:3",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-18",
+     "end": "2027-09-19",
      "month": 9,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -863,6 +897,11 @@
     {
      "source": "hino-tourism",
      "url": "https://shinsenhino.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E6%97%A5%E9%87%8E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(日野市百草)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1032,6 +1071,57 @@
     {
      "source": "takahata-fudo",
      "url": "https://www.takahatafudoson.or.jp/?page_id=9",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132120012,
+   "place": 132120036,
+   "name_ja": "ひの新選組まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "W:5:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takahata-fudo",
+     "url": "https://www.takahatafudoson.or.jp/?page_id=9",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hino-tourism",
+     "url": "https://shinsenhino.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E7%AC%AC29%E5%9B%9E%E3%80%8C%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A%E3%80%8D%E9%96%8B%E5%82%AC.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ひの新選組まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2604,6 +2694,88 @@
     {
      "source": "hino-city",
      "url": "https://www.city.hino.lg.jp/kurashi/shiminkatsudo/1031074.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132120045,
+   "place": 132120037,
+   "name_ja": "大宮神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大宮神社_(日野市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132120046,
+   "place": 132120026,
+   "name_ja": "日野宮神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日野宮神社",
      "checked_on": "2026-12-25"
     }
    ]

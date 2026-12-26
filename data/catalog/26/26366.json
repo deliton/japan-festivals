@@ -1,0 +1,137 @@
+{
+ "places": [
+  {
+   "id": 263660001,
+   "registry": null,
+   "name_ja": "祝園神社",
+   "name_reading": "ほうそのじんじゃ",
+   "name_en": "Hōsono Shrine",
+   "kind": "shrine",
+   "municipality": "26366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.768023,
+   "lon": 135.801568,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q19841356"
+  },
+  {
+   "id": 263660002,
+   "registry": null,
+   "name_ja": "東畑神社",
+   "name_reading": "ひがしばたじんじゃ",
+   "name_en": "Higashibata Shrine",
+   "kind": "shrine",
+   "municipality": "26366",
+   "address_ja": null,
+   "town_ja": "大字東畑",
+   "town_en": null,
+   "lat": 34.753903,
+   "lon": 135.741689,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120080"
+  }
+ ],
+ "events": [
+  {
+   "id": 263660001,
+   "place": 263660001,
+   "name_ja": "いごもり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-19",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1621",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "seika-town",
+     "url": "https://www.town.seika.kyoto.jp/kakuka/shogai/1/kannkoubunnka/2/3713.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 263660002,
+   "place": 263660002,
+   "name_ja": "東畑神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東畑神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

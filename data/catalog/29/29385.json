@@ -50,6 +50,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 293850004,
+   "registry": null,
+   "name_ja": "屏風岩公苑",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29385",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -69,17 +86,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "F:8:14:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -95,6 +112,11 @@
     {
      "source": "soni-tourism",
      "url": "https://sonimura.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -141,6 +163,11 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/2025-10gatu-ibento-matome/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/25086/guide.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -197,6 +224,52 @@
     {
      "source": "nara-prefecture",
      "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293850005,
+   "place": 293850004,
+   "name_ja": "屏風岩公苑 桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soni-tourism",
+     "url": "https://sonimura.com/event/",
      "checked_on": "2026-12-25"
     }
    ]

@@ -33,6 +33,91 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 342090005,
+   "registry": null,
+   "name_ja": "須佐神社",
+   "name_reading": "すさじんじゃ",
+   "name_en": "Susa-jinja (Miyoshi, Hiroshima)",
+   "kind": "shrine",
+   "municipality": "34209",
+   "address_ja": null,
+   "town_ja": "甲奴町小童",
+   "town_en": "Konucho Hichi",
+   "lat": 34.687872,
+   "lon": 133.070783,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142888793"
+  },
+  {
+   "id": 342090006,
+   "registry": null,
+   "name_ja": "太歳神社",
+   "name_reading": "ださいじんじゃ",
+   "name_en": "Dasai Shrine",
+   "kind": "shrine",
+   "municipality": "34209",
+   "address_ja": null,
+   "town_ja": "三次町",
+   "town_en": "Miyoshimachi",
+   "lat": 34.818778,
+   "lon": 132.844611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11444041"
+  },
+  {
+   "id": 342090007,
+   "registry": null,
+   "name_ja": "和知八幡神社",
+   "name_reading": "わちはちまんじんじゃ",
+   "name_en": "Wachi Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "34209",
+   "address_ja": null,
+   "town_ja": "和知町",
+   "town_en": "Wachimachi",
+   "lat": 34.80525,
+   "lon": 132.931611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11418170"
+  },
+  {
+   "id": 342090008,
+   "registry": null,
+   "name_ja": "若宮八幡神社",
+   "name_reading": null,
+   "name_en": "Wakamiya Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "34209",
+   "address_ja": null,
+   "town_ja": "十日市南四丁目",
+   "town_en": "Tokaichi Minami 4",
+   "lat": 34.800556,
+   "lon": 132.857833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616259"
+  },
+  {
+   "id": 342090009,
+   "registry": null,
+   "name_ja": "知波夜比古神社",
+   "name_reading": "ちはやひこじんじゃ",
+   "name_en": "Chihayahiko Shrine",
+   "kind": "shrine",
+   "municipality": "34209",
+   "address_ja": null,
+   "town_ja": "高杉町",
+   "town_en": "Takasugimachi",
+   "lat": 34.777272,
+   "lon": 132.899217,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153277"
   }
  ],
  "events": [
@@ -119,6 +204,252 @@
     {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090005,
+   "place": 342090005,
+   "name_ja": "小童の祇園祭（須佐神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "WD:7:3:6:0:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%BD%90%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E6%AC%A1%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090006,
+   "place": 342090006,
+   "name_ja": "太歳神社 輪くぐり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "輪くぐり祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E6%AD%B3%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090007,
+   "place": 342090006,
+   "name_ja": "太歳神社 渡御祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "渡御祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E6%AD%B3%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090008,
+   "place": 342090007,
+   "name_ja": "和知八幡神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%9F%A5%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090009,
+   "place": 342090008,
+   "name_ja": "若宮八幡神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E6%AC%A1%E5%B8%82%E5%8D%81%E6%97%A5%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342090010,
+   "place": 342090009,
+   "name_ja": "知波夜比古神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-02",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E6%B3%A2%E5%A4%9C%E6%AF%94%E5%8F%A4%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

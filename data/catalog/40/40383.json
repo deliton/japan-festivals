@@ -35,17 +35,17 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -56,6 +56,11 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
      "checked_on": "2026-12-25"
     }
    ]

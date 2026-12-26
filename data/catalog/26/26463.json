@@ -33,6 +33,91 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 264630007,
+   "registry": null,
+   "name_ja": "上山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26463",
+   "address_ja": null,
+   "town_ja": "字菅野",
+   "town_en": null,
+   "lat": 35.699989,
+   "lon": 135.224654,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 264630008,
+   "registry": null,
+   "name_ja": "阿字野神社",
+   "name_reading": "あじやじんじゃ",
+   "name_en": "Ajiya Shrine",
+   "kind": "shrine",
+   "municipality": "26463",
+   "address_ja": null,
+   "town_ja": "字亀島",
+   "town_en": null,
+   "lat": 35.668333,
+   "lon": 135.291944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11657371"
+  },
+  {
+   "id": 264630009,
+   "registry": null,
+   "name_ja": "浦嶋神社",
+   "name_reading": "うらしまじんじゃ",
+   "name_en": "Urashima Shrine",
+   "kind": "shrine",
+   "municipality": "26463",
+   "address_ja": null,
+   "town_ja": "字本庄浜",
+   "town_en": null,
+   "lat": 35.728889,
+   "lon": 135.257806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11558239"
+  },
+  {
+   "id": 264630010,
+   "registry": null,
+   "name_ja": "新井崎神社",
+   "name_reading": "にいざきじんじゃ",
+   "name_en": "Niizaki Shrine",
+   "kind": "shrine",
+   "municipality": "26463",
+   "address_ja": null,
+   "town_ja": "字新井",
+   "town_en": null,
+   "lat": 35.694722,
+   "lon": 135.3075,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11501172"
+  },
+  {
+   "id": 264630011,
+   "registry": null,
+   "name_ja": "青島 蛭子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26463",
+   "address_ja": null,
+   "town_ja": "字亀島",
+   "town_en": null,
+   "lat": 35.671151,
+   "lon": 135.297469,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -73,6 +158,52 @@
     {
      "source": "kyoto-tourism-federation",
      "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264630002,
+   "place": 264630007,
+   "name_ja": "菅野の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1538",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-education-board",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
      "checked_on": "2026-12-25"
     }
    ]
@@ -119,6 +250,221 @@
     {
      "source": "kyoto-education-board",
      "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊根祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264630007,
+   "place": 264630008,
+   "name_ja": "阿字野神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿字野神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264630008,
+   "place": 264630009,
+   "name_ja": "延年祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:3:17",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-17",
+     "end": "2027-03-17",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1579",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浦嶋神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264630009,
+   "place": 264630009,
+   "name_ja": "例大祭（本庄祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:6:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浦嶋神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264630010,
+   "place": 264630010,
+   "name_ja": "新井崎神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/新井崎神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264630011,
+   "place": 264630011,
+   "name_ja": "おべっさん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "F:8:19:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-19",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/おべっさん",
      "checked_on": "2026-12-25"
     }
    ]

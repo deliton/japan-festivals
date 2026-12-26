@@ -84,6 +84,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212110006,
+   "registry": null,
+   "name_ja": "古井神社",
+   "name_reading": "こびじんじゃ",
+   "name_en": "Kobi Shrine",
+   "kind": "shrine",
+   "municipality": "21211",
+   "address_ja": null,
+   "town_ja": "中富町二丁目",
+   "town_en": "Nakatomicho 2",
+   "lat": 35.445751,
+   "lon": 137.030533,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496752"
+  },
+  {
+   "id": 212110007,
+   "registry": null,
+   "name_ja": "中山神社",
+   "name_reading": "なかやまじんじゃ",
+   "name_en": "Nakayama Shrine",
+   "kind": "shrine",
+   "municipality": "21211",
+   "address_ja": null,
+   "town_ja": "下米田町信友",
+   "town_en": "Shimoyonedacho Nobutomo",
+   "lat": 35.467361,
+   "lon": 137.08575,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11364249"
+  },
+  {
+   "id": 212110008,
+   "registry": null,
+   "name_ja": "縣主神社",
+   "name_reading": null,
+   "name_en": "Agatanushi Shrine (Minokamo)",
+   "kind": "shrine",
+   "municipality": "21211",
+   "address_ja": null,
+   "town_ja": "西町七丁目",
+   "town_en": "Nishimachi 7",
+   "lat": 35.452415,
+   "lon": 137.000264,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11608132"
+  },
+  {
+   "id": 212110009,
+   "registry": null,
+   "name_ja": "万尺寺",
+   "name_reading": "まんしゃくじ",
+   "name_en": "Manshaku-ji Temple",
+   "kind": "temple",
+   "municipality": "21211",
+   "address_ja": null,
+   "town_ja": "太田本町二丁目",
+   "town_en": "Otahommachi 2",
+   "lat": 35.440361,
+   "lon": 137.016944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q29407948"
   }
  ],
  "events": [
@@ -269,12 +337,99 @@
    "motif": "general",
    "rule": "SATSUN:4:1",
    "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_6765.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_5_2__35__0__.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212110006,
+   "place": 212110006,
+   "name_ja": "古井神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-04-03",
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/古井神社_(美濃加茂市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212110007,
+   "place": 212110007,
+   "name_ja": "中山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
      "end": "2027-04-04",
      "month": 4,
      "state": "uncertain",
@@ -286,8 +441,90 @@
    "past": [],
    "sources": [
     {
-     "source": "gifu-tourism",
-     "url": "https://www.kankou-gifu.jp/event/detail_6765.html",
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/中山神社_(美濃加茂市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212110008,
+   "place": 212110008,
+   "name_ja": "縣主神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/縣主神社_(美濃加茂市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212110009,
+   "place": 212110009,
+   "name_ja": "万尺寺 九万九千日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "九万九千日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/万尺寺",
      "checked_on": "2026-12-25"
     }
    ]

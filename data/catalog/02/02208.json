@@ -60,12 +60,12 @@
    "kind": "shrine",
    "municipality": "02208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "脇野沢",
+   "town_en": "Wakinosawa Akasaka",
+   "lat": 41.176862,
+   "lon": 140.824708,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -168,6 +168,125 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22080012,
+   "registry": null,
+   "name_ja": "大畑町さくらロード",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": "大畑町",
+   "town_en": "Ohatamachi",
+   "lat": 41.37146,
+   "lon": 141.039145,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22080013,
+   "registry": null,
+   "name_ja": "川内体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22080014,
+   "registry": null,
+   "name_ja": "しもきた克雪ドーム周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22080015,
+   "registry": null,
+   "name_ja": "薬研温泉 カフェkadar周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": "大畑町",
+   "town_en": "Ohatamachi",
+   "lat": 41.37146,
+   "lon": 141.039145,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22080016,
+   "registry": null,
+   "name_ja": "田名部地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 41.295559,
+   "lon": 141.215603,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22080017,
+   "registry": null,
+   "name_ja": "早掛沼公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22080018,
+   "registry": null,
+   "name_ja": "脇野沢漁港 荷捌場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02208",
+   "address_ja": null,
+   "town_ja": "脇野沢",
+   "town_en": "Wakinosawa Akasaka",
+   "lat": 41.176862,
+   "lon": 140.824708,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -287,6 +406,68 @@
    ]
   },
   {
+   "id": 22080003,
+   "place": 22080014,
+   "name_ja": "むつ市花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-09",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8595.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 22080004,
    "place": 22080004,
    "name_ja": "大畑ふるさと祭り",
@@ -302,23 +483,28 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:8",
+   "rule": "F:8:15",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-15",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-15",
@@ -340,6 +526,73 @@
      "source": "aomori-prefecture",
      "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22080005,
+   "place": 22080015,
+   "name_ja": "codama紅葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-26",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9540.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -359,23 +612,28 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "danjiri",
-   "rule": "M:8",
+   "rule": "F:8:15:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-15",
+     "end": "2027-08-17",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-15",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-15",
@@ -391,6 +649,83 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/脇野沢八幡宮例大祭",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22080007,
+   "place": 22080016,
+   "name_ja": "おしまこ流し踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:18",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-18",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-18",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_3368.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/田名部まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -449,6 +784,11 @@
      "source": "shimokita-tourism",
      "url": "https://simokita.org/sight/calen/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大畑祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -503,6 +843,11 @@
      "checked_on": "2026-12-25"
     },
     {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/川内八幡宮例大祭",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "aomori-prefecture",
      "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
      "checked_on": "2026-12-25"
@@ -525,10 +870,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "lantern",
-   "rule": "M:8",
+   "rule": "WD:8:1:4:0:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -542,16 +887,21 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-01",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-08-08",
@@ -577,6 +927,16 @@
     {
      "source": "mutsu-city",
      "url": "https://www.city.mutsu.lg.jp/bunka/information/kankou-oominatonebuta.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大湊ネブタ",
      "checked_on": "2026-12-25"
     }
    ]
@@ -738,6 +1098,104 @@
    ]
   },
   {
+   "id": 22080014,
+   "place": 22080012,
+   "name_ja": "かさまい大畑桜ロードさくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22080015,
+   "place": 22080013,
+   "name_ja": "かわうちうまいもんまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 22080016,
    "place": 22080009,
    "name_ja": "恐山秋詣り",
@@ -755,15 +1213,72 @@
    "motif": "general",
    "rule": "SD:-2:0",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-09",
      "end": "2027-10-11",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "shimokita-tourism",
+     "url": "https://simokita.org/sight/calen/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shimokita-tourism",
+     "url": "https://simokita.org/sight/osore/taisai.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22080017,
+   "place": 22080017,
+   "name_ja": "むつ桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -777,8 +1292,55 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "shimokita-tourism",
-     "url": "https://simokita.org/sight/osore/taisai.php",
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/topics/detail_4.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22080018,
+   "place": 22080018,
+   "name_ja": "わきのさわ朝市 冬の鱈まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-01-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
      "checked_on": "2026-12-25"
     }
    ]

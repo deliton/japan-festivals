@@ -5,16 +5,67 @@
    "registry": null,
    "name_ja": "国営昭和記念公園",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Shōwa Memorial Park",
    "kind": "venue",
    "municipality": "13202",
    "address_ja": null,
    "town_ja": "緑町",
    "town_en": "Midoricho",
-   "lat": 35.707447,
-   "lon": 139.40441,
-   "precision": "town",
-   "position_source": "geolonia",
+   "lat": 35.707417,
+   "lon": 139.394306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3915473"
+  },
+  {
+   "id": 132020002,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": "すわじんじゃ",
+   "name_en": "Suwa Shrine, Tachikawa",
+   "kind": "shrine",
+   "municipality": "13202",
+   "address_ja": null,
+   "town_ja": "柴崎町一丁目",
+   "town_en": "Shibasakicho 1",
+   "lat": 35.695389,
+   "lon": 139.406111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q63788026"
+  },
+  {
+   "id": 132020003,
+   "registry": null,
+   "name_ja": "阿豆佐味天神社",
+   "name_reading": "あずさみてんじんしゃ",
+   "name_en": "Azusami Tenjinsha",
+   "kind": "shrine",
+   "municipality": "13202",
+   "address_ja": null,
+   "town_ja": "砂川町四丁目",
+   "town_en": "Sunagawacho 4",
+   "lat": 35.724144,
+   "lon": 139.403015,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q77267791"
+  },
+  {
+   "id": 132020004,
+   "registry": null,
+   "name_ja": "立川駅北口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
    "wikidata": null
   }
  ],
@@ -35,26 +86,26 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": "M:7",
+   "rule": "SAT:7:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-24",
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
     {
-     "year": 2026,
-     "day": "2026-07-26",
+     "year": 2025,
+     "day": "2025-07-26",
      "state": "held"
     }
    ],
@@ -67,6 +118,257 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/story/guide/fireworks-guide/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/立川まつり国営昭和記念公園花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132020002,
+   "place": 132020002,
+   "name_ja": "諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(立川市柴崎町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132020003,
+   "place": 132020002,
+   "name_ja": "諏訪神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(立川市柴崎町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132020004,
+   "place": 132020002,
+   "name_ja": "諏訪神社 どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(立川市柴崎町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132020005,
+   "place": 132020003,
+   "name_ja": "阿豆佐味天神社例大祭・秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭・秋祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿豆佐味天神社_(立川市砂川町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132020006,
+   "place": 132020003,
+   "name_ja": "阿豆佐味天神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿豆佐味天神社_(立川市砂川町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132020007,
+   "place": 132020004,
+   "name_ja": "立川よいと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/立川よいと祭り",
      "checked_on": "2026-12-25"
     }
    ]

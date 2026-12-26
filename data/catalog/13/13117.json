@@ -169,9 +169,145 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131170012,
+   "registry": null,
+   "name_ja": "赤羽一番街商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131170013,
+   "registry": null,
+   "name_ja": "荒川河川敷（赤羽岩淵水門周辺）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131170014,
+   "registry": null,
+   "name_ja": "飛鳥山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": "王子一丁目",
+   "town_en": "Oji 1",
+   "lat": 35.753074,
+   "lon": 139.739198,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131170015,
+   "registry": null,
+   "name_ja": "瀧野川八幡神社",
+   "name_reading": "たきのがわはちまんじんじゃ",
+   "name_en": "Takinogawahachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": "滝野川五丁目",
+   "town_en": "Takinogawa 5",
+   "lat": 35.748417,
+   "lon": 139.726472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q95742860"
+  },
+  {
+   "id": 131170016,
+   "registry": null,
+   "name_ja": "真光寺",
+   "name_reading": null,
+   "name_en": "Shinkō-ji Temple",
+   "kind": "temple",
+   "municipality": "13117",
+   "address_ja": null,
+   "town_ja": "中十条三丁目",
+   "town_en": "Nakajujo 3",
+   "lat": 35.763222,
+   "lon": 139.726444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106836891"
   }
  ],
  "events": [
+  {
+   "id": 131170001,
+   "place": 131170012,
+   "name_ja": "赤羽馬鹿祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:4:-1:6:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event/535-2-6-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/赤羽馬鹿祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 131170002,
    "place": 131170002,
@@ -384,6 +520,11 @@
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event/535-2-4/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/王子神社の田楽",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -429,6 +570,52 @@
    ]
   },
   {
+   "id": 131170008,
+   "place": 131170013,
+   "name_ja": "北区花火会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北区花火会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131170009,
    "place": 131170008,
    "name_ja": "香取神社例大祭",
@@ -465,6 +652,52 @@
     {
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131170010,
+   "place": 131170009,
+   "name_ja": "七社神社大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/七社神社_(東京都北区)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -608,6 +841,52 @@
    ]
   },
   {
+   "id": 131170014,
+   "place": 131170010,
+   "name_ja": "王子稲荷神社 凧市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "凧市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event/593-2/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131170016,
    "place": 131170007,
    "name_ja": "熊野神社 白酒祭（オビシャ行事）",
@@ -654,6 +933,62 @@
    ]
   },
   {
+   "id": 131170018,
+   "place": 131170014,
+   "name_ja": "ふるさと北区 区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kita-tourism",
+     "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kita-city",
+     "url": "https://www.city.kita.lg.jp/living/community/1018228/1018632.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131170019,
    "place": 131170011,
    "name_ja": "浮間さくら草祭り",
@@ -690,6 +1025,88 @@
     {
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131170020,
+   "place": 131170015,
+   "name_ja": "瀧野川八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/瀧野川八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131170021,
+   "place": 131170016,
+   "name_ja": "真光寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/真光寺_(東京都北区)",
      "checked_on": "2026-12-25"
     }
    ]

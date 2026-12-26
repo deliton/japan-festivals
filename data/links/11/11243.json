@@ -1,6 +1,36 @@
 [
  {
   "id": "11243-001",
+  "url": "https://ja.wikipedia.org/wiki/芳川神社",
+  "source": "wikipedia",
+  "events": [
+   112430005,
+   112430006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/芳川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11243-002",
+  "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,27121,166,833,html",
+  "source": "yoshikawa-city",
+  "events": [
+   112430001,
+   112430002,
+   112430003,
+   112430004
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,27121,166,833,html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11243-003",
   "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,99861,226,845,html",
   "source": "yoshikawa-city",
   "events": [
@@ -10,10 +40,10 @@
   "dates": "both",
   "newest_year": 2026,
   "index": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,99861,226,845,html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11243-002",
+  "id": "11243-004",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -21,10 +51,26 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11243-005",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [
+   112430001,
+   112430002,
+   112430003,
+   112430004
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11243-003",
+  "id": "11243-006",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -32,6 +78,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

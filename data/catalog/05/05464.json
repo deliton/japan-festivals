@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 54640002,
+   "registry": null,
+   "name_ja": "永伝寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "05464",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 54640002,
+   "place": 54640002,
+   "name_ja": "永伝寺 梵天奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梵天奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

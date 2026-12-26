@@ -1,6 +1,32 @@
 [
  {
   "id": "13364-001",
+  "url": "https://ja.wikipedia.org/wiki/物忌奈命神社",
+  "source": "wikipedia",
+  "events": [
+   133640004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/物忌奈命神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13364-002",
+  "url": "https://ja.wikipedia.org/wiki/神津島のかつお釣り行事",
+  "source": "wikipedia",
+  "events": [
+   133640001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神津島のかつお釣り行事",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13364-003",
   "url": "https://www.syougai.metro.tokyo.lg.jp/image/tbunka10901.pdf",
   "source": "other",
   "events": [
@@ -13,14 +39,35 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13364-002",
+  "id": "13364-004",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
-  "events": [],
+  "events": [
+   133640002,
+   133640004
+  ],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://www.tokyo-islands.com/calendar/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13364-005",
+  "url": "https://www.vill.kouzushima.tokyo.jp/event/",
+  "source": "kozushima-village",
+  "events": [
+   133640002,
+   133640004,
+   133640006,
+   133640007,
+   133640008,
+   133640009
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.vill.kouzushima.tokyo.jp/event/",
   "checked_on": "2026-12-25"
  }
 ]

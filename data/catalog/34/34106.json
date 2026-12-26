@@ -37,8 +37,8 @@
    "motif": "fire",
    "rule": "M:5",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
@@ -56,6 +56,11 @@
     {
      "source": "other",
      "url": "https://kabe-lmo.com/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E5%8F%AF%E9%83%A8%E5%A4%A7%E6%96%87%E5%AD%97%E3%81%BE%E3%81%A4%E3%82%8A%E3%80%80%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E2%91%A0/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -6,6 +6,7 @@
   "events": [
    404480001,
    404480002,
+   404480005,
    404480006
   ],
   "kind": "tourism_association",
@@ -42,6 +43,19 @@
  },
  {
   "id": "40448-004",
+  "url": "https://www.crossroadfukuoka.jp/event/14107",
+  "source": "crossroad-fukuoka",
+  "events": [
+   404480005
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.crossroadfukuoka.jp/event/14107",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40448-005",
   "url": "https://www.crossroadfukuoka.jp/feature/may",
   "source": "crossroad-fukuoka",
   "events": [
@@ -54,7 +68,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40448-005",
+  "id": "40448-006",
   "url": "https://www.crossroadfukuoka.jp/feature/october",
   "source": "crossroad-fukuoka",
   "events": [
@@ -67,7 +81,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40448-006",
+  "id": "40448-007",
   "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=84",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -78,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40448-007",
+  "id": "40448-008",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -89,7 +103,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40448-008",
+  "id": "40448-009",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
   "source": "fukuoka-bunkazai",
   "events": [],

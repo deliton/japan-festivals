@@ -29,11 +29,14 @@
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
+   52070001,
    52070002,
    52070003,
    52070006,
+   52070007,
    52070008,
-   52070009
+   52070009,
+   52070010
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -43,6 +46,32 @@
  },
  {
   "id": "05207-004",
+  "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "source": "wikipedia",
+  "events": [
+   52070013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05207-005",
+  "url": "https://www.akitayuzawa.jp/event-sp-03.html",
+  "source": "other",
+  "events": [
+   52070001
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.akitayuzawa.jp/event-sp-03.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05207-006",
   "url": "https://www.akitayuzawa.jp/event-top.html",
   "source": "other",
   "events": [],
@@ -53,7 +82,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-005",
+  "id": "05207-007",
   "url": "https://www.city-yuzawa.jp/site/yuzawatrip/4836.html",
   "source": "other",
   "events": [
@@ -66,7 +95,21 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-006",
+  "id": "05207-008",
+  "url": "https://www.city-yuzawa.jp/site/yuzawatrip/4956.html",
+  "source": "other",
+  "events": [
+   52070007,
+   52070010
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city-yuzawa.jp/site/yuzawatrip/4956.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05207-009",
   "url": "https://www.city-yuzawa.jp/site/yuzawatrip/686.html",
   "source": "other",
   "events": [
@@ -79,7 +122,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-007",
+  "id": "05207-010",
   "url": "https://www.city-yuzawa.jp/site/yuzawatrip/687.html",
   "source": "other",
   "events": [
@@ -92,7 +135,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-008",
+  "id": "05207-011",
+  "url": "https://www.city-yuzawa.jp/site/yuzawatrip/689.html",
+  "source": "other",
+  "events": [
+   52070001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city-yuzawa.jp/site/yuzawatrip/689.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05207-012",
   "url": "https://www.city-yuzawa.jp/site/yuzawatrip/690.html",
   "source": "other",
   "events": [
@@ -105,7 +161,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-009",
+  "id": "05207-013",
   "url": "https://www.city-yuzawa.jp/site/yuzawatrip/index-2.html",
   "source": "other",
   "events": [],
@@ -116,7 +172,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-010",
+  "id": "05207-014",
   "url": "https://www.city-yuzawa.jp/site/yuzawatrip/list16-38.html",
   "source": "other",
   "events": [],
@@ -127,7 +183,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05207-011",
+  "id": "05207-015",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [],

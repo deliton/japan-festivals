@@ -16,6 +16,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 113830003,
+   "registry": null,
+   "name_ja": "金鑚神社",
+   "name_reading": "かなさなじんじゃ",
+   "name_en": "Kanasana Shrine",
+   "kind": "shrine",
+   "municipality": "11383",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.180418,
+   "lon": 139.072917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11647974"
+  },
+  {
+   "id": 113830004,
+   "registry": null,
+   "name_ja": "阿保神社",
+   "name_reading": "あぼじんじゃ",
+   "name_en": "Abo Shrine",
+   "kind": "shrine",
+   "municipality": "11383",
+   "address_ja": null,
+   "town_ja": "大字元阿保",
+   "town_en": null,
+   "lat": 36.226449,
+   "lon": 139.100267,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85884328"
+  },
+  {
+   "id": 113830005,
+   "registry": null,
+   "name_ja": "今城青坂稲実池上神社",
+   "name_reading": "いまきあおやさかいなみいけがみじんじゃ",
+   "name_en": "Imaki-Aosaka-Inami-Ikegami Shrine",
+   "kind": "shrine",
+   "municipality": "11383",
+   "address_ja": null,
+   "town_ja": "大字関口",
+   "town_en": null,
+   "lat": 36.2215,
+   "lon": 139.099806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q72728268"
+  },
+  {
+   "id": 113830006,
+   "registry": null,
+   "name_ja": "元森神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11383",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -48,7 +116,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,7 +124,253 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113830003,
+   "place": 113830003,
+   "name_ja": "金鑚神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金鑚神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113830004,
+   "place": 113830003,
+   "name_ja": "金鑚神社 火金鑚祭（懸税神事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火金鑚祭（懸税神事）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:11:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金鑚神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113830005,
+   "place": 113830003,
+   "name_ja": "金鑚神社 筒粥神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "筒粥神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金鑚神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113830006,
+   "place": 113830006,
+   "name_ja": "元森神社 例祭（山ほめ神事）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（山ほめ神事）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/金鑚神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113830007,
+   "place": 113830004,
+   "name_ja": "阿保神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿保神社_(神川町)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113830008,
+   "place": 113830005,
+   "name_ja": "今城青坂稲実池上神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/今城青坂稲実池上神社_(神川町関口)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

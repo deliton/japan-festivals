@@ -509,6 +509,11 @@
      "source": "kibichuo-tourism",
      "url": "https://kibichuo-kanko.jp/news/9817/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉川八幡宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1041,6 +1046,110 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 336810019,
+   "place": 336810002,
+   "name_ja": "わっしょい和んさか吉備高原フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kibichuo-tourism",
+     "url": "https://kibichuo-kanko.jp/news/9817/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_13_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 336810020,
+   "place": 336810002,
+   "name_ja": "自然薯祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-28",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kibichuo-tourism",
+     "url": "https://kibichuo-kanko.jp/news/9817/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_8_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]

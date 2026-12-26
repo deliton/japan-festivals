@@ -69,6 +69,23 @@
    "wikidata": null
   },
   {
+   "id": 141530005,
+   "registry": null,
+   "name_ja": "古淵駅前通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14153",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 141530006,
    "registry": null,
    "name_ja": "相模川新磯地区河川敷",
@@ -84,6 +101,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141530007,
+   "registry": null,
+   "name_ja": "三嶋神社",
+   "name_reading": "みしまじんじゃ",
+   "name_en": "Mishima Shrine",
+   "kind": "shrine",
+   "municipality": "14153",
+   "address_ja": null,
+   "town_ja": "当麻",
+   "town_en": "Taima",
+   "lat": 35.5285,
+   "lon": 139.369028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28683759"
+  },
+  {
+   "id": 141530008,
+   "registry": null,
+   "name_ja": "無量光寺",
+   "name_reading": null,
+   "name_en": "Muryōkō-ji Temple",
+   "kind": "temple",
+   "municipality": "14153",
+   "address_ja": null,
+   "town_ja": "当麻",
+   "town_en": "Taima",
+   "lat": 35.528806,
+   "lon": 139.366028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11567535"
   }
  ],
  "events": [
@@ -144,19 +195,19 @@
    "category": "community",
    "scale": "regional",
    "motif": "bon_dance",
-   "rule": null,
+   "rule": "SATSUN:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -165,6 +216,11 @@
     {
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/東林間サマーわぁ!ニバル",
      "checked_on": "2026-12-25"
     }
    ]
@@ -263,6 +319,53 @@
    ]
   },
   {
+   "id": 141530005,
+   "place": 141530005,
+   "name_ja": "よさこいRANBU!",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-20",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "sagamihara-tourism",
+     "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 141530006,
    "place": 141530006,
    "name_ja": "相模の大凧まつり",
@@ -315,6 +418,88 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141530007,
+   "place": 141530007,
+   "name_ja": "三嶋神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:11:15:5:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三嶋神社_(相模原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141530008,
+   "place": 141530008,
+   "name_ja": "無量光寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/無量光寺_(相模原市)",
      "checked_on": "2026-12-25"
     }
    ]

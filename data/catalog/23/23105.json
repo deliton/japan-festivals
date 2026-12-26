@@ -45,10 +45,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 35.154137,
+   "lon": 136.858631,
+   "precision": "town_group",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -67,6 +67,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q20044758"
+  },
+  {
+   "id": 231050006,
+   "registry": null,
+   "name_ja": "豊国神社",
+   "name_reading": "とよくにじんじゃ",
+   "name_en": "Toyokuni Shrine",
+   "kind": "shrine",
+   "municipality": "23105",
+   "address_ja": null,
+   "town_ja": "中村町",
+   "town_en": "Nakamuracho",
+   "lat": 35.17425,
+   "lon": 136.85454,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11633364"
+  },
+  {
+   "id": 231050007,
+   "registry": null,
+   "name_ja": "下中八幡宮",
+   "name_reading": null,
+   "name_en": "Shimonaka Hachiman",
+   "kind": "shrine",
+   "municipality": "23105",
+   "address_ja": null,
+   "town_ja": "押木田町一丁目",
+   "town_en": "Oshikidacho 1",
+   "lat": 35.164722,
+   "lon": 136.858611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11360577"
   }
  ],
  "events": [
@@ -220,6 +254,11 @@
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -265,6 +304,93 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-03-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/七所社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231050005,
+   "place": 231050006,
+   "name_ja": "豊国神社 太閤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太閤まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "NEAR:5:14:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊国神社_(名古屋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231050006,
+   "place": 231050007,
+   "name_ja": "下中八幡宮 夏祭（輪くぐり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭（輪くぐり）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/下中八幡宮",
      "checked_on": "2026-12-25"
     }
    ]

@@ -50,6 +50,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 343680012,
+   "registry": null,
+   "name_ja": "長尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34368",
+   "address_ja": null,
+   "town_ja": "大字加計",
+   "town_en": null,
+   "lat": 34.609979,
+   "lon": 132.322024,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343680016,
+   "registry": null,
+   "name_ja": "戸河内ふれあいセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34368",
+   "address_ja": null,
+   "town_ja": "大字戸河内",
+   "town_en": null,
+   "lat": 34.576773,
+   "lon": 132.227131,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343680017,
+   "registry": null,
+   "name_ja": "太田川交流館かけはし広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34368",
+   "address_ja": null,
+   "town_ja": "大字加計",
+   "town_en": null,
+   "lat": 34.609979,
+   "lon": 132.322024,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -142,6 +193,11 @@
      "source": "hiroshima-city",
      "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/special/3natsumatsuri/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -182,6 +238,154 @@
     {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/feature/feature-140337/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343680008,
+   "place": 343680016,
+   "name_ja": "中国地方選抜神楽競演大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SAT:6:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/kagura-kyoentaikai/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343680010,
+   "place": 343680017,
+   "name_ja": "納涼加計まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/nouryou-kakematsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/special/3natsumatsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343680013,
+   "place": 343680012,
+   "name_ja": "長尾神社 湯立神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯立神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "WD:10:2:0:-1:-1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akiota-chamber",
+     "url": "https://cs-akiota.or.jp/enjoy/event/yutate-kagura/",
      "checked_on": "2026-12-25"
     }
    ]

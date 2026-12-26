@@ -1,6 +1,32 @@
 [
  {
   "id": "21202-001",
+  "url": "https://ja.wikipedia.org/wiki/八幡神社_(大垣市墨俣町)",
+  "source": "wikipedia",
+  "events": [
+   212020021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡神社_(大垣市墨俣町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-002",
+  "url": "https://ja.wikipedia.org/wiki/墨俣神社",
+  "source": "wikipedia",
+  "events": [
+   212020015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/墨俣神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-003",
   "url": "https://ja.wikipedia.org/wiki/大垣十万石まつり",
   "source": "wikipedia",
   "events": [
@@ -13,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-002",
+  "id": "21202-004",
   "url": "https://ja.wikipedia.org/wiki/大垣祭",
   "source": "wikipedia",
   "events": [
@@ -26,7 +52,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-003",
+  "id": "21202-005",
+  "url": "https://ja.wikipedia.org/wiki/大神神社_(大垣市)",
+  "source": "wikipedia",
+  "events": [
+   212020020
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大神神社_(大垣市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-006",
   "url": "https://ja.wikipedia.org/wiki/岐阜新聞大垣花火大会",
   "source": "wikipedia",
   "events": [
@@ -39,10 +78,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-004",
+  "id": "21202-007",
+  "url": "https://ja.wikipedia.org/wiki/御首神社",
+  "source": "wikipedia",
+  "events": [
+   212020019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御首神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-008",
   "url": "https://ja.wikipedia.org/wiki/水都まつり",
   "source": "wikipedia",
-  "events": [],
+  "events": [
+   212020004
+  ],
   "kind": "wikipedia",
   "dates": "rule",
   "newest_year": null,
@@ -50,7 +104,47 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-005",
+  "id": "21202-009",
+  "url": "https://ja.wikipedia.org/wiki/濃飛護國神社",
+  "source": "wikipedia",
+  "events": [
+   212020011,
+   212020012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/濃飛護國神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-010",
+  "url": "https://ja.wikipedia.org/wiki/白鬚神社_(大垣市墨俣町)",
+  "source": "wikipedia",
+  "events": [
+   212020014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白鬚神社_(大垣市墨俣町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-011",
+  "url": "https://ja.wikipedia.org/wiki/石引神社",
+  "source": "wikipedia",
+  "events": [
+   212020018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/石引神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-012",
   "url": "https://ja.wikipedia.org/wiki/節分会はだか祭り",
   "source": "wikipedia",
   "events": [
@@ -63,7 +157,34 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-006",
+  "id": "21202-013",
+  "url": "https://ja.wikipedia.org/wiki/貴船神社_(大垣市)",
+  "source": "wikipedia",
+  "events": [
+   212020016,
+   212020017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/貴船神社_(大垣市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-014",
+  "url": "https://ja.wikipedia.org/wiki/金生山神社",
+  "source": "wikipedia",
+  "events": [
+   212020013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/金生山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-015",
   "url": "https://www.city.ogaki.lg.jp/0000070929.html",
   "source": "ogaki-city",
   "events": [
@@ -76,7 +197,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-007",
+  "id": "21202-016",
   "url": "https://www.kankou-gifu.jp/event/detail_1072.html",
   "source": "gifu-tourism",
   "events": [
@@ -89,7 +210,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-008",
+  "id": "21202-017",
   "url": "https://www.kankou-gifu.jp/event/detail_1107.html",
   "source": "gifu-tourism",
   "events": [
@@ -102,7 +223,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-009",
+  "id": "21202-018",
+  "url": "https://www.kankou-gifu.jp/event/detail_1303.html",
+  "source": "gifu-tourism",
+  "events": [
+   212020007
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.kankou-gifu.jp/event/detail_1303.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-019",
   "url": "https://www.kankou-gifu.jp/event/detail_1322.html",
   "source": "gifu-tourism",
   "events": [
@@ -115,7 +249,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-010",
+  "id": "21202-020",
   "url": "https://www.kankou-gifu.jp/event/detail_3009.html",
   "source": "gifu-tourism",
   "events": [
@@ -128,7 +262,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-011",
+  "id": "21202-021",
   "url": "https://www.kankou-gifu.jp/event/detail_3788.html",
   "source": "gifu-tourism",
   "events": [
@@ -141,7 +275,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-012",
+  "id": "21202-022",
   "url": "https://www.kankou-gifu.jp/event/detail_4190.html",
   "source": "gifu-tourism",
   "events": [
@@ -154,7 +288,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21202-013",
+  "id": "21202-023",
   "url": "https://www.kankou-gifu.jp/event/detail_6976.html",
   "source": "gifu-tourism",
   "events": [
@@ -164,6 +298,33 @@
   "dates": "both",
   "newest_year": null,
   "index": "https://www.kankou-gifu.jp/event/detail_6976.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-024",
+  "url": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212020003
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21202-025",
+  "url": "https://www.kankou-gifu.jp/event/index_6_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212020007,
+   212020008
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_6_2__35__0__.html",
   "checked_on": "2026-12-25"
  }
 ]

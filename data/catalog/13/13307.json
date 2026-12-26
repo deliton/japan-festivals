@@ -276,6 +276,11 @@
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/人里獅子舞",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -327,6 +332,11 @@
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御とう神事",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -367,6 +377,11 @@
     {
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大嶽神社大祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -428,10 +443,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "SATSUN:9:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -445,10 +460,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -459,6 +474,11 @@
     {
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/本宿神田囃子",
      "checked_on": "2026-12-25"
     }
    ]
@@ -520,10 +540,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "SAT:9:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -537,10 +557,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -551,6 +571,11 @@
     {
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小沢式三番",
      "checked_on": "2026-12-25"
     }
    ]
@@ -603,6 +628,11 @@
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/笹野式三番",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -622,10 +652,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:9",
+   "rule": "SAT:9:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -639,10 +669,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -653,6 +683,11 @@
     {
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/柏木野神代神楽",
      "checked_on": "2026-12-25"
     }
    ]
@@ -673,10 +708,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "lion_dance",
-   "rule": "M:9",
+   "rule": "S:9:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -690,10 +725,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -704,6 +739,11 @@
     {
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/数馬獅子舞・太神楽・馬鹿面囃子",
      "checked_on": "2026-12-25"
     }
    ]
@@ -877,10 +917,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "lion_dance",
-   "rule": null,
+   "rule": "SAT:8:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -894,10 +934,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -908,6 +948,11 @@
     {
      "source": "hinohara-village",
      "url": "https://www.vill.hinohara.tokyo.jp/0000000098.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/樋里獅子舞",
      "checked_on": "2026-12-25"
     }
    ]

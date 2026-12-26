@@ -424,6 +424,91 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332090029,
+   "registry": null,
+   "name_ja": "近似稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": "落合町近似",
+   "town_en": "Ochiaicho Chikanori",
+   "lat": 34.795559,
+   "lon": 133.603012,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332090031,
+   "registry": null,
+   "name_ja": "祇園寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": "巨瀬町",
+   "town_en": "Kosecho",
+   "lat": 34.874612,
+   "lon": 133.635906,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332090032,
+   "registry": null,
+   "name_ja": "吹屋ふるさと村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": "成羽町吹屋",
+   "town_en": "Nariwacho Fukiya",
+   "lat": 34.868155,
+   "lon": 133.478685,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332090033,
+   "registry": null,
+   "name_ja": "高梁グリーンパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 332090034,
+   "registry": null,
+   "name_ja": "ききょう緑地公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -443,17 +528,17 @@
    "category": "city",
    "scale": "national",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "F:8:14:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-16",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -474,6 +559,11 @@
     {
      "source": "other",
      "url": "https://takahasikanko.or.jp/modules/takahashi/index.php?content_id=7",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松山踊り",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1868,6 +1958,244 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090039,
+   "place": 332090029,
+   "name_ja": "稲荷霜月大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/feature/%E9%AB%98%E6%A2%81%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/3/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090041,
+   "place": 332090031,
+   "name_ja": "祇園寺の祇園踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/祇園寺_(高梁市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090042,
+   "place": 332090032,
+   "name_ja": "吹屋ベンガラ灯り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-20",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_12_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090043,
+   "place": 332090033,
+   "name_ja": "松原ふれあい祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-27",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_12_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332090044,
+   "place": 332090034,
+   "name_ja": "備中たかはし納涼花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:9:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-09-20",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-09-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_12_1____0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-city",
+     "url": "https://www.city.takahashi.lg.jp/uploaded/attachment/32879.pdf",
      "checked_on": "2026-12-25"
     }
    ]

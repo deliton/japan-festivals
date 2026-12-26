@@ -42,6 +42,19 @@
  },
  {
   "id": "30366-004",
+  "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/motimaki.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   303660014
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/motimaki.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-005",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/ookao.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -54,10 +67,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-005",
+  "id": "30366-006",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
-  "events": [],
+  "events": [
+   303660006
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,
@@ -65,10 +80,24 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-006",
+  "id": "30366-007",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/000200/gyouji/calendar/2025/202503.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   303660006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-008",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [
+   303660007,
    303660010
   ],
   "kind": "city_culture",
@@ -78,10 +107,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-007",
+  "id": "30366-009",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
   "source": "wakayama-prefecture",
   "events": [
+   303660007,
    303660010
   ],
   "kind": "city_culture",
@@ -91,7 +121,42 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-008",
+  "id": "30366-010",
+  "url": "https://www.town.aridagawa.lg.jp/material/files/group/11/2025-2-24.pdf",
+  "source": "aridagawa-town",
+  "events": [
+   303660007
+  ],
+  "kind": "city_culture",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-011",
+  "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/2/3/3/603.html",
+  "source": "aridagawa-town",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/2/3/3/603.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-012",
+  "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kibi/3/3/4/koho2025/9053.html",
+  "source": "aridagawa-town",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-013",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_2879.html",
   "source": "wakayama-tourism",
   "events": [
@@ -104,7 +169,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-009",
+  "id": "30366-014",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_2962.html",
   "source": "wakayama-tourism",
   "events": [
@@ -117,7 +182,59 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-010",
+  "id": "30366-015",
+  "url": "https://www.wakayama-kanko.or.jp/events/detail_2979.html",
+  "source": "wakayama-tourism",
+  "events": [
+   303660005
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.wakayama-kanko.or.jp/events/detail_2979.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-016",
+  "url": "https://www.wakayama-kanko.or.jp/events/detail_3088.html",
+  "source": "wakayama-tourism",
+  "events": [
+   303660003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.wakayama-kanko.or.jp/events/detail_3088.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-017",
+  "url": "https://www.wakayama-kanko.or.jp/events/detail_3123.html",
+  "source": "wakayama-tourism",
+  "events": [
+   303660006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-018",
+  "url": "https://www.wakayama-kanko.or.jp/events/detail_3795.html",
+  "source": "wakayama-tourism",
+  "events": [
+   303660004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.wakayama-kanko.or.jp/events/detail_3795.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30366-019",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_3797.html",
   "source": "wakayama-tourism",
   "events": [
@@ -130,7 +247,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-011",
+  "id": "30366-020",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],
@@ -141,12 +258,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-012",
+  "id": "30366-021",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__8.html",
   "source": "wakayama-tourism",
   "events": [
    303660001,
-   303660002
+   303660002,
+   303660004
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -155,10 +273,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-013",
+  "id": "30366-022",
   "url": "https://www.wakayama-kanko.or.jp/events/index_2_2__7____.html",
   "source": "wakayama-tourism",
-  "events": [],
+  "events": [
+   303660003
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
@@ -166,10 +286,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-014",
+  "id": "30366-023",
   "url": "https://www.wakayama-kanko.or.jp/events/index_4_2__7____.html",
   "source": "wakayama-tourism",
-  "events": [],
+  "events": [
+   303660005
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
@@ -177,10 +299,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30366-015",
+  "id": "30366-024",
   "url": "https://www.wakayama-kanko.or.jp/events/index_5_2__7____.html",
   "source": "wakayama-tourism",
-  "events": [],
+  "events": [
+   303660006
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,

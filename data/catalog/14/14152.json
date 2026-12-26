@@ -118,6 +118,57 @@
    "precision": "venue",
    "position_source": "wikidata",
    "wikidata": "Q11677218"
+  },
+  {
+   "id": 141520009,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": null,
+   "name_en": "Sagamihara Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "14152",
+   "address_ja": null,
+   "town_ja": "清新四丁目",
+   "town_en": "Seishin 4",
+   "lat": 35.581475,
+   "lon": 139.360811,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q38277009"
+  },
+  {
+   "id": 141520010,
+   "registry": null,
+   "name_ja": "村富神社",
+   "name_reading": "むらとみじんじゃ",
+   "name_en": "Muratomi Shrine",
+   "kind": "shrine",
+   "municipality": "14152",
+   "address_ja": null,
+   "town_ja": "矢部二丁目",
+   "town_en": "Yabe 2",
+   "lat": 35.573528,
+   "lon": 139.381222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11523063"
+  },
+  {
+   "id": 141520011,
+   "registry": null,
+   "name_ja": "上溝商店街中央駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14152",
+   "address_ja": null,
+   "town_ja": "上溝",
+   "town_en": "Kamimizo",
+   "lat": 35.552598,
+   "lon": 139.366399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -266,6 +317,11 @@
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/亀ヶ池八幡宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -331,23 +387,28 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:9",
+   "rule": "SAT:9:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-09-06",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-09-05",
@@ -358,6 +419,11 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/相模原納涼花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -378,19 +444,19 @@
    "category": "community",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:7",
+   "rule": "SATSUN:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -399,12 +465,22 @@
      "year": 2025,
      "day": "2025-07-26",
      "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-25",
+     "state": "held"
     }
    ],
    "sources": [
     {
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sagamihara-tourism",
+     "url": "https://www.e-sagamihara.com/event/event-738/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -447,6 +523,11 @@
      "source": "sagamihara-tourism",
      "url": "https://www.e-sagamihara.com/season/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/相模原市民桜まつり",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -476,6 +557,211 @@
      "start": null,
      "end": null,
      "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sagamihara-tourism",
+     "url": "https://www.e-sagamihara.com/season/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141520010,
+   "place": 141520009,
+   "name_ja": "氷川神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(相模原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141520011,
+   "place": 141520010,
+   "name_ja": "村富神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/村富神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141520012,
+   "place": 141520004,
+   "name_ja": "亀ヶ池八幡宮 八坂祭（天王様）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八坂祭（天王様）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-28",
+     "end": "2027-07-28",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/亀ヶ池八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141520013,
+   "place": 141520004,
+   "name_ja": "亀ヶ池八幡宮 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/亀ヶ池八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141520014,
+   "place": 141520011,
+   "name_ja": "上溝だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,

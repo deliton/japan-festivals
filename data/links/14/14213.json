@@ -1,6 +1,45 @@
 [
  {
   "id": "14213-001",
+  "url": "https://ja.wikipedia.org/wiki/大和天満宮",
+  "source": "wikipedia",
+  "events": [
+   142130004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大和天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-002",
+  "url": "https://ja.wikipedia.org/wiki/深見神社",
+  "source": "wikipedia",
+  "events": [
+   142130035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/深見神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-003",
+  "url": "https://ja.wikipedia.org/wiki/観音寺_(大和市)",
+  "source": "wikipedia",
+  "events": [
+   142130036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/観音寺_(大和市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-004",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -11,7 +50,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-002",
+  "id": "14213-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -25,7 +64,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-003",
+  "id": "14213-006",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -39,7 +78,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-004",
+  "id": "14213-007",
   "url": "https://www.city.yamato.lg.jp/gyosei/soshik/76/shinoshokai/shichonoheya/kodokiroku/reiwa6nen_kakonodoko_1/25123.html",
   "source": "yamato-city",
   "events": [
@@ -52,7 +91,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-005",
+  "id": "14213-008",
   "url": "https://www.city.yamato.lg.jp/gyosei/soshik/76/shinoshokai/shichonoheya/kodokiroku/reiwa6nen_kakonodoko_1/index.html",
   "source": "yamato-city",
   "events": [],
@@ -63,7 +102,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-006",
+  "id": "14213-009",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
   "source": "kanagawa-tourism",
   "events": [
@@ -76,7 +115,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-007",
+  "id": "14213-010",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
   "source": "kanagawa-tourism",
   "events": [
@@ -89,7 +128,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14213-008",
+  "id": "14213-011",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -99,6 +138,19 @@
   "dates": "both",
   "newest_year": 2027,
   "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14213-012",
+  "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
+  "source": "kanagawa-prefecture",
+  "events": [
+   142130034
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -27,6 +27,19 @@
  },
  {
   "id": "23227-003",
+  "url": "https://aichinow.pref.aichi.jp/events/detail/1109/",
+  "source": "aichi-now",
+  "events": [
+   232270001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://aichinow.pref.aichi.jp/events/detail/1109/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23227-004",
   "url": "https://aichinow.pref.aichi.jp/events/detail/2183/",
   "source": "aichi-now",
   "events": [
@@ -39,7 +52,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23227-004",
+  "id": "23227-005",
   "url": "https://aichinow.pref.aichi.jp/events/detail/4108/",
   "source": "aichi-now",
   "events": [
@@ -52,14 +65,29 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23227-005",
+  "id": "23227-006",
   "url": "https://aichinow.pref.aichi.jp/features/detail/118/",
   "source": "aichi-now",
-  "events": [],
+  "events": [
+   232270001
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
   "index": "https://aichinow.pref.aichi.jp/features/detail/118/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23227-007",
+  "url": "https://ja.wikipedia.org/wiki/春日神社_(高浜市)",
+  "source": "wikipedia",
+  "events": [
+   232270001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/春日神社_(高浜市)",
   "checked_on": "2026-12-25"
  }
 ]

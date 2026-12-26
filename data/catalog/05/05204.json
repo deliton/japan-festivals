@@ -50,6 +50,108 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 52040005,
+   "registry": null,
+   "name_ja": "大館市比内総合支所 周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": "比内町扇田",
+   "town_en": "Hinaimachi Ogita",
+   "lat": 40.220853,
+   "lon": 140.591879,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52040006,
+   "registry": null,
+   "name_ja": "遍照院",
+   "name_reading": "へんじょういん",
+   "name_en": "Henjō-in Temple",
+   "kind": "temple",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": "字上町",
+   "town_en": null,
+   "lat": 40.272972,
+   "lon": 140.567917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21606450"
+  },
+  {
+   "id": 52040007,
+   "registry": null,
+   "name_ja": "大館八幡神社",
+   "name_reading": "おおだてはちまんじんじゃ",
+   "name_en": "Ōdate Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": "字八幡",
+   "town_en": null,
+   "lat": 40.274083,
+   "lon": 140.571861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21606446"
+  },
+  {
+   "id": 52040008,
+   "registry": null,
+   "name_ja": "老犬神社",
+   "name_reading": "ろうけんじんじゃ",
+   "name_en": "Rōken Shrine",
+   "kind": "shrine",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": "葛原",
+   "town_en": "Kuzuwara",
+   "lat": 40.24265,
+   "lon": 140.705172,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52040009,
+   "registry": null,
+   "name_ja": "中野集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52040010,
+   "registry": null,
+   "name_ja": "大谷集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05204",
+   "address_ja": null,
+   "town_ja": "比内町大葛",
+   "town_en": "Hinaimachi Okuzo",
+   "lat": 40.104178,
+   "lon": 140.657471,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -69,10 +171,10 @@
    "category": "city",
    "scale": "national",
    "motif": "fire",
-   "rule": "M:8",
+   "rule": "F:8:11",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -86,10 +188,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -105,6 +207,11 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大文字まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -156,6 +263,63 @@
    ]
   },
   {
+   "id": 52040003,
+   "place": 52040005,
+   "name_ja": "比内とりの市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.odate.lg.jp/city/events/p6789",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:1:4",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-23",
+     "end": "2027-01-24",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-01-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odate-city",
+     "url": "https://www.city.odate.lg.jp/city/events/p6789",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odate-city",
+     "url": "https://www.city.odate.lg.jp/city/abouts/abouts3/gyoseihoukoku/p11703",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52040004,
    "place": 52040004,
    "name_ja": "大館アメッコ市",
@@ -187,7 +351,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-02-08",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "odate-city",
@@ -202,6 +372,257 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odate-city",
+     "url": "https://www.city.odate.lg.jp/city/abouts/abouts3/gyoseihoukoku/p11703",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040007,
+   "place": 52040006,
+   "name_ja": "遍照院 火渡り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火渡り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:6:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-19",
+     "end": "2027-06-19",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/遍照院%20(大館市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040008,
+   "place": 52040007,
+   "name_ja": "大館八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大館八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040009,
+   "place": 52040008,
+   "name_ja": "老犬神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-17",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/老犬神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040010,
+   "place": 52040009,
+   "name_ja": "中野七夕",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040011,
+   "place": 52040009,
+   "name_ja": "中野の雪中田植えとなしっこ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52040012,
+   "place": 52040010,
+   "name_ja": "大谷七夕",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-06",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
      "checked_on": "2026-12-25"
     }
    ]

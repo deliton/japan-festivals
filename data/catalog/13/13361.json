@@ -18,23 +18,6 @@
    "wikidata": null
   },
   {
-   "id": 133610002,
-   "registry": null,
-   "name_ja": "吉谷神社",
-   "name_reading": "よしやじんじゃ",
-   "name_en": "Yoshiya Shrine",
-   "kind": "shrine",
-   "municipality": "13361",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 34.750972,
-   "lon": 139.35725,
-   "precision": "point",
-   "position_source": "wikidata",
-   "wikidata": "Q131925940"
-  },
-  {
    "id": 133610003,
    "registry": null,
    "name_ja": "元町港前",
@@ -50,6 +33,108 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 133610005,
+   "registry": null,
+   "name_ja": "大島町役場から大島観光協会までの通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133610006,
+   "registry": null,
+   "name_ja": "大宮神社",
+   "name_reading": null,
+   "name_en": "Omiya Shrine",
+   "kind": "shrine",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "野増",
+   "town_en": "Nomashi",
+   "lat": 34.716898,
+   "lon": 139.377229,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610007,
+   "registry": null,
+   "name_ja": "波治加麻神社",
+   "name_reading": "はじかまじんじゃ",
+   "name_en": "Hajikama Shrine",
+   "kind": "shrine",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "泉津",
+   "town_en": "Senzu",
+   "lat": 34.757132,
+   "lon": 139.420008,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610008,
+   "registry": null,
+   "name_ja": "波布比咩命神社",
+   "name_reading": null,
+   "name_en": "Habuhime-no-Mikoto Shrine",
+   "kind": "shrine",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "波浮港",
+   "town_en": "Habuminato",
+   "lat": 34.698879,
+   "lon": 139.443657,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610009,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine",
+   "kind": "shrine",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "差木地",
+   "town_en": "Sashikiji",
+   "lat": 34.706625,
+   "lon": 139.421194,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610010,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "岡田",
+   "town_en": "Okata",
+   "lat": 34.788639,
+   "lon": 139.393278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q131274505"
   }
  ],
  "events": [
@@ -110,47 +195,6 @@
    ]
   },
   {
-   "id": 133610002,
-   "place": 133610002,
-   "name_ja": "吉谷神社正月祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "正月祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "regional",
-   "motif": "general",
-   "rule": "M:1",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 1,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "tokyo-islands",
-     "url": "https://www.tokyo-islands.com/calendar/",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
    "id": 133610003,
    "place": 133610003,
    "name_ja": "伊豆大島夏まつり・花火大会",
@@ -197,6 +241,257 @@
     {
      "source": "oshima-town",
      "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610004,
+   "place": 133610005,
+   "name_ja": "伊豆大島椿まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-31",
+     "end": "2027-03-28",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oshima-town",
+     "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/椿祭り_(東京都)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610005,
+   "place": 133610006,
+   "name_ja": "大宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大宮神社_(大島町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610006,
+   "place": 133610007,
+   "name_ja": "波治加麻神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-28",
+     "end": "2027-05-28",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/波治加麻神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610007,
+   "place": 133610008,
+   "name_ja": "波布比咩命神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-27",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/波布比咩命神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610008,
+   "place": 133610009,
+   "name_ja": "春日神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日神社_(大島町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610009,
+   "place": 133610010,
+   "name_ja": "岡田八幡神社 正月祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:6:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-06",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(大島町)",
      "checked_on": "2026-12-25"
     }
    ]

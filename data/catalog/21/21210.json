@@ -164,11 +164,11 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": 35.450647,
-   "lon": 137.420822,
-   "precision": "point",
-   "position_source": "wikidata",
-   "wikidata": "Q11545758"
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   },
   {
    "id": 212100020,
@@ -243,17 +243,17 @@
    "registry": null,
    "name_ja": "熊野神社",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Kumano Shrine (Kamiyahagi-cho Shimo, Ena)",
    "kind": "shrine",
    "municipality": "21210",
    "address_ja": null,
-   "town_ja": "上矢作町",
-   "town_en": "Kamiyahagicho",
-   "lat": 35.338911,
-   "lon": 137.534019,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "town_ja": "上矢作町下",
+   "town_en": "Kamiyahagicho Shimo",
+   "lat": 35.266111,
+   "lon": 137.488917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q127268644"
   },
   {
    "id": 212100031,
@@ -304,6 +304,312 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100035,
+   "registry": null,
+   "name_ja": "岩邑小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100036,
+   "registry": null,
+   "name_ja": "上矢作グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100037,
+   "registry": null,
+   "name_ja": "くしはら温泉ささゆりの湯 マレットハウス前駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100038,
+   "registry": null,
+   "name_ja": "毛呂窪小学校跡地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100039,
+   "registry": null,
+   "name_ja": "中野方グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100040,
+   "registry": null,
+   "name_ja": "笠置コミュニティセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100041,
+   "registry": null,
+   "name_ja": "飯地コミュニティセンター前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100042,
+   "registry": null,
+   "name_ja": "日本大正村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "明智町",
+   "town_en": "Akechicho",
+   "lat": 35.298233,
+   "lon": 137.395775,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100043,
+   "registry": null,
+   "name_ja": "武並コミュニティセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100044,
+   "registry": null,
+   "name_ja": "市南部農業者トレーニングセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100045,
+   "registry": null,
+   "name_ja": "椋実公会堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100046,
+   "registry": null,
+   "name_ja": "東野コミュニティセンター前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100047,
+   "registry": null,
+   "name_ja": "龍護寺",
+   "name_reading": null,
+   "name_en": "Ryūgo-ji Temple",
+   "kind": "temple",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "明智町",
+   "town_en": "Akechicho",
+   "lat": 35.306397,
+   "lon": 137.392258,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q59208980"
+  },
+  {
+   "id": 212100048,
+   "registry": null,
+   "name_ja": "恵那峡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "大井町",
+   "town_en": "Oicho",
+   "lat": 35.465488,
+   "lon": 137.412522,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100049,
+   "registry": null,
+   "name_ja": "永田グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212100050,
+   "registry": null,
+   "name_ja": "大船神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "上矢作町",
+   "town_en": "Kamiyahagicho",
+   "lat": 35.338911,
+   "lon": 137.534019,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212100051,
+   "registry": null,
+   "name_ja": "白山比咩神社",
+   "name_reading": null,
+   "name_en": "Shirayama Hime Shrine",
+   "kind": "shrine",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "山岡町下手向",
+   "town_en": "Yamaokacho Shimotoge",
+   "lat": 35.34111,
+   "lon": 137.3575,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929596"
+  },
+  {
+   "id": 212100052,
+   "registry": null,
+   "name_ja": "武並神社",
+   "name_reading": "たけなみじんじゃ",
+   "name_en": "Takenami Shrine",
+   "kind": "shrine",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "大井町",
+   "town_en": "Oicho",
+   "lat": 35.465488,
+   "lon": 137.412522,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -402,6 +708,11 @@
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_8411.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -440,6 +751,11 @@
    "past": [],
    "sources": [
     {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/5286.php",
      "checked_on": "2026-12-25"
@@ -447,6 +763,57 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_3142.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100004,
+   "place": 212100035,
+   "name_ja": "ザ・縁日＆ふるさと創生花火といわむら盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/5284.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_4755.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -486,6 +853,11 @@
    "past": [],
    "sources": [
     {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/2166.php",
      "checked_on": "2026-12-25"
@@ -493,6 +865,317 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_4751.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100006,
+   "place": 212100036,
+   "name_ja": "上矢作町ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2164.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9226.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100007,
+   "place": 212100037,
+   "name_ja": "くしはら盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2199.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9218.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100008,
+   "place": 212100038,
+   "name_ja": "毛呂窪ふれあいサマーカーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2192.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9212.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100009,
+   "place": 212100039,
+   "name_ja": "中野方町夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2198.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9217.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100010,
+   "place": 212100040,
+   "name_ja": "姫栗納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2191.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9214.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_8_2__35__0__.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100011,
+   "place": 212100041,
+   "name_ja": "飯地高原納涼夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2158.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9220.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -531,6 +1214,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/2160.php",
@@ -577,6 +1265,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/2148.php",
@@ -723,6 +1416,98 @@
    ]
   },
   {
+   "id": 212100021,
+   "place": 212100031,
+   "name_ja": "いわむら城下おかげまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/3964.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/eventcat/traditionalculture",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100022,
+   "place": 212100042,
+   "name_ja": "大正村かえで祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/3957.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/eventcat/traditionalculture",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212100023,
    "place": 212100019,
    "name_ja": "舟森山武並神社例大祭",
@@ -801,6 +1586,11 @@
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/5791.php",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八王子神社_(恵那市)",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -846,6 +1636,190 @@
    ]
   },
   {
+   "id": 212100026,
+   "place": 212100043,
+   "name_ja": "武並町夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2153.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100027,
+   "place": 212100044,
+   "name_ja": "みさと野井区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2190.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100028,
+   "place": 212100045,
+   "name_ja": "みさと椋実区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2169.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100029,
+   "place": 212100046,
+   "name_ja": "東野納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/2170.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212100034,
    "place": 212100026,
    "name_ja": "寿老の滝開き",
@@ -882,6 +1856,52 @@
     {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/5206.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100035,
+   "place": 212100047,
+   "name_ja": "光秀まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/1470.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/龍護寺_(恵那市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -948,17 +1968,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:5:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -970,23 +1990,28 @@
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/352.php",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/笠置神社_(恵那市)",
+     "checked_on": "2026-12-25"
     }
    ]
   },
   {
-   "id": 212100040,
-   "place": 212100030,
-   "name_ja": "熊野神社例大祭",
+   "id": 212100039,
+   "place": 212100048,
+   "name_ja": "恵那峡弁財天法要",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "例大祭",
+   "title_ja": "弁財天法要",
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
-   "category": "shrine",
+   "category": "city",
    "scale": "regional",
    "motif": "general",
    "rule": "M:4",
@@ -1009,7 +2034,53 @@
    "sources": [
     {
      "source": "ena-tourism",
+     "url": "https://www.kankou-ena.jp/event/6257.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100040,
+   "place": 212100030,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/4880.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(恵那市上矢作町下)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1133,6 +2204,180 @@
     {
      "source": "ena-tourism",
      "url": "https://www.kankou-ena.jp/event/4407.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100045,
+   "place": 212100049,
+   "name_ja": "永田区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ena-city",
+     "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100046,
+   "place": 212100050,
+   "name_ja": "大船神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大船神社_(恵那市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100047,
+   "place": 212100051,
+   "name_ja": "白山比咩神社 大祭 獅子芝居",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭 獅子芝居",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "MON:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白山比咩神社_(恵那市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212100048,
+   "place": 212100052,
+   "name_ja": "武並神社（大井町） 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/武並神社",
      "checked_on": "2026-12-25"
     }
    ]

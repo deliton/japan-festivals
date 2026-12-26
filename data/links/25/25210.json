@@ -1,12 +1,41 @@
 [
  {
   "id": "25210-001",
+  "url": "https://ja.wikipedia.org/wiki/大笹原神社",
+  "source": "wikipedia",
+  "events": [
+   252100009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大笹原神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25210-002",
+  "url": "https://ja.wikipedia.org/wiki/御上神社",
+  "source": "wikipedia",
+  "events": [
+   252100002,
+   252100010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御上神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25210-003",
   "url": "https://local-media.heteml.net/archives/82698",
   "source": "localog",
   "events": [
    252100001,
    252100002,
-   252100003
+   252100003,
+   252100004,
+   252100005
   ],
   "kind": "listing",
   "dates": "rule",
@@ -15,7 +44,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-002",
+  "id": "25210-004",
   "url": "https://staff.biwako-visitors.jp/blog/detail/shiga-natsumatsuri2026/",
   "source": "biwako-visitors",
   "events": [],
@@ -26,7 +55,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-003",
+  "id": "25210-005",
   "url": "https://www.biwako-visitors.jp/event/",
   "source": "biwako-visitors",
   "events": [],
@@ -37,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-004",
+  "id": "25210-006",
   "url": "https://www.biwako-visitors.jp/event/?ec=event05",
   "source": "biwako-visitors",
   "events": [
@@ -50,7 +79,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-005",
+  "id": "25210-007",
   "url": "https://www.biwako-visitors.jp/event/?ec=event06",
   "source": "biwako-visitors",
   "events": [],
@@ -61,7 +90,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-006",
+  "id": "25210-008",
   "url": "https://www.biwako-visitors.jp/event/?ec=event07",
   "source": "biwako-visitors",
   "events": [],
@@ -72,7 +101,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-007",
+  "id": "25210-009",
   "url": "https://www.biwako-visitors.jp/event/detail/20978/",
   "source": "biwako-visitors",
   "events": [
@@ -85,7 +114,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-008",
+  "id": "25210-010",
+  "url": "https://www.biwako-visitors.jp/event/detail/26425/",
+  "source": "biwako-visitors",
+  "events": [
+   252100002
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.biwako-visitors.jp/event/detail/26425/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25210-011",
   "url": "https://www.city.yasu.lg.jp/material/files/group/1/202604yasu2.pdf",
   "source": "yasu-city",
   "events": [],
@@ -96,7 +138,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-009",
+  "id": "25210-012",
   "url": "https://www.pref.shiga.lg.jp/file/attachment/5153409.pdf",
   "source": "shiga-prefecture",
   "events": [],
@@ -107,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-010",
+  "id": "25210-013",
   "url": "https://www.pref.shiga.lg.jp/menu/32082.html",
   "source": "shiga-prefecture",
   "events": [],
@@ -118,7 +160,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25210-011",
+  "id": "25210-014",
   "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
   "source": "shiga-prefecture",
   "events": [],

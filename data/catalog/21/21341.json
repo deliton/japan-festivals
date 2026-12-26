@@ -33,6 +33,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 213410004,
+   "registry": null,
+   "name_ja": "久久美雄彦神社",
+   "name_reading": "くくみおひこじんじゃ",
+   "name_en": "Kukumiohiko Shrine",
+   "kind": "shrine",
+   "municipality": "21341",
+   "address_ja": null,
+   "town_ja": "沢田",
+   "town_en": "Sawada",
+   "lat": 35.323162,
+   "lon": 136.523104,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11368919"
+  },
+  {
+   "id": 213410005,
+   "registry": null,
+   "name_ja": "御井神社",
+   "name_reading": "みいじんじゃ",
+   "name_en": "Mii Shrine",
+   "kind": "shrine",
+   "municipality": "21341",
+   "address_ja": null,
+   "town_ja": "金屋",
+   "town_en": "Kanaya",
+   "lat": 35.319773,
+   "lon": 136.551451,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11488774"
   }
  ],
  "events": [
@@ -124,6 +158,88 @@
     {
      "source": "gifu-prefecture",
      "url": "https://www.pref.gifu.lg.jp/page/6760.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213410004,
+   "place": 213410004,
+   "name_ja": "久久美雄彦神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久久美雄彦神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213410005,
+   "place": 213410005,
+   "name_ja": "御井神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御井神社_(養老町)",
      "checked_on": "2026-12-25"
     }
    ]

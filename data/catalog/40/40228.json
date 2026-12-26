@@ -152,6 +152,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 402280014,
+   "registry": null,
+   "name_ja": "美奈宜神社",
+   "name_reading": "みなぎじんじゃ",
+   "name_en": "Minagi Shrine",
+   "kind": "shrine",
+   "municipality": "40228",
+   "address_ja": null,
+   "town_ja": "林田",
+   "town_en": "Hayashida",
+   "lat": 33.375066,
+   "lon": 130.673592,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18339461"
+  },
+  {
+   "id": 402280015,
+   "registry": null,
+   "name_ja": "垂裕神社",
+   "name_reading": "すいよじんじゃ",
+   "name_en": "Suiyo Shrine",
+   "kind": "shrine",
+   "municipality": "40228",
+   "address_ja": null,
+   "town_ja": "秋月野鳥",
+   "town_en": "Akizukinotori",
+   "lat": 33.47802,
+   "lon": 130.709686,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -483,6 +517,52 @@
    ]
   },
   {
+   "id": 402280009,
+   "place": 402280014,
+   "name_ja": "蜷城の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:10:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-21",
+     "end": "2027-10-21",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukuoka-bunkazai",
+     "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%A5%88%E5%AE%9C%E7%A5%9E%E7%A4%BE_%28%E6%9C%9D%E5%80%89%E5%B8%82%E6%9E%97%E7%94%B0%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 402280010,
    "place": 402280010,
    "name_ja": "黒川高木神社の宮座行事",
@@ -570,6 +650,88 @@
     {
      "source": "fukuoka-bunkazai",
      "url": "https://www.fukuoka-bunkazai.jp/pdf/pdf_download05.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402280015,
+   "place": 402280015,
+   "name_ja": "垂裕神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9E%82%E8%A3%95%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402280016,
+   "place": 402280014,
+   "name_ja": "美奈宜神社 夏越祭（およど）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭（およど）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-30",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%A5%88%E5%AE%9C%E7%A5%9E%E7%A4%BE_%28%E6%9C%9D%E5%80%89%E5%B8%82%E6%9E%97%E7%94%B0%29",
      "checked_on": "2026-12-25"
     }
    ]

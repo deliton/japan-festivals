@@ -1,0 +1,475 @@
+{
+ "places": [
+  {
+   "id": 112230003,
+   "registry": null,
+   "name_ja": "中山道本町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11223",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112230004,
+   "registry": null,
+   "name_ja": "蕨駅西口駅前通り・桜橋通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11223",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112230005,
+   "registry": null,
+   "name_ja": "蕨駅東口一番街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11223",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112230006,
+   "registry": null,
+   "name_ja": "和樂備神社",
+   "name_reading": "わらびじんじゃ",
+   "name_en": "Warabi Shrine",
+   "kind": "shrine",
+   "municipality": "11223",
+   "address_ja": null,
+   "town_ja": "中央四丁目",
+   "town_en": "Chuo 4",
+   "lat": 35.826722,
+   "lon": 139.681583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120915"
+  },
+  {
+   "id": 112230007,
+   "registry": null,
+   "name_ja": "三学院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11223",
+   "address_ja": null,
+   "town_ja": "北町三丁目",
+   "town_en": "Kitamachi 3",
+   "lat": 35.828917,
+   "lon": 139.677972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117323676"
+  }
+ ],
+ "events": [
+  {
+   "id": 112230001,
+   "place": 112230003,
+   "name_ja": "中仙道武州蕨宿宿場まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "warabi-city",
+     "url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/100853/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230002,
+   "place": 112230004,
+   "name_ja": "わらび機まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "warabi-city",
+     "url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "warabi-city",
+     "url": "https://www.city.warabi.saitama.jp/event/shiminseikatsu/1000800/1008714.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230003,
+   "place": 112230005,
+   "name_ja": "わらびのあさがお＆ほおずき市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "warabi-city",
+     "url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/82324/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230004,
+   "place": 112230006,
+   "name_ja": "和樂備神社 神輿祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神輿祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/和樂備神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230005,
+   "place": 112230006,
+   "name_ja": "和樂備神社 おかめ市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おかめ市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-17",
+     "end": "2027-12-17",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/和樂備神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230006,
+   "place": 112230006,
+   "name_ja": "和樂備神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/和樂備神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230007,
+   "place": 112230006,
+   "name_ja": "和樂備神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/和樂備神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230008,
+   "place": 112230003,
+   "name_ja": "中仙道蕨宿・苗木市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "warabi-city",
+     "url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112230009,
+   "place": 112230007,
+   "name_ja": "わらび藤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "warabi-city",
+     "url": "https://www.city.warabi.saitama.jp/shisei/nigiwai/shoko/1011151/1003186.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

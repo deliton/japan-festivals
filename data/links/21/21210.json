@@ -1,6 +1,32 @@
 [
  {
   "id": "21210-001",
+  "url": "https://ja.wikipedia.org/wiki/八王子神社_(恵那市)",
+  "source": "wikipedia",
+  "events": [
+   212100024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八王子神社_(恵那市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-002",
+  "url": "https://ja.wikipedia.org/wiki/大船神社_(恵那市)",
+  "source": "wikipedia",
+  "events": [
+   212100046
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大船神社_(恵那市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-003",
   "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
   "source": "wikipedia",
   "events": [
@@ -14,7 +40,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-002",
+  "id": "21210-004",
   "url": "https://ja.wikipedia.org/wiki/岩村町秋祭行事",
   "source": "wikipedia",
   "events": [
@@ -27,7 +53,100 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-003",
+  "id": "21210-005",
+  "url": "https://ja.wikipedia.org/wiki/武並神社",
+  "source": "wikipedia",
+  "events": [
+   212100048
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/武並神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-006",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(恵那市上矢作町下)",
+  "source": "wikipedia",
+  "events": [
+   212100040
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(恵那市上矢作町下)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-007",
+  "url": "https://ja.wikipedia.org/wiki/白山比咩神社_(恵那市)",
+  "source": "wikipedia",
+  "events": [
+   212100047
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白山比咩神社_(恵那市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-008",
+  "url": "https://ja.wikipedia.org/wiki/笠置神社_(恵那市)",
+  "source": "wikipedia",
+  "events": [
+   212100038
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/笠置神社_(恵那市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-009",
+  "url": "https://ja.wikipedia.org/wiki/龍護寺_(恵那市)",
+  "source": "wikipedia",
+  "events": [
+   212100035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/龍護寺_(恵那市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-010",
+  "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+  "source": "ena-city",
+  "events": [
+   212100003,
+   212100004,
+   212100005,
+   212100006,
+   212100007,
+   212100008,
+   212100009,
+   212100010,
+   212100011,
+   212100012,
+   212100013,
+   212100026,
+   212100027,
+   212100028,
+   212100029,
+   212100045
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/chiikishinkoka/annai/12965.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-011",
   "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/event/9584.html",
   "source": "nakatsugawa-city",
   "events": [
@@ -40,7 +159,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-004",
+  "id": "21210-012",
+  "url": "https://www.kankou-ena.jp/event/1470.php",
+  "source": "ena-tourism",
+  "events": [
+   212100035
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/1470.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-013",
   "url": "https://www.kankou-ena.jp/event/2148.php",
   "source": "ena-tourism",
   "events": [
@@ -53,7 +185,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-005",
+  "id": "21210-014",
+  "url": "https://www.kankou-ena.jp/event/2153.php",
+  "source": "ena-tourism",
+  "events": [
+   212100026
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2153.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-015",
+  "url": "https://www.kankou-ena.jp/event/2158.php",
+  "source": "ena-tourism",
+  "events": [
+   212100011
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2158.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-016",
   "url": "https://www.kankou-ena.jp/event/2160.php",
   "source": "ena-tourism",
   "events": [
@@ -66,7 +224,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-006",
+  "id": "21210-017",
+  "url": "https://www.kankou-ena.jp/event/2164.php",
+  "source": "ena-tourism",
+  "events": [
+   212100006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2164.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-018",
   "url": "https://www.kankou-ena.jp/event/2166.php",
   "source": "ena-tourism",
   "events": [
@@ -79,7 +250,98 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-007",
+  "id": "21210-019",
+  "url": "https://www.kankou-ena.jp/event/2169.php",
+  "source": "ena-tourism",
+  "events": [
+   212100028
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2169.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-020",
+  "url": "https://www.kankou-ena.jp/event/2170.php",
+  "source": "ena-tourism",
+  "events": [
+   212100029
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2170.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-021",
+  "url": "https://www.kankou-ena.jp/event/2190.php",
+  "source": "ena-tourism",
+  "events": [
+   212100027
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2190.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-022",
+  "url": "https://www.kankou-ena.jp/event/2191.php",
+  "source": "ena-tourism",
+  "events": [
+   212100010
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2191.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-023",
+  "url": "https://www.kankou-ena.jp/event/2192.php",
+  "source": "ena-tourism",
+  "events": [
+   212100008
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2192.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-024",
+  "url": "https://www.kankou-ena.jp/event/2198.php",
+  "source": "ena-tourism",
+  "events": [
+   212100009
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2198.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-025",
+  "url": "https://www.kankou-ena.jp/event/2199.php",
+  "source": "ena-tourism",
+  "events": [
+   212100007
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/2199.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-026",
   "url": "https://www.kankou-ena.jp/event/352.php",
   "source": "ena-tourism",
   "events": [
@@ -92,7 +354,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-008",
+  "id": "21210-027",
   "url": "https://www.kankou-ena.jp/event/355.php",
   "source": "ena-tourism",
   "events": [
@@ -105,7 +367,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-009",
+  "id": "21210-028",
   "url": "https://www.kankou-ena.jp/event/366.php",
   "source": "ena-tourism",
   "events": [
@@ -118,7 +380,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-010",
+  "id": "21210-029",
   "url": "https://www.kankou-ena.jp/event/375.php",
   "source": "ena-tourism",
   "events": [
@@ -131,7 +393,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-011",
+  "id": "21210-030",
+  "url": "https://www.kankou-ena.jp/event/3957.php",
+  "source": "ena-tourism",
+  "events": [
+   212100022
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/3957.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-031",
+  "url": "https://www.kankou-ena.jp/event/3964.php",
+  "source": "ena-tourism",
+  "events": [
+   212100021
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/3964.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-032",
   "url": "https://www.kankou-ena.jp/event/4289.php",
   "source": "ena-tourism",
   "events": [
@@ -144,7 +432,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-012",
+  "id": "21210-033",
   "url": "https://www.kankou-ena.jp/event/4294.php",
   "source": "ena-tourism",
   "events": [
@@ -157,7 +445,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-013",
+  "id": "21210-034",
   "url": "https://www.kankou-ena.jp/event/4407.php",
   "source": "ena-tourism",
   "events": [
@@ -170,7 +458,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-014",
+  "id": "21210-035",
   "url": "https://www.kankou-ena.jp/event/4413.php",
   "source": "ena-tourism",
   "events": [
@@ -183,7 +471,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-015",
+  "id": "21210-036",
   "url": "https://www.kankou-ena.jp/event/4442.php",
   "source": "ena-tourism",
   "events": [
@@ -196,7 +484,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-016",
+  "id": "21210-037",
   "url": "https://www.kankou-ena.jp/event/4880.php",
   "source": "ena-tourism",
   "events": [
@@ -209,7 +497,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-017",
+  "id": "21210-038",
   "url": "https://www.kankou-ena.jp/event/5206.php",
   "source": "ena-tourism",
   "events": [
@@ -222,7 +510,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-018",
+  "id": "21210-039",
+  "url": "https://www.kankou-ena.jp/event/5284.php",
+  "source": "ena-tourism",
+  "events": [
+   212100004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/5284.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-040",
   "url": "https://www.kankou-ena.jp/event/5286.php",
   "source": "ena-tourism",
   "events": [
@@ -235,7 +536,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-019",
+  "id": "21210-041",
   "url": "https://www.kankou-ena.jp/event/5642.php",
   "source": "ena-tourism",
   "events": [
@@ -248,7 +549,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-020",
+  "id": "21210-042",
   "url": "https://www.kankou-ena.jp/event/5785.php",
   "source": "ena-tourism",
   "events": [
@@ -261,7 +562,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-021",
+  "id": "21210-043",
   "url": "https://www.kankou-ena.jp/event/5787.php",
   "source": "ena-tourism",
   "events": [
@@ -274,7 +575,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-022",
+  "id": "21210-044",
   "url": "https://www.kankou-ena.jp/event/5791.php",
   "source": "ena-tourism",
   "events": [
@@ -287,10 +588,26 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-023",
+  "id": "21210-045",
+  "url": "https://www.kankou-ena.jp/event/6257.php",
+  "source": "ena-tourism",
+  "events": [
+   212100039
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-ena.jp/event/6257.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-046",
   "url": "https://www.kankou-ena.jp/event/eventcat/traditionalculture",
   "source": "ena-tourism",
-  "events": [],
+  "events": [
+   212100021,
+   212100022
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
@@ -298,7 +615,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-024",
+  "id": "21210-047",
   "url": "https://www.kankou-gifu.jp/event/detail_3142.html",
   "source": "gifu-tourism",
   "events": [
@@ -311,7 +628,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-025",
+  "id": "21210-048",
   "url": "https://www.kankou-gifu.jp/event/detail_4751.html",
   "source": "gifu-tourism",
   "events": [
@@ -324,7 +641,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-026",
+  "id": "21210-049",
   "url": "https://www.kankou-gifu.jp/event/detail_4752.html",
   "source": "gifu-tourism",
   "events": [
@@ -337,7 +654,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-027",
+  "id": "21210-050",
   "url": "https://www.kankou-gifu.jp/event/detail_4754.html",
   "source": "gifu-tourism",
   "events": [
@@ -350,7 +667,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-028",
+  "id": "21210-051",
+  "url": "https://www.kankou-gifu.jp/event/detail_4755.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100004
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_4755.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-052",
   "url": "https://www.kankou-gifu.jp/event/detail_8411.html",
   "source": "gifu-tourism",
   "events": [
@@ -363,7 +693,111 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21210-029",
+  "id": "21210-053",
+  "url": "https://www.kankou-gifu.jp/event/detail_9212.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_9212.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-054",
+  "url": "https://www.kankou-gifu.jp/event/detail_9214.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100010
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_9214.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-055",
+  "url": "https://www.kankou-gifu.jp/event/detail_9217.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100009
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_9217.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-056",
+  "url": "https://www.kankou-gifu.jp/event/detail_9218.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100007
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_9218.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-057",
+  "url": "https://www.kankou-gifu.jp/event/detail_9220.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100011
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_9220.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-058",
+  "url": "https://www.kankou-gifu.jp/event/detail_9226.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100006
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kankou-gifu.jp/event/detail_9226.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-059",
+  "url": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100002
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_4_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-060",
+  "url": "https://www.kankou-gifu.jp/event/index_8_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212100010
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_8_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21210-061",
   "url": "https://www.pref.gifu.lg.jp/page/6818.html",
   "source": "gifu-prefecture",
   "events": [

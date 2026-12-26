@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232360005,
+   "registry": null,
+   "name_ja": "明知神明宮",
+   "name_reading": null,
+   "name_en": "Myochi-shinmeigu",
+   "kind": "shrine",
+   "municipality": "23236",
+   "address_ja": null,
+   "town_ja": "明知町",
+   "town_en": "Myochicho",
+   "lat": 35.060278,
+   "lon": 137.079,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q128867056"
   }
  ],
  "events": [
@@ -250,6 +267,88 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232360005,
+   "place": 232360005,
+   "name_ja": "明知神明宮 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/明知神明宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232360006,
+   "place": 232360005,
+   "name_ja": "明知神明宮 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:24:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/明知神明宮",
      "checked_on": "2026-12-25"
     }
    ]

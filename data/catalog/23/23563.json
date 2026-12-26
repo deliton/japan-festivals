@@ -26,12 +26,12 @@
    "kind": "venue",
    "municipality": "23563",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "下黒川",
+   "town_en": "Shimokurogawa",
+   "lat": 35.170053,
+   "lon": 137.71147,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -84,6 +84,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 235630008,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "23563",
+   "address_ja": null,
+   "town_ja": "上黒川",
+   "town_en": "Kamikurogawa",
+   "lat": 35.152641,
+   "lon": 137.691099,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -103,17 +120,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "kagura",
-   "rule": null,
+   "rule": "SATSUN:11:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-11-27",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -129,6 +146,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1637/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyone-village",
+     "url": "https://www.vill.toyone.aichi.jp/soshiki/sangyo/kanko/945.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -149,7 +176,7 @@
    "category": "community",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:1",
+   "rule": "F:1:2:2",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -175,6 +202,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1639/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyone-village",
+     "url": "https://www.vill.toyone.aichi.jp/soshiki/sangyo/kanko/945.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -221,6 +253,57 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1265/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 235630005,
+   "place": 235630008,
+   "name_ja": "上黒川の花祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:1:3:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-04",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000049736.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花祭_(霜月神楽)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyone-village",
+     "url": "https://www.vill.toyone.aichi.jp/soshiki/sangyo/kanko/945.html",
      "checked_on": "2026-12-25"
     }
    ]

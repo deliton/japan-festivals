@@ -1,6 +1,17 @@
 [
  {
   "id": "30406-001",
+  "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+  "source": "wakayama-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30406-002",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -14,7 +25,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30406-002",
+  "id": "30406-003",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/susami.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -27,7 +38,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30406-003",
+  "id": "30406-004",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/susamihasiramatu.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -40,7 +51,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30406-004",
+  "id": "30406-005",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [
@@ -53,7 +64,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30406-005",
+  "id": "30406-006",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [],
@@ -64,7 +75,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30406-006",
+  "id": "30406-007",
+  "url": "https://www.town.susami.lg.jp/bousai/01/SUSAMISAI.html",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30406-008",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],

@@ -33,6 +33,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402270005,
+   "registry": null,
+   "name_ja": "鮭神社",
+   "name_reading": "さけじんじゃ",
+   "name_en": "Sake Shrine (Kama)",
+   "kind": "shrine",
+   "municipality": "40227",
+   "address_ja": null,
+   "town_ja": "大隈",
+   "town_en": "Okuma",
+   "lat": 33.537222,
+   "lon": 130.7575,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11674215"
   }
  ],
  "events": [
@@ -124,6 +141,129 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402270005,
+   "place": 402270005,
+   "name_ja": "鮭神社 例祭（献鮭祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（献鮭祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-13",
+     "end": "2027-12-13",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AE%AD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402270006,
+   "place": 402270001,
+   "name_ja": "北斗宮 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%97%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402270007,
+   "place": 402270001,
+   "name_ja": "北斗宮 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-21",
+     "end": "2027-10-21",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%97%E5%AE%AE",
      "checked_on": "2026-12-25"
     }
    ]

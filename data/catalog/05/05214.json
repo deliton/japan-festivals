@@ -67,6 +67,108 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 52140010,
+   "registry": null,
+   "name_ja": "冬師",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "冬師",
+   "town_en": "Toshi",
+   "lat": 39.186745,
+   "lon": 140.029152,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52140012,
+   "registry": null,
+   "name_ja": "釜ケ台",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "釜ケ台",
+   "town_en": "Kamagatai",
+   "lat": 39.236215,
+   "lon": 140.02898,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52140013,
+   "registry": null,
+   "name_ja": "横岡集落（サエの神小屋）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "象潟町横岡",
+   "town_en": "Kisakatamachi Yokoka",
+   "lat": 39.179491,
+   "lon": 139.987148,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52140014,
+   "registry": null,
+   "name_ja": "横岡自治会館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "象潟町横岡",
+   "town_en": "Kisakatamachi Yokoka",
+   "lat": 39.179491,
+   "lon": 139.987148,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52140015,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "象潟町横岡",
+   "town_en": "Kisakatamachi Yokoka",
+   "lat": 39.179491,
+   "lon": 139.987148,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52140016,
+   "registry": null,
+   "name_ja": "赤石集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05214",
+   "address_ja": null,
+   "town_ja": "金浦",
+   "town_en": "Konora",
+   "lat": 39.253135,
+   "lon": 139.924018,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -232,7 +334,7 @@
    "type": "matsuri",
    "has_fireworks": false,
    "category": "community",
-   "scale": "regional",
+   "scale": "national",
    "motif": "kagura",
    "rule": null,
    "every_years": 1,
@@ -255,6 +357,330 @@
     {
      "source": "nikaho-tourism",
      "url": "https://nikaho-kanko.jp/%E3%80%8C%E9%B3%A5%E6%B5%B7%E5%B1%B1%E5%B0%8F%E6%BB%9D%E7%95%AA%E6%A5%BD%E8%88%9E%E3%83%BB%E3%83%81%E3%83%A7%E3%82%A6%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%AD%E8%88%9E%E3%80%8D%E4%BB%A4%E5%92%8C8%E5%B9%B4/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.sakigake.jp/news/article/20260815AK0042/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000093447_00/重要無形民俗文化財の新指定%E3%80%80『鳥海山北麓獅子舞番楽』.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140006,
+   "place": 52140013,
+   "name_ja": "上郷の小正月行事（サエの神）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "MON:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/302/662",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140009,
+   "place": 52140014,
+   "name_ja": "鳥海山日立舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.sakigake.jp/news/article/20260815AK0042/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000093447_00/重要無形民俗文化財の新指定%E3%80%80『鳥海山北麓獅子舞番楽』.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.akita-minzoku-geino.jp/archives/619-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140010,
+   "place": 52140010,
+   "name_ja": "冬師番楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "番楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.sakigake.jp/news/article/20260815AK0042/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000093447_00/重要無形民俗文化財の新指定%E3%80%80『鳥海山北麓獅子舞番楽』.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140012,
+   "place": 52140012,
+   "name_ja": "釜ケ台番楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "番楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.sakigake.jp/news/article/20260815AK0042/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000093447_00/重要無形民俗文化財の新指定%E3%80%80『鳥海山北麓獅子舞番楽』.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140013,
+   "place": 52140015,
+   "name_ja": "横岡の獅子舞（初午）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52140014,
+   "place": 52140016,
+   "name_ja": "赤石集落の初午",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
      "checked_on": "2026-12-25"
     }
    ]

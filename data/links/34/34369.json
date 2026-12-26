@@ -1,6 +1,30 @@
 [
  {
   "id": "34369-001",
+  "url": "https://dive-hiroshima.com/events/",
+  "source": "dive-hiroshima",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://dive-hiroshima.com/events/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34369-002",
+  "url": "https://dive-hiroshima.com/events/events-24532/",
+  "source": "dive-hiroshima",
+  "events": [
+   343690005
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2022,
+  "index": "https://dive-hiroshima.com/events/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34369-003",
   "url": "https://dive-hiroshima.com/feature/feature-140337/",
   "source": "dive-hiroshima",
   "events": [
@@ -13,7 +37,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-002",
+  "id": "34369-004",
   "url": "https://dive-hiroshima.com/feature/feature-97522/",
   "source": "dive-hiroshima",
   "events": [],
@@ -24,7 +48,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-003",
+  "id": "34369-005",
   "url": "https://kagura-hanataue.jp/",
   "source": "kitahiroshima-kagura",
   "events": [
@@ -37,7 +61,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-004",
+  "id": "34369-006",
   "url": "https://kagura-hanataue.jp/news/2026/09/229/",
   "source": "kitahiroshima-kagura",
   "events": [
@@ -50,7 +74,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-005",
+  "id": "34369-007",
   "url": "https://kagura-hanataue.jp/schedule/",
   "source": "kitahiroshima-kagura",
   "events": [
@@ -73,7 +97,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-006",
+  "id": "34369-008",
   "url": "https://kitahiro.jp/about/mibu_hanadaue.html",
   "source": "other",
   "events": [
@@ -86,7 +110,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-007",
+  "id": "34369-009",
   "url": "https://kitahiro.jp/kaguracalendar/pg11212.html",
   "source": "other",
   "events": [],
@@ -97,7 +121,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-008",
+  "id": "34369-010",
+  "url": "https://kitahiro.jp/traditional_culture/dentou.html",
+  "source": "other",
+  "events": [
+   343690002,
+   343690003,
+   343690005
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://kitahiro.jp/traditional_culture/dentou.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34369-011",
   "url": "https://kitahiro.jp/traditional_culture/harahigashi-hanada.html",
   "source": "other",
   "events": [
@@ -110,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-009",
+  "id": "34369-012",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [
@@ -123,10 +162,53 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34369-010",
+  "id": "34369-013",
+  "url": "https://www.npo-hiroshima.jp/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.npo-hiroshima.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34369-014",
+  "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2025&mon=10",
+  "source": "other",
+  "events": [
+   343690008,
+   343690020
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34369-015",
+  "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=10",
+  "source": "other",
+  "events": [
+   343690020
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.npo-hiroshima.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34369-016",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
-  "events": [],
+  "events": [
+   343690001,
+   343690002,
+   343690003,
+   343690005
+  ],
   "kind": "open_data",
   "dates": "rule",
   "newest_year": 2025,

@@ -92,6 +92,46 @@
  },
  {
   "id": "23204-008",
+  "url": "https://ja.wikipedia.org/wiki/妻神社",
+  "source": "wikipedia",
+  "events": [
+   232040007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/妻神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23204-009",
+  "url": "https://ja.wikipedia.org/wiki/来る福招き猫まつり",
+  "source": "wikipedia",
+  "events": [
+   232040003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/来る福招き猫まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23204-010",
+  "url": "https://ja.wikipedia.org/wiki/深川神社",
+  "source": "wikipedia",
+  "events": [
+   232040005,
+   232040006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/深川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23204-011",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -101,6 +141,22 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23204-012",
+  "url": "https://www.seto-marutto.info/event-post/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%AE%E4%B8%BB%E3%81%AA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%A8%8B/",
+  "source": "other",
+  "events": [
+   232040002,
+   232040003,
+   232040004,
+   232040008
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.seto-marutto.info/event-post/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%AE%E4%B8%BB%E3%81%AA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%97%A5%E7%A8%8B/",
   "checked_on": "2026-12-25"
  }
 ]

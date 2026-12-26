@@ -50,6 +50,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 402160005,
+   "registry": null,
+   "name_ja": "七夕神社",
+   "name_reading": "たなばたじんじゃ",
+   "name_en": "Tanabata Shrine",
+   "kind": "shrine",
+   "municipality": "40216",
+   "address_ja": null,
+   "town_ja": "大崎",
+   "town_en": "Ozaki",
+   "lat": 33.38947,
+   "lon": 130.5632,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11353446"
   }
  ],
  "events": [
@@ -115,17 +132,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "tanabata",
-   "rule": "M:8",
+   "rule": "F:8:6:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -141,6 +158,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/august",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%A4%95%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]
@@ -233,6 +255,88 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402160007,
+   "place": 402160001,
+   "name_ja": "如意輪寺 カエル祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "カエル祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A6%82%E6%84%8F%E8%BC%AA%E5%AF%BA_%28%E5%B0%8F%E9%83%A1%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402160008,
+   "place": 402160005,
+   "name_ja": "七夕神社 願成就祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "願成就祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%A4%95%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

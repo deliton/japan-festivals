@@ -26,7 +26,8 @@
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
-   53030001
+   53030001,
+   53030002
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -36,6 +37,20 @@
  },
  {
   "id": "05303-004",
+  "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+  "source": "akita-prefecture",
+  "events": [
+   53030006,
+   53030007
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05303-005",
   "url": "https://www.city.kazuno.lg.jp/material/files/group/23/kazunochiikibunkazaihozonkatuyouchiikikeikaku_Mainstory_JanuaryChange.pdf",
   "source": "kazuno-city",
   "events": [
@@ -48,7 +63,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05303-005",
+  "id": "05303-006",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [],
@@ -59,7 +74,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05303-006",
+  "id": "05303-007",
   "url": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/2023ibento/index.html",
   "source": "kosaka-town",
   "events": [
@@ -69,6 +84,30 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/2023ibento/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05303-008",
+  "url": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/2123.html",
+  "source": "kosaka-town",
+  "events": [
+   53030002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05303-009",
+  "url": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/index.html",
+  "source": "kosaka-town",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.kosaka.akita.jp/machinososhiki/kankosangyoka/kankoshokohan/3/index.html",
   "checked_on": "2026-12-25"
  }
 ]

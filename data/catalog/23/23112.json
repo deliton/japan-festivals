@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "23112",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "本星崎町",
+   "town_en": "Motohoshizakicho",
+   "lat": 35.088486,
+   "lon": 136.934926,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -39,17 +39,17 @@
    "registry": null,
    "name_ja": "笠寺観音",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Kasadera Kannon Temple",
    "kind": "temple",
    "municipality": "23112",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "笠寺町",
+   "town_en": "Kasaderacho",
+   "lat": 35.099542,
+   "lon": 136.936692,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3193655"
   },
   {
    "id": 231120004,
@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 231120007,
+   "registry": null,
+   "name_ja": "桜神明社",
+   "name_reading": "さくらしんめいしゃ",
+   "name_en": "Sakura-shinmeisha",
+   "kind": "shrine",
+   "municipality": "23112",
+   "address_ja": null,
+   "town_ja": "呼続四丁目",
+   "town_en": "Yobitsugi 4",
+   "lat": 35.105299,
+   "lon": 136.93412,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11538181"
   }
  ],
  "events": [
@@ -115,7 +132,7 @@
    "id": 231120002,
    "place": 231120002,
    "name_ja": "本地祭り",
-   "name_reading": null,
+   "name_reading": "ほんじまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -169,6 +186,16 @@
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/本地祭り",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -188,7 +215,7 @@
    "category": "temple",
    "scale": "regional",
    "motif": "setsubun",
-   "rule": "M:2",
+   "rule": "F:2:2:2",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -219,6 +246,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2027-02-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/笠覆寺節分会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -275,6 +307,88 @@
     {
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231120005,
+   "place": 231120001,
+   "name_ja": "富部神社 よし祭り（輪くぐり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "よし祭り（輪くぐり）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/富部神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231120006,
+   "place": 231120007,
+   "name_ja": "桜神明社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/桜神明社",
      "checked_on": "2026-12-25"
     }
    ]

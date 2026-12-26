@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11230-002",
@@ -34,7 +34,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11230-004",
@@ -45,6 +45,19 @@
   "dates": "none",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11230-005",
+  "url": "https://www.city.niiza.lg.jp/site/bunkazai/hansouboutaisai.html",
+  "source": "niiza-city",
+  "events": [
+   112300002
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.niiza.lg.jp/site/bunkazai/hansouboutaisai.html",
+  "checked_on": "2026-12-26"
  }
 ]

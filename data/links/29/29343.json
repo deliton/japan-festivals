@@ -1,6 +1,33 @@
 [
  {
   "id": "29343-001",
+  "url": "https://ja.wikipedia.org/wiki/龍田大社",
+  "source": "wikipedia",
+  "events": [
+   293430004,
+   293430005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/龍田大社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29343-002",
+  "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+  "source": "nara-blue",
+  "events": [
+   293430006
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29343-003",
   "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
   "source": "nara-blue",
   "events": [
@@ -13,12 +40,26 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29343-002",
+  "id": "29343-004",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29343-005",
   "url": "https://tatsutataisha.jp/gyouji.php",
   "source": "tatsuta-taisha",
   "events": [
    293430001,
-   293430003
+   293430002,
+   293430003,
+   293430004,
+   293430005
   ],
   "kind": "shrine",
   "dates": "rule",
@@ -27,7 +68,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29343-003",
+  "id": "29343-006",
   "url": "https://www.pref.nara.lg.jp/n138/17610.html",
   "source": "nara-prefecture",
   "events": [
@@ -40,14 +81,29 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29343-004",
+  "id": "29343-007",
   "url": "https://www.town.sango.nara.jp/site/kanko/1128.html",
   "source": "sango-town",
-  "events": [],
+  "events": [
+   293430004
+  ],
   "kind": "city_tourism",
   "dates": "none",
   "newest_year": 2011,
   "index": "https://www.town.sango.nara.jp/site/kanko/1128.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29343-008",
+  "url": "https://www.town.sango.nara.jp/site/kanko/1269.html",
+  "source": "sango-town",
+  "events": [
+   293430005
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://www.town.sango.nara.jp/site/kanko/1269.html",
   "checked_on": "2026-12-25"
  }
 ]

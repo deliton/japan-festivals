@@ -356,6 +356,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q43595298"
+  },
+  {
+   "id": 402030025,
+   "registry": null,
+   "name_ja": "明治通りお祭り広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402030026,
+   "registry": null,
+   "name_ja": "宮ノ陣神社",
+   "name_reading": "みやのじんじんじゃ",
+   "name_en": "Miyanojin Shrine",
+   "kind": "shrine",
+   "municipality": "40203",
+   "address_ja": null,
+   "town_ja": "宮ノ陣五丁目",
+   "town_en": "Miyanojin 5",
+   "lat": 33.329139,
+   "lon": 130.534006,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q132129852"
+  },
+  {
+   "id": 402030027,
+   "registry": null,
+   "name_ja": "五穀神社",
+   "name_reading": "ごこくじんじゃ",
+   "name_en": "Gokoku Shrine (Kurume)",
+   "kind": "shrine",
+   "municipality": "40203",
+   "address_ja": null,
+   "town_ja": "通外町",
+   "town_en": "Torihokamachi",
+   "lat": 33.316111,
+   "lon": 130.526111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17228492"
+  },
+  {
+   "id": 402030028,
+   "registry": null,
+   "name_ja": "櫛原天満宮",
+   "name_reading": "くしはらてんまんぐう",
+   "name_en": "Kushihara-tenmangū",
+   "kind": "shrine",
+   "municipality": "40203",
+   "address_ja": null,
+   "town_ja": "東櫛原町",
+   "town_en": "Higashikushiharamachi",
+   "lat": 33.322895,
+   "lon": 130.522084,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11544662"
   }
  ],
  "events": [
@@ -406,6 +474,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/1year",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E5%A4%9C",
      "checked_on": "2026-12-25"
     }
    ]
@@ -509,6 +582,11 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/1year",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
      "checked_on": "2026-12-25"
     }
    ]
@@ -800,6 +878,47 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/november",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402030010,
+   "place": 402030025,
+   "name_ja": "水の祭典久留米まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/13539",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1521,17 +1640,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:5:3:5",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-07",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1542,6 +1661,57 @@
     {
      "source": "kurume-tourism",
      "url": "https://welcome-kurume.com/events/detail/941a19eb-24dd-4298-ba57-1bd316717efd",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%A4%A9%E5%AE%AE_%28%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402030030,
+   "place": 402030022,
+   "name_ja": "水天宮 夏大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-05",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kurume-tourism",
+     "url": "https://welcome-kurume.com/events/detail/3bc1294a-c05d-4052-88f9-2b0b8df56826",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%A4%A9%E5%AE%AE_%28%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82%29",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1680,6 +1850,129 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/march",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402030035,
+   "place": 402030026,
+   "name_ja": "宮ノ陣神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-07",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%8E%E9%99%A3%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402030036,
+   "place": 402030027,
+   "name_ja": "五穀神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A9%80%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402030037,
+   "place": 402030028,
+   "name_ja": "櫛原天満宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-29",
+     "end": "2027-11-29",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AB%9B%E5%8E%9F%E5%A4%A9%E6%BA%80%E5%AE%AE",
      "checked_on": "2026-12-25"
     }
    ]

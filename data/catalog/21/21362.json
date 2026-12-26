@@ -1,0 +1,258 @@
+{
+ "places": [
+  {
+   "id": 213620001,
+   "registry": null,
+   "name_ja": "関ケ原ふれあいセンター・笹尾山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21362",
+   "address_ja": null,
+   "town_ja": "大字関ケ原",
+   "town_en": null,
+   "lat": 35.368524,
+   "lon": 136.464997,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 213620003,
+   "registry": null,
+   "name_ja": "関ケ原古戦場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21362",
+   "address_ja": null,
+   "town_ja": "大字関ケ原",
+   "town_en": null,
+   "lat": 35.368524,
+   "lon": 136.464997,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 213620004,
+   "registry": null,
+   "name_ja": "青坂神社",
+   "name_reading": "せいばんじんじゃ",
+   "name_en": "Seiban Shrine",
+   "kind": "shrine",
+   "municipality": "21362",
+   "address_ja": null,
+   "town_ja": "大字今須",
+   "town_en": null,
+   "lat": 35.329498,
+   "lon": 136.434151,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 213620005,
+   "registry": null,
+   "name_ja": "雨壷神社",
+   "name_reading": "あまつぼじんじゃ",
+   "name_en": "Amatsubo Shrine",
+   "kind": "shrine",
+   "municipality": "21362",
+   "address_ja": null,
+   "town_ja": "大字今須",
+   "town_en": null,
+   "lat": 35.329498,
+   "lon": 136.434151,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 213620001,
+   "place": 213620001,
+   "name_ja": "関ケ原合戦祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.sekigahara1600.com/spot/kassemmatsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_9336.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/site/pressrelease/513929.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213620002,
+   "place": 213620003,
+   "name_ja": "大関ケ原祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_10130.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/site/pressrelease/513929.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/512385.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213620003,
+   "place": 213620004,
+   "name_ja": "青坂神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青坂神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213620004,
+   "place": 213620005,
+   "name_ja": "雨壷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/雨壷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

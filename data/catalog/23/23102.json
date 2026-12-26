@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "23102",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "筒井三丁目",
+   "town_en": "Tsutsui 3",
+   "lat": 35.17471,
+   "lon": 136.931663,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "23102",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "出来町三丁目",
+   "town_en": "Dekimachi 3",
+   "lat": 35.183453,
+   "lon": 136.93869,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -43,6 +43,23 @@
    "kind": "shrine",
    "municipality": "23102",
    "address_ja": null,
+   "town_ja": "矢田南一丁目",
+   "town_en": "Yadaminami 1",
+   "lat": 35.185111,
+   "lon": 136.940202,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 231020004,
+   "registry": null,
+   "name_ja": "徳川美術館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23102",
+   "address_ja": null,
    "town_ja": null,
    "town_en": null,
    "lat": null,
@@ -52,9 +69,9 @@
    "wikidata": null
   },
   {
-   "id": 231020004,
+   "id": 231020008,
    "registry": null,
-   "name_ja": "徳川美術館前広場",
+   "name_ja": "建中寺公園・建中寺",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
@@ -108,6 +125,16 @@
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/筒井町出来町天王祭",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -148,6 +175,16 @@
     {
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/筒井町出来町天王祭",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -195,6 +232,11 @@
      "source": "nagoya-city",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -240,6 +282,53 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231020005,
+   "place": 231020008,
+   "name_ja": "東区区民まつり なごやかまつり・ひがし",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1042769.html",
      "checked_on": "2026-12-25"
     }
    ]

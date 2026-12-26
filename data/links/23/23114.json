@@ -116,6 +116,109 @@
  },
  {
   "id": "23114-010",
+  "url": "https://ja.wikipedia.org/wiki/八ツ尾八幡社",
+  "source": "wikipedia",
+  "events": [
+   231140033
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八ツ尾八幡社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-011",
+  "url": "https://ja.wikipedia.org/wiki/大高祭り",
+  "source": "wikipedia",
+  "events": [
+   231140006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大高祭り",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-012",
+  "url": "https://ja.wikipedia.org/wiki/成海神社",
+  "source": "wikipedia",
+  "events": [
+   231140002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/成海神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-013",
+  "url": "https://ja.wikipedia.org/wiki/有松天満社",
+  "source": "wikipedia",
+  "events": [
+   231140007,
+   231140035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/有松天満社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-014",
+  "url": "https://ja.wikipedia.org/wiki/桶狭間神明社",
+  "source": "wikipedia",
+  "events": [
+   231140034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/桶狭間神明社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-015",
+  "url": "https://ja.wikipedia.org/wiki/鳴海八幡宮",
+  "source": "wikipedia",
+  "events": [
+   231140036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/鳴海八幡宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-016",
+  "url": "https://shibori-kaikan.com/recomended/maturi",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://shibori-kaikan.com/recomended/maturi",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-017",
+  "url": "https://shibori-kaikan.com/recomended/maturi/41th",
+  "source": "other",
+  "events": [
+   231140007
+  ],
+  "kind": "organiser",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://shibori-kaikan.com/recomended/maturi",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-018",
   "url": "https://www.atsutajingu.or.jp/jingu/about/event.html",
   "source": "atsuta-jingu",
   "events": [
@@ -130,7 +233,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23114-011",
+  "id": "23114-019",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
   "source": "nagoya-city",
   "events": [
@@ -143,7 +246,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23114-012",
+  "id": "23114-020",
+  "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/033/557/2506_midori_ren.pdf",
+  "source": "nagoya-city",
+  "events": [
+   231140037
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-021",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -156,7 +272,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23114-013",
+  "id": "23114-022",
   "url": "https://www.city.nagoya.jp/midori/oshirase/1024402/1051527.html",
   "source": "nagoya-city",
   "events": [
@@ -187,7 +303,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23114-014",
+  "id": "23114-023",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -199,6 +315,20 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23114-024",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231140001,
+   231140002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

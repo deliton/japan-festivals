@@ -1,6 +1,32 @@
 [
  {
   "id": "14364-001",
+  "url": "https://ja.wikipedia.org/wiki/世附の百万遍念仏",
+  "source": "wikipedia",
+  "events": [
+   143640001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/世附の百万遍念仏",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-002",
+  "url": "https://ja.wikipedia.org/wiki/線守稲荷神社",
+  "source": "wikipedia",
+  "events": [
+   143640008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/線守稲荷神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-003",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -11,7 +37,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-002",
+  "id": "14364-004",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -24,11 +50,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-003",
+  "id": "14364-005",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
-   143640001
+   143640001,
+   143640004
   ],
   "kind": "preservation",
   "dates": "year",
@@ -37,7 +64,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-004",
+  "id": "14364-006",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -50,12 +77,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-005",
+  "id": "14364-007",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [
    143640001,
-   143640002
+   143640002,
+   143640003
   ],
   "kind": "city_culture",
   "dates": "rule",
@@ -64,12 +92,13 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-006",
+  "id": "14364-008",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p585352.html",
   "source": "kanagawa-prefecture",
   "events": [
    143640001,
-   143640002
+   143640002,
+   143640003
   ],
   "kind": "city_culture",
   "dates": "rule",
@@ -78,7 +107,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-007",
+  "id": "14364-009",
+  "url": "https://www.town.yamakita.kanagawa.jp/0000000574.html",
+  "source": "yamakita-town",
+  "events": [
+   143640003
+  ],
+  "kind": "city_culture",
+  "dates": "both",
+  "newest_year": 2023,
+  "index": "https://www.town.yamakita.kanagawa.jp/0000000574.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-010",
+  "url": "https://www.town.yamakita.kanagawa.jp/0000004630.html",
+  "source": "yamakita-town",
+  "events": [
+   143640004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.town.yamakita.kanagawa.jp/0000004630.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-011",
   "url": "https://www.yamakita.net/event/145",
   "source": "yamakita-tourism",
   "events": [
@@ -91,15 +146,56 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14364-008",
+  "id": "14364-012",
+  "url": "https://www.yamakita.net/event/146",
+  "source": "yamakita-tourism",
+  "events": [
+   143640007
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.yamakita.net/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-013",
+  "url": "https://www.yamakita.net/event/148",
+  "source": "yamakita-tourism",
+  "events": [
+   143640006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.yamakita.net/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-014",
   "url": "https://www.yamakita.net/event/index.php",
   "source": "yamakita-tourism",
   "events": [
-   143640002
+   143640002,
+   143640006,
+   143640007
   ],
   "kind": "tourism_association",
-  "dates": "both",
-  "newest_year": 2026,
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.yamakita.net/event/index.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14364-015",
+  "url": "https://www.yamakita.net/news/614",
+  "source": "yamakita-tourism",
+  "events": [
+   143640004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
   "index": "https://www.yamakita.net/event/index.php",
   "checked_on": "2026-12-25"
  }

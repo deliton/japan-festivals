@@ -64,9 +64,26 @@
    "town_en": null,
    "lat": 35.793056,
    "lon": 139.2625,
-   "precision": "venue",
+   "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11549990"
+  },
+  {
+   "id": 132050005,
+   "registry": null,
+   "name_ja": "青梅市役所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13205",
+   "address_ja": null,
+   "town_ja": "東青梅一丁目",
+   "town_en": "Higashiome 1",
+   "lat": 35.788702,
+   "lon": 139.273069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -327,6 +344,62 @@
     {
      "source": "ome-tourism",
      "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132050007,
+   "place": 132050005,
+   "name_ja": "青梅産業観光まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ome-tourism",
+     "url": "https://www.omekanko.gr.jp/wph8gq9w/wp-content/themes/omekanko/images/pdf/ome_map_ja_06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "ome-city",
+     "url": "https://www.city.ome.tokyo.jp/soshiki/35/51297.html",
      "checked_on": "2026-12-25"
     }
    ]

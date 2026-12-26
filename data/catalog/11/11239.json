@@ -186,6 +186,91 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112390014,
+   "registry": null,
+   "name_ja": "坂戸駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112390015,
+   "registry": null,
+   "name_ja": "坂戸市入西地域",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112390017,
+   "registry": null,
+   "name_ja": "入西地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112390018,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": "大字戸宮",
+   "town_en": null,
+   "lat": 35.960975,
+   "lon": 139.426837,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112390019,
+   "registry": null,
+   "name_ja": "国渭地祗神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11239",
+   "address_ja": null,
+   "town_ja": "大字森戸",
+   "town_en": null,
+   "lat": 35.93259,
+   "lon": 139.356583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134887023"
   }
  ],
  "events": [
@@ -218,7 +303,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -226,12 +311,12 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -264,7 +349,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -272,12 +357,12 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -310,7 +395,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -318,12 +403,12 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -356,7 +441,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -364,7 +449,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -397,7 +482,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -405,7 +490,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -438,7 +523,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -446,7 +531,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -479,7 +564,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -487,7 +572,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -520,7 +605,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -528,7 +613,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -561,7 +646,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -569,13 +654,13 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
   {
    "id": 112390010,
-   "place": 112390007,
+   "place": 112390018,
    "name_ja": "戸宮の獅子舞",
    "name_reading": null,
    "name_en": null,
@@ -602,7 +687,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -610,7 +695,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -643,7 +728,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -651,7 +736,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -684,7 +769,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -692,12 +777,12 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/site/travel/517.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -730,7 +815,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -738,13 +823,13 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
   {
    "id": 112390014,
-   "place": 112390010,
+   "place": 112390019,
    "name_ja": "森戸の獅子舞",
    "name_reading": null,
    "name_en": null,
@@ -771,7 +856,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -779,7 +864,7 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -812,7 +897,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -820,7 +905,150 @@
     {
      "source": "sakado-city",
      "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112390018,
+   "place": 112390014,
+   "name_ja": "坂戸よさこい",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/368.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10559.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/坂戸よさこい",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112390021,
+   "place": 112390015,
+   "name_ja": "坂戸にっさい桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/14337.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10559.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112390024,
+   "place": 112390017,
+   "name_ja": "入西くどき",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/soshiki/47/363.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "sakado-city",
+     "url": "https://www.city.sakado.lg.jp/site/travel/10559.html",
+     "checked_on": "2026-12-26"
     }
    ]
   }

@@ -84,6 +84,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342120008,
+   "registry": null,
+   "name_ja": "御建神社",
+   "name_reading": "みたてじんじゃ",
+   "name_en": "Mitate Shrine",
+   "kind": "shrine",
+   "municipality": "34212",
+   "address_ja": null,
+   "town_ja": "西条町西条",
+   "town_en": "Saijocho Saijo",
+   "lat": 34.432944,
+   "lon": 132.744194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134974065"
   }
  ],
  "events": [
@@ -348,6 +365,47 @@
     {
      "source": "higashihiroshima-city",
      "url": "https://www.city.higashihiroshima.lg.jp/material/files/group/10/R809_koho_higashihiroshima_10-17.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342120008,
+   "place": 342120008,
+   "name_ja": "御建神社 祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%BB%BA%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

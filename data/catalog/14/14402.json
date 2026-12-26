@@ -1,0 +1,75 @@
+{
+ "places": [
+  {
+   "id": 144020002,
+   "registry": null,
+   "name_ja": "煤ヶ谷地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14402",
+   "address_ja": null,
+   "town_ja": "煤ヶ谷",
+   "town_en": "Susugaya",
+   "lat": 35.484274,
+   "lon": 139.262291,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 144020001,
+   "place": 144020002,
+   "name_ja": "青龍祭（清川村）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/event/7809",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

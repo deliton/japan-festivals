@@ -28,7 +28,9 @@
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
-   54630001
+   54630001,
+   54630002,
+   54630003
   ],
   "kind": "tourism_association",
   "dates": "year",
@@ -51,6 +53,19 @@
  },
  {
   "id": "05463-005",
+  "url": "https://www.tohokukanko.jp/attractions/detail_1007358.html",
+  "source": "other",
+  "events": [
+   54630003
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05463-006",
   "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=2432&category_id=41",
   "source": "ugo-town",
   "events": [
@@ -63,7 +78,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05463-006",
+  "id": "05463-007",
+  "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=345&category_id=133",
+  "source": "ugo-town",
+  "events": [
+   54630003
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=345&category_id=133",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05463-008",
+  "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=347&category_id=133",
+  "source": "ugo-town",
+  "events": [
+   54630002
+  ],
+  "kind": "city_events",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=347&category_id=133",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05463-009",
   "url": "https://www.town.ugo.lg.jp/sightseeing/index.html?category_id=133",
   "source": "ugo-town",
   "events": [],

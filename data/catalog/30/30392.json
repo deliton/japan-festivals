@@ -145,7 +145,7 @@
    "kind": "temple",
    "municipality": "30392",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字鐘巻",
    "town_en": null,
    "lat": 33.914492,
    "lon": 135.174544,
@@ -230,6 +230,11 @@
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_3893.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -286,6 +291,11 @@
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_3898.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -341,6 +351,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/akimaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -662,17 +677,17 @@
    "category": "temple",
    "scale": "national",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "F:4:27",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-27",
+     "end": "2027-04-27",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -683,6 +698,16 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://hidakagawa-kanko.jp/whats-new/%E9%81%93%E6%88%90%E5%AF%BA%E4%BC%9A%E5%BC%8F%E3%81%98%E3%82%83%E3%82%93%E3%81%98%E3%82%83%E3%81%8B%E8%B8%8A%E3%82%8A%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90%E3%82%92%E5%8B%9F%E9%9B%86/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
      "checked_on": "2026-12-25"
     }
    ]

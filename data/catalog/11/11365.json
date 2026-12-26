@@ -220,6 +220,125 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 113650016,
+   "registry": null,
+   "name_ja": "日本武神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "般若",
+   "town_en": "Hannya",
+   "lat": 35.992845,
+   "lon": 139.009657,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650017,
+   "registry": null,
+   "name_ja": "小鹿野市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "小鹿野",
+   "town_en": "Ogano",
+   "lat": 36.023045,
+   "lon": 139.002881,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650018,
+   "registry": null,
+   "name_ja": "国民宿舎「両神荘」周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "両神小森",
+   "town_en": "Ryokamikomori",
+   "lat": 35.993724,
+   "lon": 138.915121,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650019,
+   "registry": null,
+   "name_ja": "小鹿野町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "小鹿野",
+   "town_en": "Ogano",
+   "lat": 36.023045,
+   "lon": 139.002881,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650020,
+   "registry": null,
+   "name_ja": "旧三田川中学校周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 113650021,
+   "registry": null,
+   "name_ja": "河原沢川の川原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "河原沢",
+   "town_en": "Kawarasawa",
+   "lat": 36.0487,
+   "lon": 138.864953,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113650022,
+   "registry": null,
+   "name_ja": "出原の諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11365",
+   "address_ja": null,
+   "town_ja": "両神薄",
+   "town_en": "Ryokamisusuki",
+   "lat": 36.015459,
+   "lon": 138.925755,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -252,7 +371,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -260,17 +379,17 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/jan-01/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -303,7 +422,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -311,17 +430,63 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/jan-02/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650003,
+   "place": 113650016,
+   "name_ja": "十六様（神楽・歌舞伎）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SAT:3:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-13",
+     "end": "2027-03-13",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/mar-01/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -354,7 +519,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -362,12 +527,12 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/mar-02/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -400,7 +565,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -408,12 +573,12 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/apr-02/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -446,7 +611,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -454,12 +619,12 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/apr-05/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -479,20 +644,20 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "danjiri",
-   "rule": "M:4",
+   "rule": "WD:4:3:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-16",
+     "end": "2027-04-17",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -500,12 +665,17 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/apr-06/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父三大春まつり",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -538,7 +708,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -546,12 +716,12 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/may-01/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -584,7 +754,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -592,12 +762,58 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/may-02/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650010,
+   "place": 113650017,
+   "name_ja": "小鹿野夏祭り（お祇園）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "WD:7:4:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/jul-01/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -630,7 +846,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -638,12 +854,12 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/oct-01/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -676,7 +892,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -684,12 +900,12 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/oct-02/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -722,7 +938,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -730,12 +946,58 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/oct-03/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650017,
+   "place": 113650018,
+   "name_ja": "小鹿野町両神ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/nov-01/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ogano-tourism",
+     "url": "https://kanko-ogano.jp/event/",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -768,7 +1030,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -776,17 +1038,58 @@
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/dec-01/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ogano-tourism",
      "url": "https://kanko-ogano.jp/event/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650019,
+   "place": 113650019,
+   "name_ja": "小鹿野町歌舞伎・郷土芸能祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:11:3:6:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-20",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -819,7 +1122,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -827,7 +1130,136 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650021,
+   "place": 113650020,
+   "name_ja": "おがの花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-16",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/137040/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650022,
+   "place": 113650021,
+   "name_ja": "河原沢のオヒナゲエ（お雛粥）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113650023,
+   "place": 113650022,
+   "name_ja": "出原の天気占い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-25",
+     "end": "2027-02-25",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
     }
    ]
   }

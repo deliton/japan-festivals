@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "05349",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "八森",
+   "town_en": "Hachimori Ienoshiro",
+   "lat": 40.396356,
+   "lon": 140.03869,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -52,17 +52,17 @@
    "category": "shrine",
    "scale": "national",
    "motif": "mikoshi",
-   "rule": null,
+   "rule": "F:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -78,6 +78,11 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白瀑神社",
      "checked_on": "2026-12-25"
     }
    ]

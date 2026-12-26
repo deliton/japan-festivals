@@ -101,6 +101,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q48759576"
+  },
+  {
+   "id": 362050007,
+   "registry": null,
+   "name_ja": "忌部神社",
+   "name_reading": "いんべじんじゃ",
+   "name_en": "Inbe Shrine",
+   "kind": "shrine",
+   "municipality": "36205",
+   "address_ja": null,
+   "town_ja": "山川町岩戸",
+   "town_en": "Yamakawacho Iwato",
+   "lat": 34.054445,
+   "lon": 134.266805,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11490723"
   }
  ],
  "events": [
@@ -120,17 +137,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "W:11:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-11-27",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -141,6 +158,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/19023",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshinogawa-city",
+     "url": "https://www.city.yoshinogawa.lg.jp/docs/2025102700038/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -161,19 +183,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "WD:10:4:4:0:31",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-22",
+     "end": "2027-11-22",
      "month": 10,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-10-29",
+     "alternative_end": "2027-11-29",
      "checked_on": "2026-12-25"
     }
    ],
@@ -182,6 +204,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1812",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshinogawa-city",
+     "url": "https://www.city.yoshinogawa.lg.jp/docs/2025091200021/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -202,17 +229,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "F:8:16",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -223,6 +250,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/61948",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshinogawa-city",
+     "url": "https://www.city.yoshinogawa.lg.jp/docs/2025062500044/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -397,6 +429,52 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1685",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshinogawa-city",
+     "url": "https://www.city.yoshinogawa.lg.jp/category/mokuteki/event/more@docs_6@g_023001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362050008,
+   "place": 362050007,
+   "name_ja": "忌部神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/忌部神社_(吉野川市)",
      "checked_on": "2026-12-25"
     }
    ]

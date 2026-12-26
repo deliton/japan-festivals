@@ -254,6 +254,159 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11529437"
+  },
+  {
+   "id": 142060016,
+   "registry": null,
+   "name_ja": "大久保神社",
+   "name_reading": "おくぼじんじゃ",
+   "name_en": "Okubo Shrine (250-0045)",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "城山三丁目",
+   "town_en": "Shiroyama 3",
+   "lat": 35.252671,
+   "lon": 139.147449,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q123047619"
+  },
+  {
+   "id": 142060017,
+   "registry": null,
+   "name_ja": "大美和神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "江之浦",
+   "town_en": "Enora",
+   "lat": 35.190639,
+   "lon": 139.131583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q123044569"
+  },
+  {
+   "id": 142060018,
+   "registry": null,
+   "name_ja": "菅原神社（天神宮）",
+   "name_reading": null,
+   "name_en": "Sugawara Shrine (256-0812)",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "国府津",
+   "town_en": "Kozu",
+   "lat": 35.282444,
+   "lon": 139.207472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85883457"
+  },
+  {
+   "id": 142060019,
+   "registry": null,
+   "name_ja": "佐奈田霊社",
+   "name_reading": "さなだれいしゃ",
+   "name_en": "Sanada-reisha",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "石橋",
+   "town_en": "Ishibashi",
+   "lat": 35.218786,
+   "lon": 139.12,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 142060020,
+   "registry": null,
+   "name_ja": "神山神社",
+   "name_reading": "かみやまじんじゃ",
+   "name_en": "Kamiyama Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "井細田",
+   "town_en": "Isaida",
+   "lat": 35.266606,
+   "lon": 139.145931,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q20043067"
+  },
+  {
+   "id": 142060021,
+   "registry": null,
+   "name_ja": "紀伊神社",
+   "name_reading": "きいじんじゃ",
+   "name_en": "Kii Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "早川一丁目",
+   "town_en": "Hayakawa 1",
+   "lat": 35.233953,
+   "lon": 139.141797,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q112042855"
+  },
+  {
+   "id": 142060022,
+   "registry": null,
+   "name_ja": "居神神社",
+   "name_reading": "いがみじんじゃ",
+   "name_en": "Igami Shrine (250-0045)",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "城山四丁目",
+   "town_en": "Shiroyama 4",
+   "lat": 35.247018,
+   "lon": 139.148177,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q20043066"
+  },
+  {
+   "id": 142060023,
+   "registry": null,
+   "name_ja": "大稲荷神社",
+   "name_reading": null,
+   "name_en": "Dai Inari Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "城山一丁目",
+   "town_en": "Shiroyama 1",
+   "lat": 35.259444,
+   "lon": 139.154722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438357"
+  },
+  {
+   "id": 142060024,
+   "registry": null,
+   "name_ja": "報徳二宮神社",
+   "name_reading": null,
+   "name_en": "Hōtoku Ninomiya Shrine",
+   "kind": "shrine",
+   "municipality": "14206",
+   "address_ja": null,
+   "town_ja": "南町一丁目",
+   "town_en": "Minamicho 1",
+   "lat": 35.25,
+   "lon": 139.152778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11428033"
   }
  ],
  "events": [
@@ -627,6 +780,11 @@
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寺山神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -728,17 +886,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:5",
+   "rule": "F:5:4:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -749,6 +907,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/山王神社_(小田原市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -810,17 +973,17 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -837,6 +1000,11 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小田原酒匂川花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -894,6 +1062,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小田原北條五代祭り",
      "checked_on": "2026-12-25"
     }
    ]
@@ -982,6 +1155,457 @@
     {
      "source": "other",
      "url": "https://www.odawara-kankou.com/topics/article/reitaisai.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060017,
+   "place": 142060016,
+   "name_ja": "大久保神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大久保神社_(小田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060018,
+   "place": 142060017,
+   "name_ja": "大美和神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大美和神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060019,
+   "place": 142060018,
+   "name_ja": "菅原神社 例祭（国府津の天神さん）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/菅原神社_(小田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060020,
+   "place": 142060019,
+   "name_ja": "佐奈田霊社 大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/佐奈田霊社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060021,
+   "place": 142060020,
+   "name_ja": "神山神社 例祭・神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭・神幸祭",
+   "title_en": "Annual Festival and Procession",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神山神社_(小田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060022,
+   "place": 142060021,
+   "name_ja": "紀伊神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:22:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-22",
+     "end": "2027-04-23",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/紀伊神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060023,
+   "place": 142060022,
+   "name_ja": "居神神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/居神神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060024,
+   "place": 142060023,
+   "name_ja": "大稲荷神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060025,
+   "place": 142060024,
+   "name_ja": "報徳二宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/報徳二宮神社_(小田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060026,
+   "place": 142060002,
+   "name_ja": "宗我神社 流鏑馬神事（梅祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "流鏑馬神事（梅祭り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宗我神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142060027,
+   "place": 142060002,
+   "name_ja": "宗我神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-17",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宗我神社",
      "checked_on": "2026-12-25"
     }
    ]

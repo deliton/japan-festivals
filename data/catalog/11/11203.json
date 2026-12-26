@@ -16,6 +16,125 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q115117373"
+  },
+  {
+   "id": 112030003,
+   "registry": null,
+   "name_ja": "川口神社",
+   "name_reading": "かわぐちじんじゃ",
+   "name_en": "Kawaguchi Shrine",
+   "kind": "shrine",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "金山町",
+   "town_en": "Kanayamacho",
+   "lat": 35.798194,
+   "lon": 139.722694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11478047"
+  },
+  {
+   "id": 112030004,
+   "registry": null,
+   "name_ja": "川口オートレース場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112030005,
+   "registry": null,
+   "name_ja": "元郷氷川神社",
+   "name_reading": null,
+   "name_en": "Motogō Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "元郷一丁目",
+   "town_en": "Motogo 1",
+   "lat": 35.800278,
+   "lon": 139.734528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11388071"
+  },
+  {
+   "id": 112030006,
+   "registry": null,
+   "name_ja": "鎮守氷川神社",
+   "name_reading": null,
+   "name_en": "Chinju Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "青木五丁目",
+   "town_en": "Aoki 5",
+   "lat": 35.81725,
+   "lon": 139.723,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11651161"
+  },
+  {
+   "id": 112030007,
+   "registry": null,
+   "name_ja": "峯ヶ岡八幡神社",
+   "name_reading": "みねがおかはちまんじんじゃ",
+   "name_en": "Minegaoka Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "大字峯",
+   "town_en": null,
+   "lat": 35.832361,
+   "lon": 139.769444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109603456"
+  },
+  {
+   "id": 112030008,
+   "registry": null,
+   "name_ja": "前川神社",
+   "name_reading": "まえかわじんじゃ",
+   "name_en": "Maekawa Shrine",
+   "kind": "shrine",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "前川三丁目",
+   "town_en": "Maekawa 3",
+   "lat": 35.840861,
+   "lon": 139.713278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q18339339"
+  },
+  {
+   "id": 112030009,
+   "registry": null,
+   "name_ja": "金山神社（川口神社境内）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11203",
+   "address_ja": null,
+   "town_ja": "金山町",
+   "town_en": "Kanayamacho",
+   "lat": 35.796664,
+   "lon": 139.721908,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -48,7 +167,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,7 +175,407 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030004,
+   "place": 112030004,
+   "name_ja": "たたら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kawaguchi-city",
+     "url": "https://www.city.kawaguchi.lg.jp/soshiki/01060/010/26040.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kawaguchi-city",
+     "url": "https://www.city.kawaguchi.lg.jp/material/files/group/3/2026_09-02.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/たたら祭り",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030005,
+   "place": 112030003,
+   "name_ja": "川口神社 おかめ市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おかめ市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-15",
+     "end": "2027-12-15",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawaguchi-city",
+     "url": "https://www.city.kawaguchi.lg.jp/soshiki/05010/060/kouzi/Kouzi_1.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/川口神社_(川口市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030006,
+   "place": 112030003,
+   "name_ja": "川口神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:19:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/川口神社_(川口市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030007,
+   "place": 112030009,
+   "name_ja": "金山神社 例祭（獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:5:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/川口神社_(川口市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030008,
+   "place": 112030005,
+   "name_ja": "元郷氷川神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/元郷氷川神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030009,
+   "place": 112030005,
+   "name_ja": "元郷氷川神社 神燈祭・七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神燈祭・七夕まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "SAT:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-03",
+     "end": "2027-07-03",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/元郷氷川神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030010,
+   "place": 112030006,
+   "name_ja": "鎮守氷川神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鎮守氷川神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030011,
+   "place": 112030007,
+   "name_ja": "峯ヶ岡八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/峯ヶ岡八幡神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112030012,
+   "place": 112030008,
+   "name_ja": "前川神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/前川神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

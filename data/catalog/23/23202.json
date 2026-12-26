@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "23202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "元能見町",
+   "town_en": "Motonomicho",
+   "lat": 34.966323,
+   "lon": 137.161124,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -43,12 +43,12 @@
    "kind": "shrine",
    "municipality": "23202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "樫山町",
+   "town_en": "Kashiyamacho",
+   "lat": 34.922837,
+   "lon": 137.283848,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -94,12 +94,12 @@
    "kind": "shrine",
    "municipality": "23202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "本宿町",
+   "town_en": "Motojukucho",
+   "lat": 34.891093,
+   "lon": 137.263104,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -230,12 +230,12 @@
    "kind": "shrine",
    "municipality": "23202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "伊賀町",
+   "town_en": "Igacho",
+   "lat": 34.96975,
+   "lon": 137.16768,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -283,10 +283,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.982636,
+   "lon": 137.157818,
+   "precision": "town_group",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -407,6 +407,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232020032,
+   "registry": null,
+   "name_ja": "籠田公園前 伝馬通",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 232020035,
+   "registry": null,
+   "name_ja": "六ツ美悠紀斎田（地域交流センター六ツ美分館・悠紀の里）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "中島町",
+   "town_en": "Nakajimacho",
+   "lat": 34.882464,
+   "lon": 137.112444,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 232020037,
+   "registry": null,
+   "name_ja": "山中八幡宮",
+   "name_reading": "やまなかはちまんぐう",
+   "name_en": "Yamanaka Hachimangū",
+   "kind": "shrine",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "舞木町",
+   "town_en": "Maigicho",
+   "lat": 34.904058,
+   "lon": 137.232328,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11466128"
+  },
+  {
+   "id": 232020038,
+   "registry": null,
+   "name_ja": "石座神社",
+   "name_reading": "いしざじんじゃ",
+   "name_en": "Ishiza Shrine",
+   "kind": "shrine",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "石原町",
+   "town_en": "Ishiharacho",
+   "lat": 34.936423,
+   "lon": 137.392358,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 232020039,
+   "registry": null,
+   "name_ja": "日吉神社 (岡崎市中金町)",
+   "name_reading": "ひよしじんじゃ",
+   "name_en": "Hiyoshi Shrine",
+   "kind": "shrine",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "中金町",
+   "town_en": "Nakaganecho",
+   "lat": 34.935093,
+   "lon": 137.362839,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11505068"
+  },
+  {
+   "id": 232020040,
+   "registry": null,
+   "name_ja": "八剱神社",
+   "name_reading": "やつるぎじんじゃ",
+   "name_en": "Yatsurugi Shrine",
+   "kind": "shrine",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "千万町町",
+   "town_en": "Zemanjocho",
+   "lat": 34.975705,
+   "lon": 137.383823,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 232020041,
+   "registry": null,
+   "name_ja": "称名寺",
+   "name_reading": null,
+   "name_en": "Shōmyō-ji Temple",
+   "kind": "temple",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "藤川町",
+   "town_en": "Fujikawacho",
+   "lat": 34.91025,
+   "lon": 137.223806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22119025"
+  },
+  {
+   "id": 232020042,
+   "registry": null,
+   "name_ja": "若宮八幡宮",
+   "name_reading": null,
+   "name_en": "Wakamiya Hachiman‑gū",
+   "kind": "shrine",
+   "municipality": "23202",
+   "address_ja": null,
+   "town_ja": "朝日町",
+   "town_en": "Asahicho",
+   "lat": 34.95075,
+   "lon": 137.178194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11616251"
   }
  ],
  "events": [
@@ -448,6 +584,11 @@
      "source": "aichi-prefecture",
      "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/矢作神社秋の大祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -455,7 +596,7 @@
    "id": 232020002,
    "place": 232020002,
    "name_ja": "能見神明宮大祭",
-   "name_reading": null,
+   "name_reading": "のみしんめいぐうたいさい",
    "name_en": null,
    "title_ja": "大祭",
    "title_en": null,
@@ -469,7 +610,7 @@
    "motif": "danjiri",
    "rule": "W:5:2",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -483,7 +624,23 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2019,
+     "day": "2019-05-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-05-13",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-05-11",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-prefecture",
@@ -509,6 +666,11 @@
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-05-01/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/能見神明宮大祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -530,7 +692,7 @@
    "motif": "danjiri",
    "rule": "S:4:2",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -544,7 +706,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2017,
+     "day": "2017-04-09",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-prefecture",
@@ -559,6 +727,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/2098/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/須賀神社大祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -700,7 +873,7 @@
    "id": 232020007,
    "place": 232020007,
    "name_ja": "岡崎城下家康公夏まつり 花火大会",
-   "name_reading": null,
+   "name_reading": "おかざきじょうかいえやすこうなつまつりはなびたいかい",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -712,7 +885,69 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2022,
+     "day": "2022-08-06",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-08-05",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/1602/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岡崎城下家康公夏まつり花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020008,
+   "place": 232020032,
+   "name_ja": "岡崎城下家康公夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
@@ -721,7 +956,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": null,
+     "month": 8,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -732,12 +967,27 @@
    "sources": [
     {
      "source": "aichi-now",
-     "url": "https://aichinow.pref.aichi.jp/events/detail/1602/",
+     "url": "https://aichinow.pref.aichi.jp/events/detail/89/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/features/detail/105/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
      "checked_on": "2026-12-25"
     },
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/feature/natsumatsuri/natsumatsuri",
      "checked_on": "2026-12-25"
     }
    ]
@@ -758,23 +1008,29 @@
    "category": "city",
    "scale": "national",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "S:4:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2019,
+     "day": "2019-04-07",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-now",
@@ -784,6 +1040,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/90/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/家康行列",
      "checked_on": "2026-12-25"
     }
    ]
@@ -945,7 +1206,7 @@
    "rule": "M:2",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -958,7 +1219,18 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2017,
+     "day": "2017-02-11",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-02-11",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-now",
@@ -973,6 +1245,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-02-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/滝山寺鬼まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2190,6 +2467,293 @@
     {
      "source": "okazaki-tourism",
      "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020047,
+   "place": 232020035,
+   "name_ja": "六ツ美悠紀斎田 お田植えまつり",
+   "name_reading": "むつみゆきさいでんおたうえまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/六ツ美悠紀斎田お田植えまつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020049,
+   "place": 232020037,
+   "name_ja": "デンデンガッサリ（山中八幡宮 御田植祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/山中八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020050,
+   "place": 232020038,
+   "name_ja": "石座神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/石座神社_(岡崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020051,
+   "place": 232020039,
+   "name_ja": "日吉神社 秋の例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日吉神社_(岡崎市中金町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020052,
+   "place": 232020040,
+   "name_ja": "千万町 八剱神社 春の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:4:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八剱神社_(岡崎市千万町町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020053,
+   "place": 232020041,
+   "name_ja": "称名寺 延命子安地蔵まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "延命子安地蔵まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:24:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/称名寺_(岡崎市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232020054,
+   "place": 232020042,
+   "name_ja": "若宮八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/若宮八幡宮_(岡崎市)",
      "checked_on": "2026-12-25"
     }
    ]

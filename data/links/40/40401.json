@@ -1,6 +1,31 @@
 [
  {
   "id": "40401-001",
+  "url": "https://k-i-lin.jp/topics/event/",
+  "source": "kitakyushu-area",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://k-i-lin.jp/topics/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40401-002",
+  "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
+  "source": "kitakyushu-area",
+  "events": [
+   404010004,
+   404010005
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://k-i-lin.jp/topics/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40401-003",
   "url": "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=1060&class_set_id=2&class_id=3",
   "source": "kotake-town",
   "events": [],
@@ -8,6 +33,19 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=1060&class_set_id=2&class_id=3",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40401-004",
+  "url": "https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=3460",
+  "source": "kotake-town",
+  "events": [
+   404010004
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

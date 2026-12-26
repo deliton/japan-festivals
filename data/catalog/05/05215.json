@@ -67,6 +67,159 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 52150010,
+   "registry": null,
+   "name_ja": "白岩城址",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "角館町白岩",
+   "town_en": "Kakunodatemachi Shiraiwa",
+   "lat": 39.583577,
+   "lon": 140.65018,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52150011,
+   "registry": null,
+   "name_ja": "塞の神堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52150012,
+   "registry": null,
+   "name_ja": "たざわ湖スキー場 特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "田沢湖生保内",
+   "town_en": "Tazawako Obonai",
+   "lat": 39.716218,
+   "lon": 140.747015,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52150013,
+   "registry": null,
+   "name_ja": "田沢湖 白浜 おまつり広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 52150014,
+   "registry": null,
+   "name_ja": "立町ポケットパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "角館町",
+   "town_en": "Kakunodatemachi Iwase",
+   "lat": 39.593981,
+   "lon": 140.576616,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52150015,
+   "registry": null,
+   "name_ja": "仙北市役所田沢湖庁舎前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "田沢湖生保内",
+   "town_en": "Tazawako Obonai",
+   "lat": 39.716218,
+   "lon": 140.747015,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52150016,
+   "registry": null,
+   "name_ja": "桧木内川堤・武家屋敷通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "角館町",
+   "town_en": "Kakunodatemachi Iwase",
+   "lat": 39.593981,
+   "lon": 140.576616,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52150017,
+   "registry": null,
+   "name_ja": "雲巌寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "角館町白岩",
+   "town_en": "Kakunodatemachi Shiraiwa",
+   "lat": 39.583577,
+   "lon": 140.65018,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52150018,
+   "registry": null,
+   "name_ja": "御座石神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05215",
+   "address_ja": null,
+   "town_ja": "西木町桧木内",
+   "town_en": "Nishikicho Hinokinai",
+   "lat": 39.768589,
+   "lon": 140.57788,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -249,6 +402,399 @@
    ]
   },
   {
+   "id": 52150004,
+   "place": 52150010,
+   "name_ja": "白岩城址燈火祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "燈火祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "NEAR:2:6:5:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-07",
+     "end": "2026-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150005,
+   "place": 52150011,
+   "name_ja": "中里のカンデッコあげ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.bunka.go.jp/prmagazine/rensai/matsuri/matsuri_026.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.sakigake.jp/news/article/20260120AK0005/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150006,
+   "place": 52150012,
+   "name_ja": "田沢湖高原雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:2:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-21",
+     "end": "2026-02-22",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/event.php?id=960",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150007,
+   "place": 52150013,
+   "name_ja": "たざわ湖・龍神まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-27",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/event.php?id=926",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150008,
+   "place": 52150014,
+   "name_ja": "角館の送り盆行事（ささら舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/event.php?id=998",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150009,
+   "place": 52150015,
+   "name_ja": "生保内節盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "S:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/event.php?id=1321",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150010,
+   "place": 52150016,
+   "name_ja": "角館の桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-05-05",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/index.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/event/event.php?id=1369",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 52150011,
    "place": 52150005,
    "name_ja": "抱返り紅葉祭",
@@ -341,6 +887,98 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150013,
+   "place": 52150017,
+   "name_ja": "白岩ささら",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:8:13:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "semboku-city",
+     "url": "https://www.city.semboku.akita.jp/sightseeing/spot/05_shiro-sasara.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-prefecture",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.akita-minzoku-geino.jp/archives/ja/6915/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52150016,
+   "place": 52150018,
+   "name_ja": "御座石神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-10",
+     "end": "2027-08-10",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御座石神社",
      "checked_on": "2026-12-25"
     }
    ]

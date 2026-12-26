@@ -390,6 +390,142 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332150028,
+   "registry": null,
+   "name_ja": "讃甘神社",
+   "name_reading": "さのもじんじゃ",
+   "name_en": "Sanomo Shrine",
+   "kind": "shrine",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "宮本",
+   "town_en": "Miyamoto",
+   "lat": 35.095475,
+   "lon": 134.327808,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11632560"
+  },
+  {
+   "id": 332150029,
+   "registry": null,
+   "name_ja": "大聖寺",
+   "name_reading": null,
+   "name_en": "Daishō-ji Temple",
+   "kind": "temple",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "大聖寺",
+   "town_en": "Daishoji",
+   "lat": 35.041758,
+   "lon": 134.282703,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438526"
+  },
+  {
+   "id": 332150030,
+   "registry": null,
+   "name_ja": "旧粟井村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "粟井中",
+   "town_en": "Awainaka",
+   "lat": 35.071095,
+   "lon": 134.23706,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332150031,
+   "registry": null,
+   "name_ja": "大芦高原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "上山",
+   "town_en": "Ueyama",
+   "lat": 34.899635,
+   "lon": 134.145417,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332150032,
+   "registry": null,
+   "name_ja": "美作市営駐車場（湯郷温泉）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "湯郷",
+   "town_en": "Yunogo",
+   "lat": 34.995125,
+   "lon": 134.137822,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332150033,
+   "registry": null,
+   "name_ja": "湯郷温泉観光案内所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "湯郷",
+   "town_en": "Yunogo",
+   "lat": 34.995125,
+   "lon": 134.137822,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332150034,
+   "registry": null,
+   "name_ja": "久賀ダム親水公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "久賀",
+   "town_en": "Kuga",
+   "lat": 35.098306,
+   "lon": 134.227662,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332150035,
+   "registry": null,
+   "name_ja": "鎌坂峠ツツジ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33215",
+   "address_ja": null,
+   "town_ja": "宮本",
+   "town_en": "Miyamoto",
+   "lat": 35.093701,
+   "lon": 134.336774,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -409,17 +545,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "F:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -427,6 +563,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
@@ -470,6 +611,11 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
      "checked_on": "2026-12-25"
     }
@@ -509,6 +655,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
@@ -552,6 +703,11 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
      "checked_on": "2026-12-25"
     }
@@ -591,6 +747,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
@@ -634,6 +795,11 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
      "checked_on": "2026-12-25"
     }
@@ -673,6 +839,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
@@ -716,6 +887,11 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
      "checked_on": "2026-12-25"
     }
@@ -753,8 +929,71 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-14",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150010,
+   "place": 332150011,
+   "name_ja": "大原秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-10",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
@@ -798,6 +1037,11 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
      "checked_on": "2026-12-25"
     }
@@ -819,27 +1063,43 @@
    "category": "temple",
    "scale": "regional",
    "motif": "fire",
-   "rule": "M:9",
+   "rule": "F:9:7:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-07",
+     "end": "2027-09-08",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-07",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/道仙寺",
      "checked_on": "2026-12-25"
     }
    ]
@@ -876,8 +1136,19 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-03-20",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
@@ -1665,6 +1936,452 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150036,
+   "place": 332150028,
+   "name_ja": "讃甘神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/讃甘神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150037,
+   "place": 332150028,
+   "name_ja": "讃甘神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/讃甘神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150038,
+   "place": 332150029,
+   "name_ja": "大聖寺 あじさい花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "あじさい花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大聖寺_(美作市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150039,
+   "place": 332150030,
+   "name_ja": "能登香の里 粟井村 田植え祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-31",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_23.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150040,
+   "place": 332150031,
+   "name_ja": "大芦高原 初日の出まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初日の出まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150041,
+   "place": 332150032,
+   "name_ja": "湯郷温泉ホタル祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-06-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150042,
+   "place": 332150033,
+   "name_ja": "湯郷温泉 浴衣夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150043,
+   "place": 332150033,
+   "name_ja": "こども夜市（湯郷温泉）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-05",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150044,
+   "place": 332150034,
+   "name_ja": "にじますのつかみどり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332150045,
+   "place": 332150035,
+   "name_ja": "武蔵の里つつじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-05",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/mimasaka/event/index.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": 132040002,
+   "registry": null,
+   "name_ja": "三鷹駅南口 中央通り商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132040003,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": "てんじんしゃ",
+   "name_en": "Tenjin-sha",
+   "kind": "shrine",
+   "municipality": "13204",
+   "address_ja": null,
+   "town_ja": "新川二丁目",
+   "town_en": "Shinkawa 2",
+   "lat": 35.680722,
+   "lon": 139.577639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929555"
+  },
+  {
+   "id": 132040004,
+   "registry": null,
+   "name_ja": "八幡大神社",
+   "name_reading": "はちまんだいじんじゃ",
+   "name_en": "Hachiman Daijinja",
+   "kind": "shrine",
+   "municipality": "13204",
+   "address_ja": null,
+   "town_ja": "下連雀四丁目",
+   "town_en": "Shimorenjaku 4",
+   "lat": 35.694444,
+   "lon": 139.559444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11390936"
+  }
+ ],
+ "events": [
+  {
+   "id": 132040001,
+   "place": 132040002,
+   "name_ja": "三鷹阿波おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitaka-city",
+     "url": "https://www.city.mitaka.lg.jp/c_event/120/120053.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132040002,
+   "place": 132040003,
+   "name_ja": "天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天神社_(三鷹市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132040003,
+   "place": 132040004,
+   "name_ja": "八幡大神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡大神社_(三鷹市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

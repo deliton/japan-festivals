@@ -33,6 +33,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 24420004,
+   "registry": null,
+   "name_ja": "ひばり野公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02442",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 24420005,
+   "registry": null,
+   "name_ja": "五戸町中心商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02442",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 24420006,
+   "registry": null,
+   "name_ja": "桜沼公園駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02442",
+   "address_ja": null,
+   "town_ja": "大字上市川",
+   "town_en": null,
+   "lat": 40.562765,
+   "lon": 141.39458,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -151,6 +202,155 @@
     {
      "source": "gonohe-town",
      "url": "https://www.town.gonohe.aomori.jp/kankou/event/001.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24420003,
+   "place": 24420006,
+   "name_ja": "ごのへdeランタンフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_8992.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24420004,
+   "place": 24420004,
+   "name_ja": "ごのへ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gonohe-town",
+     "url": "https://www.town.gonohe.aomori.jp/kurashi/sougouseisaku/2026-0721-1331-95.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 24420005,
+   "place": 24420005,
+   "name_ja": "五戸町産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
      "checked_on": "2026-12-25"
     }
    ]

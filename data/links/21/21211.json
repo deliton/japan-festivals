@@ -1,6 +1,58 @@
 [
  {
   "id": "21211-001",
+  "url": "https://ja.wikipedia.org/wiki/万尺寺",
+  "source": "wikipedia",
+  "events": [
+   212110009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/万尺寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-002",
+  "url": "https://ja.wikipedia.org/wiki/中山神社_(美濃加茂市)",
+  "source": "wikipedia",
+  "events": [
+   212110007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/中山神社_(美濃加茂市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-003",
+  "url": "https://ja.wikipedia.org/wiki/古井神社_(美濃加茂市)",
+  "source": "wikipedia",
+  "events": [
+   212110006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/古井神社_(美濃加茂市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-004",
+  "url": "https://ja.wikipedia.org/wiki/縣主神社_(美濃加茂市)",
+  "source": "wikipedia",
+  "events": [
+   212110008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/縣主神社_(美濃加茂市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-005",
   "url": "https://www.kankou-gifu.jp/event/detail_3958.html",
   "source": "gifu-tourism",
   "events": [
@@ -13,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21211-002",
+  "id": "21211-006",
   "url": "https://www.kankou-gifu.jp/event/detail_5261.html",
   "source": "gifu-tourism",
   "events": [
@@ -26,7 +78,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21211-003",
+  "id": "21211-007",
   "url": "https://www.kankou-gifu.jp/event/detail_6764.html",
   "source": "gifu-tourism",
   "events": [
@@ -39,7 +91,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21211-004",
+  "id": "21211-008",
   "url": "https://www.kankou-gifu.jp/event/detail_6765.html",
   "source": "gifu-tourism",
   "events": [
@@ -52,7 +104,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21211-005",
+  "id": "21211-009",
   "url": "https://www.kankou-gifu.jp/event/detail_9585.html",
   "source": "gifu-tourism",
   "events": [
@@ -62,6 +114,41 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.kankou-gifu.jp/event/detail_9585.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-010",
+  "url": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-011",
+  "url": "https://www.kankou-gifu.jp/event/index_5_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   212110005
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_5_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21211-012",
+  "url": "https://www.kankou-gifu.jp/event/index_6_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_6_2__35__0__.html",
   "checked_on": "2026-12-25"
  }
 ]

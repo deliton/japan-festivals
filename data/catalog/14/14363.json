@@ -118,6 +118,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11457434"
+  },
+  {
+   "id": 143630009,
+   "registry": null,
+   "name_ja": "西平畑公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14363",
+   "address_ja": null,
+   "town_ja": "松田惣領",
+   "town_en": "Matsudasoryo",
+   "lat": 35.353277,
+   "lon": 139.144412,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -468,6 +485,11 @@
      "source": "matsuda-town",
      "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/寒田神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -549,6 +571,53 @@
     {
      "source": "matsuda-town",
      "url": "https://town.matsuda.kanagawa.jp/site/kankou-sub/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 143630015,
+   "place": 143630009,
+   "name_ja": "まつだきらきらフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/event/list?areaIds=34",
      "checked_on": "2026-12-25"
     }
    ]

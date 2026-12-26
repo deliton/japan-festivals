@@ -254,6 +254,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342100021,
+   "registry": null,
+   "name_ja": "石神社前の水田（塩原）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34210",
+   "address_ja": null,
+   "town_ja": "東城町塩原",
+   "town_en": "Tojocho Shiohara",
+   "lat": 34.976202,
+   "lon": 133.248569,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342100022,
+   "registry": null,
+   "name_ja": "ひろしま県民の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34210",
+   "address_ja": null,
+   "town_ja": "西城町油木",
+   "town_en": "Saijocho Yuki",
+   "lat": 35.049257,
+   "lon": 133.105828,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342100023,
+   "registry": null,
+   "name_ja": "吾妻山（元休暇村吾妻山ロッジ付近）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34210",
+   "address_ja": null,
+   "town_ja": "比和町森脇",
+   "town_en": "Hiwacho Moriwaki",
+   "lat": 35.035244,
+   "lon": 133.003182,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342100024,
+   "registry": null,
+   "name_ja": "庄原市東城文化ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -969,6 +1037,225 @@
     {
      "source": "shobara-tourism",
      "url": "https://www.shobara-info.com/5286",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342100021,
+   "place": 342100021,
+   "name_ja": "塩原の大山供養田植",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:31",
+   "every_years": 4,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-31",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2030,
+     "start": "2030-05-31",
+     "end": "2030-05-31",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%8E%9F%E3%81%AE%E5%A4%A7%E5%B1%B1%E4%BE%9B%E9%A4%8A%E7%94%B0%E6%A4%8D",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shobara-city",
+     "url": "https://www.city.shobara.hiroshima.jp/p_release/2026/05/2%2020260511%20siryou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342100022,
+   "place": 342100022,
+   "name_ja": "比婆山 山開き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-31",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shobara-city",
+     "url": "https://www.city.shobara.hiroshima.jp/p_release/2026/05/2%2020260511%20siryou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342100023,
+   "place": 342100023,
+   "name_ja": "吾妻山 山開き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-07",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shobara-city",
+     "url": "https://www.city.shobara.hiroshima.jp/p_release/2026/05/2%2020260511%20siryou.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342100024,
+   "place": 342100024,
+   "name_ja": "みる きく ふれる 比婆荒神神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-06",
+     "end": "2026-09-06",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shobara-city",
+     "url": "https://www.city.shobara.hiroshima.jp/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shobara-city",
+     "url": "https://www.city.shobara.hiroshima.jp/event/2026/07/22/post_1040.html",
      "checked_on": "2026-12-25"
     }
    ]

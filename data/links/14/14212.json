@@ -1,6 +1,46 @@
 [
  {
   "id": "14212-001",
+  "url": "https://ja.wikipedia.org/wiki/あつぎ鮎まつり",
+  "source": "wikipedia",
+  "events": [
+   142120010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/あつぎ鮎まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14212-002",
+  "url": "https://ja.wikipedia.org/wiki/厚木神社",
+  "source": "wikipedia",
+  "events": [
+   142120001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/厚木神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14212-003",
+  "url": "https://ja.wikipedia.org/wiki/小野神社_(厚木市)",
+  "source": "wikipedia",
+  "events": [
+   142120017,
+   142120018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/小野神社_(厚木市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14212-004",
   "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
   "source": "kanagawa-tourism",
   "events": [
@@ -13,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-002",
+  "id": "14212-005",
   "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
   "source": "kanagawa-tourism",
   "events": [
@@ -26,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-003",
+  "id": "14212-006",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -37,7 +77,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-004",
+  "id": "14212-007",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -52,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-005",
+  "id": "14212-008",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -65,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-006",
+  "id": "14212-009",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -81,7 +121,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-007",
+  "id": "14212-010",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -94,7 +134,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-008",
+  "id": "14212-011",
   "url": "https://www.atsugi-kankou.jp/soshiki/atsugi-ta/event-schedule2025.html",
   "source": "atsugi-tourism",
   "events": [
@@ -112,7 +152,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-009",
+  "id": "14212-012",
   "url": "https://www.atsugi-kankou.jp/soshiki/atsugi-ta/event-schedule2026.html",
   "source": "atsugi-tourism",
   "events": [
@@ -130,7 +170,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14212-010",
+  "id": "14212-013",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -140,6 +180,17 @@
   "dates": "both",
   "newest_year": 2027,
   "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14212-014",
+  "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
+  "source": "kanagawa-prefecture",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
   "checked_on": "2026-12-25"
  }
 ]

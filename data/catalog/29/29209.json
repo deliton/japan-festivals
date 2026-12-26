@@ -152,6 +152,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 292090010,
+   "registry": null,
+   "name_ja": "高山竹林園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29209",
+   "address_ja": null,
+   "town_ja": "高山町",
+   "town_en": "Takayamacho",
+   "lat": 34.753837,
+   "lon": 135.723386,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -171,17 +188,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -197,6 +214,26 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/いこまどんどこまつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/324015/kenmin12.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/24514/guide2607.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -530,6 +567,52 @@
    ]
   },
   {
+   "id": 292090010,
+   "place": 292090003,
+   "name_ja": "宝山寺 万灯会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "万灯会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:9:23:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ikoma-city",
+     "url": "https://www.city.ikoma.lg.jp/html/dm/ikoma/emaki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292090011,
    "place": 292090002,
    "name_ja": "往馬大社の火祭り",
@@ -745,6 +828,47 @@
    ]
   },
   {
+   "id": 292090016,
+   "place": 292090003,
+   "name_ja": "般若窟柴燈護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ikoma-city",
+     "url": "https://www.city.ikoma.lg.jp/html/dm/ikoma/emaki.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292090017,
    "place": 292090003,
    "name_ja": "宝山寺 大鳥居大注連縄奉納",
@@ -781,6 +905,47 @@
     {
      "source": "ikoma-city",
      "url": "https://www.city.ikoma.lg.jp/html/dm/ikoma/emaki.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292090018,
+   "place": 292090010,
+   "name_ja": "高山竹あかり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
      "checked_on": "2026-12-25"
     }
    ]

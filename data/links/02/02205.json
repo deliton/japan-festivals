@@ -3,7 +3,9 @@
   "id": "02205-001",
   "url": "https://aomori-tourism.com/event/detail_10082.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22050007
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -40,7 +42,9 @@
   "id": "02205-004",
   "url": "https://aomori-tourism.com/event/detail_2565.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22050005
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -51,7 +55,9 @@
   "id": "02205-005",
   "url": "https://aomori-tourism.com/event/detail_3340.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22050003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -75,7 +81,9 @@
   "id": "02205-007",
   "url": "https://aomori-tourism.com/event/detail_3375.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22050006
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -122,7 +130,8 @@
   "url": "https://aomori-tourism.com/event/index_1_2__55.html",
   "source": "aomori-tourism",
   "events": [
-   22050002
+   22050002,
+   22050003
   ],
   "kind": "other",
   "dates": "none",
@@ -135,6 +144,9 @@
   "url": "https://aomori-tourism.com/event/index_5_0________.html",
   "source": "aomori-tourism",
   "events": [
+   22050005,
+   22050006,
+   22050007,
    22050009
   ],
   "kind": "other",
@@ -184,6 +196,17 @@
  },
  {
   "id": "02205-016",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-017",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -197,7 +220,37 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02205-017",
+  "id": "02205-018",
+  "url": "https://ja.wikipedia.org/wiki/五所川原立佞武多",
+  "source": "wikipedia",
+  "events": [
+   22050003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/五所川原立佞武多",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-019",
+  "url": "https://www.city.goshogawara.lg.jp/mayor/2025.html",
+  "source": "goshogawara-city",
+  "events": [
+   22050007,
+   22050010,
+   22050013,
+   22050014,
+   22050015
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.goshogawara.lg.jp/mayor/2026.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-020",
   "url": "https://www.city.goshogawara.lg.jp/mayor/2026.html",
   "source": "goshogawara-city",
   "events": [
@@ -210,7 +263,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02205-018",
+  "id": "02205-021",
   "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/2026-0406-1626-771.html",
   "source": "goshogawara-city",
   "events": [
@@ -223,12 +276,41 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02205-019",
+  "id": "02205-022",
+  "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/2026-0406-1637-804.html",
+  "source": "goshogawara-city",
+  "events": [
+   22050012
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-023",
+  "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/aiuchi-mushiokuri_R8.html",
+  "source": "goshogawara-city",
+  "events": [
+   22050007
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-024",
   "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/index.html",
   "source": "goshogawara-city",
   "events": [
    22050001,
-   22050009
+   22050007,
+   22050009,
+   22050010,
+   22050012
   ],
   "kind": "city_events",
   "dates": "year",
@@ -237,7 +319,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02205-020",
+  "id": "02205-025",
+  "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/tosa-sunayamamatsuri_R8.html",
+  "source": "goshogawara-city",
+  "events": [
+   22050010
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-026",
   "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/wakimoto-oyamasankei_R8.html",
   "source": "goshogawara-city",
   "events": [
@@ -250,7 +345,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02205-021",
+  "id": "02205-027",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -261,7 +356,70 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02205-022",
+  "id": "02205-028",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r6.html",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-029",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r8.html",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-030",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r804.html",
+  "source": "aomori-prefecture",
+  "events": [
+   22050001,
+   22050012
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-031",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
+  "source": "aomori-prefecture",
+  "events": [
+   22050003,
+   22050014
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-032",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r809.html",
+  "source": "aomori-prefecture",
+  "events": [
+   22050016
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/se_renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02205-033",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

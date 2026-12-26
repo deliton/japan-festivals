@@ -9,8 +9,8 @@
    "kind": "shrine",
    "municipality": "05212",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "協和境",
+   "town_en": "Kyowa Sakai",
    "lat": 39.610303,
    "lon": 140.320722,
    "precision": "point",
@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "05212",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "豊川",
+   "town_en": "Toyokawa",
    "lat": 39.550278,
    "lon": 140.587222,
    "precision": "point",
@@ -424,6 +424,125 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 52120032,
+   "registry": null,
+   "name_ja": "旧荒川家（角間川御三家）前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "角間川町",
+   "town_en": "Kakumagawamachi",
+   "lat": 39.388396,
+   "lon": 140.474441,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52120033,
+   "registry": null,
+   "name_ja": "伊豆山神社",
+   "name_reading": "いづさんじんじゃ",
+   "name_en": "Izusan Shrine",
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "神宮寺",
+   "town_en": "Jinguji",
+   "lat": 39.497857,
+   "lon": 140.432686,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52120034,
+   "registry": null,
+   "name_ja": "古四王神社",
+   "name_reading": "こしおうじんじゃ",
+   "name_en": "Koshiō Shrine",
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "大曲",
+   "town_en": "Omagari",
+   "lat": 39.438083,
+   "lon": 140.499167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85877700"
+  },
+  {
+   "id": 52120035,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "大曲",
+   "town_en": "Omagari",
+   "lat": 39.441621,
+   "lon": 140.494624,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52120036,
+   "registry": null,
+   "name_ja": "四ツ屋神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "四ツ屋",
+   "town_en": "Yotsuya",
+   "lat": 39.503414,
+   "lon": 140.477089,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52120037,
+   "registry": null,
+   "name_ja": "土川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "土川",
+   "town_en": "Tsuchikawa",
+   "lat": 39.559768,
+   "lon": 140.451488,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 52120038,
+   "registry": null,
+   "name_ja": "黒澤神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "05212",
+   "address_ja": null,
+   "town_ja": "土川",
+   "town_en": "Tsuchikawa",
+   "lat": 39.559768,
+   "lon": 140.451488,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -443,17 +562,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:5:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -464,6 +583,57 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/唐松神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120002,
+   "place": 52120032,
+   "name_ja": "角間川盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://daisenkankou.com/near/%E8%A7%92%E9%96%93%E5%B7%9D%E3%81%AE%E7%9B%86%E8%B8%8A%E3%82%8A",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "daisen-tourism",
+     "url": "https://daisenkankou.com/near/%E8%A7%92%E9%96%93%E5%B7%9D%E3%81%AE%E7%9B%86%E8%B8%8A%E3%82%8A",
      "checked_on": "2026-12-25"
     }
    ]
@@ -484,17 +654,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:8",
+   "rule": "F:8:17",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-17",
+     "end": "2027-08-17",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -510,6 +680,11 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/水神社_(大仙市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -576,17 +751,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "NS:1:16",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
      "month": 1,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -602,6 +777,11 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -678,7 +858,7 @@
    "category": "shrine",
    "scale": "national",
    "motif": "general",
-   "rule": "M:2",
+   "rule": "F:2:11",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -704,6 +884,11 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊豆山神社_(大仙市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1765,17 +1950,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:3",
+   "rule": "S:3:3",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
      "month": 3,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1786,6 +1971,11 @@
     {
      "source": "akita-prefecture",
      "url": "https://www.pref.akita.lg.jp/pages/archive/1182",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/嶽六所神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1832,6 +2022,293 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120036,
+   "place": 52120034,
+   "name_ja": "古四王神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:9:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-08",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/古四王神社_(大仙市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120037,
+   "place": 52120033,
+   "name_ja": "伊豆山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-18",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊豆山神社_(大仙市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120038,
+   "place": 52120035,
+   "name_ja": "諏訪神社 厄年梵天",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄年梵天",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:26",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-26",
+     "end": "2027-02-26",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120039,
+   "place": 52120025,
+   "name_ja": "長野神社 梵天奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梵天奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120040,
+   "place": 52120036,
+   "name_ja": "四ツ屋の梵天まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120041,
+   "place": 52120037,
+   "name_ja": "土川神社祭典と梵天",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典と梵天",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52120042,
+   "place": 52120038,
+   "name_ja": "寺の下集落の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
      "checked_on": "2026-12-25"
     }
    ]

@@ -118,9 +118,167 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 22040009,
+   "registry": null,
+   "name_ja": "黒石市中心商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02204",
+   "address_ja": null,
+   "town_ja": "大字横町",
+   "town_en": null,
+   "lat": 40.644132,
+   "lon": 140.595059,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22040010,
+   "registry": null,
+   "name_ja": "松の湯交流館駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02204",
+   "address_ja": null,
+   "town_ja": "大字中町",
+   "town_en": null,
+   "lat": 40.645211,
+   "lon": 140.596646,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22040011,
+   "registry": null,
+   "name_ja": "大川原 中野川河畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02204",
+   "address_ja": null,
+   "town_ja": "大字大川原",
+   "town_en": null,
+   "lat": 40.638191,
+   "lon": 140.780839,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22040012,
+   "registry": null,
+   "name_ja": "こみせ通り（中町・前町・横町）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02204",
+   "address_ja": null,
+   "town_ja": "大字市ノ町",
+   "town_en": null,
+   "lat": 40.642405,
+   "lon": 140.594079,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22040013,
+   "registry": null,
+   "name_ja": "津軽こけし館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02204",
+   "address_ja": null,
+   "town_ja": "大字袋",
+   "town_en": null,
+   "lat": 40.587239,
+   "lon": 140.672487,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22040014,
+   "registry": null,
+   "name_ja": "黒石神社",
+   "name_reading": "くろいしじんじゃ",
+   "name_en": "Kuroishi Shrine",
+   "kind": "shrine",
+   "municipality": "02204",
+   "address_ja": null,
+   "town_ja": "大字市ノ町",
+   "town_en": null,
+   "lat": 40.641361,
+   "lon": 140.593556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q59282646"
   }
  ],
  "events": [
+  {
+   "id": 22040001,
+   "place": 22040009,
+   "name_ja": "旧正マッコ市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kuroishi.or.jp/event/winter/makko",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_11390.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kuroishi-tourism",
+     "url": "https://kuroishi.or.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 22040002,
    "place": 22040002,
@@ -308,17 +466,17 @@
    "category": "city",
    "scale": "national",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "F:8:15:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -326,8 +484,13 @@
    ],
    "past": [
     {
+     "year": 2024,
+     "day": "2024-08-15",
+     "state": "held"
+    },
+    {
      "year": 2026,
-     "day": "2026-08-14",
+     "day": "2026-08-15",
      "state": "held"
     }
    ],
@@ -350,6 +513,73 @@
     {
      "source": "kuroishi-tourism",
      "url": "https://kuroishi.or.jp/event/summer/kuroishiyosare",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/lsc/upfile/pamphlet/0000/0156/156_101_file.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22040006,
+   "place": 22040010,
+   "name_ja": "全日本ずぐり回し選手権大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kuroishi.or.jp/event/winter/zuguri",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_2284.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kuroishi-tourism",
+     "url": "https://kuroishi.or.jp/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -469,6 +699,109 @@
    ]
   },
   {
+   "id": 22040009,
+   "place": 22040011,
+   "name_ja": "大川原火流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kuroishi.or.jp/event/summer/hinagashi",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_664.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_6_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22040010,
+   "place": 22040012,
+   "name_ja": "黒石こみせまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kuroishi.or.jp/event/autumn/komisematuri_autumn",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-20",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_676.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kuroishi-tourism",
+     "url": "https://kuroishi.or.jp/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 22040011,
    "place": 22040008,
    "name_ja": "黒石ねぷたまつり",
@@ -526,6 +859,93 @@
     {
      "source": "kuroishi-tourism",
      "url": "https://kuroishi.or.jp/event/summer/kuroishineputa",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22040012,
+   "place": 22040013,
+   "name_ja": "全国伝統こけし工人フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:10:3:5:0:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_3506.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_9_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22040013,
+   "place": 22040014,
+   "name_ja": "黒石神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-22",
+     "end": "2027-07-22",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/黒石神社",
      "checked_on": "2026-12-25"
     }
    ]

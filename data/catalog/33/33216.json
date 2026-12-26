@@ -152,6 +152,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332160010,
+   "registry": null,
+   "name_ja": "小坂八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33216",
+   "address_ja": null,
+   "town_ja": "鴨方町小坂東",
+   "town_en": "Kamogatacho Kosakahigashi",
+   "lat": 34.567363,
+   "lon": 133.570732,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332160012,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33216",
+   "address_ja": null,
+   "town_ja": "金光町佐方",
+   "town_en": "Konkocho Sagata",
+   "lat": 34.522302,
+   "lon": 133.611982,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -171,23 +205,34 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:11",
+   "rule": "SAT:11:1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-06",
+     "end": "2027-11-06",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-11-01",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-11-07",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "asakuchi-city",
@@ -197,6 +242,16 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/detail_12634.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "asakuchi-city",
+     "url": "https://www.city.asakuchi.lg.jp/site/shicho/17855.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -468,17 +523,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "S:2:1",
+   "rule": "M:12",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-02-07",
-     "end": "2027-02-07",
-     "month": 2,
-     "state": "uncertain",
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -489,6 +544,11 @@
     {
      "source": "asakuchi-city",
      "url": "https://www.city.asakuchi.lg.jp/page/6000.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_6_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -571,6 +631,93 @@
     {
      "source": "asakuchi-city",
      "url": "https://www.city.asakuchi.lg.jp/page/6000.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332160013,
+   "place": 332160010,
+   "name_ja": "小坂八幡神社のおわけ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おわけ祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-05",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/feature/%E9%AB%98%E6%A2%81%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332160015,
+   "place": 332160012,
+   "name_ja": "ひがさき踊り（金光町佐方）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:26",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-26",
+     "end": "2027-08-26",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
      "checked_on": "2026-12-25"
     }
    ]

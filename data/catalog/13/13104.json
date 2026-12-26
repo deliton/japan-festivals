@@ -21,18 +21,18 @@
    "id": 131040002,
    "registry": null,
    "name_ja": "中井御霊神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "なかいごりょうじんじゃ",
+   "name_en": "Nakai Goryō Shrine",
    "kind": "shrine",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "中井二丁目",
+   "town_en": "Nakai 2",
+   "lat": 35.716292,
+   "lon": 139.680024,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97278839"
   },
   {
    "id": 131040003,
@@ -492,6 +492,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 131040031,
+   "registry": null,
+   "name_ja": "都立戸山公園 箱根山地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "戸山三丁目",
+   "town_en": "Toyama 3",
+   "lat": 35.706289,
+   "lon": 139.712518,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040032,
+   "registry": null,
+   "name_ja": "西早稲田天祖神社",
+   "name_reading": "にしわせだ てんそじんじゃ",
+   "name_en": "Nishiwaseda Tenso Shrine",
+   "kind": "shrine",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "西早稲田三丁目",
+   "town_en": "Nishiwaseda 3",
+   "lat": 35.712711,
+   "lon": 139.713013,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21019294"
   }
  ],
  "events": [
@@ -2407,6 +2441,57 @@
    ]
   },
   {
+   "id": 131040038,
+   "place": 131040031,
+   "name_ja": "高田馬場流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SD:0:0",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/content/000444613.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kanko-shinjuku.jp/event/-/article_4133.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131040039,
    "place": 131040009,
    "name_ja": "善國寺 お会式",
@@ -2938,6 +3023,93 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/spot/ev087/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神宮外苑花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040049,
+   "place": 131040032,
+   "name_ja": "西早稲田天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/西早稲田天祖神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040050,
+   "place": 131040025,
+   "name_ja": "成子天神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/成子天神社",
      "checked_on": "2026-12-25"
     }
    ]

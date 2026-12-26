@@ -186,6 +186,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112320013,
+   "registry": null,
+   "name_ja": "鷲宮神社",
+   "name_reading": "わしのみやじんじゃ",
+   "name_en": "Washinomiya Shrine",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "鷲宮一丁目",
+   "town_en": "Washinomiya 1",
+   "lat": 36.099917,
+   "lon": 139.654917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q611108"
+  },
+  {
+   "id": 112320014,
+   "registry": null,
+   "name_ja": "太田神社",
+   "name_reading": null,
+   "name_en": "Ota Shrine",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "久喜北一丁目",
+   "town_en": "Kukikita 1",
+   "lat": 36.072389,
+   "lon": 139.678667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11444367"
+  },
+  {
+   "id": 112320015,
+   "registry": null,
+   "name_ja": "吉羽天満宮",
+   "name_reading": "よしばてんまんぐう",
+   "name_en": "Yoshiba-tenmangū",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "吉羽",
+   "town_en": "Yoshiba",
+   "lat": 36.059528,
+   "lon": 139.692972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11414217"
+  },
+  {
+   "id": 112320016,
+   "registry": null,
+   "name_ja": "青毛五柱神社",
+   "name_reading": "おおげごはしらじんじゃ",
+   "name_en": "Ōgegohashira Shrine",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "青毛",
+   "town_en": "Aoge",
+   "lat": 36.074417,
+   "lon": 139.693722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11662567"
+  },
+  {
+   "id": 112320017,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": "すわじんじゃ",
+   "name_en": "Suwa Shrine (Kuki)",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "栗原",
+   "town_en": "Kurihara",
+   "lat": 36.067833,
+   "lon": 139.704,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11631919"
+  },
+  {
+   "id": 112320018,
+   "registry": null,
+   "name_ja": "松永神社",
+   "name_reading": "まつながじんじゃ",
+   "name_en": "Matsunaga Shrine",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "松永",
+   "town_en": "Matsunaga",
+   "lat": 36.130722,
+   "lon": 139.68778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124482385"
+  },
+  {
+   "id": 112320019,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": "しんめいじんじゃ",
+   "name_en": "Shinmei Shrine (Kuki)",
+   "kind": "shrine",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "菖蒲町上栢間",
+   "town_en": "Shobucho Kamikayama",
+   "lat": 36.045861,
+   "lon": 139.575583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11590312"
+  },
+  {
+   "id": 112320020,
+   "registry": null,
+   "name_ja": "天王院",
+   "name_reading": null,
+   "name_en": "Tennoin Temple",
+   "kind": "temple",
+   "municipality": "11232",
+   "address_ja": null,
+   "town_ja": "本町一丁目",
+   "town_en": "Honcho 1",
+   "lat": 36.069917,
+   "lon": 139.672028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11443033"
   }
  ],
  "events": [
@@ -205,10 +341,10 @@
    "category": "community",
    "scale": "regional",
    "motif": "lantern",
-   "rule": "M:7",
+   "rule": "F:7:12:7",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -218,17 +354,17 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-12",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -236,17 +372,22 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/summer_fes/1002873.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久喜の提灯祭り・天王様",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -279,7 +420,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -289,7 +430,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -297,12 +438,12 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/summer_fes/1002876.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -335,7 +476,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -345,7 +486,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -353,12 +494,12 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/summer_fes/1002874.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -391,7 +532,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -401,7 +542,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -409,12 +550,12 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/summer_fes/1002875.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -447,7 +588,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -457,7 +598,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -465,7 +606,7 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -498,7 +639,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -508,7 +649,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -516,12 +657,17 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/summer_fes/1002877.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷲宮神社",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -554,7 +700,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -564,7 +710,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -572,7 +718,7 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -605,7 +751,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -615,7 +761,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -623,7 +769,7 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -656,7 +802,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -666,7 +812,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -674,7 +820,7 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -707,7 +853,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -717,7 +863,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -725,7 +871,7 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -758,7 +904,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -768,7 +914,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -776,7 +922,499 @@
     {
      "source": "kuki-city",
      "url": "https://www.city.kuki.lg.jp/miryoku/community/1012011.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320013,
+   "place": 112320013,
+   "name_ja": "鷲宮神社 年越祭（鷲宮催馬楽神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "年越祭（鷲宮催馬楽神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:2:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷲宮神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320014,
+   "place": 112320013,
+   "name_ja": "鷲宮神社 春季祭（鷲宮催馬楽神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季祭（鷲宮催馬楽神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:4:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷲宮神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320015,
+   "place": 112320013,
+   "name_ja": "鷲宮神社 夏越祭（鷲宮催馬楽神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭（鷲宮催馬楽神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:7:31:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷲宮神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320016,
+   "place": 112320013,
+   "name_ja": "鷲宮神社 秋季祭（鷲宮催馬楽神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭（鷲宮催馬楽神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷲宮神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320017,
+   "place": 112320013,
+   "name_ja": "鷲宮神社 歳旦祭（鷲宮催馬楽神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "歳旦祭（鷲宮催馬楽神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:1:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鷲宮神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320018,
+   "place": 112320014,
+   "name_ja": "太田神社 祭礼（古久喜の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼（古久喜の獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:7:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/太田神社_(久喜市久喜北)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320019,
+   "place": 112320015,
+   "name_ja": "吉羽天満宮 獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NEAR:7:25:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉羽天満宮",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320020,
+   "place": 112320016,
+   "name_ja": "青毛五柱神社 祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:7:25:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青毛五柱神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320021,
+   "place": 112320017,
+   "name_ja": "栗原諏訪神社 例祭（甘酒祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:27:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-27",
+     "end": "2027-10-27",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/諏訪神社_(久喜市栗原)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320022,
+   "place": 112320018,
+   "name_ja": "松永神社 甘酒祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "甘酒祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-01",
+     "end": "2027-12-01",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松永神社_(久喜市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320023,
+   "place": 112320019,
+   "name_ja": "神明神社 鎮火祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鎮火祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神明神社_(久喜市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112320024,
+   "place": 112320020,
+   "name_ja": "天王院 呑龍様の祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "呑龍様の祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-07",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天王院_(久喜市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

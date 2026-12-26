@@ -103,23 +103,6 @@
    "wikidata": null
   },
   {
-   "id": 302020008,
-   "registry": null,
-   "name_ja": "黒江の町並み",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "30202",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 302020009,
    "registry": null,
    "name_ja": "下津小学校",
@@ -145,12 +128,12 @@
    "kind": "venue",
    "municipality": "30202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "阪井",
+   "town_en": "Sakai",
+   "lat": 34.157893,
+   "lon": 135.262501,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -230,8 +213,8 @@
    "kind": "shrine",
    "municipality": "30202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "下津町橘本",
+   "town_en": "Shimotsucho Kitsumoto",
    "lat": 34.124333,
    "lon": 135.19575,
    "precision": "point",
@@ -247,8 +230,8 @@
    "kind": "temple",
    "municipality": "30202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "下津町上",
+   "town_en": "Shimotsucho Kami",
    "lat": 34.109167,
    "lon": 135.165556,
    "precision": "point",
@@ -264,8 +247,8 @@
    "kind": "shrine",
    "municipality": "30202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "大野中",
+   "town_en": "Ononaka",
    "lat": 34.156139,
    "lon": 135.227028,
    "precision": "point",
@@ -281,13 +264,81 @@
    "kind": "shrine",
    "municipality": "30202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "日方",
+   "town_en": "Hikata",
    "lat": 34.159946,
    "lon": 135.213197,
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q106852486"
+  },
+  {
+   "id": 302020020,
+   "registry": null,
+   "name_ja": "JR海南駅西広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 302020021,
+   "registry": null,
+   "name_ja": "温山荘公園・うるわし館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 302020022,
+   "registry": null,
+   "name_ja": "海南nobinos周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 302020023,
+   "registry": null,
+   "name_ja": "粟嶋神社",
+   "name_reading": "あわしまじんじゃ",
+   "name_en": "Awashima Shrine (Kainan)",
+   "kind": "shrine",
+   "municipality": "30202",
+   "address_ja": null,
+   "town_ja": "下津町方",
+   "town_en": "Shimotsucho Kata",
+   "lat": 34.118917,
+   "lon": 135.14975,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11604597"
   }
  ],
  "events": [
@@ -491,6 +542,52 @@
    ]
   },
   {
+   "id": 302020006,
+   "place": 302020019,
+   "name_ja": "海南夢風鈴まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_4_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3763.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 302020007,
    "place": 302020007,
    "name_ja": "しあわせの宮 夢風鈴まつり",
@@ -542,8 +639,64 @@
    ]
   },
   {
+   "id": 302020008,
+   "place": 302020020,
+   "name_ja": "かいなんお菓子まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_4_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_R8.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_April_March.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 302020009,
-   "place": 302020008,
+   "place": 302020021,
    "name_ja": "紀州漆器まつり",
    "name_reading": null,
    "name_en": null,
@@ -559,7 +712,7 @@
    "motif": "general",
    "rule": "SATSUN:11:1",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -594,6 +747,16 @@
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_R8.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_April_March.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -615,15 +778,15 @@
    "motif": "summer_night",
    "rule": "F:8:16",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-16",
      "end": "2027-08-16",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -645,6 +808,16 @@
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_R8.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_April_March.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -664,17 +837,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "S:4:1",
+   "rule": "S:3:-1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-04-04",
-     "end": "2027-04-04",
-     "month": 4,
-     "state": "uncertain",
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -690,6 +863,21 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_R8.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_April_March.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/000200/gyouji/calendar/2025/202503.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -950,17 +1138,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "S:4:1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
      "month": 4,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -971,6 +1159,16 @@
     {
      "source": "kainan-tourism",
      "url": "https://www.kainankanko.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/橘本神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1232,6 +1430,57 @@
    ]
   },
   {
+   "id": 302020024,
+   "place": 302020022,
+   "name_ja": "ふるさと海南まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kainan-tourism",
+     "url": "https://www.kainankanko.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_R8.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/130100/kaisou_d/fil/schedule_April_March.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 302020025,
    "place": 302020015,
    "name_ja": "橘本神社 みかんまつり",
@@ -1247,17 +1496,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "F:10:10",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1268,6 +1517,134 @@
     {
      "source": "kainan-tourism",
      "url": "https://www.kainankanko.com/event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/橘本神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302020026,
+   "place": 302020023,
+   "name_ja": "粟嶋神社 ひな祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ひな祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/粟嶋神社_(海南市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302020027,
+   "place": 302020023,
+   "name_ja": "粟嶋神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/粟嶋神社_(海南市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302020028,
+   "place": 302020017,
+   "name_ja": "春日神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/春日神社_(海南市)",
      "checked_on": "2026-12-25"
     }
    ]

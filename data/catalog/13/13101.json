@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "13101",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "外神田二丁目",
+   "town_en": "Sotokanda 2",
+   "lat": 35.700675,
+   "lon": 139.768552,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -33,6 +33,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131010003,
+   "registry": null,
+   "name_ja": "靖国神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13101",
+   "address_ja": null,
+   "town_ja": "九段北三丁目",
+   "town_en": "Kudankita 3",
+   "lat": 35.694171,
+   "lon": 139.742681,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131010004,
+   "registry": null,
+   "name_ja": "太田姫稲荷神社",
+   "name_reading": "おおたひめいなりじんじゃ",
+   "name_en": "Ōtahime Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13101",
+   "address_ja": null,
+   "town_ja": "神田駿河台一丁目",
+   "town_en": "Kandasurugadai 1",
+   "lat": 35.696389,
+   "lon": 139.763056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11444172"
+  },
+  {
+   "id": 131010005,
+   "registry": null,
+   "name_ja": "三崎稲荷神社",
+   "name_reading": "みさきいなりじんじゃ",
+   "name_en": "Misaki-Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13101",
+   "address_ja": null,
+   "town_ja": "神田三崎町二丁目",
+   "town_en": "Kandamisakicho 2",
+   "lat": 35.701833,
+   "lon": 139.754306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q85567286"
+  },
+  {
+   "id": 131010006,
+   "registry": null,
+   "name_ja": "平河天満宮",
+   "name_reading": "ひらかわてんまんぐう",
+   "name_en": "Hirakawa-tenmangu",
+   "kind": "shrine",
+   "municipality": "13101",
+   "address_ja": null,
+   "town_ja": "平河町一丁目",
+   "town_en": "Hirakawacho 1",
+   "lat": 35.682445,
+   "lon": 139.740733,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q55532887"
   }
  ],
  "events": [
@@ -73,6 +141,11 @@
     {
      "source": "chiyoda-tourism",
      "url": "https://visit-chiyoda.tokyo/kandamatsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神田祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -170,6 +243,299 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010005,
+   "place": 131010001,
+   "name_ja": "神田明神 納涼祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "chiyoda-tourism",
+     "url": "https://visit-chiyoda.tokyo/app/event/detail/162",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010006,
+   "place": 131010003,
+   "name_ja": "みたままつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiyoda-tourism",
+     "url": "https://visit-chiyoda.tokyo/app/event/detail/938",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010007,
+   "place": 131010004,
+   "name_ja": "太田姫稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:5:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/太田姫稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010008,
+   "place": 131010005,
+   "name_ja": "三崎稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三崎稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010009,
+   "place": 131010005,
+   "name_ja": "三崎稲荷神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三崎稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010010,
+   "place": 131010006,
+   "name_ja": "平河天満宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平河天満宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131010011,
+   "place": 131010006,
+   "name_ja": "平河天満宮 七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/平河天満宮",
      "checked_on": "2026-12-25"
     }
    ]

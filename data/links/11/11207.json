@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11207-002",
@@ -22,16 +22,154 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11207-003",
+  "url": "https://ja.wikipedia.org/wiki/三峯神社",
+  "source": "wikipedia",
+  "events": [
+   112070009,
+   112070029,
+   112070030,
+   112070031,
+   112070032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三峯神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-004",
+  "url": "https://ja.wikipedia.org/wiki/慈眼寺_(秩父市)",
+  "source": "wikipedia",
+  "events": [
+   112070017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/慈眼寺_(秩父市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-005",
+  "url": "https://ja.wikipedia.org/wiki/秩父三大春まつり",
+  "source": "wikipedia",
+  "events": [
+   112070011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父三大春まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-006",
+  "url": "https://ja.wikipedia.org/wiki/秩父今宮神社",
+  "source": "wikipedia",
+  "events": [
+   112070035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父今宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-007",
+  "url": "https://ja.wikipedia.org/wiki/秩父吉田の龍勢",
+  "source": "wikipedia",
+  "events": [
+   112070027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父吉田の龍勢",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-008",
+  "url": "https://ja.wikipedia.org/wiki/秩父川瀬祭",
+  "source": "wikipedia",
+  "events": [
+   112070016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父川瀬祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-009",
+  "url": "https://ja.wikipedia.org/wiki/秩父神社",
+  "source": "wikipedia",
+  "events": [
+   112070036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-010",
+  "url": "https://ja.wikipedia.org/wiki/秩父神社御田植祭",
+  "source": "wikipedia",
+  "events": [
+   112070013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父神社御田植祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-011",
+  "url": "https://ja.wikipedia.org/wiki/聖神社_(秩父市)",
+  "source": "wikipedia",
+  "events": [
+   112070033,
+   112070034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/聖神社_(秩父市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-012",
+  "url": "https://ja.wikipedia.org/wiki/貴布禰神社_(秩父市)",
+  "source": "wikipedia",
+  "events": [
+   112070021,
+   112070022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/貴布禰神社_(秩父市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-013",
   "url": "https://navi.city.chichibu.lg.jp/festival/",
   "source": "chichibu-city",
   "events": [
+   112070002,
    112070003,
    112070004,
    112070005,
+   112070006,
    112070007,
    112070008,
    112070009,
@@ -40,20 +178,23 @@
    112070012,
    112070013,
    112070014,
+   112070015,
    112070016,
+   112070017,
    112070018,
    112070019,
    112070026,
-   112070027
+   112070027,
+   112070028
   ],
   "kind": "city_tourism",
   "dates": "rule",
   "newest_year": 2027,
   "index": "https://navi.city.chichibu.lg.jp/festival/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11207-004",
+  "id": "11207-014",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1002/",
   "source": "chichibu-city",
   "events": [
@@ -66,7 +207,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-005",
+  "id": "11207-015",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1007/",
   "source": "chichibu-city",
   "events": [
@@ -79,7 +220,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-006",
+  "id": "11207-016",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1013/",
   "source": "chichibu-city",
   "events": [
@@ -92,7 +233,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-007",
+  "id": "11207-017",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1017/",
   "source": "chichibu-city",
   "events": [
@@ -105,7 +246,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-008",
+  "id": "11207-018",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1030/",
   "source": "chichibu-city",
   "events": [
@@ -115,10 +256,10 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://navi.city.chichibu.lg.jp/p_festival/1030/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11207-009",
+  "id": "11207-019",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1128/",
   "source": "chichibu-city",
   "events": [
@@ -131,7 +272,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-010",
+  "id": "11207-020",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1132/",
   "source": "chichibu-city",
   "events": [
@@ -144,7 +285,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-011",
+  "id": "11207-021",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1144/",
   "source": "chichibu-city",
   "events": [
@@ -157,7 +298,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-012",
+  "id": "11207-022",
+  "url": "https://navi.city.chichibu.lg.jp/p_festival/1185/",
+  "source": "chichibu-city",
+  "events": [
+   112070002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-023",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1195/",
   "source": "chichibu-city",
   "events": [
@@ -170,7 +324,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-013",
+  "id": "11207-024",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1245/",
   "source": "chichibu-city",
   "events": [
@@ -183,7 +337,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-014",
+  "id": "11207-025",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1252/",
   "source": "chichibu-city",
   "events": [
@@ -196,7 +350,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-015",
+  "id": "11207-026",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1273/",
   "source": "chichibu-city",
   "events": [
@@ -209,7 +363,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-016",
+  "id": "11207-027",
+  "url": "https://navi.city.chichibu.lg.jp/p_festival/1285/",
+  "source": "chichibu-city",
+  "events": [
+   112070017
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-028",
+  "url": "https://navi.city.chichibu.lg.jp/p_festival/1295/",
+  "source": "chichibu-city",
+  "events": [
+   112070015
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-029",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1310/",
   "source": "chichibu-city",
   "events": [
@@ -222,7 +402,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-017",
+  "id": "11207-030",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1324/",
   "source": "chichibu-city",
   "events": [
@@ -235,7 +415,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-018",
+  "id": "11207-031",
+  "url": "https://navi.city.chichibu.lg.jp/p_festival/1333/",
+  "source": "chichibu-city",
+  "events": [
+   112070028
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://navi.city.chichibu.lg.jp/p_festival/1333/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-032",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1342/",
   "source": "chichibu-city",
   "events": [
@@ -248,7 +441,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-019",
+  "id": "11207-033",
   "url": "https://navi.city.chichibu.lg.jp/p_festival/1349/",
   "source": "chichibu-city",
   "events": [
@@ -261,26 +454,55 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-020",
+  "id": "11207-034",
+  "url": "https://navi.city.chichibu.lg.jp/p_festival/986/",
+  "source": "chichibu-city",
+  "events": [
+   112070006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-035",
+  "url": "https://navi.city.chichibu.lg.jp/p_flower/1925/",
+  "source": "chichibu-city",
+  "events": [
+   112070039
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11207-036",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
+   112070002,
    112070007,
    112070013,
+   112070015,
    112070016,
    112070020,
    112070021,
    112070022,
-   112070023
+   112070023,
+   112070037
   ],
   "kind": "other",
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11207-021",
+  "id": "11207-037",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -293,7 +515,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11207-022",
+  "id": "11207-038",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -301,6 +523,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

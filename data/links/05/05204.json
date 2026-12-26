@@ -30,6 +30,7 @@
   "events": [
    52040001,
    52040002,
+   52040003,
    52040004
   ],
   "kind": "tourism_association",
@@ -40,6 +41,100 @@
  },
  {
   "id": "05204-004",
+  "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+  "source": "akita-prefecture",
+  "events": [
+   52040010,
+   52040011,
+   52040012
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-005",
+  "url": "https://ja.wikipedia.org/wiki/大文字まつり",
+  "source": "wikipedia",
+  "events": [
+   52040001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大文字まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-006",
+  "url": "https://ja.wikipedia.org/wiki/大館八幡神社",
+  "source": "wikipedia",
+  "events": [
+   52040008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大館八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-007",
+  "url": "https://ja.wikipedia.org/wiki/老犬神社",
+  "source": "wikipedia",
+  "events": [
+   52040009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/老犬神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-008",
+  "url": "https://ja.wikipedia.org/wiki/遍照院%20(大館市)",
+  "source": "wikipedia",
+  "events": [
+   52040007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/遍照院%20(大館市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-009",
+  "url": "https://www.city.odate.lg.jp/city/abouts/abouts3/gyoseihoukoku/p11703",
+  "source": "odate-city",
+  "events": [
+   52040003,
+   52040004
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-010",
+  "url": "https://www.city.odate.lg.jp/city/events/p6789",
+  "source": "odate-city",
+  "events": [
+   52040003
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.city.odate.lg.jp/city/events/p6789",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05204-011",
   "url": "https://www.city.odate.lg.jp/city/kankou/festibal/festa",
   "source": "odate-city",
   "events": [],
@@ -50,7 +145,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05204-005",
+  "id": "05204-012",
   "url": "https://www.city.odate.lg.jp/city/kankou/festibal/festa/autumn/zinmeisya",
   "source": "odate-city",
   "events": [
@@ -63,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05204-006",
+  "id": "05204-013",
   "url": "https://www.city.odate.lg.jp/city/kankou/festibal/festa/summer/daimonzi",
   "source": "odate-city",
   "events": [
@@ -76,7 +171,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05204-007",
+  "id": "05204-014",
   "url": "https://www.city.odate.lg.jp/city/kankou/festibal/festa/winter/amekko",
   "source": "odate-city",
   "events": [
@@ -89,7 +184,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05204-008",
+  "id": "05204-015",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [],

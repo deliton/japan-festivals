@@ -62,10 +62,35 @@
  },
  {
   "id": "34545-006",
+  "url": "https://www.npo-hiroshima.jp/",
+  "source": "other",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.npo-hiroshima.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34545-007",
+  "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2025&mon=10",
+  "source": "other",
+  "events": [
+   345450005
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.npo-hiroshima.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34545-008",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [
-   345450001
+   345450001,
+   345450003
   ],
   "kind": "open_data",
   "dates": "rule",

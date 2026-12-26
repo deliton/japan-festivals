@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11363-002",
@@ -19,10 +19,27 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11363-003",
+  "url": "https://ja.wikipedia.org/wiki/寳登山神社",
+  "source": "wikipedia",
+  "events": [
+   113630001,
+   113630003,
+   113630004,
+   113630005,
+   113630006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/寳登山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11363-004",
   "url": "https://www.nagatoro.gr.jp/spot/matsuri/",
   "source": "nagatoro-tourism",
   "events": [
@@ -36,6 +53,6 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.nagatoro.gr.jp/spot/matsuri/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

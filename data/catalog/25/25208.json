@@ -33,6 +33,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11462126"
+  },
+  {
+   "id": 252080003,
+   "registry": null,
+   "name_ja": "大野神社",
+   "name_reading": "おおのじんじゃ",
+   "name_en": "Ōno Shrine",
+   "kind": "shrine",
+   "municipality": "25208",
+   "address_ja": null,
+   "town_ja": "御園",
+   "town_en": "Misono",
+   "lat": 34.989972,
+   "lon": 136.022306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q59282652"
+  },
+  {
+   "id": 252080004,
+   "registry": null,
+   "name_ja": "五百井神社",
+   "name_reading": "いおのいじんじゃ",
+   "name_en": "Ionoi Shrine",
+   "kind": "shrine",
+   "municipality": "25208",
+   "address_ja": null,
+   "town_ja": "安養寺",
+   "town_en": "Anyoji",
+   "lat": 35.011586,
+   "lon": 136.001387,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22117831"
   }
  ],
  "events": [
@@ -175,6 +209,129 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252080004,
+   "place": 252080003,
+   "name_ja": "大野神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大野神社_(栗東市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252080005,
+   "place": 252080004,
+   "name_ja": "五百井神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/五百井神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252080006,
+   "place": 252080001,
+   "name_ja": "相撲（そうもく）祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大宝神社",
      "checked_on": "2026-12-25"
     }
    ]

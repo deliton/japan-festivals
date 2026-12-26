@@ -37,15 +37,15 @@
    "motif": "general",
    "rule": "F:11:23:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-11-23",
      "end": "2027-11-23",
      "month": 11,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -56,6 +56,57 @@
     {
      "source": "takatori-tourism",
      "url": "https://sightseeing2.takatori.info/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294010002,
+   "place": 294010001,
+   "name_ja": "町家のひなまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takatori-tourism",
+     "url": "https://sightseeing2.takatori.info/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
      "checked_on": "2026-12-25"
     }
    ]

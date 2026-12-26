@@ -29,7 +29,9 @@
   "id": "02206-003",
   "url": "https://aomori-tourism.com/event/detail_8558.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22060003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -79,7 +81,9 @@
   "id": "02206-007",
   "url": "https://aomori-tourism.com/event/detail_8963.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22060008
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -126,6 +130,19 @@
  },
  {
   "id": "02206-011",
+  "url": "https://aomori-tourism.com/event/index_3_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   22060003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02206-012",
   "url": "https://aomori-tourism.com/event/index_4_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -138,7 +155,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02206-012",
+  "id": "02206-013",
+  "url": "https://aomori-tourism.com/event/index_7_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   22060008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02206-014",
   "url": "https://aomori-tourism.com/event/index_8_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -151,7 +181,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02206-013",
+  "id": "02206-015",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02206-016",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -167,7 +208,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02206-014",
+  "id": "02206-017",
+  "url": "https://ja.wikipedia.org/wiki/十和田神社",
+  "source": "wikipedia",
+  "events": [
+   22060009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/十和田神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02206-018",
+  "url": "https://ja.wikipedia.org/wiki/法量神社",
+  "source": "wikipedia",
+  "events": [
+   22060010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/法量神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02206-019",
   "url": "https://www.city.towada.lg.jp/kanko/event/2026matsuri.html",
   "source": "towada-city",
   "events": [
@@ -182,7 +249,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02206-015",
+  "id": "02206-020",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

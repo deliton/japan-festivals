@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 294260002,
+   "registry": null,
+   "name_ja": "讃岐神社",
+   "name_reading": "さぬきじんじゃ",
+   "name_en": "Sanuki Shrine",
+   "kind": "shrine",
+   "municipality": "29426",
+   "address_ja": null,
+   "town_ja": "大字三吉",
+   "town_en": null,
+   "lat": 34.554655,
+   "lon": 135.739334,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11632552"
   }
  ],
  "events": [
@@ -61,6 +78,47 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/matsuri-gyuji/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294260002,
+   "place": 294260002,
+   "name_ja": "讃岐神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/讃岐神社",
      "checked_on": "2026-12-25"
     }
    ]

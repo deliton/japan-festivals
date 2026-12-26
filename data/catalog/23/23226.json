@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232260003,
+   "registry": null,
+   "name_ja": "渋川神社 (尾張旭市)",
+   "name_reading": null,
+   "name_en": "Shibukawa Shrine, Owariasahi",
+   "kind": "shrine",
+   "municipality": "23226",
+   "address_ja": null,
+   "town_ja": "印場元町五丁目",
+   "town_en": "Imbamotocho 5",
+   "lat": 35.21032,
+   "lon": 137.014823,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q100544140"
   }
  ],
  "events": [
@@ -61,6 +78,47 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-04-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232260003,
+   "place": 232260003,
+   "name_ja": "渋川神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/渋川神社_(尾張旭市)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11206-002",
@@ -21,7 +21,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11206-003",
@@ -35,7 +35,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://chocotabi-saitama.jp/cat_event/festival/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11206-004",
@@ -105,6 +105,20 @@
  },
  {
   "id": "11206-009",
+  "url": "https://ja.wikipedia.org/wiki/前玉神社",
+  "source": "wikipedia",
+  "events": [
+   112060009,
+   112060010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/前玉神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11206-010",
   "url": "https://www.gyoda-kankoukyoukai.jp/22653",
   "source": "gyoda-tourism",
   "events": [
@@ -117,7 +131,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11206-010",
+  "id": "11206-011",
   "url": "https://www.gyoda-kankoukyoukai.jp/event.html",
   "source": "gyoda-tourism",
   "events": [
@@ -132,21 +146,23 @@
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://www.gyoda-kankoukyoukai.jp/event.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11206-011",
+  "id": "11206-012",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
-  "events": [],
+  "events": [
+   112060001
+  ],
   "kind": "other",
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11206-012",
+  "id": "11206-013",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -154,6 +170,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

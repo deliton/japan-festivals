@@ -16,9 +16,89 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11404772"
+  },
+  {
+   "id": 133630003,
+   "registry": null,
+   "name_ja": "長栄寺",
+   "name_reading": null,
+   "name_en": "Chōei-ji Temple",
+   "kind": "temple",
+   "municipality": "13363",
+   "address_ja": null,
+   "town_ja": "本村二丁目",
+   "town_en": "Honson 2",
+   "lat": 34.378028,
+   "lon": 139.258833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11653093"
+  },
+  {
+   "id": 133630004,
+   "registry": null,
+   "name_ja": "泊神社",
+   "name_reading": "とまりじんじゃ",
+   "name_en": "Tomari Shrine",
+   "kind": "shrine",
+   "municipality": "13363",
+   "address_ja": null,
+   "town_ja": "式根島",
+   "town_en": "Shikinejima",
+   "lat": 34.333773,
+   "lon": 139.212864,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q130689009"
   }
  ],
  "events": [
+  {
+   "id": 133630001,
+   "place": 133630003,
+   "name_ja": "新島の大踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://online.bunka.go.jp/heritages/detail/161491",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 133630002,
    "place": 133630002,
@@ -35,17 +115,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:12",
+   "rule": "F:12:8",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-12-08",
+     "end": "2027-12-08",
      "month": 12,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -56,6 +136,52 @@
     {
      "source": "tokyo-islands",
      "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/十三社神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133630003,
+   "place": 133630004,
+   "name_ja": "泊神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-08",
+     "end": "2027-11-08",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/泊神社_(新島村)",
      "checked_on": "2026-12-25"
     }
    ]

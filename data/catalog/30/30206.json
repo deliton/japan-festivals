@@ -239,23 +239,6 @@
    "wikidata": null
   },
   {
-   "id": 302060017,
-   "registry": null,
-   "name_ja": "平治川",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "30206",
-   "address_ja": null,
-   "town_ja": "本宮町平治川",
-   "town_en": null,
-   "lat": 33.838025,
-   "lon": 135.710821,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 302060018,
    "registry": null,
    "name_ja": "下川上公民館前の川原",
@@ -430,34 +413,34 @@
    "registry": null,
    "name_ja": "蟻通神社",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Aritōshi Shrine (Tanabe)",
    "kind": "shrine",
    "municipality": "30206",
    "address_ja": null,
    "town_ja": "湊",
    "town_en": "Minato",
-   "lat": 33.732031,
-   "lon": 135.384037,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "lat": 33.733028,
+   "lon": 135.380778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11625904"
   },
   {
    "id": 302060032,
    "registry": null,
    "name_ja": "須佐神社",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Susa Shrine",
    "kind": "shrine",
    "municipality": "30206",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "town_ja": "中万呂",
+   "town_en": "Nakamaro",
+   "lat": 33.738439,
+   "lon": 135.398494,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11664503"
   },
   {
    "id": 302060033,
@@ -491,6 +474,74 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 302060035,
+   "registry": null,
+   "name_ja": "鬪雞神社",
+   "name_reading": "とうけいじんじゃ",
+   "name_en": "Tōkei Shrine",
+   "kind": "shrine",
+   "municipality": "30206",
+   "address_ja": null,
+   "town_ja": "東陽",
+   "town_en": "Toyo",
+   "lat": 33.729703,
+   "lon": 135.383911,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11656593"
+  },
+  {
+   "id": 302060037,
+   "registry": null,
+   "name_ja": "滝尻王子",
+   "name_reading": null,
+   "name_en": "Takijiri Ōji Shrine",
+   "kind": "shrine",
+   "municipality": "30206",
+   "address_ja": null,
+   "town_ja": "中辺路町栗栖川",
+   "town_en": "Nakahechicho Kurisugawa",
+   "lat": 33.788191,
+   "lon": 135.5138,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302060038,
+   "registry": null,
+   "name_ja": "丹生神社",
+   "name_reading": null,
+   "name_en": "Nyu Shrine",
+   "kind": "shrine",
+   "municipality": "30206",
+   "address_ja": null,
+   "town_ja": "龍神村東",
+   "town_en": "Ryujimmura Higashi",
+   "lat": 33.888722,
+   "lon": 135.492611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11368605"
+  },
+  {
+   "id": 302060039,
+   "registry": null,
+   "name_ja": "若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30206",
+   "address_ja": null,
+   "town_ja": "長野",
+   "town_en": "Nagano",
+   "lat": 33.769733,
+   "lon": 135.444923,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -659,6 +710,62 @@
    ]
   },
   {
+   "id": 302060004,
+   "place": 302060035,
+   "name_ja": "弁慶まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:10:1:5:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tanabe-tourism",
+     "url": "https://www.tanabe-kanko.jp/event/aki/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tanabe-city",
+     "url": "https://www.city.tanabe.lg.jp/soshiki/shokokanko/2/6/1341.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/弁慶まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 302060005,
    "place": 302060005,
    "name_ja": "田辺花火大会",
@@ -676,15 +783,15 @@
    "motif": "fireworks",
    "rule": "SAT:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-02",
      "end": "2027-10-02",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -934,17 +1041,17 @@
    "category": "temple",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "F:4:20:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-20",
+     "end": "2027-04-21",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -955,6 +1062,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1057,7 +1169,7 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:3",
+   "rule": "S:3:-1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -1088,6 +1200,11 @@
     {
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_3099.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/000200/gyouji/calendar/2025/202503.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1207,15 +1324,15 @@
    "motif": "summer_night",
    "rule": "F:7:13",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-13",
      "end": "2027-07-13",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1231,6 +1348,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1420,52 +1542,6 @@
    ]
   },
   {
-   "id": 302060022,
-   "place": 302060017,
-   "name_ja": "平治川の長刀踊",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "長刀踊",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "regional",
-   "motif": "bon_dance",
-   "rule": "M:8",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wakayama-prefecture",
-     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "wakayama-prefecture",
-     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
    "id": 302060023,
    "place": 302060018,
    "name_ja": "下川上の流れ施餓鬼",
@@ -1483,15 +1559,15 @@
    "motif": "lantern",
    "rule": "F:8:15",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-15",
      "end": "2027-08-15",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1507,6 +1583,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1711,6 +1792,47 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/hayadaijinja.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302060028,
+   "place": 302060020,
+   "name_ja": "長尾の獅子舞（長野八幡神社 秋祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/nagao.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2024,6 +2146,11 @@
      "source": "other",
      "url": "https://www.hongu.jp/2026/08/03/7715/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.hongu.jp/event/yatahimatsuri/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2127,15 +2254,15 @@
    "motif": "summer_night",
    "rule": "F:7:15",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-15",
      "end": "2027-07-15",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2146,6 +2273,11 @@
     {
      "source": "tanabe-tourism",
      "url": "https://www.tanabe-kanko.jp/event/natsu/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2188,6 +2320,11 @@
      "source": "tanabe-tourism",
      "url": "https://www.tanabe-kanko.jp/event/natsu/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2228,6 +2365,129 @@
     {
      "source": "tanabe-tourism",
      "url": "https://www.tanabe-kanko.jp/event/fuyu/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302060043,
+   "place": 302060037,
+   "name_ja": "滝尻王子 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/滝尻王子",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302060044,
+   "place": 302060038,
+   "name_ja": "丹生神社祭典（龍神村安井）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典（龍神村安井）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/丹生神社_(田辺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302060045,
+   "place": 302060039,
+   "name_ja": "若宮神社祭（長尾の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭（長尾の獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:12:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-12",
+     "end": "2027-12-12",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/nagao.html",
      "checked_on": "2026-12-25"
     }
    ]

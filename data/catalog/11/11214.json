@@ -35,6 +35,23 @@
    "wikidata": null
   },
   {
+   "id": 112140005,
+   "registry": null,
+   "name_ja": "レジデンシャルパークSHOWA（庄和総合公園）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 112140006,
    "registry": null,
    "name_ja": "大畑香取神社",
@@ -118,9 +135,106 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112140011,
+   "registry": null,
+   "name_ja": "江戸川河川敷（宝珠花橋下流）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": "西宝珠花",
+   "town_en": "Nishihoshubana",
+   "lat": 36.030407,
+   "lon": 139.813044,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112140013,
+   "registry": null,
+   "name_ja": "香取神社",
+   "name_reading": "かとりじんじゃ",
+   "name_en": "Katori Shrine",
+   "kind": "shrine",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": "米島",
+   "town_en": "Komejima",
+   "lat": 35.9784,
+   "lon": 139.79985,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124482361"
+  },
+  {
+   "id": 112140014,
+   "registry": null,
+   "name_ja": "観音院",
+   "name_reading": null,
+   "name_en": "Kannon-in Temple",
+   "kind": "temple",
+   "municipality": "11214",
+   "address_ja": null,
+   "town_ja": "小渕",
+   "town_en": "Kobuchi",
+   "lat": 35.994583,
+   "lon": 139.75125,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q113555528"
   }
  ],
  "events": [
+  {
+   "id": 112140001,
+   "place": 112140011,
+   "name_ja": "春日部大凧あげ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:3:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasukabe-city",
+     "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/kankoshinkoka/gyomuannai/1/1/3940.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kasukabe-city",
+     "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112140002,
    "place": 112140002,
@@ -150,7 +264,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -158,7 +272,7 @@
     {
      "source": "kasukabe-city",
      "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -191,7 +305,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -199,12 +313,68 @@
     {
      "source": "kasukabe-city",
      "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kasukabe-city",
      "url": "https://www.city.kasukabe.lg.jp/sumiyosa_miryoku/kanko/kasukabedemiru_asobu/16564.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112140005,
+   "place": 112140005,
+   "name_ja": "春日部大凧花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kasukabe-city",
+     "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/citysaleskohoka/gyomuannai/1/1/2/5250.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kasukabe-city",
+     "url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/shiminsankasuishinka/eventjoho/32193.html",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -237,7 +407,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -245,12 +415,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -283,7 +453,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -291,12 +461,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -329,7 +499,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -337,7 +507,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -370,7 +540,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -378,7 +548,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -411,7 +581,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -419,7 +589,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -452,7 +622,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -460,7 +630,89 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112140015,
+   "place": 112140013,
+   "name_ja": "米島香取神社 甘酒祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NEAR:2:19:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/香取神社_(春日部市米島)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112140016,
+   "place": 112140014,
+   "name_ja": "小渕観音院 円空祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/観音院_(春日部市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

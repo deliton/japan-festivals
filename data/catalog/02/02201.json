@@ -713,6 +713,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 22010048,
+   "registry": null,
+   "name_ja": "ねぶたの家 ワ・ラッセ 西の広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": "安方一丁目",
+   "town_en": "Yasukata 1",
+   "lat": 40.82914,
+   "lon": 140.737941,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22010049,
+   "registry": null,
+   "name_ja": "浪岡城跡（内館）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": "浪岡大字浪岡",
+   "town_en": null,
+   "lat": 40.713585,
+   "lon": 140.593023,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22010050,
+   "registry": null,
+   "name_ja": "合浦公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22010051,
+   "registry": null,
+   "name_ja": "あおもり北のまほろば歴史館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": "沖館二丁目",
+   "town_en": "Okidate 2",
+   "lat": 40.841661,
+   "lon": 140.720942,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22010052,
+   "registry": null,
+   "name_ja": "リンクステーションヒルズ雲谷（モヤヒルズ）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": "大字雲谷",
+   "town_en": null,
+   "lat": 40.729527,
+   "lon": 140.805245,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22010053,
+   "registry": null,
+   "name_ja": "浪岡城跡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": "浪岡大字浪岡",
+   "town_en": null,
+   "lat": 40.713585,
+   "lon": 140.593023,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22010054,
+   "registry": null,
+   "name_ja": "浪岡八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22010055,
+   "registry": null,
+   "name_ja": "浪岡北畠氏累代の墓",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -753,6 +889,98 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/detail_9720.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010002,
+   "place": 22010048,
+   "name_ja": "ザ・もつけ祭り＆冬花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9004.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_0_________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010005,
+   "place": 22010048,
+   "name_ja": "あおもり灯りと紙のページェント",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_6836.html",
      "checked_on": "2026-12-25"
     },
     {
@@ -805,6 +1033,120 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/detail_9961.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_8_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/AOMORI春フェスティバル",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010008,
+   "place": 22010049,
+   "name_ja": "なみおか桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9949.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_8_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010009,
+   "place": 22010050,
+   "name_ja": "青森春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_5532.html",
      "checked_on": "2026-12-25"
     },
     {
@@ -994,6 +1336,11 @@
      "checked_on": "2026-12-25"
     },
     {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青森花火大会",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/feature/detail_39.html",
      "checked_on": "2026-12-25"
@@ -1162,6 +1509,120 @@
    ]
   },
   {
+   "id": 22010018,
+   "place": 22010051,
+   "name_ja": "あおもり妖怪祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:6:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-26",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-06-28",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-06-27",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_9168.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_4_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-city",
+     "url": "https://www.city.aomori.aomori.jp/_res/projects/default_project/_page_/001/009/204/01_zentai_2506.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010019,
+   "place": 22010052,
+   "name_ja": "雲谷高原コスモスまつり＆よさこいソーランまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-21",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_7463.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_6_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 22010020,
    "place": 22010010,
    "name_ja": "青森秋まつり",
@@ -1214,6 +1675,63 @@
     {
      "source": "aomori-prefecture",
      "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010021,
+   "place": 22010053,
+   "name_ja": "浪岡北畠秋の火おこしまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_10125.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_7_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-city",
+     "url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005284/1005291.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1405,10 +1923,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:6",
+   "rule": "F:6:19",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1422,10 +1940,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-19",
+     "end": "2027-06-19",
      "month": 6,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1447,6 +1965,11 @@
     {
      "source": "aomori-city",
      "url": "https://www.city.aomori.aomori.jp/_res/projects/default_project/_page_/001/005/289/r8yoimiyajoho.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/廣田神社_(青森市)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3410,6 +3933,93 @@
     {
      "source": "aomori-city",
      "url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005279.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浅虫温泉ねぶた祭り",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010060,
+   "place": 22010054,
+   "name_ja": "浪岡北畠まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aomori-city",
+     "url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005284/1005291.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22010061,
+   "place": 22010055,
+   "name_ja": "北畠記念祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://namiokakankou.jimdofree.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/",
      "checked_on": "2026-12-25"
     }
    ]

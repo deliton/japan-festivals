@@ -118,6 +118,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 302030009,
+   "registry": null,
+   "name_ja": "信太神社",
+   "name_reading": "しのだじんじゃ",
+   "name_en": "Shinoda Shrine",
+   "kind": "shrine",
+   "municipality": "30203",
+   "address_ja": null,
+   "town_ja": "高野口町九重",
+   "town_en": "Koyaguchicho Kuju",
+   "lat": 34.336417,
+   "lon": 135.553722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q105945047"
+  },
+  {
+   "id": 302030010,
+   "registry": null,
+   "name_ja": "相賀八幡神社",
+   "name_reading": "あいがはちまんじんじゃ",
+   "name_en": "Aigahachiman Shrine",
+   "kind": "shrine",
+   "municipality": "30203",
+   "address_ja": null,
+   "town_ja": "胡麻生",
+   "town_en": "Gomo",
+   "lat": 34.335694,
+   "lon": 135.609972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21652575"
   }
  ],
  "events": [
@@ -515,6 +549,88 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/usitaki.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302030010,
+   "place": 302030009,
+   "name_ja": "信太神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/信太神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302030011,
+   "place": 302030010,
+   "name_ja": "相賀八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/相賀八幡神社",
      "checked_on": "2026-12-25"
     }
    ]

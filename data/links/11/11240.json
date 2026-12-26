@@ -1,6 +1,75 @@
 [
  {
   "id": "11240-001",
+  "url": "https://ja.wikipedia.org/wiki/上高野神社",
+  "source": "wikipedia",
+  "events": [
+   112400009,
+   112400010,
+   112400011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/上高野神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-002",
+  "url": "https://ja.wikipedia.org/wiki/中野神社_(幸手市)",
+  "source": "wikipedia",
+  "events": [
+   112400012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/中野神社_(幸手市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-003",
+  "url": "https://ja.wikipedia.org/wiki/幸宮神社_(幸手市)",
+  "source": "wikipedia",
+  "events": [
+   112400006,
+   112400014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/幸宮神社_(幸手市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-004",
+  "url": "https://ja.wikipedia.org/wiki/浅間神社_(幸手市北)",
+  "source": "wikipedia",
+  "events": [
+   112400007,
+   112400008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/浅間神社_(幸手市北)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-005",
+  "url": "https://ja.wikipedia.org/wiki/香取神社_(幸手市大字下川崎)",
+  "source": "wikipedia",
+  "events": [
+   112400013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/香取神社_(幸手市大字下川崎)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-006",
   "url": "https://www.city.satte.lg.jp/soshiki/shoukoukankou/3/2223.html",
   "source": "satte-city",
   "events": [
@@ -10,6 +79,116 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.satte.lg.jp/soshiki/shoukoukankou/3/2223.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11240-007",
+  "url": "https://www.satte-k.com/event/",
+  "source": "satte-tourism",
+  "events": [
+   112400002,
+   112400003,
+   112400004,
+   112400005,
+   112400007,
+   112400008,
+   112400014
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.satte-k.com/event/",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11240-008",
+  "url": "https://www.satte-k.com/event/ajisai/",
+  "source": "satte-tourism",
+  "events": [
+   112400003
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/ajisai/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-009",
+  "url": "https://www.satte-k.com/event/hatsuyama/",
+  "source": "satte-tourism",
+  "events": [
+   112400007
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/hatsuyama/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-010",
+  "url": "https://www.satte-k.com/event/himawari/",
+  "source": "satte-tourism",
+  "events": [
+   112400004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/himawari/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-011",
+  "url": "https://www.satte-k.com/event/manjyusyage/",
+  "source": "satte-tourism",
+  "events": [
+   112400005
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/manjyusyage/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-012",
+  "url": "https://www.satte-k.com/event/ohayashi/",
+  "source": "satte-tourism",
+  "events": [
+   112400014
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/ohayashi/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-013",
+  "url": "https://www.satte-k.com/event/sakura/",
+  "source": "satte-tourism",
+  "events": [
+   112400002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/sakura/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11240-014",
+  "url": "https://www.satte-k.com/event/torinoiti/",
+  "source": "satte-tourism",
+  "events": [
+   112400008
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.satte-k.com/event/torinoiti/",
   "checked_on": "2026-12-25"
  }
 ]

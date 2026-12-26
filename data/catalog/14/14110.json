@@ -135,6 +135,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141100009,
+   "registry": null,
+   "name_ja": "富塚八幡宮",
+   "name_reading": null,
+   "name_en": "Tomizuka Shrine",
+   "kind": "shrine",
+   "municipality": "14110",
+   "address_ja": null,
+   "town_ja": "戸塚町",
+   "town_en": "Totsukacho",
+   "lat": 35.393722,
+   "lon": 139.528639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11455839"
   }
  ],
  "events": [
@@ -180,6 +197,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八坂神社_(横浜市戸塚区)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -588,6 +610,47 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141100010,
+   "place": 141100009,
+   "name_ja": "富塚八幡宮 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/富塚八幡宮",
      "checked_on": "2026-12-25"
     }
    ]

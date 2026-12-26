@@ -1,6 +1,20 @@
 [
  {
   "id": "33204-001",
+  "url": "https://ja.wikipedia.org/wiki/硯井天満宮",
+  "source": "wikipedia",
+  "events": [
+   332040038,
+   332040039
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/硯井天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33204-002",
   "url": "https://tamanokankou.com/event/category/festival-tradition/",
   "source": "tamano-tourism",
   "events": [],
@@ -11,7 +25,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-002",
+  "id": "33204-003",
   "url": "https://www.city.tamano.lg.jp/site/community/50356.html",
   "source": "tamano-city",
   "events": [
@@ -37,7 +51,50 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-003",
+  "id": "33204-004",
+  "url": "https://www.city.tamano.lg.jp/site/mayor/",
+  "source": "tamano-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.tamano.lg.jp/site/mayor/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33204-005",
+  "url": "https://www.city.tamano.lg.jp/site/mayor/50394.html",
+  "source": "tamano-city",
+  "events": [
+   332040004,
+   332040018
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tamano.lg.jp/site/mayor/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33204-006",
+  "url": "https://www.city.tamano.lg.jp/site/mayor/50791.html",
+  "source": "tamano-city",
+  "events": [
+   332040001,
+   332040002,
+   332040019,
+   332040024,
+   332040036,
+   332040037
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.tamano.lg.jp/site/mayor/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33204-007",
   "url": "https://www.okayama-jinjacho.or.jp/life/event/",
   "source": "okayama-jinjacho",
   "events": [
@@ -59,7 +116,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-004",
+  "id": "33204-008",
+  "url": "https://www.okayama-kanko.jp/event/index_12_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   332040040
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33204-009",
+  "url": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33204-010",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -70,7 +151,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-005",
+  "id": "33204-011",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
   "events": [],
@@ -81,7 +162,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-006",
+  "id": "33204-012",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -92,10 +173,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-007",
+  "id": "33204-013",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
-  "events": [],
+  "events": [
+   332040002
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2027,
@@ -103,7 +186,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-008",
+  "id": "33204-014",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -119,7 +202,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-009",
+  "id": "33204-015",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -133,7 +216,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33204-010",
+  "id": "33204-016",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [],

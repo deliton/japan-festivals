@@ -36,6 +36,45 @@
  },
  {
   "id": "05202-004",
+  "url": "https://ja.wikipedia.org/wiki/七座神社",
+  "source": "wikipedia",
+  "events": [
+   52020036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/七座神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05202-005",
+  "url": "https://ja.wikipedia.org/wiki/能代の花火",
+  "source": "wikipedia",
+  "events": [
+   52020010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/能代の花火",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05202-006",
+  "url": "https://ja.wikipedia.org/wiki/高岩神社_(能代市)",
+  "source": "wikipedia",
+  "events": [
+   52020035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高岩神社_(能代市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05202-007",
   "url": "https://noshiro-hanabi.com/",
   "source": "other",
   "events": [
@@ -48,7 +87,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-005",
+  "id": "05202-008",
   "url": "https://www.city.noshiro.lg.jp/res/kanko/17368",
   "source": "noshiro-city",
   "events": [
@@ -88,7 +127,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-006",
+  "id": "05202-009",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/",
   "source": "noshiro-city",
   "events": [],
@@ -99,7 +138,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-007",
+  "id": "05202-010",
+  "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/20351",
+  "source": "noshiro-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05202-011",
+  "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5535",
+  "source": "noshiro-city",
+  "events": [
+   52020031
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05202-012",
+  "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5536",
+  "source": "noshiro-city",
+  "events": [
+   52020032
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05202-013",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5539",
   "source": "noshiro-city",
   "events": [
@@ -112,34 +188,34 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-008",
+  "id": "05202-014",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5541",
   "source": "noshiro-city",
   "events": [
    52020019
   ],
-  "kind": "other",
-  "dates": "none",
+  "kind": "city_culture",
+  "dates": "rule",
   "newest_year": null,
   "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-009",
+  "id": "05202-015",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5543",
   "source": "noshiro-city",
   "events": [
    52020013,
    52020034
   ],
-  "kind": "other",
-  "dates": "none",
+  "kind": "city_culture",
+  "dates": "rule",
   "newest_year": null,
   "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-010",
+  "id": "05202-016",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5544",
   "source": "noshiro-city",
   "events": [
@@ -152,7 +228,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-011",
+  "id": "05202-017",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5545",
   "source": "noshiro-city",
   "events": [
@@ -165,20 +241,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-012",
+  "id": "05202-018",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5546",
   "source": "noshiro-city",
   "events": [
    52020025
   ],
-  "kind": "other",
-  "dates": "none",
+  "kind": "city_culture",
+  "dates": "rule",
   "newest_year": null,
   "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-013",
+  "id": "05202-019",
   "url": "https://www.city.noshiro.lg.jp/res/minzoku-geinou/5549",
   "source": "noshiro-city",
   "events": [
@@ -191,7 +267,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-014",
+  "id": "05202-020",
   "url": "https://www.city.noshiro.lg.jp/up/files/www/city/koho/noshiro/back/reiwa06_2024/411_6.pdf",
   "source": "noshiro-city",
   "events": [
@@ -206,13 +282,15 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05202-015",
+  "id": "05202-021",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [
    52020017,
    52020019,
    52020022,
+   52020031,
+   52020032,
    52020034
   ],
   "kind": "city_culture",

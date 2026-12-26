@@ -1,7 +1,33 @@
 [
  {
   "id": "14402-001",
+  "url": "https://kanagawa-kankou.or.jp/event/7809",
+  "source": "kanagawa-tourism",
+  "events": [
+   144020001
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14402-002",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
+  "source": "kanagawa-tourism",
+  "events": [
+   144020001
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14402-003",
+  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [],
   "kind": "tourism_association",
@@ -11,14 +37,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14402-002",
-  "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
-  "source": "kanagawa-tourism",
+  "id": "14402-004",
+  "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
+  "source": "kanagawa-prefecture",
   "events": [],
-  "kind": "tourism_association",
-  "dates": "both",
-  "newest_year": 2027,
-  "index": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
   "checked_on": "2026-12-25"
  }
 ]

@@ -170,6 +170,45 @@
  },
  {
   "id": "23222-014",
+  "url": "https://ja.wikipedia.org/wiki/尾張横須賀まつり",
+  "source": "wikipedia",
+  "events": [
+   232220002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/尾張横須賀まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23222-015",
+  "url": "https://ja.wikipedia.org/wiki/愛宕神社_(東海市)",
+  "source": "wikipedia",
+  "events": [
+   232220009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/愛宕神社_(東海市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23222-016",
+  "url": "https://ja.wikipedia.org/wiki/船津神社",
+  "source": "wikipedia",
+  "events": [
+   232220010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/船津神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23222-017",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -180,6 +219,23 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23222-018",
+  "url": "https://www.tokaikanko.com/event/",
+  "source": "other",
+  "events": [
+   232220001,
+   232220002,
+   232220003,
+   232220007,
+   232220010
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.tokaikanko.com/event/",
   "checked_on": "2026-12-25"
  }
 ]

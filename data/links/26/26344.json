@@ -1,6 +1,22 @@
 [
  {
   "id": "26344-001",
+  "url": "https://ja.wikipedia.org/wiki/猿丸神社",
+  "source": "wikipedia",
+  "events": [
+   263440004,
+   263440005,
+   263440006,
+   263440007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/猿丸神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26344-002",
   "url": "https://ochanokyoto.jp/event/",
   "source": "other",
   "events": [],
@@ -11,7 +27,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26344-002",
+  "id": "26344-003",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
   "events": [
@@ -24,7 +40,68 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26344-003",
+  "id": "26344-004",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26344-005",
+  "url": "https://www.kyoto-kankou.or.jp/event/1547",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263440008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.kyoto-kankou.or.jp/event/1547",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26344-006",
+  "url": "https://www.kyoto-kankou.or.jp/event/1556",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263440004
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1556",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26344-007",
+  "url": "https://www.kyoto-kankou.or.jp/event/1591",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1591",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26344-008",
+  "url": "https://www.kyoto-kankou.or.jp/event/745",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263440003
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/745",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26344-009",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [
@@ -37,7 +114,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26344-004",
+  "id": "26344-010",
   "url": "https://www.pref.kyoto.jp/yamashiro/ocha/yamashirocarendar.html",
   "source": "kyoto-prefecture",
   "events": [],

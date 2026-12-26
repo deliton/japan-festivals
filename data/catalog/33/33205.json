@@ -220,6 +220,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332050019,
+   "registry": null,
+   "name_ja": "笠岡市役所前 県庁通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33205",
+   "address_ja": null,
+   "town_ja": "中央町",
+   "town_en": "Chuocho",
+   "lat": 34.506616,
+   "lon": 133.505847,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332050020,
+   "registry": null,
+   "name_ja": "大島中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33205",
+   "address_ja": null,
+   "town_ja": "大島中",
+   "town_en": "Oshimanaka",
+   "lat": 34.474689,
+   "lon": 133.55988,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332050022,
+   "registry": null,
+   "name_ja": "神島公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33205",
+   "address_ja": null,
+   "town_ja": "神島",
+   "town_en": "Konoshima",
+   "lat": 34.460527,
+   "lon": 133.500598,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332050023,
+   "registry": null,
+   "name_ja": "神島外小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33205",
+   "address_ja": null,
+   "town_ja": "神島外浦",
+   "town_en": "Konoshimasotora",
+   "lat": 34.454674,
+   "lon": 133.507335,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -239,27 +307,38 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "SAT:8:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-30",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasaoka-city",
+     "url": "https://www.city.kasaoka.okayama.jp/soshiki/7/69109.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -404,6 +483,11 @@
      "source": "kasaoka-tourism",
      "url": "https://www.kasaoka-kankou.jp/news/9088",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/7/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -455,6 +539,68 @@
      "source": "kasaoka-tourism",
      "url": "https://www.kasaoka-kankou.jp/news/9088",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/おしぐらんご",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/7/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332050006,
+   "place": 332050019,
+   "name_ja": "笠岡よっちゃれの夜",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasaoka-city",
+     "url": "https://www.city.kasaoka.okayama.jp/soshiki/7/69109.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -505,6 +651,57 @@
     {
      "source": "kasaoka-tourism",
      "url": "https://www.kasaoka-kankou.jp/event/9751",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332050009,
+   "place": 332050020,
+   "name_ja": "大島の傘踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-prefecture",
+     "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kasaoka-tourism",
+     "url": "https://www.kasaoka-kankou.jp/event-traditional",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takahashi-river-basin",
+     "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/7/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -956,6 +1153,100 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332050024,
+   "place": 332050022,
+   "name_ja": "神島盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kasaoka-city",
+     "url": "https://www.city.kasaoka.okayama.jp/soshiki/7/69109.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332050025,
+   "place": 332050023,
+   "name_ja": "神島外浦ふれあい盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kasaoka-city",
+     "url": "https://www.city.kasaoka.okayama.jp/soshiki/7/69109.html",
      "checked_on": "2026-12-25"
     }
    ]

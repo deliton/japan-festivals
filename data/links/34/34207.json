@@ -14,7 +14,9 @@
   "id": "34207-002",
   "url": "https://dive-hiroshima.com/feature/feature-97522/",
   "source": "dive-hiroshima",
-  "events": [],
+  "events": [
+   342070006
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -25,7 +27,9 @@
   "id": "34207-003",
   "url": "https://fukuyama-matsuri.jp/bara/",
   "source": "fukuyama-rose-festival",
-  "events": [],
+  "events": [
+   342070019
+  ],
   "kind": "organiser",
   "dates": "none",
   "newest_year": 2027,
@@ -34,6 +38,91 @@
  },
  {
   "id": "34207-004",
+  "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E6%89%8B%E7%81%AB%E7%A5%AD%E3%82%8A",
+  "source": "wikipedia",
+  "events": [
+   342070002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E3%81%8A%E6%89%8B%E7%81%AB%E7%A5%AD%E3%82%8A",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-005",
+  "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%BE%8C%E8%AD%B7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   342070031,
+   342070032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%BE%8C%E8%AD%B7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-006",
+  "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%82%99%E6%B4%A5%E7%A5%9E%E7%A4%BE_(%E7%A6%8F%E5%B1%B1%E5%B8%82)",
+  "source": "wikipedia",
+  "events": [
+   342070028,
+   342070029,
+   342070030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%82%99%E6%B4%A5%E7%A5%9E%E7%A4%BE_(%E7%A6%8F%E5%B1%B1%E5%B8%82)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-007",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E5%90%8D%E5%89%8D%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   342070021,
+   342070022,
+   342070023,
+   342070024,
+   342070025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E5%90%8D%E5%89%8D%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-008",
+  "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E3%81%B0%E3%82%89%E7%A5%AD",
+  "source": "wikipedia",
+  "events": [
+   342070019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E3%81%B0%E3%82%89%E7%A5%AD",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-009",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E5%85%8E%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   342070033
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E5%85%8E%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-010",
   "url": "https://k-shinichi.com/gionmatsuri2026/",
   "source": "other",
   "events": [
@@ -46,7 +135,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-005",
+  "id": "34207-011",
   "url": "https://kibitujinja.com/event/",
   "source": "other",
   "events": [],
@@ -57,12 +146,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-006",
+  "id": "34207-012",
   "url": "https://susanoojinja.com/events/",
   "source": "susanoo-shrine-fukuyama",
   "events": [
    342070014,
-   342070016
+   342070015,
+   342070016,
+   342070017
   ],
   "kind": "shrine",
   "dates": "rule",
@@ -71,7 +162,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-007",
+  "id": "34207-013",
+  "url": "https://tomonoura.jp/calendar.html",
+  "source": "other",
+  "events": [
+   342070004,
+   342070005,
+   342070023,
+   342070025,
+   342070026,
+   342070027
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://tomonoura.jp/calendar.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34207-014",
   "url": "https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202601/384219.html",
   "source": "fukuyama-city",
   "events": [
@@ -84,10 +193,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-008",
+  "id": "34207-015",
   "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/287809.html",
   "source": "fukuyama-city",
-  "events": [],
+  "events": [
+   342070019
+  ],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": null,
@@ -95,10 +206,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-009",
+  "id": "34207-016",
   "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/287816.html",
   "source": "fukuyama-city",
   "events": [
+   342070006,
    342070007,
    342070018
   ],
@@ -109,13 +221,15 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-010",
+  "id": "34207-017",
   "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/289586.html",
   "source": "fukuyama-city",
   "events": [
    342070001,
    342070002,
-   342070003
+   342070003,
+   342070004,
+   342070005
   ],
   "kind": "city_culture",
   "dates": "rule",
@@ -124,7 +238,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-011",
+  "id": "34207-018",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [],
@@ -135,10 +249,11 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-012",
+  "id": "34207-019",
   "url": "https://www.fukuyama-natsumatsuri.jp/ashida/",
   "source": "other",
   "events": [
+   342070006,
    342070018
   ],
   "kind": "other",
@@ -148,11 +263,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34207-013",
+  "id": "34207-020",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
   "events": [
-   342070007
+   342070007,
+   342070008
   ],
   "kind": "open_data",
   "dates": "rule",

@@ -84,6 +84,125 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 212130007,
+   "registry": null,
+   "name_ja": "上ノ島神明神社",
+   "name_reading": null,
+   "name_en": "Kaminoshima-Shinmei Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "川島松倉町",
+   "town_en": "Kawashima Matsukuramachi",
+   "lat": 35.368939,
+   "lon": 136.839261,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11358370"
+  },
+  {
+   "id": 212130008,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": "あたごじんじゃ",
+   "name_en": "Atago Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "松が丘一丁目",
+   "town_en": "Matsugaoka 1",
+   "lat": 35.4085,
+   "lon": 136.91875,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134986819"
+  },
+  {
+   "id": 212130009,
+   "registry": null,
+   "name_ja": "白鬚神社",
+   "name_reading": "しらひげじんじゃ",
+   "name_en": "Shirahige Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "川島笠田町",
+   "town_en": "Kawashima Kasadamachi",
+   "lat": 35.371242,
+   "lon": 136.820558,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124668655"
+  },
+  {
+   "id": 212130011,
+   "registry": null,
+   "name_ja": "手力雄神社",
+   "name_reading": "てぢからおおじんじゃ",
+   "name_en": "Tejikaraō Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "那加手力町",
+   "town_en": "Naka Tejikaracho",
+   "lat": 35.408689,
+   "lon": 136.821986,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11496922"
+  },
+  {
+   "id": 212130012,
+   "registry": null,
+   "name_ja": "御井神社",
+   "name_reading": "みいじんじゃ",
+   "name_en": "Mii Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "三井町五丁目",
+   "town_en": "Miicho 5",
+   "lat": 35.38968,
+   "lon": 136.837527,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11488771"
+  },
+  {
+   "id": 212130013,
+   "registry": null,
+   "name_ja": "村国神社",
+   "name_reading": "むらくにじんじゃ",
+   "name_en": "Murakuni Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "各務おがせ町三丁目",
+   "town_en": "Kakami Ogasecho 3",
+   "lat": 35.42054,
+   "lon": 136.905857,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11523055"
+  },
+  {
+   "id": 212130014,
+   "registry": null,
+   "name_ja": "村国真墨田神社",
+   "name_reading": "むらくにますみだじんじゃ",
+   "name_en": "Murakuni Masumida Shrine",
+   "kind": "shrine",
+   "municipality": "21213",
+   "address_ja": null,
+   "town_ja": "鵜沼山崎町一丁目",
+   "town_en": "Unuma Yamazakicho 1",
+   "lat": 35.398837,
+   "lon": 136.941798,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11523053"
   }
  ],
  "events": [
@@ -308,6 +427,457 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_5788.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130007,
+   "place": 212130007,
+   "name_ja": "上ノ島神明神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/上ノ島神明神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130008,
+   "place": 212130008,
+   "name_ja": "愛宕神社（松が丘） 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-23",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/愛宕神社_(各務原市松が丘)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130009,
+   "place": 212130009,
+   "name_ja": "白鬚神社（川島笠田町） 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白鬚神社_(各務原市川島笠田町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130011,
+   "place": 212130011,
+   "name_ja": "手力雄神社（那加） 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:28:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-28",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/手力雄神社_(各務原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130012,
+   "place": 212130011,
+   "name_ja": "手力雄神社（那加） 左義長",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "左義長",
+   "title_en": "Sagicho Fire Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "S:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/手力雄神社_(各務原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130013,
+   "place": 212130011,
+   "name_ja": "手力雄神社（那加） 薬師祭 献灯祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "薬師祭 献灯祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "SAT:8:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/手力雄神社_(各務原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130014,
+   "place": 212130011,
+   "name_ja": "手力雄神社（那加） 稲荷神社例祭 厄除餅撒き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "稲荷神社例祭 厄除餅撒き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/手力雄神社_(各務原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130015,
+   "place": 212130012,
+   "name_ja": "御井神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御井神社_(各務原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130016,
+   "place": 212130013,
+   "name_ja": "村国神社 例祭 奉納歌舞伎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭 奉納歌舞伎",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/村国神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130017,
+   "place": 212130014,
+   "name_ja": "村国真墨田神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/村国真墨田神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212130018,
+   "place": 212130014,
+   "name_ja": "村国真墨田神社 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/村国真墨田神社",
      "checked_on": "2026-12-25"
     }
    ]

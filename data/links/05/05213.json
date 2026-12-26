@@ -30,10 +30,12 @@
   "events": [
    52130001,
    52130002,
+   52130003,
    52130004,
    52130005,
    52130006,
    52130007,
+   52130009,
    52130010
   ],
   "kind": "tourism_association",
@@ -44,6 +46,63 @@
  },
  {
   "id": "05213-004",
+  "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+  "source": "akita-prefecture",
+  "events": [
+   52130016,
+   52130017,
+   52130018,
+   52130019,
+   52130020
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05213-005",
+  "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "source": "wikipedia",
+  "events": [
+   52130015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05213-006",
+  "url": "https://ja.wikipedia.org/wiki/綴子大太鼓",
+  "source": "wikipedia",
+  "events": [
+   52130009,
+   52130021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/綴子大太鼓",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05213-007",
+  "url": "https://www.city.kitaakita.akita.jp/archive/contents-6025",
+  "source": "kitaakita-city",
+  "events": [
+   52130003
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2020,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05213-008",
   "url": "https://www.city.kitaakita.akita.jp/archive/contents-6035",
   "source": "kitaakita-city",
   "events": [
@@ -56,7 +115,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-005",
+  "id": "05213-009",
   "url": "https://www.city.kitaakita.akita.jp/archive/contents-6037",
   "source": "kitaakita-city",
   "events": [
@@ -70,7 +129,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-006",
+  "id": "05213-010",
   "url": "https://www.city.kitaakita.akita.jp/archive/contents-6038",
   "source": "kitaakita-city",
   "events": [
@@ -83,7 +142,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-007",
+  "id": "05213-011",
   "url": "https://www.city.kitaakita.akita.jp/archive/contents-6040",
   "source": "kitaakita-city",
   "events": [
@@ -96,7 +155,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-008",
+  "id": "05213-012",
   "url": "https://www.city.kitaakita.akita.jp/archive/contents-6041",
   "source": "kitaakita-city",
   "events": [
@@ -109,7 +168,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-009",
+  "id": "05213-013",
+  "url": "https://www.city.kitaakita.akita.jp/archive/contents-6042",
+  "source": "kitaakita-city",
+  "events": [
+   52130009
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.kitaakita.akita.jp/archive/contents-6042",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05213-014",
   "url": "https://www.city.kitaakita.akita.jp/archive/contents-6048",
   "source": "kitaakita-city",
   "events": [
@@ -122,7 +194,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-010",
+  "id": "05213-015",
   "url": "https://www.city.kitaakita.akita.jp/archive/p11058",
   "source": "kitaakita-city",
   "events": [
@@ -135,7 +207,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-011",
+  "id": "05213-016",
   "url": "https://www.city.kitaakita.akita.jp/genre/kankou/category/maturi_event",
   "source": "kitaakita-city",
   "events": [
@@ -148,10 +220,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05213-012",
+  "id": "05213-017",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
-  "events": [],
+  "events": [
+   52130003
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2019,

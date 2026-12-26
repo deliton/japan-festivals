@@ -1,0 +1,204 @@
+{
+ "places": [
+  {
+   "id": 132220001,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "まえさわ はちまんじんじゃ",
+   "name_en": "Maesawa Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13222",
+   "address_ja": null,
+   "town_ja": "八幡町二丁目",
+   "town_en": "Hachimancho 2",
+   "lat": 35.752694,
+   "lon": 139.512028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153275"
+  },
+  {
+   "id": 132220002,
+   "registry": null,
+   "name_ja": "南沢氷川神社",
+   "name_reading": null,
+   "name_en": "Minamisawa Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13222",
+   "address_ja": null,
+   "town_ja": "南沢三丁目",
+   "town_en": "Minamisawa 3",
+   "lat": 35.753533,
+   "lon": 139.527414,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11557473"
+  }
+ ],
+ "events": [
+  {
+   "id": 132220001,
+   "place": 132220001,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(東久留米市八幡町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132220002,
+   "place": 132220001,
+   "name_ja": "八幡神社 夏の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-28",
+     "end": "2027-07-28",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(東久留米市八幡町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132220003,
+   "place": 132220002,
+   "name_ja": "南沢氷川神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(東久留米市南沢)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132220004,
+   "place": 132220002,
+   "name_ja": "南沢氷川神社 夏祭（天王祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭（天王祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(東久留米市南沢)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

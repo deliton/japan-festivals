@@ -88,6 +88,47 @@
  },
  {
   "id": "23104-008",
+  "url": "https://ja.wikipedia.org/wiki/伊奴神社",
+  "source": "wikipedia",
+  "events": [
+   231040007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊奴神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23104-009",
+  "url": "https://ja.wikipedia.org/wiki/星神社_(名古屋市)",
+  "source": "wikipedia",
+  "events": [
+   231040010,
+   231040011,
+   231040012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/星神社_(名古屋市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23104-010",
+  "url": "https://ja.wikipedia.org/wiki/蛇池神社",
+  "source": "wikipedia",
+  "events": [
+   231040009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/蛇池神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23104-011",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/chiikinomaturi.pdf",
   "source": "nagoya-city",
   "events": [
@@ -100,7 +141,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23104-009",
+  "id": "23104-012",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -113,7 +154,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23104-010",
+  "id": "23104-013",
+  "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1037759.html",
+  "source": "nagoya-city",
+  "events": [
+   231040002
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23104-014",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -123,6 +177,19 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23104-015",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231040001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

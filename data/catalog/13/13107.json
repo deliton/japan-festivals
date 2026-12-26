@@ -67,9 +67,254 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131070006,
+   "registry": null,
+   "name_ja": "本所松坂町公園（吉良邸跡）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "両国三丁目",
+   "town_en": "Ryogoku 3",
+   "lat": 35.693799,
+   "lon": 139.793999,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131070007,
+   "registry": null,
+   "name_ja": "隅田公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131070008,
+   "registry": null,
+   "name_ja": "国技館通り・回向院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "両国二丁目",
+   "town_en": "Ryogoku 2",
+   "lat": 35.693886,
+   "lon": 139.792108,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131070009,
+   "registry": null,
+   "name_ja": "錦糸公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "錦糸四丁目",
+   "town_en": "Kinshi 4",
+   "lat": 35.698602,
+   "lon": 139.817174,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131070010,
+   "registry": null,
+   "name_ja": "竪川親水公園特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": "江東橋五丁目",
+   "town_en": "Kotobashi 5",
+   "lat": 35.690723,
+   "lon": 139.810394,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131070011,
+   "registry": null,
+   "name_ja": "北斎通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13107",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 131070001,
+   "place": 131070006,
+   "name_ja": "元禄市・吉良祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/genroku_kira2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070002,
+   "place": 131070006,
+   "name_ja": "義士祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/gishi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/genroku_kira2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070003,
+   "place": 131070007,
+   "name_ja": "墨堤さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/sakuramatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 131070005,
    "place": 131070002,
@@ -117,6 +362,98 @@
    ]
   },
   {
+   "id": 131070006,
+   "place": 131070008,
+   "name_ja": "両国にぎわい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/ryogokunigiwaimatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070007,
+   "place": 131070009,
+   "name_ja": "すみだ沖縄まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/okinawamatsuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131070008,
    "place": 131070003,
    "name_ja": "すみだ東京ミズマチ 七夕おりひめ祭り",
@@ -158,6 +495,52 @@
     {
      "source": "sumida-tourism",
      "url": "https://visit-sumida.jp/event/tanabata-orihimematuri2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070010,
+   "place": 131070010,
+   "name_ja": "すみだ錦糸町河内音頭大盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/44th_kawachiondo2026/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -342,6 +725,98 @@
     {
      "source": "sumida-tourism",
      "url": "https://visit-sumida.jp/event/tsukiminokai2026/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070017,
+   "place": 131070009,
+   "name_ja": "すみだまつり・こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/sumidamatsuri51kodomomaturi56/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131070018,
+   "place": 131070011,
+   "name_ja": "北斎祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/annual-event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "sumida-tourism",
+     "url": "https://visit-sumida.jp/event/hokusaimatsuri2026/",
      "checked_on": "2026-12-25"
     }
    ]

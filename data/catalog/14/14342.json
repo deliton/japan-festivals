@@ -21,18 +21,18 @@
    "id": 143420003,
    "registry": null,
    "name_ja": "川勾神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "かわわじんじゃ",
+   "name_en": "Kawawa Shrine",
    "kind": "shrine",
    "municipality": "14342",
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "lat": 35.300335,
+   "lon": 139.238117,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11477816"
   },
   {
    "id": 143420004,
@@ -50,9 +50,78 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 143420005,
+   "registry": null,
+   "name_ja": "二宮町生涯学習センターラディアン",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14342",
+   "address_ja": null,
+   "town_ja": "二宮",
+   "town_en": "Ninomiya",
+   "lat": 35.30523,
+   "lon": 139.256747,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 143420001,
+   "place": 143420005,
+   "name_ja": "湘南にのみやふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://www.kanagawa-kankou.or.jp/event/7240",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 143420002,
    "place": 143420002,

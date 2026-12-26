@@ -1,0 +1,163 @@
+{
+ "places": [
+  {
+   "id": 112450001,
+   "registry": null,
+   "name_ja": "駒林八幡神社",
+   "name_reading": "こまばやしはちまんじんじゃ",
+   "name_en": "Komabayashi Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "11245",
+   "address_ja": null,
+   "town_ja": "駒林",
+   "town_en": "Komabayashi",
+   "lat": 35.87083,
+   "lon": 139.536123,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q107410071"
+  },
+  {
+   "id": 112450002,
+   "registry": null,
+   "name_ja": "大杉神社",
+   "name_reading": "おおすぎじんじゃ",
+   "name_en": "Ōsugi Shrine",
+   "kind": "shrine",
+   "municipality": "11245",
+   "address_ja": null,
+   "town_ja": "福岡新田",
+   "town_en": "Fukuokashinden",
+   "lat": 35.877694,
+   "lon": 139.541639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11435951"
+  }
+ ],
+ "events": [
+  {
+   "id": 112450001,
+   "place": 112450001,
+   "name_ja": "駒林八幡神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-14",
+     "end": "2027-09-14",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/駒林八幡神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112450002,
+   "place": 112450001,
+   "name_ja": "駒林八幡神社 八坂神社祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八坂神社祭典",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/駒林八幡神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112450003,
+   "place": 112450002,
+   "name_ja": "大杉神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:27:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-27",
+     "end": "2027-09-27",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大杉神社_(ふじみ野市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

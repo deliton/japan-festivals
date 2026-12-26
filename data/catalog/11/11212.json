@@ -67,9 +67,67 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112120013,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11212",
+   "address_ja": null,
+   "town_ja": "大字上野本",
+   "town_en": null,
+   "lat": 36.022443,
+   "lon": 139.403542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 112120001,
+   "place": 112120013,
+   "name_ja": "金谷の餅つき踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112120003,
    "place": 112120003,
@@ -99,7 +157,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -113,7 +171,7 @@
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -146,7 +204,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -160,7 +218,7 @@
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -193,7 +251,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -207,7 +265,7 @@
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -240,7 +298,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -254,7 +312,7 @@
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/wp-content/uploads/2026/07/R7jigyouhoukoku.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -287,7 +345,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -295,12 +353,53 @@
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/events/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "higashimatsuyama-tourism",
      "url": "https://higashimatsuyama-kanko.com/events/wakamizuaragyou2027/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112120015,
+   "place": 112120004,
+   "name_ja": "箭弓稲荷神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:21:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/箭弓稲荷神社_(東松山市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

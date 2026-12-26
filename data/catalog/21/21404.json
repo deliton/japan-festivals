@@ -16,6 +16,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 214040002,
+   "registry": null,
+   "name_ja": "養基神社",
+   "name_reading": "やぎじんじゃ",
+   "name_en": "Yagi Shrine",
+   "kind": "shrine",
+   "municipality": "21404",
+   "address_ja": null,
+   "town_ja": "田中",
+   "town_en": "Tanaka",
+   "lat": 35.461399,
+   "lon": 136.560789,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11666826"
+  },
+  {
+   "id": 214040003,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21404",
+   "address_ja": null,
+   "town_ja": "片山",
+   "town_en": "Katayama",
+   "lat": 35.423674,
+   "lon": 136.546202,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -56,6 +90,88 @@
     {
      "source": "gifu-prefecture",
      "url": "https://www.pref.gifu.lg.jp/page/6783.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214040002,
+   "place": 214040002,
+   "name_ja": "養基神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/養基神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 214040003,
+   "place": 214040003,
+   "name_ja": "片山八幡神社祭 市やま",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(岐阜県池田町片山)",
      "checked_on": "2026-12-25"
     }
    ]

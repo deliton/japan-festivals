@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11233-002",
@@ -19,7 +19,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11233-003",
@@ -36,6 +36,32 @@
  },
  {
   "id": "11233-004",
+  "url": "https://chocotabi-saitama.jp/event/144808/",
+  "source": "chocotabi-saitama",
+  "events": [
+   112330001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11233-005",
+  "url": "https://www.city.kitamoto.lg.jp/kanko/event/aki/18464.html",
+  "source": "kitamoto-city",
+  "events": [
+   112330001
+  ],
+  "kind": "city_events",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.city.kitamoto.lg.jp/kanko/event/aki/18464.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11233-006",
   "url": "https://www.city.kitamoto.lg.jp/kanko/event/natsu/18297.html",
   "source": "kitamoto-city",
   "events": [
@@ -45,10 +71,10 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.kitamoto.lg.jp/kanko/event/natsu/18297.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11233-005",
+  "id": "11233-007",
   "url": "https://www.city.kitamoto.lg.jp/kanko/event/natsu/index.html",
   "source": "kitamoto-city",
   "events": [],
@@ -56,6 +82,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.city.kitamoto.lg.jp/kanko/event/natsu/index.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

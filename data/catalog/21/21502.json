@@ -16,6 +16,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 215020002,
+   "registry": null,
+   "name_ja": "佐久太神社",
+   "name_reading": "さくたじんじゃ",
+   "name_en": "Sakuta Shrine",
+   "kind": "shrine",
+   "municipality": "21502",
+   "address_ja": null,
+   "town_ja": "夕田",
+   "town_en": "Yuda",
+   "lat": 35.485085,
+   "lon": 136.993738,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11382602"
+  },
+  {
+   "id": 215020003,
+   "registry": null,
+   "name_ja": "絹丸神社",
+   "name_reading": "きぬまるじんじゃ",
+   "name_en": "Kinumaru Shrine",
+   "kind": "shrine",
+   "municipality": "21502",
+   "address_ja": null,
+   "town_ja": "加治田",
+   "town_en": "Kajita",
+   "lat": 35.493408,
+   "lon": 136.985462,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q43595110"
+  },
+  {
+   "id": 215020004,
+   "registry": null,
+   "name_ja": "大山神社",
+   "name_reading": null,
+   "name_en": "Oyama Shrine (Tomika)",
+   "kind": "shrine",
+   "municipality": "21502",
+   "address_ja": null,
+   "town_ja": "大山",
+   "town_en": "Oyama",
+   "lat": 35.493211,
+   "lon": 136.965574,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11434676"
   }
  ],
  "events": [
@@ -56,6 +107,129 @@
     {
      "source": "gifu-prefecture",
      "url": "https://www.pref.gifu.lg.jp/page/6803.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215020002,
+   "place": 215020002,
+   "name_ja": "佐久太神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/佐久太神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215020003,
+   "place": 215020003,
+   "name_ja": "絹丸神社 例祭 子ども神輿",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭 子ども神輿",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:4:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/絹丸神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 215020004,
+   "place": 215020004,
+   "name_ja": "大山神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大山神社_(富加町)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -84,6 +84,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11668076"
+  },
+  {
+   "id": 252070006,
+   "registry": null,
+   "name_ja": "田中神社",
+   "name_reading": "たなかじんじゃ",
+   "name_en": "Tanaka Shrine",
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": "吉身町",
+   "town_en": "Yoshimicho",
+   "lat": 35.054028,
+   "lon": 136.0025,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97162402"
+  },
+  {
+   "id": 252070007,
+   "registry": null,
+   "name_ja": "己爾乃神社",
+   "name_reading": "こじのじんじゃ",
+   "name_en": "Kojino Shrine",
+   "kind": "shrine",
+   "municipality": "25207",
+   "address_ja": null,
+   "town_ja": "洲本町",
+   "town_en": "Sumotocho",
+   "lat": 35.093722,
+   "lon": 135.970194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11479874"
   }
  ],
  "events": [
@@ -105,15 +139,15 @@
    "motif": "fire",
    "rule": "SAT:1:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-09",
      "end": "2027-01-09",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -135,6 +169,11 @@
     {
      "source": "shiga-prefecture",
      "url": "https://www.pref.shiga.lg.jp/ab00/23243.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/26493/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -157,15 +196,15 @@
    "motif": "fire",
    "rule": "SAT:1:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-09",
      "end": "2027-01-09",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -187,6 +226,11 @@
     {
      "source": "shiga-prefecture",
      "url": "https://www.pref.shiga.lg.jp/ab00/23243.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/26493/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -253,6 +297,11 @@
     {
      "source": "moriyama-city",
      "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/014/993/kohor080501_part1-28-2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小津神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -370,6 +419,129 @@
     {
      "source": "moriyama-city",
      "url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/014/993/kohor080501_part1-28-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070006,
+   "place": 252070006,
+   "name_ja": "田中神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/田中神社_(守山市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070007,
+   "place": 252070007,
+   "name_ja": "己爾乃神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/己爾乃神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252070008,
+   "place": 252070005,
+   "name_ja": "馬路石邊神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/馬路石邊神社",
      "checked_on": "2026-12-25"
     }
    ]

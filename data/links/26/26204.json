@@ -1,6 +1,112 @@
 [
  {
   "id": "26204-001",
+  "url": "https://ja.wikipedia.org/wiki/宇治上神社",
+  "source": "wikipedia",
+  "events": [
+   262040007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宇治上神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-002",
+  "url": "https://ja.wikipedia.org/wiki/宇治神社",
+  "source": "wikipedia",
+  "events": [
+   262040008,
+   262040009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宇治神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-003",
+  "url": "https://ja.wikipedia.org/wiki/巨椋神社",
+  "source": "wikipedia",
+  "events": [
+   262040011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/巨椋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-004",
+  "url": "https://ja.wikipedia.org/wiki/旦椋神社_(宇治市)",
+  "source": "wikipedia",
+  "events": [
+   262040014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/旦椋神社_(宇治市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-005",
+  "url": "https://ja.wikipedia.org/wiki/末多武利神社",
+  "source": "wikipedia",
+  "events": [
+   262040012,
+   262040013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/末多武利神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-006",
+  "url": "https://ja.wikipedia.org/wiki/橋姫神社",
+  "source": "wikipedia",
+  "events": [
+   262040015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/橋姫神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-007",
+  "url": "https://ja.wikipedia.org/wiki/白山神社_(宇治市)",
+  "source": "wikipedia",
+  "events": [
+   262040010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白山神社_(宇治市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-008",
+  "url": "https://ja.wikipedia.org/wiki/県祭り",
+  "source": "wikipedia",
+  "events": [
+   262040003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/県祭り",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-009",
   "url": "https://ochanokyoto.jp/event/",
   "source": "other",
   "events": [],
@@ -11,7 +117,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26204-002",
+  "id": "26204-010",
   "url": "https://www.city.uji.kyoto.jp/site/uji-kankou/1277.html",
   "source": "uji-city",
   "events": [
@@ -24,11 +130,49 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26204-003",
+  "id": "26204-011",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-012",
+  "url": "https://www.kyoto-kankou.or.jp/event/1560",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262040002
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1560",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-013",
+  "url": "https://www.kyoto-kankou.or.jp/event/1624",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262040016
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1624",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26204-014",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [
    262040001,
+   262040002,
    262040003,
    262040004,
    262040005
@@ -40,7 +184,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26204-004",
+  "id": "26204-015",
   "url": "https://www.pref.kyoto.jp/yamashiro/ocha/yamashirocarendar.html",
   "source": "kyoto-prefecture",
   "events": [],

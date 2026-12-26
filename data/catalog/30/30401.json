@@ -35,9 +35,26 @@
    "wikidata": null
   },
   {
+   "id": 304010004,
+   "registry": null,
+   "name_ja": "日出神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30401",
+   "address_ja": null,
+   "town_ja": "日置",
+   "town_en": "Hiki",
+   "lat": 33.575759,
+   "lon": 135.434396,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 304010005,
    "registry": null,
-   "name_ja": "山神社",
+   "name_ja": "温泉神社（山神社）",
    "name_reading": null,
    "name_en": null,
    "kind": "shrine",
@@ -129,6 +146,52 @@
    ]
   },
   {
+   "id": 304010002,
+   "place": 304010001,
+   "name_ja": "SKY ART FESTIVAL",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_4382.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 304010003,
    "place": 304010003,
    "name_ja": "堅田祭",
@@ -180,6 +243,47 @@
    ]
   },
   {
+   "id": 304010004,
+   "place": 304010004,
+   "name_ja": "日出神社の秋祭（御船祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭（御船祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "SD:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/siokake.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 304010005,
    "place": 304010005,
    "name_ja": "御書祭",
@@ -197,15 +301,15 @@
    "motif": "general",
    "rule": "F:11:1:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-11-01",
      "end": "2027-11-02",
      "month": 11,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -226,6 +330,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/yuzaki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nanki-shirahama-tourism",
+     "url": "https://www.nankishirahama.jp/news/15473/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -294,15 +403,15 @@
    "motif": "fireworks",
    "rule": "M:8",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-10",
+     "end": "2027-08-10",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -318,6 +427,57 @@
     {
      "source": "nanki-shirahama-tourism",
      "url": "https://www.nankishirahama.jp/news/19125/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nanki-shirahama-tourism",
+     "url": "https://www.nankishirahama.jp/news/19882/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304010008,
+   "place": 304010001,
+   "name_ja": "白良浜 砂まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "砂まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-13",
+     "end": "2027-06-13",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nanki-shirahama-tourism",
+     "url": "https://www.nankishirahama.jp/wp-content/uploads/d2f4cb26e31792bda0768fca4730fdaa.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nanki-shirahama-tourism",
+     "url": "https://www.nankishirahama.jp/news/19882/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -359,6 +519,47 @@
     {
      "source": "nanki-shirahama-tourism",
      "url": "https://www.nankishirahama.jp/wp-content/uploads/d2f4cb26e31792bda0768fca4730fdaa.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304010011,
+   "place": 304010005,
+   "name_ja": "献湯祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nanki-shirahama-tourism",
+     "url": "https://www.nankishirahama.jp/news/17652/",
      "checked_on": "2026-12-25"
     }
    ]

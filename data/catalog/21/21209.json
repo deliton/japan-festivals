@@ -50,6 +50,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212090004,
+   "registry": null,
+   "name_ja": "阿遅加神社",
+   "name_reading": "あじかじんじゃ",
+   "name_en": "Ajika Shrine",
+   "kind": "shrine",
+   "municipality": "21209",
+   "address_ja": null,
+   "town_ja": "足近町直道",
+   "town_en": "Ajikacho Sugumichi",
+   "lat": 35.350199,
+   "lon": 136.718265,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11657713"
   }
  ],
  "events": [
@@ -187,6 +204,47 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_1071.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212090004,
+   "place": 212090004,
+   "name_ja": "阿遅加神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿遅加神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,0 +1,294 @@
+{
+ "places": [
+  {
+   "id": 341040001,
+   "registry": null,
+   "name_ja": "草津八幡神社",
+   "name_reading": "くさつはちまんじんじゃ",
+   "name_en": "Kusatsu Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "34104",
+   "address_ja": null,
+   "town_ja": "田方一丁目",
+   "town_en": "Takata 1",
+   "lat": 34.382972,
+   "lon": 132.401639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496775"
+  },
+  {
+   "id": 341040002,
+   "registry": null,
+   "name_ja": "国泰寺",
+   "name_reading": null,
+   "name_en": "Kokutai-ji Temple",
+   "kind": "temple",
+   "municipality": "34104",
+   "address_ja": null,
+   "town_ja": "己斐上三丁目",
+   "town_en": "Koi Ue 3",
+   "lat": 34.414444,
+   "lon": 132.410639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11421170"
+  },
+  {
+   "id": 341040003,
+   "registry": null,
+   "name_ja": "法得寺",
+   "name_reading": null,
+   "name_en": "Hotoku-ji Temple",
+   "kind": "temple",
+   "municipality": "34104",
+   "address_ja": null,
+   "town_ja": "庚午南一丁目",
+   "town_en": "Kogo Minami 1",
+   "lat": 34.37875,
+   "lon": 132.414861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119928385"
+  },
+  {
+   "id": 341040004,
+   "registry": null,
+   "name_ja": "広島サンプラザ・西部埋立第五公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34104",
+   "address_ja": null,
+   "town_ja": "商工センター三丁目",
+   "town_en": "Shokosenta 3",
+   "lat": 34.370044,
+   "lon": 132.392812,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 341040001,
+   "place": 341040001,
+   "name_ja": "草津八幡神社 例祭（草津けんか神輿）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（草津けんか神輿）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:9:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341040002,
+   "place": 341040002,
+   "name_ja": "国泰寺 豊公祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "豊公祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-12",
+     "end": "2027-04-12",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%B3%B0%E5%AF%BA_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341040003,
+   "place": 341040002,
+   "name_ja": "国泰寺 義士祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "義士祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-14",
+     "end": "2027-12-14",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%B3%B0%E5%AF%BA_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341040004,
+   "place": 341040003,
+   "name_ja": "法得寺 炎の祭典 柴燈護摩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "炎の祭典 柴燈護摩",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%BE%97%E5%AF%BA",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 341040005,
+   "place": 341040004,
+   "name_ja": "西区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/nishiku/machi/1042019.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hiroshima-city",
+     "url": "https://www.city.hiroshima.lg.jp/nishiku/machi/1040159/1040163.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

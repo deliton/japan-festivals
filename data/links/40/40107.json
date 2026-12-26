@@ -1,6 +1,37 @@
 [
  {
   "id": "40107-001",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E9%87%8E%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   401070010,
+   401070011,
+   401070013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E9%87%8E%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-002",
+  "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E5%8E%9F%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   401070006,
+   401070007,
+   401070008,
+   401070009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E8%91%9B%E5%8E%9F%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-003",
   "url": "https://k-i-lin.jp/topics/event/2025/0708.html",
   "source": "kitakyushu-area",
   "events": [
@@ -13,7 +44,79 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40107-002",
+  "id": "40107-004",
+  "url": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0097.html",
+  "source": "kitakyushu-city",
+  "events": [
+   401070013
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0097.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-005",
+  "url": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0099.html",
+  "source": "kitakyushu-city",
+  "events": [
+   401070005
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0099.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-006",
+  "url": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0100.html",
+  "source": "kitakyushu-city",
+  "events": [
+   401070012
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0100.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-007",
+  "url": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0109.html",
+  "source": "kitakyushu-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0109.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-008",
+  "url": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0110.html",
+  "source": "kitakyushu-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": "https://www.city.kitakyushu.lg.jp/kokuraminami/file_0110.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-009",
+  "url": "https://www.city.kitakyushu.lg.jp/kokuraminami/menu23_0021.html",
+  "source": "kitakyushu-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://www.city.kitakyushu.lg.jp/kokuraminami/menu23_0021.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40107-010",
   "url": "https://www.crossroadfukuoka.jp/event/15608",
   "source": "crossroad-fukuoka",
   "events": [
@@ -26,7 +129,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40107-003",
+  "id": "40107-011",
   "url": "https://www.crossroadfukuoka.jp/feature/august",
   "source": "crossroad-fukuoka",
   "events": [
@@ -39,7 +142,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40107-004",
+  "id": "40107-012",
   "url": "https://www.crossroadfukuoka.jp/feature/february",
   "source": "crossroad-fukuoka",
   "events": [],
@@ -50,7 +153,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40107-005",
+  "id": "40107-013",
   "url": "https://www.crossroadfukuoka.jp/feature/june",
   "source": "crossroad-fukuoka",
   "events": [],
@@ -61,10 +164,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40107-006",
+  "id": "40107-014",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
-  "events": [],
+  "events": [
+   401070005
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2026,

@@ -45,10 +45,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 35.101552,
+   "lon": 137.186507,
+   "precision": "town_group",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -60,12 +60,12 @@
    "kind": "shrine",
    "municipality": "23211",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "志賀町",
+   "town_en": "Shigacho",
+   "lat": 35.072349,
+   "lon": 137.19816,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -145,12 +145,12 @@
    "kind": "shrine",
    "municipality": "23211",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "連谷町",
+   "town_en": "Rendanicho",
+   "lat": 35.183005,
+   "lon": 137.43227,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -179,12 +179,12 @@
    "kind": "shrine",
    "municipality": "23211",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "猿投町",
+   "town_en": "Sanagecho",
+   "lat": 35.183969,
+   "lon": 137.170965,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -281,12 +281,12 @@
    "kind": "temple",
    "municipality": "23211",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "綾渡町",
+   "town_en": "Ayadocho",
+   "lat": 35.127784,
+   "lon": 137.360882,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -519,12 +519,12 @@
    "kind": "shrine",
    "municipality": "23211",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "松平町",
+   "town_en": "Matsudairacho",
+   "lat": 35.045563,
+   "lon": 137.262414,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -577,6 +577,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232110046,
+   "registry": null,
+   "name_ja": "若林八幡宮",
+   "name_reading": "ほむたわけのみこと",
+   "name_en": "Homutawakenomikoto",
+   "kind": "shrine",
+   "municipality": "23211",
+   "address_ja": null,
+   "town_ja": "若林西町",
+   "town_en": "Wakabayashi Nishimachi",
+   "lat": 35.031222,
+   "lon": 137.098972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97162781"
+  },
+  {
+   "id": 232110047,
+   "registry": null,
+   "name_ja": "六所神社 (豊田市)",
+   "name_reading": null,
+   "name_en": "Rokusho Shrine (Toyota)",
+   "kind": "shrine",
+   "municipality": "23211",
+   "address_ja": null,
+   "town_ja": "坂上町",
+   "town_en": "Sakauecho",
+   "lat": 35.053581,
+   "lon": 137.283003,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11392353"
+  },
+  {
+   "id": 232110048,
+   "registry": null,
+   "name_ja": "児ノ口社",
+   "name_reading": null,
+   "name_en": "Chigonokuchi-sha",
+   "kind": "shrine",
+   "municipality": "23211",
+   "address_ja": null,
+   "town_ja": "久保町三丁目",
+   "town_en": "Kubocho 3",
+   "lat": 35.089481,
+   "lon": 137.160883,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11388642"
+  },
+  {
+   "id": 232110049,
+   "registry": null,
+   "name_ja": "豊田スタジアム 東イベント広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -584,7 +652,7 @@
    "id": 232110001,
    "place": 232110001,
    "name_ja": "挙母祭り",
-   "name_reading": null,
+   "name_reading": "ころもまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -598,7 +666,7 @@
    "motif": "danjiri",
    "rule": "SATSUN:10:3",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -612,7 +680,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-18",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-prefecture",
@@ -627,6 +701,16 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1754/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/挙母祭り",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyota-city",
+     "url": "https://www.city.toyota.aichi.jp/mayors_office/mayors_katsudo/1053264/1073284/1072214/index.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -854,7 +938,7 @@
    "motif": "danjiri",
    "rule": "SATSUN:10:2",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -868,7 +952,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-12",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "aichi-prefecture",
@@ -883,6 +973,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1134/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyota-city",
+     "url": "https://www.city.toyota.aichi.jp/mayors_office/mayors_katsudo/1053264/1073284/1072214/index.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1065,7 +1160,7 @@
    "id": 232110013,
    "place": 232110012,
    "name_ja": "猿投祭り",
-   "name_reading": null,
+   "name_reading": "さなげまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -1103,6 +1198,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1721/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/猿投祭り",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1157,7 +1257,7 @@
    "id": 232110015,
    "place": 232110014,
    "name_ja": "豊田おいでんまつり",
-   "name_reading": null,
+   "name_reading": "とよたおいでんまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -1399,6 +1499,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "toyota-city",
+     "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1052112.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2232,6 +2337,170 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-11-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232110042,
+   "place": 232110046,
+   "name_ja": "若林八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/若林八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232110043,
+   "place": 232110047,
+   "name_ja": "六所神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/六所神社_(豊田市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232110044,
+   "place": 232110048,
+   "name_ja": "児ノ口社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:13:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/児ノ口社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232110045,
+   "place": 232110049,
+   "name_ja": "豊田沖縄ふれあいエイサーまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-08-01/",
      "checked_on": "2026-12-25"
     }
    ]

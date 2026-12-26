@@ -4,12 +4,20 @@
   "url": "https://visit-sumida.jp/annual-event/",
   "source": "sumida-tourism",
   "events": [
+   131070001,
+   131070002,
+   131070003,
    131070005,
+   131070006,
+   131070007,
    131070008,
+   131070010,
    131070011,
    131070014,
    131070015,
    131070016,
+   131070017,
+   131070018,
    131070019
   ],
   "kind": "tourism_association",
@@ -20,6 +28,19 @@
  },
  {
   "id": "13107-002",
+  "url": "https://visit-sumida.jp/event/44th_kawachiondo2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070010
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-003",
   "url": "https://visit-sumida.jp/event/agimatusuri2026/",
   "source": "sumida-tourism",
   "events": [
@@ -32,7 +53,47 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13107-003",
+  "id": "13107-004",
+  "url": "https://visit-sumida.jp/event/genroku_kira2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070001,
+   131070002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-005",
+  "url": "https://visit-sumida.jp/event/gishi2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070002
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-006",
+  "url": "https://visit-sumida.jp/event/hokusaimatsuri2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070018
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-007",
   "url": "https://visit-sumida.jp/event/kinshipark-sakura2026/",
   "source": "sumida-tourism",
   "events": [
@@ -45,7 +106,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13107-004",
+  "id": "13107-008",
   "url": "https://visit-sumida.jp/event/mushi-kiki2026/",
   "source": "sumida-tourism",
   "events": [
@@ -58,7 +119,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13107-005",
+  "id": "13107-009",
+  "url": "https://visit-sumida.jp/event/okinawamatsuri2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070007
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-010",
+  "url": "https://visit-sumida.jp/event/ryogokunigiwaimatsuri2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070006
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-011",
+  "url": "https://visit-sumida.jp/event/sakuramatsuri2026/",
+  "source": "sumida-tourism",
+  "events": [
+   131070003
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-012",
   "url": "https://visit-sumida.jp/event/shichifukujin2027/",
   "source": "sumida-tourism",
   "events": [
@@ -71,7 +171,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13107-006",
+  "id": "13107-013",
   "url": "https://visit-sumida.jp/event/soramachi-natsumatsuri2026/",
   "source": "sumida-tourism",
   "events": [
@@ -84,7 +184,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13107-007",
+  "id": "13107-014",
+  "url": "https://visit-sumida.jp/event/sumidamatsuri51kodomomaturi56/",
+  "source": "sumida-tourism",
+  "events": [
+   131070017
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://visit-sumida.jp/annual-event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13107-015",
   "url": "https://visit-sumida.jp/event/tanabata-orihimematuri2026/",
   "source": "sumida-tourism",
   "events": [
@@ -97,7 +210,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13107-008",
+  "id": "13107-016",
   "url": "https://visit-sumida.jp/event/tsukiminokai2026/",
   "source": "sumida-tourism",
   "events": [

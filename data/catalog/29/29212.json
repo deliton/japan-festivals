@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "29212",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "榛原萩原",
+   "town_en": "Haibara Hagihara",
+   "lat": 34.538671,
+   "lon": 135.950337,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -120,6 +120,23 @@
    "wikidata": null
   },
   {
+   "id": 292120008,
+   "registry": null,
+   "name_ja": "大野寺",
+   "name_reading": "おおのでら",
+   "name_en": "Ōno-ji Temple",
+   "kind": "temple",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.5625,
+   "lon": 136.015556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3594043"
+  },
+  {
    "id": 292120009,
    "registry": null,
    "name_ja": "室生寺",
@@ -152,6 +169,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 292120011,
+   "registry": null,
+   "name_ja": "阿紀神社",
+   "name_reading": "あきじんじゃ",
+   "name_en": "Aki Shrine",
+   "kind": "shrine",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.478372,
+   "lon": 135.924053,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11657607"
   },
   {
    "id": 292120013,
@@ -188,6 +222,23 @@
    "wikidata": "Q3547711"
   },
   {
+   "id": 292120015,
+   "registry": null,
+   "name_ja": "室生龍穴神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": "室生",
+   "town_en": "Muro",
+   "lat": 34.534545,
+   "lon": 136.040403,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 292120016,
    "registry": null,
    "name_ja": "菅原神社",
@@ -217,6 +268,108 @@
    "town_en": "Haibara Hagihara",
    "lat": 34.538671,
    "lon": 135.950337,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292120021,
+   "registry": null,
+   "name_ja": "室生運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292120022,
+   "registry": null,
+   "name_ja": "墨坂神社・伊勢街道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": "榛原萩原",
+   "town_en": "Haibara Hagihara",
+   "lat": 34.538671,
+   "lon": 135.950337,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292120023,
+   "registry": null,
+   "name_ja": "八咫烏神社",
+   "name_reading": "やたがらすじんじゃ",
+   "name_en": "Yatagarasu Shrine",
+   "kind": "shrine",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": "榛原高塚",
+   "town_en": "Haibara Takatsuka",
+   "lat": 34.503093,
+   "lon": 135.946328,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11390679"
+  },
+  {
+   "id": 292120025,
+   "registry": null,
+   "name_ja": "うだ・アニマルパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 292120026,
+   "registry": null,
+   "name_ja": "龍口白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": "室生龍口",
+   "town_en": "Muro Ryuguchi",
+   "lat": 34.552177,
+   "lon": 136.085557,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292120027,
+   "registry": null,
+   "name_ja": "田口水分神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "29212",
+   "address_ja": null,
+   "town_ja": "室生下田口",
+   "town_en": "Muro Shimotaguchi",
+   "lat": 34.518811,
+   "lon": 136.058935,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -280,17 +433,17 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "S:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -306,6 +459,11 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -516,6 +674,47 @@
    ]
   },
   {
+   "id": 292120008,
+   "place": 292120008,
+   "name_ja": "大野寺 桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292120009,
    "place": 292120009,
    "name_ja": "室生寺 正御影供",
@@ -542,6 +741,47 @@
      "end": "2027-04-21",
      "month": 4,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120010,
+   "place": 292120003,
+   "name_ja": "鳥見山つつじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "つつじ祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -598,6 +838,93 @@
    ]
   },
   {
+   "id": 292120012,
+   "place": 292120011,
+   "name_ja": "あきの螢能",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120013,
+   "place": 292120021,
+   "name_ja": "室生へまぁ～より祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2026-7-naraken-hanabi-taikai/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292120014,
    "place": 292120013,
    "name_ja": "阿騎野ふるさと夏まつり",
@@ -615,7 +942,7 @@
    "motif": "summer_night",
    "rule": "F:8:15:1",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -639,6 +966,11 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -690,6 +1022,57 @@
    ]
   },
   {
+   "id": 292120016,
+   "place": 292120015,
+   "name_ja": "室生龍穴神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "uda-city",
+     "url": "https://www.city.uda.lg.jp/bunkazai/kyouiku/bunka/bunkazai/matsuri-index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2554",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292120017,
    "place": 292120014,
    "name_ja": "菟田野秋まつり",
@@ -707,15 +1090,15 @@
    "motif": "mikoshi",
    "rule": "S:10:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-17",
      "end": "2027-10-17",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -731,6 +1114,21 @@
     {
      "source": "uda-city",
      "url": "https://www.city.uda.lg.jp/bunkazai/kyouiku/bunka/bunkazai/matsuri-index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宇太水分神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2554",
      "checked_on": "2026-12-25"
     }
    ]
@@ -782,6 +1180,52 @@
    ]
   },
   {
+   "id": 292120019,
+   "place": 292120022,
+   "name_ja": "榛原あいさこいさまつり・はぎあかり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/saijiki",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2554",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 292120020,
    "place": 292120001,
    "name_ja": "墨坂神社 渡御行列",
@@ -799,7 +1243,7 @@
    "motif": "mikoshi",
    "rule": "F:11:3:1",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "two_sources",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -807,7 +1251,7 @@
      "start": "2027-11-03",
      "end": "2027-11-03",
      "month": 11,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -823,6 +1267,11 @@
     {
      "source": "uda-city",
      "url": "https://www.city.uda.lg.jp/bunkazai/kyouiku/bunka/bunkazai/matsuri-index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2554",
      "checked_on": "2026-12-25"
     }
    ]
@@ -864,6 +1313,252 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120024,
+   "place": 292120023,
+   "name_ja": "八咫烏神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八咫烏神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120025,
+   "place": 292120011,
+   "name_ja": "阿紀神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿紀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120027,
+   "place": 292120025,
+   "name_ja": "うだ・アニマルパーク ほんのりあんどん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ほんのりあんどん",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/kako-maturi-ibento/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120028,
+   "place": 292120001,
+   "name_ja": "墨坂神社 七夕祭り・火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕祭り・火祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-blue",
+     "url": "https://nara.blue/2026-7-naraken-hanabi-taikai/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120029,
+   "place": 292120026,
+   "name_ja": "龍口白山神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2554",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292120030,
+   "place": 292120027,
+   "name_ja": "田口水分神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "uda-tourism",
+     "url": "https://www.uda-kankou.jp/event/2554",
      "checked_on": "2026-12-25"
     }
    ]

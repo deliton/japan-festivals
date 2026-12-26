@@ -101,6 +101,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q140190518"
+  },
+  {
+   "id": 261100007,
+   "registry": null,
+   "name_ja": "毘沙門堂",
+   "name_reading": null,
+   "name_en": "Bishamon-dō Temple",
+   "kind": "temple",
+   "municipality": "26110",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.001611,
+   "lon": 135.818861,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11126319"
+  },
+  {
+   "id": 261100008,
+   "registry": null,
+   "name_ja": "岩屋神社",
+   "name_reading": "いわやじんじゃ",
+   "name_en": "Iwaya Shrine",
+   "kind": "shrine",
+   "municipality": "26110",
+   "address_ja": null,
+   "town_ja": "大宅中小路町",
+   "town_en": "Oyake Nakakojicho",
+   "lat": 34.97,
+   "lon": 135.826111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11049290"
+  },
+  {
+   "id": 261100009,
+   "registry": null,
+   "name_ja": "山科神社",
+   "name_reading": "やましなじんじゃ",
+   "name_en": "Yamashina Shrine",
+   "kind": "shrine",
+   "municipality": "26110",
+   "address_ja": null,
+   "town_ja": "西野山岩ケ谷町",
+   "town_en": "Nishinoyama Iwagatanicho",
+   "lat": 34.968689,
+   "lon": 135.795571,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11470816"
+  },
+  {
+   "id": 261100010,
+   "registry": null,
+   "name_ja": "阿含宗 釈迦山大菩提寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26110",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.993545,
+   "lon": 135.794396,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -301,7 +369,7 @@
    "motif": "general",
    "rule": "S:3:-1",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -318,8 +386,18 @@
    "past": [],
    "sources": [
     {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1575",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "kyoto-heritage",
      "url": "https://kyo-tsunagu.city.kyoto.lg.jp/oyako/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/随心院",
      "checked_on": "2026-12-25"
     }
    ]
@@ -340,17 +418,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:12",
+   "rule": "F:12:14",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-12-14",
+     "end": "2027-12-14",
      "month": 12,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -361,6 +439,252 @@
     {
      "source": "kyoto-city-tourism",
      "url": "https://ja.kyoto.travel/event/single.php?event_id=2335",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261100007,
+   "place": 261100007,
+   "name_ja": "節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/316",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261100008,
+   "place": 261100008,
+   "name_ja": "岩屋神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岩屋神社_(京都市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261100009,
+   "place": 261100009,
+   "name_ja": "山科祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/山科神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261100010,
+   "place": 261100001,
+   "name_ja": "日向大神宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日向大神宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261100011,
+   "place": 261100010,
+   "name_ja": "阿含の星まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "NS:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿含の星まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 261100012,
+   "place": 261100007,
+   "name_ja": "観桜会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/748",
      "checked_on": "2026-12-25"
     }
    ]

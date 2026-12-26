@@ -1,6 +1,58 @@
 [
  {
   "id": "36207-001",
+  "url": "https://ja.wikipedia.org/wiki/伊射奈美神社_(美馬町)",
+  "source": "wikipedia",
+  "events": [
+   362070004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊射奈美神社_(美馬町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36207-002",
+  "url": "https://ja.wikipedia.org/wiki/天津賀佐彦神社",
+  "source": "wikipedia",
+  "events": [
+   362070003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/天津賀佐彦神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36207-003",
+  "url": "https://ja.wikipedia.org/wiki/白人神社",
+  "source": "wikipedia",
+  "events": [
+   362070005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白人神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36207-004",
+  "url": "https://ja.wikipedia.org/wiki/磐境神明神社",
+  "source": "wikipedia",
+  "events": [
+   362070005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/磐境神明神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36207-005",
   "url": "https://nishi-awa.jp/contents/?category1=event",
   "source": "nishi-awa",
   "events": [],
@@ -11,7 +63,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36207-002",
+  "id": "36207-006",
   "url": "https://tokushima-kayaku.com/category2/entry7.html",
   "source": "tokushima-explosives",
   "events": [
@@ -25,7 +77,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36207-003",
+  "id": "36207-007",
   "url": "https://www.awanavi.jp/archives/event/1576",
   "source": "awa-navi",
   "events": [
@@ -38,7 +90,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36207-004",
+  "id": "36207-008",
   "url": "https://www.awanavi.jp/event/page/18",
   "source": "awa-navi",
   "events": [],
@@ -46,6 +98,19 @@
   "dates": "year",
   "newest_year": 2027,
   "index": "https://www.awanavi.jp/event/page/18",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36207-009",
+  "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
+  "source": "tokushima-prefecture",
+  "events": [
+   362070001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

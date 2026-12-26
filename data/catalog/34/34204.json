@@ -135,6 +135,125 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342040011,
+   "registry": null,
+   "name_ja": "久井稲生神社",
+   "name_reading": null,
+   "name_en": "Kui-Inari-jinja",
+   "kind": "shrine",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "久井町江木",
+   "town_en": "Kuicho Egi",
+   "lat": 34.541624,
+   "lon": 133.03679,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q142889010"
+  },
+  {
+   "id": 342040015,
+   "registry": null,
+   "name_ja": "八重垣神社（久井稲生神社境内）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "久井町江木",
+   "town_en": "Kuicho Egi",
+   "lat": 34.542275,
+   "lon": 133.038807,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342040016,
+   "registry": null,
+   "name_ja": "沼田神社",
+   "name_reading": "ぬたじんじゃ",
+   "name_en": "Nuta Shrine",
+   "kind": "shrine",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "沼田東町本市",
+   "town_en": "Nutahigashicho Honichi",
+   "lat": 34.395306,
+   "lon": 133.025167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11554609"
+  },
+  {
+   "id": 342040017,
+   "registry": null,
+   "name_ja": "瀧宮神社",
+   "name_reading": "たきのみやじんじゃ",
+   "name_en": "Takinomiya Shrine",
+   "kind": "shrine",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "中之町一丁目",
+   "town_en": "Nakanocho 1",
+   "lat": 34.4065,
+   "lon": 133.089583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q131904920"
+  },
+  {
+   "id": 342040018,
+   "registry": null,
+   "name_ja": "三原八幡宮",
+   "name_reading": "みはらはちまんぐう",
+   "name_en": "Miharahachimangū",
+   "kind": "shrine",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "西宮一丁目",
+   "town_en": "Nishimiya 1",
+   "lat": 34.403861,
+   "lon": 133.070972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q131274490"
+  },
+  {
+   "id": 342040019,
+   "registry": null,
+   "name_ja": "賀羅加波神社",
+   "name_reading": "からかわじんじゃ",
+   "name_en": "Karakawa Shrine",
+   "kind": "shrine",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "中之町五丁目",
+   "town_en": "Nakanocho 5",
+   "lat": 34.417394,
+   "lon": 133.102398,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q83886404"
+  },
+  {
+   "id": 342040020,
+   "registry": null,
+   "name_ja": "佛通寺",
+   "name_reading": "ぶっつうじ",
+   "name_en": "Buttsū-ji Temple",
+   "kind": "temple",
+   "municipality": "34204",
+   "address_ja": null,
+   "town_ja": "高坂町許山",
+   "town_en": "Takasakacho Motoyama",
+   "lat": 34.455831,
+   "lon": 133.026397,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q2928994"
   }
  ],
  "events": [
@@ -195,6 +314,11 @@
     {
      "source": "dive-hiroshima",
      "url": "https://dive-hiroshima.com/feature/feature-97522/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%A3%E3%81%95%E7%A5%AD%E3%82%8A",
      "checked_on": "2026-12-25"
     }
    ]
@@ -445,17 +569,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "futon_daiko",
-   "rule": "M:3",
+   "rule": "WD:3:4:5:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-27",
+     "end": "2027-03-28",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -471,6 +595,11 @@
     {
      "source": "mihara-tourism",
      "url": "https://www.mihara-kankou.com/news/6651",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%9C%B0%E6%98%A5%E7%A5%AD%E3%82%8A",
      "checked_on": "2026-12-25"
     }
    ]
@@ -512,6 +641,549 @@
     {
      "source": "hiroshima-prefecture",
      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040010,
+   "place": 342040015,
+   "name_ja": "稲生神社ぎおん祭のおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "NEAR:7:15:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BA%95%E7%A8%B2%E7%94%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040011,
+   "place": 342040011,
+   "name_ja": "久井稲生神社の御当",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御当",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "NEAR:10:19:6:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/591288.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BA%95%E7%A8%B2%E7%94%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040015,
+   "place": 342040016,
+   "name_ja": "沼田神社 祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-11",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E7%94%B0%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E5%8E%9F%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040016,
+   "place": 342040016,
+   "name_ja": "沼田神社 湯立祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯立祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "S:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E7%94%B0%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E5%8E%9F%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040017,
+   "place": 342040017,
+   "name_ja": "瀧宮神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E5%AE%AE%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E5%8E%9F%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040018,
+   "place": 342040017,
+   "name_ja": "瀧宮神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E5%AE%AE%E7%A5%9E%E7%A4%BE_(%E4%B8%89%E5%8E%9F%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040019,
+   "place": 342040011,
+   "name_ja": "久井稲生神社 はだか祭り・御福開祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "はだか祭り・御福開祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BA%95%E7%A8%B2%E7%94%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040020,
+   "place": 342040018,
+   "name_ja": "三原八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8E%9F%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040021,
+   "place": 342040019,
+   "name_ja": "賀羅加波神社 節分祭・飛射神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭・飛射神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B3%80%E7%BE%85%E5%8A%A0%E6%B3%A2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040022,
+   "place": 342040019,
+   "name_ja": "賀羅加波神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SD:0:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B3%80%E7%BE%85%E5%8A%A0%E6%B3%A2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040023,
+   "place": 342040019,
+   "name_ja": "賀羅加波神社 春例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B3%80%E7%BE%85%E5%8A%A0%E6%B3%A2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040024,
+   "place": 342040020,
+   "name_ja": "佛通寺 春季開山忌",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季開山忌",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-16",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%9B%E9%80%9A%E5%AF%BA",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342040025,
+   "place": 342040020,
+   "name_ja": "佛通寺 秋季開山忌",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季開山忌",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%9B%E9%80%9A%E5%AF%BA",
      "checked_on": "2026-12-25"
     }
    ]

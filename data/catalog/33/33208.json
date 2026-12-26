@@ -35,6 +35,40 @@
    "wikidata": null
   },
   {
+   "id": 332080005,
+   "registry": null,
+   "name_ja": "新本小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "新本",
+   "town_en": "Shimpon",
+   "lat": 34.666295,
+   "lon": 133.643134,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332080006,
+   "registry": null,
+   "name_ja": "総社宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "総社",
+   "town_en": "Soja",
+   "lat": 34.684696,
+   "lon": 133.76589,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 332080008,
    "registry": null,
    "name_ja": "御崎神社",
@@ -152,6 +186,108 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332080019,
+   "registry": null,
+   "name_ja": "粟嶋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "門田",
+   "town_en": "Monde",
+   "lat": 34.679682,
+   "lon": 133.739974,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332080023,
+   "registry": null,
+   "name_ja": "総社北小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 332080024,
+   "registry": null,
+   "name_ja": "下倉分館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "下倉",
+   "town_en": "Shitagura",
+   "lat": 34.706237,
+   "lon": 133.652159,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332080026,
+   "registry": null,
+   "name_ja": "山本神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "上林",
+   "town_en": "Kambayashi",
+   "lat": 34.672546,
+   "lon": 133.779758,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332080044,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": "しんめいじんじゃ",
+   "name_en": "Shinmei Shrine",
+   "kind": "shrine",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "福井",
+   "town_en": "Fukui",
+   "lat": 34.683333,
+   "lon": 133.753611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11590318"
+  },
+  {
+   "id": 332080045,
+   "registry": null,
+   "name_ja": "雪舟生誕地公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33208",
+   "address_ja": null,
+   "town_ja": "赤浜",
+   "town_en": "Akahama",
+   "lat": 34.68364,
+   "lon": 133.796478,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -254,6 +390,170 @@
     {
      "source": "soja-city",
      "url": "https://www.city.soja.okayama.jp/site/kanko/3685.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/2882.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/siseizyouhouka/sisei/shitumushitu/ugoki/2023_7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080006,
+   "place": 332080005,
+   "name_ja": "義民祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "NEAR:7:20:5:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-24",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-07-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/koho-soja/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/22450.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/kanko/3685.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/2882.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/siseizyouhouka/sisei/shitumushitu/ugoki/2023_7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/義民祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080007,
+   "place": 332080006,
+   "name_ja": "総社宮 輪くぐりさま",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "輪くぐりさま",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-07-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/koho-soja/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/22450.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/kanko/3685.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/life/event/",
      "checked_on": "2026-12-25"
     },
     {
@@ -879,6 +1179,349 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080030,
+   "place": 332080019,
+   "name_ja": "粟嶋神社夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-20",
+     "end": "2026-07-20",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/koho-soja/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/22450.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/2882.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080034,
+   "place": 332080023,
+   "name_ja": "北小学校区町内夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-07-29",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/koho-soja/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/22450.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/2882.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/siseizyouhouka/sisei/shitumushitu/ugoki/2023_7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080035,
+   "place": 332080024,
+   "name_ja": "下倉地区ふれあい納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/koho-soja/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/22450.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/2882.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080037,
+   "place": 332080026,
+   "name_ja": "山本神社夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/site/koho-soja/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/22450.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "soja-city",
+     "url": "https://www.city.soja.okayama.jp/uploaded/attachment/2882.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080050,
+   "place": 332080044,
+   "name_ja": "神明神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神明神社_(総社市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332080051,
+   "place": 332080045,
+   "name_ja": "雪舟生誕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_8_1____0____.html",
      "checked_on": "2026-12-25"
     }
    ]

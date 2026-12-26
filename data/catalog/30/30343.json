@@ -9,12 +9,12 @@
    "kind": "venue",
    "municipality": "30343",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字入郷",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 34.288744,
+   "lon": 135.550309,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -55,8 +55,8 @@
    "id": 303430004,
    "registry": null,
    "name_ja": "丹生官省符神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "にうかんしょうふじんじゃ",
+   "name_en": "Niukanshōfu Shrine",
    "kind": "shrine",
    "municipality": "30343",
    "address_ja": null,
@@ -67,6 +67,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 303430005,
+   "registry": null,
+   "name_ja": "善名称院",
+   "name_reading": "ぜんみょうしょういん",
+   "name_en": "Zenmyōshō-in Temple",
+   "kind": "temple",
+   "municipality": "30343",
+   "address_ja": null,
+   "town_ja": "大字九度山",
+   "town_en": null,
+   "lat": 34.29075,
+   "lon": 135.559708,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11418907"
   }
  ],
  "events": [
@@ -86,17 +103,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "F:5:4:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-04",
+     "end": "2027-05-05",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -107,6 +124,21 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/紀州九度山真田まつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "http://wave.pref.wakayama.lg.jp/news/file/38087_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kudoyama-kanko.jp/event/2025sanadamaturi_01.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -301,6 +333,93 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/丹生官省符祭",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303430006,
+   "place": 303430005,
+   "name_ja": "善名称院 真田祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "真田祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/善名称院",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 303430007,
+   "place": 303430005,
+   "name_ja": "善名称院 地蔵盆",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "地蔵盆",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/善名称院",
      "checked_on": "2026-12-25"
     }
    ]

@@ -339,6 +339,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q97203464"
+  },
+  {
+   "id": 131210021,
+   "registry": null,
+   "name_ja": "花畑大鷲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13121",
+   "address_ja": null,
+   "town_ja": "花畑七丁目",
+   "town_en": "Hanahata 7",
+   "lat": 35.809662,
+   "lon": 139.819232,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131210022,
+   "registry": null,
+   "name_ja": "綾瀬神社",
+   "name_reading": "あやせじんじゃ",
+   "name_en": "Ayase Shrine",
+   "kind": "shrine",
+   "municipality": "13121",
+   "address_ja": null,
+   "town_ja": "綾瀬一丁目",
+   "town_en": "Ayase 1",
+   "lat": 35.760778,
+   "lon": 139.820667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134928647"
+  },
+  {
+   "id": 131210023,
+   "registry": null,
+   "name_ja": "天祖神社",
+   "name_reading": "てんそじんじゃ",
+   "name_en": "Tenso Shrine",
+   "kind": "shrine",
+   "municipality": "13121",
+   "address_ja": null,
+   "town_ja": "加平三丁目",
+   "town_en": "Kahei 3",
+   "lat": 35.778576,
+   "lon": 139.827698,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q128867049"
+  },
+  {
+   "id": 131210024,
+   "registry": null,
+   "name_ja": "梅田神明宮",
+   "name_reading": null,
+   "name_en": "Umedashinmeigu",
+   "kind": "shrine",
+   "municipality": "13121",
+   "address_ja": null,
+   "town_ja": "梅田六丁目",
+   "town_en": "Umeda 6",
+   "lat": 35.767056,
+   "lon": 139.795306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11538638"
   }
  ],
  "events": [
@@ -358,7 +426,7 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": "M:5",
+   "rule": "SAT:5:-1",
    "every_years": 1,
    "basis": "announcement",
    "stability": "announced",
@@ -374,11 +442,27 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-31",
+     "state": "cancelled"
+    },
+    {
+     "year": 2026,
+     "day": "2026-05-30",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "adachi-city",
      "url": "https://www.city.adachi.tokyo.jp/s-shinko/27-hanabi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/足立の花火",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1348,6 +1432,180 @@
     {
      "source": "adachi-city",
      "url": "https://www.city.adachi.tokyo.jp/kuminjimu/chiikibunka/kuminsanka/senjyunomatsuri2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131210022,
+   "place": 131210021,
+   "name_ja": "花畑大鷲神社 奉納獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "奉納獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "adachi-city",
+     "url": "https://www.city.adachi.tokyo.jp/hodo/20260715.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131210023,
+   "place": 131210022,
+   "name_ja": "綾瀬神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-01",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/綾瀬神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131210024,
+   "place": 131210023,
+   "name_ja": "天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天祖神社_(足立区加平)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131210025,
+   "place": 131210024,
+   "name_ja": "梅田神明宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/梅田神明宮",
      "checked_on": "2026-12-25"
     }
    ]

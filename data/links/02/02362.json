@@ -14,7 +14,9 @@
   "id": "02362-002",
   "url": "https://aomori-tourism.com/event/detail_10160.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   23620002
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -49,7 +51,9 @@
   "id": "02362-005",
   "url": "https://aomori-tourism.com/event/detail_10165.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   23620001
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -93,6 +97,42 @@
  },
  {
   "id": "02362-009",
+  "url": "https://aomori-tourism.com/event/index_6_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   23620001,
+   23620002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02362-010",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02362-011",
+  "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/day/",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02362-012",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -105,7 +145,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02362-010",
+  "id": "02362-013",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(大鰐町)",
+  "source": "wikipedia",
+  "events": [
+   23620010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(大鰐町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02362-014",
   "url": "https://www.hirosaki-kanko.or.jp/individual/machinaka_event2026/event202606.pdf",
   "source": "hirosaki-tourism",
   "events": [],
@@ -116,7 +169,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02362-011",
+  "id": "02362-015",
   "url": "https://www.hirosaki-kanko.or.jp/mediafile/pdf/CNT00407191426141317_1_pdf.pdf",
   "source": "hirosaki-tourism",
   "events": [
@@ -130,7 +183,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02362-012",
+  "id": "02362-016",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
+  "source": "aomori-prefecture",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02362-017",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

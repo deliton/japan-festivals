@@ -16,7 +16,9 @@
   "id": "02203-002",
   "url": "https://aomori-tourism.com/event/detail_8589.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22030005
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -40,7 +42,9 @@
   "id": "02203-004",
   "url": "https://aomori-tourism.com/event/detail_9183.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22030006
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -75,7 +79,9 @@
   "id": "02203-007",
   "url": "https://aomori-tourism.com/event/detail_9954.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22030003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -95,6 +101,20 @@
  },
  {
   "id": "02203-009",
+  "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+  "source": "aomori-tourism",
+  "events": [
+   22030005,
+   22030006
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-010",
   "url": "https://aomori-tourism.com/event/index_3_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -108,7 +128,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02203-010",
+  "id": "02203-011",
   "url": "https://aomori-tourism.com/event/index_7_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -121,7 +141,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02203-011",
+  "id": "02203-012",
+  "url": "https://aomori-tourism.com/event/index_8_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   22030003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-013",
+  "url": "https://aomori-tourism.com/lsc/upfile/pamphlet/0000/0156/156_101_file.pdf",
+  "source": "aomori-tourism",
+  "events": [
+   22030011
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-014",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-015",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -138,7 +195,59 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02203-012",
+  "id": "02203-016",
+  "url": "https://ja.wikipedia.org/wiki/三八城神社",
+  "source": "wikipedia",
+  "events": [
+   22030013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/三八城神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-017",
+  "url": "https://ja.wikipedia.org/wiki/八戸三社大祭",
+  "source": "wikipedia",
+  "events": [
+   22030014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八戸三社大祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-018",
+  "url": "https://ja.wikipedia.org/wiki/小田八幡宮",
+  "source": "wikipedia",
+  "events": [
+   22030012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/小田八幡宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-019",
+  "url": "https://ja.wikipedia.org/wiki/長者山新羅神社",
+  "source": "wikipedia",
+  "events": [
+   22030011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/長者山新羅神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-020",
   "url": "https://visithachinohe.com/stories/enburi_schedule/",
   "source": "visit-hachinohe",
   "events": [
@@ -151,7 +260,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02203-013",
+  "id": "02203-021",
   "url": "https://visithachinohe.com/stories/hachinohe-sannshataisai-sansharekishi/",
   "source": "visit-hachinohe",
   "events": [
@@ -164,7 +273,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02203-014",
+  "id": "02203-022",
   "url": "https://visithachinohe.com/stories/sannshataisai_schedule/",
   "source": "visit-hachinohe",
   "events": [
@@ -177,7 +286,24 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02203-015",
+  "id": "02203-023",
+  "url": "https://www.kushihikihachimangu.com/about/event/",
+  "source": "other",
+  "events": [
+   22030015,
+   22030016,
+   22030017,
+   22030018,
+   22030019
+  ],
+  "kind": "shrine",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.kushihikihachimangu.com/about/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02203-024",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

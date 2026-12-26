@@ -237,6 +237,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 401090017,
+   "registry": null,
+   "name_ja": "岡田宮",
+   "name_reading": "おかだぐう",
+   "name_en": "Okada-gū",
+   "kind": "shrine",
+   "municipality": "40109",
+   "address_ja": null,
+   "town_ja": "岡田町",
+   "town_en": "Okadamachi",
+   "lat": 33.861944,
+   "lon": 130.7675,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11473513"
+  },
+  {
+   "id": 401090018,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": "かすがじんじゃ",
+   "name_en": "Kasuga Shrine (Kitakyushu)",
+   "kind": "shrine",
+   "municipality": "40109",
+   "address_ja": null,
+   "town_ja": "藤田一丁目",
+   "town_en": "Fujita 1",
+   "lat": 33.865389,
+   "lon": 130.773194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11513659"
   }
  ],
  "events": [
@@ -353,6 +387,11 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B4%8E%E7%A5%87%E5%9C%92%E5%B1%B1%E7%AC%A0",
      "checked_on": "2026-12-25"
     }
    ]
@@ -985,6 +1024,129 @@
     {
      "source": "kitakyushu-city",
      "url": "https://www.city.kitakyushu.lg.jp/yahatanishi/w6200022.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401090017,
+   "place": 401090017,
+   "name_ja": "岡田宮 放生大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "放生大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E7%94%B0%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401090018,
+   "place": 401090017,
+   "name_ja": "岡田宮 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E7%94%B0%E5%AE%AE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401090019,
+   "place": 401090018,
+   "name_ja": "春日神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE_%28%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%29",
      "checked_on": "2026-12-25"
     }
    ]

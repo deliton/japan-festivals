@@ -129,6 +129,110 @@
  },
  {
   "id": "23205-011",
+  "url": "https://ja.wikipedia.org/wiki/はんだ山車まつり",
+  "source": "wikipedia",
+  "events": [
+   232050026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/はんだ山車まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-012",
+  "url": "https://ja.wikipedia.org/wiki/乙川祭禮",
+  "source": "wikipedia",
+  "events": [
+   232050002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/乙川祭禮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-013",
+  "url": "https://ja.wikipedia.org/wiki/亀崎潮干祭",
+  "source": "wikipedia",
+  "events": [
+   232050001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/亀崎潮干祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-014",
+  "url": "https://www.city.handa.lg.jp/",
+  "source": "handa-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.handa.lg.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-015",
+  "url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/010/098/0626natumaturi.pdf",
+  "source": "handa-city",
+  "events": [
+   232050011,
+   232050013,
+   232050014,
+   232050028,
+   232050029,
+   232050030,
+   232050031,
+   232050032,
+   232050033,
+   232050034,
+   232050035,
+   232050036,
+   232050037,
+   232050038,
+   232050039,
+   232050040
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-016",
+  "url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/480/1596_0901_029.pdf",
+  "source": "handa-city",
+  "events": [
+   232050026
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.city.handa.lg.jp/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-017",
+  "url": "https://www.city.handa.lg.jp/shisei/shicho/1005534/1003806/1010388.html",
+  "source": "handa-city",
+  "events": [
+   232050015
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23205-018",
   "url": "https://www.handa-kankou.com/event/",
   "source": "handa-tourism",
   "events": [
@@ -150,7 +254,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23205-012",
+  "id": "23205-019",
   "url": "https://www.handa-kankou.com/event/13863/",
   "source": "handa-tourism",
   "events": [
@@ -172,7 +276,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23205-013",
+  "id": "23205-020",
   "url": "https://www.handa-kankou.com/event/18542/",
   "source": "handa-tourism",
   "events": [
@@ -200,7 +304,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23205-014",
+  "id": "23205-021",
   "url": "https://www.pref.aichi.jp/soshiki/bunkazai/yamahokoyatai.html",
   "source": "aichi-prefecture",
   "events": [
@@ -213,7 +317,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23205-015",
+  "id": "23205-022",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -227,6 +331,7 @@
    232050008,
    232050009,
    232050010,
+   232050011,
    232050012,
    232050013,
    232050014

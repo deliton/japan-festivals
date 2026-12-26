@@ -93,5 +93,37 @@
   "newest_year": 2026,
   "index": "https://aichinow.pref.aichi.jp/features/detail/138/",
   "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23442-008",
+  "url": "https://ja.wikipedia.org/wiki/於大まつり",
+  "source": "wikipedia",
+  "events": [
+   234420006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/於大まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23442-009",
+  "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
+  "source": "higashiura-town",
+  "events": [
+   234420001,
+   234420002,
+   234420003,
+   234420004,
+   234420005,
+   234420008,
+   234420009
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2017,
+  "index": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/higashiuratoieba/1455264289847.html",
+  "checked_on": "2026-12-25"
  }
 ]

@@ -1,0 +1,105 @@
+{
+ "places": [
+  {
+   "id": 213820002,
+   "registry": null,
+   "name_ja": "加毛神社",
+   "name_reading": "かもじんじゃ",
+   "name_en": "Kamo Shrine",
+   "kind": "shrine",
+   "municipality": "21382",
+   "address_ja": null,
+   "town_ja": "下大榑",
+   "town_en": "Shimoogure",
+   "lat": 35.27337,
+   "lon": 136.64946,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11398661"
+  }
+ ],
+ "events": [
+  {
+   "id": 213820002,
+   "place": 213820002,
+   "name_ja": "加毛神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-30",
+     "end": "2027-09-30",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/加毛神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213820003,
+   "place": 213820002,
+   "name_ja": "加毛神社 氏子感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "氏子感謝祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/加毛神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

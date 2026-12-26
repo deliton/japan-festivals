@@ -1,6 +1,32 @@
 [
  {
   "id": "25383-001",
+  "url": "https://ja.wikipedia.org/wiki/日野祭",
+  "source": "wikipedia",
+  "events": [
+   253830001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日野祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25383-002",
+  "url": "https://ja.wikipedia.org/wiki/馬見岡綿向神社",
+  "source": "wikipedia",
+  "events": [
+   253830013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/馬見岡綿向神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25383-003",
   "url": "https://staff.biwako-visitors.jp/blog/detail/shiga-natsumatsuri2026/",
   "source": "biwako-visitors",
   "events": [],
@@ -11,7 +37,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-002",
+  "id": "25383-004",
   "url": "https://www.biwako-visitors.jp/event/",
   "source": "biwako-visitors",
   "events": [],
@@ -22,7 +48,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-003",
+  "id": "25383-005",
   "url": "https://www.biwako-visitors.jp/event/?ec=event05",
   "source": "biwako-visitors",
   "events": [
@@ -35,7 +61,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-004",
+  "id": "25383-006",
   "url": "https://www.biwako-visitors.jp/event/?ec=event06",
   "source": "biwako-visitors",
   "events": [],
@@ -46,7 +72,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-005",
+  "id": "25383-007",
   "url": "https://www.biwako-visitors.jp/event/?ec=event07",
   "source": "biwako-visitors",
   "events": [
@@ -60,7 +86,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-006",
+  "id": "25383-008",
   "url": "https://www.biwako-visitors.jp/event/detail/10374/",
   "source": "biwako-visitors",
   "events": [
@@ -73,7 +99,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-007",
+  "id": "25383-009",
   "url": "https://www.biwako-visitors.jp/event/detail/15119/",
   "source": "biwako-visitors",
   "events": [
@@ -86,7 +112,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-008",
+  "id": "25383-010",
   "url": "https://www.biwako-visitors.jp/event/detail/265/",
   "source": "biwako-visitors",
   "events": [
@@ -99,7 +125,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-009",
+  "id": "25383-011",
   "url": "https://www.pref.shiga.lg.jp/file/attachment/5153409.pdf",
   "source": "shiga-prefecture",
   "events": [],
@@ -110,7 +136,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-010",
+  "id": "25383-012",
   "url": "https://www.pref.shiga.lg.jp/menu/32082.html",
   "source": "shiga-prefecture",
   "events": [],
@@ -121,7 +147,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-011",
+  "id": "25383-013",
   "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
   "source": "shiga-prefecture",
   "events": [
@@ -134,7 +160,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "25383-012",
+  "id": "25383-014",
   "url": "https://www.town.shiga-hino.lg.jp/0000004878.html",
   "source": "hino-town",
   "events": [
@@ -148,12 +174,57 @@
    253830008,
    253830009,
    253830010,
-   253830011
+   253830011,
+   253830012
   ],
   "kind": "city_events",
-  "dates": "rule",
+  "dates": "both",
   "newest_year": 2026,
   "index": "https://www.town.shiga-hino.lg.jp/0000004878.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25383-015",
+  "url": "https://www.town.shiga-hino.lg.jp/0000008677.html",
+  "source": "hino-town",
+  "events": [
+   253830002,
+   253830005,
+   253830014,
+   253830015,
+   253830016
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25383-016",
+  "url": "https://www.town.shiga-hino.lg.jp/0000008714.html",
+  "source": "hino-town",
+  "events": [
+   253830001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "25383-017",
+  "url": "https://www.town.shiga-hino.lg.jp/0000008937.html",
+  "source": "hino-town",
+  "events": [
+   253830009,
+   253830012
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

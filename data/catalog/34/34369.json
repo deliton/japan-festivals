@@ -1,6 +1,23 @@
 {
  "places": [
   {
+   "id": 343690001,
+   "registry": null,
+   "name_ja": "有田八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "有田",
+   "town_en": "Arida",
+   "lat": 34.66956,
+   "lon": 132.528081,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 343690006,
    "registry": null,
    "name_ja": "壬生 特設会場",
@@ -169,9 +186,261 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 343690017,
+   "registry": null,
+   "name_ja": "新庄（はやし田会場）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "新庄",
+   "town_en": "Shinjo",
+   "lat": 34.764635,
+   "lon": 132.497372,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343690018,
+   "registry": null,
+   "name_ja": "壬生商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "壬生",
+   "town_en": "Mibu",
+   "lat": 34.684657,
+   "lon": 132.54904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343690019,
+   "registry": null,
+   "name_ja": "新庄 鳴滝渓谷入口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": "大朝",
+   "town_en": "Oasa",
+   "lat": 34.775841,
+   "lon": 132.462439,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 343690021,
+   "registry": null,
+   "name_ja": "道の駅舞ロードIC千代田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34369",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 343690001,
+   "place": 343690001,
+   "name_ja": "有田神楽 秋祭り奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690002,
+   "place": 343690017,
+   "name_ja": "南条おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kitahiro.jp/traditional_culture/dentou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690003,
+   "place": 343690018,
+   "name_ja": "本地の花笠踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kitahiro.jp/traditional_culture/dentou.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690005,
+   "place": 343690019,
+   "name_ja": "新庄のはやし田",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kitahiro.jp/traditional_culture/dentou.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "dive-hiroshima",
+     "url": "https://dive-hiroshima.com/events/events-24532/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 343690007,
    "place": 343690006,
@@ -244,17 +513,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "kagura",
-   "rule": null,
+   "rule": "SAT:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -270,6 +539,11 @@
     {
      "source": "kitahiroshima-kagura",
      "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2025&mon=10",
      "checked_on": "2026-12-25"
     }
    ]
@@ -649,6 +923,52 @@
     {
      "source": "kitahiroshima-kagura",
      "url": "https://kagura-hanataue.jp/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343690020,
+   "place": 343690021,
+   "name_ja": "道の駅舞ロードIC千代田 秋の大感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大感謝祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=10",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2025&mon=10",
      "checked_on": "2026-12-25"
     }
    ]

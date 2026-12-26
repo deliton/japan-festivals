@@ -25,7 +25,10 @@
   "id": "05363-003",
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
-  "events": [],
+  "events": [
+   53630001,
+   53630002
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,
@@ -34,9 +37,38 @@
  },
  {
   "id": "05363-004",
+  "url": "https://ja.wikipedia.org/wiki/副川神社",
+  "source": "wikipedia",
+  "events": [
+   53630004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/副川神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05363-005",
+  "url": "https://www.akita-minzoku-geino.jp/archives/3969-2/",
+  "source": "other",
+  "events": [
+   53630001
+  ],
+  "kind": "preservation",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05363-006",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
-  "events": [],
+  "events": [
+   53630001,
+   53630002
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2019,
@@ -44,10 +76,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05363-005",
+  "id": "05363-007",
+  "url": "https://www.town.hachirogata.akita.jp/1003154/1004353.html",
+  "source": "hachirogata-town",
+  "events": [
+   53630002
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.town.hachirogata.akita.jp/1003154/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05363-008",
   "url": "https://www.town.hachirogata.akita.jp/1003154/1004372.html",
   "source": "hachirogata-town",
-  "events": [],
+  "events": [
+   53630002
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2025,
@@ -55,7 +102,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05363-006",
+  "id": "05363-009",
+  "url": "https://www.town.hachirogata.akita.jp/1003154/index.html",
+  "source": "hachirogata-town",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.town.hachirogata.akita.jp/1003154/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05363-010",
   "url": "https://www.town.hachirogata.akita.jp/chosei/1001525/1002905/index.html",
   "source": "hachirogata-town",
   "events": [],

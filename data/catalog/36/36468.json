@@ -120,6 +120,23 @@
    "wikidata": null
   },
   {
+   "id": 364680008,
+   "registry": null,
+   "name_ja": "真光寺",
+   "name_reading": null,
+   "name_en": "Shinkō-ji Temple",
+   "kind": "temple",
+   "municipality": "36468",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.035187,
+   "lon": 134.060135,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60987192"
+  },
+  {
    "id": 364680009,
    "registry": null,
    "name_ja": "多聞寺奥之院灌頂院",
@@ -500,6 +517,47 @@
    ]
   },
   {
+   "id": 364680008,
+   "place": 364680008,
+   "name_ja": "真光寺 十六地蔵尊供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十六地蔵尊供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:29",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-29",
+     "end": "2027-01-29",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsurugi-town",
+     "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 364680009,
    "place": 364680009,
    "name_ja": "土々呂の滝まつり",
@@ -582,6 +640,11 @@
     {
      "source": "nishi-awa",
      "url": "https://nishi-awa.jp/contents/3668/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
      "checked_on": "2026-12-25"
     }
    ]

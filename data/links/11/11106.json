@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11106-002",
@@ -21,10 +21,36 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11106-003",
+  "url": "https://ja.wikipedia.org/wiki/田島ヶ原",
+  "source": "wikipedia",
+  "events": [
+   111060001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/田島ヶ原",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11106-004",
+  "url": "https://ja.wikipedia.org/wiki/田島氷川社",
+  "source": "wikipedia",
+  "events": [
+   111060002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/田島氷川社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11106-005",
   "url": "https://visitsaitamacity.jp/annual_event",
   "source": "saitama-city-tourism",
   "events": [
@@ -34,10 +60,23 @@
   "dates": "year",
   "newest_year": 2027,
   "index": "https://visitsaitamacity.jp/annual_event",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11106-004",
+  "id": "11106-006",
+  "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+  "source": "saitama-city",
+  "events": [
+   111060003
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11106-007",
   "url": "https://www.city.saitama.lg.jp/004/001/001/p131296.html",
   "source": "saitama-city",
   "events": [],
@@ -45,10 +84,10 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11106-005",
+  "id": "11106-008",
   "url": "https://www.city.saitama.lg.jp/006/014/008/003/014/003/p122310.html",
   "source": "saitama-city",
   "events": [],
@@ -56,6 +95,6 @@
   "dates": "year",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

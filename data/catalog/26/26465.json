@@ -152,6 +152,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 264650011,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": "Kaya Tenman Shrine",
+   "kind": "shrine",
+   "municipality": "26465",
+   "address_ja": null,
+   "town_ja": "字加悦",
+   "town_en": null,
+   "lat": 35.502222,
+   "lon": 135.091528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q76386845"
   }
  ],
  "events": [
@@ -171,17 +188,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:4",
+   "rule": "WD:4:-1:6:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -190,6 +207,11 @@
    "past": [],
    "sources": [
     {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1539",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
      "checked_on": "2026-12-25"
@@ -197,6 +219,11 @@
     {
      "source": "yosano-town",
      "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/加悦谷祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -217,17 +244,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "WD:4:-1:6:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -235,6 +262,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/433",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
@@ -248,6 +280,11 @@
     {
      "source": "yosano-town",
      "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/加悦谷祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -316,8 +353,8 @@
    "motif": "lion_dance",
    "rule": "F:4:30:2",
    "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2026,
@@ -331,9 +368,9 @@
     },
     {
      "year": 2027,
-     "start": "2027-04-30",
+     "start": "2027-05-01",
      "end": "2027-05-01",
-     "month": 4,
+     "month": 5,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
@@ -342,6 +379,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1532",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
@@ -370,17 +412,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:5:3:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -388,6 +430,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/870",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
@@ -401,6 +448,11 @@
     {
      "source": "yosano-town",
      "url": "https://www.town.yosano.lg.jp/assets/2026042hodo.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/倭文神社_(与謝野町)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -472,7 +524,7 @@
      "start": "2027-02-03",
      "end": "2027-02-03",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -480,6 +532,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1596",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
@@ -513,7 +570,7 @@
      "start": "2027-02-11",
      "end": "2027-02-11",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -521,6 +578,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/894",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
@@ -606,6 +668,47 @@
     {
      "source": "yosano-tourism",
      "url": "https://yosano-kankou.net/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 264650012,
+   "place": 264650011,
+   "name_ja": "天満神社 秋例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天満神社_(与謝野町)",
      "checked_on": "2026-12-25"
     }
    ]

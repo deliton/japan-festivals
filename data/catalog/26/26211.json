@@ -101,6 +101,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 262110008,
+   "registry": null,
+   "name_ja": "月讀神社",
+   "name_reading": "つきよみじんじゃ",
+   "name_en": "Tsukiyomi Shrine",
+   "kind": "shrine",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": "大住池平",
+   "town_en": null,
+   "lat": 34.836295,
+   "lon": 135.741075,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153263"
+  },
+  {
+   "id": 262110009,
+   "registry": null,
+   "name_ja": "京田辺市役所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -130,7 +164,7 @@
      "start": "2027-01-31",
      "end": "2027-01-31",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -138,6 +172,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/787",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "kyoto-prefecture",
      "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
@@ -171,7 +210,7 @@
      "start": "2027-02-11",
      "end": "2027-02-11",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -179,6 +218,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1590",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "kyoto-prefecture",
      "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
@@ -212,7 +256,7 @@
      "start": "2027-04-13",
      "end": "2027-04-13",
      "month": 4,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -220,6 +264,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1435",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "kyoto-prefecture",
      "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
@@ -351,6 +400,88 @@
     {
      "source": "kyotanabe-city",
      "url": "https://www.city.kyotanabe.lg.jp/cmsfiles/contents/0000022/22860/2510kyotanabe1.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110008,
+   "place": 262110008,
+   "name_ja": "月讀神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/月讀神社_(京田辺市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262110009,
+   "place": 262110009,
+   "name_ja": "たなフェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-prefecture",
+     "url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/8november.html",
      "checked_on": "2026-12-25"
     }
    ]

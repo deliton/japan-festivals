@@ -1,0 +1,178 @@
+{
+ "places": [
+  {
+   "id": 112410003,
+   "registry": null,
+   "name_ja": "白鬚神社",
+   "name_reading": "しらひげじんじゃ",
+   "name_en": "Shirahige Shrine",
+   "kind": "shrine",
+   "municipality": "11241",
+   "address_ja": null,
+   "town_ja": "脚折町六丁目",
+   "town_en": "Suneoricho 6",
+   "lat": 35.941389,
+   "lon": 139.389444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11580507"
+  },
+  {
+   "id": 112410004,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": "ひえじんじゃ",
+   "name_en": "Hie Shrine",
+   "kind": "shrine",
+   "municipality": "11241",
+   "address_ja": null,
+   "town_ja": "大字高倉",
+   "town_en": null,
+   "lat": 35.93917,
+   "lon": 139.38222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929444"
+  }
+ ],
+ "events": [
+  {
+   "id": 112410001,
+   "place": 112410003,
+   "name_ja": "脚折の雨乞い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 4,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/wabunka/event/kawagoe/tsurugashima-suneoriamagoi.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://features.japantimes.co.jp/japanese-weather-rituals-rain/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112410002,
+   "place": 112410004,
+   "name_ja": "高倉獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:11:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://buntama.pref.saitama.lg.jp/bunka/173/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日枝神社_(鶴ヶ島市高倉)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112410003,
+   "place": 112410003,
+   "name_ja": "白鬚神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-09",
+     "end": "2027-11-09",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白鬚神社_(鶴ヶ島市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

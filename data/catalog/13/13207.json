@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 132070001,
+   "registry": null,
+   "name_ja": "拝島大師",
+   "name_reading": "はいじまだいし",
+   "name_en": "Haijima daishi",
+   "kind": "temple",
+   "municipality": "13207",
+   "address_ja": null,
+   "town_ja": "拝島町一丁目",
+   "town_en": "Haijimacho 1",
+   "lat": 35.705778,
+   "lon": 139.347139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11497824"
+  }
+ ],
+ "events": [
+  {
+   "id": 132070001,
+   "place": 132070001,
+   "name_ja": "拝島大師 だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "だるま市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/拝島大師",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

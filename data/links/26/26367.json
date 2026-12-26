@@ -1,6 +1,49 @@
 [
  {
   "id": "26367-001",
+  "url": "https://ja.wikipedia.org/wiki/春日神社_(南山城村)",
+  "source": "wikipedia",
+  "events": [
+   263670009,
+   263670010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/春日神社_(南山城村)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26367-002",
+  "url": "https://ja.wikipedia.org/wiki/津島神社_(南山城村)",
+  "source": "wikipedia",
+  "events": [
+   263670011,
+   263670012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/津島神社_(南山城村)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26367-003",
+  "url": "https://ja.wikipedia.org/wiki/諏訪神社_(南山城村)",
+  "source": "wikipedia",
+  "events": [
+   263670006,
+   263670007,
+   263670008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/諏訪神社_(南山城村)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26367-004",
   "url": "https://ochanokyoto.jp/event/",
   "source": "other",
   "events": [],
@@ -11,7 +54,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26367-002",
+  "id": "26367-005",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
   "events": [
@@ -24,7 +67,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26367-003",
+  "id": "26367-006",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26367-007",
+  "url": "https://www.kyoto-kankou.or.jp/event/1565",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   263670005
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1565",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26367-008",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [

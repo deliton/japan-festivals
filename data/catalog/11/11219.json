@@ -1,27 +1,78 @@
 {
  "places": [
   {
-   "id": 112190001,
+   "id": 112190002,
    "registry": null,
-   "name_ja": "平方地区",
+   "name_ja": "八枝神社",
+   "name_reading": "やえだじんじゃ",
+   "name_en": "Yaeda Shrine",
+   "kind": "shrine",
+   "municipality": "11219",
+   "address_ja": null,
+   "town_ja": "大字平方",
+   "town_en": null,
+   "lat": 35.943861,
+   "lon": 139.547778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q111427444"
+  },
+  {
+   "id": 112190004,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "11219",
+   "address_ja": null,
+   "town_ja": "二ツ宮",
+   "town_en": "Futatsumiya",
+   "lat": 35.97889,
+   "lon": 139.60333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11549603"
+  },
+  {
+   "id": 112190005,
+   "registry": null,
+   "name_ja": "JR上尾駅周辺",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
    "municipality": "11219",
    "address_ja": null,
-   "town_ja": "大字平方",
+   "town_ja": null,
    "town_en": null,
-   "lat": 35.946355,
-   "lon": 139.548224,
-   "precision": "town",
-   "position_source": "geolonia",
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112190006,
+   "registry": null,
+   "name_ja": "上尾丸山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11219",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
    "wikidata": null
   }
  ],
  "events": [
   {
    "id": 112190001,
-   "place": 112190001,
+   "place": 112190002,
    "name_ja": "平方祇園祭のどろいんきょ行事",
    "name_reading": null,
    "name_en": null,
@@ -48,7 +99,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,12 +107,206 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "ageo-city",
      "url": "https://www.city.ageo.lg.jp/page/013116071301.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八枝神社_(上尾市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112190003,
+   "place": 112190004,
+   "name_ja": "上尾 氷川神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(上尾市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112190004,
+   "place": 112190004,
+   "name_ja": "上尾 氷川神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(上尾市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112190005,
+   "place": 112190005,
+   "name_ja": "上尾夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ageo-city",
+     "url": "http://www.city.ageo.lg.jp/uploaded/attachment/119364.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川鍬神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112190006,
+   "place": 112190006,
+   "name_ja": "あげお花しょうぶ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-30",
+     "end": "2026-06-12",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ageo-city",
+     "url": "http://www.city.ageo.lg.jp/uploaded/attachment/119364.pdf",
+     "checked_on": "2026-12-26"
     }
    ]
   }

@@ -16,6 +16,40 @@
    "precision": "town_group",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 54630006,
+   "registry": null,
+   "name_ja": "西馬音内盆踊り会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05463",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 39.188419,
+   "lon": 140.361201,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 54630007,
+   "registry": null,
+   "name_ja": "道の駅うご 端縫いの郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05463",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -71,6 +105,103 @@
     {
      "source": "akita-prefecture",
      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 54630002,
+   "place": 54630006,
+   "name_ja": "藍と端縫いまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=347&category_id=133",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ugo-town",
+     "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=347&category_id=133",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 54630003,
+   "place": 54630007,
+   "name_ja": "ゆきとぴあ七曲",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "SAT:1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-30",
+     "end": "2027-01-30",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ugo-town",
+     "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=345&category_id=133",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akita-fan",
+     "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tohokukanko.jp/attractions/detail_1007358.html",
      "checked_on": "2026-12-25"
     }
    ]

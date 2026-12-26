@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 292100002,
+   "registry": null,
+   "name_ja": "真美ヶ丘",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 292100003,
    "registry": null,
    "name_ja": "志都美神社",
@@ -32,6 +49,40 @@
    "lon": 135.687798,
    "precision": "town",
    "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292100004,
+   "registry": null,
+   "name_ja": "鹿島神社",
+   "name_reading": "かしまじんじゃ",
+   "name_en": "Kashima Shrine",
+   "kind": "shrine",
+   "municipality": "29210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.542669,
+   "lon": 135.704083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135069030"
+  },
+  {
+   "id": 292100005,
+   "registry": null,
+   "name_ja": "香芝市役所駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
    "wikidata": null
   },
   {
@@ -67,6 +118,40 @@
    "precision": "town_group",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 292100009,
+   "registry": null,
+   "name_ja": "香芝市役所・今池親水公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29210",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 34.541208,
+   "lon": 135.697827,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 292100010,
+   "registry": null,
+   "name_ja": "上ノ池横登山口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -97,6 +182,47 @@
      "end": "2027-07-10",
      "month": 7,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76312",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292100002,
+   "place": 292100002,
+   "name_ja": "真美ヶ丘夏まつり・灯火会と花火のつどい",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり・灯火会と花火のつどい",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -145,6 +271,139 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76312",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292100004,
+   "place": 292100004,
+   "name_ja": "鹿島神社 秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:10:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76312",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鹿島神社%20(香芝市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292100005,
+   "place": 292100005,
+   "name_ja": "香芝ふれあいフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/76312",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292100006,
+   "place": 292100009,
+   "name_ja": "冬彩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kashiba-city",
+     "url": "https://www.city.kashiba.lg.jp/site/press-release/61491.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/76312",
@@ -230,6 +489,47 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 292100010,
+   "place": 292100010,
+   "name_ja": "岳のぼり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/documents/22443/kenmin10.pdf",
      "checked_on": "2026-12-25"
     }
    ]

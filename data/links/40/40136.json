@@ -24,5 +24,55 @@
   "newest_year": null,
   "index": "https://bunkazai.city.fukuoka.lg.jp/saijikis/",
   "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40136-003",
+  "url": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa7_dayori/0715/60jyounan1608.html",
+  "source": "fukuoka-city",
+  "events": [
+   401360002,
+   401360003,
+   401360004,
+   401360005,
+   401360006,
+   401360007,
+   401360008,
+   401360009
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/shiseidayori/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40136-004",
+  "url": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/0715/60jyounan1506.html",
+  "source": "fukuoka-city",
+  "events": [
+   401360002,
+   401360003,
+   401360004,
+   401360005,
+   401360006,
+   401360007,
+   401360008
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/shiseidayori/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40136-005",
+  "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/shiseidayori/index.html",
+  "source": "fukuoka-city",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/shiseidayori/index.html",
+  "checked_on": "2026-12-25"
  }
 ]

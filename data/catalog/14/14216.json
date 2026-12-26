@@ -152,6 +152,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 142160012,
+   "registry": null,
+   "name_ja": "座間神社",
+   "name_reading": "ざまじんじゃ",
+   "name_en": "Zama Shrine",
+   "kind": "shrine",
+   "municipality": "14216",
+   "address_ja": null,
+   "town_ja": "座間一丁目",
+   "town_en": "Zama 1",
+   "lat": 35.493083,
+   "lon": 139.393083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117315338"
   }
  ],
  "events": [
@@ -233,17 +250,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": null,
+   "rule": "F:7:31:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "unstable",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -259,6 +276,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鈴鹿明神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -516,7 +538,7 @@
    "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -534,6 +556,11 @@
      "year": 2025,
      "day": "2025-08-09",
      "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
     }
    ],
    "sources": [
@@ -545,6 +572,16 @@
     {
      "source": "zama-city",
      "url": "https://www.city.zama.kanagawa.jp/shisei/mayor/doukou/1011418/1012380.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/座間市ひまわりまつり",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-prefecture",
+     "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12618.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -591,6 +628,129 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142160017,
+   "place": 142160012,
+   "name_ja": "座間神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-30",
+     "end": "2027-08-30",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/座間神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142160018,
+   "place": 142160012,
+   "name_ja": "座間神社 ひな祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ひな祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-03",
+     "end": "2027-03-03",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/座間神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142160019,
+   "place": 142160012,
+   "name_ja": "座間神社 春季例祭（桜まつり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭（桜まつり）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/座間神社",
      "checked_on": "2026-12-25"
     }
    ]

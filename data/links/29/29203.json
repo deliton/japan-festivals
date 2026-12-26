@@ -1,6 +1,88 @@
 [
  {
   "id": "29203-001",
+  "url": "https://ja.wikipedia.org/wiki/和爾下神社%20(大和郡山市)",
+  "source": "wikipedia",
+  "events": [
+   292030019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/和爾下神社%20(大和郡山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-002",
+  "url": "https://ja.wikipedia.org/wiki/源九郎稲荷神社",
+  "source": "wikipedia",
+  "events": [
+   292030016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/源九郎稲荷神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-003",
+  "url": "https://ja.wikipedia.org/wiki/矢田坐久志玉比古神社",
+  "source": "wikipedia",
+  "events": [
+   292030007,
+   292030018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/矢田坐久志玉比古神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-004",
+  "url": "https://ja.wikipedia.org/wiki/菅田神社%20(大和郡山市)",
+  "source": "wikipedia",
+  "events": [
+   292030015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/菅田神社%20(大和郡山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-005",
+  "url": "https://ja.wikipedia.org/wiki/賣太神社",
+  "source": "wikipedia",
+  "events": [
+   292030017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/賣太神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-006",
+  "url": "https://ja.wikipedia.org/wiki/郡山八幡神社%20(大和郡山市)",
+  "source": "wikipedia",
+  "events": [
+   292030020,
+   292030021,
+   292030022,
+   292030023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/郡山八幡神社%20(大和郡山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-007",
   "url": "https://local-media.heteml.net/archives/76281",
   "source": "localog",
   "events": [
@@ -8,7 +90,11 @@
    292030002,
    292030003,
    292030004,
-   292030006
+   292030006,
+   292030007,
+   292030008,
+   292030009,
+   292030011
   ],
   "kind": "local_news",
   "dates": "rule",
@@ -17,7 +103,21 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29203-002",
+  "id": "29203-008",
+  "url": "https://nara.blue/10-6kangetukai/",
+  "source": "nara-blue",
+  "events": [
+   292030024,
+   292030025
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-009",
   "url": "https://nara.blue/2025-10gatu-ibento-matome/",
   "source": "nara-blue",
   "events": [
@@ -30,7 +130,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29203-003",
+  "id": "29203-010",
+  "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+  "source": "nara-blue",
+  "events": [
+   292030012
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-011",
   "url": "https://nara.blue/8gatu-bonodori/",
   "source": "nara-blue",
   "events": [
@@ -43,13 +156,40 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29203-004",
+  "id": "29203-012",
   "url": "https://nara.blue/8gatu-naraken-hanabi2026/",
   "source": "nara-blue",
   "events": [
    292030012
   ],
   "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-013",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   292030001,
+   292030014
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29203-014",
+  "url": "https://www.pref.nara.jp/secure/331551/kenmin12.pdf",
+  "source": "other",
+  "events": [
+   292030026
+  ],
+  "kind": "city_policy",
   "dates": "year",
   "newest_year": 2026,
   "index": null,

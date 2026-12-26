@@ -16,6 +16,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 294520002,
+   "registry": null,
+   "name_ja": "金剛寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "29452",
+   "address_ja": null,
+   "town_ja": "大字神之谷",
+   "town_en": null,
+   "lat": 34.266559,
+   "lon": 136.089076,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 294520003,
+   "registry": null,
+   "name_ja": "丹生川上神社上社",
+   "name_reading": "にうかわかみじんじゃかみしゃ",
+   "name_en": "Niukawakami Shrine Kamisha",
+   "kind": "shrine",
+   "municipality": "29452",
+   "address_ja": null,
+   "town_ja": "大字迫",
+   "town_en": null,
+   "lat": 34.333086,
+   "lon": 135.95586,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q10877366"
   }
  ],
  "events": [
@@ -56,6 +90,93 @@
     {
      "source": "nara-blue",
      "url": "https://nara.blue/8gatu-bonodori/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294520002,
+   "place": 294520002,
+   "name_ja": "御朝拝式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-05",
+     "end": "2027-02-05",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nara-prefecture",
+     "url": "https://www.pref.nara.lg.jp/ikasu-nara/bunkashigen/list1102.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.mlit.go.jp/tagengo-db/R6-00116.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 294520003,
+   "place": 294520003,
+   "name_ja": "丹生川上神社上社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/丹生川上神社上社",
      "checked_on": "2026-12-25"
     }
    ]

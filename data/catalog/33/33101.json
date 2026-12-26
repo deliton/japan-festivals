@@ -645,6 +645,108 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 331010041,
+   "registry": null,
+   "name_ja": "天津神社",
+   "name_reading": "あまつじんじゃ",
+   "name_en": "Amatsu Shrine",
+   "kind": "shrine",
+   "municipality": "33101",
+   "address_ja": null,
+   "town_ja": "津島福居二丁目",
+   "town_en": "Tsushima Fukui 2",
+   "lat": 34.691056,
+   "lon": 133.915472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17191791"
+  },
+  {
+   "id": 331010042,
+   "registry": null,
+   "name_ja": "尾治針名真若比咩神社",
+   "name_reading": null,
+   "name_en": "Ojiharina Mawakahime Shrine",
+   "kind": "shrine",
+   "municipality": "33101",
+   "address_ja": null,
+   "town_ja": "津島本町",
+   "town_en": "Tsushima Hommachi",
+   "lat": 34.689291,
+   "lon": 133.906303,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17228003"
+  },
+  {
+   "id": 331010043,
+   "registry": null,
+   "name_ja": "星神社",
+   "name_reading": "ほしじんじゃ",
+   "name_en": "Hoshi Shrine",
+   "kind": "shrine",
+   "municipality": "33101",
+   "address_ja": null,
+   "town_ja": "真星",
+   "town_en": "Manaboshi",
+   "lat": 34.79139,
+   "lon": 133.81306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11512982"
+  },
+  {
+   "id": 331010044,
+   "registry": null,
+   "name_ja": "JR建部駅",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33101",
+   "address_ja": null,
+   "town_ja": "建部町中田",
+   "town_en": "Takebecho Nakada",
+   "lat": 34.837212,
+   "lon": 133.886806,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 331010045,
+   "registry": null,
+   "name_ja": "宇甘西地区コミュニティハウス",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 331010046,
+   "registry": null,
+   "name_ja": "国神社",
+   "name_reading": "くにじんじゃ",
+   "name_en": "Kuni Shrine",
+   "kind": "shrine",
+   "municipality": "33101",
+   "address_ja": null,
+   "town_ja": "三門中町",
+   "town_en": "Mikado Nakamachi",
+   "lat": 34.669633,
+   "lon": 133.903244,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17228337"
   }
  ],
  "events": [
@@ -884,27 +986,63 @@
    "category": "city",
    "scale": "national",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "NEAR:8:20:5:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2022,
+     "day": "2022-08-20",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-08-19",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-08-17",
+     "state": "held"
+    },
+    {
+     "year": 2025,
+     "day": "2025-08-23",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/うらじゃ",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-city",
+     "url": "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000067/67373/20250110_momotarofes.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2028,7 +2166,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -2041,8 +2179,24 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2022,
+     "day": "2022-08-01",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-01",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "other",
+     "url": "https://okayama-korakuen.jp/ibento/1303.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
@@ -2066,24 +2220,40 @@
    "category": "city",
    "scale": "regional",
    "motif": "lantern",
-   "rule": "M:11",
+   "rule": "WD:11:3:5:-1:8",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-19",
+     "end": "2027-11-28",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2022,
+     "day": "2022-11-18",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-11-20",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "other",
+     "url": "https://okayama-korakuen.jp/ibento/1303.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
@@ -2522,17 +2692,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "F:10:5:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-05",
+     "end": "2027-10-06",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2543,6 +2713,11 @@
     {
      "source": "other",
      "url": "https://note.com/otaka8212/n/nbdf89c6b1746",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/国神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4367,6 +4542,305 @@
     {
      "source": "okayama-city-tourism",
      "url": "https://okayama-kanko.net/sightseeing/event/?month=2027-01",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010093,
+   "place": 331010046,
+   "name_ja": "国神社 戎祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "戎祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/国神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010094,
+   "place": 331010046,
+   "name_ja": "国神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/国神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010095,
+   "place": 331010041,
+   "name_ja": "天津神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天津神社_(岡山市北区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010096,
+   "place": 331010042,
+   "name_ja": "尾治針名真若比咩神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:26",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-26",
+     "end": "2027-10-26",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾治針名真若比咩神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010097,
+   "place": 331010043,
+   "name_ja": "星神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/星神社_(岡山市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010098,
+   "place": 331010044,
+   "name_ja": "JR建部駅 おいでぇ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おいでぇ祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-27",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_12_1____0____.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 331010099,
+   "place": 331010045,
+   "name_ja": "宇甘西ホタルまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-30",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_23.html",
      "checked_on": "2026-12-25"
     }
    ]

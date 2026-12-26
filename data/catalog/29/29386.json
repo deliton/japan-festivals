@@ -67,6 +67,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 293860005,
+   "registry": null,
+   "name_ja": "御杖神社",
+   "name_reading": "みつえじんじゃ",
+   "name_en": "Mitsue Shrine",
+   "kind": "shrine",
+   "municipality": "29386",
+   "address_ja": null,
+   "town_ja": "大字神末",
+   "town_en": null,
+   "lat": 34.494198,
+   "lon": 136.194702,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q54153270"
+  },
+  {
+   "id": 293860006,
+   "registry": null,
+   "name_ja": "みつえ青少年旅行村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "29386",
+   "address_ja": null,
+   "town_ja": "大字神末",
+   "town_en": null,
+   "lat": 34.488996,
+   "lon": 136.205976,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -230,6 +264,88 @@
     {
      "source": "mitsue-tourism",
      "url": "https://www.mitsue-kanko.jp/%E5%BE%A1%E6%9D%96%E6%9D%91%E5%86%85%E5%90%84%E6%89%80%E3%81%AE%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293860005,
+   "place": 293860005,
+   "name_ja": "御杖神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御杖神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 293860006,
+   "place": 293860006,
+   "name_ja": "三峰山霧氷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.pref.nara.jp/secure/330673/kenmin13.pdf",
      "checked_on": "2026-12-25"
     }
    ]

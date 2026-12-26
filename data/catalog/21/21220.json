@@ -237,6 +237,108 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212200018,
+   "registry": null,
+   "name_ja": "金山橋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212200019,
+   "registry": null,
+   "name_ja": "萩原町萩原の市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 212200020,
+   "registry": null,
+   "name_ja": "白雲座",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": "門和佐",
+   "town_en": "Kadowasa",
+   "lat": 35.708563,
+   "lon": 137.288203,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212200021,
+   "registry": null,
+   "name_ja": "鳳凰座",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": "御厩野",
+   "town_en": "Mimayano",
+   "lat": 35.777694,
+   "lon": 137.329843,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212200022,
+   "registry": null,
+   "name_ja": "久津八幡宮",
+   "name_reading": "くづはちまんぐう",
+   "name_en": "Kuzu-hachimangū",
+   "kind": "shrine",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": "萩原町上呂",
+   "town_en": "Hagiwaracho Joro",
+   "lat": 35.906641,
+   "lon": 137.212457,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 212200023,
+   "registry": null,
+   "name_ja": "祖師野八幡宮",
+   "name_reading": "そしのはちまんぐう",
+   "name_en": "Soshino-hachimangū",
+   "kind": "shrine",
+   "municipality": "21220",
+   "address_ja": null,
+   "town_ja": "金山町祖師野",
+   "town_en": "Kanayamacho Soshino",
+   "lat": 35.715139,
+   "lon": 137.137194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30934797"
   }
  ],
  "events": [
@@ -339,6 +441,11 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_1331.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1235.html",
      "checked_on": "2026-12-25"
     },
     {
@@ -477,6 +584,68 @@
    ]
   },
   {
+   "id": 212200006,
+   "place": 212200018,
+   "name_ja": "飛騨金山夏まつり",
+   "name_reading": "ひだかなやまなつまつり",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-13",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1385.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_4707.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/飛騨金山花火大会",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1235.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 212200007,
    "place": 212200005,
    "name_ja": "飛騨小坂力持小太郎火まつり",
@@ -521,6 +690,11 @@
      "checked_on": "2026-12-25"
     },
     {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1235.html",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/article/detail_120.html",
      "checked_on": "2026-12-25"
@@ -543,17 +717,17 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:9",
+   "rule": "SAT:9:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -564,6 +738,11 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_3872.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1235.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -636,17 +815,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:4",
+   "rule": "SATSUN:4:3",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -662,6 +841,11 @@
     {
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_6603.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/柯柄八幡神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -831,6 +1015,52 @@
     {
      "source": "gero-city",
      "url": "https://www.city.gero.lg.jp/site/kanko/1385.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212200015,
+   "place": 212200019,
+   "name_ja": "ふるさと萩原夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1385.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gero-city",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1235.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1036,6 +1266,170 @@
     {
      "source": "gero-city",
      "url": "https://www.city.gero.lg.jp/site/kanko/1385.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212200022,
+   "place": 212200020,
+   "name_ja": "白雲座歌舞伎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "歌舞伎",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_1_2__35.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212200023,
+   "place": 212200021,
+   "name_ja": "鳳凰座歌舞伎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "歌舞伎",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212200024,
+   "place": 212200022,
+   "name_ja": "久津八幡宮 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久津八幡宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 212200025,
+   "place": 212200023,
+   "name_ja": "祖師野八幡宮 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/祖師野八幡宮",
      "checked_on": "2026-12-25"
     }
    ]

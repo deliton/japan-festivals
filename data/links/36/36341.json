@@ -1,6 +1,32 @@
 [
  {
   "id": "36341-001",
+  "url": "https://ja.wikipedia.org/wiki/多祁御奈刀弥神社",
+  "source": "wikipedia",
+  "events": [
+   363410007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/多祁御奈刀弥神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36341-002",
+  "url": "https://ja.wikipedia.org/wiki/東王子神社",
+  "source": "wikipedia",
+  "events": [
+   363410006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/東王子神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36341-003",
   "url": "https://tokushima-kayaku.com/category2/entry7.html",
   "source": "tokushima-explosives",
   "events": [
@@ -13,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36341-002",
+  "id": "36341-004",
   "url": "https://www.awanavi.jp/archives/event/1591",
   "source": "awa-navi",
   "events": [
@@ -26,7 +52,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36341-003",
+  "id": "36341-005",
   "url": "https://www.awanavi.jp/archives/event/1764",
   "source": "awa-navi",
   "events": [
@@ -39,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36341-004",
+  "id": "36341-006",
   "url": "https://www.awanavi.jp/archives/event/65939",
   "source": "awa-navi",
   "events": [
@@ -52,7 +78,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36341-005",
+  "id": "36341-007",
   "url": "https://www.awanavi.jp/archives/event/66270",
   "source": "awa-navi",
   "events": [
@@ -65,7 +91,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36341-006",
+  "id": "36341-008",
   "url": "https://www.awanavi.jp/archives/event/73848",
   "source": "awa-navi",
   "events": [
@@ -78,7 +104,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "36341-007",
+  "id": "36341-009",
   "url": "https://www.awanavi.jp/event/page/18",
   "source": "awa-navi",
   "events": [],
@@ -86,6 +112,19 @@
   "dates": "year",
   "newest_year": 2027,
   "index": "https://www.awanavi.jp/event/page/18",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "36341-010",
+  "url": "https://www.town.ishii.lg.jp/docs/2026061500028/",
+  "source": "ishii-town",
+  "events": [
+   363410001
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

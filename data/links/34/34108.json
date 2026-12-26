@@ -25,6 +25,78 @@
  },
  {
   "id": "34108-003",
+  "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E6%B9%AF%E6%9D%A5%E7%94%BA%E5%92%8C%E7%94%B0)",
+  "source": "wikipedia",
+  "events": [
+   341080001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E6%B9%AF%E6%9D%A5%E7%94%BA%E5%92%8C%E7%94%B0)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34108-004",
+  "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E6%B9%AF%E6%9D%A5%E7%94%BA%E9%BA%A6%E8%B0%B7)",
+  "source": "wikipedia",
+  "events": [
+   341080010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BD%90%E4%BC%AF%E5%8C%BA%E6%B9%AF%E6%9D%A5%E7%94%BA%E9%BA%A6%E8%B0%B7)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34108-005",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B1%8B%E7%A5%9E%E7%A4%BE",
+  "source": "wikipedia",
+  "events": [
+   341080009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B1%8B%E7%A5%9E%E7%A4%BE",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34108-006",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+  "source": "wikipedia",
+  "events": [
+   341080004,
+   341080005,
+   341080006,
+   341080007,
+   341080008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%86%85%E7%A5%9E%E7%A4%BE_(%E5%BA%83%E5%B3%B6%E5%B8%82)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34108-007",
+  "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/596/107327.pdf",
+  "source": "hiroshima-city",
+  "events": [
+   341080009,
+   341080011,
+   341080012,
+   341080013
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": 2018,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34108-008",
   "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
   "source": "hiroshima-city",
   "events": [],
@@ -35,10 +107,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34108-004",
+  "id": "34108-009",
+  "url": "https://www.city.hiroshima.lg.jp/saekiku/machi/1041368/1043932.html",
+  "source": "hiroshima-city",
+  "events": [
+   341080003
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.city.hiroshima.lg.jp/saekiku/machi/1041368/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "34108-010",
   "url": "https://www.city.hiroshima.lg.jp/saekiku/machi/1041368/index.html",
   "source": "hiroshima-city",
-  "events": [],
+  "events": [
+   341080003
+  ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": 2026,
@@ -46,10 +133,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "34108-005",
+  "id": "34108-011",
   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
   "source": "hiroshima-prefecture",
-  "events": [],
+  "events": [
+   341080001
+  ],
   "kind": "open_data",
   "dates": "rule",
   "newest_year": 2025,

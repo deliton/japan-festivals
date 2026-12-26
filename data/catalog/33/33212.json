@@ -52,6 +52,23 @@
    "wikidata": "Q11487358"
   },
   {
+   "id": 332120006,
+   "registry": null,
+   "name_ja": "御霊神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "牛窓町牛窓",
+   "town_en": "Ushimadocho Ushimado",
+   "lat": 34.628302,
+   "lon": 134.159125,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 332120007,
    "registry": null,
    "name_ja": "疫神社",
@@ -237,6 +254,142 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 332120019,
+   "registry": null,
+   "name_ja": "綾浦島緑地（出島公園）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "牛窓町牛窓",
+   "town_en": "Ushimadocho Ushimado",
+   "lat": 34.628302,
+   "lon": 134.159125,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332120020,
+   "registry": null,
+   "name_ja": "大賀島の客殿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "邑久町豊原",
+   "town_en": "Okucho Toyohara",
+   "lat": 34.64871,
+   "lon": 134.094493,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332120021,
+   "registry": null,
+   "name_ja": "豊原北島神社",
+   "name_reading": null,
+   "name_en": "Toyohara Kitajima Shrine",
+   "kind": "shrine",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "邑久町北島",
+   "town_en": "Okucho Kitashima",
+   "lat": 34.654917,
+   "lon": 134.062028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11633323"
+  },
+  {
+   "id": 332120022,
+   "registry": null,
+   "name_ja": "美和神社",
+   "name_reading": "みわじんじゃ",
+   "name_en": "Miwa Shrine (Higashisue, Setouchi)",
+   "kind": "shrine",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "長船町東須恵",
+   "town_en": "Osafunecho Higashisue",
+   "lat": 34.675147,
+   "lon": 134.144889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11608847"
+  },
+  {
+   "id": 332120023,
+   "registry": null,
+   "name_ja": "備前長船刀剣博物館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "長船町長船",
+   "town_en": "Osafunecho Osafune",
+   "lat": 34.72086,
+   "lon": 134.104339,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332120024,
+   "registry": null,
+   "name_ja": "牛窓オリーブ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "牛窓町牛窓",
+   "town_en": "Ushimadocho Ushimado",
+   "lat": 34.628302,
+   "lon": 134.159125,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332120025,
+   "registry": null,
+   "name_ja": "しおまち唐琴通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "牛窓町牛窓",
+   "town_en": "Ushimadocho Ushimado",
+   "lat": 34.628302,
+   "lon": 134.159125,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 332120027,
+   "registry": null,
+   "name_ja": "須恵古代館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33212",
+   "address_ja": null,
+   "town_ja": "長船町西須恵",
+   "town_en": "Osafunecho Nishisue",
+   "lat": 34.675359,
+   "lon": 134.132577,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -272,8 +425,19 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
@@ -287,6 +451,11 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/detail_15888.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岡山三大だんじり祭り",
      "checked_on": "2026-12-25"
     }
    ]
@@ -329,6 +498,68 @@
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120003,
+   "place": 332120019,
+   "name_ja": "牛窓国際交流フェスタ（朝鮮通信使行列）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-01",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/detail_15889.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -348,17 +579,17 @@
    "category": "temple",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "F:5:5",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -368,12 +599,22 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
      "checked_on": "2026-12-25"
     },
     {
      "source": "okayama-prefecture",
      "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index_2.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -394,17 +635,17 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:8:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -414,7 +655,120 @@
    "sources": [
     {
      "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index_2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120006,
+   "place": 332120020,
+   "name_ja": "大賀島権現祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index_2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120007,
+   "place": 332120006,
+   "name_ja": "太刀踊（御霊神社）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-prefecture",
+     "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -451,8 +805,19 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-25",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "okayama-prefecture",
      "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
@@ -1056,26 +1421,37 @@
    "scale": "regional",
    "motif": "danjiri",
    "rule": "F:5:4",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "every_years": 2,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": "2027-05-04",
-     "end": "2027-05-04",
+     "year": 2028,
+     "start": "2028-05-04",
+     "end": "2028-05-04",
      "month": 5,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-04",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index_2.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1322,6 +1698,317 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120031,
+   "place": 332120021,
+   "name_ja": "豊原北島神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊原北島神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120032,
+   "place": 332120021,
+   "name_ja": "豊原北島神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊原北島神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120033,
+   "place": 332120022,
+   "name_ja": "美和神社 夏季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美和神社_(瀬戸内市長船町東須恵)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120034,
+   "place": 332120023,
+   "name_ja": "備前長船刀剣まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-11-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120035,
+   "place": 332120024,
+   "name_ja": "牛窓オリーブ収穫祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120036,
+   "place": 332120025,
+   "name_ja": "しおまち唐琴通り 竹灯籠ナイト＆夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "竹灯籠ナイト＆夜市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-09",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index_2.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 332120038,
+   "place": 332120027,
+   "name_ja": "須恵古代まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/setouchi/event/index_2.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -3,7 +3,9 @@
   "id": "02406-001",
   "url": "https://aomori-tourism.com/event/detail_166.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24060001
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -23,6 +25,30 @@
  },
  {
   "id": "02406-003",
+  "url": "https://aomori-tourism.com/event/index_6_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24060001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02406-004",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02406-005",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [],
@@ -33,10 +59,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02406-004",
+  "id": "02406-006",
   "url": "https://simokita.org/sight/calen/",
   "source": "shimokita-tourism",
-  "events": [],
+  "events": [
+   24060002
+  ],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": null,
@@ -44,7 +72,21 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02406-005",
+  "id": "02406-007",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+  "source": "aomori-prefecture",
+  "events": [
+   24060002,
+   24060003
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02406-008",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -55,10 +97,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02406-006",
+  "id": "02406-009",
   "url": "https://www.town.yokohama.lg.jp/events/index.cfm/detail.1.13829.html",
   "source": "yokohama-town",
-  "events": [],
+  "events": [
+   24060003
+  ],
   "kind": "city_events",
   "dates": "year",
   "newest_year": 2026,

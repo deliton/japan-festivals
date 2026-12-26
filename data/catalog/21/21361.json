@@ -50,6 +50,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11379321"
+  },
+  {
+   "id": 213610005,
+   "registry": null,
+   "name_ja": "秋葉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21361",
+   "address_ja": null,
+   "town_ja": "大石",
+   "town_en": "Oishi",
+   "lat": 35.40341,
+   "lon": 136.503351,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -229,6 +246,11 @@
      "source": "gifu-tourism",
      "url": "https://www.kankou-gifu.jp/event/detail_5747.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -294,17 +316,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "F:5:4",
    "every_years": 1,
-   "basis": "shrine",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
      "month": 5,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -320,6 +342,62 @@
     {
      "source": "nangu-taisha",
      "url": "https://www.nangu-san.com/feast/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/南宮大社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 213610008,
+   "place": 213610005,
+   "name_ja": "大石まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/spot/detail_5262.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/event/detail_5262.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-tourism",
+     "url": "https://www.kankou-gifu.jp/article/detail_120.html",
      "checked_on": "2026-12-25"
     }
    ]

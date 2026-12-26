@@ -86,6 +86,23 @@
    "wikidata": null
   },
   {
+   "id": 363680007,
+   "registry": null,
+   "name_ja": "白人神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36368",
+   "address_ja": null,
+   "town_ja": "拝宮",
+   "town_en": "Haigyu",
+   "lat": 33.822547,
+   "lon": 134.329511,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 363680008,
    "registry": null,
    "name_ja": "八幡神社",
@@ -154,6 +171,23 @@
    "wikidata": null
   },
   {
+   "id": 363680012,
+   "registry": null,
+   "name_ja": "辺川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36368",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 363680013,
    "registry": null,
    "name_ja": "山神社",
@@ -166,6 +200,74 @@
    "town_en": "Yokoishi",
    "lat": 33.78675,
    "lon": 134.442265,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 363680015,
+   "registry": null,
+   "name_ja": "もみじ川温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36368",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363680016,
+   "registry": null,
+   "name_ja": "蛭子神社",
+   "name_reading": "ひるこじんじゃ",
+   "name_en": "Hiruko Shrine",
+   "kind": "shrine",
+   "municipality": "36368",
+   "address_ja": null,
+   "town_ja": "和食",
+   "town_en": "Wajiki",
+   "lat": 33.860028,
+   "lon": 134.502111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852693"
+  },
+  {
+   "id": 363680017,
+   "registry": null,
+   "name_ja": "黒瀧寺",
+   "name_reading": "くろたきじ",
+   "name_en": "Kurotaki-ji Temple",
+   "kind": "temple",
+   "municipality": "36368",
+   "address_ja": null,
+   "town_ja": "阿津江",
+   "town_en": "Azue",
+   "lat": 33.851742,
+   "lon": 134.295158,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11678518"
+  },
+  {
+   "id": 363680018,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36368",
+   "address_ja": null,
+   "town_ja": "坂州",
+   "town_en": "Sakashu",
+   "lat": 33.828079,
+   "lon": 134.291671,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -191,7 +293,7 @@
    "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -204,11 +306,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-24",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/64041",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -232,7 +345,7 @@
    "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -245,11 +358,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-26",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1809",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -273,7 +397,7 @@
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -286,7 +410,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-21",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "awa-navi",
@@ -296,6 +426,11 @@
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -316,23 +451,29 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-27",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "awa-navi",
@@ -342,6 +483,88 @@
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "naka-town",
+     "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/play/3626.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363680007,
+   "place": 363680007,
+   "name_ja": "拝宮農村舞台公演",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-07",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "cancelled",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-05-26",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-06-07",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "naka-town",
+     "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/event/4694.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1886",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -459,23 +682,29 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "F:8:14",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-14",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tokushima-explosives",
@@ -485,6 +714,11 @@
     {
      "source": "other",
      "url": "https://www.skr.mlit.go.jp/nakagawa/notice/pdf/r8/r80611nakagawaevent.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -505,23 +739,29 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "F:8:14",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-08-14",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "tokushima-explosives",
@@ -531,6 +771,11 @@
     {
      "source": "other",
      "url": "https://www.skr.mlit.go.jp/nakagawa/notice/pdf/r8/r80611nakagawaevent.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -593,6 +838,73 @@
    ]
   },
   {
+   "id": 363680013,
+   "place": 363680012,
+   "name_ja": "辺川神社農村舞台公演",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "農村舞台公演",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "cancelled",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-13",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-10-18",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "naka-town",
+     "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/event/4694.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 363680014,
    "place": 363680013,
    "name_ja": "鎌瀬農村舞台公演",
@@ -608,10 +920,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -627,25 +939,41 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 11,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-04",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "naka-town",
      "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/event/4694.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "naka-town",
+     "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/naka237.pdf",
      "checked_on": "2026-12-25"
     }
    ]
   },
   {
    "id": 363680015,
-   "place": 363680008,
+   "place": 363680018,
    "name_ja": "坂州農村舞台公演",
    "name_reading": null,
    "name_en": null,
@@ -659,10 +987,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "F:11:22:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -676,6 +1004,58 @@
     },
     {
      "year": 2027,
+     "start": "2027-11-22",
+     "end": "2027-11-22",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-22",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "naka-town",
+     "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/event/4694.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363680017,
+   "place": 363680015,
+   "name_ja": "もみじ川温泉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
      "start": null,
      "end": null,
      "month": 11,
@@ -685,11 +1065,99 @@
      "checked_on": "2026-12-25"
     }
    ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-11-24",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363680018,
+   "place": 363680016,
+   "name_ja": "蛭子神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
    "past": [],
    "sources": [
     {
-     "source": "naka-town",
-     "url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/event/4694.html",
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/蛭子神社_(那賀町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363680019,
+   "place": 363680017,
+   "name_ja": "黒瀧まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:8:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-17",
+     "end": "2027-08-17",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/黒瀧寺",
      "checked_on": "2026-12-25"
     }
    ]

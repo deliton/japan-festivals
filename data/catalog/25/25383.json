@@ -4,18 +4,18 @@
    "id": 253830001,
    "registry": null,
    "name_ja": "馬見岡綿向神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "うまみおかわたむきじんじゃ",
+   "name_en": "Umamioka Watamuki Shrine",
    "kind": "shrine",
    "municipality": "25383",
    "address_ja": null,
-   "town_ja": "大字村井",
-   "town_en": null,
-   "lat": 35.01036,
-   "lon": 136.257853,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "town_ja": "村井一丁目",
+   "town_en": "Murai 1",
+   "lat": 35.014889,
+   "lon": 136.261833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24865035"
   },
   {
    "id": 253830002,
@@ -106,18 +106,18 @@
    "id": 253830007,
    "registry": null,
    "name_ja": "長寸神社",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "ちょうすんじんじゃ",
+   "name_en": "Chōsun Shrine",
    "kind": "shrine",
    "municipality": "25383",
    "address_ja": null,
    "town_ja": "大字中之郷",
    "town_en": null,
-   "lat": 35.04866,
-   "lon": 136.269585,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "lat": 35.04214,
+   "lon": 136.265591,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135193605"
   },
   {
    "id": 253830008,
@@ -186,6 +186,74 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 253830012,
+   "registry": null,
+   "name_ja": "日野町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25383",
+   "address_ja": null,
+   "town_ja": "河原一丁目",
+   "town_en": "Kawara 1",
+   "lat": 35.017595,
+   "lon": 136.246944,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 253830013,
+   "registry": null,
+   "name_ja": "賀川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "25383",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 253830014,
+   "registry": null,
+   "name_ja": "鎌掛公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25383",
+   "address_ja": null,
+   "town_ja": "大字鎌掛",
+   "town_en": null,
+   "lat": 34.98035,
+   "lon": 136.271192,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 253830015,
+   "registry": null,
+   "name_ja": "東桜谷公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25383",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -208,8 +276,18 @@
    "rule": "F:5:2:2",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-02",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-05-02",
@@ -242,6 +320,16 @@
      "source": "shiga-prefecture",
      "url": "https://www.pref.shiga.lg.jp/miryoku/20014.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008714.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日野祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -264,8 +352,18 @@
    "rule": "F:4:4",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-04",
+     "end": "2026-04-04",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-04-04",
@@ -292,6 +390,11 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event07",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008677.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -407,8 +510,18 @@
    "rule": "F:4:12",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-12",
+     "end": "2026-04-12",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-04-12",
@@ -425,6 +538,11 @@
     {
      "source": "hino-town",
      "url": "https://www.town.shiga-hino.lg.jp/0000004878.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008677.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -571,8 +689,18 @@
    "rule": "S:9:1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-06",
+     "end": "2026-09-06",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-09-05",
@@ -589,6 +717,11 @@
     {
      "source": "hino-town",
      "url": "https://www.town.shiga-hino.lg.jp/0000004878.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008937.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -671,6 +804,256 @@
     {
      "source": "hino-town",
      "url": "https://www.town.shiga-hino.lg.jp/0000004878.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253830012,
+   "place": 253830012,
+   "name_ja": "氏郷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008937.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000004878.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253830013,
+   "place": 253830001,
+   "name_ja": "嶽まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/馬見岡綿向神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253830014,
+   "place": 253830013,
+   "name_ja": "賀川神社春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-04-11",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008677.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253830015,
+   "place": 253830014,
+   "name_ja": "鎌掛の子ども春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-19",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008677.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 253830016,
+   "place": 253830015,
+   "name_ja": "桜渓春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-05",
+     "end": "2026-04-05",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hino-town",
+     "url": "https://www.town.shiga-hino.lg.jp/0000008677.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -67,6 +67,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232190007,
+   "registry": null,
+   "name_ja": "尾張神社",
+   "name_reading": "おばりじんじゃ",
+   "name_en": "Obari Shrine",
+   "kind": "shrine",
+   "municipality": "23219",
+   "address_ja": null,
+   "town_ja": "小針二丁目",
+   "town_en": "Obari 2",
+   "lat": 35.274306,
+   "lon": 136.913472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11465315"
+  },
+  {
+   "id": 232190008,
+   "registry": null,
+   "name_ja": "片山八幡社",
+   "name_reading": "かたやまはちまんしゃ",
+   "name_en": "Katayama-hachimansha",
+   "kind": "shrine",
+   "municipality": "23219",
+   "address_ja": null,
+   "town_ja": "大字村中",
+   "town_en": null,
+   "lat": 35.297713,
+   "lon": 136.904675,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11569577"
+  },
+  {
+   "id": 232190009,
+   "registry": null,
+   "name_ja": "多気十二柱神社",
+   "name_reading": "たきじゅうにはしらじんじゃ",
+   "name_en": "Taki Jūnihashira Shrine",
+   "kind": "shrine",
+   "municipality": "23219",
+   "address_ja": null,
+   "town_ja": "多気中町",
+   "town_en": "Taki Nakamachi",
+   "lat": 35.26225,
+   "lon": 136.901639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11430820"
+  },
+  {
+   "id": 232190010,
+   "registry": null,
+   "name_ja": "市民四季の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "23219",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -117,6 +185,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小牧秋葉祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -301,6 +374,211 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-04-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232190008,
+   "place": 232190001,
+   "name_ja": "小牧神明社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小牧神明社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232190009,
+   "place": 232190007,
+   "name_ja": "尾張神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/尾張神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232190010,
+   "place": 232190008,
+   "name_ja": "片山八幡社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/片山八幡社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232190011,
+   "place": 232190009,
+   "name_ja": "多気十二柱神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:22:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-22",
+     "end": "2027-10-22",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多気十二柱神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232190012,
+   "place": 232190010,
+   "name_ja": "市民四季の森 バラ・アジサイまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "バラ・アジサイまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events?page=47",
      "checked_on": "2026-12-25"
     }
    ]

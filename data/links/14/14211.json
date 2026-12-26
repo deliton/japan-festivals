@@ -1,6 +1,87 @@
 [
  {
   "id": "14211-001",
+  "url": "https://ja.wikipedia.org/wiki/出雲大社相模分祠",
+  "source": "wikipedia",
+  "events": [
+   142110001,
+   142110003,
+   142110004,
+   142110018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/出雲大社相模分祠",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-002",
+  "url": "https://ja.wikipedia.org/wiki/曽屋神社",
+  "source": "wikipedia",
+  "events": [
+   142110009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/曽屋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-003",
+  "url": "https://ja.wikipedia.org/wiki/東田原神社",
+  "source": "wikipedia",
+  "events": [
+   142110015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/東田原神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-004",
+  "url": "https://ja.wikipedia.org/wiki/白笹稲荷神社",
+  "source": "wikipedia",
+  "events": [
+   142110017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白笹稲荷神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-005",
+  "url": "https://ja.wikipedia.org/wiki/秦野たばこ祭",
+  "source": "wikipedia",
+  "events": [
+   142110002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秦野たばこ祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-006",
+  "url": "https://ja.wikipedia.org/wiki/落幡神社",
+  "source": "wikipedia",
+  "events": [
+   142110016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/落幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-007",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -14,7 +95,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14211-002",
+  "id": "14211-008",
   "url": "https://www.kankou-hadano.org/event/",
   "source": "hadano-tourism",
   "events": [
@@ -36,6 +117,147 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.kankou-hadano.org/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-009",
+  "url": "https://www.kankou-hadano.org/hadano_topics/cate_event.html",
+  "source": "hadano-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2018,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-010",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2015/topics_20150324.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110007
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-011",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2015/topics_20150729.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-012",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2015/topics_20151119.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-013",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2016/topics_20160415.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110007
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-014",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2016/topics_20160801.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-015",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2016/topics_20161117.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-016",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2017/topics_20170809.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110010
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-017",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2017/topics_20170922.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-018",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2017/topics_20171122b.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110013
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14211-019",
+  "url": "https://www.kankou-hadano.org/hadano_topics/topics_2018/topics_20180420.html",
+  "source": "hadano-tourism",
+  "events": [
+   142110007
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

@@ -67,6 +67,159 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131120005,
+   "registry": null,
+   "name_ja": "八幡社",
+   "name_reading": "はちまんしゃ",
+   "name_en": "Hachiman‑sha",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "八幡山一丁目",
+   "town_en": "Hachimanyama 1",
+   "lat": 35.660833,
+   "lon": 139.621389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11391057"
+  },
+  {
+   "id": 131120006,
+   "registry": null,
+   "name_ja": "北沢八幡宮",
+   "name_reading": "きたざわはちまんぐう",
+   "name_en": "Kitazawa-hachimangū",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "代沢三丁目",
+   "town_en": "Daizawa 3",
+   "lat": 35.6563,
+   "lon": 139.6697,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11402307"
+  },
+  {
+   "id": 131120007,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "粕谷一丁目",
+   "town_en": "Kasuya 1",
+   "lat": 35.662778,
+   "lon": 139.611944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11391065"
+  },
+  {
+   "id": 131120008,
+   "registry": null,
+   "name_ja": "駒留八幡神社",
+   "name_reading": "こまどめはちまんじんじゃ",
+   "name_en": "Komadome-Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "上馬五丁目",
+   "town_en": "Kamiuma 5",
+   "lat": 35.640694,
+   "lon": 139.660722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q51199197"
+  },
+  {
+   "id": 131120009,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": "しんめいじんじゃ",
+   "name_en": "Shinmei Shrine",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "船橋四丁目",
+   "town_en": "Funabashi 4",
+   "lat": 35.65375,
+   "lon": 139.617222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17218079"
+  },
+  {
+   "id": 131120010,
+   "registry": null,
+   "name_ja": "三宿神社",
+   "name_reading": "みしゅくじんじゃ",
+   "name_en": "Mishuku Shrine",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "三宿二丁目",
+   "town_en": "Mishuku 2",
+   "lat": 35.651314,
+   "lon": 139.673878,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28691732"
+  },
+  {
+   "id": 131120011,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "喜多見四丁目",
+   "town_en": "Kitami 4",
+   "lat": 35.628583,
+   "lon": 139.592972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21019410"
+  },
+  {
+   "id": 131120012,
+   "registry": null,
+   "name_ja": "瀬田玉川神社",
+   "name_reading": "せたたまがわじんじゃ",
+   "name_en": "Seta-Tamagawa Shrine",
+   "kind": "shrine",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "瀬田四丁目",
+   "town_en": "Seta 4",
+   "lat": 35.619722,
+   "lon": 139.626111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21019097"
+  },
+  {
+   "id": 131120013,
+   "registry": null,
+   "name_ja": "法徳寺",
+   "name_reading": null,
+   "name_en": "Hōtoku-ji Temple",
+   "kind": "temple",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "瀬田一丁目",
+   "town_en": "Seta 1",
+   "lat": 35.614611,
+   "lon": 139.631417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120279"
   }
  ],
  "events": [
@@ -229,17 +382,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:9",
+   "rule": "SATSUN:9:2",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
      "month": 9,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -255,6 +408,11 @@
     {
      "source": "setagaya-city",
      "url": "https://www.city.setagaya.lg.jp/02408/30007.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/奥澤神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -296,6 +454,416 @@
     {
      "source": "setagaya-city",
      "url": "https://www.city.setagaya.lg.jp/02408/30007.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120006,
+   "place": 131120005,
+   "name_ja": "八幡社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-22",
+     "end": "2027-09-22",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡社_(世田谷区八幡山)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120007,
+   "place": 131120006,
+   "name_ja": "北沢八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/北澤八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120008,
+   "place": 131120007,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(世田谷区粕谷)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120009,
+   "place": 131120008,
+   "name_ja": "駒留八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/駒留八幡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120010,
+   "place": 131120009,
+   "name_ja": "神明神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/神明神社_(世田谷区船橋)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120011,
+   "place": 131120010,
+   "name_ja": "三宿神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:22:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-22",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三宿神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120012,
+   "place": 131120011,
+   "name_ja": "氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(世田谷区喜多見)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120013,
+   "place": 131120011,
+   "name_ja": "氷川神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(世田谷区喜多見)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120014,
+   "place": 131120012,
+   "name_ja": "瀬田玉川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/瀬田玉川神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120015,
+   "place": 131120013,
+   "name_ja": "法徳寺 お十夜会法要・人形供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お十夜会法要・人形供養祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-11",
+     "end": "2027-11-11",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/法徳寺_(世田谷区)",
      "checked_on": "2026-12-25"
     }
    ]

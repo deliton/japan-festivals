@@ -14,6 +14,19 @@
  },
  {
   "id": "21361-002",
+  "url": "https://ja.wikipedia.org/wiki/南宮大社",
+  "source": "wikipedia",
+  "events": [
+   213610007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/南宮大社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-003",
   "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
   "source": "wikipedia",
   "events": [
@@ -27,7 +40,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-003",
+  "id": "21361-004",
+  "url": "https://www.kankou-gifu.jp/article/detail_120.html",
+  "source": "gifu-tourism",
+  "events": [
+   213610008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-005",
   "url": "https://www.kankou-gifu.jp/event/detail_1316.html",
   "source": "gifu-tourism",
   "events": [
@@ -40,7 +66,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-004",
+  "id": "21361-006",
+  "url": "https://www.kankou-gifu.jp/event/detail_5262.html",
+  "source": "gifu-tourism",
+  "events": [
+   213610008
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-007",
   "url": "https://www.kankou-gifu.jp/event/detail_5747.html",
   "source": "gifu-tourism",
   "events": [
@@ -53,7 +92,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-005",
+  "id": "21361-008",
+  "url": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_2_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-009",
+  "url": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "source": "gifu-tourism",
+  "events": [
+   213610005
+  ],
+  "kind": "city_tourism",
+  "dates": "both",
+  "newest_year": 2027,
+  "index": "https://www.kankou-gifu.jp/event/index_3_2__35__0__.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-010",
+  "url": "https://www.kankou-gifu.jp/spot/detail_5262.html",
+  "source": "gifu-tourism",
+  "events": [
+   213610008
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.kankou-gifu.jp/spot/detail_5262.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-011",
   "url": "https://www.nangu-san.com/feast/",
   "source": "nangu-taisha",
   "events": [
@@ -67,7 +143,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-006",
+  "id": "21361-012",
   "url": "https://www.nangu-san.com/feast/fuigo.html",
   "source": "nangu-taisha",
   "events": [
@@ -80,7 +156,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-007",
+  "id": "21361-013",
   "url": "https://www.nangu-san.com/feast/otaue.html",
   "source": "nangu-taisha",
   "events": [
@@ -93,7 +169,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-008",
+  "id": "21361-014",
   "url": "https://www.nangu-san.com/feast/reitaisai.html",
   "source": "nangu-taisha",
   "events": [
@@ -106,7 +182,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-009",
+  "id": "21361-015",
   "url": "https://www.nangu-san.com/feast/setsubun.html",
   "source": "nangu-taisha",
   "events": [
@@ -119,7 +195,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "21361-010",
+  "id": "21361-016",
   "url": "https://www.pref.gifu.lg.jp/page/6761.html",
   "source": "gifu-prefecture",
   "events": [],
@@ -127,6 +203,17 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.pref.gifu.lg.jp/page/6761.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "21361-017",
+  "url": "https://www.town.tarui.lg.jp/page/1891.html",
+  "source": "other",
+  "events": [],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

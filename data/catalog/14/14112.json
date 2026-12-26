@@ -67,6 +67,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141120005,
+   "registry": null,
+   "name_ja": "白根神社",
+   "name_reading": "しらねじんじゃ",
+   "name_en": "Shirane Shrine",
+   "kind": "shrine",
+   "municipality": "14112",
+   "address_ja": null,
+   "town_ja": "白根三丁目",
+   "town_en": "Shirane 3",
+   "lat": 35.481917,
+   "lon": 139.548611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q44393940"
   }
  ],
  "events": [
@@ -484,6 +501,47 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r804_r807.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141120009,
+   "place": 141120005,
+   "name_ja": "白根神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白根神社_(横浜市)",
      "checked_on": "2026-12-25"
     }
    ]

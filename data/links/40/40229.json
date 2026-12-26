@@ -1,6 +1,73 @@
 [
  {
   "id": "40229-001",
+  "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE_%28%E3%81%BF%E3%82%84%E3%81%BE%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   402290009,
+   402290010,
+   402290011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE_%28%E3%81%BF%E3%82%84%E3%81%BE%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-002",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B5%A6%E7%94%BA%E7%A5%87%E5%9C%92%E7%A5%AD",
+  "source": "wikipedia",
+  "events": [
+   402290007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B5%A6%E7%94%BA%E7%A5%87%E5%9C%92%E7%A5%AD",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-003",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%AF%BA_%28%E3%81%BF%E3%82%84%E3%81%BE%E5%B8%82%29",
+  "source": "wikipedia",
+  "events": [
+   402290012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%AF%BA_%28%E3%81%BF%E3%82%84%E3%81%BE%E5%B8%82%29",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-004",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E7%80%AC%E7%A5%87%E5%9C%92%E7%A5%AD",
+  "source": "wikipedia",
+  "events": [
+   402290008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E7%80%AC%E7%A5%87%E5%9C%92%E7%A5%AD",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-005",
+  "url": "https://www.crossroadfukuoka.jp/event/11282",
+  "source": "crossroad-fukuoka",
+  "events": [
+   402290005
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.crossroadfukuoka.jp/event/11282",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "40229-006",
   "url": "https://www.crossroadfukuoka.jp/event/11308",
   "source": "crossroad-fukuoka",
   "events": [
@@ -13,7 +80,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-002",
+  "id": "40229-007",
   "url": "https://www.crossroadfukuoka.jp/feature/april",
   "source": "crossroad-fukuoka",
   "events": [
@@ -26,7 +93,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-003",
+  "id": "40229-008",
   "url": "https://www.crossroadfukuoka.jp/feature/may",
   "source": "crossroad-fukuoka",
   "events": [],
@@ -37,7 +104,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-004",
+  "id": "40229-009",
   "url": "https://www.crossroadfukuoka.jp/feature/summer-festival",
   "source": "crossroad-fukuoka",
   "events": [],
@@ -48,7 +115,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-005",
+  "id": "40229-010",
   "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=3&id=23",
   "source": "fukuoka-bunkazai",
   "events": [
@@ -61,7 +128,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-006",
+  "id": "40229-011",
   "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Minzoku.aspx?genre=2",
   "source": "fukuoka-bunkazai",
   "events": [],
@@ -72,11 +139,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "40229-007",
+  "id": "40229-012",
   "url": "https://www.fukuoka-bunkazai.jp/pdf/mokuroku02-2-20260501.pdf",
   "source": "fukuoka-bunkazai",
   "events": [
-   402290004
+   402290004,
+   402290005
   ],
   "kind": "city_culture",
   "dates": "none",

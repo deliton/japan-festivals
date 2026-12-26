@@ -162,12 +162,12 @@
    "kind": "shrine",
    "municipality": "36387",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "西由岐",
+   "town_en": "Nishiyuki",
+   "lat": 33.771519,
+   "lon": 134.59008,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -196,12 +196,12 @@
    "kind": "shrine",
    "municipality": "36387",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "木岐",
+   "town_en": "Kiki",
+   "lat": 33.75584,
+   "lon": 134.564391,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -355,19 +355,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
      "month": 10,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -376,6 +376,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1445",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "naka-town",
+     "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/naka237.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -398,15 +403,15 @@
    "motif": "futon_daiko",
    "rule": "SD:-2:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-09",
      "end": "2027-10-10",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -417,6 +422,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1802",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/日和佐八幡神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -440,7 +450,7 @@
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -463,6 +473,11 @@
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minami-town",
+     "url": "https://www.town.minami.lg.jp/docs/3324727.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -652,27 +667,48 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "fireworks",
-   "rule": "M:10",
+   "rule": "WD:10:2:0:-1:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-13",
+     "state": "held"
+    }
+   ],
    "sources": [
+    {
+     "source": "minami-town",
+     "url": "https://www.town.minami.lg.jp/docs/388.html",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "tokushima-explosives",
      "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.skr.mlit.go.jp/nakagawa/event/pdf/r6-2.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/赤松神社_(美波町)",
      "checked_on": "2026-12-25"
     }
    ]
@@ -989,7 +1025,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "mikoshi",
+   "motif": "sea_procession",
    "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",

@@ -22,17 +22,17 @@
    "registry": null,
    "name_ja": "多賀神社",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Taga Shrine",
    "kind": "shrine",
    "municipality": "40204",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字直方",
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "lat": 33.74361,
+   "lon": 130.72528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11431094"
   },
   {
    "id": 402040005,
@@ -50,6 +50,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402040006,
+   "registry": null,
+   "name_ja": "劔神社",
+   "name_reading": null,
+   "name_en": "Tsurugi Shrine (Nogata)",
+   "kind": "shrine",
+   "municipality": "40204",
+   "address_ja": null,
+   "town_ja": "大字下新入",
+   "town_en": null,
+   "lat": 33.756722,
+   "lon": 130.702833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11398387"
+  },
+  {
+   "id": 402040007,
+   "registry": null,
+   "name_ja": "庚申社",
+   "name_reading": null,
+   "name_en": "Kōshin-sha (Nōgata, Fukuoka)",
+   "kind": "shrine",
+   "municipality": "40204",
+   "address_ja": null,
+   "town_ja": "大字山部",
+   "town_en": null,
+   "lat": 33.744642,
+   "lon": 130.723592,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11486003"
   }
  ],
  "events": [
@@ -128,7 +162,7 @@
    "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -146,6 +180,11 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -238,6 +277,170 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/march",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040008,
+   "place": 402040002,
+   "name_ja": "直方山笠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:7:-1:6:-2:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%96%B9%E5%B1%B1%E7%AC%A0",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040009,
+   "place": 402040006,
+   "name_ja": "劔神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8A%94%E7%A5%9E%E7%A4%BE_%28%E7%9B%B4%E6%96%B9%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040010,
+   "place": 402040006,
+   "name_ja": "劔神社 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-29",
+     "end": "2027-07-29",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8A%94%E7%A5%9E%E7%A4%BE_%28%E7%9B%B4%E6%96%B9%E5%B8%82%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402040011,
+   "place": 402040007,
+   "name_ja": "庚申社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%9A%E7%94%B3%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

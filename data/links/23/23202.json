@@ -59,7 +59,9 @@
   "id": "23202-005",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-07-01/",
   "source": "aichi-now",
-  "events": [],
+  "events": [
+   232020008
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
@@ -72,6 +74,7 @@
   "source": "aichi-now",
   "events": [
    232020007,
+   232020008,
    232020017
   ],
   "kind": "listing",
@@ -410,6 +413,19 @@
  },
  {
   "id": "23202-032",
+  "url": "https://aichinow.pref.aichi.jp/events/detail/89/",
+  "source": "aichi-now",
+  "events": [
+   232020008
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://aichinow.pref.aichi.jp/events/detail/89/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-033",
   "url": "https://aichinow.pref.aichi.jp/events/detail/90/",
   "source": "aichi-now",
   "events": [
@@ -422,7 +438,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-033",
+  "id": "23202-034",
   "url": "https://aichinow.pref.aichi.jp/events/detail/91/",
   "source": "aichi-now",
   "events": [
@@ -435,10 +451,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-034",
+  "id": "23202-035",
   "url": "https://aichinow.pref.aichi.jp/features/detail/105/",
   "source": "aichi-now",
-  "events": [],
+  "events": [
+   232020008
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
@@ -446,7 +464,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-035",
+  "id": "23202-036",
   "url": "https://aichinow.pref.aichi.jp/features/detail/118/",
   "source": "aichi-now",
   "events": [
@@ -459,7 +477,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-036",
+  "id": "23202-037",
   "url": "https://aichinow.pref.aichi.jp/features/detail/134/",
   "source": "aichi-now",
   "events": [
@@ -477,7 +495,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-037",
+  "id": "23202-038",
   "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
   "source": "aichi-now",
   "events": [
@@ -491,7 +509,176 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-038",
+  "id": "23202-039",
+  "url": "https://ja.wikipedia.org/wiki/八剱神社_(岡崎市千万町町)",
+  "source": "wikipedia",
+  "events": [
+   232020052
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八剱神社_(岡崎市千万町町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-040",
+  "url": "https://ja.wikipedia.org/wiki/六ツ美悠紀斎田お田植えまつり",
+  "source": "wikipedia",
+  "events": [
+   232020047
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/六ツ美悠紀斎田お田植えまつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-041",
+  "url": "https://ja.wikipedia.org/wiki/家康行列",
+  "source": "wikipedia",
+  "events": [
+   232020009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/家康行列",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-042",
+  "url": "https://ja.wikipedia.org/wiki/山中八幡宮",
+  "source": "wikipedia",
+  "events": [
+   232020049
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/山中八幡宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-043",
+  "url": "https://ja.wikipedia.org/wiki/岡崎城下家康公夏まつり花火大会",
+  "source": "wikipedia",
+  "events": [
+   232020007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/岡崎城下家康公夏まつり花火大会",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-044",
+  "url": "https://ja.wikipedia.org/wiki/日吉神社_(岡崎市中金町)",
+  "source": "wikipedia",
+  "events": [
+   232020051
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日吉神社_(岡崎市中金町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-045",
+  "url": "https://ja.wikipedia.org/wiki/滝山寺鬼まつり",
+  "source": "wikipedia",
+  "events": [
+   232020014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/滝山寺鬼まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-046",
+  "url": "https://ja.wikipedia.org/wiki/矢作神社秋の大祭",
+  "source": "wikipedia",
+  "events": [
+   232020001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/矢作神社秋の大祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-047",
+  "url": "https://ja.wikipedia.org/wiki/石座神社_(岡崎市)",
+  "source": "wikipedia",
+  "events": [
+   232020050
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/石座神社_(岡崎市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-048",
+  "url": "https://ja.wikipedia.org/wiki/称名寺_(岡崎市)",
+  "source": "wikipedia",
+  "events": [
+   232020053
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/称名寺_(岡崎市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-049",
+  "url": "https://ja.wikipedia.org/wiki/能見神明宮大祭",
+  "source": "wikipedia",
+  "events": [
+   232020002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/能見神明宮大祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-050",
+  "url": "https://ja.wikipedia.org/wiki/若宮八幡宮_(岡崎市)",
+  "source": "wikipedia",
+  "events": [
+   232020054
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/若宮八幡宮_(岡崎市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-051",
+  "url": "https://ja.wikipedia.org/wiki/須賀神社大祭",
+  "source": "wikipedia",
+  "events": [
+   232020003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/須賀神社大祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-052",
   "url": "https://okazaki-kanko.jp/event/685",
   "source": "okazaki-tourism",
   "events": [
@@ -504,7 +691,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-039",
+  "id": "23202-053",
   "url": "https://okazaki-kanko.jp/feature/hayawakari/traditional/",
   "source": "okazaki-tourism",
   "events": [
@@ -520,7 +707,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-040",
+  "id": "23202-054",
+  "url": "https://okazaki-kanko.jp/feature/natsumatsuri/natsumatsuri",
+  "source": "okazaki-tourism",
+  "events": [
+   232020008
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://okazaki-kanko.jp/feature/natsumatsuri/natsumatsuri",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23202-055",
   "url": "https://okazaki-kanko.jp/feature/okamairi/eventcalendar",
   "source": "okazaki-tourism",
   "events": [
@@ -549,7 +749,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23202-041",
+  "id": "23202-056",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [

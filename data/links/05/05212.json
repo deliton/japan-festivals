@@ -30,6 +30,7 @@
   "source": "akita-fan",
   "events": [
    52120001,
+   52120002,
    52120003,
    52120004,
    52120005,
@@ -61,6 +62,21 @@
  },
  {
   "id": "05212-004",
+  "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+  "source": "akita-prefecture",
+  "events": [
+   52120040,
+   52120041,
+   52120042
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1&p=4",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-005",
   "url": "https://daisenkankou.com/matsuri.html",
   "source": "daisen-tourism",
   "events": [
@@ -92,7 +108,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-005",
+  "id": "05212-006",
+  "url": "https://daisenkankou.com/near/%E8%A7%92%E9%96%93%E5%B7%9D%E3%81%AE%E7%9B%86%E8%B8%8A%E3%82%8A",
+  "source": "daisen-tourism",
+  "events": [
+   52120002
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://daisenkankou.com/near/%E8%A7%92%E9%96%93%E5%B7%9D%E3%81%AE%E7%9B%86%E8%B8%8A%E3%82%8A",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-007",
   "url": "https://daisenkankou.com/near/%E9%95%B7%E9%87%8E%E7%A5%9E%E7%A4%BE%E7%A5%AD%E5%85%B8",
   "source": "daisen-tourism",
   "events": [
@@ -105,7 +134,88 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-006",
+  "id": "05212-008",
+  "url": "https://ja.wikipedia.org/wiki/伊豆山神社_(大仙市)",
+  "source": "wikipedia",
+  "events": [
+   52120007,
+   52120037
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊豆山神社_(大仙市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-009",
+  "url": "https://ja.wikipedia.org/wiki/古四王神社_(大仙市)",
+  "source": "wikipedia",
+  "events": [
+   52120036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/古四王神社_(大仙市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-010",
+  "url": "https://ja.wikipedia.org/wiki/唐松神社",
+  "source": "wikipedia",
+  "events": [
+   52120001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/唐松神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-011",
+  "url": "https://ja.wikipedia.org/wiki/嶽六所神社",
+  "source": "wikipedia",
+  "events": [
+   52120031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/嶽六所神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-012",
+  "url": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "source": "wikipedia",
+  "events": [
+   52120005,
+   52120038,
+   52120039
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/梵天まつり_(秋田県)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-013",
+  "url": "https://ja.wikipedia.org/wiki/水神社_(大仙市)",
+  "source": "wikipedia",
+  "events": [
+   52120003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/水神社_(大仙市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05212-014",
   "url": "https://www.city.daisen.lg.jp/archive/contents-10457",
   "source": "daisen-city",
   "events": [
@@ -118,7 +228,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-007",
+  "id": "05212-015",
   "url": "https://www.city.daisen.lg.jp/archive/contents-8036",
   "source": "daisen-city",
   "events": [
@@ -147,7 +257,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-008",
+  "id": "05212-016",
   "url": "https://www.city.daisen.lg.jp/archive/contents-9970",
   "source": "daisen-city",
   "events": [
@@ -160,7 +270,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-009",
+  "id": "05212-017",
   "url": "https://www.omagari-hanabi.com/overview/autumn",
   "source": "omagari-fireworks",
   "events": [
@@ -173,7 +283,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-010",
+  "id": "05212-018",
   "url": "https://www.omagari-hanabi.com/overview/spring",
   "source": "omagari-fireworks",
   "events": [
@@ -186,7 +296,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-011",
+  "id": "05212-019",
   "url": "https://www.omagari-hanabi.com/overview/summer",
   "source": "omagari-fireworks",
   "events": [
@@ -199,7 +309,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-012",
+  "id": "05212-020",
   "url": "https://www.pref.akita.lg.jp/pages/archive/1182",
   "source": "akita-prefecture",
   "events": [
@@ -212,7 +322,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-013",
+  "id": "05212-021",
   "url": "https://www.pref.akita.lg.jp/pages/archive/1187",
   "source": "akita-prefecture",
   "events": [
@@ -227,7 +337,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05212-014",
+  "id": "05212-022",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [

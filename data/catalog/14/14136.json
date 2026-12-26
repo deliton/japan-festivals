@@ -67,6 +67,40 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 141360005,
+   "registry": null,
+   "name_ja": "馬絹神社",
+   "name_reading": "まぎぬじんじゃ",
+   "name_en": "Maginu Shrine",
+   "kind": "shrine",
+   "municipality": "14136",
+   "address_ja": null,
+   "town_ja": "馬絹五丁目",
+   "town_en": "Maginu 5",
+   "lat": 35.583594,
+   "lon": 139.600917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28688692"
+  },
+  {
+   "id": 141360006,
+   "registry": null,
+   "name_ja": "正福寺",
+   "name_reading": null,
+   "name_en": "Shōfuku-ji Temple",
+   "kind": "temple",
+   "municipality": "14136",
+   "address_ja": null,
+   "town_ja": "土橋六丁目",
+   "town_en": "Tsuchihashi 6",
+   "lat": 35.588333,
+   "lon": 139.5725,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24875968"
   }
  ],
  "events": [
@@ -174,6 +208,11 @@
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白幡八幡大神",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -219,6 +258,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/白幡八幡大神",
      "checked_on": "2026-12-25"
     }
    ]
@@ -311,6 +355,129 @@
     {
      "source": "kawasaki-city",
      "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141360006,
+   "place": 141360005,
+   "name_ja": "馬絹神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/馬絹神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141360007,
+   "place": 141360005,
+   "name_ja": "馬絹神社 夏季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/馬絹神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141360008,
+   "place": 141360006,
+   "name_ja": "正福寺 花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/正福寺_(川崎市宮前区)",
      "checked_on": "2026-12-25"
     }
    ]

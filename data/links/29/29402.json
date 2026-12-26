@@ -1,6 +1,112 @@
 [
  {
   "id": "29402-001",
+  "url": "https://asukamura.com/sightseeing/tsunakake-sai/",
+  "source": "other",
+  "events": [
+   294020006,
+   294020015
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://asukamura.com/sightseeing/tsunakake-sai/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-002",
+  "url": "https://ja.wikipedia.org/wiki/於美阿志神社",
+  "source": "wikipedia",
+  "events": [
+   294020010,
+   294020011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/於美阿志神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-003",
+  "url": "https://ja.wikipedia.org/wiki/櫛玉命神社",
+  "source": "wikipedia",
+  "events": [
+   294020009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/櫛玉命神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-004",
+  "url": "https://ja.wikipedia.org/wiki/甘樫坐神社",
+  "source": "wikipedia",
+  "events": [
+   294020007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/甘樫坐神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-005",
+  "url": "https://ja.wikipedia.org/wiki/飛鳥光の回廊",
+  "source": "wikipedia",
+  "events": [
+   294020014
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/飛鳥光の回廊",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-006",
+  "url": "https://nara.blue/2025-8-kennai-hanabi-taikai/",
+  "source": "nara-blue",
+  "events": [
+   294020001
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-007",
+  "url": "https://nara.blue/8-15asuka-ontama-sai2026/",
+  "source": "nara-blue",
+  "events": [
+   294020012
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-008",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   294020008
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-009",
   "url": "https://nara.blue/matsuri-gyuji/",
   "source": "nara-blue",
   "events": [
@@ -13,11 +119,16 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29402-002",
+  "id": "29402-010",
   "url": "https://www.asukamura.jp/gyosei_bunkazai_dento.html",
   "source": "asuka-village",
   "events": [
-   294020002
+   294020002,
+   294020003,
+   294020004,
+   294020005,
+   294020006,
+   294020007
   ],
   "kind": "city_culture",
   "dates": "rule",
@@ -26,10 +137,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29402-003",
+  "id": "29402-011",
+  "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
+  "source": "other",
+  "events": [
+   294020008
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29402-012",
   "url": "https://www.pref.nara.lg.jp/n138/17610.html",
   "source": "nara-prefecture",
-  "events": [],
+  "events": [
+   294020006
+  ],
   "kind": "city_culture",
   "dates": "rule",
   "newest_year": 2026,
@@ -37,7 +163,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29402-004",
+  "id": "29402-013",
   "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
   "source": "nara-tourism",
   "events": [

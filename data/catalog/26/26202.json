@@ -1,6 +1,23 @@
 {
  "places": [
   {
+   "id": 262020002,
+   "registry": null,
+   "name_ja": "長雲寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字平",
+   "town_en": null,
+   "lat": 35.512422,
+   "lon": 135.380162,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 262020003,
    "registry": null,
    "name_ja": "大川神社",
@@ -273,6 +290,23 @@
    "wikidata": null
   },
   {
+   "id": 262020020,
+   "registry": null,
+   "name_ja": "田口神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字朝来中",
+   "town_en": null,
+   "lat": 35.504624,
+   "lon": 135.430102,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 262020021,
    "registry": null,
    "name_ja": "阿良須神社",
@@ -373,9 +407,130 @@
    "precision": "venue",
    "position_source": "wikidata",
    "wikidata": "Q48757412"
+  },
+  {
+   "id": 262020027,
+   "registry": null,
+   "name_ja": "舞鶴東港 前島埠頭",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": "字浜",
+   "town_en": null,
+   "lat": 35.474708,
+   "lon": 135.393147,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 262020028,
+   "registry": null,
+   "name_ja": "舞鶴赤れんがパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "26202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 262020001,
+   "place": 262020027,
+   "name_ja": "みなと舞鶴ちゃった花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/みなと舞鶴ちゃったまつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020002,
+   "place": 262020002,
+   "name_ja": "村祈祷",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 262020003,
    "place": 262020003,
@@ -477,7 +632,7 @@
    "rule": "F:5:8",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
@@ -495,6 +650,16 @@
     {
      "source": "maizuru-city",
      "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松尾寺の仏舞",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1520",
      "checked_on": "2026-12-25"
     }
    ]
@@ -701,6 +866,11 @@
      "source": "maizuru-city",
      "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/城屋の揚松明",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -782,6 +952,11 @@
     {
      "source": "maizuru-city",
      "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/吉原の万灯籠",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1024,6 +1199,53 @@
     }
    ],
    "past": [],
+   "sources": [
+    {
+     "source": "maizuru-city",
+     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020020,
+   "place": 262020020,
+   "name_ja": "田口神社 大祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:-1",
+   "every_years": 3,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-10-27",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "maizuru-city",
@@ -1455,17 +1677,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "F:5:4",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
      "month": 5,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1476,6 +1698,11 @@
     {
      "source": "other",
      "url": "http://www.maizuru-kanko.net/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/舞鶴つつじまつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1496,17 +1723,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "S:5:-1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-30",
+     "end": "2027-05-30",
      "month": 5,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1517,6 +1744,52 @@
     {
      "source": "other",
      "url": "http://www.maizuru-kanko.net/season/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/まいづる細川幽斎田辺城まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262020032,
+   "place": 262020028,
+   "name_ja": "赤れんがフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:10:2:6:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/赤れんがフェスタ_(舞鶴)",
      "checked_on": "2026-12-25"
     }
    ]

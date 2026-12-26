@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 404480004,
+   "registry": null,
+   "name_ja": "竹地区の棚田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40448",
+   "address_ja": null,
+   "town_ja": "大字宝珠山",
+   "town_en": null,
+   "lat": 33.423417,
+   "lon": 130.87836,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 404480005,
    "registry": null,
    "name_ja": "福井神社",
@@ -129,6 +146,52 @@
     {
      "source": "crossroad-fukuoka",
      "url": "https://www.crossroadfukuoka.jp/feature/october",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "asakura-tourism",
+     "url": "https://amagiasakura.net/history/culture_asakura/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 404480005,
+   "place": 404480004,
+   "name_ja": "竹地区 棚田火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "crossroad-fukuoka",
+     "url": "https://www.crossroadfukuoka.jp/event/14107",
      "checked_on": "2026-12-25"
     },
     {

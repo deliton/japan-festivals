@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11408-002",
@@ -21,10 +21,49 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11408-003",
+  "url": "https://ja.wikipedia.org/wiki/出雲乃伊波比神社_(寄居町)",
+  "source": "wikipedia",
+  "events": [
+   114080008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/出雲乃伊波比神社_(寄居町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11408-004",
+  "url": "https://ja.wikipedia.org/wiki/寄居玉淀水天宮祭",
+  "source": "wikipedia",
+  "events": [
+   114080002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/寄居玉淀水天宮祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11408-005",
+  "url": "https://ja.wikipedia.org/wiki/小被神社",
+  "source": "wikipedia",
+  "events": [
+   114080007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/小被神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11408-006",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [],
@@ -32,10 +71,10 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11408-004",
+  "id": "11408-007",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -43,10 +82,10 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11408-005",
+  "id": "11408-008",
   "url": "https://yorii-kanko.jp/akimaturi.html",
   "source": "yorii-tourism",
   "events": [
@@ -59,7 +98,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11408-006",
+  "id": "11408-009",
   "url": "https://yorii-kanko.jp/natumaturi.html",
   "source": "yorii-tourism",
   "events": [
@@ -72,7 +111,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11408-007",
+  "id": "11408-010",
   "url": "https://yorii-kanko.jp/tamayodo.html",
   "source": "yorii-tourism",
   "events": [
@@ -82,10 +121,10 @@
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://yorii-kanko.jp/tamayodo.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11408-008",
+  "id": "11408-011",
   "url": "https://yorii-kanko.jp/topics.html",
   "source": "yorii-tourism",
   "events": [
@@ -98,6 +137,6 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://yorii-kanko.jp/topics.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

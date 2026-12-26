@@ -1,9 +1,49 @@
 [
  {
   "id": "13363-001",
+  "url": "https://ja.wikipedia.org/wiki/十三社神社",
+  "source": "wikipedia",
+  "events": [
+   133630002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/十三社神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13363-002",
+  "url": "https://ja.wikipedia.org/wiki/泊神社_(新島村)",
+  "source": "wikipedia",
+  "events": [
+   133630003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/泊神社_(新島村)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13363-003",
+  "url": "https://online.bunka.go.jp/heritages/detail/161491",
+  "source": "other",
+  "events": [
+   133630001
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2005,
+  "index": "https://online.bunka.go.jp/heritages/detail/161491",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13363-004",
   "url": "https://www.tokyo-islands.com/calendar/",
   "source": "tokyo-islands",
   "events": [
+   133630001,
    133630002
   ],
   "kind": "tourism_association",

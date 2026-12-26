@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11327-002",
@@ -32,7 +32,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11327-004",
@@ -48,13 +48,14 @@
    113270009,
    113270010,
    113270011,
-   113270012
+   113270012,
+   113270013
   ],
   "kind": "tourism_association",
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://ogose-kanko.jp/event/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11327-005",
@@ -70,6 +71,19 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://ogose-kanko.jp/festival_feature/",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11327-006",
+  "url": "https://www.town.ogose.saitama.jp/kamei/somu/jichishinko/gyomuannai/chocho/chochoshitsukara/tyoutyoushitsu_1/3064.html",
+  "source": "ogose-town",
+  "events": [
+   113270013
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

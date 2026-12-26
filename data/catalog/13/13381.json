@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "13381",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "神着",
+   "town_en": "Kamitsuki",
+   "lat": 34.108294,
+   "lon": 139.540764,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -33,9 +33,89 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q131925937"
+  },
+  {
+   "id": 133810004,
+   "registry": null,
+   "name_ja": "御笏神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13381",
+   "address_ja": null,
+   "town_ja": "神着",
+   "town_en": "Kamitsuki",
+   "lat": 34.108294,
+   "lon": 139.540764,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133810005,
+   "registry": null,
+   "name_ja": "富賀神社",
+   "name_reading": "とがじんじゃ",
+   "name_en": "Toga Shrine",
+   "kind": "shrine",
+   "municipality": "13381",
+   "address_ja": null,
+   "town_ja": "阿古",
+   "town_en": "Ako",
+   "lat": 34.055709,
+   "lon": 139.484769,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17229311"
   }
  ],
  "events": [
+  {
+   "id": 133810001,
+   "place": 133810004,
+   "name_ja": "牛頭天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokyo-islands",
+     "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御笏神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
   {
    "id": 133810002,
    "place": 133810002,
@@ -52,17 +132,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "F:10:10",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
      "month": 10,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -73,6 +153,11 @@
     {
      "source": "tokyo-islands",
      "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御笏神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -92,18 +177,18 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "regional",
-   "motif": "general",
-   "rule": "M:1",
+   "motif": "kagura",
+   "rule": "F:1:8",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
      "month": 1,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -114,6 +199,52 @@
     {
      "source": "tokyo-islands",
      "url": "https://www.tokyo-islands.com/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御祭神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133810004,
+   "place": 133810005,
+   "name_ja": "富賀神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-04",
+     "end": "2027-08-04",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/富賀神社",
      "checked_on": "2026-12-25"
     }
    ]

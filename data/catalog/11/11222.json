@@ -50,9 +50,197 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112220006,
+   "registry": null,
+   "name_ja": "香取神社",
+   "name_reading": "かとりじんじゃ",
+   "name_en": "Katori Shrine",
+   "kind": "shrine",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": "大字下間久里",
+   "town_en": null,
+   "lat": 35.927795,
+   "lon": 139.781265,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134886841"
+  },
+  {
+   "id": 112220007,
+   "registry": null,
+   "name_ja": "川柳地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112220008,
+   "registry": null,
+   "name_ja": "北越谷地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112220009,
+   "registry": null,
+   "name_ja": "千間台西地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112220010,
+   "registry": null,
+   "name_ja": "荻島地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112220011,
+   "registry": null,
+   "name_ja": "大相模地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112220012,
+   "registry": null,
+   "name_ja": "大沢香取神社",
+   "name_reading": "おおさわ かとりじんじゃ",
+   "name_en": "Ōsawa Katori Shrine",
+   "kind": "shrine",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": "大沢三丁目",
+   "town_en": "Osawa 3",
+   "lat": 35.90164,
+   "lon": 139.78233,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929462"
+  },
+  {
+   "id": 112220013,
+   "registry": null,
+   "name_ja": "久伊豆神社",
+   "name_reading": "ひさいずじんじゃ",
+   "name_en": "Hisaizu Shrine",
+   "kind": "shrine",
+   "municipality": "11222",
+   "address_ja": null,
+   "town_ja": "越ヶ谷",
+   "town_en": "Koshigaya",
+   "lat": 35.901778,
+   "lon": 139.7905,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17229932"
   }
  ],
  "events": [
+  {
+   "id": 112220001,
+   "place": 112220006,
+   "name_ja": "下間久里の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-20",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112220002,
    "place": 112220002,
@@ -82,7 +270,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -96,12 +284,106 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "koshigaya-city",
      "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220003,
+   "place": 112220007,
+   "name_ja": "川柳地区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen8gatu.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220004,
+   "place": 112220008,
+   "name_ja": "北越谷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-02",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen8gatu.html",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -121,20 +403,30 @@
    "category": "fireworks",
    "scale": "regional",
    "motif": "fireworks",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -142,18 +434,28 @@
      "year": 2025,
      "day": "2025-07-26",
      "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-25",
+     "state": "held"
     }
    ],
    "sources": [
     {
      "source": "koshigaya-city",
      "url": "https://www.city.koshigaya.saitama.jp/citypromotion/oshiete/kanko/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "koshigaya-city",
      "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r8nendo/reiwa8nen7gatu.html",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -186,7 +488,7 @@
      "state": "uncertain",
      "alternative_start": "2027-08-21",
      "alternative_end": "2027-08-22",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [
@@ -200,17 +502,326 @@
     {
      "source": "koshigaya-city",
      "url": "https://www.city.koshigaya.saitama.jp/citypromotion/oshiete/kanko/event.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "koshigaya-city",
      "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen8gatu.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "koshigaya-city",
      "url": "https://www.city.koshigaya.saitama.jp/kosodate-net/q-waie/docs/q-waieosusumekiji20240701.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/南越谷阿波踊り",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220008,
+   "place": 112220009,
+   "name_ja": "千間台西夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-20",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220009,
+   "place": 112220010,
+   "name_ja": "荻島地区盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-26",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-18",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r8nendo/reiwa8nen7gatu.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220010,
+   "place": 112220011,
+   "name_ja": "大相模まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-27",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-07-26",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "koshigaya-city",
+     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r8nendo/reiwa8nen7gatu.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220011,
+   "place": 112220012,
+   "name_ja": "大沢香取神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/香取神社_(越谷市大沢)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220012,
+   "place": 112220012,
+   "name_ja": "大沢香取神社 八坂神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八坂神社例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/香取神社_(越谷市大沢)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112220013,
+   "place": 112220013,
+   "name_ja": "越谷久伊豆神社 藤祭太々神楽講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/久伊豆神社_(越谷市)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

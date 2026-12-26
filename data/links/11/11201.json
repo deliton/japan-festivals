@@ -1,6 +1,73 @@
 [
  {
   "id": "11201-001",
+  "url": "https://ja.wikipedia.org/wiki/妙善寺_(川越市)",
+  "source": "wikipedia",
+  "events": [
+   112010038
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/妙善寺_(川越市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11201-002",
+  "url": "https://ja.wikipedia.org/wiki/川越氷川祭",
+  "source": "wikipedia",
+  "events": [
+   112010032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/川越氷川祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11201-003",
+  "url": "https://ja.wikipedia.org/wiki/川越百万灯夏祭り",
+  "source": "wikipedia",
+  "events": [
+   112010033,
+   112010034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/川越百万灯夏祭り",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11201-004",
+  "url": "https://ja.wikipedia.org/wiki/氷川神社_(川越市)",
+  "source": "wikipedia",
+  "events": [
+   112010037
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/氷川神社_(川越市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11201-005",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(川越市)",
+  "source": "wikipedia",
+  "events": [
+   112010035,
+   112010036
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(川越市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11201-006",
   "url": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
   "source": "kawagoe-city",
   "events": [
@@ -34,16 +101,17 @@
    112010029,
    112010030,
    112010032,
-   112010033
+   112010033,
+   112010034
   ],
   "kind": "city_events",
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.city.kawagoe.saitama.jp/kanko/k-other/1011650.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11201-002",
+  "id": "11201-007",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -60,10 +128,10 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11201-003",
+  "id": "11201-008",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -71,6 +139,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

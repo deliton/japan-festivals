@@ -16,6 +16,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 113810004,
+   "registry": null,
+   "name_ja": "堂前山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11381",
+   "address_ja": null,
+   "town_ja": "大字猪俣",
+   "town_en": null,
+   "lat": 36.152135,
+   "lon": 139.185065,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 113810005,
+   "registry": null,
+   "name_ja": "河輪神社",
+   "name_reading": "かわわじんじゃ",
+   "name_en": "Kawawa Shrine (Misato town, Saitama)",
+   "kind": "shrine",
+   "municipality": "11381",
+   "address_ja": null,
+   "town_ja": "大字阿那志",
+   "town_en": null,
+   "lat": 36.196333,
+   "lon": 139.183561,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q69344711"
+  },
+  {
+   "id": 113810006,
+   "registry": null,
+   "name_ja": "みか神社",
+   "name_reading": "みかじんじゃ",
+   "name_en": "Mika Shrine (Misato town, Saitama)",
+   "kind": "shrine",
+   "municipality": "11381",
+   "address_ja": null,
+   "town_ja": "大字広木",
+   "town_en": null,
+   "lat": 36.176117,
+   "lon": 139.157114,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q68537489"
   }
  ],
  "events": [
@@ -48,7 +99,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -56,7 +107,176 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113810002,
+   "place": 113810004,
+   "name_ja": "猪俣の百八燈",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/猪俣百八燈",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113810004,
+   "place": 113810005,
+   "name_ja": "河輪神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/河輪神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113810005,
+   "place": 113810006,
+   "name_ja": "みか神社 春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:13:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/みか神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 113810006,
+   "place": 113810006,
+   "name_ja": "みか神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/みか神社",
+     "checked_on": "2026-12-26"
     }
    ]
   }

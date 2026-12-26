@@ -118,6 +118,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 112100008,
+   "registry": null,
+   "name_ja": "總願寺",
+   "name_reading": "そうがんじ",
+   "name_en": "Sōgan-ji Temple",
+   "kind": "temple",
+   "municipality": "11210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.135667,
+   "lon": 139.585389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11608175"
+  },
+  {
+   "id": 112100010,
+   "registry": null,
+   "name_ja": "利根川河川敷緑地公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112100011,
+   "registry": null,
+   "name_ja": "玉敷神社",
+   "name_reading": "たましきじんじゃ",
+   "name_en": "Tamashiki Shrine",
+   "kind": "shrine",
+   "municipality": "11210",
+   "address_ja": null,
+   "town_ja": "騎西",
+   "town_en": "Kisai",
+   "lat": 36.107361,
+   "lon": 139.569667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11572627"
+  },
+  {
+   "id": 112100012,
+   "registry": null,
+   "name_ja": "千方神社",
+   "name_reading": "ちかたじんじゃ",
+   "name_en": "Chikata Shrine (Kazo)",
+   "kind": "shrine",
+   "municipality": "11210",
+   "address_ja": null,
+   "town_ja": "中央二丁目",
+   "town_en": "Chuo 2",
+   "lat": 36.124194,
+   "lon": 139.598194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17213329"
   }
  ],
  "events": [
@@ -150,7 +218,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -158,7 +226,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -178,20 +246,20 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:7",
+   "rule": "F:7:15:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -199,7 +267,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/玉敷神社",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -219,20 +292,20 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "kagura",
-   "rule": null,
+   "rule": "F:12:1:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-12-01",
+     "end": "2027-12-01",
+     "month": 12,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -240,7 +313,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/玉敷神社",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -273,7 +351,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -283,7 +361,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -291,12 +369,12 @@
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/36824.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kazo-city",
      "url": "http://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34722.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -329,7 +407,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -339,7 +417,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -347,12 +425,12 @@
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/36824.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34730.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -385,7 +463,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -395,7 +473,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -403,12 +481,12 @@
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/36824.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34740.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -441,7 +519,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -451,7 +529,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -459,12 +537,12 @@
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/36824.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/34733.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -497,7 +575,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -507,7 +585,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -515,12 +593,233 @@
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/36824.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "kazo-city",
      "url": "https://www.city.kazo.lg.jp/kanko_sports/kanko/1/event_789/36850.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112100009,
+   "place": 112100008,
+   "name_ja": "不動ヶ岡不動尊 節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kazo-city",
+     "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/event/15525.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/總願寺",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112100010,
+   "place": 112100010,
+   "name_ja": "加須市民平和祭（ジャンボこいのぼり遊泳）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://kazo-kankou.jp/?page_id=271",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-05-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "chocotabi-saitama",
+     "url": "https://chocotabi-saitama.jp/event/24327/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://kazo-kankou.jp/?page_id=271",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112100011,
+   "place": 112100011,
+   "name_ja": "玉敷神社神楽 春季大祭・藤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神楽 春季大祭・藤まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/玉敷神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112100012,
+   "place": 112100011,
+   "name_ja": "玉敷神社神楽 初春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神楽 初春祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:2:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-01",
+     "end": "2027-02-01",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/玉敷神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112100014,
+   "place": 112100012,
+   "name_ja": "千方神社 節分祭追儺式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭追儺式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/千方神社_(加須市中央)",
+     "checked_on": "2026-12-26"
     }
    ]
   }

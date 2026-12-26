@@ -1,9 +1,36 @@
 [
  {
   "id": "33461-001",
-  "url": "https://takahashiryuiki.com/feature/%E9%AB%98%E6%A2%81%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD",
+  "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
   "source": "takahashi-river-basin",
   "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33461-002",
+  "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/6/",
+  "source": "takahashi-river-basin",
+  "events": [
+   334610002,
+   334610013
+  ],
+  "kind": "listing",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33461-003",
+  "url": "https://takahashiryuiki.com/feature/%E9%AB%98%E6%A2%81%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD",
+  "source": "takahashi-river-basin",
+  "events": [
+   334610013
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": null,
@@ -11,7 +38,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-002",
+  "id": "33461-004",
   "url": "https://www.okayama-jinjacho.or.jp/life/event/",
   "source": "okayama-jinjacho",
   "events": [
@@ -30,7 +57,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-003",
+  "id": "33461-005",
+  "url": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.okayama-kanko.jp/event/index_1_1____0____.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33461-006",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__91__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -41,10 +79,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-004",
+  "id": "33461-007",
   "url": "https://www.okayama-kanko.jp/event/index_1_2__92.html",
   "source": "okayama-tourism",
-  "events": [],
+  "events": [
+   334610002
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2027,
@@ -52,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-005",
+  "id": "33461-008",
   "url": "https://www.okayama-kanko.jp/event/index_2_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [
@@ -65,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-006",
+  "id": "33461-009",
   "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -76,7 +116,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-007",
+  "id": "33461-010",
   "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
   "source": "okayama-tourism",
   "events": [],
@@ -87,7 +127,33 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-008",
+  "id": "33461-011",
+  "url": "https://www.okayama-kanko.jp/event/index_8_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   334610015
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33461-012",
+  "url": "https://www.okayama-kanko.jp/event/index_9_1____0____.html",
+  "source": "okayama-tourism",
+  "events": [
+   334610002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "33461-013",
   "url": "https://www.okayama-kanko.jp/feature/hanabi/top",
   "source": "okayama-tourism",
   "events": [
@@ -100,7 +166,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-009",
+  "id": "33461-014",
   "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html",
   "source": "okayama-prefecture",
   "events": [],
@@ -111,7 +177,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "33461-010",
+  "id": "33461-015",
   "url": "https://www.yakage-kanko.net/event/",
   "source": "yakage-tourism",
   "events": [

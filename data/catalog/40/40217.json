@@ -1087,6 +1087,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 402170066,
+   "registry": null,
+   "name_ja": "諸田のお宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": "大字諸田",
+   "town_en": null,
+   "lat": 33.469461,
+   "lon": 130.539469,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 402170067,
+   "registry": null,
+   "name_ja": "諸田のお観音様",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": "大字諸田",
+   "town_en": null,
+   "lat": 33.469461,
+   "lon": 130.539469,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 402170068,
+   "registry": null,
+   "name_ja": "針摺公民館駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402170069,
+   "registry": null,
+   "name_ja": "みどり公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402170070,
+   "registry": null,
+   "name_ja": "上阿志岐西公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402170071,
+   "registry": null,
+   "name_ja": "光が丘公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402170072,
+   "registry": null,
+   "name_ja": "隈公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 402170073,
+   "registry": null,
+   "name_ja": "筑紫神社",
+   "name_reading": "ちくしじんじゃ",
+   "name_en": "Chikushi Shrine",
+   "kind": "shrine",
+   "municipality": "40217",
+   "address_ja": null,
+   "town_ja": "大字原田",
+   "town_en": null,
+   "lat": 33.448482,
+   "lon": 130.526273,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1152,10 +1288,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1169,10 +1305,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1188,6 +1324,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1208,10 +1349,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1225,12 +1366,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -1244,6 +1385,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1267,7 +1413,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1301,6 +1447,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1323,7 +1474,7 @@
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1357,6 +1508,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1376,10 +1532,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1393,10 +1549,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1412,6 +1568,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1432,10 +1593,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1449,12 +1610,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -1468,6 +1629,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1488,10 +1654,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "SAT:11:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1505,10 +1671,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1524,6 +1690,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1547,7 +1718,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1581,6 +1752,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1600,10 +1776,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1617,12 +1793,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -1636,6 +1812,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1656,10 +1837,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -1675,7 +1856,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 11,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -1692,6 +1873,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1712,10 +1898,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1729,10 +1915,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1748,6 +1934,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1768,10 +1959,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1785,10 +1976,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1804,6 +1995,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1824,10 +2020,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1841,10 +2037,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1860,6 +2056,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1880,16 +2081,77 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
      "start": "2026-08-01",
      "end": "2026-08-01",
      "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170016,
+   "place": 402170016,
+   "name_ja": "鳥居地区 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
@@ -1917,61 +2179,10 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 402170016,
-   "place": 402170016,
-   "name_ja": "鳥居地区 秋祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "M:10",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2026,
-     "start": "2026-10-10",
-     "end": "2026-10-10",
-     "month": 10,
-     "state": "confirmed",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    },
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 10,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
-     "checked_on": "2026-12-25"
     },
     {
      "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2048,10 +2259,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2065,10 +2276,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2084,6 +2295,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2104,10 +2320,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "SAT:8:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2121,10 +2337,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2140,6 +2356,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2160,10 +2381,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:11",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2179,7 +2400,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 11,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -2196,6 +2417,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2216,10 +2442,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "S:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2233,10 +2459,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2252,6 +2478,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2272,10 +2503,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "tanabata",
-   "rule": null,
+   "rule": "F:8:2:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2289,10 +2520,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-02",
+     "end": "2027-08-02",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2308,6 +2539,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2328,10 +2564,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2345,12 +2581,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -2364,6 +2600,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2387,7 +2628,7 @@
    "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2421,6 +2662,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2440,10 +2686,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2457,12 +2703,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -2476,6 +2722,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2499,7 +2750,7 @@
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2533,6 +2784,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2552,10 +2808,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2569,10 +2825,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2588,6 +2844,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2608,10 +2869,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2625,10 +2886,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2644,6 +2905,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2667,7 +2933,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2701,6 +2967,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2720,10 +2991,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2737,12 +3008,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -2756,6 +3027,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2776,10 +3052,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2795,7 +3071,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 10,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -2812,6 +3088,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2832,10 +3113,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2849,10 +3130,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2868,6 +3149,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2888,10 +3174,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:9",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -2907,7 +3193,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 9,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -2924,6 +3210,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2944,10 +3235,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2961,10 +3252,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2980,6 +3271,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3000,71 +3296,15 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
      "start": "2026-08-08",
      "end": "2026-08-08",
-     "month": 8,
-     "state": "confirmed",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    },
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 402170036,
-   "place": 402170035,
-   "name_ja": "立明寺地区 夏祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "summer_night",
-   "rule": null,
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2026,
-     "start": "2026-08-01",
-     "end": "2026-08-01",
      "month": 8,
      "state": "confirmed",
      "alternative_start": null,
@@ -3092,6 +3332,72 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170036,
+   "place": 402170035,
+   "name_ja": "立明寺地区 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3115,7 +3421,7 @@
    "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -3149,6 +3455,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -3168,10 +3479,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "S:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3185,10 +3496,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3204,6 +3515,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3224,10 +3540,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "S:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3241,10 +3557,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3260,6 +3576,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3280,10 +3601,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3297,10 +3618,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3316,6 +3637,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3339,7 +3665,7 @@
    "rule": "M:8",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -3373,6 +3699,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -3392,10 +3723,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -3409,12 +3740,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -3428,6 +3759,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3448,10 +3784,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3465,10 +3801,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3484,6 +3820,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3504,10 +3845,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -3521,12 +3862,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
      "month": 10,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-10-31",
+     "alternative_end": "2027-10-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -3540,6 +3881,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3560,10 +3906,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "SAT:10:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3577,10 +3923,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3596,6 +3942,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3616,10 +3967,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -3633,12 +3984,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -3652,6 +4003,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3672,10 +4028,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "S:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3689,10 +4045,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3708,6 +4064,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3728,10 +4089,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "S:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3745,10 +4106,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3764,6 +4125,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3787,7 +4153,7 @@
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -3821,6 +4187,11 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -3840,10 +4211,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3857,10 +4228,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3876,6 +4247,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3896,10 +4272,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3913,10 +4289,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3932,6 +4308,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3952,10 +4333,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": "SAT:8:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -3969,10 +4350,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3988,6 +4369,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4008,10 +4394,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -4025,12 +4411,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -4044,6 +4430,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4064,10 +4455,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -4081,10 +4472,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4100,6 +4491,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4120,10 +4516,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -4137,12 +4533,12 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -4156,6 +4552,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4232,10 +4633,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -4251,7 +4652,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 10,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -4268,6 +4669,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4288,10 +4694,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "S:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -4305,10 +4711,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4324,6 +4730,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4344,10 +4755,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -4361,10 +4772,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4380,6 +4791,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4400,10 +4816,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
@@ -4419,7 +4835,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 10,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -4436,6 +4852,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4456,10 +4877,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
+   "rule": "SAT:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -4473,10 +4894,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4492,6 +4913,11 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -4512,127 +4938,15 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:8",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2026,
      "start": "2026-08-22",
      "end": "2026-08-22",
-     "month": 8,
-     "state": "confirmed",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    },
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 402170063,
-   "place": 402170062,
-   "name_ja": "美しが丘北地区 秋祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "M:9",
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2026,
-     "start": "2026-09-26",
-     "end": "2026-09-26",
-     "month": 9,
-     "state": "confirmed",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    },
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 9,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
-     "checked_on": "2026-12-25"
-    },
-    {
-     "source": "chikushino-city",
-     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 402170064,
-   "place": 402170063,
-   "name_ja": "美しが丘南地区 夏祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "community",
-   "scale": "neighbourhood",
-   "motif": "summer_night",
-   "rule": null,
-   "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
-   "occurrences": [
-    {
-     "year": 2026,
-     "start": "2026-08-02",
-     "end": "2026-08-02",
      "month": 8,
      "state": "confirmed",
      "alternative_start": null,
@@ -4661,6 +4975,133 @@
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170063,
+   "place": 402170062,
+   "name_ja": "美しが丘北地区 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170064,
+   "place": 402170063,
+   "name_ja": "美しが丘南地区 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -4680,10 +5121,10 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:10",
+   "rule": "S:10:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -4697,10 +5138,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
      "month": 10,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4716,6 +5157,461 @@
     {
      "source": "chikushino-city",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170066,
+   "place": 402170066,
+   "name_ja": "諸田 お宮およど祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-04",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-03",
+     "end": "2027-07-03",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170067,
+   "place": 402170067,
+   "name_ja": "諸田 お観音様夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/36/21945.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33918.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170069,
+   "place": 402170068,
+   "name_ja": "針摺地区 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170070,
+   "place": 402170069,
+   "name_ja": "若葉中原地区 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170071,
+   "place": 402170070,
+   "name_ja": "上阿志岐西地区 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170072,
+   "place": 402170071,
+   "name_ja": "光が丘地区 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170073,
+   "place": 402170072,
+   "name_ja": "隈地区 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chikushino-city",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/29433.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170074,
+   "place": 402170073,
+   "name_ja": "筑紫神社 粥卜祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "粥卜祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E7%B4%AB%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170075,
+   "place": 402170073,
+   "name_ja": "筑紫神社 およど（夏祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "およど（夏祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E7%B4%AB%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 402170076,
+   "place": 402170073,
+   "name_ja": "筑紫神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E7%B4%AB%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

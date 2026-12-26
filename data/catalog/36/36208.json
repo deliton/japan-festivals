@@ -43,12 +43,12 @@
    "kind": "temple",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "池田町州津",
+   "town_en": "Ikedacho Shuzu",
+   "lat": 34.042694,
+   "lon": 133.84447,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -60,12 +60,12 @@
    "kind": "venue",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "山城町大川持",
+   "town_en": "Yamashirocho Okawamochi",
+   "lat": 33.964185,
+   "lon": 133.7522,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -94,12 +94,12 @@
    "kind": "venue",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "山城町上名",
+   "town_en": "Yamashirocho Kamimyo",
+   "lat": 33.871502,
+   "lon": 133.7514,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -128,12 +128,12 @@
    "kind": "venue",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "西祖谷山村後山",
+   "town_en": "Nishiiyayamamura Ushiroyama",
+   "lat": 33.889522,
+   "lon": 133.789596,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -145,12 +145,12 @@
    "kind": "temple",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "西祖谷山村徳善",
+   "town_en": "Nishiiyayamamura Tokuzen",
+   "lat": 33.882199,
+   "lon": 133.771646,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -162,12 +162,12 @@
    "kind": "venue",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "東祖谷菅生",
+   "town_en": "Higashiiya Sugeoi",
+   "lat": 33.87218,
+   "lon": 134.005909,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -213,12 +213,12 @@
    "kind": "venue",
    "municipality": "36208",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "山城町尾又",
+   "town_en": "Yamashirocho Omata",
+   "lat": 33.927254,
+   "lon": 133.695348,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -307,6 +307,23 @@
    "wikidata": null
   },
   {
+   "id": 362080019,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": "てんまんじんじゃ",
+   "name_en": "Tenman Shrine",
+   "kind": "shrine",
+   "municipality": "36208",
+   "address_ja": null,
+   "town_ja": "西祖谷山村善徳",
+   "town_en": "Nishiiyayamamura Zentoku",
+   "lat": 33.89333,
+   "lon": 133.83444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496685"
+  },
+  {
    "id": 362080020,
    "registry": null,
    "name_ja": "信正阿弥陀堂",
@@ -373,6 +390,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 362080025,
+   "registry": null,
+   "name_ja": "三好市三野体育館・グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36208",
+   "address_ja": null,
+   "town_ja": "三野町芝生",
+   "town_en": "Minocho Shibo",
+   "lat": 34.04597,
+   "lon": 133.969154,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 362080026,
+   "registry": null,
+   "name_ja": "賢見神社",
+   "name_reading": "けんみじんじゃ",
+   "name_en": "Kenmi Shrine",
+   "kind": "shrine",
+   "municipality": "36208",
+   "address_ja": null,
+   "town_ja": "山城町寺野",
+   "town_en": "Yamashirocho Terano",
+   "lat": 33.971171,
+   "lon": 133.747953,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758279"
   }
  ],
  "events": [
@@ -511,11 +562,6 @@
      "source": "nishi-awa",
      "url": "https://nishi-awa.jp/contents/3922/",
      "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishi-awa",
-     "url": "https://nishi-awa.jp/contents/?category1=event",
-     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -535,17 +581,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "WD:11:3:6:-1:-1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-20",
+     "end": "2027-11-20",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -561,6 +607,11 @@
     {
      "source": "nishi-awa",
      "url": "https://nishi-awa.jp/contents/3857/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://miyoshi-tourism.jp/news/24845/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -653,17 +704,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "S:11:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -674,6 +725,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1830",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://miyoshi-tourism.jp/news/24845/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -803,6 +859,11 @@
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/62610",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3717/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -822,17 +883,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "F:10:1:31",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-10-01",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -870,7 +931,7 @@
    "motif": "bon_dance",
    "rule": "F:8:14:3",
    "every_years": 1,
-   "basis": "two_sources",
+   "basis": "past_dates",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -884,7 +945,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "awa-navi",
@@ -897,8 +964,8 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "nishi-awa",
-     "url": "https://nishi-awa.jp/contents/?category1=event",
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00028929/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -960,7 +1027,7 @@
    "category": "community",
    "scale": "regional",
    "motif": "fire",
-   "rule": null,
+   "rule": "M:3",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
@@ -969,7 +1036,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": null,
+     "month": 3,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -1252,6 +1319,68 @@
    ]
   },
   {
+   "id": 362080020,
+   "place": 362080019,
+   "name_ja": "西祖谷の神代踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-07",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00033756/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/西祖谷の神代踊",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3692/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 362080021,
    "place": 362080020,
    "name_ja": "山城の鉦踊 信正",
@@ -1381,11 +1510,6 @@
      "source": "nishi-awa",
      "url": "https://nishi-awa.jp/contents/3922/",
      "checked_on": "2026-12-25"
-    },
-    {
-     "source": "nishi-awa",
-     "url": "https://nishi-awa.jp/contents/?category1=event",
-     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1431,6 +1555,57 @@
     {
      "source": "nishi-awa",
      "url": "https://nishi-awa.jp/contents/?category1=event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362080025,
+   "place": 362080025,
+   "name_ja": "戦国天下人 三好長慶 武者行列まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3771/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/?category1=event",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://miyoshi-tourism.jp/news/24516/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1523,6 +1698,129 @@
     {
      "source": "tsurugi-town",
      "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/3399.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362080028,
+   "place": 362080026,
+   "name_ja": "賢見神社 春祭・紫灯護摩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭・紫灯護摩",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:4:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-16",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/賢見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362080029,
+   "place": 362080026,
+   "name_ja": "賢見神社 夏祭・紫灯護摩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭・紫灯護摩",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:7:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/賢見神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362080030,
+   "place": 362080026,
+   "name_ja": "賢見神社 秋の大祭・紫灯護摩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭・紫灯護摩",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:10:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/賢見神社",
      "checked_on": "2026-12-25"
     }
    ]

@@ -186,6 +186,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232310012,
+   "registry": null,
+   "name_ja": "崋山神社",
+   "name_reading": "かざんじんじゃ",
+   "name_en": "Kazan Shrine",
+   "kind": "shrine",
+   "municipality": "23231",
+   "address_ja": null,
+   "town_ja": "田原町",
+   "town_en": "Taharacho",
+   "lat": 34.67355,
+   "lon": 137.268064,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11477107"
+  },
+  {
+   "id": 232310013,
+   "registry": null,
+   "name_ja": "潮音寺",
+   "name_reading": null,
+   "name_en": "Choon-ji Temple",
+   "kind": "temple",
+   "municipality": "23231",
+   "address_ja": null,
+   "town_ja": "福江町",
+   "town_en": "Fukuecho",
+   "lat": 34.626889,
+   "lon": 137.099333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q44353155"
+  },
+  {
+   "id": 232310014,
+   "registry": null,
+   "name_ja": "宝海天神社",
+   "name_reading": "ほうみてんじんしゃ",
+   "name_en": "Hōmi Tenjinsha",
+   "kind": "shrine",
+   "municipality": "23231",
+   "address_ja": null,
+   "town_ja": "保美町",
+   "town_en": "Hobicho",
+   "lat": 34.623938,
+   "lon": 137.096377,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q44393958"
   }
  ],
  "events": [
@@ -205,16 +256,16 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "danjiri",
-   "rule": "M:10",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 10,
+     "month": null,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -236,6 +287,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/1592/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.taharakankou.gr.jp/event/detail.php?event_id=44",
      "checked_on": "2026-12-25"
     }
    ]
@@ -742,6 +798,211 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-03-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232310013,
+   "place": 232310012,
+   "name_ja": "崋山神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/崋山神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232310014,
+   "place": 232310013,
+   "name_ja": "潮音寺 杜国まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "杜国まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/潮音寺_(田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232310015,
+   "place": 232310013,
+   "name_ja": "潮音寺 観音まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観音まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/潮音寺_(田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232310016,
+   "place": 232310013,
+   "name_ja": "潮音寺 秋葉三尺坊大権現火まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋葉三尺坊大権現火まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:11:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-16",
+     "end": "2027-11-16",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/潮音寺_(田原市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232310017,
+   "place": 232310014,
+   "name_ja": "宝海天神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宝海天神社",
      "checked_on": "2026-12-25"
     }
    ]

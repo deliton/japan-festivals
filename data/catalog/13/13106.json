@@ -30,7 +30,7 @@
    "town_en": null,
    "lat": 35.715139,
    "lon": 139.802861,
-   "precision": "venue",
+   "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q6630114"
   },
@@ -77,12 +77,12 @@
    "kind": "shrine",
    "municipality": "13106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "上野公園",
+   "town_en": "Uenokoen",
+   "lat": 35.715329,
+   "lon": 139.773549,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -375,6 +375,23 @@
    "wikidata": null
   },
   {
+   "id": 131060025,
+   "registry": null,
+   "name_ja": "不忍池辯天堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "上野公園",
+   "town_en": "Uenokoen",
+   "lat": 35.715329,
+   "lon": 139.773549,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 131060026,
    "registry": null,
    "name_ja": "浅草橋",
@@ -390,6 +407,108 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131060027,
+   "registry": null,
+   "name_ja": "馬道通り・雷門通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131060028,
+   "registry": null,
+   "name_ja": "入谷鬼子母神（真源寺）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131060029,
+   "registry": null,
+   "name_ja": "浅草寺本堂裏広場「暫」銅像前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "浅草二丁目",
+   "town_en": "Asakusa 2",
+   "lat": 35.714944,
+   "lon": 139.795462,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060030,
+   "registry": null,
+   "name_ja": "隅田公園 特設馬場",
+   "name_reading": null,
+   "name_en": "Sumida Park",
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "花川戸一丁目",
+   "town_en": "Hanakawado 1",
+   "lat": 35.715139,
+   "lon": 139.802861,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q6630114"
+  },
+  {
+   "id": 131060031,
+   "registry": null,
+   "name_ja": "第六天榊神社",
+   "name_reading": "だいろくてんさかきじんじゃ",
+   "name_en": "Dairokuten Sakaki Shrine",
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "蔵前一丁目",
+   "town_en": "Kuramae 1",
+   "lat": 35.700231,
+   "lon": 139.789272,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11602398"
+  },
+  {
+   "id": 131060032,
+   "registry": null,
+   "name_ja": "浅草富士浅間神社",
+   "name_reading": null,
+   "name_en": "Asakusa Fuji Sengen Shrine",
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.719278,
+   "lon": 139.798306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117411837"
   }
  ],
  "events": [
@@ -430,6 +549,52 @@
     {
      "source": "taito-city",
      "url": "https://t-navi.city.taito.lg.jp/event/1428",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060002,
+   "place": 131060002,
+   "name_ja": "隅田公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/1402",
      "checked_on": "2026-12-25"
     },
     {
@@ -705,6 +870,118 @@
    ]
   },
   {
+   "id": 131060008,
+   "place": 131060027,
+   "name_ja": "浅草サンバカーニバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/1408",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浅草サンバカーニバル",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060009,
+   "place": 131060028,
+   "name_ja": "入谷朝顔まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:7:6:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-06",
+     "end": "2027-07-08",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/1437",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/入谷朝顔まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131060010,
    "place": 131060001,
    "name_ja": "浅草寺 節分会",
@@ -875,21 +1152,26 @@
    "motif": "fireworks",
    "rule": "SAT:7:-1",
    "every_years": 1,
-   "basis": "shrine",
-   "stability": "matched_recent_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-07-31",
      "end": "2027-07-31",
      "month": 7,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-24",
+     "alternative_end": "2027-07-24",
      "checked_on": "2026-12-25"
     }
    ],
    "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-26",
+     "state": "held"
+    },
     {
      "year": 2026,
      "day": "2026-07-25",
@@ -915,6 +1197,11 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/spot/ev100/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/隅田川花火大会",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1410,6 +1697,52 @@
    ]
   },
   {
+   "id": 131060025,
+   "place": 131060005,
+   "name_ja": "うそかえの神事（上野）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:25",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-25",
+     "end": "2027-01-25",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/1432",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131060026,
    "place": 131060015,
    "name_ja": "隅田川とうろう流し",
@@ -1456,6 +1789,62 @@
     {
      "source": "taito-city",
      "url": "https://t-navi.city.taito.lg.jp/event/1406",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060027,
+   "place": 131060029,
+   "name_ja": "浅草 泣き相撲",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-25",
+     "end": "2026-04-25",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/1420",
      "checked_on": "2026-12-25"
     },
     {
@@ -1574,6 +1963,11 @@
      "source": "taito-city",
      "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/下町七夕まつり",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1614,6 +2008,62 @@
     {
      "source": "taito-city",
      "url": "https://t-navi.city.taito.lg.jp/event/1476",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/list?categoryIds=4%2C5&sort=access",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060031,
+   "place": 131060030,
+   "name_ja": "浅草流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-18",
+     "end": "2026-04-18",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://t-navi.city.taito.lg.jp/event/1403",
      "checked_on": "2026-12-25"
     },
     {
@@ -1773,7 +2223,7 @@
   },
   {
    "id": 131060035,
-   "place": 131060019,
+   "place": 131060032,
    "name_ja": "浅草富士浅間神社 お山開き",
    "name_reading": null,
    "name_en": null,
@@ -1865,7 +2315,7 @@
   },
   {
    "id": 131060037,
-   "place": 131060019,
+   "place": 131060032,
    "name_ja": "お富士さんの植木市",
    "name_reading": null,
    "name_en": null,
@@ -2196,6 +2646,62 @@
    ]
   },
   {
+   "id": 131060045,
+   "place": 131060025,
+   "name_ja": "不忍池辯天堂 巳成金大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "巳成金大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-16",
+     "end": "2026-09-16",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taito-city",
+     "url": "https://www.city.taito.lg.jp/event/kanko/minarukanetaisai.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "taito-city",
+     "url": "https://www.city.taito.lg.jp/bunka_kanko/anzentaisaku/keikaku/nenchuugyouji/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 131060046,
    "place": 131060026,
    "name_ja": "浅草橋紅白マロニエまつり",
@@ -2324,6 +2830,47 @@
     {
      "source": "taito-city",
      "url": "https://www.city.taito.lg.jp/bunka_kanko/anzentaisaku/keikaku/nenchuugyouji/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060049,
+   "place": 131060031,
+   "name_ja": "第六天榊神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/第六天榊神社",
      "checked_on": "2026-12-25"
     }
    ]

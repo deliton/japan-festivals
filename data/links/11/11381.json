@@ -1,6 +1,46 @@
 [
  {
   "id": "11381-001",
+  "url": "https://ja.wikipedia.org/wiki/みか神社",
+  "source": "wikipedia",
+  "events": [
+   113810005,
+   113810006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/みか神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11381-002",
+  "url": "https://ja.wikipedia.org/wiki/河輪神社",
+  "source": "wikipedia",
+  "events": [
+   113810004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/河輪神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11381-003",
+  "url": "https://ja.wikipedia.org/wiki/猪俣百八燈",
+  "source": "wikipedia",
+  "events": [
+   113810002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/猪俣百八燈",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11381-004",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -10,10 +50,23 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11381-005",
+  "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
+  "source": "saitama-prefecture",
+  "events": [
+   113810002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  },
  {
-  "id": "11381-002",
+  "id": "11381-006",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -21,6 +74,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

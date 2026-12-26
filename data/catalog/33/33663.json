@@ -103,23 +103,6 @@
    "wikidata": null
   },
   {
-   "id": 336630009,
-   "registry": null,
-   "name_ja": "誕生寺小学校",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "33663",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 336630010,
    "registry": null,
    "name_ja": "神目小学校",
@@ -134,6 +117,57 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 336630012,
+   "registry": null,
+   "name_ja": "誕生寺コミュニティセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33663",
+   "address_ja": null,
+   "town_ja": "里方",
+   "town_en": "Satogata",
+   "lat": 34.957762,
+   "lon": 133.95571,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 336630013,
+   "registry": null,
+   "name_ja": "治部邸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33663",
+   "address_ja": null,
+   "town_ja": "山手",
+   "town_en": "Yamate",
+   "lat": 34.897747,
+   "lon": 133.967895,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 336630014,
+   "registry": null,
+   "name_ja": "宮地地内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "33663",
+   "address_ja": null,
+   "town_ja": "宮地",
+   "town_en": "Miyaji",
+   "lat": 34.901233,
+   "lon": 133.948588,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -231,6 +265,11 @@
     {
      "source": "kumenan-town",
      "url": "https://www.town.kumenan.lg.jp/sightseeing_event/event/event-year.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/護法祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -560,12 +599,17 @@
      "source": "kumenan-town",
      "url": "https://www.town.kumenan.lg.jp/sightseeing_event/event/event-year.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/護法祭",
+     "checked_on": "2026-12-25"
     }
    ]
   },
   {
    "id": 336630014,
-   "place": 336630009,
+   "place": 336630012,
    "name_ja": "誕生寺納涼ふるさと祭り",
    "name_reading": null,
    "name_en": null,
@@ -595,11 +639,22 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kumenan-town",
      "url": "https://www.town.kumenan.lg.jp/sightseeing_event/event/event-year.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumenan-town",
+     "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/202508.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -636,11 +691,104 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kumenan-town",
      "url": "https://www.town.kumenan.lg.jp/sightseeing_event/event/event-year.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kumenan-town",
+     "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/202508.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 336630016,
+   "place": 336630013,
+   "name_ja": "山手夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumenan-town",
+     "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/202508.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 336630017,
+   "place": 336630014,
+   "name_ja": "宮地夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumenan-town",
+     "url": "https://www.town.kumenan.lg.jp/administration/mayor/nittei/202508.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -1,6 +1,45 @@
 [
  {
   "id": "14134-001",
+  "url": "https://ja.wikipedia.org/wiki/二子神社",
+  "source": "wikipedia",
+  "events": [
+   141340005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/二子神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14134-002",
+  "url": "https://ja.wikipedia.org/wiki/多摩川花火大会_(世田谷区・川崎市)",
+  "source": "wikipedia",
+  "events": [
+   141340002
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/多摩川花火大会_(世田谷区・川崎市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14134-003",
+  "url": "https://ja.wikipedia.org/wiki/橘樹神社_(川崎市)",
+  "source": "wikipedia",
+  "events": [
+   141340006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/橘樹神社_(川崎市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14134-004",
   "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
   "source": "kanagawa-tourism",
   "events": [
@@ -13,7 +52,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14134-002",
+  "id": "14134-005",
   "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
   "source": "kanagawa-tourism",
   "events": [
@@ -26,7 +65,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14134-003",
+  "id": "14134-006",
   "url": "https://kanagawa-mzg.jp/schedule",
   "source": "kanagawa-folk-arts",
   "events": [],
@@ -37,7 +76,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14134-004",
+  "id": "14134-007",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -50,7 +89,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14134-005",
+  "id": "14134-008",
   "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/09/minzokugeinoujouhou202610-12.pdf",
   "source": "kanagawa-folk-arts",
   "events": [
@@ -63,7 +102,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14134-006",
+  "id": "14134-009",
   "url": "https://www.city.kawasaki.jp/250/page/0000001881.html",
   "source": "kawasaki-city",
   "events": [
@@ -76,7 +115,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14134-007",
+  "id": "14134-010",
   "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
   "source": "kawasaki-city",
   "events": [
@@ -87,6 +126,19 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14134-011",
+  "url": "https://www.k-kankou.jp/fireworks/overview/",
+  "source": "other",
+  "events": [
+   141340002
+  ],
+  "kind": "organiser",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.k-kankou.jp/fireworks/overview/",
   "checked_on": "2026-12-25"
  }
 ]

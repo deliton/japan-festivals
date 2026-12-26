@@ -186,6 +186,40 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 142120015,
+   "registry": null,
+   "name_ja": "小野神社",
+   "name_reading": "おのじんじゃ",
+   "name_en": "Ono Shrine",
+   "kind": "shrine",
+   "municipality": "14212",
+   "address_ja": null,
+   "town_ja": "小野",
+   "town_en": "Ono",
+   "lat": 35.432502,
+   "lon": 139.318863,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17225921"
+  },
+  {
+   "id": 142120016,
+   "registry": null,
+   "name_ja": "林神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "14212",
+   "address_ja": null,
+   "town_ja": "林三丁目",
+   "town_en": "Hayashi 3",
+   "lat": 35.459448,
+   "lon": 139.346073,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -226,6 +260,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/06/minzokugeinoujouhou202607-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/厚木神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -406,7 +445,7 @@
   },
   {
    "id": 142120006,
-   "place": 142120005,
+   "place": 142120016,
    "name_ja": "林神社祭礼（林太鼓）",
    "name_reading": null,
    "name_en": null,
@@ -569,7 +608,7 @@
    "category": "city",
    "scale": "national",
    "motif": "general",
-   "rule": null,
+   "rule": "M:10",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "unstable",
@@ -578,7 +617,7 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": null,
+     "month": 10,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -605,6 +644,11 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://kanagawa-kankou.or.jp/features/kanagawa-hanabi",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/あつぎ鮎まつり",
      "checked_on": "2026-12-25"
     }
    ]
@@ -779,6 +823,88 @@
     {
      "source": "atsugi-tourism",
      "url": "https://www.atsugi-kankou.jp/soshiki/atsugi-ta/event-schedule2025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142120017,
+   "place": 142120015,
+   "name_ja": "小野神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小野神社_(厚木市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142120018,
+   "place": 142120015,
+   "name_ja": "小野神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-13",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小野神社_(厚木市)",
      "checked_on": "2026-12-25"
     }
    ]

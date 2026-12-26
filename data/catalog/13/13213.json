@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 132130024,
+   "registry": null,
+   "name_ja": "北山公園菖蒲苑",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13213",
+   "address_ja": null,
+   "town_ja": "野口町四丁目",
+   "town_en": "Noguchicho 4",
+   "lat": 35.764934,
+   "lon": 139.461215,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -56,6 +73,68 @@
     {
      "source": "higashimurayama-city",
      "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/nenkan-event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132130008,
+   "place": 132130024,
+   "name_ja": "東村山菖蒲まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:6:1:0:-2:13",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-30",
+     "end": "2026-06-14",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-20",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": "2027-05-29",
+     "alternative_end": "2027-06-13",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-30",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "higashimurayama-city",
+     "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/nenkan-event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "higashimurayama-city",
+     "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/syoubu.html",
      "checked_on": "2026-12-25"
     }
    ]

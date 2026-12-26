@@ -120,6 +120,23 @@
    "wikidata": null
   },
   {
+   "id": 304210008,
+   "registry": null,
+   "name_ja": "飛瀧神社",
+   "name_reading": "ひろうじんじゃ",
+   "name_en": "Hirō Shrine",
+   "kind": "shrine",
+   "municipality": "30421",
+   "address_ja": null,
+   "town_ja": "大字那智山",
+   "town_en": null,
+   "lat": 33.674278,
+   "lon": 135.887444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11665784"
+  },
+  {
    "id": 304210009,
    "registry": null,
    "name_ja": "鹽竈神社",
@@ -132,6 +149,74 @@
    "town_en": null,
    "lat": 33.560477,
    "lon": 135.914693,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 304210010,
+   "registry": null,
+   "name_ja": "市野々王子",
+   "name_reading": null,
+   "name_en": "Ichinono Ōji Shrine",
+   "kind": "shrine",
+   "municipality": "30421",
+   "address_ja": null,
+   "town_ja": "大字市野々",
+   "town_en": null,
+   "lat": 33.662944,
+   "lon": 135.911722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11480731"
+  },
+  {
+   "id": 304210011,
+   "registry": null,
+   "name_ja": "青岸渡寺",
+   "name_reading": null,
+   "name_en": "Seiganto-ji Temple",
+   "kind": "temple",
+   "municipality": "30421",
+   "address_ja": null,
+   "town_ja": "大字那智山",
+   "town_en": null,
+   "lat": 33.687085,
+   "lon": 135.889026,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 304210012,
+   "registry": null,
+   "name_ja": "補陀洛山寺",
+   "name_reading": "ふだらくさんじ",
+   "name_en": "Fudarakusan-ji Temple",
+   "kind": "temple",
+   "municipality": "30421",
+   "address_ja": null,
+   "town_ja": "大字浜ノ宮",
+   "town_en": null,
+   "lat": 33.644725,
+   "lon": 135.934436,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q2585020"
+  },
+  {
+   "id": 304210013,
+   "registry": null,
+   "name_ja": "阿弥陀寺",
+   "name_reading": null,
+   "name_en": "Amida-ji Temple",
+   "kind": "temple",
+   "municipality": "30421",
+   "address_ja": null,
+   "town_ja": "大字南平野",
+   "town_en": null,
+   "lat": 33.642109,
+   "lon": 135.877659,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -399,6 +484,52 @@
    ]
   },
   {
+   "id": 304210006,
+   "place": 304210005,
+   "name_ja": "熊野三所大神社の例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:13:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/kumano.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野三所大神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 304210007,
    "place": 304210005,
    "name_ja": "浜の宮の櫂踊",
@@ -619,6 +750,52 @@
    ]
   },
   {
+   "id": 304210012,
+   "place": 304210008,
+   "name_ja": "那智の滝 御瀧注連縄張替式（7月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-09",
+     "end": "2027-07-09",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumano-nachi-taisha",
+     "url": "https://kumanonachitaisha.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/飛瀧神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 304210013,
    "place": 304210009,
    "name_ja": "鹽竈神社のせみ祭り",
@@ -655,6 +832,334 @@
     {
      "source": "wakayama-tourism",
      "url": "https://www.wakayama-kanko.or.jp/events/detail_4233.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210014,
+   "place": 304210008,
+   "name_ja": "那智の滝 御瀧注連縄張替式（12月）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:12:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-27",
+     "end": "2027-12-27",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/飛瀧神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210015,
+   "place": 304210010,
+   "name_ja": "市野々王子 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-12",
+     "end": "2027-01-12",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/市野々王子",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210016,
+   "place": 304210011,
+   "name_ja": "青岸渡寺 開山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "開山祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青岸渡寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210017,
+   "place": 304210011,
+   "name_ja": "青岸渡寺 大黒天七福神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大黒天七福神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/青岸渡寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210018,
+   "place": 304210012,
+   "name_ja": "補陀洛山寺 春祭り・渡海上人供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り・渡海上人供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-17",
+     "end": "2027-05-17",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/補陀洛山寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210019,
+   "place": 304210012,
+   "name_ja": "補陀洛山寺 立春大護摩供星祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "立春大護摩供星祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-27",
+     "end": "2027-01-27",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/補陀洛山寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210020,
+   "place": 304210012,
+   "name_ja": "補陀洛山寺 土用護摩供",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "土用護摩供",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:7:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/補陀洛山寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 304210021,
+   "place": 304210013,
+   "name_ja": "阿弥陀寺 青葉祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "青葉祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/阿弥陀寺_(和歌山県那智勝浦町)",
      "checked_on": "2026-12-25"
     }
    ]

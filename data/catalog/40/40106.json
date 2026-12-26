@@ -135,6 +135,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 401060011,
+   "registry": null,
+   "name_ja": "菅原神社",
+   "name_reading": "すがわらじんじゃ",
+   "name_en": "Sugawara Shrine",
+   "kind": "shrine",
+   "municipality": "40106",
+   "address_ja": null,
+   "town_ja": "古船場町",
+   "town_en": "Furusembamachi",
+   "lat": 33.880472,
+   "lon": 130.880889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11619209"
+  },
+  {
+   "id": 401060012,
+   "registry": null,
+   "name_ja": "篠崎八幡神社",
+   "name_reading": "しのざきはちまんじんじゃ",
+   "name_en": "Shinozaki Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "40106",
+   "address_ja": null,
+   "town_ja": "篠崎一丁目",
+   "town_en": "Shinozaki 1",
+   "lat": 33.864833,
+   "lon": 130.869333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11603728"
+  },
+  {
+   "id": 401060013,
+   "registry": null,
+   "name_ja": "到津八幡神社",
+   "name_reading": "いとうづはちまんじんじゃ",
+   "name_en": "Itōzuhachiman Shrine",
+   "kind": "shrine",
+   "municipality": "40106",
+   "address_ja": null,
+   "town_ja": "上到津一丁目",
+   "town_en": "Kamiitozu 1",
+   "lat": 33.877808,
+   "lon": 130.853297,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q104533567"
   }
  ],
  "events": [
@@ -191,6 +242,11 @@
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0706.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E7%A5%87%E5%9C%92%E5%A4%AA%E9%BC%93",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -210,17 +266,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "summer_night",
-   "rule": "M:9",
+   "rule": "SATSUN:9:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-18",
+     "end": "2027-09-19",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -241,6 +297,16 @@
     {
      "source": "kitakyushu-area",
      "url": "https://k-i-lin.jp/topics/event/2026/0908.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%A3%E3%81%97%E3%82%87%E3%81%84%E7%99%BE%E4%B8%87%E5%A4%8F%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kitakyushu-area",
+     "url": "https://k-i-lin.jp/topics/event/2025/0903.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -353,10 +419,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": "M:4",
+   "rule": "S:4:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -370,10 +436,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -389,6 +455,11 @@
     {
      "source": "buzen-city",
      "url": "https://www.city.buzen.lg.jp/bunka/documents/2026keichikukagura_spring.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -614,6 +685,170 @@
     {
      "source": "kokura-yasaka-shrine",
      "url": "https://yasaka-jinja.com/schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401060014,
+   "place": 401060011,
+   "name_ja": "菅原神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E7%A5%9E%E7%A4%BE_%28%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401060015,
+   "place": 401060011,
+   "name_ja": "菅原神社 夏越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越祭",
+   "title_en": "Nagoshi Summer Purification Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E7%A5%9E%E7%A4%BE_%28%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%B0%8F%E5%80%89%E5%8C%97%E5%8C%BA%29",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401060016,
+   "place": 401060012,
+   "name_ja": "篠崎八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:10:4:4:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-22",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B4%8E%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 401060017,
+   "place": 401060013,
+   "name_ja": "到津八幡神社 春祭（神楽奉納）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭（神楽奉納）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshitomi-town",
+     "url": "https://www.town.yoshitomi.lg.jp/user/filer_public/ac/3e/ac3e88a8-db89-49ed-9cd6-99a74ff34a3f/r7chun-_feng-na-shen-le-sukeziyuru.pdf",
      "checked_on": "2026-12-25"
     }
    ]

@@ -86,6 +86,23 @@
    "wikidata": "Q11665839"
   },
   {
+   "id": 262100006,
+   "registry": null,
+   "name_ja": "円福寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "26210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 262100007,
    "registry": null,
    "name_ja": "御園神社",
@@ -118,6 +135,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 262100009,
+   "registry": null,
+   "name_ja": "内神社",
+   "name_reading": "うちじんじゃ",
+   "name_en": "Uchi Shrine",
+   "kind": "shrine",
+   "municipality": "26210",
+   "address_ja": null,
+   "town_ja": "内里内",
+   "town_en": "Uchizato Uchi",
+   "lat": 34.859976,
+   "lon": 135.728156,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11394400"
   }
  ],
  "events": [
@@ -155,6 +189,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1607",
+     "checked_on": "2026-12-25"
+    },
     {
      "source": "kyoto-city-tourism",
      "url": "https://ja.kyoto.travel/event/single.php?event_id=7063",
@@ -296,6 +335,11 @@
     {
      "source": "yawata-tourism",
      "url": "https://www.kankou-yawata.org/event_news/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/石清水祭",
      "checked_on": "2026-12-25"
     }
    ]
@@ -506,6 +550,52 @@
    ]
   },
   {
+   "id": 262100010,
+   "place": 262100006,
+   "name_ja": "万人講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1768",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yawata-tourism",
+     "url": "https://www.kankou-yawata.org/event_news/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 262100011,
    "place": 262100007,
    "name_ja": "ずいきみこし",
@@ -588,6 +678,129 @@
     {
      "source": "yawata-tourism",
      "url": "https://www.kankou-yawata.org/event_news/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262100013,
+   "place": 262100001,
+   "name_ja": "男山桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-04-30",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1569",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262100014,
+   "place": 262100001,
+   "name_ja": "湯立神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyoto-tourism-federation",
+     "url": "https://www.kyoto-kankou.or.jp/event/1605",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 262100015,
+   "place": 262100009,
+   "name_ja": "内神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/内神社_(八幡市)",
      "checked_on": "2026-12-25"
     }
    ]

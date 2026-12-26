@@ -3,7 +3,9 @@
   "id": "02402-001",
   "url": "https://aomori-tourism.com/event/detail_8650.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24020003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -27,7 +29,9 @@
   "id": "02402-003",
   "url": "https://aomori-tourism.com/event/detail_8910.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24020001
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -47,6 +51,32 @@
  },
  {
   "id": "02402-005",
+  "url": "https://aomori-tourism.com/event/index_4_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24020001
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02402-006",
+  "url": "https://aomori-tourism.com/event/index_6_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24020003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02402-007",
   "url": "https://aomori-tourism.com/event/index_7_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -59,7 +89,18 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02402-006",
+  "id": "02402-008",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02402-009",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -72,7 +113,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02402-007",
+  "id": "02402-010",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+  "source": "aomori-prefecture",
+  "events": [
+   24020003
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02402-011",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -83,7 +137,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02402-008",
+  "id": "02402-012",
   "url": "https://www.town.shichinohe.lg.jp/gyosei/syoukai/tyoutyou/r89.html",
   "source": "shichinohe-town",
   "events": [

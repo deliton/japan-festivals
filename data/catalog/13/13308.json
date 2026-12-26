@@ -1,0 +1,464 @@
+{
+ "places": [
+  {
+   "id": 133080002,
+   "registry": null,
+   "name_ja": "川井八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "川井",
+   "town_en": "Kawai",
+   "lat": 35.817976,
+   "lon": 139.165623,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133080003,
+   "registry": null,
+   "name_ja": "一石山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "日原",
+   "town_en": "Nippara",
+   "lat": 35.858004,
+   "lon": 139.013923,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133080004,
+   "registry": null,
+   "name_ja": "白髭神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "境",
+   "town_en": "Sakai",
+   "lat": 35.796923,
+   "lon": 139.057155,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133080005,
+   "registry": null,
+   "name_ja": "小留浦山祇神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "氷川",
+   "town_en": "Hikawa",
+   "lat": 35.823606,
+   "lon": 139.093441,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133080006,
+   "registry": null,
+   "name_ja": "小河内神社",
+   "name_reading": "おごうちじんじゃ",
+   "name_en": "Ogōchi Shrine",
+   "kind": "shrine",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "原",
+   "town_en": "Hara",
+   "lat": 35.776808,
+   "lon": 139.049665,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133080007,
+   "registry": null,
+   "name_ja": "奥氷川神社",
+   "name_reading": null,
+   "name_en": "Oku-Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "氷川",
+   "town_en": "Hikawa",
+   "lat": 35.823606,
+   "lon": 139.093441,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133080008,
+   "registry": null,
+   "name_ja": "奥多摩駅周辺（愛宕山）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13308",
+   "address_ja": null,
+   "town_ja": "氷川",
+   "town_en": "Hikawa",
+   "lat": 35.823606,
+   "lon": 139.093441,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 133080001,
+   "place": 133080003,
+   "name_ja": "日原獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okutama-town",
+     "url": "https://www.town.okutama.tokyo.jp/1/kyoikuka/bunka_sports/4/639.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080002,
+   "place": 133080004,
+   "name_ja": "境の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okutama-town",
+     "url": "https://www.town.okutama.tokyo.jp/1/kyoikuka/bunka_sports/4/641.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080003,
+   "place": 133080005,
+   "name_ja": "小留浦の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:8:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-22",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okutama-town",
+     "url": "https://www.town.okutama.tokyo.jp/1/kyoikuka/bunka_sports/4/640.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080004,
+   "place": 133080006,
+   "name_ja": "小河内原の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okutama-town",
+     "url": "https://www.town.okutama.tokyo.jp/1/kyoikuka/bunka_sports/4/644.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080005,
+   "place": 133080007,
+   "name_ja": "大氷川獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "WD:8:2:6:-1:0",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okutama-town",
+     "url": "https://www.town.okutama.tokyo.jp/1/kyoikuka/bunka_sports/4/637.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080006,
+   "place": 133080002,
+   "name_ja": "川井八雲神社獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okutama-town",
+     "url": "https://www.town.okutama.tokyo.jp/1/kyoikuka/bunka_sports/4/943.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080007,
+   "place": 133080008,
+   "name_ja": "奥多摩納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-08",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev043/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133080009,
+   "place": 133080006,
+   "name_ja": "小河内の鹿島踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小河内の鹿島踊",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小河内神社_(奥多摩町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

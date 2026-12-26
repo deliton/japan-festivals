@@ -60,12 +60,12 @@
    "kind": "temple",
    "municipality": "30361",
    "address_ja": null,
-   "town_ja": null,
+   "town_ja": "大字栖原",
    "town_en": null,
-   "lat": 34.047639,
-   "lon": 135.162139,
-   "precision": "point",
-   "position_source": "wikidata",
+   "lat": 34.043148,
+   "lon": 135.178144,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": "Q17995168"
   },
   {
@@ -270,6 +270,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/000200/gyouji/calendar/2025/202503.html",
      "checked_on": "2026-12-25"
     }
    ]

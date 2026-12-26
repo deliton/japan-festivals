@@ -3,7 +3,9 @@
   "id": "23215-001",
   "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-02-01/",
   "source": "aichi-now",
-  "events": [],
+  "events": [
+   232150004
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
@@ -62,6 +64,19 @@
  },
  {
   "id": "23215-006",
+  "url": "https://aichinow.pref.aichi.jp/events/detail/2005/",
+  "source": "aichi-now",
+  "events": [
+   232150004
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://aichinow.pref.aichi.jp/events/detail/2005/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-007",
   "url": "https://aichinow.pref.aichi.jp/events/detail/2020/",
   "source": "aichi-now",
   "events": [
@@ -74,7 +89,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-007",
+  "id": "23215-008",
   "url": "https://aichinow.pref.aichi.jp/events/detail/2031/",
   "source": "aichi-now",
   "events": [
@@ -87,7 +102,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-008",
+  "id": "23215-009",
   "url": "https://aichinow.pref.aichi.jp/events/detail/2125/",
   "source": "aichi-now",
   "events": [
@@ -100,7 +115,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-009",
+  "id": "23215-010",
   "url": "https://aichinow.pref.aichi.jp/events/detail/67/",
   "source": "aichi-now",
   "events": [
@@ -113,7 +128,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-010",
+  "id": "23215-011",
   "url": "https://aichinow.pref.aichi.jp/features/detail/104/",
   "source": "aichi-now",
   "events": [],
@@ -124,7 +139,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-011",
+  "id": "23215-012",
   "url": "https://aichinow.pref.aichi.jp/features/detail/134/",
   "source": "aichi-now",
   "events": [
@@ -138,7 +153,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-012",
+  "id": "23215-013",
   "url": "https://aichinow.pref.aichi.jp/features/detail/138/",
   "source": "aichi-now",
   "events": [
@@ -153,7 +168,88 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-013",
+  "id": "23215-014",
+  "url": "https://inuyama.gr.jp/event/",
+  "source": "other",
+  "events": [
+   232150003,
+   232150005,
+   232150012
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://inuyama.gr.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-015",
+  "url": "https://inuyama.gr.jp/event/detail/4/",
+  "source": "other",
+  "events": [
+   232150012
+  ],
+  "kind": "tourism_association",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://inuyama.gr.jp/event/detail/4/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-016",
+  "url": "https://ja.wikipedia.org/wiki/大縣神社",
+  "source": "wikipedia",
+  "events": [
+   232150003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大縣神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-017",
+  "url": "https://ja.wikipedia.org/wiki/寂光院_(犬山市)",
+  "source": "wikipedia",
+  "events": [
+   232150010,
+   232150011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/寂光院_(犬山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-018",
+  "url": "https://ja.wikipedia.org/wiki/桃太郎神社_(犬山市)",
+  "source": "wikipedia",
+  "events": [
+   232150005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/桃太郎神社_(犬山市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-019",
+  "url": "https://ja.wikipedia.org/wiki/犬山祭",
+  "source": "wikipedia",
+  "events": [
+   232150001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/犬山祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23215-020",
   "url": "https://www.pref.aichi.jp/soshiki/bunkazai/yamahokoyatai.html",
   "source": "aichi-prefecture",
   "events": [
@@ -166,7 +262,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23215-014",
+  "id": "23215-021",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [

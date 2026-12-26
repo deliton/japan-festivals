@@ -1,6 +1,20 @@
 [
  {
   "id": "30381-001",
+  "url": "https://ja.wikipedia.org/wiki/御坊祭",
+  "source": "wikipedia",
+  "events": [
+   303810001,
+   303810003
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/御坊祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30381-002",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -14,7 +28,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30381-002",
+  "id": "30381-003",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/misaki.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -27,7 +41,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30381-003",
+  "id": "30381-004",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/ryuuou.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -40,7 +54,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30381-004",
+  "id": "30381-005",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [],
@@ -51,7 +65,21 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30381-005",
+  "id": "30381-006",
+  "url": "https://www.city.gobo.lg.jp/material/files/group/30/11181666.pdf",
+  "source": "gobo-city",
+  "events": [
+   303810001,
+   303810003
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30381-007",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [],
@@ -62,7 +90,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30381-006",
+  "id": "30381-008",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],

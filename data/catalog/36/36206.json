@@ -16,6 +16,108 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 362060002,
+   "registry": null,
+   "name_ja": "赤田神社",
+   "name_reading": null,
+   "name_en": "Akanta Shrine",
+   "kind": "shrine",
+   "municipality": "36206",
+   "address_ja": null,
+   "town_ja": "土成町成当",
+   "town_en": "Donaricho Narito",
+   "lat": 34.108111,
+   "lon": 134.323139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758374"
+  },
+  {
+   "id": 362060003,
+   "registry": null,
+   "name_ja": "事代主神社",
+   "name_reading": "ことしろぬしじんじゃ",
+   "name_en": "Kotoshironushi Shrine",
+   "kind": "shrine",
+   "municipality": "36206",
+   "address_ja": null,
+   "town_ja": "市場町伊月",
+   "town_en": "Ichibacho Itsuki",
+   "lat": 34.089972,
+   "lon": 134.329361,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758503"
+  },
+  {
+   "id": 362060004,
+   "registry": null,
+   "name_ja": "案内神社",
+   "name_reading": "あんないじんじゃ",
+   "name_en": "Annai Shrine",
+   "kind": "shrine",
+   "municipality": "36206",
+   "address_ja": null,
+   "town_ja": "土成町郡",
+   "town_en": "Donaricho Kori",
+   "lat": 34.095306,
+   "lon": 134.338278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758510"
+  },
+  {
+   "id": 362060005,
+   "registry": null,
+   "name_ja": "伊笠神社",
+   "name_reading": "いがさじんじゃ",
+   "name_en": "Igasa Shrine",
+   "kind": "shrine",
+   "municipality": "36206",
+   "address_ja": null,
+   "town_ja": "市場町犬墓",
+   "town_en": "Ichibacho Inunohaka",
+   "lat": 34.136667,
+   "lon": 134.246611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48758379"
+  },
+  {
+   "id": 362060006,
+   "registry": null,
+   "name_ja": "切幡寺",
+   "name_reading": null,
+   "name_en": "Kirihata-ji Temple",
+   "kind": "temple",
+   "municipality": "36206",
+   "address_ja": null,
+   "town_ja": "市場町切幡",
+   "town_en": "Ichibacho Kirihata",
+   "lat": 34.10775,
+   "lon": 134.304278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q511070"
+  },
+  {
+   "id": 362060007,
+   "registry": null,
+   "name_ja": "御所グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36206",
+   "address_ja": null,
+   "town_ja": "土成町宮川内",
+   "town_en": "Donaricho Miyagawauchi",
+   "lat": 34.1466,
+   "lon": 134.336351,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -56,6 +158,257 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1380",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362060002,
+   "place": 362060002,
+   "name_ja": "赤田神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/赤田神社_(阿波市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362060003,
+   "place": 362060003,
+   "name_ja": "事代主神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/事代主神社_(阿波市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362060004,
+   "place": 362060004,
+   "name_ja": "案内神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/案内神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362060005,
+   "place": 362060005,
+   "name_ja": "伊笠神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊笠神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362060006,
+   "place": 362060006,
+   "name_ja": "切幡寺 経木流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "経木流し",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/切幡寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362060007,
+   "place": 362060007,
+   "name_ja": "阿波市納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://r.goope.jp/tsci2700/info",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://r.goope.jp/tsci2700/info/6320387",
      "checked_on": "2026-12-25"
     }
    ]

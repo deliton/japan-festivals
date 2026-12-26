@@ -50,6 +50,142 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131190005,
+   "registry": null,
+   "name_ja": "板橋区立グリーンホール前・大山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131190006,
+   "registry": null,
+   "name_ja": "天祖神社",
+   "name_reading": "てんそじんじゃ",
+   "name_en": "Tenso Shrine (Itabashi-ku)",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "西台二丁目",
+   "town_en": "Nishidai 2",
+   "lat": 35.778263,
+   "lon": 139.66951,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97209904"
+  },
+  {
+   "id": 131190007,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": "くまのじんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "熊野町",
+   "town_en": "Kumanocho",
+   "lat": 35.741796,
+   "lon": 139.70666,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97613684"
+  },
+  {
+   "id": 131190008,
+   "registry": null,
+   "name_ja": "天祖神社",
+   "name_reading": "てんそじんじゃ",
+   "name_en": "Tenso Shrine",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "南常盤台二丁目",
+   "town_en": "Minamitokiwadai 2",
+   "lat": 35.758469,
+   "lon": 139.688141,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97209891"
+  },
+  {
+   "id": 131190009,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": "ひかわじんじゃ",
+   "name_en": "Hikawa Shrine",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "大谷口上町",
+   "town_en": "Oyaguchi Kamicho",
+   "lat": 35.747917,
+   "lon": 139.687139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97613676"
+  },
+  {
+   "id": 131190010,
+   "registry": null,
+   "name_ja": "御嶽神社",
+   "name_reading": "みたけじんじゃ",
+   "name_en": "Mitake Shrine",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "桜川一丁目",
+   "town_en": "Sakuragawa 1",
+   "lat": 35.757428,
+   "lon": 139.674698,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97613665"
+  },
+  {
+   "id": 131190011,
+   "registry": null,
+   "name_ja": "轡神社",
+   "name_reading": "くつわじんじゃ",
+   "name_en": "Kutsuwa Shrine",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "仲町",
+   "town_en": "Nakacho",
+   "lat": 35.752466,
+   "lon": 139.696112,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97210850"
+  },
+  {
+   "id": 131190012,
+   "registry": null,
+   "name_ja": "志村熊野神社",
+   "name_reading": "くまのじんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "13119",
+   "address_ja": null,
+   "town_ja": "志村二丁目",
+   "town_en": "Shimura 2",
+   "lat": 35.776139,
+   "lon": 139.686917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11491026"
   }
  ],
  "events": [
@@ -151,17 +287,17 @@
    "category": "fireworks",
    "scale": "national",
    "motif": "fireworks",
-   "rule": null,
+   "rule": "SAT:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -178,6 +314,391 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/spot/ev046/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/いたばし花火大会",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190004,
+   "place": 131190005,
+   "name_ja": "板橋区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-10-17",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "itabashi-city",
+     "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/1006858.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://itabashi-kanko.jp/pickup/detail?id=1799",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190005,
+   "place": 131190006,
+   "name_ja": "西台天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天祖神社_(板橋区西台)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190006,
+   "place": 131190007,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:9:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区熊野町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190007,
+   "place": 131190007,
+   "name_ja": "熊野神社 こいのぼり祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "こいのぼり祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:1:40",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-01",
+     "end": "2027-05-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区熊野町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190008,
+   "place": 131190008,
+   "name_ja": "南常盤台天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天祖神社_(板橋区南常盤台)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190009,
+   "place": 131190009,
+   "name_ja": "氷川神社 御毘射祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御毘射祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-19",
+     "end": "2027-01-19",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/氷川神社_(板橋区大谷口上町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190010,
+   "place": 131190010,
+   "name_ja": "御嶽神社 毘射祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "毘射祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-08",
+     "end": "2027-03-08",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御嶽神社_(板橋区)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190011,
+   "place": 131190011,
+   "name_ja": "轡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/轡神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131190012,
+   "place": 131190012,
+   "name_ja": "志村熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/熊野神社_(板橋区志村)",
      "checked_on": "2026-12-25"
     }
    ]

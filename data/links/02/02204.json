@@ -3,7 +3,9 @@
   "id": "02204-001",
   "url": "https://aomori-tourism.com/event/detail_11390.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22040001
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -66,7 +68,9 @@
   "id": "02204-006",
   "url": "https://aomori-tourism.com/event/detail_2284.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22040006
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -90,7 +94,9 @@
   "id": "02204-008",
   "url": "https://aomori-tourism.com/event/detail_3506.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22040012
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -114,7 +120,9 @@
   "id": "02204-010",
   "url": "https://aomori-tourism.com/event/detail_664.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22040009
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -125,7 +133,9 @@
   "id": "02204-011",
   "url": "https://aomori-tourism.com/event/detail_676.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   22040010
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -150,7 +160,9 @@
   "url": "https://aomori-tourism.com/event/index_1_0_________.html",
   "source": "aomori-tourism",
   "events": [
-   22040002
+   22040001,
+   22040002,
+   22040010
   ],
   "kind": "city_tourism",
   "dates": "year",
@@ -177,6 +189,7 @@
   "url": "https://aomori-tourism.com/event/index_5_0________.html",
   "source": "aomori-tourism",
   "events": [
+   22040006,
    22040007,
    22040008
   ],
@@ -188,6 +201,19 @@
  },
  {
   "id": "02204-016",
+  "url": "https://aomori-tourism.com/event/index_6_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   22040009
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02204-017",
   "url": "https://aomori-tourism.com/event/index_7_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -200,7 +226,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02204-017",
+  "id": "02204-018",
   "url": "https://aomori-tourism.com/event/index_8_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -213,7 +239,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02204-018",
+  "id": "02204-019",
+  "url": "https://aomori-tourism.com/event/index_9_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   22040012
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02204-020",
+  "url": "https://aomori-tourism.com/lsc/upfile/pamphlet/0000/0156/156_101_file.pdf",
+  "source": "aomori-tourism",
+  "events": [
+   22040005
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02204-021",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02204-022",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [
@@ -229,12 +292,28 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02204-019",
+  "id": "02204-023",
+  "url": "https://ja.wikipedia.org/wiki/黒石神社",
+  "source": "wikipedia",
+  "events": [
+   22040013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/黒石神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02204-024",
   "url": "https://kuroishi.or.jp/event",
   "source": "kuroishi-tourism",
   "events": [
+   22040001,
    22040005,
+   22040006,
    22040007,
+   22040010,
    22040011
   ],
   "kind": "tourism_association",
@@ -244,7 +323,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02204-020",
+  "id": "02204-025",
   "url": "https://kuroishi.or.jp/event/summer/kuroishineputa",
   "source": "kuroishi-tourism",
   "events": [
@@ -257,7 +336,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02204-021",
+  "id": "02204-026",
   "url": "https://kuroishi.or.jp/event/summer/kuroishiyosare",
   "source": "kuroishi-tourism",
   "events": [
@@ -270,7 +349,21 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02204-022",
+  "id": "02204-027",
+  "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
+  "source": "aomori-prefecture",
+  "events": [
+   22040001,
+   22040006
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.pref.aomori.lg.jp/soshiki/kotsu/ch-renkei/ch-renkei_event.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02204-028",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],

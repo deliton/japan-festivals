@@ -1,6 +1,19 @@
 [
  {
   "id": "05201-001",
+  "url": "http://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/021/656/r0803_katsuhirajinjadiguchietouroumatsuri.pdf",
+  "source": "akita-city",
+  "events": [
+   52010011
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-002",
   "url": "https://akita-fun.jp/events",
   "source": "akita-fan",
   "events": [],
@@ -11,7 +24,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-002",
+  "id": "05201-003",
+  "url": "https://akita-fun.jp/events/1497",
+  "source": "akita-fan",
+  "events": [
+   52010023
+  ],
+  "kind": "fireworks",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://akita-fun.jp/events",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-004",
   "url": "https://akita-fun.jp/featured_contents/festival",
   "source": "akita-fan",
   "events": [
@@ -25,7 +51,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-003",
+  "id": "05201-005",
   "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
   "source": "akita-fan",
   "events": [
@@ -33,6 +59,7 @@
    52010002,
    52010003,
    52010004,
+   52010005,
    52010007,
    52010008,
    52010009
@@ -44,7 +71,99 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-004",
+  "id": "05201-006",
+  "url": "https://ja.wikipedia.org/wiki/八幡秋田神社",
+  "source": "wikipedia",
+  "events": [
+   52010022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八幡秋田神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-007",
+  "url": "https://ja.wikipedia.org/wiki/古四王神社",
+  "source": "wikipedia",
+  "events": [
+   52010019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/古四王神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-008",
+  "url": "https://ja.wikipedia.org/wiki/太平山三吉神社",
+  "source": "wikipedia",
+  "events": [
+   52010014,
+   52010015
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/太平山三吉神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-009",
+  "url": "https://ja.wikipedia.org/wiki/彌高神社",
+  "source": "wikipedia",
+  "events": [
+   52010016,
+   52010017
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/彌高神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-010",
+  "url": "https://ja.wikipedia.org/wiki/日吉八幡神社",
+  "source": "wikipedia",
+  "events": [
+   52010018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/日吉八幡神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-011",
+  "url": "https://ja.wikipedia.org/wiki/秋田県護国神社",
+  "source": "wikipedia",
+  "events": [
+   52010020,
+   52010021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秋田県護国神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-012",
+  "url": "https://www.akita-yulala.jp/event",
+  "source": "akita-yulala",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.akita-yulala.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-013",
   "url": "https://www.akita-yulala.jp/event/5000031980",
   "source": "akita-yulala",
   "events": [
@@ -57,7 +176,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-005",
+  "id": "05201-014",
   "url": "https://www.akita-yulala.jp/event/5000032162",
   "source": "akita-yulala",
   "events": [
@@ -70,7 +189,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-006",
+  "id": "05201-015",
+  "url": "https://www.akita-yulala.jp/event/5000034274",
+  "source": "akita-yulala",
+  "events": [
+   52010005
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": "https://www.akita-yulala.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05201-016",
   "url": "https://www.akita-yulala.jp/event/5000039934",
   "source": "akita-yulala",
   "events": [
@@ -83,7 +215,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-007",
+  "id": "05201-017",
   "url": "https://www.akita-yulala.jp/festival",
   "source": "akita-yulala",
   "events": [
@@ -96,7 +228,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-008",
+  "id": "05201-018",
   "url": "https://www.akita-yulala.jp/festival/32",
   "source": "akita-yulala",
   "events": [
@@ -109,7 +241,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-009",
+  "id": "05201-019",
   "url": "https://www.akita-yulala.jp/festival/331",
   "source": "akita-yulala",
   "events": [
@@ -122,7 +254,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-010",
+  "id": "05201-020",
   "url": "https://www.akita-yulala.jp/festival/334",
   "source": "akita-yulala",
   "events": [
@@ -135,7 +267,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-011",
+  "id": "05201-021",
   "url": "https://www.akita-yulala.jp/festival/335",
   "source": "akita-yulala",
   "events": [
@@ -148,7 +280,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-012",
+  "id": "05201-022",
   "url": "https://www.akita-yulala.jp/festival/338",
   "source": "akita-yulala",
   "events": [
@@ -161,7 +293,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-013",
+  "id": "05201-023",
   "url": "https://www.akita-yulala.jp/festival/339",
   "source": "akita-yulala",
   "events": [
@@ -174,13 +306,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-014",
+  "id": "05201-024",
   "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/052/441/202607new2.pdf",
   "source": "akita-city",
   "events": [
    52010001,
    52010002,
-   52010010
+   52010010,
+   52010011
   ],
   "kind": "city_events",
   "dates": "year",
@@ -189,7 +322,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-015",
+  "id": "05201-025",
   "url": "https://www.city.akita.lg.jp/kurashi/kyodo-chiiki/1005328/1004260/1009704/1004262.html",
   "source": "akita-city",
   "events": [],
@@ -200,7 +333,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05201-016",
+  "id": "05201-026",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
   "events": [

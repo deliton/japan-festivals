@@ -1,13 +1,115 @@
 [
  {
   "id": "26407-001",
+  "url": "https://ja.wikipedia.org/wiki/九手神社",
+  "source": "wikipedia",
+  "events": [
+   264070006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/九手神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-002",
   "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
   "source": "kyoto-education-board",
-  "events": [],
+  "events": [
+   264070001
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2023,
   "index": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=475",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-003",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-004",
+  "url": "https://www.kyoto-kankou.or.jp/event/1156",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264070011
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1156",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-005",
+  "url": "https://www.kyoto-kankou.or.jp/event/1247",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264070010
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": null,
+  "index": "https://www.kyoto-kankou.or.jp/event/1247",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-006",
+  "url": "https://www.kyoto-kankou.or.jp/event/1523",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264070008
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/1523",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-007",
+  "url": "https://www.kyoto-kankou.or.jp/event/833",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/833",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-008",
+  "url": "https://www.kyoto-kankou.or.jp/event/968",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264070001
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kyoto-kankou.or.jp/event/968",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26407-009",
+  "url": "https://www.kyoto-kankou.or.jp/event/996",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   264070007
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/996",
   "checked_on": "2026-12-25"
  }
 ]

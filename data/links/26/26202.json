@@ -15,9 +15,101 @@
  },
  {
   "id": "26202-002",
+  "url": "https://ja.wikipedia.org/wiki/まいづる細川幽斎田辺城まつり",
+  "source": "wikipedia",
+  "events": [
+   262020031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/まいづる細川幽斎田辺城まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-003",
+  "url": "https://ja.wikipedia.org/wiki/みなと舞鶴ちゃったまつり",
+  "source": "wikipedia",
+  "events": [
+   262020001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/みなと舞鶴ちゃったまつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-004",
+  "url": "https://ja.wikipedia.org/wiki/吉原の万灯籠",
+  "source": "wikipedia",
+  "events": [
+   262020013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/吉原の万灯籠",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-005",
+  "url": "https://ja.wikipedia.org/wiki/城屋の揚松明",
+  "source": "wikipedia",
+  "events": [
+   262020011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/城屋の揚松明",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-006",
+  "url": "https://ja.wikipedia.org/wiki/松尾寺の仏舞",
+  "source": "wikipedia",
+  "events": [
+   262020005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/松尾寺の仏舞",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-007",
+  "url": "https://ja.wikipedia.org/wiki/舞鶴つつじまつり",
+  "source": "wikipedia",
+  "events": [
+   262020030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/舞鶴つつじまつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-008",
+  "url": "https://ja.wikipedia.org/wiki/赤れんがフェスタ_(舞鶴)",
+  "source": "wikipedia",
+  "events": [
+   262020032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/赤れんがフェスタ_(舞鶴)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-009",
   "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000011985.html",
   "source": "maizuru-city",
   "events": [
+   262020002,
    262020003,
    262020004,
    262020005,
@@ -34,6 +126,7 @@
    262020017,
    262020018,
    262020019,
+   262020020,
    262020021,
    262020022,
    262020023,
@@ -51,10 +144,25 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26202-003",
+  "id": "26202-010",
+  "url": "https://www.kyoto-kankou.or.jp/event/1520",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262020005
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.kyoto-kankou.or.jp/event/1520",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26202-011",
   "url": "https://www.kyoto-kankou.or.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTA5NjEsInB1ciI6ImJsb2JfaWQifX0=--8ecaddacf49d49c565906ccaa8a8de1e50f649ac/%E8%8A%B1%E7%81%AB.pdf",
   "source": "kyoto-tourism-federation",
-  "events": [],
+  "events": [
+   262020001
+  ],
   "kind": "fireworks",
   "dates": "year",
   "newest_year": 2026,

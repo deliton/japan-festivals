@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11341-002",
@@ -21,6 +21,34 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11341-003",
+  "url": "https://ja.wikipedia.org/wiki/伊古乃速御玉比売神社",
+  "source": "wikipedia",
+  "events": [
+   113410006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/伊古乃速御玉比売神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11341-004",
+  "url": "https://ja.wikipedia.org/wiki/熊野神社_(滑川町)",
+  "source": "wikipedia",
+  "events": [
+   113410003,
+   113410004,
+   113410005
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊野神社_(滑川町)",
   "checked_on": "2026-12-25"
  }
 ]

@@ -30,6 +30,7 @@
   "events": [
    52060001,
    52060002,
+   52060003,
    52060004
   ],
   "kind": "tourism_association",
@@ -40,6 +41,45 @@
  },
  {
   "id": "05206-004",
+  "url": "https://ja.wikipedia.org/wiki/なまはげ",
+  "source": "wikipedia",
+  "events": [
+   52060004
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/なまはげ",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-005",
+  "url": "https://ja.wikipedia.org/wiki/真山神社",
+  "source": "wikipedia",
+  "events": [
+   52060010
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/真山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-006",
+  "url": "https://ja.wikipedia.org/wiki/赤神神社",
+  "source": "wikipedia",
+  "events": [
+   52060009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/赤神神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-007",
   "url": "https://oganavi.com/hanabi/",
   "source": "oga-navi",
   "events": [
@@ -52,7 +92,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-005",
+  "id": "05206-008",
   "url": "https://oganavi.com/sedo/",
   "source": "oga-navi",
   "events": [
@@ -65,7 +105,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-006",
+  "id": "05206-009",
   "url": "https://oganavi.com/spot/22/",
   "source": "oga-navi",
   "events": [
@@ -78,7 +118,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-007",
+  "id": "05206-010",
   "url": "https://oganavi.com/spot/323/",
   "source": "oga-navi",
   "events": [
@@ -91,7 +131,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-008",
+  "id": "05206-011",
+  "url": "https://oganavi.com/spot/43/",
+  "source": "oga-navi",
+  "events": [
+   52060003
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://oganavi.com/spot/43/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-012",
   "url": "https://oganavi.com/spot/culture/",
   "source": "oga-navi",
   "events": [
@@ -105,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-009",
+  "id": "05206-013",
   "url": "https://www.city.oga.akita.jp/",
   "source": "other",
   "events": [],
@@ -116,14 +169,53 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "05206-010",
+  "id": "05206-014",
+  "url": "https://www.namahage-oga.akita.jp/densyokan.html",
+  "source": "other",
+  "events": [
+   52060003
+  ],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-015",
+  "url": "https://www.namahage-oga.akita.jp/gyoji.html",
+  "source": "other",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-016",
   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
   "source": "akita-prefecture",
-  "events": [],
+  "events": [
+   52060003
+  ],
   "kind": "city_culture",
   "dates": "none",
   "newest_year": 2019,
   "index": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "05206-017",
+  "url": "https://www.sakigake.jp/news/article/20260803AK0017/",
+  "source": "other",
+  "events": [
+   52060006
+  ],
+  "kind": "local_news",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

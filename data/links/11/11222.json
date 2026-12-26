@@ -1,6 +1,46 @@
 [
  {
   "id": "11222-001",
+  "url": "https://ja.wikipedia.org/wiki/久伊豆神社_(越谷市)",
+  "source": "wikipedia",
+  "events": [
+   112220013
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/久伊豆神社_(越谷市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11222-002",
+  "url": "https://ja.wikipedia.org/wiki/南越谷阿波踊り",
+  "source": "wikipedia",
+  "events": [
+   112220007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/南越谷阿波踊り",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11222-003",
+  "url": "https://ja.wikipedia.org/wiki/香取神社_(越谷市大沢)",
+  "source": "wikipedia",
+  "events": [
+   112220011,
+   112220012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/香取神社_(越谷市大沢)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11222-004",
   "url": "https://www.city.koshigaya.saitama.jp/citypromotion/oshiete/kanko/event.html",
   "source": "koshigaya-city",
   "events": [
@@ -11,10 +51,10 @@
   "dates": "none",
   "newest_year": null,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11222-002",
+  "id": "11222-005",
   "url": "https://www.city.koshigaya.saitama.jp/kosodate-net/q-waie/docs/q-waieosusumekiji20240701.html",
   "source": "koshigaya-city",
   "events": [
@@ -24,50 +64,83 @@
   "dates": "year",
   "newest_year": 2024,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11222-003",
+  "id": "11222-006",
   "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen7gatu.html",
   "source": "koshigaya-city",
   "events": [
+   112220001,
    112220002,
-   112220006
+   112220006,
+   112220008,
+   112220009,
+   112220010
   ],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11222-004",
+  "id": "11222-007",
   "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen8gatu.html",
   "source": "koshigaya-city",
   "events": [
+   112220003,
+   112220004,
    112220007
   ],
   "kind": "city_policy",
   "dates": "year",
   "newest_year": 2025,
   "index": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r7nendo/reiwa7nen8gatu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11222-005",
+  "id": "11222-008",
+  "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/sityo/kodokiroku/r8nendo/reiwa8nen7gatu.html",
+  "source": "koshigaya-city",
+  "events": [
+   112220006,
+   112220009,
+   112220010
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11222-009",
+  "url": "https://www.koshigaya-sightseeing.jp/information/sightseeing/%E8%B6%8A%E3%83%B6%E8%B0%B7%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A/",
+  "source": "other",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": "https://www.koshigaya-sightseeing.jp/information/sightseeing/%E8%B6%8A%E3%83%B6%E8%B0%B7%E7%A7%8B%E3%81%BE%E3%81%A4%E3%82%8A/",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11222-010",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
+   112220001,
    112220002
   ],
   "kind": "other",
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11222-006",
+  "id": "11222-011",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -75,6 +148,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

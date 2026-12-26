@@ -50,6 +50,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 216040005,
+   "registry": null,
+   "name_ja": "荻町合掌造り集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "21604",
+   "address_ja": null,
+   "town_ja": "大字荻町",
+   "town_en": null,
+   "lat": 36.252389,
+   "lon": 136.926082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -90,6 +107,57 @@
     {
      "source": "shirakawa-village",
      "url": "https://www.vill.shirakawa.lg.jp/2223.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/岐阜県内の年中行事",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 216040002,
+   "place": 216040005,
+   "name_ja": "春駒",
+   "name_reading": "はるこま",
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shirakawa-village",
+     "url": "https://www.vill.shirakawa.lg.jp/2221.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "gifu-prefecture",
+     "url": "https://www.pref.gifu.lg.jp/page/6854.html",
      "checked_on": "2026-12-25"
     },
     {

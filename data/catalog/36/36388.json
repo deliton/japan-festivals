@@ -43,12 +43,12 @@
    "kind": "shrine",
    "municipality": "36388",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "平井",
+   "town_en": "Hirai",
+   "lat": 33.686374,
+   "lon": 134.225711,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -203,6 +203,23 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q124496683"
+  },
+  {
+   "id": 363880014,
+   "registry": null,
+   "name_ja": "角坂山村広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36388",
+   "address_ja": null,
+   "town_ja": "角坂",
+   "town_en": "Kakusaka",
+   "lat": 33.574297,
+   "lon": 134.261122,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -498,19 +515,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:6",
+   "rule": "WD:6:1:5:0:7",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-06-05",
+     "end": "2027-06-12",
      "month": 6,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-06-12",
+     "alternative_end": "2027-06-19",
      "checked_on": "2026-12-25"
     }
    ],
@@ -524,6 +541,11 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1680",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "anan-city",
+     "url": "https://www.city.anan.tokushima.jp/docs/2025052200039/file_contents/02506_all.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -825,6 +847,109 @@
     {
      "source": "awa-navi",
      "url": "https://www.awanavi.jp/archives/event/1814",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaiyo-tourism",
+     "url": "https://www.kaiyo-kankou.jp/topics/topics-3258/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363880014,
+   "place": 363880014,
+   "name_ja": "中里盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kaiyo-tourism",
+     "url": "https://www.kaiyo-kankou.jp/event/event-1007/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaiyo-tourism",
+     "url": "https://www.kaiyo-kankou.jp/event_date/summer/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363880015,
+   "place": 363880003,
+   "name_ja": "轟夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-12",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kaiyo-tourism",
+     "url": "https://www.kaiyo-kankou.jp/event/event-816/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaiyo-tourism",
+     "url": "https://www.kaiyo-kankou.jp/event_date/summer/",
      "checked_on": "2026-12-25"
     }
    ]

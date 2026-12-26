@@ -94,12 +94,12 @@
    "kind": "venue",
    "municipality": "23213",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "米津町",
+   "town_en": "Yonezucho",
+   "lat": 34.89225,
+   "lon": 137.056757,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -349,12 +349,12 @@
    "kind": "shrine",
    "municipality": "23213",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "熱池町",
+   "town_en": "Niikecho",
+   "lat": 34.838893,
+   "lon": 137.041593,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -509,6 +509,57 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 232130033,
+   "registry": null,
+   "name_ja": "幡頭神社",
+   "name_reading": "はずじんじゃ",
+   "name_en": "Hazu Shrine",
+   "kind": "shrine",
+   "municipality": "23213",
+   "address_ja": null,
+   "town_ja": "吉良町宮崎",
+   "town_en": "Kiracho Miyazaki",
+   "lat": 34.778044,
+   "lon": 137.087542,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q60988165"
+  },
+  {
+   "id": 232130034,
+   "registry": null,
+   "name_ja": "崇運寺",
+   "name_reading": "そううんじ",
+   "name_en": "Son-ji Temple",
+   "kind": "temple",
+   "municipality": "23213",
+   "address_ja": null,
+   "town_ja": "一色町佐久島",
+   "town_en": "Isshikicho Sakushima",
+   "lat": 34.726694,
+   "lon": 137.033722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97186293"
+  },
+  {
+   "id": 232130035,
+   "registry": null,
+   "name_ja": "宝珠院 (西尾市)",
+   "name_reading": null,
+   "name_en": "Houshu-in Temple (Nishio)",
+   "kind": "temple",
+   "municipality": "23213",
+   "address_ja": null,
+   "town_ja": "吉良町吉田",
+   "town_en": "Kiracho Yoshida",
+   "lat": 34.795981,
+   "lon": 137.069161,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11452627"
   }
  ],
  "events": [
@@ -957,19 +1008,19 @@
    "category": "shrine",
    "scale": "national",
    "motif": "lantern",
-   "rule": "M:8",
+   "rule": "SATSUN:8:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
      "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-22",
      "checked_on": "2026-12-25"
     }
    ],
@@ -988,6 +1039,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-08-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishio-tourism",
+     "url": "https://nishiokanko.com/list/news/9493/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1691,7 +1747,7 @@
    "id": 232130026,
    "place": 232130025,
    "name_ja": "鳥羽の火祭り",
-   "name_reading": null,
+   "name_reading": "とばのひまつり",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -1739,6 +1795,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2027-02-01/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/鳥羽の火祭り",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1844,7 +1905,7 @@
    "id": 232130029,
    "place": 232130028,
    "name_ja": "貝吹のかぎ万燈",
-   "name_reading": null,
+   "name_reading": "かいふくのかぎまんとう",
    "name_en": null,
    "title_ja": null,
    "title_en": null,
@@ -1858,15 +1919,15 @@
    "motif": "fire",
    "rule": "F:8:14:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-14",
      "end": "2027-08-14",
      "month": 8,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1883,6 +1944,16 @@
     {
      "source": "nishio-tourism",
      "url": "https://nishiokanko.com/eventpage/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貝吹のかぎ万燈",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-now",
+     "url": "https://aichinow.pref.aichi.jp/events/calendar/2025-08-01/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1975,6 +2046,129 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/calendar/2026-06-01/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232130032,
+   "place": 232130033,
+   "name_ja": "幡頭神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/幡頭神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232130033,
+   "place": 232130034,
+   "name_ja": "崇運寺 盆踊り「ヤートセ」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り「ヤートセ」",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/崇運寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 232130034,
+   "place": 232130035,
+   "name_ja": "宝珠院 三河七福神 七夕大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:6:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-06",
+     "end": "2027-07-08",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/宝珠院_(西尾市)",
      "checked_on": "2026-12-25"
     }
    ]

@@ -3,7 +3,9 @@
   "id": "02441-001",
   "url": "https://aomori-tourism.com/event/detail_4113.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24410003
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -27,7 +29,9 @@
   "id": "02441-003",
   "url": "https://aomori-tourism.com/event/detail_8708.html",
   "source": "aomori-tourism",
-  "events": [],
+  "events": [
+   24410002
+  ],
   "kind": "city_tourism",
   "dates": "year",
   "newest_year": 2026,
@@ -58,6 +62,32 @@
  },
  {
   "id": "02441-006",
+  "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+  "source": "aomori-tourism",
+  "events": [
+   24410003
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02441-007",
+  "url": "https://aomori-tourism.com/event/index_3_0________.html",
+  "source": "aomori-tourism",
+  "events": [
+   24410002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02441-008",
   "url": "https://aomori-tourism.com/event/index_5_0________.html",
   "source": "aomori-tourism",
   "events": [
@@ -70,7 +100,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02441-007",
+  "id": "02441-009",
+  "url": "https://aomori-tourism.com/terms/index.html",
+  "source": "aomori-tourism",
+  "events": [],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02441-010",
+  "url": "https://aomori-tourism.com/topics/detail_4.html",
+  "source": "aomori-tourism",
+  "events": [
+   24410002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02441-011",
   "url": "https://aomorikokuspo2026.pref.aomori.lg.jp/cultural-program/place/",
   "source": "aomori-prefecture",
   "events": [],
@@ -81,7 +135,22 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02441-008",
+  "id": "02441-012",
+  "url": "https://sannohe-kankou.com/event/",
+  "source": "other",
+  "events": [
+   24410002,
+   24410003,
+   24410004
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": 2026,
+  "index": "https://sannohe-kankou.com/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "02441-013",
   "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html",
   "source": "aomori-prefecture",
   "events": [],
@@ -92,7 +161,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02441-009",
+  "id": "02441-014",
   "url": "https://www.town.sannohe.aomori.jp/soshiki/machidukuri/kankou/matsuri_ibento/4355.html",
   "source": "sannohe-town",
   "events": [
@@ -105,7 +174,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "02441-010",
+  "id": "02441-015",
   "url": "https://www.town.sannohe.aomori.jp/soshiki/machidukuri/kankou/matsuri_ibento/index.html",
   "source": "sannohe-town",
   "events": [],

@@ -27,6 +27,32 @@
  },
  {
   "id": "23113-003",
+  "url": "https://ja.wikipedia.org/wiki/川嶋神社_(名古屋市)",
+  "source": "wikipedia",
+  "events": [
+   231130007
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/川嶋神社_(名古屋市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23113-004",
+  "url": "https://ja.wikipedia.org/wiki/高牟神社_(名古屋市守山区)",
+  "source": "wikipedia",
+  "events": [
+   231130006
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高牟神社_(名古屋市守山区)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23113-005",
   "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/220/nagoya_matsuri_vol2.pdf",
   "source": "nagoya-city",
   "events": [
@@ -41,7 +67,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23113-004",
+  "id": "23113-006",
   "url": "https://www.city.nagoya.jp/kyoiku/page/0000127351.html",
   "source": "nagoya-city",
   "events": [
@@ -56,7 +82,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "23113-005",
+  "id": "23113-007",
   "url": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
   "source": "aichi-prefecture",
   "events": [
@@ -66,6 +92,20 @@
   "dates": "rule",
   "newest_year": 2020,
   "index": "https://www.pref.aichi.jp/uploaded/attachment/364128.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "23113-008",
+  "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+  "source": "aichi-prefecture",
+  "events": [
+   231130001,
+   231130002
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

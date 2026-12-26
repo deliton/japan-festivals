@@ -21,8 +21,8 @@
    "id": 52090002,
    "registry": null,
    "name_ja": "松館天満宮",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "まつだてすがわらじんじゃ",
+   "name_en": "Matsudate Sugawara Shrine",
    "kind": "shrine",
    "municipality": "05209",
    "address_ja": null,
@@ -179,12 +179,12 @@
    "kind": "shrine",
    "municipality": "05209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 40.110556,
-   "lon": 140.790333,
-   "precision": "point",
-   "position_source": "wikidata",
+   "town_ja": "八幡平",
+   "town_en": "Hachimantai",
+   "lat": 40.068493,
+   "lon": 140.778685,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": "Q20038509"
   },
   {
@@ -339,6 +339,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 52090023,
+   "registry": null,
+   "name_ja": "中新田集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "05209",
+   "address_ja": null,
+   "town_ja": "尾去沢",
+   "town_en": "Osarizawa",
+   "lat": 40.179767,
+   "lon": 140.741629,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -404,17 +421,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "lion_dance",
-   "rule": "M:4",
+   "rule": "F:4:25",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -440,6 +457,11 @@
     {
      "source": "akita-prefecture",
      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/松館天満宮三台山獅子大権現舞",
      "checked_on": "2026-12-25"
     }
    ]
@@ -747,10 +769,10 @@
    "category": "community",
    "scale": "national",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "F:8:21:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -764,10 +786,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-21",
+     "end": "2027-08-23",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -798,6 +820,11 @@
     {
      "source": "akita-prefecture",
      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/毛馬内の盆踊",
      "checked_on": "2026-12-25"
     }
    ]
@@ -920,17 +947,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:8",
+   "rule": "F:8:15:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
      "month": 8,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -941,6 +968,11 @@
     {
      "source": "akita-fan",
      "url": "https://akita-fun.jp/pamphlet_download/11/download.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天照皇御祖神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1411,6 +1443,129 @@
     {
      "source": "kazuno-city",
      "url": "https://www.city.kazuno.lg.jp/material/files/group/23/kazunochiikibunkazaihozonkatuyouchiikikeikaku_Mainstory_JanuaryChange.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52090025,
+   "place": 52090016,
+   "name_ja": "大日霊貴神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:27:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-27",
+     "end": "2027-04-28",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大日霊貴神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52090026,
+   "place": 52090012,
+   "name_ja": "天照皇御祖神社 五大尊舞の奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "五大尊舞の奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:12:26",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-26",
+     "end": "2027-12-26",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/天照皇御祖神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 52090027,
+   "place": 52090023,
+   "name_ja": "中新田の山の神のお祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:2:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "akita-prefecture",
+     "url": "https://common3.pref.akita.lg.jp/genkimura/event?title=&category_tag=&genre=&archive=&search=1",
      "checked_on": "2026-12-25"
     }
    ]

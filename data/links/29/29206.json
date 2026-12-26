@@ -1,10 +1,148 @@
 [
  {
   "id": "29206-001",
+  "url": "http://mobile.oomiwa.or.jp/saiten.html",
+  "source": "other",
+  "events": [
+   292060001,
+   292060012,
+   292060017,
+   292060018,
+   292060035,
+   292060046
+  ],
+  "kind": "shrine",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "http://mobile.oomiwa.or.jp/saiten.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-002",
+  "url": "https://ja.wikipedia.org/wiki/久延彦神社",
+  "source": "wikipedia",
+  "events": [
+   292060033,
+   292060034
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/久延彦神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-003",
+  "url": "https://ja.wikipedia.org/wiki/他田坐天照御魂神社",
+  "source": "wikipedia",
+  "events": [
+   292060026
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/他田坐天照御魂神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-004",
+  "url": "https://ja.wikipedia.org/wiki/大神神社",
+  "source": "wikipedia",
+  "events": [
+   292060035
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/大神神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-005",
+  "url": "https://ja.wikipedia.org/wiki/宗像神社%20(桜井市)",
+  "source": "wikipedia",
+  "events": [
+   292060028
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/宗像神社%20(桜井市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-006",
+  "url": "https://ja.wikipedia.org/wiki/忍坂坐生根神社",
+  "source": "wikipedia",
+  "events": [
+   292060025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/忍坂坐生根神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-007",
+  "url": "https://ja.wikipedia.org/wiki/忍坂山口坐神社",
+  "source": "wikipedia",
+  "events": [
+   292060027
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/忍坂山口坐神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-008",
+  "url": "https://ja.wikipedia.org/wiki/戸隠神社%20(桜井市)",
+  "source": "wikipedia",
+  "events": [
+   292060032
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/戸隠神社%20(桜井市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-009",
+  "url": "https://ja.wikipedia.org/wiki/穴師坐兵主神社",
+  "source": "wikipedia",
+  "events": [
+   292060029,
+   292060030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/穴師坐兵主神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-010",
+  "url": "https://ja.wikipedia.org/wiki/等彌神社",
+  "source": "wikipedia",
+  "events": [
+   292060031
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/等彌神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-011",
   "url": "https://local-media.heteml.net/archives/76423",
   "source": "localog",
   "events": [
    292060001,
+   292060003,
    292060004,
    292060005,
    292060006,
@@ -30,7 +168,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-002",
+  "id": "29206-012",
   "url": "https://nara.blue/2025-10gatu-ibento-matome/",
   "source": "nara-blue",
   "events": [
@@ -44,7 +182,98 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-003",
+  "id": "29206-013",
+  "url": "https://nara.blue/kako-maturi-ibento/",
+  "source": "nara-blue",
+  "events": [
+   292060012,
+   292060015,
+   292060036,
+   292060037
+  ],
+  "kind": "listing",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://nara.blue/kako-maturi-ibento/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-014",
+  "url": "https://sakuraikanko.com/cal/summerevents/",
+  "source": "other",
+  "events": [
+   292060007,
+   292060047,
+   292060048
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://sakuraikanko.com/cal/summerevents/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-015",
+  "url": "https://sakuraikanko.com/cal/winterevents/",
+  "source": "other",
+  "events": [
+   292060009,
+   292060010,
+   292060011,
+   292060018,
+   292060019,
+   292060020,
+   292060021,
+   292060036,
+   292060041,
+   292060042,
+   292060043,
+   292060044,
+   292060045,
+   292060046
+  ],
+  "kind": "tourism_association",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://sakuraikanko.com/cal/winterevents/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-016",
+  "url": "https://www.hasedera.or.jp/event/",
+  "source": "other",
+  "events": [
+   292060020,
+   292060021,
+   292060022,
+   292060042,
+   292060049,
+   292060050,
+   292060051,
+   292060052,
+   292060053
+  ],
+  "kind": "temple",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.hasedera.or.jp/event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-017",
+  "url": "https://www.pref.nara.jp/secure/326135/kenmin10.pdf",
+  "source": "other",
+  "events": [
+   292060016
+  ],
+  "kind": "city_policy",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-018",
   "url": "https://www.pref.nara.lg.jp/ikasu-nara/dentou/index.html",
   "source": "nara-prefecture",
   "events": [
@@ -57,7 +286,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-004",
+  "id": "29206-019",
   "url": "https://www.pref.nara.lg.jp/n138/17610.html",
   "source": "nara-prefecture",
   "events": [
@@ -70,7 +299,27 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-005",
+  "id": "29206-020",
+  "url": "https://www.tanzan.or.jp/gyouji.html",
+  "source": "other",
+  "events": [
+   292060005,
+   292060008,
+   292060013,
+   292060014,
+   292060015,
+   292060038,
+   292060039,
+   292060040
+  ],
+  "kind": "shrine",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.tanzan.or.jp/gyouji.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "29206-021",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa",
   "source": "nara-tourism",
   "events": [
@@ -83,7 +332,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-006",
+  "id": "29206-022",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=2",
   "source": "nara-tourism",
   "events": [
@@ -96,7 +345,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-007",
+  "id": "29206-023",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=3",
   "source": "nara-tourism",
   "events": [
@@ -109,7 +358,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-008",
+  "id": "29206-024",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?keyword=fdybvch8sa&p=5",
   "source": "nara-tourism",
   "events": [],
@@ -120,7 +369,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-009",
+  "id": "29206-025",
   "url": "https://yamatoji.nara-kankou.or.jp/003events/?l=01",
   "source": "nara-tourism",
   "events": [
@@ -133,7 +382,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "29206-010",
+  "id": "29206-026",
   "url": "https://yamatoji.nara-kankou.or.jp/page/page_60.html",
   "source": "nara-tourism",
   "events": [

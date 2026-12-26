@@ -237,9 +237,230 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 112070020,
+   "registry": null,
+   "name_ja": "昌安寺・大日堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "浦山",
+   "town_en": "Urayama",
+   "lat": 35.908369,
+   "lon": 139.071675,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112070021,
+   "registry": null,
+   "name_ja": "虚空蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 112070022,
+   "registry": null,
+   "name_ja": "豆早原公会堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "荒川白久",
+   "town_en": "Arakawa Shiroku",
+   "lat": 35.947803,
+   "lon": 138.989072,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112070023,
+   "registry": null,
+   "name_ja": "慈眼寺",
+   "name_reading": "じげんじ",
+   "name_en": "Jigen-ji Temple",
+   "kind": "temple",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "東町",
+   "town_en": "Higashimachi",
+   "lat": 35.992389,
+   "lon": 139.082722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q116981469"
+  },
+  {
+   "id": 112070025,
+   "registry": null,
+   "name_ja": "下久那の諏訪神社・下久那公会堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "久那",
+   "town_en": "Kuna",
+   "lat": 35.974731,
+   "lon": 139.049907,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112070026,
+   "registry": null,
+   "name_ja": "聖神社",
+   "name_reading": "ひじりじんじゃ",
+   "name_en": "Hijiri Shrine",
+   "kind": "shrine",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "黒谷",
+   "town_en": "Kuroya",
+   "lat": 36.050083,
+   "lon": 139.102583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11611104"
+  },
+  {
+   "id": 112070027,
+   "registry": null,
+   "name_ja": "秩父今宮神社",
+   "name_reading": null,
+   "name_en": "Chichibu Imamiya Shrine",
+   "kind": "shrine",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "中町",
+   "town_en": "Nakamachi",
+   "lat": 35.994917,
+   "lon": 139.080194,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11596110"
+  },
+  {
+   "id": 112070029,
+   "registry": null,
+   "name_ja": "羊山公園 芝桜の丘",
+   "name_reading": null,
+   "name_en": "Hitsujiyama Park",
+   "kind": "venue",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.985556,
+   "lon": 139.08875,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11608637"
+  },
+  {
+   "id": 112070030,
+   "registry": null,
+   "name_ja": "和銅出雲神社（聖神社境内）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "黒谷",
+   "town_en": "Kuroya",
+   "lat": 36.043812,
+   "lon": 139.109566,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 112070031,
+   "registry": null,
+   "name_ja": "番場町諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "11207",
+   "address_ja": null,
+   "town_ja": "番場町",
+   "town_en": "Bambamachi",
+   "lat": 35.996163,
+   "lon": 139.084455,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
+  {
+   "id": 112070002,
+   "place": 112070020,
+   "name_ja": "浦山の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SATSUN:10:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_festival/1185/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/festival/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": 112070003,
    "place": 112070003,
@@ -269,7 +490,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "year": 2027,
@@ -279,7 +500,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -287,12 +508,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1144/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -325,7 +546,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -333,12 +554,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1132/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -371,7 +592,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -379,12 +600,58 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1128/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070006,
+   "place": 112070021,
+   "name_ja": "虚空蔵尊縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:12:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-12",
+     "end": "2027-01-13",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_festival/986/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/festival/",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -417,7 +684,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -425,17 +692,17 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1017/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -468,7 +735,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -476,12 +743,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1013/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -514,7 +781,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -522,12 +789,17 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1007/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三峯神社",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -560,7 +832,7 @@
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -568,12 +840,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1002/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -606,7 +878,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -614,12 +886,17 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1349/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父三大春まつり",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -652,7 +929,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -660,12 +937,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1342/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -698,7 +975,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -706,17 +983,22 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1324/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父神社御田植祭",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -749,7 +1031,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -757,12 +1039,63 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1310/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070015,
+   "place": 112070022,
+   "name_ja": "白久の串人形芝居",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_festival/1295/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/festival/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -778,7 +1111,7 @@
    "official_url": null,
    "wikidata": null,
    "type": "matsuri",
-   "has_fireworks": false,
+   "has_fireworks": true,
    "category": "shrine",
    "scale": "regional",
    "motif": "danjiri",
@@ -795,7 +1128,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -803,17 +1136,73 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1273/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父川瀬祭",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070017,
+   "place": 112070023,
+   "name_ja": "あめ薬師縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-08",
+     "end": "2027-07-08",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_festival/1285/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/festival/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/慈眼寺_(秩父市)",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -846,7 +1235,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -854,12 +1243,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1252/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -892,7 +1281,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -900,17 +1289,17 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1245/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -943,7 +1332,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -951,12 +1340,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://buntama.pref.saitama.lg.jp/uploads/2026/04/行事予定リスト（080422）.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -989,7 +1378,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -997,7 +1386,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貴布禰神社_(秩父市)",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -1030,7 +1424,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -1038,7 +1432,12 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/貴布禰神社_(秩父市)",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -1071,7 +1470,7 @@
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -1079,7 +1478,7 @@
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -1112,7 +1511,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -1120,12 +1519,12 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1030/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -1158,7 +1557,7 @@
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     }
    ],
    "past": [],
@@ -1166,17 +1565,488 @@
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/p_festival/1195/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "chichibu-city",
      "url": "https://navi.city.chichibu.lg.jp/festival/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
     },
     {
      "source": "saitama-prefecture",
      "url": "https://www.pref.saitama.lg.jp/documents/27121/18_r7kensentakumukeminzokubunkazai.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父吉田の龍勢",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070028,
+   "place": 112070025,
+   "name_ja": "ジャランポン祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-08",
+     "end": "2026-03-08",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_festival/1333/",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/festival/",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070029,
+   "place": 112070008,
+   "name_ja": "三峯神社 大祭（太々神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭（太々神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:4:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三峯神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070030,
+   "place": 112070008,
+   "name_ja": "三峯神社 諏訪神社祭（獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "諏訪神社祭（獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:26:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-26",
+     "end": "2027-08-26",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三峯神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070031,
+   "place": 112070008,
+   "name_ja": "三峯神社 奥宮山開祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "奥宮山開祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三峯神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070032,
+   "place": 112070008,
+   "name_ja": "三峯神社 筒粥神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "筒粥神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/三峯神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070033,
+   "place": 112070026,
+   "name_ja": "聖神社 春季大祭（黒谷の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭（黒谷の獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:4:13:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/聖神社_(秩父市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070034,
+   "place": 112070030,
+   "name_ja": "和銅出雲神社 例祭（黒谷の獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/聖神社_(秩父市)",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070035,
+   "place": 112070027,
+   "name_ja": "秩父今宮神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父今宮神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070036,
+   "place": 112070031,
+   "name_ja": "番場町諏訪神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:27:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-27",
+     "end": "2027-09-27",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/秩父神社",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070037,
+   "place": 112070020,
+   "name_ja": "浦山の獅子舞 お盆",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "saitama-prefecture",
+     "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
+     "checked_on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": 112070039,
+   "place": 112070029,
+   "name_ja": "羊山公園 芝桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chichibu-city",
+     "url": "https://navi.city.chichibu.lg.jp/p_flower/1925/",
+     "checked_on": "2026-12-26"
     }
    ]
   }

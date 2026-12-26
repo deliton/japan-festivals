@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11209-002",
@@ -32,10 +32,142 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11209-004",
+  "url": "https://ja.wikipedia.org/wiki/八坂神社_(飯能市山手町)",
+  "source": "wikipedia",
+  "events": [
+   112090012
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/八坂神社_(飯能市山手町)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-005",
+  "url": "https://ja.wikipedia.org/wiki/加治神社",
+  "source": "wikipedia",
+  "events": [
+   112090017,
+   112090018
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/加治神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-006",
+  "url": "https://ja.wikipedia.org/wiki/富士浅間神社_(飯能市)",
+  "source": "wikipedia",
+  "events": [
+   112090025
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/富士浅間神社_(飯能市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-007",
+  "url": "https://ja.wikipedia.org/wiki/常楽院",
+  "source": "wikipedia",
+  "events": [
+   112090022
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/常楽院",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-008",
+  "url": "https://ja.wikipedia.org/wiki/心応寺",
+  "source": "wikipedia",
+  "events": [
+   112090021
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/心応寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-009",
+  "url": "https://ja.wikipedia.org/wiki/白髪白山神社",
+  "source": "wikipedia",
+  "events": [
+   112090019
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/白髪白山神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-010",
+  "url": "https://ja.wikipedia.org/wiki/福徳寺_(飯能市)",
+  "source": "wikipedia",
+  "events": [
+   112090023
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/福徳寺_(飯能市)",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-011",
+  "url": "https://ja.wikipedia.org/wiki/秩父御嶽神社",
+  "source": "wikipedia",
+  "events": [
+   112090024
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/秩父御嶽神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-012",
+  "url": "https://ja.wikipedia.org/wiki/竹寺",
+  "source": "wikipedia",
+  "events": [
+   112090020
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/竹寺",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-013",
+  "url": "https://ja.wikipedia.org/wiki/飯能まつり",
+  "source": "wikipedia",
+  "events": [
+   112090012,
+   112090016
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/飯能まつり",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11209-014",
   "url": "https://www.city.hanno.lg.jp/kanko_bunka_sports/moyooshimono/10935.html",
   "source": "hanno-city",
   "events": [
@@ -50,17 +182,20 @@
    112090009,
    112090010,
    112090011,
+   112090012,
    112090013,
-   112090015
+   112090014,
+   112090015,
+   112090016
   ],
   "kind": "city_culture",
   "dates": "year",
   "newest_year": 2027,
   "index": "https://www.city.hanno.lg.jp/kanko_bunka_sports/moyooshimono/10935.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11209-005",
+  "id": "11209-015",
   "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf",
   "source": "saitama-prefecture",
   "events": [
@@ -72,10 +207,10 @@
   "dates": "rule",
   "newest_year": 2025,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11209-006",
+  "id": "11209-016",
   "url": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
   "source": "saitama-prefecture",
   "events": [],
@@ -83,6 +218,6 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://www.pref.saitama.lg.jp/f2216/bunkazai-kensu.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  }
 ]

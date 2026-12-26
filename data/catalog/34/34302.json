@@ -16,6 +16,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 343020002,
+   "registry": null,
+   "name_ja": "多家神社",
+   "name_reading": "たけじんじゃ",
+   "name_en": "Take Shrine",
+   "kind": "shrine",
+   "municipality": "34302",
+   "address_ja": null,
+   "town_ja": "宮の町三丁目",
+   "town_en": "Miyanomachi 3",
+   "lat": 34.396035,
+   "lon": 132.510499,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11430665"
   }
  ],
  "events": [
@@ -61,6 +78,47 @@
     {
      "source": "hiroshima-city",
      "url": "https://www.city.hiroshima.lg.jp/kouiki/event/1027270/1012372.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 343020002,
+   "place": 343020002,
+   "name_ja": "多家神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E5%AE%B6%E7%A5%9E%E7%A4%BE",
      "checked_on": "2026-12-25"
     }
    ]

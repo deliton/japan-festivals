@@ -186,6 +186,125 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q30934100"
+  },
+  {
+   "id": 142140013,
+   "registry": null,
+   "name_ja": "大山寺",
+   "name_reading": null,
+   "name_en": "Ōyama-dera Temple",
+   "kind": "temple",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": "大山",
+   "town_en": "Oyama",
+   "lat": 35.429278,
+   "lon": 139.239361,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11434610"
+  },
+  {
+   "id": 142140014,
+   "registry": null,
+   "name_ja": "伊勢原駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142140015,
+   "registry": null,
+   "name_ja": "高部屋神社",
+   "name_reading": "たかべやじんじゃ",
+   "name_en": "Takabeya Shrine",
+   "kind": "shrine",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": "高森一丁目",
+   "town_en": "Takamori 1",
+   "lat": 35.406306,
+   "lon": 139.320444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11672973"
+  },
+  {
+   "id": 142140016,
+   "registry": null,
+   "name_ja": "上粕屋神社",
+   "name_reading": "かみかすやじんじゃ",
+   "name_en": "Kamikasuya Shrine",
+   "kind": "shrine",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": "上粕屋",
+   "town_en": "Kamikasuya",
+   "lat": 35.412,
+   "lon": 139.291694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30934148"
+  },
+  {
+   "id": 142140017,
+   "registry": null,
+   "name_ja": "比比多神社",
+   "name_reading": "ひびたじんじゃ",
+   "name_en": "Hibita Shrine",
+   "kind": "shrine",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": "上粕屋",
+   "town_en": "Kamikasuya",
+   "lat": 35.416111,
+   "lon": 139.279722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11547458"
+  },
+  {
+   "id": 142140018,
+   "registry": null,
+   "name_ja": "城ノ越公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 142140019,
+   "registry": null,
+   "name_ja": "日向",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "14214",
+   "address_ja": null,
+   "town_ja": "日向",
+   "town_en": "Hinata",
+   "lat": 35.437168,
+   "lon": 139.266978,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -277,6 +396,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -427,6 +551,11 @@
      "source": "isehara-tourism",
      "url": "https://isehara-kanko.com/fes/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/比々多神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -472,6 +601,11 @@
     {
      "source": "isehara-tourism",
      "url": "https://isehara-kanko.com/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -538,6 +672,62 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140009,
+   "place": 142140014,
+   "name_ja": "伊勢原観光道灌まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "isehara-city",
+     "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/fes/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/dokan-festival/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -626,6 +816,11 @@
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -708,6 +903,11 @@
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大山阿夫利神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -749,6 +949,11 @@
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/比々多神社",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -789,6 +994,11 @@
     {
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1036,6 +1246,11 @@
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1137,17 +1352,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:9",
+   "rule": "F:9:21",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1158,6 +1373,11 @@
     {
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/伊勢原大神宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1199,6 +1419,339 @@
     {
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大山阿夫利神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140027,
+   "place": 142140015,
+   "name_ja": "高部屋神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/高部屋神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140028,
+   "place": 142140016,
+   "name_ja": "上粕屋神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/上粕屋神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140029,
+   "place": 142140017,
+   "name_ja": "比比多神社 例大祭（上粕屋・子易明神）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（上粕屋・子易明神）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/比比多神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140030,
+   "place": 142140003,
+   "name_ja": "比々多神社 どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/比々多神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140031,
+   "place": 142140003,
+   "name_ja": "比々多神社 人形感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "人形感謝祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-17",
+     "end": "2027-03-17",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/比々多神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140032,
+   "place": 142140018,
+   "name_ja": "どんと焼き商工祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140033,
+   "place": 142140019,
+   "name_ja": "日向の虫送り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "虫送り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 142140034,
+   "place": 142140013,
+   "name_ja": "大山寺 五壇護摩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "五壇護摩",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:2:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
      "checked_on": "2026-12-25"
     }
    ]

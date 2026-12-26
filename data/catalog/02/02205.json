@@ -9,12 +9,12 @@
    "kind": "venue",
    "municipality": "02205",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "金木町",
+   "town_en": "Kanagicho",
+   "lat": 40.920577,
+   "lon": 140.551904,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -66,6 +66,176 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22050006,
+   "registry": null,
+   "name_ja": "菊ヶ丘運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22050007,
+   "registry": null,
+   "name_ja": "岩木川河川敷 北斗グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 22050008,
+   "registry": null,
+   "name_ja": "川倉賽の河原地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "金木町川倉",
+   "town_en": "Kanagicho Kawakura",
+   "lat": 40.92653,
+   "lon": 140.459498,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050009,
+   "registry": null,
+   "name_ja": "道の駅 十三湖高原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "相内",
+   "town_en": "Aiuchi",
+   "lat": 41.058497,
+   "lon": 140.35717,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050010,
+   "registry": null,
+   "name_ja": "相内地区一円",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "相内",
+   "town_en": "Aiuchi",
+   "lat": 41.058497,
+   "lon": 140.35717,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050011,
+   "registry": null,
+   "name_ja": "十三地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "十三",
+   "town_en": "Jusan",
+   "lat": 41.021931,
+   "lon": 140.328276,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050012,
+   "registry": null,
+   "name_ja": "金木町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "金木町",
+   "town_en": "Kanagicho",
+   "lat": 40.920577,
+   "lon": 140.551904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050013,
+   "registry": null,
+   "name_ja": "津軽三味線会館 屋外ステージ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "金木町",
+   "town_en": "Kanagicho",
+   "lat": 40.920577,
+   "lon": 140.551904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050014,
+   "registry": null,
+   "name_ja": "新十三漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "十三",
+   "town_en": "Jusan",
+   "lat": 41.021931,
+   "lon": 140.328276,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 22050015,
+   "registry": null,
+   "name_ja": "中の島ブリッジパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "02205",
+   "address_ja": null,
+   "town_ja": "十三",
+   "town_en": "Jusan",
+   "lat": 41.021931,
+   "lon": 140.328276,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -134,6 +304,11 @@
      "source": "goshogawara-city",
      "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/2026-0406-1626-771.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r804.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -195,6 +370,244 @@
     {
      "source": "goshogawara-city",
      "url": "https://www.city.goshogawara.lg.jp/mayor/2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050003,
+   "place": 22050007,
+   "name_ja": "五所川原花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-03",
+     "end": "2027-08-03",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-03",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_3340.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_1_2__55.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/五所川原立佞武多",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050005,
+   "place": 22050008,
+   "name_ja": "川倉賽の河原地蔵尊例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-04",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_2565.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050006,
+   "place": 22050009,
+   "name_ja": "十三湖高原まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-23",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_3375.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050007,
+   "place": 22050010,
+   "name_ja": "相内の虫送り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/aiuchi-mushiokuri_R8.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:6:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-12",
+     "end": "2027-06-12",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-06-14",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-06-13",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/detail_10082.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-tourism",
+     "url": "https://aomori-tourism.com/event/index_5_0________.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/aiuchi-mushiokuri_R8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/mayor/2025.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -314,6 +727,318 @@
     {
      "source": "goshogawara-city",
      "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/wakimoto-oyamasankei_R8.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050010,
+   "place": 22050011,
+   "name_ja": "十三の砂山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/tosa-sunayamamatsuri_R8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/mayor/2025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050012,
+   "place": 22050006,
+   "name_ja": "菊ヶ丘運動公園桜祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-04-25",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/oshirase/kankou/2026-0406-1637-804.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r804.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050013,
+   "place": 22050012,
+   "name_ja": "金木町虫送り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-06-15",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/mayor/2025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050014,
+   "place": 22050013,
+   "name_ja": "かなぎ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-14",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-14",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/mayor/2025.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r808.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050015,
+   "place": 22050014,
+   "name_ja": "五所川原市マリンフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-30",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "goshogawara-city",
+     "url": "https://www.city.goshogawara.lg.jp/mayor/2025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 22050016,
+   "place": 22050015,
+   "name_ja": "十三湖超しじみフェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-09-06",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "aomori-prefecture",
+     "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/se-renkei/seihokurenkei_ibento_r809.html",
      "checked_on": "2026-12-25"
     }
    ]

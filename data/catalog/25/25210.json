@@ -26,8 +26,8 @@
    "kind": "shrine",
    "municipality": "25210",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "三上",
+   "town_en": "Mikami",
    "lat": 35.049809,
    "lon": 136.027388,
    "precision": "point",
@@ -52,6 +52,40 @@
    "wikidata": null
   },
   {
+   "id": 252100004,
+   "registry": null,
+   "name_ja": "悠紀斎田記念田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": "三上",
+   "town_en": "Mikami",
+   "lat": 35.049728,
+   "lon": 136.031134,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 252100005,
+   "registry": null,
+   "name_ja": "琵琶湖畔",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 252100007,
    "registry": null,
    "name_ja": "妓王寺",
@@ -67,6 +101,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 252100009,
+   "registry": null,
+   "name_ja": "大笹原神社",
+   "name_reading": "おおささはらじんじゃ",
+   "name_en": "Ōsasahara Shrine",
+   "kind": "shrine",
+   "municipality": "25210",
+   "address_ja": null,
+   "town_ja": "大篠原",
+   "town_en": "Oshinohara",
+   "lat": 35.07649,
+   "lon": 136.06585,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11438451"
   }
  ],
  "events": [
@@ -129,8 +180,8 @@
    "motif": "general",
    "rule": "MON:10:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -146,8 +197,18 @@
    "past": [],
    "sources": [
     {
+     "source": "biwako-visitors",
+     "url": "https://www.biwako-visitors.jp/event/detail/26425/",
+     "checked_on": "2026-12-25"
+    },
+    {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/82698",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御上神社",
      "checked_on": "2026-12-25"
     }
    ]
@@ -179,6 +240,88 @@
      "end": "2027-02-25",
      "month": 2,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/82698",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100004,
+   "place": 252100004,
+   "name_ja": "悠紀斎田お田植えまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/82698",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100005,
+   "place": 252100005,
+   "name_ja": "おいでやす野洲市夏まつり・花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -235,6 +378,88 @@
     {
      "source": "biwako-visitors",
      "url": "https://www.biwako-visitors.jp/event/?ec=event05",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100009,
+   "place": 252100009,
+   "name_ja": "大笹原神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大笹原神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 252100010,
+   "place": 252100002,
+   "name_ja": "御上神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-14",
+     "end": "2027-05-14",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/御上神社",
      "checked_on": "2026-12-25"
     }
    ]

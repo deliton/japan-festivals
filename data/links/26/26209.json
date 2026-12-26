@@ -1,6 +1,47 @@
 [
  {
   "id": "26209-001",
+  "url": "https://ja.wikipedia.org/wiki/神足神社",
+  "source": "wikipedia",
+  "events": [
+   262090008
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/神足神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26209-002",
+  "url": "https://ja.wikipedia.org/wiki/角宮神社",
+  "source": "wikipedia",
+  "events": [
+   262090009
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/角宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26209-003",
+  "url": "https://ja.wikipedia.org/wiki/長岡天満宮",
+  "source": "wikipedia",
+  "events": [
+   262090001,
+   262090010,
+   262090011
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/長岡天満宮",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26209-004",
   "url": "https://www.city.nagaokakyo.lg.jp/0000015387.html",
   "source": "nagaokakyo-city",
   "events": [
@@ -13,7 +54,31 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "26209-002",
+  "id": "26209-005",
+  "url": "https://www.kyoto-kankou.or.jp/event",
+  "source": "kyoto-tourism-federation",
+  "events": [],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26209-006",
+  "url": "https://www.kyoto-kankou.or.jp/event/733",
+  "source": "kyoto-tourism-federation",
+  "events": [
+   262090007
+  ],
+  "kind": "city_tourism",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.kyoto-kankou.or.jp/event/733",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "26209-007",
   "url": "https://www.pref.kyoto.jp/kyotoyamashiro/literary.html",
   "source": "kyoto-prefecture",
   "events": [

@@ -69,6 +69,23 @@
    "wikidata": "Q11558614"
   },
   {
+   "id": 141080005,
+   "registry": null,
+   "name_ja": "海の公園",
+   "name_reading": null,
+   "name_en": "Umi no Kōen",
+   "kind": "venue",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.3395,
+   "lon": 139.635139,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11558614"
+  },
+  {
    "id": 141080006,
    "registry": null,
    "name_ja": "横浜・八景島シーパラダイス",
@@ -101,6 +118,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 141080008,
+   "registry": null,
+   "name_ja": "龍華寺",
+   "name_reading": null,
+   "name_en": "Ryuge-ji Temple",
+   "kind": "temple",
+   "municipality": "14108",
+   "address_ja": null,
+   "town_ja": "洲崎町",
+   "town_en": "Susakicho",
+   "lat": 35.334583,
+   "lon": 139.626528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28690790"
   }
  ],
  "events": [
@@ -284,6 +318,63 @@
    ]
   },
   {
+   "id": 141080005,
+   "place": 141080005,
+   "name_ja": "金沢まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-30",
+     "state": "held"
+    },
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kanagawa-tourism",
+     "url": "https://kanagawa-kankou.or.jp/theme_list/fireworks/list",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokohama-city",
+     "url": "https://www.city.yokohama.lg.jp/kanazawa/kurashi/kyodo_manabi/kyodo_shien/chiiki/kanazawamaturi/maturi2025/maturi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 141080006,
    "place": 141080006,
    "name_ja": "横浜・八景島シーパラダイス 花火シンフォニア",
@@ -371,6 +462,47 @@
     {
      "source": "yokohama-city",
      "url": "https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r808_r811.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141080008,
+   "place": 141080008,
+   "name_ja": "龍華寺 ぼたん祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ぼたん祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/龍華寺_(横浜市)",
      "checked_on": "2026-12-25"
     }
    ]

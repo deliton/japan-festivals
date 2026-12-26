@@ -28,6 +28,19 @@
  },
  {
   "id": "30401-003",
+  "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/siokake.html",
+  "source": "wakayama-prefecture",
+  "events": [
+   304010004
+  ],
+  "kind": "city_culture",
+  "dates": "rule",
+  "newest_year": 2012,
+  "index": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/siokake.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30401-004",
   "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/yuzaki.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -40,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-004",
+  "id": "30401-005",
   "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
   "source": "wakayama-prefecture",
   "events": [],
@@ -51,7 +64,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-005",
+  "id": "30401-006",
   "url": "https://www.nankishirahama.jp/",
   "source": "nanki-shirahama-tourism",
   "events": [],
@@ -62,7 +75,44 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-006",
+  "id": "30401-007",
+  "url": "https://www.nankishirahama.jp/infolist/cat_event/",
+  "source": "nanki-shirahama-tourism",
+  "events": [],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.nankishirahama.jp/infolist/cat_event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30401-008",
+  "url": "https://www.nankishirahama.jp/news/15473/",
+  "source": "nanki-shirahama-tourism",
+  "events": [
+   304010005
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.nankishirahama.jp/news/15473/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30401-009",
+  "url": "https://www.nankishirahama.jp/news/17652/",
+  "source": "nanki-shirahama-tourism",
+  "events": [
+   304010011
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.nankishirahama.jp/infolist/cat_event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30401-010",
   "url": "https://www.nankishirahama.jp/news/19125/",
   "source": "nanki-shirahama-tourism",
   "events": [
@@ -75,13 +125,28 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-007",
+  "id": "30401-011",
+  "url": "https://www.nankishirahama.jp/news/19882/",
+  "source": "nanki-shirahama-tourism",
+  "events": [
+   304010007,
+   304010008
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://www.nankishirahama.jp/infolist/cat_event/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30401-012",
   "url": "https://www.nankishirahama.jp/wp-content/uploads/d2f4cb26e31792bda0768fca4730fdaa.pdf",
   "source": "nanki-shirahama-tourism",
   "events": [
    304010003,
    304010005,
    304010007,
+   304010008,
    304010010
   ],
   "kind": "tourism_association",
@@ -91,7 +156,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-008",
+  "id": "30401-013",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -104,7 +169,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-009",
+  "id": "30401-014",
   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
   "source": "wakayama-prefecture",
   "events": [
@@ -117,7 +182,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-010",
+  "id": "30401-015",
   "url": "https://www.wakayama-kanko.or.jp/events/detail_4292.html",
   "source": "wakayama-tourism",
   "events": [
@@ -130,7 +195,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-011",
+  "id": "30401-016",
+  "url": "https://www.wakayama-kanko.or.jp/events/detail_4382.html",
+  "source": "wakayama-tourism",
+  "events": [
+   304010002
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.wakayama-kanko.or.jp/events/detail_4382.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "30401-017",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__7.html",
   "source": "wakayama-tourism",
   "events": [],
@@ -141,10 +219,12 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "30401-012",
+  "id": "30401-018",
   "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__8.html",
   "source": "wakayama-tourism",
-  "events": [],
+  "events": [
+   304010002
+  ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2027,

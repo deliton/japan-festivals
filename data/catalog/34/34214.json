@@ -18,6 +18,23 @@
    "wikidata": null
   },
   {
+   "id": 342140003,
+   "registry": null,
+   "name_ja": "西尾山八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
    "id": 342140004,
    "registry": null,
    "name_ja": "神幸神社",
@@ -120,6 +137,23 @@
    "wikidata": null
   },
   {
+   "id": 342140010,
+   "registry": null,
+   "name_ja": "西勝寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "34214",
+   "address_ja": null,
+   "town_ja": "美土里町生田",
+   "town_en": "Midoricho Ikeda",
+   "lat": 34.804141,
+   "lon": 132.588063,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
    "id": 342140015,
    "registry": null,
    "name_ja": "吉田運動公園",
@@ -186,6 +220,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 342140021,
+   "registry": null,
+   "name_ja": "高宮ハーモニー広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34214",
+   "address_ja": null,
+   "town_ja": "高宮町佐々部",
+   "town_en": "Takamiyacho Sasabe",
+   "lat": 34.785996,
+   "lon": 132.715687,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342140022,
+   "registry": null,
+   "name_ja": "清神社",
+   "name_reading": "すがじんじゃ",
+   "name_en": "Suga Shrine",
+   "kind": "shrine",
+   "municipality": "34214",
+   "address_ja": null,
+   "town_ja": "吉田町吉田",
+   "town_en": "Yoshidacho Yoshida",
+   "lat": 34.669972,
+   "lon": 132.705667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11561364"
+  },
+  {
+   "id": 342140023,
+   "registry": null,
+   "name_ja": "宮崎神社",
+   "name_reading": "みやざきじんじゃ",
+   "name_en": "Miyazaki Shrine",
+   "kind": "shrine",
+   "municipality": "34214",
+   "address_ja": null,
+   "town_ja": "吉田町相合",
+   "town_en": "Yoshidacho Aio",
+   "lat": 34.688799,
+   "lon": 132.687605,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342140024,
+   "registry": null,
+   "name_ja": "神楽門前湯治村 神楽ドーム",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -216,6 +318,47 @@
      "end": "2027-10-01",
      "month": 10,
      "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342140003,
+   "place": 342140003,
+   "name_ja": "西尾山八幡神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -477,6 +620,47 @@
    ]
   },
   {
+   "id": 342140010,
+   "place": 342140010,
+   "name_ja": "生田の花笠おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hiroshima-prefecture",
+     "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 342140015,
    "place": 342140015,
    "name_ja": "一心祭り",
@@ -610,6 +794,57 @@
    ]
   },
   {
+   "id": 342140018,
+   "place": 342140021,
+   "name_ja": "高宮神楽まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.akitakata.jp/ja/shisei/section/syoukou/u552/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akitakata-tourism",
+     "url": "https://akitakata-kankou.jp/touristspot/8115/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=10",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
    "id": 342140019,
    "place": 342140018,
    "name_ja": "元就の里神楽共演大会",
@@ -651,6 +886,129 @@
     {
      "source": "akitakata-tourism",
      "url": "https://akitakata-kankou.jp/event/21900/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342140022,
+   "place": 342140022,
+   "name_ja": "清神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342140023,
+   "place": 342140023,
+   "name_ja": "宮崎神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%A5%9E%E7%A4%BE_(%E5%AE%89%E8%8A%B8%E9%AB%98%E7%94%B0%E5%B8%82)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 342140024,
+   "place": 342140024,
+   "name_ja": "米舞まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.npo-hiroshima.jp/cgi-bin/schedule2/sche14.cgi?year=2026&mon=10",
      "checked_on": "2026-12-25"
     }
    ]

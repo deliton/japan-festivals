@@ -8,7 +8,7 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://buntama.pref.saitama.lg.jp/bunka/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11202-002",
@@ -19,7 +19,7 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11202-003",
@@ -32,34 +32,174 @@
   "dates": "year",
   "newest_year": 2025,
   "index": "https://chocotabi-saitama.jp/event/42039/",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
   "id": "11202-004",
-  "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/index.html",
-  "source": "kumagaya-city",
-  "events": [],
-  "kind": "city_events",
+  "url": "https://ja.wikipedia.org/wiki/上之村神社",
+  "source": "wikipedia",
+  "events": [
+   112020026
+  ],
+  "kind": "wikipedia",
   "dates": "none",
   "newest_year": null,
-  "index": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/index.html",
+  "index": "https://ja.wikipedia.org/wiki/上之村神社",
   "checked_on": "2026-12-25"
  },
  {
   "id": "11202-005",
+  "url": "https://ja.wikipedia.org/wiki/古宮神社",
+  "source": "wikipedia",
+  "events": [
+   112020025,
+   112020027,
+   112020028
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/古宮神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-006",
+  "url": "https://ja.wikipedia.org/wiki/熊谷うちわ祭",
+  "source": "wikipedia",
+  "events": [
+   112020001
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊谷うちわ祭",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-007",
+  "url": "https://ja.wikipedia.org/wiki/熊谷花火大会",
+  "source": "wikipedia",
+  "events": [
+   112020029
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/熊谷花火大会",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-008",
+  "url": "https://ja.wikipedia.org/wiki/高城神社",
+  "source": "wikipedia",
+  "events": [
+   112020007,
+   112020013,
+   112020030
+  ],
+  "kind": "wikipedia",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/高城神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-009",
+  "url": "https://www.city.kumagaya.lg.jp/about/kouhou/shiho/reiwa7nendo/2025-7.files/2025.7.1-11.pdf",
+  "source": "kumagaya-city",
+  "events": [
+   112020001,
+   112020003,
+   112020004,
+   112020005,
+   112020006,
+   112020023
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-010",
+  "url": "https://www.city.kumagaya.lg.jp/about/kouhou/shiho/reiwa8nendo/2026-7.files/2026.7.1-11.pdf",
+  "source": "kumagaya-city",
+  "events": [
+   112020003,
+   112020004,
+   112020005,
+   112020006,
+   112020023
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-011",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/index.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020014
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/index.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-012",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/kumagayasakura.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020020
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/kumagayasakura.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-013",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/syunnkireitaisai.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020010
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/event/maturi/syunnkireitaisai.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-014",
   "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
   "source": "kumagaya-city",
   "events": [
-   112020002
+   112020002,
+   112020003,
+   112020004,
+   112020005,
+   112020006,
+   112020007,
+   112020010,
+   112020012,
+   112020013
   ],
   "kind": "city_events",
   "dates": "none",
   "newest_year": null,
   "index": "https://www.city.kumagaya.lg.jp/kanko/matsuri/index.html",
-  "checked_on": "2026-12-25"
+  "checked_on": "2026-12-26"
  },
  {
-  "id": "11202-006",
+  "id": "11202-015",
   "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/kumagayautiwamaturi/index.html",
   "source": "kumagaya-city",
   "events": [
@@ -69,6 +209,61 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.kumagaya.lg.jp/kanko/matsuri/kumagayautiwamaturi/index.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-016",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/syuukireitaisai.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020012
+  ],
+  "kind": "city_events",
+  "dates": "none",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/matsuri/syuukireitaisai.html",
   "checked_on": "2026-12-25"
+ },
+ {
+  "id": "11202-017",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/kankoguidemap.files/kumagayaguidemap2024.pdf",
+  "source": "kumagaya-city",
+  "events": [
+   112020007,
+   112020013,
+   112020014,
+   112020020
+  ],
+  "kind": "city_tourism",
+  "dates": "none",
+  "newest_year": 2024,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/midokoro/kankoguidemap.files/kumagayaguidemap2024.pdf",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-018",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/menumasyoudenzan/saijiki.html",
+  "source": "kumagaya-city",
+  "events": [
+   112020010,
+   112020012,
+   112020024
+  ],
+  "kind": "city_tourism",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.kumagaya.lg.jp/kanko/midokoro/menumasyoudenzan/saijiki.html",
+  "checked_on": "2026-12-26"
+ },
+ {
+  "id": "11202-019",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/rekisi/bunkazai/mukeiminzoku/index.html",
+  "source": "kumagaya-city",
+  "events": [],
+  "kind": "city_culture",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-26"
  }
 ]

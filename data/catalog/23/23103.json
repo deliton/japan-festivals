@@ -1,29 +1,97 @@
 {
  "places": [
   {
-   "id": 231030001,
-   "registry": null,
-   "name_ja": "多奈波太神社周辺",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "23103",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 231030002,
    "registry": null,
    "name_ja": "山田天満宮",
    "name_reading": null,
    "name_en": null,
    "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": "山田町三丁目",
+   "town_en": "Yamadacho 3",
+   "lat": 35.196627,
+   "lon": 136.938149,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 231030003,
+   "registry": null,
+   "name_ja": "多奈波太神社",
+   "name_reading": "たなばたじんじゃ",
+   "name_en": "Tanabata Shrine",
+   "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": "金城四丁目",
+   "town_en": "Kinjo 4",
+   "lat": 35.193222,
+   "lon": 136.905694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11430658"
+  },
+  {
+   "id": 231030005,
+   "registry": null,
+   "name_ja": "羊神社",
+   "name_reading": "ひつじじんじゃ",
+   "name_en": "Hitsuji Shrine (Nagoya)",
+   "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": "辻町五丁目",
+   "town_en": "Tsujicho 5",
+   "lat": 35.207396,
+   "lon": 136.926458,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120105"
+  },
+  {
+   "id": 231030006,
+   "registry": null,
+   "name_ja": "別小江神社",
+   "name_reading": "わけおえじんじゃ",
+   "name_en": "Wakeoe Shrine",
+   "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": "安井四丁目",
+   "town_en": "Yasui 4",
+   "lat": 35.210436,
+   "lon": 136.921015,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120898"
+  },
+  {
+   "id": 231030007,
+   "registry": null,
+   "name_ja": "味鋺神社",
+   "name_reading": "あじまじんじゃ",
+   "name_en": "Ajima Shrine",
+   "kind": "shrine",
+   "municipality": "23103",
+   "address_ja": null,
+   "town_ja": "楠味鋺二丁目",
+   "town_en": "Kusunokiajima 2",
+   "lat": 35.218546,
+   "lon": 136.927955,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11417045"
+  },
+  {
+   "id": 231030008,
+   "registry": null,
+   "name_ja": "北区役所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
    "municipality": "23103",
    "address_ja": null,
    "town_ja": null,
@@ -38,11 +106,11 @@
  "events": [
   {
    "id": 231030001,
-   "place": 231030001,
+   "place": 231030003,
    "name_ja": "多奈波太神社 七夕祭り",
    "name_reading": null,
    "name_en": null,
-   "title_ja": null,
+   "title_ja": "七夕祭り",
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
@@ -129,6 +197,263 @@
     {
      "source": "nagoya-tourism",
      "url": "https://www.nagoya-info.jp/event/detail/105/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "aichi-prefecture",
+     "url": "https://www.pref.aichi.jp/uploaded/attachment/607301.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030003,
+   "place": 231030005,
+   "name_ja": "羊神社 左義長",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "左義長",
+   "title_en": "Sagicho Fire Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/羊神社_(名古屋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030004,
+   "place": 231030005,
+   "name_ja": "羊神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/羊神社_(名古屋市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030005,
+   "place": 231030006,
+   "name_ja": "別小江神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-11",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/別小江神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030006,
+   "place": 231030007,
+   "name_ja": "味鋺神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/味鋺神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030007,
+   "place": 231030003,
+   "name_ja": "多奈波太神社 左義長祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "左義長祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/多奈波太神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 231030008,
+   "place": 231030008,
+   "name_ja": "北区区民まつり きた・きたフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-10-19",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/mayor/1043308/ugoki/1035716/1042769.html",
      "checked_on": "2026-12-25"
     }
    ]

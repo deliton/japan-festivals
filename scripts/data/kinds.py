@@ -144,6 +144,8 @@ MOTIF_KINDS = {
 }
 FLOATS = ("danjiri", "futon_daiko")
 DANJIRI_LAND = (0, 27, 28, 29, 30, 33, 36)
+TSUGARU_FAIRS = re.compile(r"宵宮")
+AOMORI = 2
 QUIET_RITES = ("nagoshi", "thanksgiving", "moon")
 FLOATING_DAYS = {"UMA": "hatsuuma", "SETSU": "setsubun"}
 TOWN_SUMMER = re.compile(r"夏|なつ|サマー|納涼|夕涼|ゆかた|浴衣")
@@ -152,8 +154,12 @@ CITY_NAMES = re.compile(r"[市区町村]民(?:さくら)?まつり|[市区町]�
 TEMPLE_ONLY = ("hanamatsuri",)
 HOLY_DAYS = ("ennichi",)
 LAST_MONTH = re.compile(r"[A-Z]+:12:")
-GENERAL = ("shrine_festival", "temple_festival", "city_festival", "town_festival", "town_summer")
+GENERAL = ("shrine_festival", "temple_festival", "city_festival", "town_festival", "town_summer", "yomiya")
 KINDS = (*(name for name, _ in (*RULES, *SHRINE_SEASONS)), *GENERAL)
+
+
+def prefecture_of(event: dict) -> int:
+    return int(event["id"]) // 10_000_000
 
 
 def first_match(rules: tuple[tuple[str, str], ...], text: str) -> str | None:
@@ -182,7 +188,7 @@ def kind_by_motif(event: dict) -> str | None:
         return "goma"
     if event["motif"] == "lantern" and event["category"] != "shrine":
         return "lights"
-    if event["motif"] == "danjiri" and int(event["id"]) // 10_000_000 not in DANJIRI_LAND:
+    if event["motif"] == "danjiri" and prefecture_of(event) not in DANJIRI_LAND:
         return "floats"
     return MOTIF_KINDS.get(event["motif"])
 
@@ -204,4 +210,6 @@ def kind_of(event: dict, place: str = "") -> str:
     name = own_name(event, place)
     if CITY_NAMES.search(name):
         return "city_festival"
+    if prefecture_of(event) == AOMORI and TSUGARU_FAIRS.search(name):
+        return "yomiya"
     return named_kind(event, name) or kind_by_day(event) or kind_by_motif(event) or general_kind(event, name)

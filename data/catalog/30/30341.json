@@ -464,15 +464,25 @@
    "motif": "fire",
    "rule": "F:12:31",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-12-31",
      "end": "2027-12-31",
      "month": 12,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -493,6 +503,11 @@
     {
      "source": "wakayama-prefecture",
      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/tamatu.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsuragi-town",
+     "url": "https://www.town.katsuragi.wakayama.jp/040/010/020/20170330113939.html",
      "checked_on": "2026-12-25"
     }
    ]

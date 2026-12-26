@@ -1,0 +1,341 @@
+{
+ "places": [
+  {
+   "id": 362030001,
+   "registry": null,
+   "name_ja": "小松島みなと交流センターkocolo",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 362030002,
+   "registry": null,
+   "name_ja": "立江八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 362030003,
+   "registry": null,
+   "name_ja": "小松島町新港地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 362030004,
+   "registry": null,
+   "name_ja": "天王社",
+   "name_reading": null,
+   "name_en": "Tennō Shrine",
+   "kind": "shrine",
+   "municipality": "36203",
+   "address_ja": null,
+   "town_ja": "田野町",
+   "town_en": "Tanocho",
+   "lat": 33.97694,
+   "lon": 134.58722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124496684"
+  },
+  {
+   "id": 362030008,
+   "registry": null,
+   "name_ja": "立江寺",
+   "name_reading": null,
+   "name_en": "Tatsue-ji Temple",
+   "kind": "temple",
+   "municipality": "36203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.967861,
+   "lon": 134.605806,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11598034"
+  }
+ ],
+ "events": [
+  {
+   "id": 362030001,
+   "place": 362030001,
+   "name_ja": "こまつしま大晦日花火フェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/75593",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/kanko/matsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362030003,
+   "place": 362030002,
+   "name_ja": "立江八幡神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/63058",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/komatsushima-navi/first/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362030004,
+   "place": 362030003,
+   "name_ja": "小松島港まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/komatsushima-navi/first/event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/70853",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/kanko/matsuri/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/小松島港まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362030005,
+   "place": 362030004,
+   "name_ja": "田野の天王社稚児三番叟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "W:10:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00033756/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/komatsushima-navi/first/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 362030009,
+   "place": 362030008,
+   "name_ja": "立江寺 初会式／植木市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初会式／植木市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:23:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-23",
+     "end": "2027-02-25",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "komatsushima-city",
+     "url": "https://www.city.komatsushima.lg.jp/komatsushima-navi/first/event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

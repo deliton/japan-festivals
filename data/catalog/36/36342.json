@@ -1,0 +1,569 @@
+{
+ "places": [
+  {
+   "id": 363420001,
+   "registry": null,
+   "name_ja": "神山温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420002,
+   "registry": null,
+   "name_ja": "明王寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420003,
+   "registry": null,
+   "name_ja": "小野天王神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420004,
+   "registry": null,
+   "name_ja": "阿川梅の里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420005,
+   "registry": null,
+   "name_ja": "神山森林公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420006,
+   "registry": null,
+   "name_ja": "阿川小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420007,
+   "registry": null,
+   "name_ja": "広野小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420008,
+   "registry": null,
+   "name_ja": "旧鬼籠野小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 363420010,
+   "registry": null,
+   "name_ja": "天王山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36342",
+   "address_ja": null,
+   "town_ja": "神領",
+   "town_en": "Jinryo",
+   "lat": 33.960897,
+   "lon": 134.357144,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 363420001,
+   "place": 363420001,
+   "name_ja": "神山温泉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1472",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420002,
+   "place": 363420002,
+   "name_ja": "明王寺しだれ桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "しだれ桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/2217",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420003,
+   "place": 363420003,
+   "name_ja": "小野さくら野農村舞台公演",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/2093",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420004,
+   "place": 363420004,
+   "name_ja": "阿川梅の里 梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梅まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/2230",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420005,
+   "place": 363420005,
+   "name_ja": "神山森林公園秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1516",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420006,
+   "place": 363420005,
+   "name_ja": "神山森林公園さくら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さくら祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/2145",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420007,
+   "place": 363420006,
+   "name_ja": "神山町阿川地区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420008,
+   "place": 363420007,
+   "name_ja": "神山町広野地区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420009,
+   "place": 363420008,
+   "name_ja": "神山町鬼籠野地区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 363420011,
+   "place": 363420010,
+   "name_ja": "天王山打上花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "打上花火",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

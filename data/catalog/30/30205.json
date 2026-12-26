@@ -1,0 +1,414 @@
+{
+ "places": [
+  {
+   "id": 302050001,
+   "registry": null,
+   "name_ja": "小竹八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30205",
+   "address_ja": null,
+   "town_ja": "薗",
+   "town_en": "Sono",
+   "lat": 33.88998,
+   "lon": 135.153212,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302050002,
+   "registry": null,
+   "name_ja": "日高川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30205",
+   "address_ja": null,
+   "town_ja": "島",
+   "town_en": "Shima",
+   "lat": 33.892816,
+   "lon": 135.163872,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302050003,
+   "registry": null,
+   "name_ja": "御坊総合運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.869607,
+   "lon": 135.174344,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302050005,
+   "registry": null,
+   "name_ja": "須佐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30205",
+   "address_ja": null,
+   "town_ja": "塩屋町南塩屋",
+   "town_en": "Shioyacho Minamishioya",
+   "lat": 33.86385,
+   "lon": 135.172307,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302050006,
+   "registry": null,
+   "name_ja": "塩屋王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.869607,
+   "lon": 135.174344,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302050007,
+   "registry": null,
+   "name_ja": "御首地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "30205",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.837904,
+   "lon": 135.187915,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 302050001,
+   "place": 302050001,
+   "name_ja": "御坊祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "F:10:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-04",
+     "end": "2027-10-05",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gobo-city",
+     "url": "https://www.city.gobo.lg.jp/sosiki/sangyokensetu/syoko/tanto/kankou/asobu/maturi/goboumaturi.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/goboumaturi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302050002,
+   "place": 302050002,
+   "name_ja": "御坊市花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3758.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302050003,
+   "place": 302050003,
+   "name_ja": "宮子姫よさこい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_4_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_4237.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302050006,
+   "place": 302050005,
+   "name_ja": "おとう祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:3:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-10",
+     "end": "2027-03-10",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302050007,
+   "place": 302050006,
+   "name_ja": "塩屋王子神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:10:3:6:-1:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/sioya.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302050008,
+   "place": 302050007,
+   "name_ja": "御首地蔵尊会式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "会式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/okubi.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

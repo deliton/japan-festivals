@@ -1,0 +1,284 @@
+{
+ "places": [
+  {
+   "id": 364020001,
+   "registry": null,
+   "name_ja": "北島町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364020002,
+   "registry": null,
+   "name_ja": "三ツ合公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364020003,
+   "registry": null,
+   "name_ja": "北島中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364020004,
+   "registry": null,
+   "name_ja": "水神社",
+   "name_reading": "みずじんじゃ",
+   "name_en": "Mizu Shrine",
+   "kind": "shrine",
+   "municipality": "36402",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.111661,
+   "lon": 134.548722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q107410065"
+  }
+ ],
+ "events": [
+  {
+   "id": 364020001,
+   "place": 364020001,
+   "name_ja": "きたじまフェスタ（秋）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/68414",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364020002,
+   "place": 364020001,
+   "name_ja": "きたじまフェスタ（春）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/70758",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364020003,
+   "place": 364020002,
+   "name_ja": "北島町ひょうたん夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1300",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-explosives",
+     "url": "https://tokushima-kayaku.com/category2/entry7.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364020004,
+   "place": 364020003,
+   "name_ja": "きたじまチューリップフェア",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/2153",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364020005,
+   "place": 364020004,
+   "name_ja": "水神社のお祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitajima-town",
+     "url": "https://www.town.kitajima.lg.jp/kana/docs/261.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

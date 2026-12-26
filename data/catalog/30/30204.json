@@ -1,0 +1,476 @@
+{
+ "places": [
+  {
+   "id": 302040001,
+   "registry": null,
+   "name_ja": "有田川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 302040002,
+   "registry": null,
+   "name_ja": "得生寺",
+   "name_reading": null,
+   "name_en": "Tokusho-ji Temple",
+   "kind": "temple",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": "糸我町中番",
+   "town_en": "Itogacho Nakaban",
+   "lat": 34.069237,
+   "lon": 135.176819,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65267503"
+  },
+  {
+   "id": 302040003,
+   "registry": null,
+   "name_ja": "須佐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": "千田",
+   "town_en": "Chida",
+   "lat": 34.065398,
+   "lon": 135.147608,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 302040005,
+   "registry": null,
+   "name_ja": "糸我稲荷神社",
+   "name_reading": null,
+   "name_en": "Itoga Inari Shrine",
+   "kind": "shrine",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.06786,
+   "lon": 135.176941,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q128867025"
+  },
+  {
+   "id": 302040006,
+   "registry": null,
+   "name_ja": "宮原神社",
+   "name_reading": "みやはらじんじゃ",
+   "name_en": "Miyahara Shrine",
+   "kind": "shrine",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.084678,
+   "lon": 135.177656,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22120551"
+  },
+  {
+   "id": 302040007,
+   "registry": null,
+   "name_ja": "恵比須神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "30204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 302040001,
+   "place": 302040001,
+   "name_ja": "紀文まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": null,
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-08-10",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_1_2__8.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "arida-city",
+     "url": "https://www.city.arida.lg.jp/kanko/matsuri/1005250.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "arida-city",
+     "url": "https://www.city.arida.lg.jp/kanko/matsuri/1005659.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3732.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040002,
+   "place": 302040002,
+   "name_ja": "得生寺の来迎会式（中将姫会式）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "来迎会式（中将姫会式）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:5:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-09",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arida-city",
+     "url": "https://www.city.arida.lg.jp/kanko/matsuri/1001476.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00155498.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/500700/mokuroku/d00155461.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_6_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3166.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040003,
+   "place": 302040003,
+   "name_ja": "千田祭（須佐神社 秋祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:10:14",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/index_5_2__7____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-tourism",
+     "url": "https://www.wakayama-kanko.or.jp/events/detail_3868.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/news/file/44580_0.pdf",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040005,
+   "place": 302040005,
+   "name_ja": "糸我稲荷神社の秋祭り 獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り 獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:10:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-12",
+     "end": "2027-10-12",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/sisimai.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040006,
+   "place": 302040005,
+   "name_ja": "糸我稲荷神社の火焚き神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火焚き神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-11",
+     "end": "2027-12-11",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/hitaki.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040007,
+   "place": 302040006,
+   "name_ja": "宮原神社の秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/miyahara.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 302040008,
+   "place": 302040007,
+   "name_ja": "恵比須神社のお湯講祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お湯講祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "F:1:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wakayama-prefecture",
+     "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/matsuri/ebisu.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "places": [
+  {
+   "id": 364050001,
+   "registry": null,
+   "name_ja": "大山寺",
+   "name_reading": null,
+   "name_en": "Taisan-ji Temple",
+   "kind": "temple",
+   "municipality": "36405",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.1595,
+   "lon": 134.4,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3514063"
+  },
+  {
+   "id": 364050002,
+   "registry": null,
+   "name_ja": "技の館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36405",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 364050001,
+   "place": 364050001,
+   "name_ja": "大山寺の力餅",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "力餅",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:1:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/1858",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364050002,
+   "place": 364050002,
+   "name_ja": "技の館 水祭り＆夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "水祭り＆夏祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/67781",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364050003,
+   "place": 364050002,
+   "name_ja": "上板桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/2001",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

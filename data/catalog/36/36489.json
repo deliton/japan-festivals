@@ -1,0 +1,137 @@
+{
+ "places": [
+  {
+   "id": 364890001,
+   "registry": null,
+   "name_ja": "吉野川ハイウェイオアシス",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "36489",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 364890002,
+   "registry": null,
+   "name_ja": "金丸八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "36489",
+   "address_ja": null,
+   "town_ja": "中庄",
+   "town_en": "Nakasho",
+   "lat": 33.988013,
+   "lon": 133.972373,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 364890001,
+   "place": 364890001,
+   "name_ja": "吉野川オアシス 阿波踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "awa-navi",
+     "url": "https://www.awanavi.jp/archives/event/61409",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3671/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 364890002,
+   "place": 364890002,
+   "name_ja": "金丸八幡神社 宵宮の神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "宵宮の神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00033756/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "tokushima-prefecture",
+     "url": "https://www.pref.tokushima.lg.jp/file/attachment/608991.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishi-awa",
+     "url": "https://nishi-awa.jp/contents/3816/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

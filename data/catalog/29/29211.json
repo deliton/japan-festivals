@@ -590,24 +590,24 @@
    "title_ja": "おんだ祭",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "http://fuefukijinja.org/saiten.html",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:2",
+   "rule": "F:2:11",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -618,6 +618,11 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/76454",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "fuefuki-shrine",
+     "url": "http://fuefukijinja.org/saiten.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -802,10 +807,10 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:2",
+   "rule": "F:2:23",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -819,16 +824,22 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-23",
+     "end": "2027-02-23",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-02-23",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "katsuragi-city",
@@ -838,6 +849,11 @@
     {
      "source": "localog",
      "url": "https://local-media.heteml.net/archives/76454",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsuragi-city",
+     "url": "https://www.city.katsuragi.nara.jp/soshiki/sumokan/10/898.html",
      "checked_on": "2026-12-25"
     }
    ]

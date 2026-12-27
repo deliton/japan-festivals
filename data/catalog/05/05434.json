@@ -86,17 +86,17 @@
    "category": "shrine",
    "scale": "national",
    "motif": "fire",
-   "rule": "F:2:11:5",
+   "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-02-11",
-     "end": "2027-02-15",
+     "start": "2027-02-09",
+     "end": "2027-02-13",
      "month": 2,
-     "state": "uncertain",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -117,6 +117,11 @@
     {
      "source": "akita-prefecture",
      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000021978_00/201904/国県指定一覧%E3%80%8011%E3%80%80(民俗%E3%80%80無形民俗文化財）.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "misato-town",
+     "url": "https://www.town.misato.akita.jp/archive/contents-3616",
      "checked_on": "2026-12-25"
     }
    ]

@@ -504,10 +504,10 @@
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-17",
+     "end": "2027-03-06",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -528,6 +528,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/鴻巣雛",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "konosu-tourism",
+     "url": "https://konosu-kanko.jp/event/hina/",
      "checked_on": "2026-12-26"
     }
    ]

@@ -2091,24 +2091,24 @@
    "title_ja": "会陽",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.kinzanji.net/eyo/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:2",
+   "rule": "SAT:2:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -2119,6 +2119,11 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kinzanji",
+     "url": "https://www.kinzanji.net/eyo/",
      "checked_on": "2026-12-25"
     }
    ]

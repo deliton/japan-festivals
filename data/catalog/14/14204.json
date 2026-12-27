@@ -3702,17 +3702,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:2",
+   "rule": "F:2:8",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3723,6 +3723,11 @@
     {
      "source": "kamakura-tourism",
      "url": "https://www.trip-kamakura.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "enoshima-kamakura-navi",
+     "url": "https://enokama.jp/spot/2089/",
      "checked_on": "2026-12-25"
     }
    ]

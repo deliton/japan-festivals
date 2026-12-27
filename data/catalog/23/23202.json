@@ -1304,17 +1304,17 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "setsubun",
-   "rule": null,
+   "rule": "M:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1330,6 +1330,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/3526/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okazaki-tourism",
+     "url": "https://okazaki-kanko.jp/event/3277",
      "checked_on": "2026-12-25"
     }
    ]
